@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_MCQ_Q69 - Definite integral of indicator step functions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(\phi(t) = \begin{cases} 1, &amp; \text{for } 0 \le t &lt; 1 \\ 0 &amp; \text{otherwise} \end{cases}\), then \(\int_{-3000}^{3000} \left( \sum_{r'=2014}^{2016} \phi(t-r')\phi(t-2016) \right) dt =\)</p><hr/><p>যদি \(\phi(t) = \begin{cases} 1, &amp; 0 \le t &lt; 1 \\ 0 &amp; \text{অন্যথা} \end{cases}\) তবে \(\int_{-3000}^{3000} \left( \sum_{r'=2014}^{2016} \phi(t-r')\phi(t-2016) \right) dt =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\phi(t) = 1\) for \(0 \le t &lt; 1\) and \(\phi(t) = 0\) otherwise. We need to evaluate \(I = \int_{-3000}^{3000} \left(\sum_{r'=2014}^{2016} \phi(t - r')\phi(t - 2016)\right) dt\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The shifted function \(\phi(t - k)\) equals \(1\) when \(0 \le t - k &lt; 1\), i.e., \(k \le t &lt; k + 1\), and \(0\) otherwise.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If two intervals \([a, b)\) and \([c, d)\) are disjoint, then the product of their indicator functions is identically zero everywhere.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, \(\phi(t - 2016) = 1\) only on \([2016, 2017)\), and is \(0\) elsewhere.<br/>Now examine each term in the sum for \(r' \in \{2014, 2015, 2016\}\):<br/>- For \(r' = 2014\): \(\phi(t - 2014) = 1\) on \([2014, 2015)\), which is disjoint from \([2016, 2017)\), so \(\phi(t - 2014)\phi(t - 2016) = 0\) for all \(t\).<br/>- For \(r' = 2015\): \(\phi(t - 2015) = 1\) on \([2015, 2016)\), which is disjoint from \([2016, 2017)\), so \(\phi(t - 2015)\phi(t - 2016) = 0\) for all \(t\).<br/>- For \(r' = 2016\): \(\phi(t - 2016)\phi(t - 2016) = [\phi(t - 2016)]^2 = 1\) on \([2016, 2017)\), and \(0\) elsewhere.<br/>Since \([2016, 2017) \subset [-3000, 3000]\):<br/>\(I = \int_{2016}^{2017} 1\,dt = 2017 - 2016 = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The integral exists and evaluates to \(1\), which is also a real number. Thus, both "\(1\)" and "a real number" are correct.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(0 \le t &lt; 1\)-এর জন্য \(\phi(t) = 1\) এবং অন্যথায় \(\phi(t) = 0\)। আমাদের \(I = \int_{-3000}^{3000} \left(\sum_{r'=2014}^{2016} \phi(t - r')\phi(t - 2016)\right) dt\) নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\phi(t - k) = 1\) হবে কেবল \(k \le t &lt; k + 1\) অন্তরালে, এবং অন্যত্র \(0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দুটি বিচ্ছিন্ন (disjoint) অন্তরালের সূচক অপেক্ষকদ্বয়ের গুণফল সর্বত্র শূন্য হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\phi(t - 2016) = 1\) কেবল \([2016, 2017)\) অন্তরালে।<br/>- \(r' = 2014\)-এর জন্য: \([2014, 2015)\) ও \([2016, 2017)\) বিচ্ছিন্ন হওয়ায় গুণফল \(0\)।<br/>- \(r' = 2015\)-এর জন্য: \([2015, 2016)\) ও \([2016, 2017)\) বিচ্ছিন্ন হওয়ায় গুণফল \(0\)।<br/>- \(r' = 2016\)-এর জন্য: \([2016, 2017)\) অন্তরালে গুণফল \(1\)।<br/>যেহেতু \([2016, 2017) \subset [-3000, 3000]\), তাই:<br/>\(I = \int_{2016}^{2017} 1\,dt = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমাকলটির মান \(1\), যা একটি বাস্তব সংখ্যাও বটে। অতএব, সমাকলটির মান \(1\) এবং এটি একটি বাস্তব সংখ্যা।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>a real number</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_MCQ_Q70 - Bounds on real solutions of a circle equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the equation \(x^2 + y^2 - 10x + 21 = 0\) has real roots \(x = \alpha\) and \(y = \beta\), then</p><hr/><p>যদি \(x^2 + y^2 - 10x + 21 = 0\) সমীকরণের বাস্তব বীজদ্বয় \(x = \alpha\) এবং \(y = \beta\) হয় তবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(x^2 + y^2 - 10x + 21 = 0\), where \(x, y \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any real numbers \(u, v\), their squares are non-negative: \(u^2 \ge 0\) and \(v^2 \ge 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Completing the square rewrites the equation as a circle \((x - h)^2 + (y - k)^2 = r^2\), which immediately bounds \(h - r \le x \le h + r\) and \(k - r \le y \le k + r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Completing the square for \(x\):<br/>\((x^2 - 10x + 25) + y^2 = 25 - 21\)<br/>\((x - 5)^2 + y^2 = 4\).<br/>1. Since \(y^2 \ge 0\), we must have:<br/>\((x - 5)^2 \le 4 \implies -2 \le x - 5 \le 2 \implies 3 \le x \le 7\).<br/>2. Since \((x - 5)^2 \ge 0\), we must have:<br/>\(y^2 \le 4 \implies -2 \le y \le 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The circle has center \((5, 0)\) and radius \(2\), so \(x\) ranges over \([3, 7]\) and \(y\) ranges over \([-2, 2]\). Thus, \(3 \le x \le 7\) and \(-2 \le y \le 2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত সমীকরণটি হলো \(x^2 + y^2 - 10x + 21 = 0\), যেখানে \(x, y \in \mathbb{R}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেকোনো বাস্তব সংখ্যার বর্গ অঋণাত্মক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পূর্ণবর্গ করে সমীকরণটিকে বৃত্তের আদর্শ আকার \((x - h)^2 + (y - k)^2 = r^2\)-এ প্রকাশ করলে \(x\) ও \(y\)-এর সীমা পাওয়া যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>পূর্ণবর্গ করে পাই:<br/>\((x - 5)^2 + y^2 = 4\)।<br/>১. \(y^2 \ge 0\) হওয়ায় \((x - 5)^2 \le 4 \implies -2 \le x - 5 \le 2 \implies 3 \le x \le 7\)।<br/>২. \((x - 5)^2 \ge 0\) হওয়ায় \(y^2 \le 4 \implies -2 \le y \le 2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বৃত্তটির কেন্দ্র \((5, 0)\) ও ব্যাসার্ধ \(2\)। অতএব, \(3 \le x \le 7\) এবং \(-2 \le y \le 2\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(3 \le x \le 7\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(3 \le y \le 7\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-2 \le y \le 2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(-2 \le x \le 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_MCQ_Q71 - Powers of unimodular complex number using De Moivre</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(z = \sin\theta - i\cos\theta\), then for any integer \(n\),</p><hr/><p>যদি \(z = \sin\theta - i\cos\theta\) হয় তবে \(n\) এর যেকোন পূর্ণমানের জন্য</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(z = \sin\theta - i\cos\theta\), where \(\theta \in \mathbb{R}\) and \(n \in \mathbb{Z}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We convert \(z\) into polar form \(\cos\alpha + i\sin\alpha\) so that De Moivre's theorem applies directly.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos\left(\theta - \frac{\pi}{2}\right) = \sin\theta\) and \(\sin\left(\theta - \frac{\pi}{2}\right) = -\cos\theta\).<br/>2. De Moivre's theorem: if \(z = \cos\alpha + i\sin\alpha\), then \(z^n = \cos(n\alpha) + i\sin(n\alpha)\) and \(z^{-n} = \cos(n\alpha) - i\sin(n\alpha)\) for any integer \(n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(z\) in polar form:<br/>\(z = \cos\left(\theta - \frac{\pi}{2}\right) + i\sin\left(\theta - \frac{\pi}{2}\right)\).<br/>Let \(\alpha = \theta - \frac{\pi}{2}\). Then by De Moivre's theorem:<br/>\(z^n = \cos(n\alpha) + i\sin(n\alpha)\) and \(\frac{1}{z^n} = z^{-n} = \cos(n\alpha) - i\sin(n\alpha)\).<br/>Adding the two expressions:<br/>\(z^n + \frac{1}{z^n} = 2\cos(n\alpha) = 2\cos\left(n\theta - \frac{n\pi}{2}\right) = 2\cos\left(\frac{n\pi}{2} - n\theta\right)\) (since \(\cos(-\phi) = \cos\phi\)).<br/>Subtracting the two expressions:<br/>\(z^n - \frac{1}{z^n} = 2i\sin(n\alpha) = 2i\sin\left(n\theta - \frac{n\pi}{2}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(n = 1, \theta = 0\): \(z = -i\), so \(z + \frac{1}{z} = -i + i = 0 = 2\cos\left(\frac{\pi}{2}\right)\), and \(z - \frac{1}{z} = -2i = 2i\sin\left(-\frac{\pi}{2}\right)\). Both identities hold. Thus, \(z^n + \frac{1}{z^n} = 2\cos\left(\frac{n\pi}{2} - n\theta\right)\) and \(z^n - \frac{1}{z^n} = 2i\sin\left(n\theta - \frac{n\pi}{2}\right)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(z = \sin\theta - i\cos\theta\) প্রদত্ত, যেখানে \(\theta \in \mathbb{R}\) এবং \(n\) যেকোনো পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>দ্য ময়ভারের উপপাদ্য প্রয়োগের জন্য \(z\)-কে পোলার আকার \(\cos\alpha + i\sin\alpha\)-তে রূপান্তর করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\cos\left(\theta - \frac{\pi}{2}\right) = \sin\theta\) এবং \(\sin\left(\theta - \frac{\pi}{2}\right) = -\cos\theta\)।<br/>২. দ্য ময়ভারের উপপাদ্য: \(z = \cos\alpha + i\sin\alpha\) হলে \(z^n = \cos(n\alpha) + i\sin(n\alpha)\) এবং \(z^{-n} = \cos(n\alpha) - i\sin(n\alpha)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(z = \cos\left(\theta - \frac{\pi}{2}\right) + i\sin\left(\theta - \frac{\pi}{2}\right)\)।<br/>\(\alpha = \theta - \frac{\pi}{2}\) ধরে পাই:<br/>\(z^n + \frac{1}{z^n} = 2\cos(n\alpha) = 2\cos\left(n\theta - \frac{n\pi}{2}\right) = 2\cos\left(\frac{n\pi}{2} - n\theta\right)\)।<br/>\(z^n - \frac{1}{z^n} = 2i\sin(n\alpha) = 2i\sin\left(n\theta - \frac{n\pi}{2}\right)\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1, \theta = 0\) বসালে \(z = -i\)-এর জন্য উভয় অভেদই সিদ্ধ হয়। অতএব, \(z^n + \frac{1}{z^n} = 2\cos\left(\frac{n\pi}{2} - n\theta\right)\) এবং \(z^n - \frac{1}{z^n} = 2i\sin\left(n\theta - \frac{n\pi}{2}\right)\) সঠিক।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(z^n + \frac{1}{z^n} = 2\cos\left(\frac{n\pi}{2} - n\theta\right)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(z^n + \frac{1}{z^n} = 2\sin\left(\frac{n\pi}{2} - n\theta\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(z^n - \frac{1}{z^n} = 2i\sin\left(n\theta - \frac{n\pi}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(z^n - \frac{1}{z^n} = 2i\cos\left(\frac{n\pi}{2} - n\theta\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_MCQ_Q72 - Bijectivity of an involution function on X</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f : X \rightarrow X\) be such that \(f(f(x)) = x\) for all \(x \in X\) and \(X \subseteq \mathbb{R}\), then</p><hr/><p>ধরা যাক \(f : X \rightarrow X\) যেখানে \(X \subseteq \mathbb{R}\) এবং \(f(f(x)) = x, x \in X\) তাহলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : X \to X\) is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if for every \(y \in X\) there exists \(x \in X\) such that \(f(x) = y\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. <strong>One-one:</strong> Suppose \(x_1, x_2 \in X\) satisfy \(f(x_1) = f(x_2)\). Applying \(f\) to both sides gives \(f(f(x_1)) = f(f(x_2))\). Using the given condition \(f(f(x)) = x\), we obtain \(x_1 = x_2\). Thus, \(f\) is one-to-one.<br/>2. <strong>Onto:</strong> Let \(y \in X\) be any element in the codomain. Since \(f : X \to X\), the element \(x = f(y)\) belongs to \(X\), and \(f(x) = f(f(y)) = y\). Thus, every element in \(X\) has a pre-image in \(X\), so \(f\) is onto.</p>
+<p><strong>Step 3: Application</strong><br/>Since \(f\) is both one-to-one and onto, any claim that it fails either property is false.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f\) is one-to-one and \(f\) is onto.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\(f : X \to X\) অপেক্ষকটি একেক (one-one) হবে যদি \(f(x_1) = f(x_2) \implies x_1 = x_2\) হয়, এবং উপরিচিত্রণ (onto) হবে যদি প্রতিটি \(y \in X\)-এর জন্য এমন একটি \(x \in X\) থাকে যাতে \(f(x) = y\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>১. <strong>একেক ধর্ম:</strong> ধরি \(f(x_1) = f(x_2)\)। উভয় পক্ষে \(f\) প্রয়োগ করে পাই \(f(f(x_1)) = f(f(x_2)) \implies x_1 = x_2\)। সুতরাং \(f\) একেক।<br/>২. <strong>উপরিচিত্রণ ধর্ম:</strong> যেকোনো \(y \in X\)-এর জন্য \(x = f(y) \in X\) নিলে \(f(x) = f(f(y)) = y\)। সুতরাং \(f\) উপরিচিত্রণ।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>যেহেতু \(f\) একেক এবং উপরিচিত্রণ উভয়ই, তাই এর বিপরীত বিবৃতিগুলি মিথ্যা।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(f\) হলো একেক এবং \(f\) হলো উপরিচিত্রণ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is one-to-one</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is onto</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f\) is one-to-one but not onto</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f\) is onto but not one-to-one</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_MCQ_Q73 - Bounds on sum of probabilities of two events</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(A, B\) are two events such that \(P(A \cup B) \ge \frac{3}{4}\) and \(\frac{1}{8} \le P(A \cap B) \le \frac{3}{8}\), then</p><hr/><p>যদি \(A, B\) এমন দুটি ঘটনা হয় যে, \(P(A \cup B) \ge \frac{3}{4}\) এবং \(\frac{1}{8} \le P(A \cap B) \le \frac{3}{8}\) তাহলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) and \(B\) are two events satisfying \(P(A \cup B) \ge \frac{3}{4}\) and \(\frac{1}{8} \le P(A \cap B) \le \frac{3}{8}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Every probability lies in \([0, 1]\), so in particular \(P(A \cup B) \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Addition theorem of probability: \(P(A) + P(B) = P(A \cup B) + P(A \cap B)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Lower bound on \(P(A) + P(B)\):<br/>Since \(P(A \cup B) \ge \frac{3}{4}\) and \(P(A \cap B) \ge \frac{1}{8}\):<br/>\(P(A) + P(B) = P(A \cup B) + P(A \cap B) \ge \frac{3}{4} + \frac{1}{8} = \frac{7}{8}\).<br/>2. Upper bound on \(P(A) + P(B)\):<br/>Since \(P(A \cup B) \le 1\) and \(P(A \cap B) \le \frac{3}{8}\):<br/>\(P(A) + P(B) = P(A \cup B) + P(A \cap B) \le 1 + \frac{3}{8} = \frac{11}{8}\).<br/>3. Checking \(P(A) \cdot P(B) \le \frac{3}{8}\):<br/>If \(P(A \cup B) = 1\), \(P(A \cap B) = \frac{3}{8}\), and \(P(A) = P(B) = \frac{11}{16}\), all given conditions hold, yet \(P(A) \cdot P(B) = \frac{121}{256} &gt; \frac{96}{256} = \frac{3}{8}\). So \(P(A) \cdot P(B) \le \frac{3}{8}\) need not hold.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(P(A) + P(B) \le \frac{11}{8}\) and \(P(A) + P(B) \ge \frac{7}{8}\) always hold.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(A\) ও \(B\) দুটি ঘটনার জন্য \(P(A \cup B) \ge \frac{3}{4}\) এবং \(\frac{1}{8} \le P(A \cap B) \le \frac{3}{8}\) প্রদত্ত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সম্ভাবনার মান সর্বদা \([0, 1]\)-এর মধ্যে থাকে, অর্থাৎ \(P(A \cup B) \le 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সম্ভাবনার যোগসূত্র: \(P(A) + P(B) = P(A \cup B) + P(A \cap B)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. সর্বনিম্ন সীমা: \(P(A) + P(B) \ge \frac{3}{4} + \frac{1}{8} = \frac{7}{8}\)।<br/>২. সর্বোচ্চ সীমা: \(P(A \cup B) \le 1\) ও \(P(A \cap B) \le \frac{3}{8}\) হওয়ায় \(P(A) + P(B) \le 1 + \frac{3}{8} = \frac{11}{8}\)।<br/>৩. \(P(A) = P(B) = \frac{11}{16}\) এবং \(P(A \cap B) = \frac{3}{8}\) নিলে \(P(A) \cdot P(B) = \frac{121}{256} &gt; \frac{3}{8}\) হয়, তাই গুণফলের অসমতাটি সর্বদা সত্য নয়।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(P(A) + P(B) \le \frac{11}{8}\) এবং \(P(A) + P(B) \ge \frac{7}{8}\) উভয়ই সর্বদা সঠিক।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(A) + P(B) \le \frac{11}{8}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(P(A) \cdot P(B) \le \frac{3}{8}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(A) + P(B) \ge \frac{7}{8}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>None of these</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_MCQ_Q74 - Inequality among nth terms of AP, GP, HP</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the first and the \((2n+1)^{\text{th}}\) terms of an AP, GP and HP are equal and their \(n^{\text{th}}\) terms are respectively \(a, b, c\), then always</p><hr/><p>একটি সমান্তর (AP), গুণোত্তর (GP) এবং বিপরীত (HP) প্রগতি-এর প্রথম এবং \((2n+1)\)-তম পদগুলি যদি সমান হয় এবং তাদের \(n\)-তম পদগুলি যথাক্রমে \(a, b, c\) হয় তবে সর্বদা</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An AP, a GP, and an HP have equal first terms (say \(A\)) and equal \((2n+1)^{\text{th}}\) terms (say \(B\)). Their \(n^{\text{th}}\) terms are \(a, b, c\) respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume positive terms \(A, B &gt; 0\) and \(n \ge 1\) so that the GP and HP are well-defined with positive terms.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(n^{\text{th}}\) term in AP: \(a = A + (n - 1)d\), where \(2nd = B - A\).<br/>2. \(n^{\text{th}}\) term in GP: \(b = Ar^{n-1}\), where \(r^{2n} = \frac{B}{A}\).<br/>3. \(n^{\text{th}}\) term in HP: \(\frac{1}{c} = \frac{1}{A} + (n - 1)d'\), where \(2nd' = \frac{1}{B} - \frac{1}{A}\).<br/>4. Weighted AM-GM-HM inequality: for \(A, B &gt; 0\) and \(p \in [0, 1]\), \((1 - p)A + pB \ge A^{1-p}B^p \ge \left(\frac{1 - p}{A} + \frac{p}{B}\right)^{-1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(p = \frac{n - 1}{2n} \in \left[0, \frac{1}{2}\right)\). Then:<br/>- For AP: \(a = A + \frac{n - 1}{2n}(B - A) = (1 - p)A + pB\).<br/>- For GP: \(b = A\left(\frac{B}{A}\right)^{\frac{n - 1}{2n}} = A^{1-p}B^p\).<br/>- For HP: \(\frac{1}{c} = \frac{1}{A} + \frac{n - 1}{2n}\left(\frac{1}{B} - \frac{1}{A}\right) = \frac{1 - p}{A} + \frac{p}{B} \implies c = \left(\frac{1 - p}{A} + \frac{p}{B}\right)^{-1}\).<br/>By the Weighted AM-GM-HM inequality, \(a \ge b \ge c\) always holds.<br/>Notice that \(ac = b^2\) holds in general only for the \((n + 1)^{\text{th}}\) term (\(p = \frac{1}{2}\)), not for the \(n^{\text{th}}\) term (for instance, when \(n = 2, A = 1, B = 16\), we get \(a = \frac{19}{4}, b = 2, c = \frac{64}{49}\), so \(ac \neq b^2\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>In the numerical example \(n = 2, A = 1, B = 16\): \(4.75 \ge 2 \ge 1.306\), confirming \(a \ge b \ge c\) while ruling out \(a = b = c\), \(a + c = b\), and \(ac - b^2 = 0\). Thus, always \(a \ge b \ge c\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>একটি AP, GP এবং HP-এর প্রথম পদ সমান (ধরি \(A\)) এবং \((2n+1)\)-তম পদও সমান (ধরি \(B\))। তাদের \(n\)-তম পদগুলি যথাক্রমে \(a, b, c\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রগতিগুলির পদসমূহ ধনাত্মক (\(A, B &gt; 0\)) এবং \(n \ge 1\) ধরা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ভারযুক্ত AM-GM-HM অসমতা: \(A, B &gt; 0\) এবং \(p \in [0, 1]\)-এর জন্য \((1 - p)A + pB \ge A^{1-p}B^p \ge \left(\frac{1 - p}{A} + \frac{p}{B}\right)^{-1}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(p = \frac{n - 1}{2n} \in \left[0, \frac{1}{2}\right)\)। তাহলে:<br/>- AP-তে \(a = (1 - p)A + pB\)।<br/>- GP-তে \(b = A^{1-p}B^p\)।<br/>- HP-তে \(c = \left(\frac{1 - p}{A} + \frac{p}{B}\right)^{-1}\)।<br/>ভারযুক্ত AM-GM-HM অসমতা অনুযায়ী সর্বদা \(a \ge b \ge c\) হয়।<br/>\(n = 2, A = 1, B = 16\) নিলে \(a = \frac{19}{4}, b = 2, c = \frac{64}{49}\), যেখানে \(ac \neq b^2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, সর্বদা \(a \ge b \ge c\) সত্য।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a = b = c\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a \ge b \ge c\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a + c = b\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(ac - b^2 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_MCQ_Q75 - Coordinates of point on line at given distance</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The coordinates of a point on the line \(x + y + 1 = 0\) which is at a distance \(\frac{1}{5}\) unit from the line \(3x + 4y + 2 = 0\) are</p><hr/><p>\(x + y + 1 = 0\) সরলরেখাস্থ যে বিন্দু \(3x + 4y + 2 = 0\) এর থেকে \(\frac{1}{5}\) একক দূরত্বে অবস্থিত সেই বিন্দুর স্থানাঙ্ক হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The point \((x_0, y_0)\) lies on the line \(x + y + 1 = 0\) and is at a perpendicular distance of \(\frac{1}{5}\) unit from the line \(3x + 4y + 2 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \((x_0, y_0)\) lies on \(x + y + 1 = 0\), we can parameterize it as \(y_0 = -x_0 - 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Perpendicular distance from \((x_0, y_0)\) to \(ax + by + c = 0\) is \(d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the distance formula:<br/>\(\frac{|3x_0 + 4y_0 + 2|}{\sqrt{3^2 + 4^2}} = \frac{1}{5} \implies \frac{|3x_0 + 4y_0 + 2|}{5} = \frac{1}{5} \implies |3x_0 + 4y_0 + 2| = 1\).<br/>Substitute \(y_0 = -x_0 - 1\):<br/>\(|3x_0 + 4(-x_0 - 1) + 2| = 1\)<br/>\(|-x_0 - 2| = 1 \implies |x_0 + 2| = 1\).<br/>This gives two cases:<br/>- Case 1: \(x_0 + 2 = 1 \implies x_0 = -1\), and \(y_0 = -(-1) - 1 = 0\), giving \((-1, 0)\).<br/>- Case 2: \(x_0 + 2 = -1 \implies x_0 = -3\), and \(y_0 = -(-3) - 1 = 2\), giving \((-3, 2)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \((-3, 2)\) and \((-1, 0)\) satisfy \(x + y + 1 = 0\) and give \(\frac{|3(-3) + 4(2) + 2|}{5} = \frac{1}{5}\) and \(\frac{|3(-1) + 4(0) + 2|}{5} = \frac{1}{5}\). Thus, the required points are \((-3, 2)\) and \((-1, 0)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\((x_0, y_0)\) বিন্দুটি \(x + y + 1 = 0\) সরলরেখার উপর অবস্থিত এবং \(3x + 4y + 2 = 0\) সরলরেখা থেকে এর দূরত্ব \(\frac{1}{5}\) একক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \((x_0, y_0)\) বিন্দুটি \(x + y + 1 = 0\)-এর উপর অবস্থিত, তাই \(y_0 = -x_0 - 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((x_0, y_0)\) বিন্দু থেকে \(ax + by + c = 0\) সরলরেখার লম্ব দূরত্ব \(d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>শর্তানুসারে:<br/>\(\frac{|3x_0 + 4y_0 + 2|}{\sqrt{3^2 + 4^2}} = \frac{1}{5} \implies |3x_0 + 4y_0 + 2| = 1\)।<br/>\(y_0 = -x_0 - 1\) বসিয়ে পাই:<br/>\(|3x_0 + 4(-x_0 - 1) + 2| = 1 \implies |x_0 + 2| = 1\)।<br/>- \(x_0 + 2 = 1 \implies x_0 = -1, y_0 = 0 \implies (-1, 0)\)।<br/>- \(x_0 + 2 = -1 \implies x_0 = -3, y_0 = 2 \implies (-3, 2)\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উভয় বিন্দুই প্রদত্ত সরলরেখার উপর অবস্থিত এবং লম্ব দূরত্বের শর্ত সিদ্ধ করে। অতএব, নির্ণেয় বিন্দু দুটি হলো \((-3, 2)\) এবং \((-1, 0)\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((2, -3)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((-3, 2)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((0, -1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((-1, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

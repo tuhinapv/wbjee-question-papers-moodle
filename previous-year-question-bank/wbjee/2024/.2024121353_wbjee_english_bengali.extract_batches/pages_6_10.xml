@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q10 - Time for submerged floating body to surface</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A body floats with \(\frac{1}{n}\) of its volume keeping outside of water. If the body has been taken to height \(h\) inside water and released, it will come to the surface after time \(t\). Then</p><hr/><p>একটি বস্তু নিজ আয়তনের \(\frac{1}{n}\) অংশ বাইরে রেখে জলে ভাসে। বস্তুটিকে জলের মধ্যে \(h\) গভীরতায় নিয়ে গিয়ে ছেড়ে দেওয়া হলে বস্তুটি \(t\) সময় পরে জলের উপরিতলে উঠে আসে। তাহলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A body of total volume \(V\) floats in water with \(\frac{1}{n}\) of its volume outside water. It is taken to a depth \(h\) inside water and released from rest, reaching the surface in time \(t\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\rho\) be the density of the body and \(\rho_w\) be the density of water. Viscous drag is neglected, and the upward direction is taken as positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Archimedes' principle for floating equilibrium: \(V\rho g = V_{\text{sub}}\rho_w g\).<br/>2. Newton's second law: \(F_{\text{net}} = ma\).<br/>3. Kinematics from rest: \(h = \frac{1}{2}at^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The submerged volume while floating is \(V_{\text{sub}} = V\left(1 - \frac{1}{n}\right) = V\left(\frac{n-1}{n}\right)\).<br/>From floating equilibrium:
+\[V\rho g = V\left(\frac{n-1}{n}\right)\rho_w g \implies \rho = \rho_w\left(\frac{n-1}{n}\right)\]
+When completely submerged at depth \(h\), the upward buoyant force is \(F_B = V\rho_w g\) and the downward weight is \(W = V\rho g = V\rho_w g\left(\frac{n-1}{n}\right)\).<br/>The net upward force is:
+\[F_{\text{net}} = F_B - W = V\rho_w g\left(1 - \frac{n-1}{n}\right) = \frac{V\rho_w g}{n}\]
+The upward acceleration \(a\) is:
+\[a = \frac{F_{\text{net}}}{m} = \frac{\frac{V\rho_w g}{n}}{V\rho_w\left(\frac{n-1}{n}\right)} = \frac{g}{n-1}\]
+Using \(h = \frac{1}{2}at^2\):
+\[t = \sqrt{\frac{2h}{a}} = \sqrt{\frac{2h(n-1)}{g}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(h\) and \(g\) are constants, the time taken to reach the surface satisfies \(t \propto \sqrt{n-1}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(V\) মোট আয়তনের একটি বস্তু জলের বাইরে \(\frac{1}{n}\) অংশ রেখে ভাসে। বস্তুটিকে জলের ভেতর \(h\) গভীরতায় নিয়ে গিয়ে স্থিরাবস্থা থেকে ছেড়ে দিলে \(t\) সময় পর উপরিতলে উঠে আসে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি বস্তুর ঘনত্ব \(\rho\) এবং জলের ঘনত্ব \(\rho_w\)। সান্দ্র বল উপেক্ষিত এবং ঊর্ধ্বমুখী দিককে ধনাত্মক ধরা হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. ভাসনের জন্য আর্কিমিডিসের নীতি: \(V\rho g = V_{\text{sub}}\rho_w g\)।<br/>২. নিউটনের দ্বিতীয় গতিসূত্র: \(F_{\text{net}} = ma\)।<br/>৩. স্থিরাবস্থা থেকে গতির সমীকরণ: \(h = \frac{1}{2}at^2\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ভাসমান অবস্থায় জলের নিচে থাকা আয়তন \(V_{\text{sub}} = V\left(1 - \frac{1}{n}\right) = V\left(\frac{n-1}{n}\right)\)।<br/>ভাসনের সাম্যাবস্থা থেকে পাই:
+\[V\rho g = V\left(\frac{n-1}{n}\right)\rho_w g \implies \rho = \rho_w\left(\frac{n-1}{n}\right)\]
+সম্পূর্ণ নিমজ্জিত অবস্থায় ঊর্ধ্বমুখী প্লবতা বল \(F_B = V\rho_w g\) এবং নিম্নমুখী ওজন \(W = V\rho g = V\rho_w g\left(\frac{n-1}{n}\right)\)।<br/>লব্ধি ঊর্ধ্বমুখী বল:
+\[F_{\text{net}} = F_B - W = V\rho_w g\left(1 - \frac{n-1}{n}\right) = \frac{V\rho_w g}{n}\]
+ঊর্ধ্বমুখী ত্বরণ \(a\):
+\[a = \frac{F_{\text{net}}}{m} = \frac{\frac{V\rho_w g}{n}}{V\rho_w\left(\frac{n-1}{n}\right)} = \frac{g}{n-1}\]
+\(h = \frac{1}{2}at^2\) ব্যবহার করে পাই:
+\[t = \sqrt{\frac{2h}{a}} = \sqrt{\frac{2h(n-1)}{g}}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(h\) এবং \(g\) ধ্রুবক, তাই উপরিতলে পৌঁছানোর সময় \(t \propto \sqrt{n-1}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(t \propto \sqrt{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(t \propto n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(t \propto \sqrt{n+1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(t \propto \sqrt{n-1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:fluid-mechanics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q11 - Kinetic energy of sphere at bottom of bowl</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small sphere of mass \(m\) and radius \(r\) slides down the smooth surface of a large hemispherical bowl of radius \(R\). If the sphere starts sliding from rest, the total kinetic energy of the sphere at the lowest point \(A\) of the bowl will be [given, moment of inertia of sphere \(= \frac{2}{5} m r^2\)]</p><p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Hemispherical bowl diagram" /></p><hr/><p>একটি \(R\) ব্যাসার্ধের বড় অর্ধবৃত্তের মসৃণ তল দিয়ে একটি \(m\) ভরের ও \(r\) ব্যাসার্ধের ছোট গোলক গড়িয়ে যায়। যদি গোলকটি স্থিরাবস্থা থেকে যাত্রা শুরু করে, তবে অর্ধবৃত্তের নিম্নতম বিন্দু \(A\) তে গোলকটির মোট গতিশক্তি হবে (দেওয়া আছে : গোলকের জড়তা ভ্রামক \(= \frac{2}{5} m r^2\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A small sphere of mass \(m\) and radius \(r\) starts from rest at the rim of a smooth hemispherical bowl of radius \(R\) and moves down to the lowest point \(A\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The surface of the bowl is smooth (frictionless), so mechanical energy is conserved. Take the lowest point \(A\) of the bowl's inner surface as the reference level for gravitational potential energy, or measure from the centre \(O\) of the bowl.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conservation of mechanical energy:
+\[K_i + U_i = K_f + U_f \implies K_{\text{total}} = -\Delta U = mgh\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Initially, the centre of mass of the sphere is at the level of the centre \(O\) of the hemispherical bowl. When the sphere reaches the lowest point \(A\), its centre of mass is at a distance \(R - r\) vertically below \(O\).<br/>Therefore, the vertical drop of the centre of mass is:
+\[h = R - r\]
+Since the sphere starts from rest (\(K_i = 0\)) and there are no non-conservative forces doing work, the total kinetic energy at \(A\) equals the loss in gravitational potential energy:
+\[K_{\text{total}} = mg(R - r)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Regardless of whether the sphere slides without friction or rolls without slipping, the total kinetic energy at the lowest point equals the potential energy lost, \(mg(R - r)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(m\) ভর ও \(r\) ব্যাসার্ধের একটি ছোট গোলক \(R\) ব্যাসার্ধের একটি মসৃণ অর্ধগোলকাকার বাটির প্রান্ত থেকে স্থিরাবস্থা থেকে যাত্রা শুরু করে নিম্নতম বিন্দু \(A\)-তে পৌঁছায়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বাটির তল মসৃণ (ঘর্ষণহীন) হওয়ায় যান্ত্রিক শক্তি সংরক্ষিত থাকে। বাটির কেন্দ্র \(O\) থেকে উল্লম্ব দূরত্ব পরিমাপ করা হল।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যান্ত্রিক শক্তির সংরক্ষণ সূত্র:
+\[K_i + U_i = K_f + U_f \implies K_{\text{total}} = -\Delta U = mgh\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রাথমিকভাবে গোলকটির ভরকেন্দ্র বাটির কেন্দ্র \(O\)-এর সমতলে অবস্থিত। গোলকটি নিম্নতম বিন্দু \(A\)-তে পৌঁছালে এর ভরকেন্দ্র \(O\) থেকে \(R - r\) দূরত্ব নিচে নামে।<br/>সুতরাং ভরকেন্দ্রের উল্লম্ব পতন:
+\[h = R - r\]
+যেহেতু গোলকটি স্থিরাবস্থা থেকে যাত্রা শুরু করে (\(K_i = 0\)) এবং কোনো অপচয়ী বল কাজ করে না, তাই \(A\) বিন্দুতে মোট গতিশক্তি অভিকর্ষজ স্থিতিশক্তির হ্রাসের সমান হবে:
+\[K_{\text{total}} = mg(R - r)\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সুতরাং নিম্নতম বিন্দু \(A\)-তে গোলকটির মোট গতিশক্তি \(mg(R - r)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(mg(R-r)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{7}{10}mg(R-r)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{7}mg(R-r)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{10}{7}mg(R-r)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:work-energy-and-power</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q12 - Electric field of a linear quadrupole</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three point charges \(q, -2q\) and \(q\) are placed along \(x\) axis at \(x = -a, 0\) and \(a\) respectively. As \(a \rightarrow 0\) and \(q \rightarrow \infty\) while \(q a^2 = Q\) remains finite, the electric field at a point \(P\), at a distance \(x\) (\(x \gg a\)) from \(x = 0\) is \(\vec{E} = \frac{\alpha Q}{4\pi \epsilon_0 x^\beta} \hat{i}\). Then</p><hr/><p>তিনটি বিন্দু আধান \(q, -2q\) এবং \(q\) \(x\) অক্ষ বরাবর যথাক্রমে \(x = -a, 0\) এবং \(a\) বিন্দুতে রাখা আছে। \(a \rightarrow 0\) এবং \(q \rightarrow \infty\) সীমাহমানে যেখানে \(q a^2 = Q\) সমসীম, \(x = 0\) থেকে \(x\) (\(x \gg a\)) দূরত্বে \(P\) বিন্দুতে তড়িৎক্ষেত্রের প্রাবল্য \(\vec{E} = \frac{\alpha Q}{4\pi \epsilon_0 x^\beta} \hat{i}\) হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point charges \(q\), \(-2q\), and \(q\) are located on the \(x\)-axis at \(x = -a\), \(x = 0\), and \(x = a\), respectively. In the limit \(a \to 0\) and \(q \to \infty\) with \(qa^2 = Q\) finite, the electric field at \(P(x, 0, 0)\) for \(x \gg a\) is \(\vec{E} = \frac{\alpha Q}{4\pi\epsilon_0 x^\beta}\hat{i}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(x > 0\) so the unit vector along the \(+x\)-axis is \(\hat{i}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Electric field due to a point charge \(q_i\) at distance \(r_i\) along the \(x\)-axis:
+\[E_x = \frac{1}{4\pi\epsilon_0}\sum \frac{q_i}{(x - x_i)^2}\]
+Binomial approximation for \(u = \frac{a}{x} \ll 1\): \((1 \pm u)^{-2} = 1 \mp 2u + 3u^2 \mp \cdots\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Summing the fields from all three charges at \(x\):
+\[E_x = \frac{1}{4\pi\epsilon_0}\left[\frac{q}{(x+a)^2} - \frac{2q}{x^2} + \frac{q}{(x-a)^2}\right]\]
+Factor out \(\frac{q}{4\pi\epsilon_0 x^2}\):
+\[E_x = \frac{q}{4\pi\epsilon_0 x^2}\left[\left(1 + \frac{a}{x}\right)^{-2} - 2 + \left(1 - \frac{a}{x}\right)^{-2}\right]\]
+Expanding binomially up to second order in \(\frac{a}{x}\):
+\[E_x \approx \frac{q}{4\pi\epsilon_0 x^2}\left[\left(1 - \frac{2a}{x} + \frac{3a^2}{x^2}\right) - 2 + \left(1 + \frac{2a}{x} + \frac{3a^2}{x^2}\right)\right]\]
+\[E_x = \frac{q}{4\pi\epsilon_0 x^2}\left(\frac{6a^2}{x^2}\right) = \frac{6 q a^2}{4\pi\epsilon_0 x^4} = \frac{6Q}{4\pi\epsilon_0 x^4}\]
+Comparing with \(\vec{E} = \frac{\alpha Q}{4\pi\epsilon_0 x^\beta}\hat{i}\), we obtain \(\alpha = 6\) and \(\beta = 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the relation between \(\alpha = 6\) and \(\beta = 4\): \(2\alpha = 2(6) = 12\) and \(3\beta = 3(4) = 12\). Therefore, \(2\alpha = 3\beta\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(x\)-অক্ষ বরাবর \(x = -a, 0, a\) বিন্দুতে যথাক্রমে \(q, -2q, q\) আধান রাখা আছে। \(a \to 0, q \to \infty\) এবং \(qa^2 = Q\) ধ্রুবক সীমায় \(x \gg a\) দূরত্বে তড়িৎক্ষেত্র \(\vec{E} = \frac{\alpha Q}{4\pi\epsilon_0 x^\beta}\hat{i}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x > 0\) ধরে ধনাত্মক \(x\)-অক্ষ বরাবর একক ভেক্টর \(\hat{i}\) নেওয়া হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>বিন্দু আধানের জন্য তড়িৎক্ষেত্রের উপরিপাত নীতি:
+\[E_x = \frac{1}{4\pi\epsilon_0}\sum \frac{q_i}{(x - x_i)^2}\]
+\(u = \frac{a}{x} \ll 1\)-এর জন্য দ্বিপদ বিস্তৃতি: \((1 \pm u)^{-2} = 1 \mp 2u + 3u^2 \mp \cdots\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>তিনটি আধানের জন্য মোট তড়িৎক্ষেত্র:
+\[E_x = \frac{1}{4\pi\epsilon_0}\left[\frac{q}{(x+a)^2} - \frac{2q}{x^2} + \frac{q}{(x-a)^2}\right]\]
+\(\frac{q}{4\pi\epsilon_0 x^2}\) সাধারণ নিয়ে পাই:
+\[E_x = \frac{q}{4\pi\epsilon_0 x^2}\left[\left(1 + \frac{a}{x}\right)^{-2} - 2 + \left(1 - \frac{a}{x}\right)^{-2}\right]\]
+\(\frac{a}{x}\)-এর দ্বিতীয় ঘাত পর্যন্ত দ্বিপদ বিস্তৃতি করে পাই:
+\[E_x \approx \frac{q}{4\pi\epsilon_0 x^2}\left[\left(1 - \frac{2a}{x} + \frac{3a^2}{x^2}\right) - 2 + \left(1 + \frac{2a}{x} + \frac{3a^2}{x^2}\right)\right]\]
+\[E_x = \frac{q}{4\pi\epsilon_0 x^2}\left(\frac{6a^2}{x^2}\right) = \frac{6 q a^2}{4\pi\epsilon_0 x^4} = \frac{6Q}{4\pi\epsilon_0 x^4}\]
+\(\vec{E} = \frac{\alpha Q}{4\pi\epsilon_0 x^\beta}\hat{i}\)-এর সাথে তুলনা করে পাই \(\alpha = 6\) এবং \(\beta = 4\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\alpha = 6\) এবং \(\beta = 4\) হওয়ায় \(2\alpha = 12 = 3\beta\)। সুতরাং সঠিক সম্পর্কটি হল \(2\alpha = 3\beta\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = \beta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = 2\beta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = \frac{2}{3}\beta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\alpha = 3\beta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q13 - Final image position for two convex lenses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two convex lens (\(L_1\) and \(L_2\)) of equal focal length \(f\) are placed at a distance \(f/2\) apart. An object is placed at a distance \(4f\) in the left of \(L_1\) as shown in figure. The final image is at</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Two convex lenses system diagram" /></p><hr/><p>সমান ফোকাস দৈর্ঘ্য \(f\)-এর দুটি লেন্স (\(L_1\) ও \(L_2\))-কে \(f/2\) দূরত্বে রাখা হয়েছে। একটি বস্তুকে \(L_1\) লেন্সের বাঁদিকে (ছবিতে দেখানো হয়েছে) \(4f\) দূরত্বে বসানো হয়েছে। চূড়ান্ত প্রতিবিম্বটি তৈরি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two thin convex lenses \(L_1\) and \(L_2\), each of focal length \(f\), are separated by distance \(d = \frac{f}{2}\). An object is placed at \(4f\) to the left of \(L_1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the standard Cartesian sign convention: light travels from left to right; distances measured in the direction of incident light are positive, and against it are negative. For convex lenses, \(f_1 = f_2 = +f\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Thin lens formula:
+\[\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first lens \(L_1\), \(u_1 = -4f\):
+\[\frac{1}{v_1} - \frac{1}{-4f} = \frac{1}{f} \implies \frac{1}{v_1} = \frac{1}{f} - \frac{1}{4f} = \frac{3}{4f} \implies v_1 = +\frac{4f}{3}\]
+This real image formed by \(L_1\) lies at \(\frac{4f}{3}\) to the right of \(L_1\). Since \(L_2\) is \(\frac{f}{2}\) to the right of \(L_1\), this image acts as a virtual object for \(L_2\) at:
+\[u_2 = v_1 - d = +\frac{4f}{3} - \frac{f}{2} = +\frac{5f}{6}\]
+Applying the lens formula to \(L_2\):
+\[\frac{1}{v_2} - \frac{1}{5f/6} = \frac{1}{f} \implies \frac{1}{v_2} = \frac{1}{f} + \frac{6}{5f} = \frac{11}{5f} \implies v_2 = +\frac{5f}{11}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(v_2 > 0\), the final image is real and located at a distance \(\frac{5f}{11}\) to the right of \(L_2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>সমান ফোকাস দৈর্ঘ্য \(f\)-এর দুটি উত্তল লেন্স \(L_1\) ও \(L_2\)-কে \(d = \frac{f}{2}\) ব্যবধানে রাখা হয়েছে। একটি বস্তু \(L_1\)-এর বাম দিকে \(4f\) দূরত্বে আছে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রচলিত কার্তেসীয় চিহ্ন প্রথা অনুযায়ী আলোকরশ্মির গতির দিক (বাম থেকে ডান) ধনাত্মক ধরা হয়েছে। উত্তল লেন্সের জন্য \(f_1 = f_2 = +f\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পাতলা লেন্সের সূত্র:
+\[\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম লেন্স \(L_1\)-এর জন্য \(u_1 = -4f\):
+\[\frac{1}{v_1} - \frac{1}{-4f} = \frac{1}{f} \implies \frac{1}{v_1} = \frac{1}{f} - \frac{1}{4f} = \frac{3}{4f} \implies v_1 = +\frac{4f}{3}\]
+এই প্রতিবিম্বটি \(L_1\)-এর ডান দিকে \(\frac{4f}{3}\) দূরত্বে গঠিত হয়। যেহেতু \(L_2\) লেন্সটি \(L_1\)-এর ডান দিকে \(\frac{f}{2}\) দূরত্বে আছে, তাই \(L_2\)-এর জন্য অসদ বস্তুর দূরত্ব:
+\[u_2 = v_1 - d = +\frac{4f}{3} - \frac{f}{2} = +\frac{5f}{6}\]
+\(L_2\)-এর জন্য লেন্সের সূত্র প্রয়োগ করে পাই:
+\[\frac{1}{v_2} - \frac{1}{5f/6} = \frac{1}{f} \implies \frac{1}{v_2} = \frac{1}{f} + \frac{6}{5f} = \frac{11}{5f} \implies v_2 = +\frac{5f}{11}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(v_2\) ধনাত্মক, তাই চূড়ান্ত প্রতিবিম্বটি \(L_2\)-এর ডান দিকে \(\frac{5f}{11}\) দূরত্বে গঠিত হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5f/11\) right of \(L_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5f/11\) left of \(L_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5f\) right of \(L_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5f\) left of \(L_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q14 - Quantity with dimension of length</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following quantity has the dimension of length ? (\(h\) is Planck's constant, \(m\) is the mass of electron and \(c\) is the velocity of light)</p><hr/><p>নীচের কোন রাশিটির মাত্রা দৈর্ঘ্যের মাত্রার সমান ? (\(h\) প্ল্যাঙ্ক ধ্রুবক, \(m\)-হল ইলেকট্রনের ভর এবং \(c\) হল আলোর বেগ)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given Planck's constant \(h\), electron mass \(m\), and speed of light \(c\), and need to identify the combination having the dimension of length \([L]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard MLT dimensional notation is used: mass \([M]\), length \([L]\), time \([T]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The dimensions of the given quantities are:<br/>\([h] = [M L^2 T^{-1}]\) (from \(E = h\nu\))<br/>\([m] = [M]\)<br/>\([c] = [L T^{-1}]\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Testing the combination \(\frac{h}{mc}\):
+\[\left[\frac{h}{mc}\right] = \frac{[M L^2 T^{-1}]}{[M][L T^{-1}]} = [L]\]
+By contrast, \([hc/m] = [L^3 T^{-2}]\), \([h/mc^2] = [T]\), and \([h^2/mc^2] = [M L^2]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The quantity \(\frac{h}{mc}\) (which is also the Compton wavelength of the electron) has the dimension of length.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্ল্যাঙ্ক ধ্রুবক \(h\), ইলেকট্রনের ভর \(m\) এবং আলোর বেগ \(c\) দেওয়া আছে; কোন রাশিটির মাত্রা দৈর্ঘ্যের মাত্রা \([L]\)-এর সমান তা নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রচলিত MLT মাত্রীয় সংকেত (ভর \([M]\), দৈর্ঘ্য \([L]\), সময় \([T]\)) ব্যবহার করা হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রদত্ত রাশিগুলির মাত্রা:<br/>\([h] = [M L^2 T^{-1}]\)<br/>\([m] = [M]\)<br/>\([c] = [L T^{-1}]\)</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\frac{h}{mc}\)-এর মাত্রা নির্ণয় করে পাই:
+\[\left[\frac{h}{mc}\right] = \frac{[M L^2 T^{-1}]}{[M][L T^{-1}]} = [L]\]
+অন্যদিকে, \([hc/m] = [L^3 T^{-2}]\), \([h/mc^2] = [T]\) এবং \([h^2/mc^2] = [M L^2]\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{h}{mc}\) রাশিটির (ইলেকট্রনের কম্পটন তরঙ্গদৈর্ঘ্য) মাত্রা দৈর্ঘ্যের মাত্রার সমান।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(hc/m\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(h/mc^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(h^2/mc^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(h/mc\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:units-and-measurements</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q15 - Direction of vector difference with perpendicular component</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\theta\) be the angle between two vectors \(\vec{A}\) and \(\vec{B}\). If \(\hat{a}_\perp\) is the unit vector perpendicular to \(\vec{A}\), then the direction of \(\vec{B} - B\sin\theta\,\hat{a}_\perp\) is</p><hr/><p>ধরা যাক দুটি ভেক্টর \(\vec{A}\) ও \(\vec{B}\) এর অন্তর্বর্তী কোণ হল \(\theta\)। যদি \(\hat{a}_\perp\) একটি \(\vec{A}\) এর লম্ব অভিমুখে একটি একক ভেক্টর হয়, তাহলে \(\vec{B} - B\sin\theta\,\hat{a}_\perp\) এর অভিমুখ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Any vector \(\vec{B}\) in the plane defined by \(\vec{A}\) and \(\vec{B}\) can be resolved into two mutually perpendicular components: one parallel to \(\vec{A}\) and one perpendicular to \(\vec{A}\).</p><p><strong>Step 2: Evaluation</strong><br/>Let \(\hat{a}_\parallel = \frac{\vec{A}}{A}\) be the unit vector along \(\vec{A}\), and \(\hat{a}_\perp\) be the coplanar unit vector perpendicular to \(\vec{A}\) in the direction of the perpendicular projection of \(\vec{B}\). Since \(\theta\) is the angle between \(\vec{A}\) and \(\vec{B}\):
+\[\vec{B} = B\cos\theta\,\hat{a}_\parallel + B\sin\theta\,\hat{a}_\perp\]</p><p><strong>Step 3: Application</strong><br/>Subtracting the perpendicular component \(B\sin\theta\,\hat{a}_\perp\) from \(\vec{B}\) gives:
+\[\vec{B} - B\sin\theta\,\hat{a}_\perp = B\cos\theta\,\hat{a}_\parallel\]</p><p><strong>Step 4: Final Conclusion</strong><br/>The resulting vector is a scalar multiple of \(\hat{a}_\parallel\), so its direction is along \(\vec{A}\).</p><hr/><p><strong>ধাপ ১: মূল ধারণা</strong><br/>\(\vec{A}\) এবং \(\vec{B}\) ভেক্টর দুটি যে সমতলে অবস্থিত, সেই তলে \(\vec{B}\) ভেক্টরকে \(\vec{A}\)-এর সমান্তরাল এবং \(\vec{A}\)-এর লম্ব দুটি উপাংশে বিভক্ত করা যায়।</p><p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>ধরি \(\hat{a}_\parallel = \frac{\vec{A}}{A}\) হল \(\vec{A}\)-এর অভিমুখে একক ভেক্টর এবং \(\hat{a}_\perp\) হল একই সমতলে \(\vec{A}\)-এর লম্ব অভিমুখে একক ভেক্টর। যেহেতু \(\vec{A}\) ও \(\vec{B}\)-এর অন্তর্বর্তী কোণ \(\theta\):
+\[\vec{B} = B\cos\theta\,\hat{a}_\parallel + B\sin\theta\,\hat{a}_\perp\]</p><p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(\vec{B}\) থেকে লম্ব উপাংশ \(B\sin\theta\,\hat{a}_\perp\) বিয়োগ করলে পাই:
+\[\vec{B} - B\sin\theta\,\hat{a}_\perp = B\cos\theta\,\hat{a}_\parallel\]</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>প্রাপ্ত ভেক্টরটি \(\hat{a}_\parallel\)-এর স্কেলার গুণিতক হওয়ায় এর অভিমুখ \(\vec{A}\)-এর অভিমুখে হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>along \(\vec{B}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>perpendicular to \(\vec{B}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>along \(\vec{A}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>perpendicular to \(\vec{A}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q16 - Dimensional analysis of radiated power from charge</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The Power (\(P\)) radiated from an accelerated charged particle is given by \[P \propto \frac{(q a)^m}{c^n}\] where \(q\) is the charge, \(a\) is the acceleration of the particle and \(c\) is speed of light in vacuum. From dimensional analysis, the value of \(m\) and \(n\) respectively, are</p><hr/><p>একটি ত্বরণশীল আহিত কণা থেকে নির্গত বিকিরণের ক্ষমতা \[P \propto \frac{(q a)^m}{c^n}\] যেখানে \(q\) হল আধান, \(a\) কণার ত্বরণ এবং \(c\) শূন্য মাধ্যমে আলোর বেগ। তাহলে মাত্রা বিশ্লেষণ অনুযায়ী \(m\) এবং \(n\) এর মান যথাক্রমে হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The radiated power \(P\) depends on charge \(q\), acceleration \(a\), and speed of light \(c\) as \(P \propto \frac{(qa)^m}{c^n}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the proportionality omits \(\epsilon_0\), we use Gaussian (CGS) electrostatic dimensions where Coulomb's constant is dimensionless, so \([q^2/L^2] = [F] = [M L T^{-2}]\), giving \([q] = [M^{1/2} L^{3/2} T^{-1}]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Dimensions of each quantity:<br/>\([P] = [M L^2 T^{-3}]\)<br/>\([q] = [M^{1/2} L^{3/2} T^{-1}]\)<br/>\([a] = [L T^{-2}]\)<br/>\([c] = [L T^{-1}]\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, \([qa] = [M^{1/2} L^{3/2} T^{-1}][L T^{-2}] = [M^{1/2} L^{5/2} T^{-3}]\).<br/>Equating dimensions on both sides of \(P \propto \frac{(qa)^m}{c^n}\):
+\[[M L^2 T^{-3}] = [M^{1/2} L^{5/2} T^{-3}]^m [L T^{-1}]^{-n} = [M^{m/2} L^{5m/2 - n} T^{-3m + n}]\]
+Comparing exponents:<br/>For \(M\): \(\frac{m}{2} = 1 \implies m = 2\).<br/>For \(T\): \(-3m + n = -3 \implies -3(2) + n = -3 \implies n = 3\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the exponent of \(L\): \(\frac{5m}{2} - n = \frac{5(2)}{2} - 3 = 5 - 3 = 2\), which matches \([L^2]\). Thus, \(m = 2\) and \(n = 3\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>বিকিরণের ক্ষমতা \(P\), আধান \(q\), ত্বরণ \(a\) এবং আলোর বেগ \(c\)-এর ওপর \(P \propto \frac{(qa)^m}{c^n}\) সম্পর্কে নির্ভরশীল।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমানুপাতিক ধ্রুবকে \(\epsilon_0\) অনুপস্থিত থাকায় গাউসীয় (CGS) এককের মাত্রা ব্যবহার করা হয়েছে যেখানে \([q^2/L^2] = [F] = [M L T^{-2}]\), অর্থাৎ \([q] = [M^{1/2} L^{3/2} T^{-1}]\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রতিটি রাশির মাত্রা:<br/>\([P] = [M L^2 T^{-3}]\)<br/>\([q] = [M^{1/2} L^{3/2} T^{-1}]\)<br/>\([a] = [L T^{-2}]\)<br/>\([c] = [L T^{-1}]\)</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে, \([qa] = [M^{1/2} L^{3/2} T^{-1}][L T^{-2}] = [M^{1/2} L^{5/2} T^{-3}]\)।<br/>\(P \propto \frac{(qa)^m}{c^n}\)-এর উভয় পক্ষের মাত্রা সমান করে পাই:
+\[[M L^2 T^{-3}] = [M^{m/2} L^{5m/2 - n} T^{-3m + n}]\]
+ঘাত তুলনা করে পাই:<br/>\(M\)-এর জন্য: \(\frac{m}{2} = 1 \implies m = 2\)।<br/>\(T\)-এর জন্য: \(-3m + n = -3 \implies -3(2) + n = -3 \implies n = 3\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(L\)-এর ঘাত যাচাই করে পাই \(\frac{5(2)}{2} - 3 = 2\), যা সঠিক। সুতরাং \(m = 2, n = 3\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(m = 2, n = 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(m = 2, n = 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(m = 3, n = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(m = 0, n = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:units-and-measurements</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q17 - Exponent of volume in internal energy</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The internal energy of a thermodynamic system is given by \(U = a s^{4/3} V^\alpha\) where \(s\) is entropy, \(V\) is volume and '\(a\)' and '\(\alpha\)' are constants. The value of \(\alpha\) is</p><hr/><p>একটি তাপগতীয় তত্ত্বের অভ্যন্তরীণ শক্তিকে \(U = a s^{4/3} V^\alpha\) দিয়ে প্রকাশ করা যায়, যেখানে \(s\) হল এনট্রপি, \(V\) হল আয়তন এবং '\(a\)' ও '\(\alpha\)' হল ধ্রুবক। তাহলে '\(\alpha\)' র মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The internal energy of a thermodynamic system is \(U = a s^{4/3} V^\alpha\), where \(s\) is entropy, \(V\) is volume, and \(a, \alpha\) are constants.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(U\), \(s\), and \(V\) are all extensive thermodynamic properties, meaning they scale linearly with the size (number of particles) of the system, while \(a\) is an intensive constant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By extensivity (Euler's homogeneous function of degree 1):
+\[U(\lambda s, \lambda V) = \lambda U(s, V)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Scaling \(s \to \lambda s\) and \(V \to \lambda V\):
+\[U(\lambda s, \lambda V) = a(\lambda s)^{4/3}(\lambda V)^\alpha = \lambda^{\frac{4}{3} + \alpha} \left(a s^{4/3} V^\alpha\right) = \lambda^{\frac{4}{3} + \alpha} U(s, V)\]
+For this to equal \(\lambda^1 U(s, V)\):
+\[\frac{4}{3} + \alpha = 1 \implies \alpha = 1 - \frac{4}{3} = -\frac{1}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>This also matches the thermodynamic relation for a photon gas (\(U \propto s^{4/3} V^{-1/3}\)). Therefore, \(\alpha = -\frac{1}{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি তাপগতীয় সংস্থার অভ্যন্তরীণ শক্তি \(U = a s^{4/3} V^\alpha\), যেখানে \(s\) এনট্রপি, \(V\) আয়তন এবং \(a, \alpha\) ধ্রুবক।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(U\), \(s\) এবং \(V\) প্রতিটিই পরিমাণগত (extensive) ধর্ম, অর্থাৎ সংস্থার আকার \(\lambda\) গুণ করলে এগুলি \(\lambda\) গুণ হয়, যেখানে \(a\) একটি তীব্রতামূলক (intensive) ধ্রুবক।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পরিমাণগত ধর্মের স্কেলিং নীতি:
+\[U(\lambda s, \lambda V) = \lambda U(s, V)\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(s \to \lambda s\) এবং \(V \to \lambda V\) বসিয়ে পাই:
+\[U(\lambda s, \lambda V) = a(\lambda s)^{4/3}(\lambda V)^\alpha = \lambda^{\frac{4}{3} + \alpha} \left(a s^{4/3} V^\alpha\right) = \lambda^{\frac{4}{3} + \alpha} U(s, V)\]
+এটি \(\lambda^1 U(s, V)\)-এর সমান হতে হলে:
+\[\frac{4}{3} + \alpha = 1 \implies \alpha = 1 - \frac{4}{3} = -\frac{1}{3}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>এটি ফোটন গ্যাসের সমীকরণ (\(U \propto s^{4/3} V^{-1/3}\))-এর সাথেও সামঞ্জস্যপূর্ণ। সুতরাং \(\alpha = -\frac{1}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{1}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q18 - Angular frequency of oscillation from potential energy</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass '\(m\)' moves in one dimension under the action of a conservative force whose potential energy has the form of \(U(x) = -\frac{\alpha x}{x^2 + \beta^2}\) where \(\alpha\) and \(\beta\) are dimensional parameters. The angular frequency of the oscillation is proportional to</p><hr/><p>'\(m\)' ভরবিশিষ্ট একটি কণা একমাত্রিক গতিতে সঞ্চরমান যে সংরক্ষী বলের প্রভাবে, তার স্থিতিশক্তিকে \(U(x) = -\frac{\alpha x}{x^2 + \beta^2}\) রূপে প্রকাশ করা যায়। (যেখানে \(\alpha\) এবং \(\beta\) মাত্রাবিশিষ্ট ধ্রুবক।) কণাটির কম্পনের কৌণিক কম্পাঙ্কের সঙ্গে আনুপাতিক রাশিটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) moves in 1D with potential energy \(U(x) = -\frac{\alpha x}{x^2 + \beta^2}\), where \(\alpha\) and \(\beta\) are dimensional constants.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(\alpha > 0\) (if \(\alpha < 0\), the stable equilibrium simply shifts from \(x = \beta\) to \(x = -\beta\) with the same curvature magnitude). Small oscillations occur about the stable equilibrium point.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equilibrium condition: \(\frac{dU}{dx} = 0\).<br/>Effective spring constant at stable equilibrium \(x_0\): \(k = \left.\frac{d^2U}{dx^2}\right|_{x_0} > 0\).<br/>Angular frequency of small oscillations: \(\omega = \sqrt{\frac{k}{m}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(U(x)\) with respect to \(x\):
+\[\frac{dU}{dx} = -\alpha\frac{(x^2 + \beta^2)(1) - x(2x)}{(x^2 + \beta^2)^2} = \frac{\alpha(x^2 - \beta^2)}{(x^2 + \beta^2)^2}\]
+Setting \(\frac{dU}{dx} = 0\) gives \(x = \pm\beta\).<br/>Differentiating again:
+\[\frac{d^2U}{dx^2} = \alpha\frac{(x^2 + \beta^2)^2(2x) - (x^2 - \beta^2)\cdot 2(x^2 + \beta^2)(2x)}{(x^2 + \beta^2)^4}\]
+At \(x = \beta\), \(x^2 - \beta^2 = 0\) and \(x^2 + \beta^2 = 2\beta^2\), so:
+\[k = \left.\frac{d^2U}{dx^2}\right|_{x=\beta} = \frac{\alpha(2\beta)}{(2\beta^2)^2} = \frac{\alpha}{2\beta^3}\]
+Therefore, the angular frequency is:
+\[\omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{\alpha}{2m\beta^3}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Dimensionally, \([\alpha] = [U][L]\), \([\beta] = [L]\), so \(\left[\sqrt{\frac{\alpha}{m\beta^3}}\right] = \sqrt{\frac{[M L^2 T^{-2}][L]}{[M][L^3]}} = [T^{-1}]\), which matches angular frequency. Thus, \(\omega \propto \sqrt{\frac{\alpha}{m\beta^3}}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(m\) ভরের একটি কণার একমাত্রিক গতির স্থিতিশক্তি \(U(x) = -\frac{\alpha x}{x^2 + \beta^2}\), যেখানে \(\alpha\) ও \(\beta\) মাত্রাবিশিষ্ট ধ্রুবক।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(\alpha > 0\) এবং কণাটি স্থায়ী সাম্যাবস্থার চারপাশে ক্ষুদ্র দোলন সম্পন্ন করছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সাম্যাবস্থার শর্ত: \(\frac{dU}{dx} = 0\)।<br/>স্থায়ী সাম্যাবস্থা \(x_0\)-তে বল ধ্রুবক: \(k = \left.\frac{d^2U}{dx^2}\right|_{x_0} > 0\)।<br/>ক্ষুদ্র দোলনের কৌণিক কম্পাঙ্ক: \(\omega = \sqrt{\frac{k}{m}}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x\)-এর সাপেক্ষে \(U(x)\)-এর অবকলন করে পাই:
+\[\frac{dU}{dx} = -\alpha\frac{(x^2 + \beta^2) - 2x^2}{(x^2 + \beta^2)^2} = \frac{\alpha(x^2 - \beta^2)}{(x^2 + \beta^2)^2}\]
+\(\frac{dU}{dx} = 0\) থেকে পাই \(x = \pm\beta\)।<br/>দ্বিতীয়বার অবকলন করে \(x = \beta\) বিন্দুতে (\(x^2 - \beta^2 = 0\), \(x^2 + \beta^2 = 2\beta^2\)):
+\[k = \left.\frac{d^2U}{dx^2}\right|_{x=\beta} = \frac{\alpha(2\beta)}{(2\beta^2)^2} = \frac{\alpha}{2\beta^3}\]
+সুতরাং কৌণিক কম্পাঙ্ক:
+\[\omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{\alpha}{2m\beta^3}}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>মাত্রীয়ভাবে \(\left[\sqrt{\frac{\alpha}{m\beta^3}}\right] = [T^{-1}]\), যা কম্পাঙ্কের মাত্রা। অতএব কৌণিক কম্পাঙ্ক \(\sqrt{\frac{\alpha}{m\beta^3}}\)-এর সমানুপাতিক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{\alpha^3}{m\beta^4}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{\alpha}{m\beta^4}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{\alpha}{m\beta^3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{\alpha}{m\beta^6}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:oscillations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q19 - Number of gas particles from speed distribution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The speed distribution for a sample of \(N\) gas particles is shown below. \(P(v) = 0\) for \(v > 2v_0\). How many particles have speeds between \(1.2 v_0\) and \(1.8 v_0\) ?</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Speed distribution graph" /></p><hr/><p>কোন একটি \(N\) কণাবিশিষ্ট গ্যাসের গতিবণ্টনের সম্ভাব্যতা নিম্নলিখিত চিত্রের মতো। \(P(v) = 0\) যখন \(v > 2v_0\)। তাহলে \(1.2 v_0\) ও \(1.8 v_0\) র মধ্যে কতগুলি কণা রয়েছে?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For a sample of \(N\) gas particles, the speed probability density \(P(v)\) increases linearly from \(0\) to \(a\) for \(0 \le v \le v_0\), remains constant at \(a\) for \(v_0 \le v \le 2v_0\), and is \(0\) for \(v > 2v_0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(P(v)\) is normalized so that the total area under the \(P(v)\) vs. \(v\) curve equals \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Normalization: \(\int_0^\infty P(v)\,dv = 1\).<br/>2. Number of particles with speeds between \(v_1\) and \(v_2\):
+\[\Delta N = N \int_{v_1}^{v_2} P(v)\,dv\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Total area under the curve:
+\[\text{Area} = \frac{1}{2}(v_0)(a) + (2v_0 - v_0)(a) = \frac{3}{2} a v_0 = 1 \implies a v_0 = \frac{2}{3}\]
+The interval \([1.2 v_0, 1.8 v_0]\) lies completely in the flat region where \(P(v) = a\):
+\[\Delta N = N \cdot a (1.8 v_0 - 1.2 v_0) = N (0.6 a v_0) = N \left(0.6 \times \frac{2}{3}\right) = 0.4 N\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0.4 N\) lies between \(0\) and \(N\) and the flat region contains \(\frac{2}{3}\) of all particles over a width of \(v_0\), a sub-interval of width \(0.6 v_0\) contains \(0.6 \times \frac{2}{3} N = 0.4 N\) particles.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(N\) সংখ্যক গ্যাস কণার দ্রুতি বণ্টন \(P(v)\) চিত্রে \(0 \le v \le v_0\) পাল্লায় রৈখিকভাবে \(0\) থেকে \(a\) পর্যন্ত বাড়ে, \(v_0 \le v \le 2v_0\) পাল্লায় ধ্রুবক \(a\) থাকে এবং \(v > 2v_0\)-এর জন্য \(0\) হয়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(P(v)\) একটি স্বাভাবিকীকৃত (normalized) সম্ভাব্যতা ঘনত্ব অপেক্ষক, অর্থাৎ লেখচিত্রের নিচের মোট ক্ষেত্রফল \(1\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. স্বাভাবিকীকরণ শর্ত: \(\int_0^\infty P(v)\,dv = 1\)।<br/>২. \(v_1\) ও \(v_2\)-এর মধ্যে কণার সংখ্যা:
+\[\Delta N = N \int_{v_1}^{v_2} P(v)\,dv\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>লেখচিত্রের নিচের মোট ক্ষেত্রফল:
+\[\text{ক্ষেত্রফল} = \frac{1}{2}(v_0)(a) + (2v_0 - v_0)(a) = \frac{3}{2} a v_0 = 1 \implies a v_0 = \frac{2}{3}\]
+\(1.2 v_0\) থেকে \(1.8 v_0\) পাল্লাটি সম্পূর্ণভাবে ধ্রুবক অঞ্চলে (\(P(v) = a\)) অবস্থিত:
+\[\Delta N = N \cdot a (1.8 v_0 - 1.2 v_0) = N (0.6 a v_0) = N \left(0.6 \times \frac{2}{3}\right) = 0.4 N\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সুতরাং \(1.2 v_0\) ও \(1.8 v_0\)-এর মধ্যে \(0.4 N\) সংখ্যক কণা রয়েছে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.2 N\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.4 N\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.6 N\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.8 N\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:kinetic-theory-of-gases</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q20 - Total electric flux through six surfaces of cube</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charge \(Q\) is placed at the centre of a cube of sides \(a\). The total flux of electric field through the six surfaces of the cube is</p><hr/><p>একটি \(a\) বাহু বিশিষ্ট ঘনকের কেন্দ্রে \(Q\) আধান আছে। ঘনকের ছয়টি তলের মধ্য দিয়ে নির্গত মোট তড়িৎ ক্ষেত্রের ফ্লাক্স (flux) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to Gauss's law in electrostatics, the total electric flux \(\Phi_E\) passing through any closed Gaussian surface is equal to \(\frac{1}{\epsilon_0}\) times the net charge \(Q_{\text{enc}}\) enclosed within the surface.</p><p><strong>Step 2: Evaluation</strong><br/>The six surfaces of the cube together form a closed surface enclosing the charge \(Q\) placed at its centre.</p><p><strong>Step 3: Application</strong><br/>\[\Phi_E = \oint \vec{E} \cdot d\vec{A} = \frac{Q_{\text{enc}}}{\epsilon_0} = \frac{Q}{\epsilon_0}\]
+The total flux is independent of the side length \(a\) of the cube.</p><p><strong>Step 4: Final Conclusion</strong><br/>The total electric flux through the six surfaces of the cube is \(\frac{Q}{\epsilon_0}\).</p><hr/><p><strong>ধাপ ১: মূল ধারণা</strong><br/>স্থিরতড়িতে গাউসের উপপাদ্য অনুযায়ী, যেকোনো বদ্ধ গাউসীয় তলের মধ্য দিয়ে অতিক্রান্ত মোট তড়িৎ ফ্লাক্স \(\Phi_E\) ওই তলের অভ্যন্তরে আবদ্ধ মোট আধান \(Q_{\text{enc}}\)-এর \(\frac{1}{\epsilon_0}\) গুণ হয়।</p><p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>ঘনকের ছয়টি তল মিলে একটি বদ্ধ তল গঠন করে যার কেন্দ্রে \(Q\) আধানটি আবদ্ধ রয়েছে।</p><p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\[\Phi_E = \oint \vec{E} \cdot d\vec{A} = \frac{Q_{\text{enc}}}{\epsilon_0} = \frac{Q}{\epsilon_0}\]
+মোট ফ্লাক্স ঘনকের বাহুর দৈর্ঘ্য \(a\)-এর ওপর নির্ভরশীল নয়।</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>ঘনকের ছয়টি তলের মধ্য দিয়ে নির্গত মোট তড়িৎ ফ্লাক্স হল \(\frac{Q}{\epsilon_0}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{6 Q a^2}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{Q a^2}{6\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(Q / \epsilon_0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Q a^2 / \epsilon_0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q21 - Elastic potential energy of a strained body</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The elastic potential energy of a strained body is</p><hr/><p>একটি কঠিন বস্তুর স্থিতিস্থাপক স্থিতিশক্তি হয়</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Within the elastic limit, the restoring stress in a strained body is proportional to the strain (Hooke's law). As the strain increases uniformly from \(0\) to its final value, the average stress is half the final stress.</p><p><strong>Step 2: Evaluation</strong><br/>The elastic potential energy stored per unit volume (energy density \(u\)) is:
+\[u = \frac{1}{2} \times \text{stress} \times \text{strain}\]</p><p><strong>Step 3: Application</strong><br/>Multiplying the energy density by the total volume of the strained body gives the total elastic potential energy:
+\[U = \frac{1}{2} \times \text{stress} \times \text{strain} \times \text{volume}\]</p><p><strong>Step 4: Final Conclusion</strong><br/>The elastic potential energy of a strained body is \(\frac{1}{2} \times \text{stress} \times \text{strain} \times \text{volume}\).</p><hr/><p><strong>ধাপ ১: মূল ধারণা</strong><br/>স্থিতিস্থাপক সীমার মধ্যে হুকের সূত্র অনুযায়ী পীড়ন বিকৃতির সমানুপাতিক। বিকৃতি \(0\) থেকে চূড়ান্ত মানে বৃদ্ধি পাওয়ার সময় গড় পীড়ন চূড়ান্ত পীড়নের অর্ধেক হয়।</p><p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>একক আয়তনে সঞ্চিত স্থিতিস্থাপক স্থিতিশক্তি (শক্তি ঘনত্ব \(u\)) হল:
+\[u = \frac{1}{2} \times \text{পীড়ন} \times \text{বিকৃতি}\]</p><p><strong>ধাপ ৩: প্রয়োগ</strong><br/>একক আয়তনের শক্তিকে বস্তুর মোট আয়তন দিয়ে গুণ করলে মোট স্থিতিস্থাপক স্থিতিশক্তি পাওয়া যায়:
+\[U = \frac{1}{2} \times \text{পীড়ন} \times \text{বিকৃতি} \times \text{আয়তন}\]</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>বিকৃত বস্তুর স্থিতিস্থাপক স্থিতিশক্তি হল \(\frac{1}{2} \times \text{পীড়ন} \times \text{বিকৃতি} \times \text{আয়তন}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{stress} \times \text{strain}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{stress} / \text{strain}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{stress} \times \text{strain} / \text{volume}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2} \times \text{stress} \times \text{strain} \times \text{volume}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:mechanical-properties-of-solids</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q22 - Property that longitudinal waves cannot exhibit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Longitudinal waves cannot</p><hr/><p>অনুদৈর্ঘ্য তরঙ্গের</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Polarization is the phenomenon of restricting the vibrations of a wave to a specific plane perpendicular to the direction of wave propagation.</p><p><strong>Step 2: Evaluation</strong><br/>In a longitudinal wave, the particles of the medium oscillate parallel to the direction of wave propagation. Because the oscillations have no transverse component and are symmetric around the propagation axis, there is no preferred plane perpendicular to the propagation direction to restrict them to.</p><p><strong>Step 3: Application</strong><br/>On the other hand, longitudinal waves do have well-defined wavelengths, wave velocities, and transmit energy through the medium.</p><p><strong>Step 4: Final Conclusion</strong><br/>Longitudinal waves cannot be polarized.</p><hr/><p><strong>ধাপ ১: মূল ধারণা</strong><br/>সমবর্তন (Polarization) হল এমন একটি ঘটনা যেখানে তরঙ্গের কম্পনকে তরঙ্গ গতির অভিমুখের সাথে লম্ব একটি নির্দিষ্ট সমতলে সীমাবদ্ধ করা হয়।</p><p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>অনুদৈর্ঘ্য তরঙ্গে মাধ্যমের কণাগুলি তরঙ্গ গতির অভিমুখের সমান্তরালে কম্পিত হয়। যেহেতু গতির অভিমুখের সাথে লম্বদিকে কোনো কম্পন উপাংশ থাকে না এবং গতির অক্ষের চারপাশে কম্পন প্রতিসম হয়, তাই একে নির্দিষ্ট সমতলে সীমাবদ্ধ করা যায় না।</p><p><strong>ধাপ ৩: প্রয়োগ</strong><br/>অন্যদিকে, অনুদৈর্ঘ্য তরঙ্গের নির্দিষ্ট তরঙ্গদৈর্ঘ্য ও তরঙ্গ বেগ থাকে এবং এটি মাধ্যমের মধ্য দিয়ে শক্তি সঞ্চালন করে।</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অনুদৈর্ঘ্য তরঙ্গ সমবর্তিত হতে পারে না।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>have a unique wave length</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>have a unique wave velocity</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>transmit energy</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>be polarized</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:waves</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q23 - Current supplied by cell in diode circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A \(2\text{ V}\) cell is connected across the points \(A\) and \(B\) as shown in the figure. Assume that the resistance of each diode is zero in forward bias and infinity in reverse bias. The current supplied by the cell is</p><p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Diode resistor parallel circuit" /></p><hr/><p>ছবির বর্তনীতে ডায়োড গুলির সম্মুখ বায়াসের রোধ শূন্য এবং বিপরীত বায়াসের রোধ অসীম। \(A\) ও \(B\) বিন্দুর মধ্যে একটি \(2\text{ V}\) এর কোষ লাগানো হল। কোষ থেকে নির্গত তড়িৎ প্রবাহমাত্রার মান</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(2\text{ V}\) cell is connected between \(A\) (positive terminal) and \(B\) (negative terminal). The upper branch has a diode pointing right in series with a \(10\ \Omega\) resistor; the lower branch has a diode pointing left in series with a \(20\ \Omega\) resistor. Ideal diodes have \(0\ \Omega\) resistance in forward bias and \(\infty\) in reverse bias.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Point \(A\) is at a higher potential than point \(B\) (\(V_A - V_B = 2\text{ V}\)), so conventional current tends to flow from \(A\) to \(B\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Ohm's law: \(I = \frac{V}{R_{\text{eq}}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the upper branch, the p-side of the diode is connected to \(A\) (higher potential) and the n-side towards \(B\) (lower potential), so it is forward biased and conducts with zero resistance. Thus, the resistance of the upper branch is \(10\ \Omega\).<br/>For the lower branch, the n-side of the diode is connected to \(A\) and the p-side towards \(B\), so it is reverse biased and acts as an open circuit (infinite resistance).<br/>Therefore, the entire current flows through the upper \(10\ \Omega\) branch:
+\[I = \frac{2\text{ V}}{10\ \Omega} = 0.2\text{ A}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since only the \(10\ \Omega\) branch conducts under a \(2\text{ V}\) potential difference, the current supplied by the cell is \(0.2\text{ A}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(A\) (ধনাত্মক মেরু) এবং \(B\) (ঋণাত্মক মেরু) বিন্দুর মধ্যে একটি \(2\text{ V}\) কোষ যুক্ত আছে। উপরের শাখায় ডানমুখী ডায়োডের সাথে \(10\ \Omega\) রোধ এবং নিচের শাখায় বামমুখী ডায়োডের সাথে \(20\ \Omega\) রোধ শ্রেণীতে যুক্ত। সম্মুখ বায়াসে ডায়োডের রোধ \(0\) এবং বিপরীত বায়াসে অসীম।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(A\) বিন্দু \(B\) বিন্দুর চেয়ে উচ্চ বিভবে আছে (\(V_A - V_B = 2\text{ V}\)), তাই প্রবাহ \(A\) থেকে \(B\)-এর দিকে প্রবাহিত হতে চায়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ওহমের সূত্র: \(I = \frac{V}{R_{\text{eq}}}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উপরের শাখার ডায়োডের p-প্রান্ত \(A\)-এর সাথে এবং n-প্রান্ত \(B\)-এর দিকে যুক্ত থাকায় এটি সম্মুখ বায়াসে আছে এবং শূন্য রোধে তড়িৎ পরিবহন করে। তাই উপরের শাখার মোট রোধ \(10\ \Omega\)।<br/>নিচের শাখার ডায়োডের n-প্রান্ত \(A\)-এর সাথে এবং p-প্রান্ত \(B\)-এর দিকে থাকায় এটি বিপরীত বায়াসে আছে এবং এর মধ্য দিয়ে কোনো প্রবাহ যায় না।<br/>অতএব সমগ্র তড়িৎ প্রবাহ উপরের \(10\ \Omega\) শাখা দিয়ে যায়:
+\[I = \frac{2\text{ V}}{10\ \Omega} = 0.2\text{ A}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>কোষ থেকে নির্গত তড়িৎ প্রবাহমাত্রার মান \(0.2\text{ A}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.5\text{ A}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.2\text{ A}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.1\text{ A}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.25\text{ A}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:semiconductor-electronics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q24 - Statements regarding nuclear binding energy</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following statement(s) is/are true in respect of nuclear binding energy ?</p><ol type="i"><li>The mass energy of a nucleus is larger than the total mass energy of its individual protons and neutrons.</li><li>If a nucleus could be separated into its nucleons, an energy equal to the binding energy would have to be transferred to the particles during the separating process.</li><li>The binding energy is a measure of how well the nucleons in a nucleus are held together.</li><li>The nuclear fission is somehow related to acquiring higher binding energy.</li></ol><hr/><p>নিউক্লিয় বন্ধন শক্তি সম্বন্ধে নিম্নোক্ত কোন বক্তব্যটি/বক্তব্যগুলি সত্য ?</p><ol type="i"><li>একটি নিউক্লিয়াসের ভর শক্তি তার সমস্ত প্রোটন ও নিউট্রনের মোট ভর শক্তির থেকে বেশি।</li><li>যদি নিউক্লিয়াসটিকে নিউক্লিয় কণাসমূহে পৃথক করে ফেলা যেত, তাহলে সেই পৃথকীকরণ প্রক্রিয়ার সময় কণাগুলিতে বন্ধন শক্তির সমপরিমাণ শক্তি সঞ্চারণ করতে হত।</li><li>বন্ধন শক্তি হল নিউক্লিয়াসে কণাগুলি কত দৃঢ়ভাবে আবদ্ধ আছে তার পরিমাপ।</li><li>নিউক্লিয় বিভাজন কোনো প্রকারে অধিকতর বন্ধন শক্তি অর্জনের সঙ্গে জড়িত।</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Nuclear binding energy \(E_b = \Delta m c^2\) arises from the mass defect \(\Delta m = (Z m_p + N m_n) - M_{\text{nucleus}}\), where the mass of a bound nucleus is always less than the sum of the masses of its free constituent nucleons.</p><p><strong>Step 2: Evaluation</strong><br/>1. Claim that the mass energy of a nucleus is larger than the total mass energy of its individual protons and neutrons: This is false, because the bound nucleus has smaller mass energy by an amount equal to the binding energy.<br/>2. Claim that separating a nucleus into its nucleons requires transferring energy equal to the binding energy to the particles: This is true, as energy must be supplied to overcome the attractive nuclear forces and restore the mass defect.<br/>3. Claim that binding energy measures how tightly the nucleons are held together: This is true, as greater binding energy indicates stronger nuclear binding.<br/>4. Claim that nuclear fission is related to acquiring higher binding energy: This is true, because a heavy nucleus splits into lighter daughter nuclei that have higher binding energy per nucleon, releasing the excess energy.</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, only the second, third, and fourth statements regarding separating nucleons, binding strength, and nuclear fission are true.</p><hr/><p><strong>ধাপ ১: মূল ধারণা</strong><br/>নিউক্লিয় বন্ধন শক্তি \(E_b = \Delta m c^2\) ভর ত্রুটি \(\Delta m = (Z m_p + N m_n) - M_{\text{nucleus}}\) থেকে উদ্ভূত হয়, যেখানে একটি আবদ্ধ নিউক্লিয়াসের ভর সর্বদা তার মুক্ত প্রোটন ও নিউট্রনগুলির মোট ভরের চেয়ে কম হয়।</p><p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>১. নিউক্লিয়াসের ভর শক্তি তার প্রোটন ও নিউট্রনের মোট ভর শক্তির চেয়ে বেশি—এই দাবিটি ভুল, কারণ আবদ্ধ নিউক্লিয়াসের ভর শক্তি বন্ধন শক্তির সমপরিমাণ কম হয়।<br/>২. নিউক্লিয়াসকে নিউক্লিয় কণায় পৃথক করতে বন্ধন শক্তির সমান শক্তি সরবরাহ করতে হয়—এই দাবিটি সত্য।<br/>৩. বন্ধন শক্তি নিউক্লিয়াসে কণাগুলি কত দৃঢ়ভাবে আবদ্ধ আছে তার পরিমাপ—এই দাবিটি সত্য।<br/>৪. নিউক্লিয় বিভাজন অধিকতর বন্ধন শক্তি অর্জনের সাথে সম্পর্কিত—এই দাবিটি সত্য, কারণ ভারী নিউক্লিয়াস ভেঙে অধিক নিউক্লিয়ন-প্রতি-বন্ধন-শক্তিসম্পন্ন হালকা নিউক্লিয়াস তৈরি হয়।</p><p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, নিউক্লিয়ন পৃথকীকরণ, আবদ্ধতার পরিমাপ এবং নিউক্লিয় বিভাজন সংক্রান্ত তিনটি বক্তব্যই সত্য, কিন্তু ভর শক্তি বেশি হওয়ার বক্তব্যটি মিথ্যা।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Statements (i), (ii) and (iii) are true</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Statements (ii), (iii) and (iv) are true</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Statements (ii) and (iii) are true</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>All the four statements are true</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:nuclei</text></tag>
+      <tag><text>typology:statement-based-4</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

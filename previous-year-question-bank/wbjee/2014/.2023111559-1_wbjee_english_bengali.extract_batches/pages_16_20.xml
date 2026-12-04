@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q41 - Linear displacement for angular displacement in circle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A particle is moving uniformly in a circular path of radius \(r\). When it moves through an angular displacement \(\theta\), then the magnitude of the corresponding linear displacement will be</p><hr/><p>একটি কণা \(r\) ব্যাসার্ধ বিশিষ্ট বৃত্তাকার পথে সমবেগে গতিশীল। যখন কণাটি \(\theta\) কৌণিক দূরত্ব গমন করে তখন সংশ্লিষ্ট রৈখিক সরণের মান হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the circular path = \(r\).<br/>Angular displacement of the particle = \(\theta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The initial and final position vectors from the center of the circle are \(\vec{r}_1\) and \(\vec{r}_2\), each of magnitude \(r\), separated by angle \(\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The linear displacement vector is \(\Delta \vec{r} = \vec{r}_2 - \vec{r}_1\).<br/>Its magnitude is given by:<br/>\[|\Delta \vec{r}| = \sqrt{r_1^2 + r_2^2 - 2 r_1 r_2 \cos\theta}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(r_1 = r_2 = r\):<br/>\[|\Delta \vec{r}| = \sqrt{r^2 + r^2 - 2 r^2 \cos\theta} = \sqrt{2 r^2 (1 - \cos\theta)}\]<br/>Using the half-angle trigonometric identity \(1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)\):<br/>\[|\Delta \vec{r}| = \sqrt{2 r^2 \cdot 2\sin^2\left(\frac{\theta}{2}\right)} = 2r\sin\left(\frac{\theta}{2}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\theta = 0\), displacement is \(0\); for \(\theta = \pi\) (semicircle), displacement is \(2r\sin(\pi/2) = 2r\) (the diameter); for \(\theta = 2\pi\) (full circle), displacement is \(2r\sin(\pi) = 0\). All limiting cases match. Therefore, the magnitude of the linear displacement is \(2r\sin\left(\frac{\theta}{2}\right)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বৃত্তাকার পথের ব্যাসার্ধ = \(r\)।<br/>কণাটির কৌণিক সরণ = \(\theta\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>বৃত্তের কেন্দ্র থেকে কণাটির প্রাথমিক ও অন্তিম অবস্থান ভেক্টর যথাক্রমে \(\vec{r}_1\) এবং \(\vec{r}_2\), যাদের প্রত্যেকের মান \(r\) এবং মধ্যবর্তী কোণ \(\theta\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>রৈখিক সরণ ভেক্টর \(\Delta \vec{r} = \vec{r}_2 - \vec{r}_1\)।<br/>এর মান:<br/>\[|\Delta \vec{r}| = \sqrt{r_1^2 + r_2^2 - 2 r_1 r_2 \cos\theta}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(r_1 = r_2 = r\) বসিয়ে পাই:<br/>\[|\Delta \vec{r}| = \sqrt{r^2 + r^2 - 2 r^2 \cos\theta} = \sqrt{2 r^2 (1 - \cos\theta)}\]<br/>অর্ধ-কোণ সূত্র \(1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)\) ব্যবহার করে পাই:<br/>\[|\Delta \vec{r}| = \sqrt{2 r^2 \cdot 2\sin^2\left(\frac{\theta}{2}\right)} = 2r\sin\left(\frac{\theta}{2}\right)\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\theta = 0\)-তে সরণ \(0\), \(\theta = \pi\)-তে (অর্ধবৃত্ত) সরণ \(2r\) (ব্যাস) এবং \(\theta = 2\pi\)-তে (পূর্ণ বৃত্ত) সরণ \(0\) হয়। সুতরাং, রৈখিক সরণের মান হবে \(2r\sin\left(\frac{\theta}{2}\right)\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2r \cos\left(\frac{\theta}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2r \cot\left(\frac{\theta}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2r \tan\left(\frac{\theta}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2r \sin\left(\frac{\theta}{2}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q42 - Nature of intermediate image in compound microscope</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The intermediate image formed by the objective of a compound microscope is</p><hr/><p>যৌগিক অণুবীক্ষণ যন্ত্রে অভিলক্ষ্য (objective) যে অন্তর্বর্তী প্রতিবিম্ব গঠন করে সেটি হল,</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A compound microscope consists of two convex lenses: an objective lens of short focal length \(f_o\) and an eyepiece of larger focal length \(f_e\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>In normal operation, the tiny object is placed just beyond the principal focus of the objective lens (between \(f_o\) and \(2f_o\)).</p>
+<p><strong>Step 3: Application</strong><br/>When an object is placed between \(F\) and \(2F\) of a convex lens, the lens forms a real, inverted, and magnified image beyond \(2F\) on the other side. This intermediate image serves as the object for the eyepiece.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the intermediate image formed by the objective of a compound microscope is real, inverted, and magnified.</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>একটি যৌগিক অণুবীক্ষণ যন্ত্রে দুটি উত্তল লেন্স থাকে: ক্ষুদ্র ফোকাস দৈর্ঘ্যের (\(f_o\)) একটি অভিলক্ষ্য এবং অপেক্ষাকৃত বড় ফোকাস দৈর্ঘ্যের (\(f_e\)) একটি অভিনেত্র।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>স্বাভাবিক ব্যবহারের সময় ক্ষুদ্র বস্তুটিকে অভিলক্ষ্যের ফোকাস দূরত্বের সামান্য বাইরে (\(f_o\) এবং \(2f_o\)-এর মাঝে) রাখা হয়।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>উত্তল লেন্সের \(F\) এবং \(2F\)-এর মাঝে বস্তু রাখলে লেন্সটির অপর পাশে \(2F\)-এর বাইরে একটি সদ, অবশীর্ষ এবং বিবর্ধিত প্রতিবিম্ব গঠিত হয়। এই অন্তর্বর্তী প্রতিবিম্বটিই অভিনেত্রের বস্তু হিসেবে কাজ করে।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং, যৌগিক অণুবীক্ষণ যন্ত্রে অভিলক্ষ্য যে অন্তর্বর্তী প্রতিবিম্ব গঠন করে সেটি হল সদ, অবশীর্ষ এবং বিবর্ধিত।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>real, inverted and magnified</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>real, erect and magnified</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>virtual, erect and magnified</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>virtual, inverted and magnified</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q43 - Specific gravity of metal using balanced rod</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A uniform rod is suspended horizontally from its mid-point. A piece of metal whose weight is \(W\) is suspended at a distance \(l\) from the mid-point. Another weight \(W_1\) is suspended on the other side at a distance \(l_1\) from the mid-point to bring the rod to a horizontal position. When \(W\) is completely immersed in water, \(W_1\) needs to be kept at a distance \(l_2\) from the mid-point to get the rod back into horizontal position. The specific gravity of the metal piece is</p><hr/><p>একটি সুষম দণ্ডকে তার মধ্যবিন্দু থেকে অনুভূমিক ভাবে ঝোলানো হল। মধ্যবিন্দু থেকে \(l\) দূরত্বে \(W\) ভরের একটি ধাতুখণ্ড ঝোলানো হল। বিপরীত দিকে \(W_1\) ভরকে মধ্যবিন্দু থেকে \(l_1\) দূরত্বে ঝোলানো হলে দণ্ডটি অনুভূমিক অবস্থায় চলে এলো। এখন \(W\) কে জলে সম্পূর্ণ নিমজ্জিত করলে এবং \(W_1\) কে মধ্যবিন্দু থেকে \(l_2\) দূরত্বে রাখলে আবার দণ্ডটি অনুভূমিক অবস্থায় আসে। ধাতুখণ্ডটির আপেক্ষিক গুরুত্ব হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform rod is pivoted at its midpoint.<br/>Weight of metal piece in air = \(W\), suspended at distance \(l\).<br/>Counterbalancing weight = \(W_1\), placed at distance \(l_1\) when \(W\) is in air, and at distance \(l_2\) when \(W\) is completely immersed in water.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the rod to remain horizontal in rotational equilibrium, the net torque about the midpoint must be zero. Let \(s\) be the specific gravity (relative density) of the metal piece.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rotational equilibrium (principle of moments): \(\tau_{\text{left}} = \tau_{\text{right}}\).<br/>Apparent weight of a body of weight \(W\) and specific gravity \(s\) completely immersed in water:<br/>\[W' = W\left(1 - \frac{1}{s}\right)\]
+(or equivalently, specific gravity \(s = \frac{W}{W - W'}\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>When the metal piece is in air:<br/>\[W l = W_1 l_1 \quad \text{--- (1)}\]<br/>When the metal piece is completely immersed in water, its apparent weight is \(W'\):<br/>\[W' l = W_1 l_2 \quad \text{--- (2)}\]<br/>Divide equation (2) by equation (1):<br/>\[\frac{W'}{W} = \frac{l_2}{l_1}\]<br/>Now calculate the specific gravity \(s\):<br/>\[s = \frac{W}{W - W'} = \frac{1}{1 - \frac{W'}{W}} = \frac{1}{1 - \frac{l_2}{l_1}} = \frac{l_1}{l_1 - l_2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(W' &lt; W\), we have \(l_2 &lt; l_1\), so \(s = \frac{l_1}{l_1 - l_2} &gt; 1\), which is physically expected for a metal denser than water. Therefore, the specific gravity of the metal piece is \(\frac{l_1}{l_1 - l_2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>একটি সুষম দণ্ডকে তার মধ্যবিন্দু থেকে ঝোলানো হয়েছে।<br/>বায়ুতে ধাতুখণ্ডের ওজন = \(W\), যা মধ্যবিন্দু থেকে \(l\) দূরত্বে অবস্থিত।<br/>অপর পাশে \(W_1\) ওজনকে \(W\) বায়ুতে থাকা অবস্থায় \(l_1\) দূরত্বে এবং জলে সম্পূর্ণ নিমজ্জিত অবস্থায় \(l_2\) দূরত্বে রাখা হয়।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>দণ্ডটির অনুভূমিক সাম্যাবস্থার জন্য মধ্যবিন্দুর সাপেক্ষে মোট টর্ক শূন্য হতে হবে। ধরি, ধাতুখণ্ডটির আপেক্ষিক গুরুত্ব \(s\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ভ্রামকের নীতি অনুযায়ী: \(\tau_{\text{left}} = \tau_{\text{right}}\)।<br/>জলে সম্পূর্ণ নিমজ্জিত অবস্থায় আপাত ওজন \(W' = W\left(1 - \frac{1}{s}\right)\), অর্থাৎ আপেক্ষিক গুরুত্ব \(s = \frac{W}{W - W'}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>ধাতুখণ্ডটি বায়ুতে থাকাকালীন:<br/>\[W l = W_1 l_1 \quad \text{--- (1)}\]<br/>ধাতুখণ্ডটি জলে সম্পূর্ণ নিমজ্জিত থাকাকালীন আপাত ওজন \(W'\) হলে:<br/>\[W' l = W_1 l_2 \quad \text{--- (2)}\]<br/>(2) নং সমীকরণকে (1) নং সমীকরণ দিয়ে ভাগ করে পাই:<br/>\[\frac{W'}{W} = \frac{l_2}{l_1}\]<br/>অতএব, আপেক্ষিক গুরুত্ব \(s\):<br/>\[s = \frac{W}{W - W'} = \frac{1}{1 - \frac{W'}{W}} = \frac{1}{1 - \frac{l_2}{l_1}} = \frac{l_1}{l_1 - l_2}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(W' &lt; W\), তাই \(l_2 &lt; l_1\) এবং \(s = \frac{l_1}{l_1 - l_2} &gt; 1\)। সুতরাং, ধাতুখণ্ডটির আপেক্ষিক গুরুত্ব হবে \(\frac{l_1}{l_1 - l_2}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{W}{W_1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{W l_1}{W l - W_1 l_2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{l_1}{l_1 - l_2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{l_1}{l_2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q44 - Comparison of photon energies across electromagnetic spectrum</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The energy of gamma (\(\gamma\)) ray photon is \(E_\gamma\) and that of an X-ray photon is \(E_X\). If the visible light photon has an energy of \(E_\nu\), then we can say that</p><hr/><p>একটি গামা (\(\gamma\)) রশ্মি ফোটনের শক্তি \(E_\gamma\) এবং একটি এক্স (X) রশ্মি ফোটনের শক্তি \(E_X\)। যদি দৃষ্টিগ্রাহ্য (visible) আলোর ফোটনের শক্তি \(E_\nu\) হয় তা হলে বলা যায় যে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to Planck's quantum theory, the energy \(E\) of a photon is directly proportional to its frequency \(\nu\) (and inversely proportional to its wavelength \(\lambda\)): \(E = h\nu = \frac{hc}{\lambda}\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>In the electromagnetic spectrum, the frequencies follow the decreasing order: gamma rays, followed by X-rays, followed by ultraviolet, and then visible light (\(\nu_\gamma &gt; \nu_X &gt; \nu_{\text{visible}}\)).</p>
+<p><strong>Step 3: Application</strong><br/>Since \(E = h\nu\), higher frequency corresponds to higher photon energy. Hence, gamma-ray photons have greater energy than X-ray photons, which in turn have greater energy than visible light photons: \(E_\gamma &gt; E_X &gt; E_\nu\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(E_\gamma &gt; E_X &gt; E_\nu\).</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>প্লাঙ্কের কোয়ান্টাম তত্ত্ব অনুযায়ী কোনো ফোটনের শক্তি \(E\) তার কম্পাঙ্ক \(\nu\)-এর সমানুপাতিক (এবং তরঙ্গদৈর্ঘ্য \(\lambda\)-এর ব্যস্তানুপাতিক): \(E = h\nu = \frac{hc}{\lambda}\)।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>তড়িৎচুম্বকীয় বর্ণালীতে কম্পাঙ্কের ক্রম অনুযায়ী গামা রশ্মির কম্পাঙ্ক সর্বোচ্চ, তারপরে এক্স-রশ্মি এবং তারপরে দৃষ্টিগ্রাহ্য আলো (\(\nu_\gamma &gt; \nu_X &gt; \nu_{\text{visible}}\))।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>যেহেতু \(E = h\nu\), তাই বেশি কম্পাঙ্কের ফোটনের শক্তি বেশি হয়। অর্থাৎ, গামা রশ্মির ফোটনের শক্তি এক্স-রশ্মির ফোটনের চেয়ে বেশি এবং এক্স-রশ্মির ফোটনের শক্তি দৃষ্টিগ্রাহ্য আলোর ফোটনের চেয়ে বেশি: \(E_\gamma &gt; E_X &gt; E_\nu\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং, \(E_\gamma &gt; E_X &gt; E_\nu\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(E_X > E_\gamma > E_\nu\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(E_\gamma > E_\nu > E_X\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(E_\gamma > E_X > E_\nu\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(E_X > E_\nu > E_\gamma\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q45 - Longitudinal thermal stress in rigidly fixed rod</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A metal rod is fixed rigidly at two ends so as to prevent its thermal expansion. If \(L\), \(\alpha\) and \(Y\) respectively denote the length of the rod, coefficient of linear thermal expansion and Young's modulus of its material, then for an increase in temperature of the rod by \(\Delta T\), the longitudinal stress developed in the rod is</p><hr/><p>তাপীয় দৈর্ঘ্য প্রসারণ রোধ করার উদ্দেশ্যে একটি ধাতব দণ্ডের দুপ্রান্ত দৃঢ়ভাবে আটকানো আছে। যদি \(L\), \(\alpha\) এবং \(Y\) যথাক্রমে দণ্ডটির দৈর্ঘ্য, তার উপাদানের তাপীয় দৈর্ঘ্য প্রসারণ গুণাঙ্ক এবং ইয়ং গুণাঙ্ক সূচিত করে তাহলে \(\Delta T\) তাপমাত্রা বৃদ্ধি ঐ দণ্ডে যে অনুদৈর্ঘ্য পীড়ন সৃষ্টি করবে, তা হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of the rod = \(L\).<br/>Coefficient of linear thermal expansion = \(\alpha\).<br/>Young's modulus = \(Y\).<br/>Increase in temperature = \(\Delta T\).<br/>Both ends of the rod are rigidly fixed.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The rod remains within its elastic limit and the supports are perfectly rigid, completely preventing any change in length.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Free thermal expansion: \(\Delta L = L \alpha \Delta T\), giving thermal strain \(\epsilon = \frac{\Delta L}{L} = \alpha \Delta T\).<br/>By Hooke's law, longitudinal thermal stress is:<br/>\[\sigma = Y \cdot \epsilon\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\epsilon = \alpha \Delta T\) into Hooke's law:<br/>\[\sigma = Y \alpha \Delta T\]<br/>From this expression, \(\sigma\) is directly proportional to \(Y\), \(\alpha\), and \(\Delta T\), and does not contain \(L\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because both \(\Delta L\) and the original length \(L\) scale linearly with \(L\), their ratio (strain) and hence the longitudinal stress \(\sigma = Y \alpha \Delta T\) is independent of \(L\). Therefore, the longitudinal stress developed in the rod is independent of \(L\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>দণ্ডটির দৈর্ঘ্য = \(L\)।<br/>রৈখিক তাপীয় প্রসারণ গুণাঙ্ক = \(\alpha\)।<br/>ইয়ং গুণাঙ্ক = \(Y\)।<br/>তাপমাত্রা বৃদ্ধি = \(\Delta T\)।<br/>দণ্ডের দুটি প্রান্ত দৃঢ়ভাবে আটকানো।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>দণ্ডটি স্থিতিস্থাপক সীমার মধ্যে আছে এবং অবলম্বনগুলি সম্পূর্ণ দৃঢ়, ফলে দৈর্ঘ্যের কোনো পরিবর্তন হতে পারে না।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মুক্ত তাপীয় প্রসারণ \(\Delta L = L \alpha \Delta T\), সুতরাং তাপীয় বিকৃতি \(\epsilon = \frac{\Delta L}{L} = \alpha \Delta T\)।<br/>হুকের সূত্র অনুযায়ী অনুদৈর্ঘ্য পীড়ন:<br/>\[\sigma = Y \cdot \epsilon\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>হুকের সূত্রে \(\epsilon = \alpha \Delta T\) বসিয়ে পাই:<br/>\[\sigma = Y \alpha \Delta T\]<br/>এই রাশিমালা থেকে দেখা যায় যে পীড়ন \(\sigma\) সরাসরি \(Y\), \(\alpha\) এবং \(\Delta T\)-এর সমানুপাতিক এবং এতে \(L\) অনুপস্থিত।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\Delta L\) এবং মূল দৈর্ঘ্য \(L\) উভয়ই \(L\)-এর সমানুপাতিক হওয়ায় তাদের অনুপাত (বিকৃতি) এবং অনুদৈর্ঘ্য পীড়ন \(\sigma = Y \alpha \Delta T\) দৈর্ঘ্য \(L\)-এর ওপর নির্ভর করে না। সুতরাং, অনুদৈর্ঘ্য পীড়নটি \(L\) নিরপেক্ষ হবে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>inversely proportional to \(\alpha\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>inversely proportional to \(Y\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>directly proportional to \(\frac{\Delta T}{Y}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>independent of \(L\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q46 - Weight of first metal in bimetallic alloy</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>To determine the composition of a bimetallic alloy, a sample is first weighed in air and then in water. These weights are found to be \(w_1\) and \(w_2\) respectively. If the densities of the two constituent metals are \(\rho_1\) and \(\rho_2\) respectively, then the weight of the first metal in the sample is (where \(\rho_w\) is the density of water)</p><hr/><p>একটি দ্বিধাত্ত্বিক সংকর ধাতুর উপাদানগত গঠন নির্ণয়ের জন্য ধাতুটির একখণ্ড নমুনা নিয়ে তাকে বায়ুতে এবং তারপর জলে ওজন করা হল। এই ওজন দুটি যথাক্রমে \(w_1\) এবং \(w_2\)। সংকর গঠনকারী ধাতু দুটির ঘনত্ব যথাক্রমে \(\rho_1\) এবং \(\rho_2\) এবং জলের ঘনত্ব \(\rho_w\) হলে ঐ সংকর উপাদানে উপস্থিত প্রথম ধাতুটির ওজন হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Weight of the alloy sample in air = \(w_1\).<br/>Apparent weight of the alloy sample in water = \(w_2\).<br/>Densities of the two constituent metals = \(\rho_1\) and \(\rho_2\).<br/>Density of water = \(\rho_w\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the weight (in air) of the first metal in the sample be \(x\), so the weight of the second metal is \(w_1 - x\). We assume no volume change upon alloying (volumes are additive) and neglect the buoyancy of air.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Archimedes' principle, the loss of weight in water equals the weight of displaced water:<br/>\[w_1 - w_2 = V \rho_w g\]<br/>where total volume \(V = V_1 + V_2 = \frac{x}{\rho_1 g} + \frac{w_1 - x}{\rho_2 g}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(V\) into the buoyancy equation (cancelling \(g\)):<br/>\[w_1 - w_2 = \rho_w \left(\frac{x}{\rho_1} + \frac{w_1 - x}{\rho_2}\right)\]<br/>Divide by \(\rho_w\):<br/>\[\frac{w_1 - w_2}{\rho_w} = x\left(\frac{1}{\rho_1} - \frac{1}{\rho_2}\right) + \frac{w_1}{\rho_2} = x\left(\frac{\rho_2 - \rho_1}{\rho_1 \rho_2}\right) + \frac{w_1}{\rho_2}\]<br/>Isolate the \(x\) term:<br/>\[x\left(\frac{\rho_2 - \rho_1}{\rho_1 \rho_2}\right) = \frac{w_1 - w_2}{\rho_w} - \frac{w_1}{\rho_2} = \frac{w_1 \rho_2 - w_2 \rho_2 - w_1 \rho_w}{\rho_w \rho_2} = \frac{w_1(\rho_2 - \rho_w) - w_2 \rho_2}{\rho_w \rho_2}\]<br/>Multiply both sides by \(\frac{\rho_1 \rho_2}{\rho_2 - \rho_1}\):<br/>\[x = \frac{\rho_1}{\rho_w(\rho_2 - \rho_1)} \left[w_1(\rho_2 - \rho_w) - w_2 \rho_2\right]\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If the sample consists purely of the first metal, then \(w_1 - w_2 = w_1 \frac{\rho_w}{\rho_1} \implies w_2 = w_1\left(1 - \frac{\rho_w}{\rho_1}\right)\). Substituting this into the formula gives \(x = w_1\), confirming the result. Therefore, the weight of the first metal is \(\frac{\rho_1}{\rho_w(\rho_2 - \rho_1)} [w_1(\rho_2 - \rho_w) - w_2\rho_2]\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বায়ুতে সংকর ধাতুর নমুনার ওজন = \(w_1\)।<br/>জলে নমুনার আপাত ওজন = \(w_2\)।<br/>সংকর গঠনকারী ধাতু দুটির ঘনত্ব = \(\rho_1\) এবং \(\rho_2\)।<br/>জলের ঘনত্ব = \(\rho_w\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>ধরি, নমুনায় প্রথম ধাতুটির ওজন \(x\), ফলে দ্বিতীয় ধাতুটির ওজন \(w_1 - x\)। সংকরায়নে আয়তনের কোনো পরিবর্তন হয় না এবং বায়ুর প্লবতা নগণ্য ধরা হয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>আর্কিমিডিসের নীতি অনুযায়ী জলে ওজন হ্রাস অপসারিত জলের ওজনের সমান:<br/>\[w_1 - w_2 = V \rho_w g\]<br/>যেখানে মোট আয়তন \(V = V_1 + V_2 = \frac{x}{\rho_1 g} + \frac{w_1 - x}{\rho_2 g}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্লবতার সমীকরণে \(V\) বসিয়ে (\(g\) বাদ দিয়ে) পাই:<br/>\[w_1 - w_2 = \rho_w \left(\frac{x}{\rho_1} + \frac{w_1 - x}{\rho_2}\right)\]<br/>উভয় পক্ষকে \(\rho_w\) দিয়ে ভাগ করে পাই:<br/>\[\frac{w_1 - w_2}{\rho_w} = x\left(\frac{1}{\rho_1} - \frac{1}{\rho_2}\right) + \frac{w_1}{\rho_2} = x\left(\frac{\rho_2 - \rho_1}{\rho_1 \rho_2}\right) + \frac{w_1}{\rho_2}\]<br/>\(x\) যুক্ত পদটি একপাশে নিয়ে পাই:<br/>\[x\left(\frac{\rho_2 - \rho_1}{\rho_1 \rho_2}\right) = \frac{w_1 - w_2}{\rho_w} - \frac{w_1}{\rho_2} = \frac{w_1(\rho_2 - \rho_w) - w_2 \rho_2}{\rho_w \rho_2}\]<br/>উভয় পক্ষকে \(\frac{\rho_1 \rho_2}{\rho_2 - \rho_1}\) দিয়ে গুণ করে পাই:<br/>\[x = \frac{\rho_1}{\rho_w(\rho_2 - \rho_1)} \left[w_1(\rho_2 - \rho_w) - w_2 \rho_2\right]\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যদি নমুনাটি সম্পূর্ণ প্রথম ধাতু দিয়ে তৈরি হয়, তবে \(w_2 = w_1\left(1 - \frac{\rho_w}{\rho_1}\right)\) বসালে \(x = w_1\) পাওয়া যায়, যা সূত্রটির সত্যতা প্রমাণ করে। সুতরাং, প্রথম ধাতুটির ওজন হল \(\frac{\rho_1}{\rho_w(\rho_2 - \rho_1)} [w_1(\rho_2 - \rho_w) - w_2\rho_2]\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\rho_1}{\rho_w(\rho_2 - \rho_1)} [w_1(\rho_2 - \rho_w) - w_2\rho_2]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\rho_1}{\rho_w(\rho_2 + \rho_1)} [w_1(\rho_2 - \rho_w) + w_2\rho_2]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\rho_1}{\rho_w(\rho_2 - \rho_1)} [w_1(\rho_2 + \rho_w) - w_2\rho_1]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\rho_1}{\rho_w(\rho_2 - \rho_1)} [w_1(\rho_1 - \rho_w) - w_2\rho_1]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q47 - Ratio of photon energy to electron kinetic energy</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The de Broglie wavelength of an electron is the same as that of a \(50\text{ keV}\) X-ray photon. The ratio of the energy of the photon to the kinetic energy of the electron is (the energy equivalent of electron mass is \(0.5\text{ MeV}\))</p><hr/><p>একটি ইলেকট্রনের ডি ব্লগলি (de Broglie) তরঙ্গদৈর্ঘ্য \(50\text{ keV}\) -র X রশ্মি ফোটনের তরঙ্গদৈর্ঘ্যের সমান। এই ফোটনের শক্তি এবং ইলেকট্রনের গতিশক্তির অনুপাত হবে (দেওয়া আছে ইলেকট্রন ভরের সমতুল শক্তি \(0.5\text{ MeV}\))</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Energy of the X-ray photon, \(E_p = 50\text{ keV}\).<br/>de Broglie wavelength of the electron = wavelength of the photon (\(\lambda_e = \lambda_p = \lambda\)).<br/>Rest mass energy of the electron, \(m c^2 = 0.5\text{ MeV} = 500\text{ keV}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the photon energy \(50\text{ keV}\) is much smaller than the electron rest mass energy \(500\text{ keV}\), the electron's kinetic energy is non-relativistic (\(K_e \ll m c^2\)), allowing the use of \(K_e = \frac{p^2}{2m}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Momentum of a photon of energy \(E_p\) and wavelength \(\lambda\): \(p = \frac{h}{\lambda} = \frac{E_p}{c}\).<br/>de Broglie relation for the electron: \(p_e = \frac{h}{\lambda_e} = p\).<br/>Kinetic energy of the electron: \(K_e = \frac{p_e^2}{2m} = \frac{(p_e c)^2}{2 m c^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\lambda_e = \lambda_p\), the electron and photon have the same momentum \(p\):<br/>\[p c = E_p = 50\text{ keV}\]<br/>Substitute \(p c = E_p\) into the kinetic energy of the electron:<br/>\[K_e = \frac{E_p^2}{2 m c^2}\]<br/>Compute the ratio \(\frac{E_p}{K_e}\):<br/>\[\frac{E_p}{K_e} = \frac{E_p}{E_p^2 / (2 m c^2)} = \frac{2 m c^2}{E_p}\]<br/>Substitute \(m c^2 = 500\text{ keV}\) and \(E_p = 50\text{ keV}\):<br/>\[\frac{E_p}{K_e} = \frac{2 \times 500\text{ keV}}{50\text{ keV}} = \frac{1000}{50} = 20 = 20:1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(K_e = \frac{50}{20} = 2.5\text{ keV} \ll 500\text{ keV}\), which validates the non-relativistic approximation. Therefore, the ratio of the energy of the photon to the kinetic energy of the electron is \(20:1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>X-রশ্মি ফোটনের শক্তি, \(E_p = 50\text{ keV}\)।<br/>ইলেকট্রনের ডি ব্রগলি তরঙ্গদৈর্ঘ্য = ফোটনের তরঙ্গদৈর্ঘ্য (\(\lambda_e = \lambda_p = \lambda\))।<br/>ইলেকট্রনের স্থির ভরের সমতুল শক্তি, \(m c^2 = 0.5\text{ MeV} = 500\text{ keV}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>যেহেতু ফোটনের শক্তি \(50\text{ keV}\) ইলেকট্রনের স্থির ভর শক্তি \(500\text{ keV}\)-এর চেয়ে অনেক কম, তাই ইলেকট্রনের গতিশক্তি অ-আপেক্ষিকতাবাদী (\(K_e \ll m c^2\)) এবং \(K_e = \frac{p^2}{2m}\) ব্যবহার করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(E_p\) শক্তি ও \(\lambda\) তরঙ্গদৈর্ঘ্যের ফোটনের ভরবেগ: \(p = \frac{h}{\lambda} = \frac{E_p}{c}\)।<br/>ইলেকট্রনের জন্য ডি ব্রগলি সম্পর্ক: \(p_e = \frac{h}{\lambda_e} = p\)।<br/>ইলেকট্রনের গতিশক্তি: \(K_e = \frac{p_e^2}{2m} = \frac{(p_e c)^2}{2 m c^2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>যেহেতু \(\lambda_e = \lambda_p\), ইলেকট্রন ও ফোটনের ভরবেগ \(p\) সমান:<br/>\[p c = E_p = 50\text{ keV}\]<br/>ইলেকট্রনের গতিশক্তির সমীকরণে \(p c = E_p\) বসিয়ে পাই:<br/>\[K_e = \frac{E_p^2}{2 m c^2}\]<br/>অনুপাত \(\frac{E_p}{K_e}\) নির্ণয় করি:<br/>\[\frac{E_p}{K_e} = \frac{E_p}{E_p^2 / (2 m c^2)} = \frac{2 m c^2}{E_p}\]<br/>\(m c^2 = 500\text{ keV}\) এবং \(E_p = 50\text{ keV}\) বসিয়ে পাই:<br/>\[\frac{E_p}{K_e} = \frac{2 \times 500\text{ keV}}{50\text{ keV}} = \frac{1000}{50} = 20 = 20:1\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যাচাই: \(K_e = \frac{50}{20} = 2.5\text{ keV} \ll 500\text{ keV}\), যা অ-আপেক্ষিকতাবাদী আসন্নায়নকে সমর্থন করে। সুতরাং, ফোটনের শক্তি এবং ইলেকট্রনের গতিশক্তির অনুপাত হবে \(20:1\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1:50</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1:20</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>20:1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>50:1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q48 - Constructive interference frequencies in semicircular and straight pipe</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sound waves are passing through two routes—one in straight path and the other along a semicircular path of radius \(r\), and are again combined into one pipe and superposed as shown in the figure. If the velocity of sound waves in the pipe is \(v\), then frequencies of resultant waves of maximum amplitude will be integral multiples of</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Pipe interference diagram" /></p><hr/><p>চিত্রে দেখানো ব্যবস্থানুযায়ী শব্দ তরঙ্গ দুটি নলের পথে যাচ্ছে। একটি পথ সরলরৈখিক, অন্যটি \(r\) ব্যাসার্ধ বিশিষ্ট অর্ধবৃত্তাকার পথ। তরঙ্গদুটি আবার মিলিত হচ্ছে ও তাদের উপরিপাত ঘটছে। নলের মধ্যে বাতাসে শব্দের গতিবেগ \(v\)। যে কম্পাঙ্কের জন্য লব্ধি তরঙ্গগুলির বিস্তার সর্বোচ্চ হবে সেটি নিম্নলিখিত কোন রাশিটির অখণ্ড ধনাত্মক গুণিতক?</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Pipe interference diagram" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the semicircular path = \(r\).<br/>The straight path connects the two ends of the semicircular path, so its length equals the diameter \(2r\).<br/>Speed of sound waves in the pipe = \(v\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both waves originate from the same source in phase and suffer no additional phase shift at the junctions. Maximum amplitude corresponds to constructive interference.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Path difference between the two routes:<br/>\[\Delta x = L_{\text{semicircle}} - L_{\text{straight}}\]<br/>Condition for constructive interference (maximum amplitude):<br/>\[\Delta x = n \lambda = n \frac{v}{f}, \quad n = 1, 2, 3, \dots\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the path lengths:<br/>\[L_{\text{semicircle}} = \pi r\]<br/>\[L_{\text{straight}} = 2r\]<br/>Find the path difference:<br/>\[\Delta x = \pi r - 2r = r(\pi - 2)\]<br/>Substitute into the constructive interference condition:<br/>\[r(\pi - 2) = n \frac{v}{f} \implies f = n \left(\frac{v}{r(\pi - 2)}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\pi > 2\), \(r(\pi - 2) > 0\), and the dimensions of \(\frac{v}{r(\pi - 2)}\) are \([\text{L}\text{T}^{-1}]/[\text{L}] = [\text{T}^{-1}] = [\text{Hz}]\). Therefore, the frequencies of maximum amplitude are integral multiples of \(\frac{v}{r(\pi - 2)}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>অর্ধবৃত্তাকার পথের ব্যাসার্ধ = \(r\)।<br/>সরলরৈখিক পথটি অর্ধবৃত্তের দুই প্রান্তকে যুক্ত করে, তাই এর দৈর্ঘ্য ব্যাসের সমান, অর্থাৎ \(2r\)।<br/>নলের মধ্যে শব্দের বেগ = \(v\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>তরঙ্গ দুটি একই উৎস থেকে সমদশায় নির্গত হয় এবং সংযোগস্থলে কোনো অতিরিক্ত দশা পার্থক্য ঘটে না। সর্বোচ্চ বিস্তার বলতে গঠনমূলক ব্যতিচারকে বোঝায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দুটি পথের মধ্যে পথ পার্থক্য:<br/>\[\Delta x = L_{\text{semicircle}} - L_{\text{straight}}\]<br/>গঠনমূলক ব্যতিচারের (সর্বোচ্চ বিস্তারের) শর্ত:<br/>\[\Delta x = n \lambda = n \frac{v}{f}, \quad n = 1, 2, 3, \dots\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>পথ দুটির দৈর্ঘ্য:<br/>\[L_{\text{semicircle}} = \pi r\]<br/>\[L_{\text{straight}} = 2r\]<br/>পথ পার্থক্য নির্ণয় করি:<br/>\[\Delta x = \pi r - 2r = r(\pi - 2)\]<br/>গঠনমূলক ব্যতিচারের শর্তে বসিয়ে পাই:<br/>\[r(\pi - 2) = n \frac{v}{f} \implies f = n \left(\frac{v}{r(\pi - 2)}\right)\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\pi > 2\), \(r(\pi - 2) > 0\) এবং \(\frac{v}{r(\pi - 2)}\)-এর মাত্রা \([\text{T}^{-1}]\) অর্থাৎ কম্পাঙ্কের মাত্রা। সুতরাং, কম্পাঙ্কগুলি \(\frac{v}{r(\pi - 2)}\)-এর অখণ্ড ধনাত্মক গুণিতক হবে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{v}{r(\pi - 2)}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{v}{r(\pi - 1)}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2v}{r(\pi - 1)}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{v}{r(\pi + 1)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q49 - Speed of solid sphere when pure rolling begins</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A solid uniform sphere resting on a rough horizontal plane is given a horizontal impulse directed through its center so that it starts sliding with an initial velocity \(v_0\). When it finally starts rolling without slipping the speed of its center is</p><hr/><p>একটি নিরেট সুষম গোলক একটি অমসৃণ অনুভূমিক তলের উপর স্থিরাবস্থায় রয়েছে। গোলকটিতে তার কেন্দ্রগামী রেখা বরাবর অনুভূমিক দিকে একটি ঘাত প্রয়োগ করা হল। এর ফলে একটি প্রারম্ভিক গতিবেগ \(v_0\) নিয়ে তলের উপর পিছলে চলতে শুরু করল। যখন না পিছলে গড়িয়ে ঘুরতে ঘুরতে চলতে শুরু করবে তখন গোলকটির কেন্দ্রের গতি হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A solid uniform sphere of mass \(M\) and radius \(R\) starts with initial translational velocity \(v_0\) and initial angular velocity \(\omega_0 = 0\) on a rough horizontal plane.<br/>Eventually it attains pure rolling (rolling without slipping) with center speed \(v\) and angular speed \(\omega\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>During the slipping phase, kinetic friction acts backward at the point of contact with the ground, decelerating the center of mass and providing a clockwise torque about the center.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since the friction force, normal reaction, and weight all have zero torque about a fixed point on the horizontal line of contact on the ground (or since angular momentum about the instantaneous point of contact is conserved):<br/>\[L_{\text{initial}} = L_{\text{final}}\]<br/>Moment of inertia of a solid sphere about its center: \(I_{\text{cm}} = \frac{2}{5} M R^2\).<br/>Pure rolling condition: \(\omega = \frac{v}{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Initial angular momentum about a point on the ground along the line of motion:<br/>\[L_{\text{initial}} = M v_0 R + I_{\text{cm}} (0) = M v_0 R\]<br/>Final angular momentum when pure rolling starts:<br/>\[L_{\text{final}} = M v R + I_{\text{cm}} \omega = M v R + \left(\frac{2}{5} M R^2\right)\left(\frac{v}{R}\right) = \frac{7}{5} M v R\]<br/>Equating \(L_{\text{initial}} = L_{\text{final}}\):<br/>\[M v_0 R = \frac{7}{5} M v R \implies v = \frac{5}{7} v_0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since friction slows down the translational motion while spinning up the sphere, the final speed \(v\) must be less than \(v_0\), and \(\frac{5}{7}v_0 &lt; v_0\). Therefore, the speed of its center when it starts rolling without slipping is \(\frac{5}{7}v_0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(M\) ভর ও \(R\) ব্যাসার্ধের একটি সুষম নিরেট গোলক অমসৃণ অনুভূমিক তলের উপর \(v_0\) প্রারম্ভিক রৈখিক বেগ এবং \(\omega_0 = 0\) প্রারম্ভিক কৌণিক বেগ নিয়ে চলতে শুরু করে।<br/>অবশেষে এটি না পিছলে গড়াতে শুরু করলে এর কেন্দ্রের বেগ হয় \(v\) এবং কৌণিক বেগ হয় \(\omega\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>পিছলে চলার সময় স্পর্শবিন্দুতে পেছনের দিকে গতিশীল ঘর্ষণ বল ক্রিয়া করে, যা কেন্দ্রের বেগ কমায় এবং কেন্দ্রের সাপেক্ষে ঘূর্ণন সৃষ্টি করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ভূমির স্পর্শরেখা বরাবর অবস্থিত যেকোনো বিন্দুর সাপেক্ষে ঘর্ষণ বল, লম্ব প্রতিক্রিয়া এবং ওজনের টর্ক শূন্য হওয়ায় ওই বিন্দুর সাপেক্ষে কৌণিক ভরবেগ সংরক্ষিত থাকে:<br/>\[L_{\text{initial}} = L_{\text{final}}\]<br/>কেন্দ্রের সাপেক্ষে নিরেট গোলকের জড়তা ভ্রামক: \(I_{\text{cm}} = \frac{2}{5} M R^2\)।<br/>বিশুদ্ধ গড়ানোর শর্ত: \(\omega = \frac{v}{R}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>ভূমির ওপরের বিন্দুর সাপেক্ষে প্রাথমিক কৌণিক ভরবেগ:<br/>\[L_{\text{initial}} = M v_0 R + I_{\text{cm}} (0) = M v_0 R\]<br/>বিশুদ্ধ গড়ানোর সময় অন্তিম কৌণিক ভরবেগ:<br/>\[L_{\text{final}} = M v R + I_{\text{cm}} \omega = M v R + \left(\frac{2}{5} M R^2\right)\left(\frac{v}{R}\right) = \frac{7}{5} M v R\]<br/>\(L_{\text{initial}} = L_{\text{final}}\) বসিয়ে পাই:<br/>\[M v_0 R = \frac{7}{5} M v R \implies v = \frac{5}{7} v_0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>ঘর্ষণের কারণে রৈখিক বেগ হ্রাস পায়, তাই অন্তিম বেগ \(v &lt; v_0\) হতে হবে এবং \(\frac{5}{7}v_0 &lt; v_0\)। সুতরাং, গোলকটির কেন্দ্রের গতি হবে \(\frac{5}{7}v_0\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2}{7}v_0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3}{7}v_0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{7}v_0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{6}{7}v_0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q50 - Grazing emergence in layered glass slab</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A glass slab consists of thin uniform layers of progressively decreasing refractive indices \(R_i\) (see figure) such that the \(R_i\) of any layer is \(\mu - m\Delta\mu\). Here \(\mu\) and \(\Delta\mu\) denote the \(R_i\) of \(0^{\text{th}}\) layer and the difference in \(R_i\) between any two consecutive layers, respectively. The integer \(m = 0, 1, 2, 3 \dots\) denotes the numbers of the successive layers. A ray of light from the \(0^{\text{th}}\) layer enters the \(1^{\text{st}}\) layer at an angle of incidence of \(30^\circ\). After undergoing the \(m^{\text{th}}\) refraction, the ray emerges parallel to the interface. If \(\mu = 1.5\) and \(\Delta\mu = 0.015\), the value of \(m\) is</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Layered glass slab refraction diagram" /></p><hr/><p>একটি কাঁচের ফলক (slab) অনেকগুলি পাতলা স্তর দিয়ে এমন ভাবে গঠিত যে একটি স্তর অপেক্ষা তার উপরের স্তরের প্রতিসরাঙ্ক ক্রমশ কমে গেছে (চিত্র দেখ)। প্রতিসরাঙ্ক \(\mu - m\Delta\mu\) সূত্রানুযায়ী হ্রাস পায়। এখানে \(\mu\), \(\Delta\mu\) যথাক্রমে শূন্যতম (\(0^{\text{th}}\)) স্তরের প্রতিসরাঙ্ক এবং দুটি সন্নিহিত স্তরের মধ্যে প্রতিসরাঙ্কের পার্থক্য। অখণ্ড সংখ্যা \(m\) স্তর সংখ্যা (\(m = 0, 1, 2, 3 \dots\)) সূচিত করে। শূন্যতম স্তর থেকে প্রথম স্তরে প্রবেশের সময় একটি রশ্মির আপতন কোণ \(30^\circ\)। যদি \(\mu = 1.5\) এবং \(\Delta\mu = 0.015\) হয় তবে \(m\)-এর কোন মানের জন্য \(m\)-তম প্রতিসরণের পর রশ্মিটি দুটি স্তরের বিভেদ তলের সমান্তরাল ভাবে নির্গত হবে?</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Layered glass slab refraction diagram" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Refractive index of the \(m^{\text{th}}\) layer: \(\mu_m = \mu - m \Delta\mu\).<br/>Refractive index of the \(0^{\text{th}}\) layer: \(\mu_0 = \mu = 1.5\).<br/>Step decrease in refractive index: \(\Delta\mu = 0.015\).<br/>Angle of incidence from \(0^{\text{th}}\) layer into \(1^{\text{st}}\) layer: \(\theta_0 = 30^\circ\).<br/>After the \(m^{\text{th}}\) refraction (into the \(m^{\text{th}}\) layer), the ray emerges parallel to the interface, so \(\theta_m = 90^\circ\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All interfaces between successive layers are parallel to one another, so the angle of refraction at one interface equals the angle of incidence at the next interface.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For refraction through a stack of parallel planar layers, Snell's law gives an invariant across all layers:<br/>\[\mu_0 \sin\theta_0 = \mu_1 \sin\theta_1 = \dots = \mu_m \sin\theta_m\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equate the Snell's law invariant between the \(0^{\text{th}}\) layer and the \(m^{\text{th}}\) layer:<br/>\[\mu_0 \sin\theta_0 = \mu_m \sin\theta_m\]<br/>Substitute \(\mu_0 = \mu\), \(\theta_0 = 30^\circ\), \(\mu_m = \mu - m\Delta\mu\), and \(\theta_m = 90^\circ\):<br/>\[\mu \sin 30^\circ = (\mu - m\Delta\mu) \sin 90^\circ\]<br/>\[1.5 \times \frac{1}{2} = (1.5 - m \times 0.015) \times 1\]<br/>\[0.75 = 1.5 - 0.015 m\]<br/>\[0.015 m = 1.5 - 0.75 = 0.75\]<br/>\[m = \frac{0.75}{0.015} = 50\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(m = 50\), the refractive index is \(\mu_{50} = 1.5 - 50(0.015) = 0.75\), and \(0.75 \sin 90^\circ = 0.75 = 1.5 \sin 30^\circ\). Therefore, the value of \(m\) is \(50\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(m\)-তম স্তরের প্রতিসরাঙ্ক: \(\mu_m = \mu - m \Delta\mu\)।<br/>শূন্যতম (\(0^{\text{th}}\)) স্তরের প্রতিসরাঙ্ক: \(\mu_0 = \mu = 1.5\)।<br/>প্রতিসরাঙ্কের ক্রমহ্রাসের পার্থক্য: \(\Delta\mu = 0.015\)।<br/>শূন্যতম স্তর থেকে প্রথম স্তরে আপতন কোণ: \(\theta_0 = 30^\circ\)।<br/>\(m\)-তম প্রতিসরণের পর রশ্মিটি বিভেদ তলের সমান্তরালে নির্গত হয়, অর্থাৎ \(\theta_m = 90^\circ\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>স্তরগুলির বিভেদ তল পরস্পর সমান্তরাল হওয়ায় একটি তলের প্রতিসরণ কোণ পরবর্তী তলের আপতন কোণের সমান হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমান্তরাল স্তরগুলির মধ্য দিয়ে প্রতিসরণের ক্ষেত্রে স্নেলের সূত্র অনুযায়ী:<br/>\[\mu_0 \sin\theta_0 = \mu_1 \sin\theta_1 = \dots = \mu_m \sin\theta_m\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(0^{\text{th}}\) স্তর ও \(m\)-তম স্তরের মধ্যে স্নেলের সূত্র প্রয়োগ করে পাই:<br/>\[\mu_0 \sin\theta_0 = \mu_m \sin\theta_m\]<br/>\(\mu_0 = \mu\), \(\theta_0 = 30^\circ\), \(\mu_m = \mu - m\Delta\mu\) এবং \(\theta_m = 90^\circ\) বসিয়ে পাই:<br/>\[\mu \sin 30^\circ = (\mu - m\Delta\mu) \sin 90^\circ\]<br/>\[1.5 \times \frac{1}{2} = (1.5 - m \times 0.015) \times 1\]<br/>\[0.75 = 1.5 - 0.015 m\]<br/>\[0.015 m = 1.5 - 0.75 = 0.75\]<br/>\[m = \frac{0.75}{0.015} = 50\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(m = 50\)-এর জন্য প্রতিসরাঙ্ক \(\mu_{50} = 1.5 - 50(0.015) = 0.75\), এবং \(0.75 \sin 90^\circ = 0.75 = 1.5 \sin 30^\circ\)। সুতরাং, \(m\)-এর মান হল \(50\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>20</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>30</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>40</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>50</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q51 - Ratio of angular speeds of rotating square plates</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Three identical square plates rotate about the axes shown in the figure in such a way that their kinetic energies are equal. Each of the rotation axes passes through the centre of the square. Then the ratio of angular speeds \(\omega_1 : \omega_2 : \omega_3\) is</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Square plate axis 1" /> <img src="@@PLUGINFILE@@/img-11.jpeg" alt="Square plate axis 2" /> <img src="@@PLUGINFILE@@/img-12.jpeg" alt="Square plate axis 3" /></p><hr/><p>তিনটি অবিকল একরকম বর্গাকৃতি পাত চিত্রে দেখানো অক্ষ বরাবর এমনভাবে ঘুরছে যে তাদের প্রত্যেকের গতিশক্তি সমান। প্রতি ক্ষেত্রেই ঘূর্ণন অক্ষ পাতের কেন্দ্র দিয়ে যাচ্ছে। সেক্ষেত্রে তিনটির ঘূর্ণন গতিবেগের অনুপাত \(\omega_1 : \omega_2 : \omega_3\) হবে</p><p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Square plate axis 1" /> <img src="@@PLUGINFILE@@/img-14.jpeg" alt="Square plate axis 2" /> <img src="@@PLUGINFILE@@/img-15.jpeg" alt="Square plate axis 3" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three identical uniform square plates (mass \(M\), side length \(a\)) rotate about axes passing through their centers:<br/>- Axis 1: in the plane of the plate, parallel to two sides.<br/>- Axis 2: in the plane of the plate, along a diagonal.<br/>- Axis 3: perpendicular to the plane of the plate.<br/>Their rotational kinetic energies are equal: \(K_1 = K_2 = K_3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The plates are rigid, thin, and uniform.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rotational kinetic energy: \(K = \frac{1}{2} I \omega^2\).<br/>Perpendicular axis theorem for a planar lamina: \(I_z = I_x + I_y\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Moment of inertia about Axis 1 (bisecting opposite sides):<br/>\[I_1 = \frac{1}{12} M a^2\]<br/>By symmetry, the moment of inertia about the two perpendicular axes in the plane along the diagonals are equal, and by the perpendicular axis theorem their sum equals \(I_3\). Also, \(I_3 = I_1 + I_1 = \frac{1}{6} M a^2\). Thus:<br/>\[I_2 + I_2 = I_3 \implies 2 I_2 = \frac{1}{6} M a^2 \implies I_2 = \frac{1}{12} M a^2\]<br/>So the ratio of moments of inertia is:<br/>\[I_1 : I_2 : I_3 = \frac{1}{12} : \frac{1}{12} : \frac{1}{6} = 1 : 1 : 2\]<br/>Since \(K_1 = K_2 = K_3\), we have \(I_1 \omega_1^2 = I_2 \omega_2^2 = I_3 \omega_3^2\), so \(\omega \propto \frac{1}{\sqrt{I}}\):<br/>\[\omega_1 : \omega_2 : \omega_3 = \frac{1}{\sqrt{1}} : \frac{1}{\sqrt{1}} : \frac{1}{\sqrt{2}} = \sqrt{2} : \sqrt{2} : 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Every in-plane axis passing through the center of a uniform square plate has the same moment of inertia \(\frac{1}{12}Ma^2\), so \(\omega_1 = \omega_2\), while the perpendicular axis has twice that moment of inertia, giving \(\omega_3 = \omega_1/\sqrt{2}\). Therefore, \(\omega_1 : \omega_2 : \omega_3 = \sqrt{2} : \sqrt{2} : 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>তিনটি অভিন্ন সুষম বর্গাকার পাত (ভর \(M\), বাহুর দৈর্ঘ্য \(a\)) তাদের কেন্দ্রগামী অক্ষের সাপেক্ষে ঘুরছে:<br/>- প্রথম অক্ষ: পাতের তলে, দুটি বিপরীত বাহুর সমান্তরাল।<br/>- দ্বিতীয় অক্ষ: পাতের তলে, কর্ণ বরাবর।<br/>- তৃতীয় অক্ষ: পাতের তলের সাথে লম্ব।<br/>তাদের ঘূর্ণন গতিশক্তি সমান: \(K_1 = K_2 = K_3\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>পাতগুলি দৃঢ়, পাতলা এবং সুষম।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ঘূর্ণন গতিশক্তি: \(K = \frac{1}{2} I \omega^2\)।<br/>সমতল পাতের জন্য লম্ব অক্ষ উপপাদ্য: \(I_z = I_x + I_y\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রথম অক্ষের সাপেক্ষে জড়তা ভ্রামক:<br/>\[I_1 = \frac{1}{12} M a^2\]<br/>প্রতিসাম্য ও লম্ব অক্ষ উপপাদ্য অনুযায়ী, তৃতীয় অক্ষের সাপেক্ষে জড়তা ভ্রামক \(I_3 = I_1 + I_1 = \frac{1}{6} M a^2\) এবং কর্ণ বরাবর দুটি লম্ব অক্ষের সাপেক্ষে জড়তা ভ্রামক সমান হওয়ায়:<br/>\[I_2 + I_2 = I_3 \implies 2 I_2 = \frac{1}{6} M a^2 \implies I_2 = \frac{1}{12} M a^2\]<br/>সুতরাং জড়তা ভ্রামকের অনুপাত:<br/>\[I_1 : I_2 : I_3 = 1 : 1 : 2\]<br/>যেহেতু \(K_1 = K_2 = K_3\), তাই \(I_1 \omega_1^2 = I_2 \omega_2^2 = I_3 \omega_3^2\) অর্থাৎ \(\omega \propto \frac{1}{\sqrt{I}}\):<br/>\[\omega_1 : \omega_2 : \omega_3 = \frac{1}{\sqrt{1}} : \frac{1}{\sqrt{1}} : \frac{1}{\sqrt{2}} = \sqrt{2} : \sqrt{2} : 1\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সুষম বর্গাকার পাতের তলে অবস্থিত যেকোনো কেন্দ্রগামী অক্ষের সাপেক্ষে জড়তা ভ্রামক \(\frac{1}{12}Ma^2\), তাই \(\omega_1 = \omega_2\) এবং লম্ব অক্ষের জন্য \(\omega_3 = \omega_1/\sqrt{2}\)। সুতরাং, \(\omega_1 : \omega_2 : \omega_3 = \sqrt{2} : \sqrt{2} : 1\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1:1:1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{2}:\sqrt{2}:1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1:\sqrt{2}:1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1:2:\sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

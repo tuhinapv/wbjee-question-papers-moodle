@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "20251222595727398.pdf",
+  "source_sha256": "c7bef5c895fea13b76fad15ae49dab846ed2f37bc572751becefb233f9412f38",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english"
+    ],
+    "standards": "wbjee",
+    "tags": "year:2025",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "d5873eb0391b4bd6ed0a32248ad53239590cb15a426ab05d6425eeabd6817496",
+    "category_path": "$module$/top/previous-year-question-bank/wbjee/2025/20251222595727398/english",
+    "grading_profile_markdown_sha256": "38770802065c9352141184004bf736b2268fb0f452de97d43b83f94c10183ea6"
+  },
+  "output_file": "20251222595727398_wbjee_english.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_20",
+    "pages_21_25",
+    "pages_26_30",
+    "pages_31_31"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 9,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 14,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 12,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_16_20",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 20,
+      "response_file": "pages_16_20.response.txt",
+      "questions_file": "pages_16_20.xml",
+      "question_count": 10,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_21_25",
+      "status": "completed",
+      "page_start": 21,
+      "page_end": 25,
+      "response_file": "pages_21_25.response.txt",
+      "questions_file": "pages_21_25.xml",
+      "question_count": 20,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_26_30",
+      "status": "completed",
+      "page_start": 26,
+      "page_end": 30,
+      "response_file": "pages_26_30.response.txt",
+      "questions_file": "pages_26_30.xml",
+      "question_count": 14,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_31_31",
+      "status": "completed",
+      "page_start": 31,
+      "page_end": 31,
+      "response_file": "pages_31_31.response.txt",
+      "questions_file": "pages_31_31.xml",
+      "question_count": 1,
+      "error": null,
+      "attempt_count": 1
+    }
+  ],
+  "final_sha256": "3f9ef3ff6a03ef405be004e7bdf99aeb7edbbd203c78a5256fb9045b14b28f6f",
+  "manual_corrections": {
+    "description": "Reconciled category tags, category-III option fractions, and duplicated questions with saved batches. Added a temporary manual-review placeholder, hidden marker, and review tag to questions [57, 61]; verify hidden status after import.",
+    "source": "Manual WBJEE XML audit"
+  }
+}

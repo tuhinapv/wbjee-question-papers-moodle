@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q52 - Magnetic field on bisector of bent wire</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A long conducting wire carrying a current \(I\) is bent at \(120^\circ\) (see figure). The magnetic field \(B\) at a point \(P\) on the right bisector of bending angle at a distance \(d\) from the bend is (\(\mu_0\) is the permeability of free space)</p><p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Bent current-carrying wire diagram" /></p><hr/><p>একটি লম্বা পরিবাহী তারের মধ্যে দিয়ে \(I\) তড়িৎ প্রবাহিত হচ্ছে। তারটি \(120^\circ\) কোণে বাঁকানো আছে। চিত্রে প্রদর্শিত কোণটির সমদ্বিখণ্ডকের উপর ভাঁজটি (bend) থেকে \(d\) দূরত্বে অবস্থিত \(P\) বিন্দুতে চৌম্বক ক্ষেত্র \(B\) হচ্ছে (\(\mu_0\) শূন্য মাধ্যমের চুম্বকভেদ্যতা)</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Bent current-carrying wire diagram" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Current in the long conducting wire = \(I\).<br/>Bending angle of the wire = \(120^\circ\).<br/>Point \(P\) lies on the angle bisector at a distance \(d\) from the vertex (bend).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The wire consists of two semi-infinite straight segments meeting at the bend. The angle between each segment and the bisector is \(\alpha = \frac{120^\circ}{2} = 60^\circ\). By the right-hand thumb rule, both segments produce magnetic fields in the same direction at \(P\) (perpendicular to the plane of the wire).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic field due to a straight current-carrying segment at a perpendicular distance \(r_\perp\):<br/>\[B_{\text{seg}} = \frac{\mu_0 I}{4\pi r_\perp} (\sin\theta_1 + \sin\theta_2)\]<br/>where \(\theta_1\) and \(\theta_2\) are the angles subtended by the two ends of the segment at \(P\) measured from the perpendicular.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The perpendicular distance from \(P\) to either semi-infinite segment is:<br/>\[r_\perp = d \sin 60^\circ = \frac{\sqrt{3}}{2} d\]<br/>Since the angle at the bend is \(60^\circ &lt; 90^\circ\), the foot of the perpendicular from \(P\) falls on the wire itself. Thus, for each semi-infinite segment, the angles from the perpendicular to the two ends are:<br/>\[\theta_1 = 90^\circ \quad \text{(infinite end)}, \qquad \theta_2 = 90^\circ - 60^\circ = 30^\circ \quad \text{(bend end)}\]<br/>Magnetic field due to one segment:<br/>\[B_1 = \frac{\mu_0 I}{4\pi \left(\frac{\sqrt{3}}{2} d\right)} (\sin 90^\circ + \sin 30^\circ) = \frac{\mu_0 I}{2\sqrt{3}\pi d} \left(1 + \frac{1}{2}\right) = \frac{\sqrt{3}\mu_0 I}{4\pi d}\]<br/>Since both segments contribute equally in the same direction:<br/>\[B = 2 B_1 = 2 \times \frac{\sqrt{3}\mu_0 I}{4\pi d} = \frac{\sqrt{3}\mu_0 I}{2\pi d}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>In the limiting case where the bending angle approaches \(180^\circ\) (straight wire), replacing \(60^\circ\) with \(90^\circ\) gives \(\theta_2 = 0^\circ\), \(r_\perp = d\), and \(B = \frac{\mu_0 I}{2\pi d}\), as expected. Therefore, the magnetic field at \(P\) is \(\frac{\sqrt{3}\mu_0 I}{2\pi d}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>দীর্ঘ পরিবাহী তারে তড়িৎ প্রবাহ = \(I\)।<br/>তারটির বাঁকের কোণ = \(120^\circ\)।<br/>বিন্দু \(P\) কোণের সমদ্বিখণ্ডকের ওপর ভাঁজ থেকে \(d\) দূরত্বে অবস্থিত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>তারটি দুটি অর্ধ-অসীম সরল অংশ নিয়ে গঠিত। প্রতিটি অংশ সমদ্বিখণ্ডকের সাথে \(\alpha = \frac{120^\circ}{2} = 60^\circ\) কোণ করে। ডানহাতের বৃদ্ধাঙ্গুষ্ঠ নিয়ম অনুযায়ী উভয় অংশই \(P\) বিন্দুতে একই দিকে (তলের লম্ব দিকে) চৌম্বক ক্ষেত্র সৃষ্টি করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(r_\perp\) লম্ব দূরত্বে কোনো সোজা তড়িৎবাহী তারের জন্য চৌম্বক ক্ষেত্র:<br/>\[B_{\text{seg}} = \frac{\mu_0 I}{4\pi r_\perp} (\sin\theta_1 + \sin\theta_2)\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(P\) বিন্দু থেকে প্রতিটি অংশের লম্ব দূরত্ব:<br/>\[r_\perp = d \sin 60^\circ = \frac{\sqrt{3}}{2} d\]<br/>প্রতিটি অর্ধ-অসীম অংশের দুই প্রান্তের কোণ:<br/>\[\theta_1 = 90^\circ, \qquad \theta_2 = 90^\circ - 60^\circ = 30^\circ\]<br/>একটি অংশের জন্য চৌম্বক ক্ষেত্র:<br/>\[B_1 = \frac{\mu_0 I}{4\pi \left(\frac{\sqrt{3}}{2} d\right)} (\sin 90^\circ + \sin 30^\circ) = \frac{\mu_0 I}{2\sqrt{3}\pi d} \left(1 + \frac{1}{2}\right) = \frac{\sqrt{3}\mu_0 I}{4\pi d}\]<br/>দুটি অংশের সম্মিলিত চৌম্বক ক্ষেত্র:<br/>\[B = 2 B_1 = \frac{\sqrt{3}\mu_0 I}{2\pi d}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বাঁকের কোণ \(180^\circ\) (সোজা তার) হলে সূত্রটি \(\frac{\mu_0 I}{2\pi d}\) দেয়, যা সঠিক। সুতরাং, \(P\) বিন্দুতে চৌম্বক ক্ষেত্র \(B\) হল \(\frac{\sqrt{3}\mu_0 I}{2\pi d}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3\mu_0 I}{2\pi d}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\mu_0 I}{2\pi d}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\mu_0 I}{\sqrt{3}\pi d}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}\mu_0 I}{2\pi d}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q53 - Potential difference across parallel batteries</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A circuit consists of three batteries of emf \(E_1 = 1\text{ V}\), \(E_2 = 2\text{ V}\) and \(E_3 = 3\text{ V}\) and internal resistances \(1\ \Omega\), \(2\ \Omega\) and \(1\ \Omega\) respectively which are connected in parallel as shown in the figure. The potential difference between points \(P\) and \(Q\) is</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Parallel batteries circuit diagram" /></p><hr/><p>চিত্রে প্রদর্শিত তিনটি তড়িৎকোষের তড়িচ্চালক বল \(E_1 = 1\text{ V}\), \(E_2 = 2\text{ V}\) ও \(E_3 = 3\text{ V}\) এবং এদের আভ্যন্তরীণ রোধ যথাক্রমে \(1\ \Omega\), \(2\ \Omega\) ও \(1\ \Omega\)। এগুলিকে চিত্রানুযায়ী সমান্তরাল সমবায়ে যুক্ত করা হয়েছে। এ ক্ষেত্রে \(P\) এবং \(Q\) বিন্দুর মধ্যে বিভব প্রভেদ হবে</p><p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Parallel batteries circuit diagram" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Battery 1: \(E_1 = 1\text{ V}\), \(r_1 = 1\ \Omega\).<br/>Battery 2: \(E_2 = 2\text{ V}\), \(r_2 = 2\ \Omega\).<br/>Battery 3: \(E_3 = 3\text{ V}\), \(r_3 = 1\ \Omega\).<br/>All three batteries are connected in parallel between points \(P\) and \(Q\) with identical polarity (positive terminals connected to \(P\) and negative terminals connected to \(Q\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No external load is connected between \(P\) and \(Q\), so the potential difference \(V_{PQ}\) equals the equivalent emf \(E_{\text{eq}}\) of the parallel combination.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equivalent emf of cells connected in parallel with the same polarity (Millman's theorem):<br/>\[E_{\text{eq}} = \frac{\frac{E_1}{r_1} + \frac{E_2}{r_2} + \frac{E_3}{r_3}}{\frac{1}{r_1} + \frac{1}{r_2} + \frac{1}{r_3}}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given values:<br/>\[V_{PQ} = \frac{\frac{1}{1} + \frac{2}{2} + \frac{3}{1}}{\frac{1}{1} + \frac{1}{2} + \frac{1}{1}}\]<br/>\[V_{PQ} = \frac{1 + 1 + 3}{1 + 0.5 + 1} = \frac{5}{2.5} = 2.0\text{ V}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The potential difference \(2.0\text{ V}\) lies between the smallest emf (\(1\text{ V}\)) and the largest emf (\(3\text{ V}\)), and since \(E_2 = 2.0\text{ V}\), no current flows through the middle branch. Therefore, the potential difference between points \(P\) and \(Q\) is \(2.0\text{ V}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রথম কোষ: \(E_1 = 1\text{ V}\), \(r_1 = 1\ \Omega\)।<br/>দ্বিতীয় কোষ: \(E_2 = 2\text{ V}\), \(r_2 = 2\ \Omega\)।<br/>তৃতীয় কোষ: \(E_3 = 3\text{ V}\), \(r_3 = 1\ \Omega\)।<br/>তিনটি কোষই \(P\) এবং \(Q\) বিন্দুর মধ্যে একই মেরুতায় সমান্তরাল সমবায়ে যুক্ত (ধনাত্মক মেরু \(P\)-এর দিকে এবং ঋণাত্মক মেরু \(Q\)-এর দিকে)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>\(P\) ও \(Q\)-এর মধ্যে কোনো বহিঃস্থ রোধ না থাকায় বিভব প্রভেদ \(V_{PQ}\) সমান্তরাল সমবায়ের তুল্য তড়িচ্চালক বল \(E_{\text{eq}}\)-এর সমান।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একই মেরুতায় সমান্তরাল সমবায়ে যুক্ত কোষগুলির তুল্য তড়িচ্চালক বল (মিলম্যানের উপপাদ্য):<br/>\[E_{\text{eq}} = \frac{\frac{E_1}{r_1} + \frac{E_2}{r_2} + \frac{E_3}{r_3}}{\frac{1}{r_1} + \frac{1}{r_2} + \frac{1}{r_3}}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রদত্ত মানগুলি বসিয়ে পাই:<br/>\[V_{PQ} = \frac{\frac{1}{1} + \frac{2}{2} + \frac{3}{1}}{\frac{1}{1} + \frac{1}{2} + \frac{1}{1}}\]<br/>\[V_{PQ} = \frac{1 + 1 + 3}{1 + 0.5 + 1} = \frac{5}{2.5} = 2.0\text{ V}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বিভব প্রভেদ \(2.0\text{ V}\) সর্বনিম্ন (\(1\text{ V}\)) ও সর্বোচ্চ (\(3\text{ V}\)) তড়িচ্চালক বলের মধ্যবর্তী এবং মাঝের শাখায় কোনো প্রবাহ থাকে না। সুতরাং, \(P\) এবং \(Q\) বিন্দুর মধ্যে বিভব প্রভেদ হবে \(2.0\text{ V}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1.0\text{ V}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2.0\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2.2\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3.0\text{ V}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q54 - Specific heat of oil using electric heater</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A \(10\text{ Watt}\) electric heater is used to heat a container filled with \(0.5\text{ kg}\) of water. It is found that the temperature of water and the container rises by \(3^{\circ}\text{ K}\) in \(15\text{ minutes}\). The container is then emptied, dried and filled with \(2\text{ kg}\) of oil. The same heater now raises the temperature of container-oil system by \(2^{\circ}\text{ K}\) in \(20\text{ minutes}\). Assuming that there is no heat loss in the process and the specific heat of water as \(4200\text{ Jkg}^{-1}\text{ K}^{-1}\), the specific heat of oil in the same unit is equal to</p><hr/><p>একটি পাত্রে \(0.5\text{ kg}\) জল রেখে তাকে \(10\text{ W}\) -এর একটি বৈদ্যুতিক হিটারের সাহায্যে গরম করা হল। দেখা গেল যে জল ও পাত্রের তাপমাত্রা \(15\text{ মিনিটে}\) \(3^{\circ}\text{ K}\) বৃদ্ধি পেয়েছে। ঐ পাত্রকে তারপর খালি ও শুষ্ক করে সেখানে \(2\text{ kg}\) তেল নেওয়া হল। এবার ঐ একই হিটার \(20\text{ মিনিটে}\) তেল ও পাত্রের তাপমাত্রা \(2^{\circ}\text{ K}\) বৃদ্ধি করল। যদি ধরে নেওয়া যায় যে কোন তাপের অপচয় হয় নি এবং জলের আপেক্ষিক তাপ \(4200\text{ Jkg}^{-1}\text{ K}^{-1}\) হয়, তা হলে একই এককে তেলের আপেক্ষিক তাপ হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Power of the electric heater, \(P = 10\text{ W}\).<br/>First case (water + container): mass of water \(m_w = 0.5\text{ kg}\), specific heat of water \(s_w = 4200\text{ J kg}^{-1}\text{K}^{-1}\), temperature rise \(\Delta T_1 = 3\text{ K}\), time \(t_1 = 15\text{ min} = 900\text{ s}\).<br/>Second case (oil + container): mass of oil \(m_{\text{oil}} = 2\text{ kg}\), temperature rise \(\Delta T_2 = 2\text{ K}\), time \(t_2 = 20\text{ min} = 1200\text{ s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>There is no heat loss to the surroundings. Let \(C\) be the thermal capacity (water equivalent times \(s_w\)) of the container in \(\text{J K}^{-1}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Energy conservation:<br/>\[P t = (C + m s) \Delta T\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the water-container system:<br/>\[10 \times 900 = (C + 0.5 \times 4200) \times 3\]<br/>\[9000 = (C + 2100) \times 3 \implies C + 2100 = 3000 \implies C = 900\text{ J K}^{-1}\]<br/>For the oil-container system:<br/>\[10 \times 1200 = (C + 2 s_{\text{oil}}) \times 2\]<br/>\[12000 = (900 + 2 s_{\text{oil}}) \times 2 \implies 900 + 2 s_{\text{oil}} = 6000\]<br/>\[2 s_{\text{oil}} = 5100 \implies s_{\text{oil}} = 2550\text{ J kg}^{-1}\text{K}^{-1} = 2.55 \times 10^3\text{ J kg}^{-1}\text{K}^{-1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Specific heat of oil (\(2550\text{ J kg}^{-1}\text{K}^{-1}\)) is smaller than that of water (\(4200\text{ J kg}^{-1}\text{K}^{-1}\)), which is physically realistic for common oils. Therefore, the specific heat of oil is \(2.55 \times 10^3\text{ J kg}^{-1}\text{K}^{-1}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বৈদ্যুতিক হিটারের ক্ষমতা, \(P = 10\text{ W}\)।<br/>প্রথম ক্ষেত্র (জল + পাত্র): জলের ভর \(m_w = 0.5\text{ kg}\), জলের আপেক্ষিক তাপ \(s_w = 4200\text{ J kg}^{-1}\text{K}^{-1}\), তাপমাত্রা বৃদ্ধি \(\Delta T_1 = 3\text{ K}\), সময় \(t_1 = 15\text{ min} = 900\text{ s}\)।<br/>দ্বিতীয় ক্ষেত্র (তেল + পাত্র): তেলের ভর \(m_{\text{oil}} = 2\text{ kg}\), তাপমাত্রা বৃদ্ধি \(\Delta T_2 = 2\text{ K}\), সময় \(t_2 = 20\text{ min} = 1200\text{ s}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>পরিবেশে কোনো তাপের অপচয় হয় না। ধরি, পাত্রটির তাপগ্রাহিতা \(C\) (\(\text{J K}^{-1}\) এককে)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>শক্তির সংরক্ষণ সূত্র অনুযায়ী:<br/>\[P t = (C + m s) \Delta T\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>জল ও পাত্রের ক্ষেত্রে:<br/>\[10 \times 900 = (C + 0.5 \times 4200) \times 3\]<br/>\[9000 = (C + 2100) \times 3 \implies C + 2100 = 3000 \implies C = 900\text{ J K}^{-1}\]<br/>তেল ও পাত্রের ক্ষেত্রে:<br/>\[10 \times 1200 = (C + 2 s_{\text{oil}}) \times 2\]<br/>\[12000 = (900 + 2 s_{\text{oil}}) \times 2 \implies 900 + 2 s_{\text{oil}} = 6000\]<br/>\[2 s_{\text{oil}} = 5100 \implies s_{\text{oil}} = 2550\text{ J kg}^{-1}\text{K}^{-1} = 2.55 \times 10^3\text{ J kg}^{-1}\text{K}^{-1}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>তেলের আপেক্ষিক তাপ (\(2550\text{ J kg}^{-1}\text{K}^{-1}\)) জলের চেয়ে কম, যা বাস্তবসম্মত। সুতরাং, তেলের আপেক্ষিক তাপ হবে \(2.55 \times 10^3\text{ J kg}^{-1}\text{K}^{-1}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1.50 \times 10^3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2.55 \times 10^3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3.00 \times 10^3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5.10 \times 10^3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q55 - Focal length of concave lens in contact with convex lens</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An object is placed \(30\text{ cm}\) away from a convex lens of focal length \(10\text{ cm}\) and a sharp image is formed on a screen. Now a concave lens is placed in contact with the convex lens. The screen now has to be moved by \(45\text{ cm}\) to get a sharp image again. The magnitude of focal length of the concave lens is (in cm)</p><hr/><p>\(10\text{ cm}\) ফোকাস দূরত্ব বিশিষ্ট একটি উত্তল লেন্সের থেকে \(30\text{ cm}\) দূরত্বে একটি বস্তুর স্পষ্ট প্রতিবিম্ব একটি পর্দায় গঠিত হল। এখন একটি অবতল লেন্সকে ঐ উত্তল লেন্সকে স্পর্শ করে রাখা হল এবং এ ক্ষেত্রে পর্দাটিকে \(45\text{ cm}\) সরিয়ে ঐ একই বস্তুর স্পষ্ট প্রতিবিম্বকে ধরা গেল। ঐ অবতল লেন্সের ফোকাস দূরত্বের মান \(\text{cm}\) এককে হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Object distance, \(u = -30\text{ cm}\).<br/>Focal length of the convex lens, \(f_1 = +10\text{ cm}\).<br/>Shift in screen position after placing the concave lens in contact = \(45\text{ cm}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian sign convention is used. Because a diverging (concave) lens reduces the converging power of the combination, the real image shifts farther away from the lens, so \(v_2 = v_1 + 45\text{ cm}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Thin lens formula: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\).<br/>Equivalent focal length \(F\) of two thin lenses in contact: \(\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the initial image distance \(v_1\) with only the convex lens:<br/>\[\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{10} \implies \frac{1}{v_1} = \frac{1}{10} - \frac{1}{30} = \frac{2}{30} = \frac{1}{15} \implies v_1 = +15\text{ cm}\]<br/>When the concave lens is placed in contact, the new image distance is:<br/>\[v_2 = 15\text{ cm} + 45\text{ cm} = +60\text{ cm}\]<br/>Find the focal length \(F\) of the lens combination:<br/>\[\frac{1}{F} = \frac{1}{v_2} - \frac{1}{u} = \frac{1}{60} - \frac{1}{-30} = \frac{1}{60} + \frac{2}{60} = \frac{3}{60} = \frac{1}{20}\text{ cm}^{-1}\]<br/>Now solve for \(f_2\):<br/>\[\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2} \implies \frac{1}{20} = \frac{1}{10} + \frac{1}{f_2} \implies \frac{1}{f_2} = \frac{1}{20} - \frac{1}{10} = -\frac{1}{20}\text{ cm}^{-1}\]<br/>Thus, \(f_2 = -20\text{ cm}\), so its magnitude is \(20\text{ cm}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The negative sign confirms the second lens is concave (diverging), and since \(|f_2| = 20\text{ cm} &gt; f_1 = 10\text{ cm}\), the combination remains converging (\(F = +20\text{ cm} &gt; 0\)), forming a real image on the screen. Therefore, the magnitude of focal length of the concave lens is \(20\text{ cm}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বস্তুর দূরত্ব, \(u = -30\text{ cm}\)।<br/>উত্তল লেন্সের ফোকাস দূরত্ব, \(f_1 = +10\text{ cm}\)।<br/>অবতল লেন্সটি সংস্পর্শে রাখার পর পর্দার সরণ = \(45\text{ cm}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>কার্তেসীয় চিহ্নের প্রথা ব্যবহৃত হয়েছে। অবতল লেন্স সমবায়ের অভিসারী ক্ষমতা কমিয়ে দেয় বলে সদবিম্বটি আরও দূরে সরে যায়, অর্থাৎ \(v_2 = v_1 + 45\text{ cm}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পাতলা লেন্সের সূত্র: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\)।<br/>সংস্পর্শে থাকা দুটি পাতলা লেন্সের তুল্য ফোকাস দূরত্ব: \(\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রথমে কেবল উত্তল লেন্সের জন্য প্রতিবিম্বের দূরত্ব \(v_1\) নির্ণয় করি:<br/>\[\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{10} \implies \frac{1}{v_1} = \frac{1}{10} - \frac{1}{30} = \frac{1}{15} \implies v_1 = +15\text{ cm}\]<br/>অবতল লেন্সটি যুক্ত করার পর নতুন প্রতিবিম্বের দূরত্ব:<br/>\[v_2 = 15\text{ cm} + 45\text{ cm} = +60\text{ cm}\]<br/>লেন্স সমবায়ের তুল্য ফোকাস দূরত্ব \(F\):<br/>\[\frac{1}{F} = \frac{1}{v_2} - \frac{1}{u} = \frac{1}{60} - \frac{1}{-30} = \frac{1}{60} + \frac{2}{60} = \frac{1}{20}\text{ cm}^{-1}\]<br/>এখান থেকে \(f_2\) নির্ণয় করি:<br/>\[\frac{1}{20} = \frac{1}{10} + \frac{1}{f_2} \implies \frac{1}{f_2} = \frac{1}{20} - \frac{1}{10} = -\frac{1}{20}\text{ cm}^{-1} \implies f_2 = -20\text{ cm}\]<br/>সুতরাং, ফোকাস দূরত্বের মান \(20\text{ cm}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>ঋণাত্মক চিহ্ন প্রমাণ করে দ্বিতীয় লেন্সটি অবতল এবং \(|f_2| &gt; f_1\) হওয়ায় সমবায়টি অভিসারী থাকে এবং পর্দায় সদবিম্ব গঠিত হয়। সুতরাং, অবতল লেন্সের ফোকাস দূরত্বের মান হল \(20\text{ cm}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>72</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>60</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>36</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>20</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT3_Q56 - Parallel-plate capacitor half-filled with dielectric</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Half of the space between the plates of a parallel-plate capacitor is filled with a dielectric material of dielectric constant \(K\). The remaining half contains air as shown in the figure. The capacitor is now given a charge \(Q\). Then</p><p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Half-filled dielectric capacitor diagram" /></p><hr/><p>একটি সমান্তরাল পাত ধারকের পাতদুটির মধ্যবর্তী অংশের অর্ধেক \(K\) পরাবৈদ্যুতিক ধ্রুবক বিশিষ্ট উপাদান দিয়ে ভর্তি করা হয়েছে এবং বাকী অংশে রয়েছে বায়ু (চিত্রে দেখ)। ধারকে এখন \(Q\) আধান সরবরাহ করা হল। এ ক্ষেত্রে</p><p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Half-filled dielectric capacitor diagram" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total plate area = \(A\), plate separation = \(d\).<br/>Half the area (\(A/2\)) is filled with a dielectric of constant \(K\), and the other half (\(A/2\)) contains air (\(K_{\text{air}} = 1\)).<br/>Total charge given to the capacitor = \(Q\).<br/>Capacitance without the dielectric: \(C_0 = \frac{\epsilon_0 A}{d}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the two halves share the same pair of conducting plates, both halves are at the same potential difference \(V\) and act as two capacitors connected in parallel.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Capacitance of the dielectric-filled half: \(C_1 = \frac{K \epsilon_0 (A/2)}{d} = \frac{K C_0}{2}\).<br/>Capacitance of the air-filled half: \(C_2 = \frac{\epsilon_0 (A/2)}{d} = \frac{C_0}{2}\).<br/>For capacitors in parallel: \(C_{\text{eq}} = C_1 + C_2\), \(Q = (C_1 + C_2) V\), and electric field \(E = \frac{V}{d}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Equivalent capacitance:<br/>\[C_{\text{eq}} = C_1 + C_2 = \frac{K C_0}{2} + \frac{C_0}{2} = (1 + K)\frac{C_0}{2}\]<br/>2. Electric field in both regions:<br/>Since \(V\) and \(d\) are identical for both halves, the electric field \(E = \frac{V}{d}\) is the same in both the dielectric-filled and air-filled regions.<br/>3. Charge distribution:<br/>The potential difference is \(V = \frac{Q}{C_{\text{eq}}} = \frac{2Q}{(1 + K)C_0}\).<br/>Charge on the air-filled half:<br/>\[Q_{\text{air}} = C_2 V = \frac{C_0}{2} \cdot \frac{2Q}{(1 + K)C_0} = \frac{Q}{K + 1}\]<br/>Charge on the dielectric-filled half:<br/>\[Q_{\text{diel}} = C_1 V = \frac{K Q}{K + 1}\]<br/>Since \(Q_{\text{diel}} \neq Q_{\text{air}}\) (for \(K \neq 1\)) and both halves have equal area \(A/2\), the surface charge densities \(\sigma = \frac{Q_{\text{half}}}{A/2}\) on the two halves of each plate (including the bottom plate) are unequal.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(Q_{\text{air}} + Q_{\text{diel}} = \frac{Q}{K+1} + \frac{KQ}{K+1} = Q\). Therefore, the correct statements are that the charge densities on the two halves of the bottom plate are unequal, the charge on the half of the top plate above the air-filled part is \(\frac{Q}{K+1}\), and the capacitance of the capacitor is \((1 + K)\frac{C_0}{2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>পাতের মোট ক্ষেত্রফল = \(A\), পাত দুটির মধ্যবর্তী দূরত্ব = \(d\)।<br/>অর্ধেক ক্ষেত্রফল (\(A/2\)) \(K\) পরাবৈদ্যুতিক ধ্রুবক বিশিষ্ট মাধ্যম দ্বারা এবং বাকি অর্ধেক (\(A/2\)) বায়ু দ্বারা পূর্ণ।<br/>ধারকে সরবরাহকৃত মোট আধান = \(Q\)।<br/>পরাবৈদ্যুতিক মাধ্যম ছাড়া ধারকত্ব: \(C_0 = \frac{\epsilon_0 A}{d}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>উভয় অর্ধাংশ একই পরিবাহী পাতের সাথে যুক্ত থাকায় উভয়ের বিভব প্রভেদ \(V\) সমান, অর্থাৎ এরা সমান্তরাল সমবায়ে যুক্ত দুটি ধারকের মতো আচরণ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পরাবৈদ্যুতিক পূর্ণ অর্ধাংশের ধারকত্ব: \(C_1 = \frac{K \epsilon_0 (A/2)}{d} = \frac{K C_0}{2}\)।<br/>বায়ুপূর্ণ অর্ধাংশের ধারকত্ব: \(C_2 = \frac{\epsilon_0 (A/2)}{d} = \frac{C_0}{2}\)।<br/>সমান্তরাল সমবায়ের ক্ষেত্রে: \(C_{\text{eq}} = C_1 + C_2\), \(Q = (C_1 + C_2) V\) এবং তড়িৎ ক্ষেত্র \(E = \frac{V}{d}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>১. তুল্য ধারকত্ব:<br/>\[C_{\text{eq}} = C_1 + C_2 = \frac{K C_0}{2} + \frac{C_0}{2} = (1 + K)\frac{C_0}{2}\]<br/>২. উভয় অংশে তড়িৎ ক্ষেত্র:<br/>যেহেতু \(V\) এবং \(d\) উভয় অংশে সমান, তাই পরাবৈদ্যুতিক ও বায়ুপূর্ণ উভয় অংশেই তড়িৎ ক্ষেত্র \(E = \frac{V}{d}\) সমান।<br/>৩. আধান বণ্টন:<br/>বিভব প্রভেদ \(V = \frac{Q}{C_{\text{eq}}} = \frac{2Q}{(1 + K)C_0}\)।<br/>বায়ুপূর্ণ অংশের পাতের আধান:<br/>\[Q_{\text{air}} = C_2 V = \frac{C_0}{2} \cdot \frac{2Q}{(1 + K)C_0} = \frac{Q}{K + 1}\]<br/>পরাবৈদ্যুতিক অংশের পাতের আধান:<br/>\[Q_{\text{diel}} = C_1 V = \frac{K Q}{K + 1}\]<br/>যেহেতু \(Q_{\text{diel}} \neq Q_{\text{air}}\) এবং উভয় অংশের ক্ষেত্রফল সমান (\(A/2\)), তাই নীচের পাতের দুটি অর্ধাংশের আধান-ঘনত্ব অসমান।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(Q_{\text{air}} + Q_{\text{diel}} = Q\)। সুতরাং, নীচের পাতের দুটি অর্ধাংশের আধান-ঘনত্ব অসমান, উপরের পাতের বায়ুপূর্ণ অংশের উপরের অর্ধাংশে আধান \(\frac{Q}{K+1}\) এবং ধারকটির ধারকত্ব \((1 + K)\frac{C_0}{2}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>electric field in the dielectric-filled region is higher than that in the air-filled region</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>on the two halves of the bottom plate the charge densities are unequal</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>charge on the half of the top plate above the air-filled part is \(\frac{Q}{K+1}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>capacitance of the capacitor shown above is \((1 + K)\frac{C_0}{2}\), where \(C_0\) is the capacitance of the same capacitor with the dielectric removed.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT3_Q57 - Ideal diatomic gas heated at constant pressure in adiabatic cylinder</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A heating element of resistance \(r\) is fitted inside an adiabatic cylinder which carries a frictionless piston of mass \(m\) and cross-section \(A\) as shown in diagram. The cylinder contains one mole of an ideal diatomic gas. The current flows through the element such that the temperature rises with time \(t\) as \(\Delta T = \alpha t + \frac{1}{2}\beta t^2\) (\(\alpha\) and \(\beta\) are constants), while pressure remains constant. The atmospheric pressure above the piston is \(P_0\). Then</p><p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="Adiabatic cylinder with piston and heating resistor" /></p><hr/><p>তাপরুদ্ধ একটি চোঙের সঙ্গে \(A\) প্রস্থচ্ছেদ ও \(m\) ভর বিশিষ্ট একটি ঘর্ষণহীন পিস্টন যুক্ত করা হয়েছে। চোঙের মধ্যে চিত্রানুযায়ী \(r\) রোধবিশিষ্ট একটি রোধক তাপ সরবরাহের জন্য রাখা আছে। এই চোঙটির মধ্যে এক মোল আদর্শ দ্বিপরমাণুক গ্যাস রয়েছে। রোধকটির মধ্য দিয়ে বিদ্যুৎ প্রবাহ পাঠালে সময়ের (\(t\)) সঙ্গে তাপমাত্রার পরিবর্তন \(\Delta T = \alpha t + \frac{1}{2}\beta t^2\) সম্পর্কানুযায়ী ঘটে এবং চাপ অপরিবর্তিত থাকে (\(\alpha\) এবং \(\beta\) দুটি ধ্রুবক সংখ্যা)। যদি পিস্টনের উপর বায়ুমণ্ডলের চাপ \(P_0\) হয় তবে</p><p><img src="@@PLUGINFILE@@/img-23.jpeg" alt="Adiabatic cylinder with piston and heating resistor" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles, \(n = 1\text{ mol}\) of an ideal diatomic gas.<br/>Temperature rise with time: \(\Delta T = \alpha t + \frac{1}{2}\beta t^2\).<br/>Constant pressure of the gas: \(P = P_0 + \frac{mg}{A}\).<br/>Resistance of heating element = \(r\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For an ideal diatomic gas (neglecting vibrational modes at ordinary temperatures), \(C_V = \frac{5}{2} R\) and \(C_P = \frac{7}{2} R\). The cylinder walls and piston are adiabatic, so all electrical energy dissipated in \(r\) goes into heating the gas at constant pressure.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rate of change of temperature: \(\frac{dT}{dt} = \frac{d(\Delta T)}{dt} = \alpha + \beta t\).<br/>Rate of increase of internal energy: \(\frac{dU}{dt} = n C_V \frac{dT}{dt}\).<br/>First law at constant pressure: \(I^2 r = \frac{dQ}{dt} = n C_P \frac{dT}{dt}\).<br/>Ideal gas law: \(P V = n R T \implies P A \Delta x = R \Delta T\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Rate of increase in internal energy:<br/>\[\frac{dU}{dt} = 1 \cdot \left(\frac{5}{2} R\right) (\alpha + \beta t) = \frac{5}{2} R (\alpha + \beta t)\]<br/>2. Current flowing in the heating element:<br/>\[I^2 r = n C_P \frac{dT}{dt} = \frac{7}{2} R (\alpha + \beta t) \implies I = \sqrt{\frac{7}{2r} R (\alpha + \beta t)}\]<br/>3. Motion of the piston:<br/>Displacement of the piston is:<br/>\[\Delta x = \frac{R}{P A} \Delta T = \frac{R}{P A}\left(\alpha t + \frac{1}{2}\beta t^2\right)\]<br/>Differentiating twice with respect to time \(t\):<br/>\[v = \frac{d(\Delta x)}{dt} = \frac{R}{P A}(\alpha + \beta t), \qquad a = \frac{dv}{dt} = \frac{R \beta}{P A} = \text{constant}\]<br/>Thus, the piston moves upwards with constant acceleration.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The rate of increase in internal energy is \(\frac{5}{2}R(\alpha + \beta t)\), and the piston moves upwards with constant acceleration \(\frac{R\beta}{PA}\). The current depends on \(C_P = \frac{7}{2}R\) rather than \(C_V = \frac{5}{2}R\). Therefore, the correct statements are that the rate of increase in internal energy is \(\frac{5}{2}R(\alpha + \beta t)\) and the piston moves upwards with constant acceleration.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আদর্শ দ্বিপরমাণুক গ্যাসের মোল সংখ্যা, \(n = 1\text{ mol}\)।<br/>সময়ের সাথে তাপমাত্রার পরিবর্তন: \(\Delta T = \alpha t + \frac{1}{2}\beta t^2\)।<br/>গ্যাসের স্থির চাপ: \(P = P_0 + \frac{mg}{A}\)।<br/>তাপ উৎপাদক রোধকের রোধ = \(r\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>আদর্শ দ্বিপরমাণুক গ্যাসের ক্ষেত্রে \(C_V = \frac{5}{2} R\) এবং \(C_P = \frac{7}{2} R\)। চোঙ ও পিস্টন তাপরুদ্ধ হওয়ায় রোধকে উৎপন্ন সম্পূর্ণ তড়িৎ তাপ স্থির চাপে গ্যাসকে উত্তপ্ত করতে ব্যবহৃত হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>তাপমাত্রা বৃদ্ধির হার: \(\frac{dT}{dt} = \alpha + \beta t\)।<br/>অভ্যন্তরীণ শক্তি বৃদ্ধির হার: \(\frac{dU}{dt} = n C_V \frac{dT}{dt}\)।<br/>স্থির চাপে তাপগতিবিদ্যার প্রথম সূত্র: \(I^2 r = \frac{dQ}{dt} = n C_P \frac{dT}{dt}\)।<br/>আদর্শ গ্যাস সূত্র: \(P V = n R T \implies P A \Delta x = R \Delta T\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>১. অভ্যন্তরীণ শক্তি বৃদ্ধির হার:<br/>\[\frac{dU}{dt} = 1 \cdot \left(\frac{5}{2} R\right) (\alpha + \beta t) = \frac{5}{2} R (\alpha + \beta t)\]<br/>২. রোধকের মধ্য দিয়ে প্রবাহমাত্রা:<br/>\[I^2 r = n C_P \frac{dT}{dt} = \frac{7}{2} R (\alpha + \beta t) \implies I = \sqrt{\frac{7}{2r} R (\alpha + \beta t)}\]<br/>৩. পিস্টনের গতি:<br/>পিস্টনের সরণ:<br/>\[\Delta x = \frac{R}{P A}\left(\alpha t + \frac{1}{2}\beta t^2\right)\]<br/>সময়ের সাপেক্ষে দুবার অবকলন করে পাই:<br/>\[v = \frac{R}{P A}(\alpha + \beta t), \qquad a = \frac{dv}{dt} = \frac{R \beta}{P A} = \text{ধ্রুবক}\]<br/>সুতরাং, পিস্টনটি উপরের দিকে সমত্বরণে উঠতে থাকে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অভ্যন্তরীণ শক্তি বৃদ্ধির হার \(\frac{5}{2}R(\alpha + \beta t)\) এবং পিস্টনটি উপরের দিকে সমত্বরণে উঠতে থাকে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the rate of increase in internal energy is \(\frac{5}{2}R(\alpha + \beta t)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the current flowing in the element is \(\sqrt{\frac{5}{2r}R(\alpha + \beta t)}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the piston moves upwards with constant acceleration</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the piston moves upwards with constant speed</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT3_Q58 - Motion of electrons and protons in crossed electric and magnetic fields</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A stream of electrons and protons are directed towards a narrow slit in a screen (see figure). The intervening region has a uniform electric field \(\vec{E}\) (vertically downwards) and a uniform magnetic field \(\vec{B}\) (out of the plane of the figure) as shown. Then</p><p><img src="@@PLUGINFILE@@/img-24.jpeg" alt="Crossed electric and magnetic fields before slit" /></p><hr/><p>একটি পর্দার উপর রাখা একটি সরু রেখাছিদ্রের (slit) দিকে ইলেকট্রন ও প্রোটনের ধারা পাঠানো হচ্ছে (চিত্রে দেখ)। মধ্যবর্তী অঞ্চলে একটি সুষম বৈদ্যুতিক ক্ষেত্র \(\vec{E}\) (উল্লম্ব ভাবে নীচের দিকে) এবং একটি সুষম চুম্বক ক্ষেত্র \(\vec{B}\) (চিত্রের তলের সাপেক্ষে বাইরের দিকের অভিমুখে) কাজ করছে। সে ক্ষেত্রে</p><p><img src="@@PLUGINFILE@@/img-25.jpeg" alt="Crossed electric and magnetic fields before slit" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Electrons (charge \(-e\)) and protons (charge \(+e\)) enter horizontally to the right (\(\vec{v} = v\hat{i}\), with \(v &gt; 0\)) towards a narrow slit.<br/>Uniform electric field \(\vec{E}\) is vertically downwards: \(\vec{E} = -E\hat{j}\) (\(E &gt; 0\)).<br/>Uniform magnetic field \(\vec{B}\) is directed out of the plane of the page: \(\vec{B} = B\hat{k}\) (\(B &gt; 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rightward is \(+\hat{i}\), upward is \(+\hat{j}\), and out of the page is \(+\hat{k}\), forming a right-handed Cartesian coordinate system. Gravitational effects are negligible.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total Lorentz force on a particle of charge \(q\) moving with velocity \(\vec{v}\) is:<br/>\[\vec{F} = q\left(\vec{E} + \vec{v} \times \vec{B}\right)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(\vec{v} \times \vec{B}\):<br/>\[\vec{v} \times \vec{B} = (v\hat{i}) \times (B\hat{k}) = -v B \hat{j}\]<br/>Combine with \(\vec{E} = -E\hat{j}\):<br/>\[^\vec{E} + \vec{v} \times \vec{B} = -(E + vB)\hat{j}\]<br/>Since \(E &gt; 0\), \(B &gt; 0\), and \(v &gt; 0\), the quantity \(E + vB\) is strictly positive and can never vanish.<br/>- For a proton (\(q = +e\)): \(\vec{F}_p = -e(E + vB)\hat{j}\), which is always vertically downwards.<br/>- For an electron (\(q = -e\)): \(\vec{F}_e = +e(E + vB)\hat{j}\), which is always vertically upwards.<br/>Because both forces are non-zero for all speeds \(v\), neither protons nor electrons can travel undeflected to pass through the narrow slit.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since both electric and magnetic forces act in the same vertical direction on each particle (downwards on protons, upwards on electrons), no velocity selector balance is possible. Therefore, neither electrons nor protons will go through the slit irrespective of their speed, and electrons will always be deflected upwards irrespective of their speed.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>ইলেকট্রন (আধান \(-e\)) এবং প্রোটন (আধান \(+e\)) অনুভূমিকভাবে ডানদিকে (\(\vec{v} = v\hat{i}\), \(v &gt; 0\)) একটি সরু রেখাছিদ্রের দিকে গতিশীল।<br/>সুষম তড়িৎ ক্ষেত্র উল্লম্বভাবে নিচের দিকে: \(\vec{E} = -E\hat{j}\) (\(E &gt; 0\))।<br/>সুষম চৌম্বক ক্ষেত্র তলের সাপেক্ষে বাইরের দিকে: \(\vec{B} = B\hat{k}\) (\(B &gt; 0\))।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নের প্রথা</strong><br/>ডানদিক \(+\hat{i}\), উপরদিক \(+\hat{j}\) এবং তলের বাইরের দিক \(+\hat{k}\) ধরা হয়েছে। অভিকর্ষ বল উপেক্ষণীয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(q\) আধানযুক্ত কণার ওপর মোট লরেন্টজ বল:<br/>\[\vec{F} = q\left(\vec{E} + \vec{v} \times \vec{B}\right)\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রথমে \(\vec{v} \times \vec{B}\) নির্ণয় করি:<br/>\[\vec{v} \times \vec{B} = (v\hat{i}) \times (B\hat{k}) = -v B \hat{j}\]<br/>\(\vec{E} = -E\hat{j}\)-এর সাথে যোগ করে পাই:<br/>\[\vec{E} + \vec{v} \times \vec{B} = -(E + vB)\hat{j}\]<br/>যেহেতু \(E &gt; 0\), \(B &gt; 0\) এবং \(v &gt; 0\), তাই \(E + vB\) কখনোই শূন্য হতে পারে না।<br/>- প্রোটনের জন্য (\(q = +e\)): \(\vec{F}_p = -e(E + vB)\hat{j}\), যা সর্বদা উল্লম্বভাবে নিচের দিকে ক্রিয়া করে।<br/>- ইলেকট্রনের জন্য (\(q = -e\)): \(\vec{F}_e = +e(E + vB)\hat{j}\), যা সর্বদা উল্লম্বভাবে উপরের দিকে ক্রিয়া করে।<br/>ফলে যেকোনো দ্রুতির জন্যই কণাগুলি বিচ্যুত হয় এবং রেখাছিদ্র দিয়ে যেতে পারে না।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু তড়িৎ বল ও চৌম্বক বল একই দিকে ক্রিয়া করে (প্রোটনের ক্ষেত্রে নিচের দিকে এবং ইলেকট্রনের ক্ষেত্রে উপরের দিকে), তাই ইলেকট্রন বা প্রোটন কেউই ঐ রেখাছিদ্র দিয়ে যেতে পারবে না, তাদের দ্রুতি যাই হোক না কেন এবং ইলেকট্রনের দ্রুতি যাই হোক না কেন তারা সর্বদাই উপরের দিকে বিচ্যুত হয়ে যাবে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>electrons and protons with speed \(\frac{|\vec{E}|}{|\vec{B}|}\) will pass through the slit.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>protons with speed \(\frac{|\vec{E}|}{|\vec{B}|}\) will pass through the slit, electrons of the same speed will not.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>neither electrons nor protons will go through the slit irrespective of their speed.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>electrons will always be deflected upwards irrespective of their speed.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

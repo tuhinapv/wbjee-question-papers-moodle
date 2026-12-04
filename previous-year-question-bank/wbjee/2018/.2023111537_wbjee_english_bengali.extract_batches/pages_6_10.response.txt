@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q09 - Properties of relations on real numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On the set \(\mathbb{R}\) of real numbers, the relation \(\rho\) is defined by \(x\rho y\), \((x, y) \in \mathbb{R}\).</p><hr/><p>বাস্তব সংখ্যার সেট \(\mathbb{R}\)-এ \(\rho\) একটি সম্বন্ধ যেটিকে সংজ্ঞায়িত করা হয়, \(x\rho y\), \((x, y) \in \mathbb{R}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is reflexive if \(x\rho x\) for all \(x \in \mathbb{R}\), symmetric if \(x\rho y \implies y\rho x\), and transitive if \(x\rho y\) and \(y\rho z \implies x\rho z\).</p>
+<p><strong>Step 2: Evaluation of Each Relation</strong><br/>1. For \(|x - y| < 2\): It is reflexive (\(|x - x| = 0 < 2\)) and symmetric (\(|y - x| = |x - y| < 2\)), so claiming it is not symmetric is false.<br/>2. For \(x - y < 2\): It is not symmetric because \(0 - 5 = -5 < 2\) holds, whereas \(5 - 0 = 5 < 2\) fails.<br/>3. For \(|x| \geq y\): It is not transitive because \(|-1| \geq -2\) and \(|-2| \geq 2\) hold, whereas \(|-1| \geq 2\) fails.<br/>4. For \(x > |y|\):<br/>- Reflexive check: \(0 > |0|\) is false, so it is not reflexive.<br/>- Symmetric check: \(2 > |1|\) holds, whereas \(1 > |2|\) fails, so it is not symmetric.<br/>- Transitive check: If \(x > |y|\) and \(y > |z|\), then since \(|z| \geq 0\), we have \(y > 0\), so \(|y| = y\). Hence \(x > |y| = y > |z|\), which implies \(x > |z|\). Thus it is transitive.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The relation defined by \(x > |y|\) is transitive, but neither reflexive nor symmetric.</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>\(\mathbb{R}\)-এর ওপর একটি সম্বন্ধ \(\rho\) স্বসম হবে যদি সকল \(x \in \mathbb{R}\)-এর জন্য \(x\rho x\) হয়; প্রতিসম হবে যদি \(x\rho y \implies y\rho x\) হয়; এবং সংক্রমণশীল হবে যদি \(x\rho y\) ও \(y\rho z \implies x\rho z\) হয়।</p>
+<p><strong>ধাপ ২: প্রতিটি সম্বন্ধের যাচাই</strong><br/>১. \(|x - y| < 2\)-এর ক্ষেত্রে: এটি স্বসম (\(|x - x| = 0 < 2\)) এবং প্রতিসম (\(|y - x| = |x - y| < 2\)), তাই এটি প্রতিসম নয় বলা ভুল।<br/>২. \(x - y < 2\)-এর ক্ষেত্রে: এটি প্রতিসম নয়, কারণ \(0 - 5 = -5 < 2\) সত্য কিন্তু \(5 - 0 = 5 < 2\) মিথ্যা।<br/>৩. \(|x| \geq y\)-এর ক্ষেত্রে: এটি সংক্রমণশীল নয়, কারণ \(|-1| \geq -2\) এবং \(|-2| \geq 2\) সত্য, কিন্তু \(|-1| \geq 2\) মিথ্যা।<br/>৪. \(x > |y|\)-এর ক্ষেত্রে:<br/>- স্বসমতা: \(0 > |0|\) মিথ্যা, তাই এটি স্বসম নয়।<br/>- প্রতিসমতা: \(2 > |1|\) সত্য কিন্তু \(1 > |2|\) মিথ্যা, তাই এটি প্রতিসম নয়।<br/>- সংক্রমণশীলতা: যদি \(x > |y|\) এবং \(y > |z|\) হয়, তবে যেহেতু \(|z| \geq 0\), তাই \(y > 0\) এবং \(|y| = y\)। ফলে \(x > |y| = y > |z|\), অর্থাৎ \(x > |z|\) সত্য। সুতরাং এটি সংক্রমণশীল।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(x > |y|\) দ্বারা সংজ্ঞায়িত সম্বন্ধটি সংক্রমণশীল, কিন্তু স্বসম বা প্রতিসম নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(|x - y| < 2\) then \(\rho\) is reflexive but neither symmetric nor transitive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(x - y < 2\) then \(\rho\) is reflexive and symmetric but not transitive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(|x| \geq y\) then \(\rho\) is reflexive and transitive but not symmetric</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>if \(x > |y|\) then \(\rho\) is transitive but neither reflexive nor symmetric.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q10 - Injectivity and bijectivity of composite functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f : \mathbb{R} \rightarrow \mathbb{R}\) be defined by \(f(x) = e^x\) and \(g : \mathbb{R} \rightarrow \mathbb{R}\) be defined by \(g(x) = x^2\). The mapping \(g \circ f : \mathbb{R} \rightarrow \mathbb{R}\) be defined by \((g \circ f)(x) = g[f(x)] \ \forall x \in \mathbb{R}\). Then</p><hr/><p>\(f : \mathbb{R} \rightarrow \mathbb{R}\) এমনভাবে সংজ্ঞাত আছে যে \(f(x) = e^x\) ও \(g : \mathbb{R} \rightarrow \mathbb{R}\) এমনভাবে সংজ্ঞাত যে \(g(x) = x^2\) । চিত্রণ \(g \circ f : \mathbb{R} \rightarrow \mathbb{R}\) এমনভাবে সংজ্ঞাত আছে যে \((g \circ f)(x) = g[f(x)]\) সকল \(x \in \mathbb{R}\), এর জন্য। তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(h : \mathbb{R} \to \mathbb{R}\) is injective (one-one) if \(h(x_1) = h(x_2) \implies x_1 = x_2\), surjective (onto) if its range equals \(\mathbb{R}\), and bijective if it is both injective and surjective.</p>
+<p><strong>Step 2: Evaluation of \(f\), \(g\), and \(g \circ f\)</strong><br/>1. \(f(x) = e^x\): Since \(e^x\) is strictly increasing on \(\mathbb{R}\), \(f\) is injective. Its range is \((0, \infty) \neq \mathbb{R}\), so \(f\) is not surjective.<br/>2. \(g(x) = x^2\): Since \(g(-1) = g(1) = 1\), \(g\) is not injective. Its range is \([0, \infty) \neq \mathbb{R}\), so \(g\) is not surjective. Hence \(g\) is not bijective.<br/>3. \((g \circ f)(x) = g(e^x) = (e^x)^2 = e^{2x}\): Since \(e^{2x}\) is strictly increasing on \(\mathbb{R}\), \(g \circ f\) is injective. However, its range is \((0, \infty) \neq \mathbb{R}\), so \(g \circ f\) is not surjective (and thus not bijective).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The composite mapping \(g \circ f\) is injective, while \(g\) is not bijective.</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>একটি অপেক্ষক \(h : \mathbb{R} \to \mathbb{R}\) একেক চিত্রণ (injective) হবে যদি \(h(x_1) = h(x_2) \implies x_1 = x_2\) হয়, উপরিচিত্রণ (surjective) হবে যদি এর পাল্লা \(\mathbb{R}\) হয়, এবং একেক উপরিচিত্রণ (bijective) হবে যদি এটি উভয়ই হয়।</p>
+<p><strong>ধাপ ২: \(f\), \(g\) এবং \(g \circ f\)-এর যাচাই</strong><br/>১. \(f(x) = e^x\): যেহেতু \(e^x\) সর্বদা বর্ধিষ্ণু, তাই \(f\) একেক চিত্রণ। এর পাল্লা \((0, \infty) \neq \mathbb{R}\), তাই এটি উপরিচিত্রণ নয়।<br/>২. \(g(x) = x^2\): যেহেতু \(g(-1) = g(1) = 1\), তাই \(g\) একেক চিত্রণ নয়। এর পাল্লা \([0, \infty) \neq \mathbb{R}\), তাই এটি উপরিচিত্রণও নয়। অতএব \(g\) একেক উপরিচিত্রণ নয়।<br/>৩. \((g \circ f)(x) = g(e^x) = (e^x)^2 = e^{2x}\): যেহেতু \(e^{2x}\) সর্বদা বর্ধিষ্ণু, তাই \(g \circ f\) একেক চিত্রণ। কিন্তু এর পাল্লা \((0, \infty) \neq \mathbb{R}\), তাই এটি উপরিচিত্রণ নয়।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>সংযোজিত চিত্রণ \(g \circ f\) একেক চিত্রণ, কিন্তু \(g\) একেক উপরিচিত্রণ নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g \circ f\) is bijective but \(f\) is not injective</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g \circ f\) is injective and \(g\) is injective</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g \circ f\) is injective but \(g\) is not bijective</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g \circ f\) is surjective and \(g\) is surjective</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q11 - Minimum coin tosses for head probability</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In order to get a head at least once with probability \(\geq 0.9\), the minimum number of times an unbiased coin needs to be tossed is</p><hr/><p>অন্তত একবার হেড পড়ার সম্ভাবনা \(0.9\) বা তার বেশী হওয়ার জন্য একটি পক্ষপাতহীন (unbiased) মুদ্রাকে কমপক্ষে যতবার নিক্ষিপ্ত করতে হবে তার সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An unbiased coin is tossed \(n\) times. The probability of getting at least one head must be \(\geq 0.9\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Each toss is an independent Bernoulli trial with \(P(\text{Head}) = \frac{1}{2}\) and \(P(\text{Tail}) = \frac{1}{2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(P(\text{at least one head}) = 1 - P(\text{no heads}) = 1 - \left(\frac{1}{2}\right)^n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Set up the inequality:<br/>\[1 - \left(\frac{1}{2}\right)^n \geq 0.9\]<br/>\[\left(\frac{1}{2}\right)^n \leq 0.1 = \frac{1}{10}\]<br/>Taking reciprocals:<br/>\[2^n \geq 10\]<br/>Since \(2^3 = 8 < 10\) and \(2^4 = 16 \geq 10\), the smallest positive integer satisfying the inequality is \(n = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 4\), \(1 - \frac{1}{16} = \frac{15}{16} = 0.9375 \geq 0.9\), whereas for \(n = 3\), \(1 - \frac{1}{8} = 0.875 < 0.9\). Thus, the minimum number of tosses required is \(4\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>একটি পক্ষপাতহীন মুদ্রা \(n\) বার নিক্ষেপ করা হলো। অন্তত একবার হেড পাওয়ার সম্ভাবনা \(\geq 0.9\) হতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>প্রতিটি নিক্ষেপ স্বাধীন এবং প্রতি ক্ষেত্রে \(P(\text{Head}) = \frac{1}{2}\) ও \(P(\text{Tail}) = \frac{1}{2}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(P(\text{অন্তত একটি হেড}) = 1 - P(\text{কোনো হেড না পড়া}) = 1 - \left(\frac{1}{2}\right)^n\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>শর্তানুসারে:<br/>\[1 - \left(\frac{1}{2}\right)^n \geq 0.9\]<br/>\[\left(\frac{1}{2}\right)^n \leq 0.1 = \frac{1}{10}\]<br/>অন্যোন্যক নিয়ে পাই:<br/>\[2^n \geq 10\]<br/>যেহেতু \(2^3 = 8 < 10\) এবং \(2^4 = 16 \geq 10\), তাই \(n\)-এর ন্যূনতম অখণ্ড মান হলো \(4\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(n = 4\)-এর জন্য সম্ভাবনা \(1 - \frac{1}{16} = 0.9375 \geq 0.9\), কিন্তু \(n = 3\)-এর জন্য \(0.875 < 0.9\)। সুতরাং কমপক্ষে \(4\) বার নিক্ষেপ করতে হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q12 - Independent events probability of passing tests</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A student appears for tests I, II and III. The student is successful if he passes in tests I, II or I, III. The probabilities of the student passing in tests I, II and III are respectively \(p\), \(q\) and \(\frac{1}{2}\). If the probability of the student to be successful is \(\frac{1}{2}\). Then</p><hr/><p>এক পড়ুয়া নির্বাচনী পরীক্ষা I, II ও III দেয়। পড়ুয়াটি পরীক্ষায় সফল হবে যদি সে I, II পরীক্ষা অথবা I, III পরীক্ষায় সফল হয়। I, II ও III পরীক্ষায় পড়ুয়ার সাফল্যের সম্ভাবনা হল যথাক্রমে \(p\), \(q\) ও \(\frac{1}{2}\)। যদি পড়ুয়ার সাফল্যের সম্ভাবনা \(\frac{1}{2}\) হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(A, B, C\) be the events of passing tests I, II, and III respectively. Given \(P(A) = p\), \(P(B) = q\), \(P(C) = \frac{1}{2}\). The student succeeds if \(A \cap (B \cup C)\) occurs, and \(P(\text{success}) = \frac{1}{2}\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>The outcomes of tests I, II, and III are mutually independent.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For independent events \(A, B, C\):<br/>\(P(A \cap (B \cup C)) = P(A) \cdot P(B \cup C) = P(A)\left[1 - P(B')P(C')\right]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given probabilities:<br/>\[P(\text{success}) = p \left[1 - (1 - q)\left(1 - \frac{1}{2}\right)\right] = \frac{1}{2}\]<br/>\[p \left[1 - \frac{1 - q}{2}\right] = \frac{1}{2}\]<br/>\[p \left(\frac{1 + q}{2}\right) = \frac{1}{2}\]<br/>Multiply both sides by \(2\):<br/>\[p(1 + q) = 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For example, if \(q = 1\), then \(p = \frac{1}{2}\), and \(P(\text{success}) = \frac{1}{2} \cdot 1 = \frac{1}{2}\). Thus, the relation is \(p(1 + q) = 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>ধরি পরীক্ষা I, II এবং III-তে সফল হওয়ার ঘটনা যথাক্রমে \(A, B, C\)। দেওয়া আছে \(P(A) = p\), \(P(B) = q\), \(P(C) = \frac{1}{2}\)। পড়ুয়া সফল হবে যদি \(A \cap (B \cup C)\) ঘটে, এবং \(P(\text{সাফল্য}) = \frac{1}{2}\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>পরীক্ষা I, II এবং III-এর ফলাফল পরস্পর স্বাধীন।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>স্বাধীন ঘটনা \(A, B, C\)-এর জন্য:<br/>\(P(A \cap (B \cup C)) = P(A) \cdot P(B \cup C) = P(A)\left[1 - P(B')P(C')\right]\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত মানগুলি বসিয়ে পাই:<br/>\[P(\text{সাফল্য}) = p \left[1 - (1 - q)\left(1 - \frac{1}{2}\right)\right] = \frac{1}{2}\]<br/>\[p \left[1 - \frac{1 - q}{2}\right] = \frac{1}{2}\]<br/>\[p \left(\frac{1 + q}{2}\right) = \frac{1}{2}\]<br/>উভয় পক্ষকে \(2\) দ্বারা গুণ করে পাই:<br/>\[p(1 + q) = 1\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(q = 1\) হলে \(p = \frac{1}{2}\) হয়, এবং তখন সাফল্যের সম্ভাবনা \(\frac{1}{2} \cdot 1 = \frac{1}{2}\)। সুতরাং, সঠিক সম্পর্কটি হলো \(p(1 + q) = 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p(1+q)=1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(q(1+p)=1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(pq=1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{p}+\frac{1}{q}=1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q13 - General solution of trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\sin 6\theta + \sin 4\theta + \sin 2\theta = 0\), then general value of \(\theta\) is</p><p>(\(n\) is integer)</p><hr/><p>যদি \(\sin 6\theta + \sin 4\theta + \sin 2\theta = 0\) হয়, তবে \(\theta\) র সাধারণ মান হল</p><p>(\(n\) হল পূর্ণসংখ্যা)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the trigonometric equation \(\sin 6\theta + \sin 4\theta + \sin 2\theta = 0\), where \(n\) denotes an arbitrary integer.</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>We group \(\sin 6\theta\) and \(\sin 2\theta\) to factor out \(\sin 4\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sin C + \sin D = 2 \sin\left(\frac{C + D}{2}\right)\cos\left(\frac{C - D}{2}\right)\).<br/>2. \(\sin x = 0 \implies x = n\pi\) (\(n \in \mathbb{Z}\)).<br/>3. \(\cos x = \cos \alpha \implies x = 2n\pi \pm \alpha\) (\(n \in \mathbb{Z}\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Group the first and third terms:<br/>\[(\sin 6\theta + \sin 2\theta) + \sin 4\theta = 0\]<br/>\[2 \sin 4\theta \cos 2\theta + \sin 4\theta = 0\]<br/>\[\sin 4\theta (2 \cos 2\theta + 1) = 0\]<br/>This gives two cases:<br/>Case 1: \(\sin 4\theta = 0 \implies 4\theta = n\pi \implies \theta = \frac{n\pi}{4}\).<br/>Case 2: \(2 \cos 2\theta + 1 = 0 \implies \cos 2\theta = -\frac{1}{2} = \cos\left(\frac{2\pi}{3}\right) \implies 2\theta = 2n\pi \pm \frac{2\pi}{3} \implies \theta = n\pi \pm \frac{\pi}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(\theta = \frac{\pi}{3}\): \(\sin 2\pi + \sin \frac{4\pi}{3} + \sin \frac{2\pi}{3} = 0 - \frac{\sqrt{3}}{2} + \frac{\sqrt{3}}{2} = 0\). Thus, the general value of \(\theta\) is \(\frac{n\pi}{4}, \ n\pi \pm \frac{\pi}{3}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>প্রদত্ত ত্রিকোণমিতিক সমীকরণটি হলো \(\sin 6\theta + \sin 4\theta + \sin 2\theta = 0\), যেখানে \(n\) একটি পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(\sin 6\theta\) এবং \(\sin 2\theta\)-কে একত্রিত করে \(\sin 4\theta\) উৎপাদকটি বের করে আনা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\sin C + \sin D = 2 \sin\left(\frac{C + D}{2}\right)\cos\left(\frac{C - D}{2}\right)\)।<br/>২. \(\sin x = 0 \implies x = n\pi\) (\(n \in \mathbb{Z}\))।<br/>৩. \(\cos x = \cos \alpha \implies x = 2n\pi \pm \alpha\) (\(n \in \mathbb{Z}\))।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম ও তৃতীয় পদকে একত্রে সাজিয়ে পাই:<br/>\[(\sin 6\theta + \sin 2\theta) + \sin 4\theta = 0\]<br/>\[2 \sin 4\theta \cos 2\theta + \sin 4\theta = 0\]<br/>\[\sin 4\theta (2 \cos 2\theta + 1) = 0\]<br/>এখান থেকে দুটি ক্ষেত্র পাওয়া যায়:<br/>ক্ষেত্র ১: \(\sin 4\theta = 0 \implies 4\theta = n\pi \implies \theta = \frac{n\pi}{4}\)।<br/>ক্ষেত্র ২: \(2 \cos 2\theta + 1 = 0 \implies \cos 2\theta = -\frac{1}{2} = \cos\left(\frac{2\pi}{3}\right) \implies 2\theta = 2n\pi \pm \frac{2\pi}{3} \implies \theta = n\pi \pm \frac{\pi}{3}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(\theta = \frac{\pi}{3}\) বসিয়ে পাই: \(\sin 2\pi + \sin \frac{4\pi}{3} + \sin \frac{2\pi}{3} = 0 - \frac{\sqrt{3}}{2} + \frac{\sqrt{3}}{2} = 0\)। সুতরাং, \(\theta\)-এর সাধারণ মান হলো \(\frac{n\pi}{4}, \ n\pi \pm \frac{\pi}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}, \ n\pi \pm \frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}, \ n\pi \pm \frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}, \ 2n\pi \pm \frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}, \ 2n\pi \pm \frac{\pi}{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q14 - Sum of inverse tangent expressions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(0 \leq A \leq \frac{\pi}{4}\), then \(\tan^{-1}\left(\frac{1}{2}\tan 2A\right) + \tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A)\) is equal to</p><hr/><p>\(0 \leq A \leq \frac{\pi}{4}\) হলে, \(\tan^{-1}\left(\frac{1}{2}\tan 2A\right) + \tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A)\) এর মান</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 \leq A \leq \frac{\pi}{4}\) and the expression \(S = \tan^{-1}\left(\frac{1}{2}\tan 2A\right) + \tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A)\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>For \(0 < A < \frac{\pi}{4}\), we have \(0 < \tan A < 1\), so \(\cot A > 1\) and \(\cot A \cdot \cot^3 A = \cot^4 A > 1\). (At \(A = \frac{\pi}{4}\), \(\frac{1}{2}\tan 2A \to \infty\), giving \(\frac{\pi}{2} + \frac{\pi}{4} + \frac{\pi}{4} = \pi\).)</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x > 0, y > 0\) with \(xy > 1\): \(\tan^{-1} x + \tan^{-1} y = \pi + \tan^{-1}\left(\frac{x + y}{1 - xy}\right)\).<br/>2. \(\tan 2A = \frac{2 \tan A}{1 - \tan^2 A}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Combine the last two terms using \(xy = \cot^4 A > 1\):<br/>\[\tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A) = \pi + \tan^{-1}\left(\frac{\cot A + \cot^3 A}{1 - \cot^4 A}\right)\]<br/>Factor numerator and denominator:<br/>\[= \pi + \tan^{-1}\left(\frac{\cot A (1 + \cot^2 A)}{(1 - \cot^2 A)(1 + \cot^2 A)}\right) = \pi + \tan^{-1}\left(\frac{\cot A}{1 - \cot^2 A}\right)\]<br/>Convert \(\cot A\) to \(\frac{1}{\tan A}\):<br/>\[\frac{\cot A}{1 - \cot^2 A} = \frac{1/\tan A}{1 - 1/\tan^2 A} = \frac{\tan A}{\tan^2 A - 1} = -\frac{\tan A}{1 - \tan^2 A} = -\frac{1}{2}\tan 2A\]<br/>Therefore:<br/>\[S = \tan^{-1}\left(\frac{1}{2}\tan 2A\right) + \pi + \tan^{-1}\left(-\frac{1}{2}\tan 2A\right) = \pi\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(A = \frac{\pi}{4}\), \(\tan^{-1}(\infty) + \tan^{-1}(1) + \tan^{-1}(1) = \frac{\pi}{2} + \frac{\pi}{4} + \frac{\pi}{4} = \pi\). Hence, the value of the expression is \(\pi\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>দেওয়া আছে \(0 \leq A \leq \frac{\pi}{4}\) এবং রাশিমালাটি হলো \(S = \tan^{-1}\left(\frac{1}{2}\tan 2A\right) + \tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A)\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(0 < A < \frac{\pi}{4}\)-এর জন্য \(0 < \tan A < 1\), ফলে \(\cot A > 1\) এবং \(\cot A \cdot \cot^3 A = \cot^4 A > 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x > 0, y > 0\) এবং \(xy > 1\) হলে: \(\tan^{-1} x + \tan^{-1} y = \pi + \tan^{-1}\left(\frac{x + y}{1 - xy}\right)\)।<br/>২. \(\tan 2A = \frac{2 \tan A}{1 - \tan^2 A}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>শেষ দুটি পদকে একত্রিত করে পাই (যেহেতু \(\cot^4 A > 1\)):<br/>\[\tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A) = \pi + \tan^{-1}\left(\frac{\cot A + \cot^3 A}{1 - \cot^4 A}\right)\]<br/>উৎপাদকে বিশ্লেষণ করে পাই:<br/>\[= \pi + \tan^{-1}\left(\frac{\cot A (1 + \cot^2 A)}{(1 - \cot^2 A)(1 + \cot^2 A)}\right) = \pi + \tan^{-1}\left(\frac{\cot A}{1 - \cot^2 A}\right)\]<br/>\(\cot A = \frac{1}{\tan A}\) বসিয়ে পাই:<br/>\[\frac{\cot A}{1 - \cot^2 A} = \frac{\tan A}{\tan^2 A - 1} = -\frac{\tan A}{1 - \tan^2 A} = -\frac{1}{2}\tan 2A\]<br/>অতএব:<br/>\[S = \tan^{-1}\left(\frac{1}{2}\tan 2A\right) + \pi - \tan^{-1}\left(\frac{1}{2}\tan 2A\right) = \pi\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(A = \frac{\pi}{4}\) বসালে \(\frac{\pi}{2} + \frac{\pi}{4} + \frac{\pi}{4} = \pi\) পাওয়া যায়। সুতরাং রাশিমালাটির মান \(\pi\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q15 - Translation of axes for circle equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Without changing the direction of the axes, the origin is transferred to the point \((2, 3)\). Then the equation \(x^2 + y^2 - 4x - 6y + 9 = 0\) changes to</p><hr/><p>অক্ষদ্বয়ের দিক পরিবর্তন না-করে মূলবিন্দুটি \((2, 3)\) বিন্দুতে স্থানান্তরিত হল। তাহলে \(x^2 + y^2 - 4x - 6y + 9 = 0\) সমীকরণটির পরিবর্তিত আকার হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The origin is shifted to \((h, k) = (2, 3)\) without rotating the coordinate axes. The original equation is \(x^2 + y^2 - 4x - 6y + 9 = 0\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Let \((X, Y)\) be the coordinates of a point in the new system, which are then written as \((x, y)\) in the final transformed equation.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Translation of axes formula: \(x = X + h\) and \(y = Y + k\), where \((h, k)\) is the new origin.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = X + 2\) and \(y = Y + 3\) into the given equation:<br/>\[(X + 2)^2 + (Y + 3)^2 - 4(X + 2) - 6(Y + 3) + 9 = 0\]<br/>Expand each term:<br/>\[(X^2 + 4X + 4) + (Y^2 + 6Y + 9) - 4X - 8 - 6Y - 18 + 9 = 0\]<br/>Combine like terms:<br/>\[X^2 + Y^2 + (4 - 4)X + (6 - 6)Y + (4 + 9 - 8 - 18 + 9) = 0\]<br/>\[X^2 + Y^2 - 4 = 0 \implies X^2 + Y^2 = 4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Completing the square on the original equation gives \((x - 2)^2 + (y - 3)^2 = 4\), a circle centered at \((2, 3)\) with radius \(2\). Shifting the origin to its center \((2, 3)\) naturally yields \(x^2 + y^2 = 4\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>অক্ষগুলির দিক অপরিবর্তিত রেখে মূলবিন্দুকে \((h, k) = (2, 3)\) বিন্দুতে স্থানান্তরিত করা হয়েছে। প্রদত্ত সমীকরণটি হলো \(x^2 + y^2 - 4x - 6y + 9 = 0\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>ধরি নতুন অক্ষ সাপেক্ষে কোনো বিন্দুর স্থানাঙ্ক \((X, Y)\), যা চূড়ান্ত সমীকরণে \((x, y)\) দ্বারা প্রকাশ করা হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অক্ষের স্থানান্তরণ সূত্র: \(x = X + h\) এবং \(y = Y + k\), যেখানে \((h, k)\) হলো নতুন মূলবিন্দু।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণে \(x = X + 2\) এবং \(y = Y + 3\) বসিয়ে পাই:<br/>\[(X + 2)^2 + (Y + 3)^2 - 4(X + 2) - 6(Y + 3) + 9 = 0\]<br/>বিস্তৃত করে পাই:<br/>\[(X^2 + 4X + 4) + (Y^2 + 6Y + 9) - 4X - 8 - 6Y - 18 + 9 = 0\]<br/>সদৃশ পদগুলি যোগ-বিয়োগ করে পাই:<br/>\[X^2 + Y^2 - 4 = 0 \implies X^2 + Y^2 = 4\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>মূল সমীকরণটিকে \((x - 2)^2 + (y - 3)^2 = 4\) আকারে লেখা যায়, যা \((2, 3)\) কেন্দ্র এবং \(2\) ব্যাসার্ধবিশিষ্ট একটি বৃত্ত। মূলবিন্দু এর কেন্দ্রে স্থানান্তরিত হলে সমীকরণটি \(x^2 + y^2 = 4\) হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 4 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 = 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 8x - 12y + 48 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 = 9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q16 - Locus of point with given angle between tangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The angle between a pair of tangents drawn from a point \(P\) to the circle \(x^2 + y^2 + 4x - 6y + 9 \sin^2 \alpha + 13 \cos^2 \alpha = 0\) is \(2\alpha\). The equation of the locus of the point \(P\) is</p><hr/><p>দেওয়া আছে যে বৃত্ত \(x^2 + y^2 + 4x - 6y + 9 \sin^2 \alpha + 13 \cos^2 \alpha = 0\)-এর বহিঃস্থ বিন্দু \(P\) থেকে বৃত্তে অংকিত স্পর্শকদ্বয়ের মধ্যবর্তী কোণ হল \(2\alpha\)। সেক্ষেত্রে \(P\) বিন্দুর সঞ্চারণপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circle equation is \(x^2 + y^2 + 4x - 6y + 9 \sin^2 \alpha + 13 \cos^2 \alpha = 0\). The angle between the pair of tangents drawn from \(P(h, k)\) to the circle is \(2\alpha\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Let \(C\) be the center of the circle, \(r\) be its radius, and \(A\) be a point of tangency. Then \(\triangle PAC\) is a right-angled triangle at \(A\) with \(\angle APC = \alpha\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x^2 + y^2 + 2gx + 2fy + c = 0\), center is \((-g, -f)\) and radius is \(r = \sqrt{g^2 + f^2 - c}\).<br/>2. In the right triangle \(\triangle PAC\), \(\sin \alpha = \frac{CA}{PC} = \frac{r}{PC}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the center and radius of the circle:<br/>Center \(C = (-2, 3)\).<br/>Radius squared:<br/>\[r^2 = (-2)^2 + 3^2 - (9 \sin^2 \alpha + 13 \cos^2 \alpha) = 13 - 9 \sin^2 \alpha - 13 \cos^2 \alpha\]<br/>Using \(13(1 - \cos^2 \alpha) = 13 \sin^2 \alpha\):<br/>\[r^2 = 13 \sin^2 \alpha - 9 \sin^2 \alpha = 4 \sin^2 \alpha \implies r = 2 \sin \alpha\]<br/>From \(\sin \alpha = \frac{r}{PC}\):<br/>\[\sin \alpha = \frac{2 \sin \alpha}{PC} \implies PC = 2 \implies PC^2 = 4\]<br/>Since \(P = (h, k)\) and \(C = (-2, 3)\):<br/>\[(h + 2)^2 + (k - 3)^2 = 4\]<br/>\[h^2 + 4h + 4 + k^2 - 6k + 9 = 4 \implies h^2 + k^2 + 4h - 6k + 9 = 0\]<br/>Replacing \((h, k)\) with \((x, y)\) gives \(x^2 + y^2 + 4x - 6y + 9 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The locus is a concentric circle centered at \((-2, 3)\) with radius \(2\), which has equation \(x^2 + y^2 + 4x - 6y + 9 = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>বৃত্তের সমীকরণ হলো \(x^2 + y^2 + 4x - 6y + 9 \sin^2 \alpha + 13 \cos^2 \alpha = 0\)। বহিঃস্থ বিন্দু \(P(h, k)\) থেকে অঙ্কিত স্পর্শকদ্বয়ের মধ্যবর্তী কোণ \(2\alpha\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>ধরি বৃত্তের কেন্দ্র \(C\), ব্যাসার্ধ \(r\) এবং স্পর্শবিন্দু \(A\)। তাহলে \(\triangle PAC\) একটি সমকোণী ত্রিভুজ যার \(\angle PAC = 90^\circ\) এবং \(\angle APC = \alpha\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x^2 + y^2 + 2gx + 2fy + c = 0\) বৃত্তের কেন্দ্র \((-g, -f)\) এবং ব্যাসার্ধ \(r = \sqrt{g^2 + f^2 - c}\)।<br/>২. সমকোণী ত্রিভুজ \(\triangle PAC\)-তে \(\sin \alpha = \frac{CA}{PC} = \frac{r}{PC}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বৃত্তের কেন্দ্র \(C = (-2, 3)\) এবং ব্যাসার্ধের বর্গ:<br/>\[r^2 = (-2)^2 + 3^2 - (9 \sin^2 \alpha + 13 \cos^2 \alpha) = 13 - 9 \sin^2 \alpha - 13 \cos^2 \alpha\]<br/>\(13(1 - \cos^2 \alpha) = 13 \sin^2 \alpha\) ব্যবহার করে পাই:<br/>\[r^2 = 13 \sin^2 \alpha - 9 \sin^2 \alpha = 4 \sin^2 \alpha \implies r = 2 \sin \alpha\]<br/>\(\sin \alpha = \frac{r}{PC}\) থেকে পাই:<br/>\[\sin \alpha = \frac{2 \sin \alpha}{PC} \implies PC = 2 \implies PC^2 = 4\]<br/>যেহেতু \(P = (h, k)\) এবং \(C = (-2, 3)\):<br/>\[(h + 2)^2 + (k - 3)^2 = 4 \implies h^2 + k^2 + 4h - 6k + 9 = 0\]<br/>\((h, k)\)-এর পরিবর্তে \((x, y)\) বসিয়ে পাই \(x^2 + y^2 + 4x - 6y + 9 = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সঞ্চারণপথটি হলো \((-2, 3)\) কেন্দ্র এবং \(2\) ব্যাসার্ধবিশিষ্ট একটি এককেন্দ্রীয় বৃত্ত, যার সমীকরণ \(x^2 + y^2 + 4x - 6y + 9 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 4x + 6y - 9 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 4x + 6y - 9 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 4x - 6y - 9 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 4x - 6y + 9 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q17 - Circumcenter of triangle formed by reflections</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The point \(Q\) is the image of the point \(P(1, 5)\) about the line \(y = x\) and \(R\) is the image of the point \(Q\) about the line \(y = -x\). The circumcenter of the \(\triangle PQR\) is</p><hr/><p>\(y = x\) সরলরেখা সাপেক্ষে \(P(1, 5)\)-এর প্রতিবিম্ব হল \(Q\) বিন্দু এবং \(y = -x\) সরলরেখা সাপেক্ষে \(Q\)-এর প্রতিবিম্ব হল \(R\) বিন্দু। তবে \(\triangle PQR\)-এর পরিকেন্দ্র হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P = (1, 5)\). \(Q\) is the reflection of \(P\) across \(y = x\), and \(R\) is the reflection of \(Q\) across \(y = -x\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>The circumcenter of \(\triangle PQR\) is the unique point equidistant from \(P, Q,\) and \(R\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Reflection of \((a, b)\) across \(y = x\) is \((b, a)\).<br/>2. Reflection of \((a, b)\) across \(y = -x\) is \((-b, -a)\).<br/>3. For a right-angled triangle, the circumcenter is the midpoint of the hypotenuse.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the coordinates of \(Q\) and \(R\):<br/>\[Q = (5, 1)\]<br/>\[R = (-1, -5)\]<br/>Notice that \(P = (1, 5)\) and \(R = (-1, -5)\) are symmetric about the origin \((0, 0)\).<br/>Check the distances from the origin \(O(0, 0)\):<br/>\[OP = \sqrt{1^2 + 5^2} = \sqrt{26}\]<br/>\[OQ = \sqrt{5^2 + 1^2} = \sqrt{26}\]<br/>\[OR = \sqrt{(-1)^2 + (-5)^2} = \sqrt{26}\]<br/>Since \(OP = OQ = OR\), the origin \((0, 0)\) is equidistant from all three vertices.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Also, \(PQ^2 = (5-1)^2 + (1-5)^2 = 32\), \(QR^2 = (-1-5)^2 + (-5-1)^2 = 72\), and \(PR^2 = (-1-1)^2 + (-5-5)^2 = 4 + 100 = 104 = 32 + 72\), so \(\triangle PQR\) is right-angled at \(Q\) with hypotenuse \(PR\), whose midpoint is \((0, 0)\). Thus, the circumcenter is \((0, 0)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(P = (1, 5)\)। \(y = x\) রেখার সাপেক্ষে \(P\)-এর প্রতিবিম্ব \(Q\), এবং \(y = -x\) রেখার সাপেক্ষে \(Q\)-এর প্রতিবিম্ব \(R\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(\triangle PQR\)-এর পরিকেন্দ্র হলো সেই বিন্দু যা \(P, Q\) এবং \(R\) শীর্ষবিন্দু তিনটি থেকে সমদূরবর্তী।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(y = x\) রেখার সাপেক্ষে \((a, b)\)-এর প্রতিবিম্ব হলো \((b, a)\)।<br/>২. \(y = -x\) রেখার সাপেক্ষে \((a, b)\)-এর প্রতিবিম্ব হলো \((-b, -a)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(Q\) এবং \(R\)-এর স্থানাঙ্ক নির্ণয় করি:<br/>\[Q = (5, 1)\]<br/>\[R = (-1, -5)\]<br/>মূলবিন্দু \(O(0, 0)\) থেকে দূরত্বগুলি নির্ণয় করে পাই:<br/>\[OP = \sqrt{1^2 + 5^2} = \sqrt{26}\]<br/>\[OQ = \sqrt{5^2 + 1^2} = \sqrt{26}\]<br/>\[OR = \sqrt{(-1)^2 + (-5)^2} = \sqrt{26}\]<br/>যেহেতু \(OP = OQ = OR\), তাই মূলবিন্দু \((0, 0)\) তিনটি শীর্ষবিন্দু থেকেই সমদূরবর্তী।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>এছাড়াও \(PR\)-এর মধ্যবিন্দু \((0, 0)\) এবং \(PQ^2 + QR^2 = 32 + 72 = 104 = PR^2\), অর্থাৎ ত্রিভুজটি সমকোণী এবং \(PR\) অতিভুজ। সুতরাং \(\triangle PQR\)-এর পরিকেন্দ্র হলো \((0, 0)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((5, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-5, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1, -5)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((0, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q18 - Equation of internal angle bisector of triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The angular points of a triangle are \(A(-1, -7)\), \(B(5, 1)\) and \(C(1, 4)\). The equation of the bisector of the angle \(\angle ABC\) is</p><hr/><p>একটি ত্রিভুজের তিনটি কৌণিক বিন্দু হল যথাক্রমে \(A(-1, -7)\), \(B(5, 1)\) ও \(C(1, 4)\)। সেক্ষেত্রে \(\angle ABC\)-এর সমদ্বিখণ্ডকের সমীকরণ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The vertices of \(\triangle ABC\) are \(A(-1, -7)\), \(B(5, 1)\), and \(C(1, 4)\). We need the equation of the internal angle bisector of \(\angle ABC\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Let the internal bisector of \(\angle ABC\) intersect side \(AC\) at point \(D\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Angle Bisector Theorem: \(D\) divides \(AC\) internally in the ratio \(BA : BC\).<br/>2. Section formula: A point dividing \((x_1, y_1)\) and \((x_2, y_2)\) in the ratio \(m : n\) has coordinates \(\left(\frac{mx_2 + nx_1}{m+n}, \frac{my_2 + ny_1}{m+n}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the lengths \(BA\) and \(BC\):<br/>\[BA = \sqrt{(5 - (-1))^2 + (1 - (-7))^2} = \sqrt{6^2 + 8^2} = \sqrt{36 + 64} = 10\]<br/>\[BC = \sqrt{(5 - 1)^2 + (1 - 4)^2} = \sqrt{4^2 + (-3)^2} = \sqrt{16 + 9} = 5\]<br/>Thus, \(D\) divides \(AC\) in the ratio \(BA : BC = 10 : 5 = 2 : 1\).<br/>Find the coordinates of \(D\):<br/>\[D = \left(\frac{2(1) + 1(-1)}{2 + 1}, \frac{2(4) + 1(-7)}{2 + 1}\right) = \left(\frac{1}{3}, \frac{1}{3}\right)\]<br/>Now find the equation of line \(BD\) passing through \(B(5, 1)\) and \(D\left(\frac{1}{3}, \frac{1}{3}\right)\):<br/>\[\text{Slope } m = \frac{1 - \frac{1}{3}}{5 - \frac{1}{3}} = \frac{\frac{2}{3}}{\frac{14}{3}} = \frac{1}{7}\]<br/>\[y - 1 = \frac{1}{7}(x - 5) \implies 7y - 7 = x - 5 \implies 7y = x + 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(B(5, 1)\) into \(7y = x + 2\) gives \(7(1) = 5 + 2 = 7\), and substituting \(D\left(\frac{1}{3}, \frac{1}{3}\right)\) gives \(\frac{7}{3} = \frac{1}{3} + 2 = \frac{7}{3}\). Thus, the equation of the angle bisector is \(7y = x + 2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(\triangle ABC\)-এর তিনটি শীর্ষবিন্দু হলো \(A(-1, -7)\), \(B(5, 1)\) এবং \(C(1, 4)\)। \(\angle ABC\)-এর অন্তঃসমদ্বিখণ্ডকের সমীকরণ নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>ধরি \(\angle ABC\)-এর সমদ্বিখণ্ডক \(AC\) বাহুকে \(D\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. কোণের সমদ্বিখণ্ডক উপপাদ্য: \(D\) বিন্দু \(AC\) বাহুকে \(BA : BC\) অনুপাতে অন্তর্বিভক্ত করে।<br/>২. বিভাজন সূত্র: \((x_1, y_1)\) ও \((x_2, y_2)\) বিন্দুদ্বয়ের সংযোজক রেখাংশকে \(m : n\) অনুপাতে অন্তর্বিভক্তকারী বিন্দুর স্থানাঙ্ক \(\left(\frac{mx_2 + nx_1}{m+n}, \frac{my_2 + ny_1}{m+n}\right)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(BA\) এবং \(BC\) বাহুর দৈর্ঘ্য নির্ণয় করি:<br/>\[BA = \sqrt{(5 + 1)^2 + (1 + 7)^2} = \sqrt{36 + 64} = 10\]<br/>\[BC = \sqrt{(5 - 1)^2 + (1 - 4)^2} = \sqrt{16 + 9} = 5\]<br/>অতএব \(D\) বিন্দু \(AC\)-কে \(10 : 5 = 2 : 1\) অনুপাতে বিভক্ত করে।<br/>\(D\)-এর স্থানাঙ্ক:<br/>\[D = \left(\frac{2(1) + 1(-1)}{2 + 1}, \frac{2(4) + 1(-7)}{2 + 1}\right) = \left(\frac{1}{3}, \frac{1}{3}\right)\]<br/>\(B(5, 1)\) ও \(D\left(\frac{1}{3}, \frac{1}{3}\right)\) বিন্দুগামী সরলরেখার প্রবণতা:<br/>\[m = \frac{1 - \frac{1}{3}}{5 - \frac{1}{3}} = \frac{1}{7}\]<br/>সমীকরণ: \(y - 1 = \frac{1}{7}(x - 5) \implies 7y - 7 = x - 5 \implies 7y = x + 2\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(B(5, 1)\) ও \(D\left(\frac{1}{3}, \frac{1}{3}\right)\) উভয় বিন্দুই \(7y = x + 2\) সমীকরণকে সিদ্ধ করে। সুতরাং সমদ্বিখণ্ডকের সমীকরণ হলো \(7y = x + 2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = 7y - 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7y = x + 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = 7x - 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(7x = y + 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q19 - Radius of circle with diameter as chord</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If one of the diameters of the circle, given by the equation \(x^2 + y^2 + 4x + 6y - 12 = 0\), is a chord of a circle \(S\), whose centre is \((2, -3)\), the radius of \(S\) is</p><hr/><p>\(x^2 + y^2 + 4x + 6y - 12 = 0\) বৃত্তের একটি ব্যাস \((2, -3)\) কেন্দ্রবিশিষ্ট \(S\) বৃত্তের একটি জ্যা। সেক্ষেত্রে \(S\)-এর ব্যাসার্ধ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given circle has equation \(x^2 + y^2 + 4x + 6y - 12 = 0\). One of its diameters is a chord of circle \(S\), which has center \(C_2 = (2, -3)\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>The center \(C_1\) of the first circle is the midpoint of its diameter, and hence the midpoint of the chord of \(S\). Therefore, \(C_2 C_1\) is perpendicular to this chord.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Center of \(x^2 + y^2 + 2gx + 2fy + c = 0\) is \((-g, -f)\) and radius is \(r_1 = \sqrt{g^2 + f^2 - c}\).<br/>2. By the Pythagorean theorem, \(R^2 = r_1^2 + d^2\), where \(R\) is the radius of \(S\) and \(d = C_1 C_2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the first circle \(x^2 + y^2 + 4x + 6y - 12 = 0\):<br/>Center \(C_1 = (-2, -3)\).<br/>Radius \(r_1 = \sqrt{(-2)^2 + (-3)^2 - (-12)} = \sqrt{4 + 9 + 12} = \sqrt{25} = 5\).<br/>Distance between centers \(C_1(-2, -3)\) and \(C_2(2, -3)\):<br/>\[d = \sqrt{(2 - (-2))^2 + (-3 - (-3))^2} = \sqrt{4^2 + 0^2} = 4\]<br/>Find the radius \(R\) of circle \(S\):<br/>\[R = \sqrt{r_1^2 + d^2} = \sqrt{5^2 + 4^2} = \sqrt{25 + 16} = \sqrt{41} \text{ unit}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(R = \sqrt{41} > r_1 = 5\), the geometry is consistent. The radius of \(S\) is \(\sqrt{41}\) unit.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>প্রদত্ত বৃত্তের সমীকরণ \(x^2 + y^2 + 4x + 6y - 12 = 0\)। এর একটি ব্যাস \((2, -3)\) কেন্দ্রবিশিষ্ট \(S\) বৃত্তের একটি জ্যা।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>প্রথম বৃত্তের কেন্দ্র \(C_1\) ওই ব্যাসটির মধ্যবিন্দু, অর্থাৎ \(S\) বৃত্তের জ্যাটির মধ্যবিন্দু। সুতরাং \(C_2 C_1\) রেখাংশ ওই জ্যা-এর ওপর লম্ব।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x^2 + y^2 + 2gx + 2fy + c = 0\) বৃত্তের কেন্দ্র \((-g, -f)\) এবং ব্যাসার্ধ \(r_1 = \sqrt{g^2 + f^2 - c}\)।<br/>২. পিথাগোরাসের উপপাদ্য অনুসারে, \(R^2 = r_1^2 + d^2\), যেখানে \(R\) হলো \(S\)-এর ব্যাসার্ধ এবং \(d = C_1 C_2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম বৃত্ত \(x^2 + y^2 + 4x + 6y - 12 = 0\)-এর জন্য:<br/>কেন্দ্র \(C_1 = (-2, -3)\)।<br/>ব্যাসার্ধ \(r_1 = \sqrt{(-2)^2 + (-3)^2 - (-12)} = \sqrt{4 + 9 + 12} = 5\)।<br/>\(C_1(-2, -3)\) এবং \(C_2(2, -3)\)-এর মধ্যবর্তী দূরত্ব:<br/>\[d = \sqrt{(2 + 2)^2 + (-3 + 3)^2} = 4\]<br/>\(S\) বৃত্তের ব্যাসার্ধ \(R\):<br/>\[R = \sqrt{r_1^2 + d^2} = \sqrt{5^2 + 4^2} = \sqrt{25 + 16} = \sqrt{41} \text{ একক}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(R = \sqrt{41} > 5\), যা জ্যামিতিকভাবে সঙ্গতিপূর্ণ। সুতরাং \(S\)-এর ব্যাসার্ধ হলো \(\sqrt{41}\) একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{41}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\sqrt{5}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\sqrt{2}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{5}\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q20 - Locus of extended chord endpoint on circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A chord \(AB\) is drawn from the point \(A(0, 3)\) on the circle \(x^2 + 4x + (y - 3)^2 = 0\), and is extended to \(M\) such that \(AM = 2AB\). The locus of \(M\) is</p><hr/><p>বৃত্ত \(x^2 + 4x + (y - 3)^2 = 0\)-এর উপরিস্থ \(A(0, 3)\) থেকে জ্যা \(AB\) অংকিত হল ও সেই রেখাকে \(M\) পর্যন্ত সম্প্রসারিত হল যাতে \(AM = 2AB\) হয়। সেক্ষেত্রে \(M\)-এর সঞ্চারণপথ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(A(0, 3)\) lies on the circle \(x^2 + 4x + (y - 3)^2 = 0\). Chord \(AB\) is extended to \(M(h, k)\) such that \(AM = 2AB\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Since \(M\) lies on the extension of \(AB\) beyond \(B\) and \(AM = 2AB\), point \(B\) is the midpoint of segment \(AM\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Midpoint formula: If \(B\) is the midpoint of \(A(x_1, y_1)\) and \(M(h, k)\), then \(B = \left(\frac{h + x_1}{2}, \frac{k + y_1}{2}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Express the coordinates of \(B\) in terms of \((h, k)\):<br/>\[B = \left(\frac{h + 0}{2}, \frac{k + 3}{2}\right) = \left(\frac{h}{2}, \frac{k + 3}{2}\right)\]<br/>Since \(B\) lies on the circle \(x^2 + 4x + (y - 3)^2 = 0\), substitute \(B\)'s coordinates into the circle equation:<br/>\[\left(\frac{h}{2}\right)^2 + 4\left(\frac{h}{2}\right) + \left(\frac{k + 3}{2} - 3\right)^2 = 0\]<br/>\[\frac{h^2}{4} + 2h + \left(\frac{k - 3}{2}\right)^2 = 0\]<br/>Multiply the entire equation by \(4\):<br/>\[h^2 + 8h + (k - 3)^2 = 0\]<br/>\[h^2 + 8h + k^2 - 6k + 9 = 0\]<br/>Replacing \((h, k)\) with \((x, y)\) gives:<br/>\[x^2 + y^2 + 8x - 6y + 9 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(B\) approaches \(A(0, 3)\), \(M\) approaches \(A(0, 3)\), which satisfies \(0^2 + 3^2 + 0 - 18 + 9 = 0\). Thus, the locus of \(M\) is \(x^2 + y^2 + 8x - 6y + 9 = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(A(0, 3)\) বিন্দুটি \(x^2 + 4x + (y - 3)^2 = 0\) বৃত্তের ওপর অবস্থিত। জ্যা \(AB\)-কে \(M(h, k)\) পর্যন্ত বর্ধিত করা হয়েছে যাতে \(AM = 2AB\) হয়।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>যেহেতু \(AB\)-কে \(B\)-এর পর \(M\) পর্যন্ত বর্ধিত করা হয়েছে এবং \(AM = 2AB\), তাই \(B\) হলো \(AM\) রেখাংশের মধ্যবিন্দু।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মধ্যবিন্দু সূত্র: \(A(x_1, y_1)\) ও \(M(h, k)\)-এর মধ্যবিন্দু \(B = \left(\frac{h + x_1}{2}, \frac{k + y_1}{2}\right)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(B\)-এর স্থানাঙ্ক নির্ণয় করি:<br/>\[B = \left(\frac{h}{2}, \frac{k + 3}{2}\right)\]<br/>যেহেতু \(B\) বিন্দু \(x^2 + 4x + (y - 3)^2 = 0\) বৃত্তের ওপর অবস্থিত, তাই:<br/>\[\left(\frac{h}{2}\right)^2 + 4\left(\frac{h}{2}\right) + \left(\frac{k + 3}{2} - 3\right)^2 = 0\]<br/>\[\frac{h^2}{4} + 2h + \frac{(k - 3)^2}{4} = 0\]<br/>\(4\) দ্বারা গুণ করে পাই:<br/>\[h^2 + 8h + k^2 - 6k + 9 = 0\]<br/>\((h, k)\)-এর স্থানে \((x, y)\) বসিয়ে পাই:<br/>\[x^2 + y^2 + 8x - 6y + 9 = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(A(0, 3)\) বিন্দুটি \(x^2 + y^2 + 8x - 6y + 9 = 0\) সমীকরণকে সিদ্ধ করে। সুতরাং, \(M\)-এর সঞ্চারণপথ হলো \(x^2 + y^2 + 8x - 6y + 9 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 8x - 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 8x + 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 8x - 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 8x + 6y + 9 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q21 - Ratio of axes from reciprocal eccentricities</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the eccentricity of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) be reciprocal to that of the ellipse \(x^2 + 9y^2 = 9\), then the ratio \(a^2 : b^2\) equals</p><hr/><p>ধরা যাক পরাবৃত্ত \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\)-এর উৎকেন্দ্রতা উপবৃত্ত \(x^2 + 9y^2 = 9\)-এর উৎকেন্দ্রতার অনোন্যক। তবে \(a^2 : b^2\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have a hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) with eccentricity \(e_2\) and an ellipse \(x^2 + 9y^2 = 9\) with eccentricity \(e_1\), such that \(e_2 = \frac{1}{e_1}\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Both conics are in standard centered form with \(a, b > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For ellipse \(\frac{x^2}{A^2} + \frac{y^2}{B^2} = 1\) (\(A > B\)): \(e_1^2 = 1 - \frac{B^2}{A^2}\).<br/>2. For hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\): \(e_2^2 = 1 + \frac{b^2}{a^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Write the ellipse in standard form by dividing by \(9\):<br/>\[\frac{x^2}{9} + \frac{y^2}{1} = 1\]<br/>Here \(A^2 = 9\) and \(B^2 = 1\), so:<br/>\[e_1^2 = 1 - \frac{1}{9} = \frac{8}{9}\]<br/>Since \(e_2 = \frac{1}{e_1}\):<br/>\[e_2^2 = \frac{1}{e_1^2} = \frac{9}{8}\]<br/>Using the hyperbola eccentricity formula:<br/>\[1 + \frac{b^2}{a^2} = \frac{9}{8} \implies \frac{b^2}{a^2} = \frac{9}{8} - 1 = \frac{1}{8}\]<br/>Taking the reciprocal gives:<br/>\[\frac{a^2}{b^2} = \frac{8}{1} \implies a^2 : b^2 = 8 : 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(a^2 = 8\) and \(b^2 = 1\), then \(e_2 = \sqrt{1 + \frac{1}{8}} = \frac{3}{2\sqrt{2}}\), which is indeed the reciprocal of \(e_1 = \frac{2\sqrt{2}}{3}\). Thus, \(a^2 : b^2 = 8 : 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>পরাবৃত্ত \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\)-এর উৎকেন্দ্রতা \(e_2\) এবং উপবৃত্ত \(x^2 + 9y^2 = 9\)-এর উৎকেন্দ্রতা \(e_1\), যেখানে \(e_2 = \frac{1}{e_1}\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>উভয় কণিকই আদর্শ আকারে রয়েছে এবং \(a, b > 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. উপবৃত্ত \(\frac{x^2}{A^2} + \frac{y^2}{B^2} = 1\) (\(A > B\))-এর জন্য: \(e_1^2 = 1 - \frac{B^2}{A^2}\)।<br/>২. পরাবৃত্ত \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\)-এর জন্য: \(e_2^2 = 1 + \frac{b^2}{a^2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উপবৃত্তটিকে \(9\) দ্বারা ভাগ করে আদর্শ আকারে লিখি:<br/>\[\frac{x^2}{9} + \frac{y^2}{1} = 1\]<br/>এখানে \(A^2 = 9\) এবং \(B^2 = 1\), সুতরাং:<br/>\[e_1^2 = 1 - \frac{1}{9} = \frac{8}{9}\]<br/>যেহেতু \(e_2 = \frac{1}{e_1}\):<br/>\[e_2^2 = \frac{1}{e_1^2} = \frac{9}{8}\]<br/>পরাবৃত্তের উৎকেন্দ্রতার সূত্র থেকে পাই:<br/>\[1 + \frac{b^2}{a^2} = \frac{9}{8} \implies \frac{b^2}{a^2} = \frac{1}{8}\]<br/>সুতরাং:<br/>\[\frac{a^2}{b^2} = \frac{8}{1} \implies a^2 : b^2 = 8 : 1\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(a^2 = 8, b^2 = 1\) হলে \(e_2 = \frac{3}{2\sqrt{2}}\), যা \(e_1 = \frac{2\sqrt{2}}{3}\)-এর অনোন্যক। অতএব \(a^2 : b^2 = 8 : 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : 9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q22 - Slope of parabola chord tangent to axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A, B\) be two distinct points on the parabola \(y^2 = 4x\). If the axis of the parabola touches a circle of radius \(r\) having \(AB\) as diameter, the slope of the line \(AB\) is</p><hr/><p>মনে কর অধিবৃত্ত \(y^2 = 4x\)-এর উপর \(A\) ও \(B\) দুটি ভিন্ন বিন্দু। যদি অধিবৃত্তটির অক্ষ, \(AB\) ব্যাস ও \(r\) ব্যাসার্ধবিশিষ্ট একটি বৃত্তের স্পর্শক হয়, তবে \(AB\) রেখার প্রবণতা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(A\) and \(B\) are distinct points on the parabola \(y^2 = 4x\). A circle with \(AB\) as diameter has radius \(r\) and touches the axis of the parabola.</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Using parametric coordinates for \(y^2 = 4ax\) with \(a = 1\), let \(A = (t_1^2, 2t_1)\) and \(B = (t_2^2, 2t_2)\), where \(t_1 \neq t_2\). The axis of \(y^2 = 4x\) is the \(x\)-axis (\(y = 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Center of the circle on diameter \(AB\) is the midpoint \(M = \left(\frac{t_1^2 + t_2^2}{2}, t_1 + t_2\right)\).<br/>2. If a circle of radius \(r\) touches the \(x\)-axis, the absolute value of the \(y\)-coordinate of its center equals \(r\).<br/>3. Slope of the chord joining \((t_1^2, 2t_1)\) and \((t_2^2, 2t_2)\) is \(\frac{2}{t_1 + t_2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since the circle touches the \(x\)-axis (\(y = 0\)) and has radius \(r\):<br/>\[|t_1 + t_2| = r \implies t_1 + t_2 = \pm r\]<br/>Compute the slope of line \(AB\):<br/>\[m_{AB} = \frac{2t_2 - 2t_1}{t_2^2 - t_1^2} = \frac{2(t_2 - t_1)}{(t_2 - t_1)(t_2 + t_1)} = \frac{2}{t_1 + t_2}\]<br/>Substituting \(t_1 + t_2 = \pm r\):<br/>\[m_{AB} = \pm \frac{2}{r}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Depending on whether the center lies above or below the \(x\)-axis, the slope of \(AB\) can be either \(\frac{2}{r}\) or \(-\frac{2}{r}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(y^2 = 4x\) অধিবৃত্তের ওপর \(A\) ও \(B\) দুটি ভিন্ন বিন্দু। \(AB\) ব্যাসবিশিষ্ট এবং \(r\) ব্যাসার্ধবিশিষ্ট একটি বৃত্ত অধিবৃত্তের অক্ষকে স্পর্শ করে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(a = 1\) সহ \(y^2 = 4x\) অধিবৃত্তের ওপর \(A = (t_1^2, 2t_1)\) ও \(B = (t_2^2, 2t_2)\) ধরি (\(t_1 \neq t_2\))। অধিবৃত্তটির অক্ষ হলো \(x\)-অক্ষ (\(y = 0\))।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(AB\) ব্যাসবিশিষ্ট বৃত্তের কেন্দ্র হলো মধ্যবিন্দু \(M = \left(\frac{t_1^2 + t_2^2}{2}, t_1 + t_2\right)\)।<br/>২. \(r\) ব্যাসার্ধের বৃত্ত \(x\)-অক্ষকে স্পর্শ করলে কেন্দ্রের কোটি (y-স্থানাঙ্ক)-এর পরম মান \(r\)-এর সমান হয়।<br/>৩. \(AB\) জ্যা-এর প্রবণতা \(\frac{2}{t_1 + t_2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বৃত্তটি \(x\)-অক্ষকে স্পর্শ করায়:<br/>\[|t_1 + t_2| = r \implies t_1 + t_2 = \pm r\]<br/>\(AB\) রেখার প্রবণতা:<br/>\[m_{AB} = \frac{2t_2 - 2t_1}{t_2^2 - t_1^2} = \frac{2}{t_1 + t_2} = \pm \frac{2}{r}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>বৃত্তের কেন্দ্র \(x\)-অক্ষের ওপরে বা নীচে থাকার ওপর নির্ভর করে \(AB\) রেখার প্রবণতা \(\frac{2}{r}\) অথবা \(-\frac{2}{r}\) হতে পারে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{r}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{r}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{r}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{2}{r}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q23 - Parameter relation for focal chord of parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(at^2, 2at)\), \(Q\), \(R(ar^2, 2ar)\) be three points on a parabola \(y^2 = 4ax\). If \(PQ\) is the focal chord and \(PK, QR\) are parallel where the co-ordinates of \(K\) is \((2a, 0)\), then the value of \(r\) is</p><hr/><p>মনে কর \(P(at^2, 2at)\), \(Q\), \(R(ar^2, 2ar)\) অধিবৃত্ত \(y^2 = 4ax\)-এর উপরিস্থ তিনটি বিন্দু। যদি \(PQ\) অধিবৃত্তটির নাভিগামী জ্যা হয় এবং \(PK, QR\) সমান্তরাল হয় যেখানে \(K\) এর স্থানাঙ্ক \((2a, 0)\), সেক্ষেত্রে \(r\)-এর মান</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(P(at^2, 2at)\), \(Q\), and \(R(ar^2, 2ar)\) lie on \(y^2 = 4ax\). \(PQ\) is a focal chord, and \(PK \parallel QR\) where \(K = (2a, 0)\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Since \(P, Q, R\) are distinct points, \(t \neq 0\) and \(r \neq -\frac{1}{t}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For a focal chord \(PQ\) of \(y^2 = 4ax\), the parameters \(t_P\) and \(t_Q\) satisfy \(t_P t_Q = -1\), so \(t_Q = -\frac{1}{t}\).<br/>2. Slope of the chord joining \((at_1^2, 2at_1)\) and \((at_2^2, 2at_2)\) is \(\frac{2}{t_1 + t_2}\).<br/>3. Parallel lines have equal slopes.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the slope of \(PK\), with \(P(at^2, 2at)\) and \(K(2a, 0)\):<br/>\[m_{PK} = \frac{2at - 0}{at^2 - 2a} = \frac{2t}{t^2 - 2}\]<br/>Compute the slope of \(QR\), with \(t_Q = -\frac{1}{t}\) and \(t_R = r\):<br/>\[m_{QR} = \frac{2}{-\frac{1}{t} + r} = \frac{2t}{rt - 1}\]<br/>Since \(PK \parallel QR\), equate their slopes:<br/>\[\frac{2t}{t^2 - 2} = \frac{2t}{rt - 1}\]<br/>Dividing both sides by \(2t\) (since \(t \neq 0\)):<br/>\[rt - 1 = t^2 - 2 \implies rt = t^2 - 1 \implies r = \frac{t^2 - 1}{t}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(t = 2\): \(P(4a, 4a)\), \(Q(a/4, -a)\), \(K(2a, 0)\). Then \(m_{PK} = \frac{4a}{2a} = 2\). Using \(r = \frac{4 - 1}{2} = \frac{3}{2}\), \(m_{QR} = \frac{2}{-1/2 + 3/2} = 2 = m_{PK}\). Thus, \(r = \frac{t^2 - 1}{t}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(P(at^2, 2at)\), \(Q\) এবং \(R(ar^2, 2ar)\) বিন্দু তিনটি \(y^2 = 4ax\) অধিবৃত্তের ওপর অবস্থিত। \(PQ\) একটি নাভিগামী জ্যা এবং \(PK, QR\) সমান্তরাল, যেখানে \(K = (2a, 0)\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>যেহেতু \(P, Q, R\) ভিন্ন বিন্দু, তাই \(t \neq 0\) এবং \(r \neq -\frac{1}{t}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(y^2 = 4ax\) অধিবৃত্তের নাভিগামী জ্যা \(PQ\)-এর প্রান্তবিন্দু দুটির প্রামাণিক (parameter) \(t_P\) ও \(t_Q\)-এর জন্য \(t_P t_Q = -1\), অর্থাৎ \(t_Q = -\frac{1}{t}\)।<br/>২. \((at_1^2, 2at_1)\) ও \((at_2^2, 2at_2)\) বিন্দুদ্বয়ের সংযোজক জ্যা-এর প্রবণতা \(\frac{2}{t_1 + t_2}\)।<br/>৩. দুটি সমান্তরাল সরলরেখার প্রবণতা সমান হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(P(at^2, 2at)\) এবং \(K(2a, 0)\) বিন্দুগামী \(PK\) রেখার প্রবণতা:<br/>\[m_{PK} = \frac{2at - 0}{at^2 - 2a} = \frac{2t}{t^2 - 2}\]<br/>\(t_Q = -\frac{1}{t}\) এবং \(t_R = r\) হওয়ায় \(QR\) জ্যা-এর প্রবণতা:<br/>\[m_{QR} = \frac{2}{-\frac{1}{t} + r} = \frac{2t}{rt - 1}\]<br/>যেহেতু \(PK \parallel QR\), তাই:<br/>\[\frac{2t}{t^2 - 2} = \frac{2t}{rt - 1}\]<br/>উভয় পক্ষকে \(2t\) দ্বারা ভাগ করে পাই:<br/>\[rt - 1 = t^2 - 2 \implies rt = t^2 - 1 \implies r = \frac{t^2 - 1}{t}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(t = 2\) বসালে \(m_{PK} = 2\) এবং \(r = \frac{3}{2}\)-এর জন্য \(m_{QR} = \frac{2}{-1/2 + 3/2} = 2\)। সুতরাং, \(r\)-এর মান হলো \(\frac{t^2 - 1}{t}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{t}{1-t^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1-t^2}{t}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{t^2+1}{t}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{t^2-1}{t}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

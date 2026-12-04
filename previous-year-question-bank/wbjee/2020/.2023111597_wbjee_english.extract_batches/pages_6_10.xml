@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q09 - Locus of centre of circle touching two circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The locus of the centre of the circles which touch both the circles \(x^2 + y^2 = a^2\) and \(x^2 + y^2 = 4ax\) externally is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two fixed circles: \(x^2 + y^2 = a^2\) and \(x^2 + y^2 = 4ax\). A variable circle touches both of these circles externally.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the variable circle have centre \(P(h, k)\) and radius \(r &gt; 0\). Without loss of generality, assume \(a &gt; 0\) (otherwise replace \(a\) with \(|a|\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Two circles with centres \(C_1, C_2\) and radii \(r_1, r_2\) touch externally if and only if the distance between their centres equals the sum of their radii: \(C_1C_2 = r_1 + r_2\). A hyperbola is the locus of a point such that the absolute difference of its distances from two fixed points (foci) is a positive constant strictly less than the distance between the foci.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the first circle \(x^2 + y^2 = a^2\), the centre is \(C_1(0, 0)\) and the radius is \(r_1 = a\).<br/>For the second circle \(x^2 - 4ax + y^2 = 0\), completing the square gives \((x - 2a)^2 + y^2 = 4a^2\), so its centre is \(C_2(2a, 0)\) and its radius is \(r_2 = 2a\).<br/>Since the variable circle with centre \(P(h, k)\) and radius \(r\) touches both externally:<br/>\[PC_1 = r + a \quad \text{and} \quad PC_2 = r + 2a\]<br/>Subtracting the first equation from the second eliminates \(r\):<br/>\[PC_2 - PC_1 = (r + 2a) - (r + a) = a\]<br/>The distance between the two fixed centres is \(C_1C_2 = 2a\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(|PC_2 - PC_1| = a &gt; 0\) and \(a &lt; 2a = C_1C_2\), the locus of \(P(h, k)\) satisfies the definition of a hyperbola. Therefore, the locus is a hyperbola.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q10 - Pair of straight lines with a common line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let each of the equations \(x^2 + 2xy + ay^2 = 0\) &amp; \(ax^2 + 2xy + y^2 = 0\) represent two straight lines passing through the origin. If they have a common line, then the other two lines are given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two homogeneous second-degree equations \(x^2 + 2xy + ay^2 = 0\) and \(ax^2 + 2xy + y^2 = 0\), each representing a pair of straight lines through the origin, and they share a common line.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the common line have ratio \(t = \frac{x}{y}\) (assuming \(y \neq 0\); if \(y = 0\), then \(x = 0\), which is the origin). Also, for the equations to represent distinct non-coincident lines so that two other distinct lines exist, we require \(a \neq 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Dividing both equations by \(y^2\) converts them into quadratic equations in \(t = \frac{x}{y}\) that share a common root.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing by \(y^2\):<br/>\[t^2 + 2t + a = 0 \quad \text{and} \quad at^2 + 2t + 1 = 0\]<br/>Subtracting the second equation from the first:<br/>\[(1 - a)t^2 + (a - 1) = 0 \implies (1 - a)(t^2 - 1) = 0\]<br/>Since \(a \neq 1\), we have \(t^2 = 1\), so \(t = 1\) or \(t = -1\).<br/>If \(t = -1\), substituting into \(t^2 + 2t + a = 0\) gives \(1 - 2 + a = 0 \implies a = 1\), which is excluded.<br/>If \(t = 1\), substituting into \(t^2 + 2t + a = 0\) gives \(1 + 2 + a = 0 \implies a = -3\).<br/>Substituting \(a = -3\) back into the original equations:<br/>\[x^2 + 2xy - 3y^2 = 0 \implies (x - y)(x + 3y) = 0\]<br/>\[-3x^2 + 2xy + y^2 = 0 \implies -(3x + y)(x - y) = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The common line is \(x - y = 0\). Removing this common factor leaves the other two lines as \(x + 3y = 0\) and \(3x + y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x - y = 0, x - 3y = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x + 3y = 0, 3x + y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + y = 0, 3x - y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((3x - 2y) = 0, x + y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q11 - Ratio in which origin divides segment between parallel lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A straight line through the origin \(O\) meets the parallel lines \(4x + 2y = 9\) and \(2x + y + 6 = 0\) at \(P\) and \(Q\) respectively. The point \(O\) divides the segment \(PQ\) in the ratio</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A line passing through the origin \(O(0, 0)\) intersects the parallel lines \(4x + 2y = 9\) and \(2x + y + 6 = 0\) at points \(P\) and \(Q\) respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite both parallel lines with identical coefficients for \(x\) and \(y\):<br/>\[2x + y - \frac{9}{2} = 0 \quad \text{and} \quad 2x + y + 6 = 0\]<br/>Evaluating both left-hand sides at \(O(0, 0)\) yields \(-\frac{9}{2} &lt; 0\) and \(+6 &gt; 0\), which have opposite signs. Thus, \(O\) lies between the two parallel lines and divides \(PQ\) internally.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance from the origin \((0, 0)\) to a line \(Ax + By + C = 0\) is \(\frac{|C|}{\sqrt{A^2 + B^2}}\). By similar right triangles formed by the transversal \(PQ\) and the perpendiculars from \(O\) to the two parallel lines, the ratio \(OP : OQ\) equals the ratio of the perpendicular distances from \(O\) to the two lines.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Distance from \(O\) to \(2x + y - \frac{9}{2} = 0\):<br/>\[d_1 = \frac{\left|-\frac{9}{2}\right|}{\sqrt{2^2 + 1^2}} = \frac{9}{2\sqrt{5}}\]<br/>Distance from \(O\) to \(2x + y + 6 = 0\):<br/>\[d_2 = \frac{|6|}{\sqrt{2^2 + 1^2}} = \frac{6}{\sqrt{5}}\]<br/>Taking the ratio:<br/>\[\frac{OP}{OQ} = \frac{d_1}{d_2} = \frac{\frac{9}{2\sqrt{5}}}{\frac{6}{\sqrt{5}}} = \frac{9}{12} = \frac{3}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The ratio is independent of the slope of the transversal through \(O\). Therefore, \(O\) divides the segment \(PQ\) in the ratio \(3 : 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3 : 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4 : 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q12 - Area in first quadrant between two ellipses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Area in the first quadrant between the ellipses \(x^2 + 2y^2 = a^2\) and \(2x^2 + y^2 = a^2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the area in the first quadrant bounded by the two ellipses \(x^2 + 2y^2 = a^2\) and \(2x^2 + y^2 = a^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a &gt; 0\) (by symmetry, \(a^2\) determines the scale). In the first quadrant, \(x \ge 0\) and \(y \ge 0\), and the region common to both ellipses is symmetric about the line \(y = x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The standard integral for \(\sqrt{a^2 - x^2}\) is:<br/>\[\int \sqrt{a^2 - x^2}\,dx = \frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\sin^{-1}\left(\frac{x}{a}\right)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the intersection point of the two ellipses in the first quadrant:<br/>\[x^2 + 2y^2 = 2x^2 + y^2 \implies x^2 = y^2 \implies x = y\]<br/>Substituting \(y = x\) into \(x^2 + 2y^2 = a^2\) gives \(3x^2 = a^2 \implies x = y = \frac{a}{\sqrt{3}}\).<br/>For \(0 \le x \le \frac{a}{\sqrt{3}}\), the region between the line of symmetry \(y = x\) and the upper boundary \(y = \sqrt{\frac{a^2 - x^2}{2}}\) represents half of the common area in the first quadrant. Thus, the total area \(A\) is:<br/>\[A = 2 \int_0^{a/\sqrt{3}} \left(\sqrt{\frac{a^2 - x^2}{2}} - x\right) dx\]<br/>Evaluating the integral:<br/>\[A = \sqrt{2} \left[ \frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\sin^{-1}\left(\frac{x}{a}\right) \right]_0^{a/\sqrt{3}} - \left[x^2\right]_0^{a/\sqrt{3}}\]<br/>\[A = \sqrt{2} \left( \frac{a}{2\sqrt{3}} \cdot a\sqrt{1 - \frac{1}{3}} + \frac{a^2}{2}\sin^{-1}\left(\frac{1}{\sqrt{3}}\right) \right) - \frac{a^2}{3}\]<br/>\[A = \sqrt{2} \left( \frac{a^2}{2\sqrt{3}} \cdot \frac{\sqrt{2}}{\sqrt{3}} + \frac{a^2}{2}\sin^{-1}\left(\frac{1}{\sqrt{3}}\right) \right) - \frac{a^2}{3} = \frac{a^2}{3} + \frac{a^2}{\sqrt{2}}\sin^{-1}\left(\frac{1}{\sqrt{3}}\right) - \frac{a^2}{3} = \frac{a^2}{\sqrt{2}}\sin^{-1}\left(\frac{1}{\sqrt{3}}\right)\]<br/>If \(\theta = \sin^{-1}\left(\frac{1}{\sqrt{3}}\right)\), then \(\sin\theta = \frac{1}{\sqrt{3}}\) and \(\cos\theta = \sqrt{\frac{2}{3}}\), so \(\tan\theta = \frac{1}{\sqrt{2}}\), meaning \(\sin^{-1}\left(\frac{1}{\sqrt{3}}\right) = \tan^{-1}\frac{1}{\sqrt{2}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The area has dimensions of \(a^2\) and is positive. Hence, the required area is \(\frac{a^2}{\sqrt{2}} \tan^{-1} \frac{1}{\sqrt{2}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{a^2}{\sqrt{2}} \tan^{-1} \frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3a^2}{4} \tan^{-1} \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5a^2}{2} \sin^{-1} \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{9\pi a^2}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q13 - Equation of circle with centre on positive x-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation of circle of radius \(\sqrt{17}\) unit, with centre on the positive side of \(x\)-axis and through the point \((0, 1)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circle has radius \(r = \sqrt{17}\), passes through the point \((0, 1)\), and has its centre on the positive \(x\)-axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the centre of the circle be \((h, 0)\), where \(h &gt; 0\) because it lies on the positive side of the \(x\)-axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The standard equation of a circle with centre \((h, k)\) and radius \(r\) is \((x - h)^2 + (y - k)^2 = r^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of the circle is \((x - h)^2 + y^2 = 17\).<br/>Since it passes through \((0, 1)\):<br/>\[(0 - h)^2 + 1^2 = 17 \implies h^2 = 16 \implies h = \pm 4\]<br/>Because \(h &gt; 0\), we take \(h = 4\).<br/>Expanding \((x - 4)^2 + y^2 = 17\):<br/>\[x^2 - 8x + 16 + y^2 = 17 \implies x^2 + y^2 - 8x - 1 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(x^2 + y^2 - 8x - 1 = 0\), the centre is \((4, 0)\) (on the positive \(x\)-axis), radius is \(\sqrt{4^2 + 0^2 - (-1)} = \sqrt{17}\), and substituting \((0, 1)\) gives \(0 + 1 - 0 - 1 = 0\). Thus, the equation is \(x^2 + y^2 - 8x - 1 = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 8x - 1 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 8x - 1 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 9y + 1 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2x^2 + 2y^2 - 3x + 2y = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q14 - Length of chord of parabola through vertex</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The length of the chord of the parabola \(y^2 = 4ax\) (\(a &gt; 0\)) which passes through the vertex and makes an acute angle \(\alpha\) with the axis of the parabola is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the parabola \(y^2 = 4ax\) with \(a &gt; 0\). A chord \(OP\) passes through the vertex \(O(0, 0)\) and makes an acute angle \(\alpha \in \left(0, \frac{\pi}{2}\right)\) with the \(x\)-axis (the axis of the parabola).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\alpha\) is acute, \(\cot\alpha &gt; 0\) and \(\csc\alpha &gt; 0\). By symmetry of the parabola about the \(x\)-axis, we may take \(P\) in the first quadrant so that \(P = (at^2, 2at)\) with \(t &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of \(OP\) is \(\tan\alpha = \frac{y_P}{x_P}\), and the length of the chord is \(OP = \sqrt{x_P^2 + y_P^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(P(at^2, 2at)\):<br/>\[\tan\alpha = \frac{2at}{at^2} = \frac{2}{t} \implies t = 2\cot\alpha\]<br/>The coordinates of \(P\) are \((4a\cot^2\alpha, 4a\cot\alpha)\).<br/>Computing the length \(OP\):<br/>\[OP = \sqrt{(4a\cot^2\alpha)^2 + (4a\cot\alpha)^2} = 4a\cot\alpha\sqrt{\cot^2\alpha + 1} = 4a\cot\alpha\csc\alpha\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(a &gt; 0\), \(\cot\alpha &gt; 0\), and \(\csc\alpha &gt; 0\), the length \(4a\cot\alpha\csc\alpha\) is strictly positive. Therefore, the length of the chord is \(4a \cot \alpha \csc \alpha\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm 4a \cot \alpha \csc \alpha\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4a \cot \alpha \csc \alpha\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-4a \cot \alpha \csc \alpha\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4a \csc^2 \alpha\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:parabola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q15 - Eccentricity of hyperbola for equilateral triangle with double ordinate</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A double ordinate \(PQ\) of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) is such that \(\triangle OPQ\) is equilateral, \(O\) being the centre of the hyperbola. Then the eccentricity \(e\) satisfies the relation</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(PQ\) is a double ordinate of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) with centre \(O(0, 0)\), and \(\triangle OPQ\) is equilateral.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Without loss of generality, take \(P\) in the first quadrant with parametric coordinates \((a\sec\theta, b\tan\theta)\) where \(\theta \in \left(0, \frac{\pi}{2}\right)\), and \(Q = (a\sec\theta, -b\tan\theta)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), the eccentricity is given by \(e^2 = 1 + \frac{b^2}{a^2}\) with \(e &gt; 1\). Since \(\triangle OPQ\) is equilateral and symmetric about the \(x\)-axis, \(\angle POQ = 60^\circ\), so \(OP\) makes an angle of \(30^\circ\) with the positive \(x\)-axis.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The slope of \(OP\) is \(\tan 30^\circ\):<br/>\[\frac{b\tan\theta}{a\sec\theta} = \frac{1}{\sqrt{3}} \implies \frac{b}{a}\sin\theta = \frac{1}{\sqrt{3}} \implies \sin\theta = \frac{a}{b\sqrt{3}}\]<br/>Since \(0 &lt; \theta &lt; \frac{\pi}{2}\), we must have \(0 &lt; \sin\theta &lt; 1\):<br/>\[\frac{a}{b\sqrt{3}} &lt; 1 \implies \frac{b}{a} &gt; \frac{1}{\sqrt{3}} \implies \frac{b^2}{a^2} &gt; \frac{1}{3}\]<br/>Substitute into the eccentricity relation:<br/>\[e^2 = 1 + \frac{b^2}{a^2} &gt; 1 + \frac{1}{3} = \frac{4}{3}\]<br/>Since \(e &gt; 0\), taking square roots gives \(e &gt; \frac{2}{\sqrt{3}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{2}{\sqrt{3}} &gt; 1\), the condition \(e &gt; \frac{2}{\sqrt{3}}\) is consistent with \(e &gt; 1\) for a hyperbola. Therefore, \(e &gt; \frac{2}{\sqrt{3}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 &lt; e &lt; \frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e = \frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e = \frac{\sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e &gt; \frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:hyperbola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q16 - Area of rhombus formed by foci and minor axis ends</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(B\) and \(B'\) are the ends of minor axis and \(S\) and \(S'\) are the foci of the ellipse \(\frac{x^2}{25} + \frac{y^2}{9} = 1\), then the area of the rhombus \(SBS'B'\) will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the ellipse \(\frac{x^2}{25} + \frac{y^2}{9} = 1\), with minor axis endpoints \(B, B'\) and foci \(S, S'\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing with \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) where \(a &gt; b &gt; 0\), the major axis lies along the \(x\)-axis and the minor axis along the \(y\)-axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an ellipse, \(c = ae = \sqrt{a^2 - b^2}\) is the distance from the centre to each focus, so \(SS' = 2c\) and \(BB' = 2b\). The area of a rhombus with perpendicular diagonals \(d_1\) and \(d_2\) is \(\frac{1}{2} d_1 d_2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the equation, \(a^2 = 25 \implies a = 5\) and \(b^2 = 9 \implies b = 3\).<br/>Calculate \(c\):<br/>\[c = \sqrt{25 - 9} = \sqrt{16} = 4\]<br/>Thus the lengths of the diagonals of rhombus \(SBS'B'\) are:<br/>\[SS' = 2c = 8 \quad \text{and} \quad BB' = 2b = 6\]<br/>The area of the rhombus is:<br/>\[\text{Area} = \frac{1}{2} \times SS' \times BB' = \frac{1}{2} \times 8 \times 6 = 24\text{ sq. unit}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The area of \(SBS'B'\) is \(4 \times \left(\frac{1}{2} \times 4 \times 3\right) = 24\text{ sq. unit}\). Therefore, the area is \(24\text{ sq. unit}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(12\text{ sq. unit}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(48\text{ sq. unit}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(24\text{ sq. unit}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(36\text{ sq. unit}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:ellipse</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q17 - Length of latus rectum from tangent at vertex</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation of the latus rectum of a parabola is \(x + y = 8\) and the equation of the tangent at the vertex is \(x + y = 12\). Then the length of the latus rectum is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The latus rectum of a parabola has equation \(x + y = 8\) (or \(x + y - 8 = 0\)) and the tangent at the vertex has equation \(x + y = 12\) (or \(x + y - 12 = 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(a &gt; 0\) denote the focal distance (distance from the vertex to the focus).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The latus rectum is parallel to the tangent at the vertex, and the perpendicular distance between them equals \(a\). The distance between two parallel lines \(Ax + By + C_1 = 0\) and \(Ax + By + C_2 = 0\) is \(\frac{|C_1 - C_2|}{\sqrt{A^2 + B^2}}\). The length of the latus rectum of a parabola is \(4a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the perpendicular distance \(a\) between \(x + y - 8 = 0\) and \(x + y - 12 = 0\):<br/>\[a = \frac{|-8 - (-12)|}{\sqrt{1^2 + 1^2}} = \frac{4}{\sqrt{2}} = 2\sqrt{2}\text{ unit}\]<br/>Compute the length of the latus rectum:<br/>\[4a = 4(2\sqrt{2}) = 8\sqrt{2}\text{ unit}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(a\) and \(4a\) are positive lengths. Thus, the length of the latus rectum is \(8\sqrt{2}\text{ unit}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\sqrt{2}\text{ unit}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{2}\text{ unit}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\text{ unit}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8\sqrt{2}\text{ unit}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:parabola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q18 - Equation of plane parallel to two given lines [REVIEW: no correct printed option]</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The equation of the plane through the point \((2, -1, -3)\) and parallel to the lines \(\frac{x-1}{2} = \frac{y+2}{3} = \frac{z}{-4}\) and \(\frac{x}{2} = \frac{y-1}{-3} = \frac{z-2}{2}\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Review required:&lt;/strong&gt; The printed options contain no correct answer. The direction vectors are \((2,3,-4)\) and \((2,-3,2)\); a normal vector is \((1,2,2)\). The plane through \((2,-1,-3)\) is \(x+2y+2z+6=0\), which is not listed.&lt;/p&gt;&lt;p&gt;The additional choice stating that none of the original options is correct is an editorial addition, not part of the printed paper.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(8x + 14y + 13z + 37 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(8x - 14y - 13z - 37 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(8x - 14y - 13z + 37 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(8x - 14y + 13z + 37 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;None of the original options is correct.&lt;/p&gt;</text></answer><tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q19 - Sine of angle between a line and a plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The sine of the angle between the straight line \(\frac{x-2}{3} = \frac{y-3}{4} = \frac{z-4}{5}\) and the plane \(2x - 2y + z = 5\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the straight line \(\frac{x-2}{3} = \frac{y-3}{4} = \frac{z-4}{5}\) and the plane \(2x - 2y + z = 5\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta \in \left[0, \frac{\pi}{2}\right]\) be the acute angle between the line and the plane, so \(\sin\theta \ge 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(\vec{b}\) is the direction vector of the line and \(\vec{n}\) is the normal vector to the plane, then the angle \(\theta\) between the line and the plane satisfies:<br/>\[\sin\theta = \frac{|\vec{b} \cdot \vec{n}|}{|\vec{b}||\vec{n}|}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Identify the vectors:<br/>\[\vec{b} = 3\hat{i} + 4\hat{j} + 5\hat{k} \quad \text{and} \quad \vec{n} = 2\hat{i} - 2\hat{j} + \hat{k}\]<br/>Compute the dot product and magnitudes:<br/>\[\vec{b} \cdot \vec{n} = 3(2) + 4(-2) + 5(1) = 6 - 8 + 5 = 3\]<br/>\[|\vec{b}| = \sqrt{3^2 + 4^2 + 5^2} = \sqrt{9 + 16 + 25} = \sqrt{50} = 5\sqrt{2}\]<br/>\[|\vec{n}| = \sqrt{2^2 + (-2)^2 + 1^2} = \sqrt{4 + 4 + 1} = 3\]<br/>Substitute into the formula:<br/>\[\sin\theta = \frac{|3|}{5\sqrt{2} \cdot 3} = \frac{1}{5\sqrt{2}} = \frac{\sqrt{2}}{10}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; \frac{\sqrt{2}}{10} &lt; 1\), the value is valid for \(\sin\theta\). Therefore, the sine of the angle is \(\frac{\sqrt{2}}{10}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2\sqrt{3}}{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{2}}{10}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4}{5\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{5}}{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q20 - Condition for sum of trigonometric functions to be periodic</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \sin x + \cos ax\) be periodic function. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The sum of two periodic functions \(g(x)\) and \(h(x)\) with fundamental periods \(T_1\) and \(T_2\) is periodic if and only if the ratio \(\frac{T_1}{T_2}\) is a rational number (in which case their periods have a common positive multiple, the LCM of \(T_1\) and \(T_2\)). Also, adding a constant to a periodic function preserves periodicity.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Here \(\sin x\) has fundamental period \(T_1 = 2\pi\).<br/>If \(a = 0\), then \(\cos(0) = 1\) is a constant function, so \(f(x) = \sin x + 1\) is periodic with period \(2\pi\). Note that \(0\) is a rational number.<br/>If \(a \neq 0\), then \(\cos ax\) has fundamental period \(T_2 = \frac{2\pi}{|a|}\).<br/>For \(f(x) = \sin x + \cos ax\) to be periodic, the ratio of the periods must be rational:<br/>\[\frac{T_1}{T_2} = \frac{2\pi}{2\pi / |a|} = |a| \in \mathbb{Q}\]<br/>Thus \(a\) must be a rational number.</p>
+<p><strong>Step 3: Application</strong><br/>If \(a\) were irrational (for instance \(a = \sqrt{2}\)), no positive integer multiples of \(2\pi\) and \(\frac{2\pi}{\sqrt{2}}\) could ever be equal, so \(f(x)\) would not be periodic. Conversely, for any rational \(a = \frac{p}{q}\) (\(q \neq 0\)), \(f(x)\) is periodic.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(a\) must be a rational number.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>'a' is any real number.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>'a' is any irrational number.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>'a' is rational number.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q21 - Domain of nested square root function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The domain of \(f(x) = \sqrt{\left(\frac{1}{\sqrt{x}} - \sqrt{(x+1)}\right)}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the real domain of the function \(f(x) = \sqrt{\frac{1}{\sqrt{x}} - \sqrt{x+1}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a real-valued function, every expression inside an even root must be non-negative, and denominators must be non-zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The domain is determined by the simultaneous inequalities:<br/>1. \(x &gt; 0\) (so \(\sqrt{x}\) is real and non-zero in the denominator)<br/>2. \(x + 1 \ge 0\) (so \(\sqrt{x+1}\) is real)<br/>3. \(\frac{1}{\sqrt{x}} - \sqrt{x+1} \ge 0\) (so the outer square root is real)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(x &gt; 0\), the condition \(x + 1 \ge 0\) is automatically satisfied.<br/>From the third inequality:<br/>\[\frac{1}{\sqrt{x}} \ge \sqrt{x+1}\]<br/>Since both sides are positive for \(x &gt; 0\), squaring both sides preserves the inequality:<br/>\[\frac{1}{x} \ge x + 1 \implies x^2 + x - 1 \le 0\]<br/>The roots of \(x^2 + x - 1 = 0\) are \(x = \frac{-1 \pm \sqrt{5}}{2}\). Thus:<br\[\frac{-1 - \sqrt{5}}{2} \le x \le \frac{\sqrt{5} - 1}{2}\]<br/>Intersecting this with \(x &gt; 0\) yields \(0 &lt; x \le \frac{\sqrt{5} - 1}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \frac{1}{2} \in \left(0, \frac{\sqrt{5}-1}{2}\right]\), \(\frac{1}{\sqrt{1/2}} = \sqrt{2} \approx 1.414 &gt; \sqrt{1.5} \approx 1.225\), which is valid. Thus, the domain is \(\left(0, \frac{\sqrt{5}-1}{2}\right]\) (written in the paper as \(\left(0, \frac{\sqrt{5}-1}{2}\right)\)).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x &gt; -1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-1, \infty) \setminus \{0\}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(0, \frac{\sqrt{5}-1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[\frac{1-\sqrt{5}}{2}, 0\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q22 - Differential of quadratic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y = f(x) = 2x^2 - 3x + 2\). The differential of \(y\) when \(x\) changes from \(2\) to \(1.99\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(y = f(x) = 2x^2 - 3x + 2\), with \(x\) changing from \(x = 2\) to \(x + dx = 1.99\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The increment in \(x\) is \(dx = \Delta x = 1.99 - 2 = -0.01\) (negative since \(x\) decreases).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The differential \(dy\) of a differentiable function \(y = f(x)\) is defined as \(dy = f'(x)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\) with respect to \(x\):<br/>\[f'(x) = 4x - 3\]<br/>Evaluate the derivative at \(x = 2\):<br/>\[f'(2) = 4(2) - 3 = 8 - 3 = 5\]<br/>Calculate the differential \(dy\):<br/>\[dy = f'(2)\,dx = 5 \times (-0.01) = -0.05\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f'(2) &gt; 0\) and \(x\) decreases, \(y\) must decrease, so a negative differential is expected. Therefore, the differential of \(y\) is \(-0.05\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.01\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.18\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-0.05\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.07\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q23 - Exponential limit of rational expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\lim_{x \rightarrow 0} \left(\frac{1+cx}{1-cx}\right)^{1/x} = 4\), then \(\lim_{x \rightarrow 0} \left(\frac{1+2cx}{1-2cx}\right)^{1/x}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\lim_{x \to 0} \left(\frac{1+cx}{1-cx}\right)^{1/x} = 4\) and asked to find \(\lim_{x \to 0} \left(\frac{1+2cx}{1-2cx}\right)^{1/x}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0\), both \(\frac{1+cx}{1-cx} \to 1\) and \(\frac{1+2cx}{1-2cx} \to 1\), while the exponent \(\frac{1}{x} \to \pm\infty\), giving the \(1^\infty\) indeterminate form.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a limit of the form \(\lim_{x \to a} [g(x)]^{h(x)}\) in the \(1^\infty\) form, the value is given by:<br/>\[\exp\left(\lim_{x \to a} h(x)\big(g(x) - 1\big)\right)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the first limit:<br/>\[\lim_{x \to 0} \left(\frac{1+cx}{1-cx}\right)^{1/x} = \exp\left(\lim_{x \to 0} \frac{1}{x}\left(\frac{1+cx}{1-cx} - 1\right)\right) = \exp\left(\lim_{x \to 0} \frac{1}{x}\cdot\frac{2cx}{1-cx}\right) = \exp\left(\lim_{x \to 0} \frac{2c}{1-cx}\right) = e^{2c}\]<br/>Thus, \(e^{2c} = 4\).<br/>Now evaluate the second limit similarly:<br/>\[\lim_{x \to 0} \left(\frac{1+2cx}{1-2cx}\right)^{1/x} = \exp\left(\lim_{x \to 0} \frac{1}{x}\left(\frac{1+2cx}{1-2cx} - 1\right)\right) = \exp\left(\lim_{x \to 0} \frac{4c}{1-2cx}\right) = e^{4c}\]<br/>Using \(e^{2c} = 4\):<br/>\[e^{4c} = (e^{2c})^2 = 4^2 = 16\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(e^{4c} = (e^{2c})^2 &gt; 0\), the result \(16\) is consistent. Therefore, the value of the limit is \(16\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(64\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

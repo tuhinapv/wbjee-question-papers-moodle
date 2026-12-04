@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q21 - Total energy of hydrogen atom at infinite state</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the potential energy of a hydrogen atom in the first excited state is assumed to be zero, then the total energy of \(n = \infty\) state is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For a hydrogen atom, the potential energy in the first excited state (\(n = 2\)) is shifted so that \(U_2' = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Changing the zero reference of potential energy shifts all potential energies and total energies by the same constant \(\Delta U\), while leaving kinetic energy unchanged.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In the standard convention where \(U_\infty = 0\), the total energy of the \(n\)-th Bohr orbit is \(E_n = -\frac{13.6}{n^2}\text{ eV}\), and by the virial theorem, \(U_n = 2E_n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first excited state (\(n = 2\)) in the standard convention:<br/>\[E_2 = -\frac{13.6}{2^2} = -3.4\text{ eV}\]<br/>\[U_2 = 2E_2 = -6.8\text{ eV}\]<br/>To set \(U_2' = 0\), we add \(\Delta U = +6.8\text{ eV}\) to all potential and total energies.<br/>At \(n = \infty\), the standard total energy is \(E_\infty = 0\text{ eV}\). Therefore, the new total energy is:<br/>\[E_\infty' = E_\infty + \Delta U = 0 + 6.8\text{ eV} = 6.8\text{ eV}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The energy difference \(E_\infty' - E_2' = 6.8 - (-3.4 + 6.8) = 3.4\text{ eV}\) remains unchanged, as required physically. Thus, the total energy of the \(n = \infty\) state is \(6.8\text{ eV}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3.4\text{ eV}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(6.8\text{ eV}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\infty\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q22 - Voltage drop across load in Zener diode circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Circuit with 9 V battery, 200 ohm series resistor, 5 V Zener diode in parallel with 100 ohm load resistor" /></p><p>In the given circuit, find the voltage drop \(V_L\) in the load resistance \(R_L\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Supply voltage: \(V_{\text{in}} = 9\text{ V}\).<br/>Series resistor: \(R_s = 200\ \Omega\).<br/>Load resistor: \(R_L = 100\ \Omega\).<br/>Zener breakdown voltage: \(V_Z = 5\text{ V}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The Zener diode is ideal: it behaves as an open circuit when the reverse voltage across it is less than \(V_Z = 5\text{ V}\), and conducts in reverse breakdown only if the open-circuit voltage across it reaches or exceeds \(5\text{ V}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Voltage divider formula (with the Zener diode treated as open):<br/>\[V_{\text{open}} = V_{\text{in}} \frac{R_L}{R_s + R_L}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Calculating the open-circuit voltage across \(R_L\):<br/>\[V_{\text{open}} = 9\text{ V} \times \frac{100\ \Omega}{200\ \Omega + 100\ \Omega} = 9\text{ V} \times \frac{100}{300} = 3\text{ V}\]<br/>Comparing with the Zener breakdown voltage: \(V_{\text{open}} = 3\text{ V} < V_Z = 5\text{ V}\).<br/>Since the voltage across the Zener diode is below \(5\text{ V}\), the Zener diode does not enter breakdown and draws no current. Therefore, the voltage across the load resistance is simply \(V_L = V_{\text{open}} = 3\text{ V}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because the Zener diode remains in the non-conducting state, the entire current \(\frac{9\text{ V}}{300\ \Omega} = 0.03\text{ A}\) flows through \(R_L\), giving \(V_L = 0.03\text{ A} \times 100\ \Omega = 3\text{ V}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\text{ V}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\text{ V}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q23 - Input combinations giving zero output in logic circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Logic circuit with NOT gates on A and C, NAND gate on NOT-A and B, and NOR gate combining NAND output and NOT-C to give Y" /></p><p>Consider the logic circuit with inputs A, B, C and output Y. How many combinations of A, B and C gives the output \(Y = 0\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three binary inputs \(A, B, C \in \{0, 1\}\) feed into a combinational logic circuit:<br/>- \(A\) passes through a NOT gate.<br/>- The inverted \(A\) and \(B\) enter a NAND gate.<br/>- \(C\) passes through a NOT gate.<br/>- The NAND output and the inverted \(C\) enter a NOR gate to produce \(Y\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard positive logic is used, where \(0\) represents LOW and \(1\) represents HIGH.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>De Morgan's laws: \(\overline{X + Z} = \bar{X}\cdot\bar{Z}\) and \(\overline{X \cdot Z} = \bar{X} + \bar{Z}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Writing the Boolean expression for the output of each gate:<br/>1. Output of the NOT gate on \(A\): \(\bar{A}\).<br/>2. Output of the NAND gate: \(\overline{\bar{A} \cdot B} = A + \bar{B}\).<br/>3. Output of the NOT gate on \(C\): \(\bar{C}\).<br/>4. Output of the final NOR gate:<br/>\[Y = \overline{(A + \bar{B}) + \bar{C}}\]<br/>Applying De Morgan's law:<br/>\[Y = \overline{(A + \bar{B})} \cdot \overline{\bar{C}} = (\bar{A} \cdot B) \cdot C = \bar{A}BC\]<br/>Thus, \(Y = 1\) only when \(\bar{A} = 1, B = 1, C = 1\), i.e., for the single combination \((A, B, C) = (0, 1, 1)\).<br/>Since there are \(2^3 = 8\) total input combinations, the number of combinations yielding \(Y = 0\) is \(8 - 1 = 7\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Out of all \(8\) possible states of \((A, B, C)\), only \((0, 1, 1)\) gives \(Y = 1\), while the remaining \(7\) combinations give \(Y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q24 - Constructive interference condition for X-rays in crystal</text></name>
+    <questiontext format="html"><text><![CDATA[<p>X-rays of wavelength \(\lambda\) gets reflected from parallel planes of atoms in a crystal with spacing \(d\) between two planes as shown in the figure. If the two reflected beams interfere constructively, then the condition for maxima will be, (\(n\) is the order of interference fringe)</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="X-rays incident at glancing angle theta on parallel atomic planes separated by spacing d" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>X-rays of wavelength \(\lambda\) are incident at a glancing angle \(\theta\) (the angle between the incident ray and the crystal plane) on parallel atomic planes separated by interplanar spacing \(d\). The order of interference is \(n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Specular reflection occurs at each atomic plane, and the crystal planes act as a three-dimensional diffraction grating.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For constructive interference, the optical path difference \(\Delta x\) between rays reflected from two adjacent planes must equal an integer multiple of the wavelength: \(\Delta x = n\lambda\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Dropping perpendiculars from the reflection point on the upper plane to the incident and reflected rays hitting the lower plane, the lower ray travels an extra distance \(d\sin\theta\) before reflection and \(d\sin\theta\) after reflection.<br/>Thus, the total path difference is:<br/>\[\Delta x = 2d\sin\theta\]<br/>Setting \(\Delta x = n\lambda\) gives Bragg's law:<br/>\[2d\sin\theta = n\lambda\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both sides have dimensions of length, and at \(\theta = 0\) (grazing incidence), path difference is zero. Therefore, the condition for maxima is \(2d\sin\theta = n\lambda\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(d\tan\theta = n\lambda\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(d\sin\theta = n\lambda\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2d\cos\theta = n\lambda\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2d\sin\theta = n\lambda\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q25 - Angular momentum of projectile at maximum height versus angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(m\) is projected at a velocity \(u\), making an angle \(\theta\) with the horizontal (\(x\)-axis). If the angle of projection \(\theta\) is varied keeping all other parameters same, then magnitude of angular momentum (\(L\)) at its maximum height about the point of projection varies with \(\theta\) as,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) is projected with fixed speed \(u\) at a variable angle \(\theta \in [0, \frac{\pi}{2}]\) with the horizontal. We evaluate the magnitude \(L\) of its angular momentum at maximum height about the point of projection.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is neglected and acceleration due to gravity \(g\) is constant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>At maximum height \(H = \frac{u^2 \sin^2\theta}{2g}\), the vertical velocity is zero and the speed is purely horizontal, \(v = u\cos\theta\). Since the perpendicular distance from the point of projection to the horizontal velocity line is \(H\), the magnitude of angular momentum is \(L = m v H\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(v\) and \(H\):<br/>\[L(\theta) = m(u\cos\theta)\left(\frac{u^2 \sin^2\theta}{2g}\right) = \frac{m u^3}{2g}\sin^2\theta\cos\theta\]<br/>Evaluating the behaviour over \(\theta \in \left[0, \frac{\pi}{2}\right]\):<br/>- At \(\theta = 0\): \(\sin 0 = 0 \implies L = 0\).<br/>- At \(\theta = \frac{\pi}{2}\): \(\cos\frac{\pi}{2} = 0 \implies L = 0\).<br/>- For \(0 < \theta < \frac{\pi}{2}\): both \(\sin^2\theta > 0\) and \(\cos\theta > 0\), so \(L(\theta) > 0\) everywhere in the open interval, rising smoothly from \(0\) to a single positive peak and returning to \(0\) at \(\theta = \frac{\pi}{2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(L(\theta) \ge 0\) throughout \(\left[0, \frac{\pi}{2}\right]\) and vanishes only at the endpoints \(\theta = 0\) and \(\theta = \frac{\pi}{2}\), the correct graph is the single non-negative arch starting at \(0\) for \(\theta = 0\) and returning to \(0\) at \(\theta = \frac{\pi}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Sinusoidal graph going negative between pi/4 and pi/2" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Graph with two positive arches and zero at pi/4" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Straight line increasing with theta" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="Single positive arch starting at zero and returning to zero at pi/2" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q26 - Net force on body in non-uniform circular motion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A body of mass \(2\text{ kg}\) moves in a horizontal circular path of radius \(5\text{ m}\). At an instant, its speed is \(2\sqrt{5}\text{ m/s}\) and is increasing at the rate of \(3\text{ m/s}^2\). The magnitude of force acting on the body at that instant is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the body: \(m = 2\text{ kg}\).<br/>Radius of circular path: \(r = 5\text{ m}\).<br/>Instantaneous speed: \(v = 2\sqrt{5}\text{ m/s}\).<br/>Tangential acceleration: \(a_t = 3\text{ m/s}^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The centripetal acceleration \(\vec{a}_c\) (directed radially inward) and tangential acceleration \(\vec{a}_t\) (directed along the tangent) are mutually perpendicular.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Centripetal acceleration: \(a_c = \frac{v^2}{r}\).<br/>Net acceleration magnitude: \(a = \sqrt{a_c^2 + a_t^2}\).<br/>Net force magnitude: \(F = ma\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Calculating the centripetal acceleration:<br/>\[a_c = \frac{(2\sqrt{5})^2}{5} = \frac{20}{5} = 4\text{ m/s}^2\]<br/>Calculating the net acceleration:<br/>\[a = \sqrt{a_c^2 + a_t^2} = \sqrt{4^2 + 3^2} = \sqrt{16 + 9} = 5\text{ m/s}^2\]<br/>Calculating the magnitude of the net force:<br/>\[F = ma = 2\text{ kg} \times 5\text{ m/s}^2 = 10\text{ N}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The \(3\text{-}4\text{-}5\) Pythagorean triplet gives \(a = 5\text{ m/s}^2\) cleanly, and multiplying by \(2\text{ kg}\) yields \(10\text{ N}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\text{ N}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\text{ N}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(14\text{ N}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10\text{ N}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q27 - Significant figures in converted length measurement</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In an experiment, the length of an object is measured to be \(6.50\text{ cm}\). This measured value can be written as \(0.0650\text{ m}\). The number of significant figures on \(0.0650\text{ m}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In a measured quantity, all non-zero digits are significant, trailing zeros to the right of a decimal point are significant, and leading zeros (before the first non-zero digit) are not significant because they only locate the decimal point.</p><p><strong>Step 2: Evaluation</strong><br/>In the value \(0.0650\text{ m}\), the first two zeros (`0.0`) are leading zeros and are not significant. The digits `6`, `5`, and the trailing `0` after the decimal point are all significant.</p><p><strong>Step 3: Application</strong><br/>Changing units from centimetres (\(6.50\text{ cm}\)) to metres (\(0.0650\text{ m}\)) does not change the precision of the measurement, so the number of significant figures remains \(3\).</p><p><strong>Step 4: Final Conclusion</strong><br/>The number of significant figures in \(0.0650\text{ m}\) is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q28 - Fractional loss of angular velocity of ceiling fan</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A mouse of mass \(m\) jumps on the outside edge of a rotating ceiling fan of moment of inertia \(I\) and radius \(R\). The fractional loss of angular velocity of the fan as a result is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Moment of inertia of the ceiling fan: \(I\).<br/>Radius of the fan: \(R\).<br/>Mass of the mouse landing at the outer edge (distance \(R\) from the rotation axis): \(m\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No external torque acts on the fan-mouse system about the axis of rotation during the jump, and the fan motor exerts no net torque during the brief collision.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conservation of angular momentum about the axis of rotation:<br/>\[L_i = L_f \implies I\omega_i = I_f \omega_f\]<br/>where \(I_f = I + mR^2\) is the total moment of inertia after the mouse lands on the rim.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Finding the final angular velocity \(\omega_f\):<br/>\[\omega_f = \frac{I}{I + mR^2}\omega_i\]<br/>Computing the fractional loss of angular velocity:<br/>\[\frac{\omega_i - \omega_f}{\omega_i} = 1 - \frac{\omega_f}{\omega_i} = 1 - \frac{I}{I + mR^2} = \frac{mR^2}{I + mR^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>As \(m \to 0\), the fractional loss approaches \(0\); as \(mR^2 \gg I\), the fractional loss approaches \(1\). Both limits are physically consistent. Thus, the fractional loss of angular velocity is \(\frac{mR^2}{I + mR^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{mR^2}{I+mR^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{I}{I+mR^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{I-mR^2}{I}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{I-mR^2}{I+mR^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q29 - Graph of equal gravity height versus planet radius</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Acceleration due to gravity at a height \(H\) from the surface of a planet is the same as that at a depth of \(H\) below the surface. If \(R\) be the radius of the planet, then \(H\) vs. \(R\) graph for different planets will be,</p><p><img src="@@PLUGINFILE@@/img-23.jpeg" alt="Four graphs labeled (A), (B), (C), (D) plotting H versus R" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For a spherical planet of radius \(R\), the acceleration due to gravity at height \(H\) above the surface equals that at depth \(H\) below the surface, with \(0 < H < R\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each planet is assumed to be a uniform solid sphere of mass \(M\) and radius \(R\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Gravity at height \(H\) above the surface: \(g(H) = \frac{GM}{(R + H)^2}\).<br/>Gravity at depth \(H\) below the surface: \(g_{\text{depth}}(H) = \frac{GM(R - H)}{R^3}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the two expressions:<br/>\[\frac{GM}{(R + H)^2} = \frac{GM(R - H)}{R^3}\]<br/>Cross-multiplying and expanding:<br/>\[R^3 = (R - H)(R + H)^2 = (R - H)(R^2 + 2RH + H^2) = R^3 + R^2 H - R H^2 - H^3\]<br/>Subtracting \(R^3\) and dividing by \(H > 0\):<br/>\[H^2 + RH - R^2 = 0\]<br/>Solving the quadratic equation for \(H > 0\):<br/>\[H = \frac{-R + \sqrt{R^2 + 4R^2}}{2} = \left(\frac{\sqrt{5} - 1}{2}\right)R\]<br/>Thus, \(H\) is directly proportional to \(R\) (\(H \approx 0.618\,R\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(H\) is a positive constant multiple of \(R\), the \(H\) versus \(R\) graph is a straight line passing through the origin with a positive slope.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(A)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(B)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(C)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(D)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q30 - Work done pulling hanging rope onto table</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform rope of length \(4\text{ m}\) and mass \(0.4\text{ kg}\) is held on a frictionless table in such a way that \(0.6\text{ m}\) of the rope is hanging over the edge. The work done to pull the hanging part of the rope on to the table is, (Assume \(g = 10\text{ m/s}^2\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total length of the uniform rope: \(L = 4\text{ m}\).<br/>Total mass of the rope: \(M = 0.4\text{ kg}\).<br/>Length of the hanging portion: \(l = 0.6\text{ m}\).<br/>Acceleration due to gravity: \(g = 10\text{ m/s}^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The table is frictionless and the rope is pulled slowly so that there is no change in kinetic energy.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the work-energy theorem, the minimum work required equals the increase in gravitational potential energy of the hanging part:<br/>\[W = m g h_{\text{cm}}\]<br/>where \(m = \frac{M}{L}l\) is the mass of the hanging segment and \(h_{\text{cm}} = \frac{l}{2}\) is the vertical rise of its centre of mass.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Mass per unit length:<br/>\[\lambda = \frac{M}{L} = \frac{0.4\text{ kg}}{4\text{ m}} = 0.1\text{ kg/m}\]<br/>Mass of the hanging part:<br/>\[m = \lambda l = (0.1\text{ kg/m})(0.6\text{ m}) = 0.06\text{ kg}\]<br/>Work done:<br/>\[W = m g \frac{l}{2} = 0.06\text{ kg} \times 10\text{ m/s}^2 \times \frac{0.6\text{ m}}{2} = 0.06 \times 10 \times 0.3 = 0.18\text{ J}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using \(W = \frac{M g l^2}{2L} = \frac{0.4 \times 10 \times 0.36}{8} = 0.18\text{ J}\) confirms the result. Thus, the work done is \(0.18\text{ J}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.36\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.24\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.12\text{ J}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.18\text{ J}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT2_MCQ_Q31 - Velocity of nth ball in sequential elastic collisions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>There are \(n\) elastic balls placed on a smooth horizontal plane. The masses of the balls are \(m, \frac{m}{2}, \frac{m}{2^2}, \dots, \frac{m}{2^{n-1}}\) respectively. If the first ball hits the second ball with velocity \(v_0\), then the velocity of the \(n^{\text{th}}\) ball will be,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n\) elastic balls lie in a line on a smooth horizontal plane with masses \(m_k = \frac{m}{2^{k-1}}\) for \(k = 1, 2, \dots, n\). The first ball moves with speed \(v_0\) and hits the second ball, initiating a chain of head-on elastic collisions.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All balls except the first are initially at rest, the collisions are one-dimensional (head-on) and perfectly elastic (\(e = 1\)), and friction is absent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>When a ball of mass \(m_1\) moving with velocity \(v_1\) collides elastically and head-on with a stationary ball of mass \(m_2\), the post-collision velocity of the second ball is:<br/>\[v_2 = \frac{2m_1}{m_1 + m_2} v_1\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For every consecutive pair of balls \((k, k+1)\), the mass ratio is \(m_k = 2m_{k+1}\). Substituting this into the elastic collision formula:<br/>\[v_{k+1} = \frac{2(2m_{k+1})}{2m_{k+1} + m_{k+1}} v_k = \frac{4}{3} v_k\]<br/>Since the velocity is multiplied by \(\frac{4}{3}\) at each of the \((n - 1)\) collisions from the \(1^{\text{st}}\) ball to the \(n^{\text{th}}\) ball:<br/>\[v_n = \left(\frac{4}{3}\right)^{n-1} v_0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\) (no collision), \(v_1 = \left(\frac{4}{3}\right)^0 v_0 = v_0\); for \(n = 2\) (one collision), \(v_2 = \frac{4}{3} v_0\). Both boundary cases match. Thus, the velocity of the \(n^{\text{th}}\) ball is \(\left(\frac{4}{3}\right)^{n-1} v_0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4}{3} v_0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{4}{3}\right)^n v_0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{4}{3}\right)^{n-1} v_0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v_0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT2_MCQ_Q32 - Density comparison from satellite orbital periods</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An earth's satellite near the surface of the earth takes about \(90\text{ min}\) per revolution. A satellite orbiting the moon also takes about \(90\text{ min}\) per revolution. Then which of the following is true? [where \(\rho_m\) is density of the moon and \(\rho_e\) is density of the earth.]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A satellite orbiting close to the surface of the Earth has orbital period \(T_e \approx 90\text{ min}\).<br/>A satellite orbiting close to the surface of the Moon also has orbital period \(T_m \approx 90\text{ min}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both the Earth and the Moon are treated as uniform spheres of radii \(R_e, R_m\) and mean densities \(\rho_e, \rho_m\), with circular orbits just above their surfaces (\(r \approx R\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Kepler's third law for a circular orbit of radius \(R\) around a body of mass \(M = \frac{4}{3}\pi R^3 \rho\):<br/>\[T = 2\pi \sqrt{\frac{R^3}{GM}}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(M = \frac{4}{3}\pi R^3 \rho\) into the period formula:<br/>\[T = 2\pi \sqrt{\frac{R^3}{G \cdot \frac{4}{3}\pi R^3 \rho}} = \sqrt{\frac{3\pi}{G\rho}}\]<br/>The orbital period near the surface depends only on the mean density \(\rho\) and is independent of the radius \(R\).<br/>Since \(T_m = T_e\):<br/>\[\sqrt{\frac{3\pi}{G\rho_m}} = \sqrt{\frac{3\pi}{G\rho_e}} \implies \rho_m = \rho_e\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equal near-surface orbital periods imply equal mean densities regardless of the difference in planetary radii. Hence, \(\rho_m = \rho_e\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_m < \rho_e\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_m > \rho_e\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho_m = \rho_e\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>No conclusion can be made about the densities.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT2_MCQ_Q33 - Speed versus time graph of falling bar magnet through ring</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A bar magnet falls from rest under gravity through the centre of a horizontal ring of conducting wire as shown in figure. Which of the following graph best represents the speed (\(v\)) vs. time (\(t\)) graph of the bar magnet?</p><p><img src="@@PLUGINFILE@@/img-24.jpeg" alt="Vertical bar magnet falling along the axis of a horizontal conducting ring" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>As the bar magnet falls along the axis of the conducting ring, the magnetic flux through the ring changes, inducing an EMF and current. By Lenz's law, the induced current exerts an upward magnetic braking force on the magnet whenever \(\frac{d\Phi}{dt} \ne 0\).</p><p><strong>Step 2: Evaluation of Motion Phases</strong><br/>1. At \(t = 0\): the magnet is released from rest, so \(v(0) = 0\) and its initial acceleration is \(g\).<br/>2. Approaching the ring: as the flux increases rapidly, the upward magnetic braking force grows; if it exceeds \(mg\), the speed reaches a local maximum and decreases.<br/>3. Passing through and leaving the ring: the magnet continues moving downward with non-zero speed. Once it is sufficiently far below the ring, the rate of change of flux approaches zero, the braking force vanishes, and the magnet accelerates downward again under gravity (\(a \to g\)), so \(v\) increases once more.</p><p><strong>Step 3: Application</strong><br/>The valid speed-time curve must start at \(v = 0\) at \(t = 0\), show a dip due to magnetic braking while passing near the ring (without stopping permanently or flattening to a constant terminal velocity), and then rise again as the magnet falls away from the ring.</p><p><strong>Step 4: Final Conclusion</strong><br/>The curve starting from the origin, rising to a peak, dipping to a positive minimum during the ring passage, and then rising again best represents the speed versus time graph of the falling bar magnet.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-25.jpeg" alt="Speed vs time graph starting at zero, peaking, dipping, and rising again" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-26.jpeg" alt="Speed vs time graph approaching a constant terminal velocity" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-27.jpeg" alt="Speed vs time graph peaking and dropping to zero" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-28.jpeg" alt="Speed vs time graph starting at a non-zero initial speed" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT2_MCQ_Q34 - Heat generated in coil with linearly decreasing current</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An amount of charge \(Q\) passes through a coil of resistance \(R\). If the current in the coil decreases to zero at a uniform rate during time \(T\), then the amount of heat generated in the coil will be,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total charge passed through the coil: \(Q\).<br/>Resistance of the coil: \(R\).<br/>Current decreases uniformly from an initial value \(I_0\) at \(t = 0\) to \(0\) at \(t = T\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The resistance \(R\) remains constant throughout the interval \(0 \le t \le T\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Total charge: \(Q = \int_0^T I(t)\, dt\).<br/>Joule heating: \(H = \int_0^T I^2(t) R\, dt\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the current decreases linearly to zero in time \(T\):<br/>\[I(t) = I_0 \left(1 - \frac{t}{T}\right)\]<br/>Relating \(I_0\) to \(Q\):<br/>\[Q = \int_0^T I_0 \left(1 - \frac{t}{T}\right) dt = \frac{1}{2} I_0 T \implies I_0 = \frac{2Q}{T}\]<br/>Calculating the total heat generated:<br/>\[H = R \int_0^T I_0^2 \left(1 - \frac{t}{T}\right)^2 dt = I_0^2 R \left[ -\frac{T}{3}\left(1 - \frac{t}{T}\right)^3 \right]_0^T = \frac{I_0^2 R T}{3}\]<br/>Substituting \(I_0 = \frac{2Q}{T}\):<br/>\[H = \frac{1}{3} \left(\frac{2Q}{T}\right)^2 R T = \frac{4Q^2 R}{3T}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Dimensionally, \(\left[\frac{Q^2 R}{T}\right] = \frac{\text{C}^2 \cdot \Omega}{\text{s}} = \text{A}^2 \cdot \Omega \cdot \text{s} = \text{J}\). Thus, the heat generated is \(\frac{4Q^2 R}{3T}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4Q^2 R}{3T}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2QR}{3T}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{Q^2 T}{4R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Q^2 R T\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT2_MCQ_Q35 - Dimensional expression for constant in modified gravitational potential</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A modified gravitational potential is given by \(V = -\frac{GM}{r} + \frac{A}{r^2}\). If the constant \(A\) is expressed in terms of gravitational constant (\(G\)), mass (\(M\)) and velocity of light (\(c\)), then from dimensional analysis, \(A\) is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Modified gravitational potential: \(V = -\frac{GM}{r} + \frac{A}{r^2}\), where \(G\) is the universal gravitational constant, \(M\) is mass, \(r\) is distance, and \(c\) is the speed of light.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the principle of dimensional homogeneity, every additive term in the equation for \(V\) must have identical dimensions.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equating dimensions of the two terms:<br/>\[\left[\frac{A}{r^2}\right] = \left[\frac{GM}{r}\right] \implies [A] = [G][M][L]\]<br/>Fundamental dimensions: \([G] = [\text{M}^{-1}\text{L}^3\text{T}^{-2}]\), \([M] = [\text{M}]\), and \([c] = [\text{LT}^{-1}]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the dimensions of \(A\):<br/>\[[A] = [\text{M}^{-1}\text{L}^3\text{T}^{-2}][\text{M}][\text{L}] = [\text{L}^4\text{T}^{-2}]\]<br/>Checking the combination \(\frac{GM}{c^2}\):<br/>\[\left[\frac{GM}{c^2}\right] = \frac{[\text{M}^{-1}\text{L}^3\text{T}^{-2}][\text{M}]}{[\text{L}^2\text{T}^{-2}]} = [\text{L}]\]<br/>Multiplying by \(GM\):<br/>\[\left[\frac{G^2 M^2}{c^2}\right] = [GM] \cdot [\text{L}] = [A]\]<br/>Thus, dimensionally, \(A = \frac{G^2 M^2}{c^2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking directly: \(\left[\frac{G^2 M^2}{c^2}\right] = \frac{[\text{M}^{-2}\text{L}^6\text{T}^{-4}][\text{M}^2]}{[\text{L}^2\text{T}^{-2}]} = [\text{L}^4\text{T}^{-2}] = [A]\). Therefore, \(A\) is \(\frac{G^2 M^2}{c^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{G^2 M^2}{c^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{GM}{c^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{c^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Dimensionless</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

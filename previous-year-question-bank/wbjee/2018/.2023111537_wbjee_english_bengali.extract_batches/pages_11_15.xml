@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q24 - Locus of point dividing chord between ellipse and circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be a point on the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) and the line through \(P\) parallel to the \(y\)-axis meets the circle \(x^2 + y^2 = 9\) at \(Q\), where \(P, Q\) are on the same side of the \(x\)-axis. If \(R\) is a point on \(PQ\) such that \(\frac{PR}{RQ} = \frac{1}{2}\), then the locus of \(R\) is</p><hr/><p>মনে কর \(P\) বিন্দুটি \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) উপবৃত্তের উপরিস্থ বিন্দু এবং \(P\) বিন্দুগামী \(y\)-অক্ষের সমান্তরাল একটি রেখা \(x^2 + y^2 = 9\) বৃত্তকে \(Q\) বিন্দুতে ছেদ করে, যেখানে \(P, Q\) \(x\)-অক্ষের একই দিকে থাকে। যদি \(R\), \(PQ\)-এর উপর এমন একটি বিন্দু হয় যে \(\frac{PR}{RQ} = \frac{1}{2}\), তবে \(R\)-এর সঞ্চারণপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P\) lies on the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\). A line through \(P\) parallel to the \(y\)-axis intersects the circle \(x^2 + y^2 = 9\) at \(Q\) on the same side of the \(x\)-axis. Point \(R\) lies on \(PQ\) such that \(\frac{PR}{RQ} = \frac{1}{2}\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Using parametric coordinates for the ellipse and its auxiliary circle \(x^2 + y^2 = 9\), \(P\) and \(Q\) share the same eccentric angle \(\theta\) because they have the same \(x\)-coordinate and lie on the same side of the \(x\)-axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Parametric point on \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) is \((a\cos\theta, b\sin\theta)\).<br/>2. Internal section formula: A point dividing \((x_1, y_1)\) and \((x_2, y_2)\) in the ratio \(m : n\) has coordinates \(\left(\frac{mx_2 + nx_1}{m+n}, \frac{my_2 + ny_1}{m+n}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(P = (3\cos\theta, 2\sin\theta)\) and \(Q = (3\cos\theta, 3\sin\theta)\).<br/>Let \(R = (h, k)\). Since \(R\) divides \(PQ\) internally in the ratio \(1 : 2\):<br/>\[h = 3\cos\theta \implies \cos\theta = \frac{h}{3}\]<br/>\[k = \frac{1(3\sin\theta) + 2(2\sin\theta)}{1 + 2} = \frac{7\sin\theta}{3} \implies \sin\theta = \frac{3k}{7}\]<br/>Eliminating \(\theta\) using \(\cos^2\theta + \sin^2\theta = 1\):<br/>\[\left(\frac{h}{3}\right)^2 + \left(\frac{3k}{7}\right)^2 = 1 \implies \frac{h^2}{9} + \frac{9k^2}{49} = 1\]<br/>Replacing \((h, k)\) with \((x, y)\) gives \(\frac{x^2}{9} + \frac{9y^2}{49} = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{2}\), \(P = (0, 2)\) and \(Q = (0, 3)\), so \(R = \left(0, \frac{7}{3}\right)\), which satisfies \(\frac{0}{9} + \frac{9(49/9)}{49} = 1\). Thus, the locus of \(R\) is \(\frac{x^2}{9} + \frac{9y^2}{49} = 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(P\) বিন্দুটি \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) উপবৃত্তের ওপর অবস্থিত। \(P\) বিন্দুগামী \(y\)-অক্ষের সমান্তরাল সরলরেখা \(x^2 + y^2 = 9\) বৃত্তকে \(Q\) বিন্দুতে ছেদ করে এবং \(P, Q\) উভয়েই \(x\)-অক্ষের একই দিকে অবস্থিত। \(R\) বিন্দু \(PQ\)-কে \(1 : 2\) অনুপাতে বিভক্ত করে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>উপবৃত্ত এবং তার সহায়ক বৃত্ত \(x^2 + y^2 = 9\)-এর প্রামাণিক স্থানাঙ্ক ব্যবহার করলে \(P\) ও \(Q\)-এর উৎকেন্দ্রীয় কোণ \(\theta\) একই হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) উপবৃত্তের ওপর যেকোনো বিন্দুর স্থানাঙ্ক \((a\cos\theta, b\sin\theta)\)।<br/>২. অন্তর্বিভাজন সূত্র: \(\left(\frac{mx_2 + nx_1}{m+n}, \frac{my_2 + ny_1}{m+n}\right)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(P = (3\cos\theta, 2\sin\theta)\) এবং \(Q = (3\cos\theta, 3\sin\theta)\)।<br/>ধরি \(R = (h, k)\)। যেহেতু \(R\), \(PQ\)-কে \(1 : 2\) অনুপাতে অন্তর্বিভক্ত করে:<br/>\[h = 3\cos\theta \implies \cos\theta = \frac{h}{3}\]<br/>\[k = \frac{1(3\sin\theta) + 2(2\sin\theta)}{1 + 2} = \frac{7\sin\theta}{3} \implies \sin\theta = \frac{3k}{7}\]<br/>\(\cos^2\theta + \sin^2\theta = 1\) অভেদে বসিয়ে পাই:<br/>\[\frac{h^2}{9} + \frac{9k^2}{49} = 1\]<br/>\((h, k)\)-এর স্থানে \((x, y)\) বসিয়ে পাই \(\frac{x^2}{9} + \frac{9y^2}{49} = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(\theta = \frac{\pi}{2}\)-এর জন্য \(P = (0, 2), Q = (0, 3)\), ফলে \(R = \left(0, \frac{7}{3}\right)\), যা \(\frac{x^2}{9} + \frac{9y^2}{49} = 1\) সমীকরণকে সিদ্ধ করে। সুতরাং, নির্ণেয় সঞ্চারণপথটি হলো \(\frac{x^2}{9} + \frac{9y^2}{49} = 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{x^2}{9} + \frac{9y^2}{49} = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x^2}{49} + \frac{y^2}{9} = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x^2}{9} + \frac{y^2}{49} = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{9x^2}{49} + \frac{y^2}{9} = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q25 - Distance along 3D line to a plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A point \(P\) lies on a line through \(Q(1, -2, 3)\) and is parallel to the line \(\frac{x}{1} = \frac{y}{4} = \frac{z}{5}\). If \(P\) lies on the plane \(2x + 3y - 4z + 22 = 0\), then segment \(PQ\) equals to</p><hr/><p>\(Q(1, -2, 3)\) বিন্দুগামী ও \(\frac{x}{1} = \frac{y}{4} = \frac{z}{5}\) রেখার সমান্তরাল রেখাটির উপরিস্থ বিন্দু \(P\)। যদি \(P\), \(2x + 3y - 4z + 22 = 0\) তলের উপরিস্থ হয়, তবে \(PQ\) ছেদিতাংশ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line passes through \(Q(1, -2, 3)\) and is parallel to \(\frac{x}{1} = \frac{y}{4} = \frac{z}{5}\). Point \(P\) lies on this line and on the plane \(2x + 3y - 4z + 22 = 0\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>We express the coordinates of \(P\) in terms of a parameter \(t\) along the line and substitute into the plane equation.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Symmetric equation of a line through \((x_1, y_1, z_1)\) with direction ratios \((a, b, c)\): \(\frac{x - x_1}{a} = \frac{y - y_1}{b} = \frac{z - z_1}{c} = t\).<br/>2. Distance between two points: \(PQ = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of the line through \(Q(1, -2, 3)\) with direction ratios \((1, 4, 5)\) is:<br/>\[\frac{x - 1}{1} = \frac{y + 2}{4} = \frac{z - 3}{5} = t\]<br/>Any point on the line is \(P = (1 + t, -2 + 4t, 3 + 5t)\).<br/>Since \(P\) lies on the plane \(2x + 3y - 4z + 22 = 0\):<br/>\[2(1 + t) + 3(-2 + 4t) - 4(3 + 5t) + 22 = 0\]<br/>\[2 + 2t - 6 + 12t - 12 - 20t + 22 = 0\]<br/>\[-6t + 6 = 0 \implies t = 1\]<br/>Hence \(P = (2, 2, 8)\).<br/>The length of segment \(PQ\) is:<br/>\[PQ = \sqrt{(2 - 1)^2 + (2 - (-2))^2 + (8 - 3)^2} = \sqrt{1^2 + 4^2 + 5^2} = \sqrt{1 + 16 + 25} = \sqrt{42} \text{ units}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(P(2, 2, 8)\) in the plane equation: \(2(2) + 3(2) - 4(8) + 22 = 4 + 6 - 32 + 22 = 0\). Thus, \(PQ = \sqrt{42}\) units.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>একটি সরলরেখা \(Q(1, -2, 3)\) বিন্দুগামী এবং \(\frac{x}{1} = \frac{y}{4} = \frac{z}{5}\) রেখার সমান্তরাল। \(P\) বিন্দুটি এই রেখা এবং \(2x + 3y - 4z + 22 = 0\) সমতলের ওপর অবস্থিত।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>সরলরেখাটির প্রামাণিক সমীকরণ থেকে \(P\) বিন্দুর স্থানাঙ্ক \(t\)-এর মাধ্যমে প্রকাশ করে সমতলের সমীকরণে বসানো যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \((x_1, y_1, z_1)\) বিন্দুগামী ও \((a, b, c)\) দিক-অনুপাত বিশিষ্ট সরলরেখার সমীকরণ: \(\frac{x - x_1}{a} = \frac{y - y_1}{b} = \frac{z - z_1}{c} = t\)।<br/>২. দুটি বিন্দুর মধ্যবর্তী দূরত্ব: \(PQ = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(Q(1, -2, 3)\) বিন্দুগামী ও \((1, 4, 5)\) দিক-অনুপাত বিশিষ্ট সরলরেখার সমীকরণ:<br/>\[\frac{x - 1}{1} = \frac{y + 2}{4} = \frac{z - 3}{5} = t\]<br/>অতএব \(P = (1 + t, -2 + 4t, 3 + 5t)\)।<br/>যেহেতু \(P\) বিন্দুটি \(2x + 3y - 4z + 22 = 0\) তলের ওপর অবস্থিত:<br/>\[2(1 + t) + 3(-2 + 4t) - 4(3 + 5t) + 22 = 0\]<br/>\[-6t + 6 = 0 \implies t = 1\]<br/>সুতরাং \(P = (2, 2, 8)\) এবং:<br/>\[PQ = \sqrt{(2 - 1)^2 + (2 + 2)^2 + (8 - 3)^2} = \sqrt{1 + 16 + 25} = \sqrt{42} \text{ একক}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(P(2, 2, 8)\) সমতলের সমীকরণ \(2(2) + 3(2) - 4(8) + 22 = 0\) সিদ্ধ করে। সুতরাং, \(PQ\) ছেদিতাংশের দৈর্ঘ্য \(\sqrt{42}\) একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{42}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{32}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\) units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q26 - Foot of perpendicular from point to 3D line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The foot of the perpendicular drawn from the point \((1, 8, 4)\) on the line joining the points \((0, -11, 4)\) and \((2, -3, 1)\) is</p><hr/><p>\((0, -11, 4)\) ও \((2, -3, 1)\) বিন্দুদ্বয়ের সংযোজক সরলরেখার উপর \((1, 8, 4)\) থেকে অঙ্কিত লম্বের পাদবিন্দুর স্থানাঙ্ক হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(P = (1, 8, 4)\), \(A = (0, -11, 4)\), and \(B = (2, -3, 1)\). We need the foot of the perpendicular \(M\) from \(P\) onto the line \(AB\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Express any general point \(M\) on line \(AB\) using parameter \(t\), and enforce orthogonality \(\overrightarrow{PM} \perp \overrightarrow{AB}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Direction vector of line \(AB\): \(\vec{d} = (x_2 - x_1, y_2 - y_1, z_2 - z_1)\).<br/>2. Two vectors are perpendicular if and only if their dot product is zero: \(\overrightarrow{PM} \cdot \vec{d} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Direction ratios of \(AB\):<br/>\[\vec{d} = (2 - 0, -3 - (-11), 1 - 4) = (2, 8, -3)\]<br/>Any point \(M\) on the line \(AB\) has coordinates:<br/>\[M = (0 + 2t, -11 + 8t, 4 - 3t) = (2t, -11 + 8t, 4 - 3t)\]<br/>The vector \(\overrightarrow{PM}\) is:<br/>\[\overrightarrow{PM} = (2t - 1, -11 + 8t - 8, 4 - 3t - 4) = (2t - 1, 8t - 19, -3t)\]<br/>Using \(\overrightarrow{PM} \cdot \vec{d} = 0\):<br/>\[2(2t - 1) + 8(8t - 19) - 3(-3t) = 0\]<br/>\[4t - 2 + 64t - 152 + 9t = 0\]<br/>\[77t - 154 = 0 \implies t = 2\]<br/>Substitute \(t = 2\) into \(M\):<br/>\[M = (2(2), -11 + 8(2), 4 - 3(2)) = (4, 5, -2)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(M = (4, 5, -2)\), \(\overrightarrow{PM} = (3, -3, -6)\) and \(\overrightarrow{PM} \cdot \vec{d} = 3(2) + (-3)(8) + (-6)(-3) = 6 - 24 + 18 = 0\). Thus, the foot of the perpendicular is \((4, 5, -2)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>ধরি \(P = (1, 8, 4)\), \(A = (0, -11, 4)\) এবং \(B = (2, -3, 1)\)। \(P\) থেকে \(AB\) রেখার ওপর অঙ্কিত লম্বের পাদবিন্দু \(M\)-এর স্থানাঙ্ক নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(AB\) রেখার ওপর যেকোনো বিন্দু \(M\)-কে \(t\) প্রামাণিকের মাধ্যমে প্রকাশ করে \(\overrightarrow{PM} \cdot \overrightarrow{AB} = 0\) শর্ত প্রয়োগ করা হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(AB\) রেখার দিক-অনুপাত: \(\vec{d} = (x_2 - x_1, y_2 - y_1, z_2 - z_1)\)।<br/>২. দুটি ভেক্টর লম্ব হলে তাদের ডট গুণফল শূন্য হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(AB\) রেখার দিক-অনুপাত:<br/>\[\vec{d} = (2 - 0, -3 + 11, 1 - 4) = (2, 8, -3)\]<br/>\(AB\) রেখার ওপর যেকোনো বিন্দু \(M = (2t, -11 + 8t, 4 - 3t)\) এবং \(\overrightarrow{PM} = (2t - 1, 8t - 19, -3t)\)।<br/>যেহেতু \(\overrightarrow{PM} \cdot \vec{d} = 0\):<br/>\[2(2t - 1) + 8(8t - 19) - 3(-3t) = 0\]<br/>\[77t - 154 = 0 \implies t = 2\]<br/>\(t = 2\) বসিয়ে পাই:<br/>\[M = (4, 5, -2)\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(M(4, 5, -2)\)-এর জন্য \(\overrightarrow{PM} \cdot \vec{d} = 3(2) - 3(8) - 6(-3) = 0\)। সুতরাং, লম্বের পাদবিন্দুর স্থানাঙ্ক \((4, 5, -2)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((4, 5, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-4, 5, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((4, -5, 2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((4, 5, -2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q27 - Linear approximation of sine 31 degrees</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The approximate value of \(\sin 31^\circ\) is</p><hr/><p>\(\sin 31^\circ\)-এর আসন্নমান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to estimate the value of \(\sin 31^\circ\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Convert the angle increment from degrees to radians to apply differential linear approximation around \(x = 30^\circ = \frac{\pi}{6}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(f(x + \Delta x) \approx f(x) + f'(x)\Delta x\).<br/>2. \(1^\circ = \frac{\pi}{180} \text{ radians} \approx 0.01745 \text{ radians}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(f(x) = \sin x\), \(x = 30^\circ = \frac{\pi}{6}\), and \(\Delta x = 1^\circ = \frac{\pi}{180}\).<br/>Then \(f'(x) = \cos x\):<br/>\[\sin 31^\circ \approx \sin 30^\circ + \cos 30^\circ \cdot \frac{\pi}{180}\]<br/>\[= 0.5 + \frac{\sqrt{3}}{2} \cdot (0.01745) \approx 0.5 + 0.866 \times 0.01745 \approx 0.5 + 0.0151 = 0.5151\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sin x\) is strictly increasing on \([0^\circ, 90^\circ]\), \(\sin 31^\circ > \sin 30^\circ = 0.5\), and its approximate value \(0.5151\) lies strictly between \(0.5\) and \(0.6\). Thus, \(\sin 31^\circ > 0.5\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>আমাদের \(\sin 31^\circ\)-এর আসন্নমান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(x = 30^\circ = \frac{\pi}{6}\) বিন্দুর সাপেক্ষে রৈখিক আসন্নমান (linear approximation) সূত্র প্রয়োগ করার জন্য \(1^\circ\)-কে রেডিয়ানে রূপান্তর করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(f(x + \Delta x) \approx f(x) + f'(x)\Delta x\)।<br/>২. \(1^\circ = \frac{\pi}{180} \text{ রেডিয়ান} \approx 0.01745 \text{ রেডিয়ান}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(f(x) = \sin x\), \(x = 30^\circ = \frac{\pi}{6}\) এবং \(\Delta x = 1^\circ = \frac{\pi}{180}\)।<br/>\[\sin 31^\circ \approx \sin 30^\circ + \cos 30^\circ \cdot \frac{\pi}{180}\]<br/>\[= 0.5 + \frac{\sqrt{3}}{2} \times 0.01745 \approx 0.5 + 0.0151 = 0.5151\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>যেহেতু \([0^\circ, 90^\circ]\) ব্যবধানে \(\sin x\) ক্রমবর্ধমান, তাই \(\sin 31^\circ > \sin 30^\circ = 0.5\) এবং আসন্নমান \(0.5151 < 0.6\)। সুতরাং, \(\sin 31^\circ > 0.5\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(> 0.5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(> 0.6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(< 0.5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(< 0.4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q28 - Derivative of iterated exponential function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f_1(x) = e^x\), \(f_2(x) = e^{f_1(x)}\), \(\dots\), \(f_{n+1}(x) = e^{f_n(x)}\) for all \(n \geq 1\). Then for any fixed \(n\), \(\frac{d}{dx} f_n(x)\) is</p><hr/><p>মনে কর সকল \(n \geq 1\)-এর জন্য \(f_1(x) = e^x\), \(f_2(x) = e^{f_1(x)}\), \(\dots\), \(f_{n+1}(x) = e^{f_n(x)}\) । তবে নির্দিষ্ট \(n\)-এর জন্য \(\frac{d}{dx} f_n(x)\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f_1(x) = e^x\) and \(f_{k+1}(x) = e^{f_k(x)}\) for all \(k \geq 1\). We need \(\frac{d}{dx} f_n(x)\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Each \(f_k(x)\) is a composition of exponential functions, which is differentiable everywhere on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Chain Rule: \(\frac{d}{dx}\left(e^{u(x)}\right) = e^{u(x)} \cdot \frac{du}{dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the derivatives for small values of \(n\):<br/>For \(n = 1\): \(\frac{d}{dx} f_1(x) = \frac{d}{dx}(e^x) = e^x = f_1(x)\).<br/>For \(n = 2\): \(\frac{d}{dx} f_2(x) = \frac{d}{dx}\left(e^{f_1(x)}\right) = e^{f_1(x)} \cdot f_1'(x) = f_2(x) f_1(x)\).<br/>For \(n = 3\): \(\frac{d}{dx} f_3(x) = \frac{d}{dx}\left(e^{f_2(x)}\right) = e^{f_2(x)} \cdot f_2'(x) = f_3(x) f_2(x) f_1(x)\).<br/>Continuing inductively, for any \(n \geq 1\):<br/>\[\frac{d}{dx} f_n(x) = f_n(x) f_{n-1}(x) \cdots f_1(x)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(\frac{d}{dx}f_k(x) = f_k(x) \cdots f_1(x)\), then \(\frac{d}{dx}f_{k+1}(x) = e^{f_k(x)} f_k'(x) = f_{k+1}(x) f_k(x) \cdots f_1(x)\), confirming the induction step. Thus, \(\frac{d}{dx} f_n(x) = f_n(x) f_{n-1}(x) \dots f_1(x)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(f_1(x) = e^x\) এবং সকল \(k \geq 1\)-এর জন্য \(f_{k+1}(x) = e^{f_k(x)}\)। আমাদের \(\frac{d}{dx} f_n(x)\) নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>প্রতিটি \(f_k(x)\) সূচকীয় অপেক্ষকের সংযোজন হওয়ায় সর্বত্র অন্তরকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>শৃঙ্খল নিয়ম (Chain Rule): \(\frac{d}{dx}\left(e^{u(x)}\right) = e^{u(x)} \cdot \frac{du}{dx}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(n = 1\)-এর জন্য: \(\frac{d}{dx} f_1(x) = e^x = f_1(x)\)।<br/>\(n = 2\)-এর জন্য: \(\frac{d}{dx} f_2(x) = e^{f_1(x)} \cdot f_1'(x) = f_2(x) f_1(x)\)।<br/>\(n = 3\)-এর জন্য: \(\frac{d}{dx} f_3(x) = e^{f_2(x)} \cdot f_2'(x) = f_3(x) f_2(x) f_1(x)\)।<br/>গাণিতিক আরোহ পদ্ধতিতে যেকোনো \(n \geq 1\)-এর জন্য পাই:<br/>\[\frac{d}{dx} f_n(x) = f_n(x) f_{n-1}(x) \cdots f_1(x)\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(n = 1, 2, 3\)-এর জন্য সূত্রটি সরাসরি যাচাইকৃত। সুতরাং উত্তর হলো \(f_n(x) f_{n-1}(x) \dots f_1(x)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_n(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_n(x) f_{n-1}(x)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f_n(x) f_{n-1}(x) \dots f_1(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_n(x) \dots f_1(x) e^x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q29 - Domain of square root rational absolute value function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The domain of definition of \(f(x) = \sqrt{\frac{1-|x|}{2-|x|}}\) is</p><p>Here \((a, b) \equiv \{x : a < x < b\}\) &amp; \([a, b] \equiv \{x : a \leq x \leq b\}\)</p><hr/><p>\(f(x) = \sqrt{\frac{1-|x|}{2-|x|}}\)-এর সংজ্ঞার অঞ্চল হল</p><p>যখন \((a, b) \equiv \{x : a < x < b\}\) &amp; \([a, b] \equiv \{x : a \leq x \leq b\}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function is \(f(x) = \sqrt{\frac{1 - |x|}{2 - |x|}}\) for real values \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>For \(f(x)\) to be a real-valued function, the expression inside the square root must be non-negative and its denominator must be non-zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\frac{1 - |x|}{2 - |x|} \geq 0\) and \(2 - |x| \neq 0\).<br/>2. \(|x| \leq a \iff -a \leq x \leq a\), and \(|x| > a \iff x < -a \text{ or } x > a\) (for \(a > 0\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply numerator and denominator of the inequality by \(-1\) twice:<br/>\[\frac{|x| - 1}{|x| - 2} \geq 0, \quad |x| \neq 2\]<br/>Let \(t = |x| \geq 0\). The inequality \(\frac{t - 1}{t - 2} \geq 0\) with \(t \neq 2\) holds when:<br/>Case 1: \(0 \leq t \leq 1 \implies |x| \leq 1 \implies x \in [-1, 1]\).<br/>Case 2: \(t > 2 \implies |x| > 2 \implies x \in (-\infty, -2) \cup (2, \infty)\).<br/>Taking the union of both cases:<br/>\[\text{Domain} = [-1, 1] \cup (2, \infty) \cup (-\infty, -2)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(x = 0\): \(\sqrt{1/2}\) (defined). Testing \(x = 1.5\): \(\sqrt{-0.5/0.5}\) (not real). Testing \(x = -3\): \(\sqrt{-2/-1} = \sqrt{2}\) (defined). Thus, the domain is \([-1, 1] \cup (2, \infty) \cup (-\infty, -2)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>প্রদত্ত অপেক্ষকটি হলো \(f(x) = \sqrt{\frac{1 - |x|}{2 - |x|}}\), যেখানে \(x \in \mathbb{R}\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(f(x)\) বাস্তব মানবিশিষ্ট হওয়ার জন্য বর্গমূলের ভেতরের রাশিটি অঋণাত্মক এবং হর অশূন্য হতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{1 - |x|}{2 - |x|} \geq 0\) এবং \(2 - |x| \neq 0\)।<br/>২. \(|x| \leq a \iff -a \leq x \leq a\), এবং \(|x| > a \iff x < -a \text{ অথবা } x > a\) (\(a > 0\))।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অসমতাটিকে লিখতে পারি:<br/>\[\frac{|x| - 1}{|x| - 2} \geq 0, \quad |x| \neq 2\]<br/>ধরি \(t = |x| \geq 0\)। তাহলে \(\frac{t - 1}{t - 2} \geq 0\) (\(t \neq 2\)) সিদ্ধ হয় যখন:<br/>ক্ষেত্র ১: \(0 \leq t \leq 1 \implies |x| \leq 1 \implies x \in [-1, 1]\)।<br/>ক্ষেত্র ২: \(t > 2 \implies |x| > 2 \implies x \in (-\infty, -2) \cup (2, \infty)\)।<br/>উভয় ক্ষেত্রের সংযোগ নিয়ে পাই:<br/>\[\text{সংজ্ঞার অঞ্চল} = [-1, 1] \cup (2, \infty) \cup (-\infty, -2)\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(x = 0, -3\) বিন্দুতে অপেক্ষকটি সংজ্ঞাত, কিন্তু \(x = 1.5\) বিন্দুতে অসংজ্ঞাত। সুতরাং, সংজ্ঞার অঞ্চল হলো \([-1, 1] \cup (2, \infty) \cup (-\infty, -2)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-\infty, -1) \cup (2, \infty)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([-1, 1] \cup (2, \infty) \cup (-\infty, -2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-\infty, 1) \cup (2, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([-1, 1] \cup (2, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q30 - Application of Rolles theorem to differential expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : [a, b] \rightarrow \mathbb{R}\) be differentiable on \([a, b]\) &amp; \(k \in \mathbb{R}\). Let \(f(a) = 0 = f(b)\). Also let \(J(x) = f'(x) + k f(x)\). Then</p><hr/><p>মনে কর \(f : [a, b] \rightarrow \mathbb{R}\) অপেক্ষকটি \([a, b]\)-তে অবকলনযোগ্য এবং \(k \in \mathbb{R}\)। ধর \(f(a) = 0 = f(b)\) এবং \(J(x) = f'(x) + k f(x)\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : [a, b] \to \mathbb{R}\) is differentiable on \([a, b]\), \(f(a) = f(b) = 0\), \(k \in \mathbb{R}\), and \(J(x) = f'(x) + k f(x)\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Construct an auxiliary function \(g(x) = e^{kx} f(x)\) whose derivative contains the factor \(f'(x) + k f(x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rolle's Theorem: If \(g\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(g(a) = g(b)\), then there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Define \(g(x) = e^{kx} f(x)\) on \([a, b]\).<br/>Since \(f(x)\) and \(e^{kx}\) are differentiable on \([a, b]\), \(g(x)\) is continuous on \([a, b]\) and differentiable on \((a, b)\).<br/>Check the endpoint values:<br/>\[g(a) = e^{ka} f(a) = 0, \quad g(b) = e^{kb} f(b) = 0\]<br/>By Rolle's theorem, there exists \(c \in (a, b)\) such that \(g'(c) = 0\).<br/>Differentiate \(g(x)\):<br/>\[g'(x) = e^{kx} f'(x) + k e^{kx} f(x) = e^{kx}\left(f'(x) + k f(x)\right) = e^{kx} J(x)\]<br/>At \(x = c\):<br/>\[g'(c) = e^{kc} J(c) = 0\]<br/>Since \(e^{kc} > 0\) for all \(c, k \in \mathbb{R}\), we must have \(J(c) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(J(x) = 0\) has at least one root \(c\) in \((a, b)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(f : [a, b] \to \mathbb{R}\) অপেক্ষকটি \([a, b]\)-তে অবকলনযোগ্য, \(f(a) = f(b) = 0\), \(k \in \mathbb{R}\) এবং \(J(x) = f'(x) + k f(x)\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>একটি সহায়ক অপেক্ষক \(g(x) = e^{kx} f(x)\) বিবেচনা করি যার অন্তরকলজে \(f'(x) + k f(x)\) পদটি থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>রোলের উপপাদ্য (Rolle's Theorem): \(g\) যদি \([a, b]\)-তে সন্তত, \((a, b)\)-তে অবকলনযোগ্য এবং \(g(a) = g(b)\) হয়, তবে \((a, b)\)-তে অন্তত একটি বিন্দু \(c\) থাকবে যেখানে \(g'(c) = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(g(x) = e^{kx} f(x)\)। যেহেতু \(f(x)\) এবং \(e^{kx}\) অবকলনযোগ্য, তাই \(g(x)\) \([a, b]\)-তে সন্তত ও \((a, b)\)-তে অবকলনযোগ্য।<br/>প্রান্তবিন্দুতে মান: \(g(a) = e^{ka} f(a) = 0\) এবং \(g(b) = e^{kb} f(b) = 0\)।<br/>রোলের উপপাদ্য অনুসারে, এমন একটি \(c \in (a, b)\) আছে যাতে \(g'(c) = 0\)।<br/>\[g'(x) = e^{kx}\left(f'(x) + k f(x)\right) = e^{kx} J(x)\]<br/>\(x = c\) বসিয়ে পাই \(e^{kc} J(c) = 0\)। যেহেতু \(e^{kc} > 0\), তাই \(J(c) = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সুতরাং, \(J(x) = 0\) সমীকরণের \((a, b)\)-তে অন্তত একটি বীজ আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(J(x) > 0\) for all \(x \in [a, b]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(J(x) < 0\) for all \(x \in [a, b]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(J(x) = 0\) has at least one root in \((a, b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(J(x) = 0\) through \((a, b)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q31 - Limit evaluation using derivative definition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = 3x^{10} - 7x^8 + 5x^6 - 21x^3 + 3x^2 - 7\). Then \(\lim_{h \rightarrow 0} \frac{f(1-h) - f(1)}{h^3 + 3h}\)</p><hr/><p>মনে কর \(f(x) = 3x^{10} - 7x^8 + 5x^6 - 21x^3 + 3x^2 - 7\)। সেক্ষেত্রে \(\lim_{h \rightarrow 0} \frac{f(1-h) - f(1)}{h^3 + 3h}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = 3x^{10} - 7x^8 + 5x^6 - 21x^3 + 3x^2 - 7\). We need to evaluate \(L = \lim_{h \to 0} \frac{f(1 - h) - f(1)}{h^3 + 3h}\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Since \(f(x)\) is a polynomial, it is differentiable everywhere, and we can relate the limit to \(f'(1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Definition of derivative at \(x = 1\): \(\lim_{h \to 0} \frac{f(1 - h) - f(1)}{-h} = f'(1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the limit by multiplying and dividing by \(-h\):<br/>\[L = \lim_{h \to 0} \left(\frac{f(1 - h) - f(1)}{-h}\right) \cdot \left(\frac{-h}{h(h^2 + 3)}\right)\]<br/>\[L = \lim_{h \to 0} \left(\frac{f(1 - h) - f(1)}{-h}\right) \cdot \left(\frac{-1}{h^2 + 3}\right) = f'(1) \cdot \left(-\frac{1}{3}\right)\]<br/>Differentiate \(f(x)\):<br/>\[f'(x) = 30x^9 - 56x^7 + 30x^5 - 63x^2 + 6x\]<br/>Evaluate at \(x = 1\):<br/>\[f'(1) = 30 - 56 + 30 - 63 + 6 = 66 - 119 = -53\]<br/>Substitute \(f'(1) = -53\) into \(L\):<br/>\[L = (-53) \cdot \left(-\frac{1}{3}\right) = \frac{53}{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, by L'Hôpital's rule: \(\lim_{h \to 0} \frac{-f'(1-h)}{3h^2 + 3} = \frac{-f'(1)}{3} = \frac{53}{3}\). Thus, the limit is \(\frac{53}{3}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(f(x) = 3x^{10} - 7x^8 + 5x^6 - 21x^3 + 3x^2 - 7\)। আমাদের \(L = \lim_{h \to 0} \frac{f(1 - h) - f(1)}{h^3 + 3h}\) নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(f(x)\) একটি বহুপদী অপেক্ষক হওয়ায় সর্বত্র অবকলনযোগ্য, তাই সীমাটিকে \(f'(1)\)-এর মাধ্যমে প্রকাশ করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x = 1\) বিন্দুতে অন্তরকলজের সংজ্ঞা: \(\lim_{h \to 0} \frac{f(1 - h) - f(1)}{-h} = f'(1)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সীমাটিকে সাজিয়ে লিখি:<br/>\[L = \lim_{h \to 0} \left(\frac{f(1 - h) - f(1)}{-h}\right) \cdot \left(\frac{-1}{h^2 + 3}\right) = -\frac{1}{3} f'(1)\]<br/>\(f(x)\)-কে অবকলন করে পাই:<br/>\[f'(x) = 30x^9 - 56x^7 + 30x^5 - 63x^2 + 6x\]<br/>\(x = 1\) বসিয়ে পাই:<br/>\[f'(1) = 30 - 56 + 30 - 63 + 6 = -53\]<br/>অতএব:<br/>\[L = -\frac{1}{3}(-53) = \frac{53}{3}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>ল'হসপিটালের নিয়ম প্রয়োগ করেও \(\lim_{h \to 0} \frac{-f'(1-h)}{3h^2 + 3} = \frac{53}{3}\) পাওয়া যায়। সুতরাং নির্ণেয় মান \(\frac{53}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is \(\frac{50}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is \(\frac{53}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is \(\frac{22}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q32 - Existence of point where derivative equals function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : [a, b] \rightarrow \mathbb{R}\) be such that \(f\) is differentiable in \((a, b)\), \(f\) is continuous at \(x = a\) &amp; \(x = b\) and moreover \(f(a) = 0 = f(b)\). Then</p><hr/><p>\(f : [a, b] \rightarrow \mathbb{R}\) এরূপ যে \(f\), \((a, b)\) তে অন্তরকলনযোগ্য। \(f\), \(x = a\) ও \(x = b\) বিন্দুদ্বয়ে সন্তত এবং \(f(a) = 0 = f(b)\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : [a, b] \to \mathbb{R}\) is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(f(a) = f(b) = 0\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Construct the auxiliary function \(g(x) = e^{-x} f(x)\) on \([a, b]\) so that its derivative produces the expression \(f'(x) - f(x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rolle's Theorem: If \(g\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(g(a) = g(b)\), then there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Define \(g(x) = e^{-x} f(x)\).<br/>Since \(e^{-x}\) is continuous and differentiable everywhere, \(g(x)\) is continuous on \([a, b]\) and differentiable on \((a, b)\).<br/>At the endpoints:<br/>\[g(a) = e^{-a} f(a) = 0, \quad g(b) = e^{-b} f(b) = 0\]<br/>By Rolle's theorem, there exists at least one point \(c \in (a, b)\) such that \(g'(c) = 0\).<br/>Compute \(g'(x)\):<br/>\[g'(x) = e^{-x} f'(x) - e^{-x} f(x) = e^{-x}(f'(x) - f(x))\]<br/>Setting \(g'(c) = 0\) gives:<br/>\[e^{-c}(f'(c) - f(c)) = 0\]<br/>Since \(e^{-c} > 0\), we conclude \(f'(c) = f(c)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, there exists at least one point \(c\) in \((a, b)\) such that \(f'(c) = f(c)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(f : [a, b] \to \mathbb{R}\) অপেক্ষকটি \([a, b]\)-তে সন্তত, \((a, b)\)-তে অন্তরকলনযোগ্য এবং \(f(a) = f(b) = 0\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>একটি সহায়ক অপেক্ষক \(g(x) = e^{-x} f(x)\) বিবেচনা করি যার অন্তরকলজে \(f'(x) - f(x)\) পদটি উপস্থিত থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>রোলের উপপাদ্য: \(g\) যদি \([a, b]\)-তে সন্তত, \((a, b)\)-তে অন্তরকলনযোগ্য এবং \(g(a) = g(b)\) হয়, তবে \((a, b)\)-তে অন্তত একটি বিন্দু \(c\) থাকবে যেখানে \(g'(c) = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(g(x) = e^{-x} f(x)\)। এটি \([a, b]\)-তে সন্তত এবং \((a, b)\)-তে অন্তরকলনযোগ্য।<br/>প্রান্তবিন্দুতে: \(g(a) = e^{-a} f(a) = 0\) এবং \(g(b) = e^{-b} f(b) = 0\)।<br/>রোলের উপপাদ্য অনুসারে, এমন অন্তত একটি \(c \in (a, b)\) আছে যাতে \(g'(c) = 0\)।<br/>\[g'(x) = e^{-x}(f'(x) - f(x))\]<br/>\(x = c\) বসিয়ে পাই \(e^{-c}(f'(c) - f(c)) = 0\)। যেহেতু \(e^{-c} > 0\), তাই \(f'(c) = f(c)\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সুতরাং, \((a, b)\)-তে অন্তত একটি বিন্দু \(c\)-এর অস্তিত্ব আছে যার ক্ষেত্রে \(f'(c) = f(c)\) হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there exists at least one point \(c\) in \((a, b)\) such that \(f'(c) = f(c)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(x) = f(x)\) does not hold at any point in \((a, b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at every point of \((a, b)\), \(f'(x) > f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at every point of \((a, b)\), \(f'(x) < f(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q33 - Second derivative zero via repeated Rolles theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \rightarrow \mathbb{R}\) be a twice continuously differentiable function such that \(f(0) = f(1) = f'(0) = 0\). Then</p><hr/><p>মনে কর \(f: \mathbb{R} \rightarrow \mathbb{R}\) দ্বি-অন্তরকলযোগ্য ও অন্তরকলজগুলি সন্তত এবং এরূপ যে \(f(0) = f(1) = f'(0) = 0\) । সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By Rolle's theorem, if a differentiable function takes equal values at two distinct points, its derivative must vanish at some point strictly between them.</p>
+<p><strong>Step 2: First Application of Rolle's Theorem</strong><br/>Since \(f\) is continuously differentiable on \(\mathbb{R}\) and \(f(0) = f(1) = 0\), applying Rolle's theorem to \(f\) on \([0, 1]\) guarantees the existence of a point \(c_1 \in (0, 1)\) such that:<br/>\[f'(c_1) = 0\]</p>
+<p><strong>Step 3: Second Application of Rolle's Theorem</strong><br/>Now consider \(f'\) on the interval \([0, c_1]\). We are given \(f'(0) = 0\) and we just showed \(f'(c_1) = 0\) with \(c_1 > 0\). Since \(f\) is twice continuously differentiable, \(f'\) is continuous on \([0, c_1]\) and differentiable on \((0, c_1)\). Applying Rolle's theorem to \(f'\) on \([0, c_1]\) guarantees the existence of a point \(c \in (0, c_1) \subset \mathbb{R}\) such that:<br/>\[f''(c) = 0\]</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>There exists at least one point \(c \in \mathbb{R}\) such that \(f''(c) = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>রোলের উপপাদ্য অনুসারে, কোনো অন্তরকলনযোগ্য অপেক্ষক দুটি ভিন্ন বিন্দুতে সমান মান নিলে তাদের মধ্যবর্তী অন্তত একটি বিন্দুতে অপেক্ষকটির অন্তরকলজ শূন্য হয়।</p>
+<p><strong>ধাপ ২: রোলের উপপাদ্যের প্রথম প্রয়োগ</strong><br/>যেহেতু \(f\) অবকলনযোগ্য এবং \(f(0) = f(1) = 0\), তাই \([0, 1]\) ব্যবধিতে রোলের উপপাদ্য প্রয়োগ করে এমন একটি \(c_1 \in (0, 1)\) পাওয়া যায় যাতে:<br/>\[f'(c_1) = 0\]</p>
+<p><strong>ধাপ ৩: রোলের উপপাদ্যের দ্বিতীয় প্রয়োগ</strong><br/>এখন \([0, c_1]\) ব্যবধিতে \(f'\) বিবেচনা করি। দেওয়া আছে \(f'(0) = 0\) এবং আমরা পেলাম \(f'(c_1) = 0\) (\(c_1 > 0\))। যেহেতু \(f\) দ্বি-অন্তরকলযোগ্য, তাই \(f'\) সন্তত ও অবকলনযোগ্য। অতএব \([0, c_1]\)-তে \(f'\)-এর ওপর রোলের উপপাদ্য প্রয়োগ করে এমন একটি \(c \in (0, c_1) \subset \mathbb{R}\) পাওয়া যায় যাতে:<br/>\[f''(c) = 0\]</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>এমন একটি বিন্দু \(c \in \mathbb{R}\) আছে যেখানে \(f''(c) = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f''(0) = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f''(c) = 0\) for some \(c \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(c \neq 0\), then \(f''(c) \neq 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(x) > 0\) for all \(x \neq 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q34 - Indefinite integral involving exponential of sine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\int e^{\sin x} \left[ \frac{x \cos^3 x - \sin x}{\cos^2 x} \right] dx = e^{\sin x} \cdot f(x) + c\), where \(c\) is constant of integration, then \(f(x) =\)</p><hr/><p>যদি \(\int e^{\sin x} \left[ \frac{x \cos^3 x - \sin x}{\cos^2 x} \right] dx = e^{\sin x} \cdot f(x) + c\) হয়, যেখানে \(c\) সমাকল ধ্রুবক, তবে \(f(x) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\int e^{\sin x} \left[ \frac{x \cos^3 x - \sin x}{\cos^2 x} \right] dx = e^{\sin x} \cdot f(x) + c\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Differentiating both sides with respect to \(x\) yields a first-order relation for \(f(x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\frac{d}{dx}\left(e^{\sin x} f(x)\right) = e^{\sin x}\left(f'(x) + f(x)\cos x\right)\).<br/>2. \(\frac{d}{dx}(\sec x) = \sec x \tan x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the bracketed integrand:<br/>\[\frac{x \cos^3 x - \sin x}{\cos^2 x} = x \cos x - \sec x \tan x\]<br/>Differentiate the right-hand side of the given equation:<br/>\[\frac{d}{dx}\left(e^{\sin x} f(x) + c\right) = e^{\sin x}\left(f'(x) + f(x)\cos x\right)\]<br/>Comparing with the integrand:<br/>\[f'(x) + f(x)\cos x = x\cos x - \sec x \tan x\]<br/>Rewrite as:<br/>\[(f'(x) + \sec x \tan x) + \cos x (f(x) - x) = 0\]<br/>Notice that if \(f(x) = x - \sec x\), then \(f'(x) = 1 - \sec x \tan x\), and:<br/>\[f'(x) + f(x)\cos x = (1 - \sec x \tan x) + (x - \sec x)\cos x = 1 - \sec x \tan x + x\cos x - 1 = x\cos x - \sec x \tan x\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Direct differentiation of \(e^{\sin x}(x - \sec x) + c\) reproduces \(e^{\sin x}\left[\frac{x \cos^3 x - \sin x}{\cos^2 x}\right]\). Thus, \(f(x) = x - \sec x\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>দেওয়া আছে \(\int e^{\sin x} \left[ \frac{x \cos^3 x - \sin x}{\cos^2 x} \right] dx = e^{\sin x} \cdot f(x) + c\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে অবকলন করে সমাকল্য রাশির সাথে তুলনা করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{d}{dx}\left(e^{\sin x} f(x)\right) = e^{\sin x}\left(f'(x) + f(x)\cos x\right)\)।<br/>২. \(\frac{d}{dx}(\sec x) = \sec x \tan x\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমাকল্য রাশিটির অংশ সরলীকরণ করে পাই:<br/>\[\frac{x \cos^3 x - \sin x}{\cos^2 x} = x \cos x - \sec x \tan x\]<br/>ডান পক্ষকে অবকলন করে তুলনা করলে পাই:<br/>\[f'(x) + f(x)\cos x = x\cos x - \sec x \tan x\]<br/>এখানে \(f(x) = x - \sec x\) বসালে \(f'(x) = 1 - \sec x \tan x\), ফলে:<br/>\[f'(x) + f(x)\cos x = (1 - \sec x \tan x) + (x - \sec x)\cos x = x\cos x - \sec x \tan x\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(e^{\sin x}(x - \sec x) + c\)-কে অবকলন করলে প্রদত্ত সমাকল্য রাশিটি পাওয়া যায়। সুতরাং \(f(x) = x - \sec x\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sec x - x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x - \sec x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\tan x - x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x - \tan x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q35 - Solving integral equation by differentiation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\int f(x) \sin x \cos x \, dx = \frac{1}{2(b^2 - a^2)} \log f(x) + c\), where \(c\) is the constant of integration, then \(f(x) =\)</p><hr/><p>যদি \(\int f(x) \sin x \cos x \, dx = \frac{1}{2(b^2 - a^2)} \log f(x) + c\) হয়, যেখানে \(c\) হল সমাকল ধ্রুবক, তবে \(f(x) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\int f(x) \sin x \cos x \, dx = \frac{1}{2(b^2 - a^2)} \log f(x) + c\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Differentiate both sides with respect to \(x\) to obtain a separable differential equation in \(f(x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\frac{d}{dx} \log f(x) = \frac{f'(x)}{f(x)}\).<br/>2. \(2 \sin x \cos x = \sin 2x\).<br/>3. \(\int \sin 2x \, dx = -\frac{\cos 2x}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate both sides with respect to \(x\):<br/>\[f(x) \sin x \cos x = \frac{1}{2(b^2 - a^2)} \cdot \frac{f'(x)}{f(x)}\]<br/>Multiply both sides by \(2(b^2 - a^2)\) and use \(2 \sin x \cos x = \sin 2x\):<br/>\[(b^2 - a^2) \sin 2x = \frac{f'(x)}{[f(x)]^2}\]<br/>Integrate both sides with respect to \(x\):<br/>\[\int (b^2 - a^2) \sin 2x \, dx = \int \frac{f'(x)}{[f(x)]^2} \, dx\]<br/>\[-\frac{b^2 - a^2}{2} \cos 2x = -\frac{1}{f(x)}\]<br/>(taking the arbitrary constant to be \(0\) for a particular solution).<br/>Solving for \(f(x)\):<br/>\[f(x) = \frac{2}{(b^2 - a^2) \cos 2x}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(f(x) = \frac{2}{(b^2 - a^2) \cos 2x}\) into \(\frac{1}{2(b^2 - a^2)} \log f(x)\) and differentiating gives \(\frac{1}{2(b^2 - a^2)} \cdot \frac{2 \sin 2x}{\cos 2x} = \frac{\sin 2x}{(b^2 - a^2)\cos 2x} = f(x)\sin x \cos x\). Thus, \(f(x) = \frac{2}{(b^2 - a^2) \cos 2x}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>দেওয়া আছে \(\int f(x) \sin x \cos x \, dx = \frac{1}{2(b^2 - a^2)} \log f(x) + c\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে অবকলন করে \(f(x)\)-এর একটি অবকল সমীকরণ গঠন করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{d}{dx} \log f(x) = \frac{f'(x)}{f(x)}\)।<br/>২. \(2 \sin x \cos x = \sin 2x\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[f(x) \sin x \cos x = \frac{1}{2(b^2 - a^2)} \cdot \frac{f'(x)}{f(x)}\]<br/>উভয় পক্ষকে \(2(b^2 - a^2)\) দ্বারা গুণ করে পাই:<br/>\[(b^2 - a^2) \sin 2x = \frac{f'(x)}{[f(x)]^2}\]<br/>সমাকলন করে পাই (ধ্রুবক শূন্য ধরে):<br/>\[-\frac{b^2 - a^2}{2} \cos 2x = -\frac{1}{f(x)}\]<br/>\[f(x) = \frac{2}{(b^2 - a^2) \cos 2x}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(\frac{1}{2(b^2 - a^2)} \log \left(\frac{2}{(b^2 - a^2) \cos 2x}\right)\)-কে অবকলন করলে \(\frac{2 \sin x \cos x}{(b^2 - a^2) \cos 2x} = f(x)\sin x\cos x\) পাওয়া যায়। সুতরাং \(f(x) = \frac{2}{(b^2 - a^2) \cos 2x}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{(b^2 - a^2) \sin 2x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{ab \sin 2x}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{(b^2 - a^2) \cos 2x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{ab \cos 2x}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q36 - Difference of definite integrals by substitution and parts</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(M = \int_0^{\pi/2} \frac{\cos x}{x+2} \, dx\), \(N = \int_0^{\pi/4} \frac{\sin x \cos x}{(x+1)^2} \, dx\), then the value of \(M - N\) is</p><hr/><p>যদি \(M = \int_0^{\pi/2} \frac{\cos x}{x+2} \, dx\), \(N = \int_0^{\pi/4} \frac{\sin x \cos x}{(x+1)^2} \, dx\) হয়, সেক্ষেত্রে \(M - N\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M = \int_0^{\pi/2} \frac{\cos x}{x+2} \, dx\) and \(N = \int_0^{\pi/4} \frac{\sin x \cos x}{(x+1)^2} \, dx\). We need \(M - N\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Transform \(N\) using a linear substitution so its limits match those of \(M\), and integrate \(M\) by parts.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sin x \cos x = \frac{1}{2}\sin 2x\).<br/>2. Integration by parts: \(\int u \, dv = uv - \int v \, du\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, rewrite \(N\):<br/>\[N = \int_0^{\pi/4} \frac{\frac{1}{2}\sin 2x}{(x+1)^2} \, dx\]<br/>Substitute \(t = 2x\), so \(dx = \frac{dt}{2}\) and \(x + 1 = \frac{t + 2}{2}\). The limits become \(t = 0\) to \(t = \frac{\pi}{2}\):<br/>\[N = \int_0^{\pi/2} \frac{\frac{1}{2}\sin t}{\left(\frac{t+2}{2}\right)^2} \cdot \frac{dt}{2} = \int_0^{\pi/2} \frac{\sin t}{(t+2)^2} \, dt = \int_0^{\pi/2} \frac{\sin x}{(x+2)^2} \, dx\]<br/>Now integrate \(M\) by parts with \(u = \frac{1}{x+2}\) and \(dv = \cos x \, dx\) (so \(du = -\frac{1}{(x+2)^2}dx\) and \(v = \sin x\)):<br/>\[M = \left[\frac{\sin x}{x+2}\right]_0^{\pi/2} - \int_0^{\pi/2} \sin x \left(-\frac{1}{(x+2)^2}\right) dx\]<br/>\[M = \frac{\sin(\pi/2)}{\frac{\pi}{2} + 2} - 0 + \int_0^{\pi/2} \frac{\sin x}{(x+2)^2} \, dx = \frac{2}{\pi + 4} + N\]<br/>Therefore:<br/>\[M - N = \frac{2}{\pi + 4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{\cos x}{x+2} > 0\) on \([0, \pi/2]\), \(M > 0\), and \(M - N = \frac{2}{\pi + 4} > 0\). Thus, \(M - N = \frac{2}{\pi + 4}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>দেওয়া আছে \(M = \int_0^{\pi/2} \frac{\cos x}{x+2} \, dx\) এবং \(N = \int_0^{\pi/4} \frac{\sin x \cos x}{(x+1)^2} \, dx\)। আমাদের \(M - N\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>প্রতিস্থাপন পদ্ধতিতে \(N\)-এর সীমা \([0, \pi/2]\)-তে রূপান্তর করে এবং \(M\)-কে আংশিক সমাকলন করে উভয়কে সম্পর্কিত করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\sin x \cos x = \frac{1}{2}\sin 2x\)।<br/>২. আংশিক সমাকলন: \(\int u \, dv = uv - \int v \, du\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(N\)-এ \(t = 2x\) বসিয়ে পাই (\(dx = \frac{dt}{2}\)):<br/>\[N = \int_0^{\pi/2} \frac{\frac{1}{2}\sin t}{\left(\frac{t+2}{2}\right)^2} \cdot \frac{dt}{2} = \int_0^{\pi/2} \frac{\sin x}{(x+2)^2} \, dx\]<br/>এখন \(M\)-তে \(u = \frac{1}{x+2}\) এবং \(dv = \cos x \, dx\) ধরে আংশিক সমাকলন করে পাই:<br/>\[M = \left[\frac{\sin x}{x+2}\right]_0^{\pi/2} + \int_0^{\pi/2} \frac{\sin x}{(x+2)^2} \, dx = \frac{1}{\frac{\pi}{2} + 2} + N = \frac{2}{\pi + 4} + N\]<br/>অতএব:<br/>\[M - N = \frac{2}{\pi + 4}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সুতরাং, \(M - N\)-এর নির্ণেয় মান হলো \(\frac{2}{\pi + 4}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{\pi-4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{\pi+4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q37 - Definite integral with reciprocal limits</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the integral \(I = \int_{1/2014}^{2014} \frac{\tan^{-1} x}{x} \, dx\) is</p><hr/><p>\(I = \int_{1/2014}^{2014} \frac{\tan^{-1} x}{x} \, dx\) সমাকলটির মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral \(I = \int_{1/2014}^{2014} \frac{\tan^{-1} x}{x} \, dx\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Since the limits of integration are reciprocals of each other (\(a\) and \(1/a\)) and \(x > 0\) on the interval, we use the substitution \(x = \frac{1}{t}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x > 0\): \(\tan^{-1}\left(\frac{1}{x}\right) = \cot^{-1} x\) and \(\tan^{-1} x + \cot^{-1} x = \frac{\pi}{2}\).<br/>2. \(\int \frac{1}{x} \, dx = \log |x|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = \frac{1}{t}\), so \(dx = -\frac{1}{t^2} \, dt\). When \(x = \frac{1}{2014}\), \(t = 2014\); when \(x = 2014\), \(t = \frac{1}{2014}\).<br/>\[I = \int_{2014}^{1/2014} \frac{\tan^{-1}(1/t)}{1/t} \left(-\frac{1}{t^2}\right) dt = \int_{1/2014}^{2014} \frac{\cot^{-1} t}{t} \, dt = \int_{1/2014}^{2014} \frac{\cot^{-1} x}{x} \, dx\]<br/>Add the original expression for \(I\) and this transformed expression:<br/>\[2I = \int_{1/2014}^{2014} \frac{\tan^{-1} x + \cot^{-1} x}{x} \, dx = \int_{1/2014}^{2014} \frac{\pi/2}{x} \, dx\]<br/>\[2I = \frac{\pi}{2} \left[\log x\right]_{1/2014}^{2014} = \frac{\pi}{2} \left(\log 2014 - \log \frac{1}{2014}\right) = \frac{\pi}{2} \left(2 \log 2014\right) = \pi \log 2014\]<br/>Divide by \(2\):<br/>\[I = \frac{\pi}{2} \log 2014\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand is positive on \([1/2014, 2014]\), \(I > 0\), and \(\frac{\pi}{2}\log 2014 > 0\). Thus, \(I = \frac{\pi}{2} \log 2014\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>আমাদের \(I = \int_{1/2014}^{2014} \frac{\tan^{-1} x}{x} \, dx\) নির্দিষ্ট সমাকলটির মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>সমাকলের সীমা দুটি পরস্পরের অনোন্যক হওয়ায় \(x = \frac{1}{t}\) প্রতিস্থাপন ব্যবহার করা সুবিধাজনক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x > 0\)-এর জন্য \(\tan^{-1}\left(\frac{1}{x}\right) = \cot^{-1} x\) এবং \(\tan^{-1} x + \cot^{-1} x = \frac{\pi}{2}\)।<br/>২. \(\int \frac{1}{x} \, dx = \log |x|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = \frac{1}{t}\) বসিয়ে পাই \(dx = -\frac{1}{t^2} dt\):<br/>\[I = \int_{2014}^{1/2014} \frac{\tan^{-1}(1/t)}{1/t} \left(-\frac{1}{t^2}\right) dt = \int_{1/2014}^{2014} \frac{\cot^{-1} x}{x} \, dx\]<br/>মূল সমাকল ও এই সমাকলটি যোগ করে পাই:<br/>\[2I = \int_{1/2014}^{2014} \frac{\tan^{-1} x + \cot^{-1} x}{x} \, dx = \frac{\pi}{2} \int_{1/2014}^{2014} \frac{1}{x} \, dx\]<br/>\[2I = \frac{\pi}{2} \left[\log x\right]_{1/2014}^{2014} = \frac{\pi}{2}(2 \log 2014) = \pi \log 2014\]<br/>সুতরাং:<br/>\[I = \frac{\pi}{2} \log 2014\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সমাকল্য রাশিটি ধনাত্মক হওয়ায় \(I > 0\)। অতএব সমাকলটির মান \(\frac{\pi}{2} \log 2014\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4} \log 2014\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2} \log 2014\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi \log 2014\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log 2014\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

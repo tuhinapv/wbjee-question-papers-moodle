@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q38 - Average length of vertical chords of hyperbola [REVIEW]</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The average length of all vertical chords of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1,\ a \leq x \leq 2a\), is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;পরাবৃত্ত \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1,\ a \leq x \leq 2a\)। পরাবৃত্তের সকল উল্লম্ব জ্যা-এর গড় দৈর্ঘ্য হল&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The hyperbola is \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) for \(a \le x \le 2a\), with \(a, b &gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;At any \(x \in [a, 2a]\), the vertical chord has endpoints \(\left(x, \pm\frac{b}{a}\sqrt{x^2 - a^2}\right)\), so its length is \(L(x) = \frac{2b}{a}\sqrt{x^2 - a^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Average value of \(L(x)\) on \([a, 2a]\): \(\frac{1}{2a - a}\int_a^{2a} L(x)\,dx\).&lt;br/&gt;2. Standard integral: \(\int \sqrt{x^2 - a^2}\,dx = \frac{x}{2}\sqrt{x^2 - a^2} - \frac{a^2}{2}\ln\left|x + \sqrt{x^2 - a^2}\right| + c\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the average length:&lt;br/&gt;\[\text{Average} = \frac{1}{a} \int_a^{2a} \frac{2b}{a}\sqrt{x^2 - a^2}\,dx = \frac{2b}{a^2}\left[\frac{x}{2}\sqrt{x^2 - a^2} - \frac{a^2}{2}\ln\left|\frac{x + \sqrt{x^2 - a^2}}{a}\right|\right]_a^{2a}\]&lt;br/&gt;Evaluating at the limits \(x = 2a\) and \(x = a\):&lt;br/&gt;\[= \frac{2b}{a^2}\left[a(a\sqrt{3}) - \frac{a^2}{2}\ln(2 + \sqrt{3}) - 0\right] = b\left\{2\sqrt{3} - \ln(2 + \sqrt{3})\right\}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the maximum vertical chord at \(x = 2a\) has length \(2b\sqrt{3}\), the average length must be less than \(2b\sqrt{3}\), confirming the minus sign in \(b\{2\sqrt{3} - \ln(2 + \sqrt{3})\}\). Flagged for review: the closest printed option contains a plus sign instead of a minus sign.&lt;/p&gt;&lt;p&gt;The additional choice stating that none of the original options is correct is an editorial addition, not part of the printed paper.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী&lt;/strong&gt;&lt;br/&gt;পরাবৃত্তটি হল \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), যেখানে \(a \le x \le 2a\) এবং \(a, b &gt; 0\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্নরীতি&lt;/strong&gt;&lt;br/&gt;যেকোনো \(x \in [a, 2a]\)-এর জন্য উল্লম্ব জ্যা-এর প্রান্তবিন্দু \(\left(x, \pm\frac{b}{a}\sqrt{x^2 - a^2}\right)\), তাই জ্যা-এর দৈর্ঘ্য \(L(x) = \frac{2b}{a}\sqrt{x^2 - a^2}\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;১. \([a, 2a]\) অন্তরালে \(L(x)\)-এর গড় মান: \(\frac{1}{2a - a}\int_a^{2a} L(x)\,dx\)।&lt;br/&gt;২. আদর্শ সমাকলন: \(\int \sqrt{x^2 - a^2}\,dx = \frac{x}{2}\sqrt{x^2 - a^2} - \frac{a^2}{2}\ln\left|x + \sqrt{x^2 - a^2}\right| + c\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;গড় দৈর্ঘ্য নির্ণয় করি:&lt;br/&gt;\[\text{গড়} = \frac{1}{a} \int_a^{2a} \frac{2b}{a}\sqrt{x^2 - a^2}\,dx = \frac{2b}{a^2}\left[\frac{x}{2}\sqrt{x^2 - a^2} - \frac{a^2}{2}\ln\left|\frac{x + \sqrt{x^2 - a^2}}{a}\right|\right]_a^{2a}\]&lt;br/&gt;\(x = 2a\) এবং \(x = a\) সীমা বসিয়ে পাই:&lt;br/&gt;\[= \frac{2b}{a^2}\left[a^2\sqrt{3} - \frac{a^2}{2}\ln(2 + \sqrt{3})\right] = b\left\{2\sqrt{3} - \ln(2 + \sqrt{3})\right\}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(x = 2a\)-তে সর্বোচ্চ উল্লম্ব জ্যা-এর দৈর্ঘ্য \(2b\sqrt{3}\), তাই গড় দৈর্ঘ্য \(2b\sqrt{3}\)-এর চেয়ে কম হবে, যা বিয়োগ চিহ্নটিকে নিশ্চিত করে। পর্যালোচনার জন্য চিহ্নিত (Flagged for review): মুদ্রিত বিকল্পে বিয়োগ চিহ্নের পরিবর্তে যোগ চিহ্ন রয়েছে।&lt;/p&gt;&lt;p&gt;মূল বিকল্পগুলির কোনোটিই সঠিক নয়—এই অতিরিক্ত বিকল্পটি সম্পাদকীয় সংযোজন; এটি মুদ্রিত প্রশ্নপত্রের অংশ নয়।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(b \left\{ 2\sqrt{3} + \ln(2 + \sqrt{3}) \right\}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(b \left\{ 3\sqrt{2} + \ln(3 + \sqrt{2}) \right\}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a \left\{ 2\sqrt{5} - \ln(2 + \sqrt{5}) \right\}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a \left\{ 5\sqrt{2} + \ln(5 + \sqrt{2}) \right\}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;None of the original options is correct.&lt;/p&gt;&lt;p&gt;মূল বিকল্পগুলির কোনোটিই সঠিক নয়।&lt;/p&gt;</text></answer><tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q39 - Maximizing scalar triple product of three vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of '\(a\)' for which the scalar triple product formed by the vectors</p><p>\(\vec{\alpha} = \hat{i} + a\hat{j} + \hat{k},\ \vec{\beta} = \hat{j} + a\hat{k}\) and \(\vec{\gamma} = a\hat{i} + \hat{k}\) is maximum, is</p><hr/><p>\(\vec{\alpha} = \hat{i} + a\hat{j} + \hat{k},\ \vec{\beta} = \hat{j} + a\hat{k},\ \vec{\gamma} = a\hat{i} + \hat{k}\)-এর scalar triple product সর্বোচ্চ হলে '\(a\)'-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The three vectors are \(\vec{\alpha} = (1, a, 1)\), \(\vec{\beta} = (0, 1, a)\), and \(\vec{\gamma} = (a, 0, 1)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(a \in \mathbb{R}\), and "maximum" refers to the local maximum of the scalar triple product \(f(a) = [\vec{\alpha}\ \vec{\beta}\ \vec{\gamma}]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \([\vec{\alpha}\ \vec{\beta}\ \vec{\gamma}] = \det\begin{pmatrix} 1 & a & 1 \\ 0 & 1 & a \\ a & 0 & 1 \end{pmatrix}\).<br/>2. Second derivative test: \(f'(a) = 0\) and \(f''(a) < 0\) at a local maximum.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the determinant:<br/>\[f(a) = \begin{vmatrix} 1 & a & 1 \\ 0 & 1 & a \\ a & 0 & 1 \end{vmatrix} = 1(1 - 0) - a(0 - a^2) + 1(0 - a) = a^3 - a + 1\]<br/>Differentiate with respect to \(a\):<br/>\[f'(a) = 3a^2 - 1, \qquad f''(a) = 6a\]<br/>Set \(f'(a) = 0\):<br/>\[3a^2 - 1 = 0 \implies a = \pm\frac{1}{\sqrt{3}}\]<br/>Check the sign of \(f''(a)\):<br/>- At \(a = -\frac{1}{\sqrt{3}}\), \(f''(a) = -2\sqrt{3} < 0\) (local maximum).<br/>- At \(a = \frac{1}{\sqrt{3}}\), \(f''(a) = 2\sqrt{3} > 0\) (local minimum).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the scalar triple product attains its local maximum at \(a = -\frac{1}{\sqrt{3}}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>ভেক্টর তিনটি হল \(\vec{\alpha} = (1, a, 1)\), \(\vec{\beta} = (0, 1, a)\) এবং \(\vec{\gamma} = (a, 0, 1)\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(a \in \mathbb{R}\) এবং এখানে "সর্বোচ্চ" বলতে স্কেলার ত্রিগুণফল \(f(a) = [\vec{\alpha}\ \vec{\beta}\ \vec{\gamma}]\)-এর স্থানীয় চরম মান বোঝানো হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \([\vec{\alpha}\ \vec{\beta}\ \vec{\gamma}] = \det\begin{pmatrix} 1 & a & 1 \\ 0 & 1 & a \\ a & 0 & 1 \end{pmatrix}\)।<br/>২. দ্বিতীয় অন্তরকলজ পরীক্ষা: স্থানীয় চরম মানের জন্য \(f'(a) = 0\) এবং \(f''(a) < 0\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>নির্ণায়কের মান বের করি:<br/>\[f(a) = \begin{vmatrix} 1 & a & 1 \\ 0 & 1 & a \\ a & 0 & 1 \end{vmatrix} = 1(1 - 0) - a(0 - a^2) + 1(0 - a) = a^3 - a + 1\]<br/>\(a\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[f'(a) = 3a^2 - 1, \qquad f''(a) = 6a\]<br/>\(f'(a) = 0\) বসিয়ে পাই:<br/>\[3a^2 - 1 = 0 \implies a = \pm\frac{1}{\sqrt{3}}\]<br/>\(f''(a)\)-এর চিহ্ন পরীক্ষা করি:<br/>- \(a = -\frac{1}{\sqrt{3}}\)-এ \(f''(a) = -2\sqrt{3} < 0\) (স্থানীয় সর্বোচ্চ মান)।<br/>- \(a = \frac{1}{\sqrt{3}}\)-এ \(f''(a) = 2\sqrt{3} > 0\) (স্থানীয় সর্বনিম্ন মান)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(a = -\frac{1}{\sqrt{3}}\)-এর জন্য স্কেলার ত্রিগুণফল সর্বোচ্চ হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q40 - Maximizing subtended angle on x-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(A, B\) are fixed points with coordinates \((0, a)\) and \((0, b)\) (\(a > 0, b > 0\)). \(P\) is variable point \((x, 0)\) referred to rectangular axis. If the angle \(\angle APB\) is maximum, then</p><hr/><p>\(A\) ও \(B\) দুটি স্থির বিন্দু, তাদের স্থানাঙ্ক যথাক্রমে \((0, a)\) ও \((0, b)\) (\(a > 0, b > 0\))। আয়তাকার অক্ষ ব্যবস্থায়, \(P\) একটি গতিশীল বিন্দু \((x, 0)\) । যদি কোণ \(\angle APB\) সর্বোচ্চ হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Fixed points \(A(0, a)\) and \(B(0, b)\) with \(a > 0, b > 0\) (assuming \(a \neq b\), say \(b > a\)), and variable point \(P(x, 0)\) on the \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By symmetry about the \(y\)-axis, assume \(x > 0\). Since \(0 < \angle APB < \frac{\pi}{2}\), maximizing \(\angle APB\) is equivalent to maximizing \(\tan(\angle APB)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\tan(\angle OPB) = \frac{b}{x}\) and \(\tan(\angle OPA) = \frac{a}{x}\).<br/>2. \(\tan(\theta_2 - \theta_1) = \frac{\tan\theta_2 - \tan\theta_1}{1 + \tan\theta_1\tan\theta_2}\).<br/>3. AM-GM inequality: \(x + \frac{ab}{x} \ge 2\sqrt{ab}\) with equality when \(x = \frac{ab}{x}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(\theta = \angle APB = \angle OPB - \angle OPA\). Then:<br/>\[\tan\theta = \frac{\frac{b}{x} - \frac{a}{x}}{1 + \frac{ab}{x^2}} = \frac{(b - a)x}{x^2 + ab} = \frac{b - a}{x + \frac{ab}{x}}\]<br/>Since \(b - a > 0\) is constant, \(\tan\theta\) is maximized when the denominator \(x + \frac{ab}{x}\) is minimized. By the AM-GM inequality:<br/>\[x + \frac{ab}{x} \ge 2\sqrt{ab}\]<br/>Equality holds when \(x = \frac{ab}{x}\), which gives \(x^2 = ab\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>By symmetry, \(x = -\sqrt{ab}\) also gives the same maximum angle, so \(x^2 = ab\) in both cases. Thus, \(x^2 = ab\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>স্থির বিন্দু \(A(0, a)\) ও \(B(0, b)\) যেখানে \(a > 0, b > 0\) (ধরি \(b > a\)), এবং \(x\)-অক্ষের ওপর গতিশীল বিন্দু \(P(x, 0)\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>প্রতিসাম্য অনুযায়ী ধরি \(x > 0\)। যেহেতু \(0 < \angle APB < \frac{\pi}{2}\), তাই \(\angle APB\) সর্বোচ্চ হওয়ার শর্ত ও \(\tan(\angle APB)\) সর্বোচ্চ হওয়ার শর্ত অভিন্ন।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\tan(\angle OPB) = \frac{b}{x}\) এবং \(\tan(\angle OPA) = \frac{a}{x}\)।<br/>২. \(\tan(\theta_2 - \theta_1) = \frac{\tan\theta_2 - \tan\theta_1}{1 + \tan\theta_1\tan\theta_2}\)।<br/>৩. AM-GM অসমতা: \(x + \frac{ab}{x} \ge 2\sqrt{ab}\), যেখানে সমতা চিহ্ন বজায় থাকে যখন \(x = \frac{ab}{x}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(\theta = \angle APB = \angle OPB - \angle OPA\)। তাহলে:<br/>\[\tan\theta = \frac{\frac{b}{x} - \frac{a}{x}}{1 + \frac{ab}{x^2}} = \frac{(b - a)x}{x^2 + ab} = \frac{b - a}{x + \frac{ab}{x}}\]<br/>যেহেতু \(b - a > 0\) ধ্রুবক, তাই হর \(x + \frac{ab}{x}\) সর্বনিম্ন হলে \(\tan\theta\) সর্বোচ্চ হবে। AM-GM অসমতা অনুযায়ী \(x = \frac{ab}{x}\) হলে হর সর্বনিম্ন হয়, অর্থাৎ \(x^2 = ab\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রতিসাম্য অনুযায়ী \(x = -\sqrt{ab}\)-এর জন্যও একই সর্বোচ্চ কোণ পাওয়া যায়। অতএব, \(x^2 = ab\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 = ab\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 = a + b\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = \frac{1}{ab}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = \frac{a+b}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q41 - Solving logarithmic equation from arithmetic progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(1,\ \log_9 (3^{1-x} + 2),\ \log_3 (4\cdot 3^x - 1)\) are in A.P, then \(x\) equals</p><hr/><p>\(1,\ \log_9 (3^{1-x} + 2),\ \log_3 (4\cdot 3^x - 1)\) সমান্তর প্রগতিতে থাকলে \(x\) এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The three terms \(1,\ \log_9(3^{1-x} + 2),\ \log_3(4\cdot 3^x - 1)\) are in arithmetic progression (A.P.).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the logarithms to be defined, \(4\cdot 3^x - 1 > 0\), i.e., \(3^x > \frac{1}{4}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. If \(a, b, c\) are in A.P., then \(2b = a + c\).<br/>2. Logarithm change-of-base: \(\log_{a^2} u = \frac{1}{2}\log_a u\).<br/>3. \(\log_a u + \log_a v = \log_a(uv)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using the A.P. condition:<br/>\[2\log_9(3^{1-x} + 2) = 1 + \log_3(4\cdot 3^x - 1)\]<br/>Since \(2\log_9(3^{1-x} + 2) = 2 \cdot \frac{1}{2}\log_3(3^{1-x} + 2) = \log_3(3^{1-x} + 2)\) and \(1 = \log_3 3\):<br/>\[\log_3(3^{1-x} + 2) = \log_3\left(3(4\cdot 3^x - 1)\right)\]<br/>Equating the arguments:<br/>\[\frac{3}{3^x} + 2 = 12\cdot 3^x - 3\]<br/>Let \(t = 3^x > 0\):<br/>\[\frac{3}{t} + 2 = 12t - 3 \implies 3 + 2t = 12t^2 - 3t \implies 12t^2 - 5t - 3 = 0\]<br/>Factoring:<br/>\[(4t - 3)(3t + 1) = 0\]<br/>Since \(t = 3^x > 0\), we discard \(t = -\frac{1}{3}\) and take \(t = \frac{3}{4}\).<br/>Thus, \(3^x = \frac{3}{4} \implies x = \log_3\left(\frac{3}{4}\right) = 1 - \log_3 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Here \(t = \frac{3}{4} > \frac{1}{4}\), so \(4\cdot 3^x - 1 = 2 > 0\), and the terms become \(1, \log_9 6, \log_3 2\), which satisfy \(2\log_9 6 = \log_3 6 = 1 + \log_3 2\). Thus, \(x = 1 - \log_3 4\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(1,\ \log_9(3^{1-x} + 2),\ \log_3(4\cdot 3^x - 1)\) পদ তিনটি সমান্তর প্রগতিতে (A.P.) আছে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>লগারিদম সংজ্ঞাত হওয়ার জন্য \(4\cdot 3^x - 1 > 0\), অর্থাৎ \(3^x > \frac{1}{4}\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(a, b, c\) সমান্তর প্রগতিতে থাকলে \(2b = a + c\)।<br/>২. \(\log_{a^2} u = \frac{1}{2}\log_a u\) এবং \(\log_a u + \log_a v = \log_a(uv)\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমান্তর প্রগতির শর্ত প্রয়োগ করে পাই:<br/>\[2\log_9(3^{1-x} + 2) = 1 + \log_3(4\cdot 3^x - 1)\]<br/>যেহেতু \(2\log_9(3^{1-x} + 2) = \log_3(3^{1-x} + 2)\) এবং \(1 = \log_3 3\):<br/>\[\log_3(3^{1-x} + 2) = \log_3\left(3(4\cdot 3^x - 1)\right)\]<br/>উভয় পক্ষের লগারিদমের ভেতরের রাশি সমান করে পাই:<br/>\[\frac{3}{3^x} + 2 = 12\cdot 3^x - 3\]<br/>ধরি \(t = 3^x > 0\):<br/>\[\frac{3}{t} + 2 = 12t - 3 \implies 12t^2 - 5t - 3 = 0 \implies (4t - 3)(3t + 1) = 0\]<br/>যেহেতু \(t > 0\), তাই \(t = \frac{3}{4}\)।<br/>অতএব, \(3^x = \frac{3}{4} \implies x = \log_3\left(\frac{3}{4}\right) = 1 - \log_3 4\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(t = \frac{3}{4} > \frac{1}{4}\) শর্তটি সিদ্ধ করে। সুতরাং, \(x = 1 - \log_3 4\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log_3 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 - \log_3 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 - \log_4 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log_4 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q42 - Reflection of complex line in real axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Reflection of the line \(\bar{a}z + a\bar{z} = 0\) in the real axis is given by</p><hr/><p>বাস্তব অক্ষে \(\bar{a}z + a\bar{z} = 0\) রেখার প্রতিফলন হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The complex equation of the line is \(\bar{a}z + a\bar{z} = 0\), where \(a \in \mathbb{C}\) (\(a \neq 0\)), and we reflect it in the real axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the Argand plane, a point \(z = x + iy\) reflected in the real axis maps to its complex conjugate \(\bar{z} = x - iy\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(w = \bar{z}\) is the reflection of \(z\) in the real axis, then \(z = \bar{w}\) and \(\bar{z} = w\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For any point \(w\) on the reflected line, its pre-image \(z = \bar{w}\) lies on the original line \(\bar{a}z + a\bar{z} = 0\). Substituting \(z = \bar{w}\) and \(\bar{z} = w\):<br/>\[\bar{a}\bar{w} + aw = 0\]<br/>Renaming \(w\) back to \(z\), the equation of the reflected line is:<br/>\[az + \bar{a}\bar{z} = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(a = 1 + i\) and \(z = x + iy\), the original line is \(2(x + y) = 0 \implies y = -x\), and its reflection in the real axis (\(y \mapsto -y\)) is \(y = x\), which corresponds to \((1+i)(x+iy) + (1-i)(x-iy) = 2(x - y) = 0\). Thus, the reflected line is \(az + \bar{a}\bar{z} = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>রেখাটির জটিল সমীকরণ \(\bar{a}z + a\bar{z} = 0\) (\(a \neq 0\)), এবং এটিকে বাস্তব অক্ষে প্রতিফলিত করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>আর্গ্যান্ড তলে কোনো বিন্দু \(z = x + iy\)-এর বাস্তব অক্ষে প্রতিফলন হল তার অনুবন্ধী জটিল রাশি \(\bar{z} = x - iy\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>বাস্তব অক্ষে \(z\)-এর প্রতিবিম্ব \(w = \bar{z}\) হলে, \(z = \bar{w}\) এবং \(\bar{z} = w\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রতিফলিত রেখার ওপর অবস্থিত যেকোনো বিন্দু \(w\)-এর জন্য \(z = \bar{w}\) মূল রেখা \(\bar{a}z + a\bar{z} = 0\)-কে সিদ্ধ করবে। \(z = \bar{w}\) এবং \(\bar{z} = w\) বসিয়ে পাই:<br/>\[\bar{a}\bar{w} + aw = 0\]<br/>\(w\)-এর স্থানে \(z\) লিখলে প্রতিফলিত রেখার সমীকরণ হয়:<br/>\[az + \bar{a}\bar{z} = 0\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 1 + i\) নিলে মূল রেখা \(y = -x\) এবং এর প্রতিফলন \(y = x\), যা \(az + \bar{a}\bar{z} = 0\)-এর সাথে মেলে। অতএব, নির্ণেয় প্রতিফলন হল \(az + \bar{a}\bar{z} = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(az + \bar{a}\bar{z} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\bar{a}z - a\bar{z} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(az - \bar{a}\bar{z} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{a}{z} + \frac{\bar{a}}{\bar{z}} = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q43 - Third vertex of square in complex plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the vertices of a square are \(z_1, z_2, z_3\) and \(z_4\) taken in the anti-clockwise order, then \(z_3 =\)</p><hr/><p>ঘড়ির কাঁটার বিপরীত দিক নিরিখে একটি বর্গক্ষেত্রের কৌণিক বিন্দু চতুষ্টয় যথাক্রমে \(z_1, z_2, z_3\) ও \(z_4\) হলে \(z_3\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z_1, z_2, z_3, z_4\) are the vertices of a square in anti-clockwise order in the complex plane.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Multiplying a complex vector by \(e^{i\theta}\) rotates it anti-clockwise by \(\theta\); multiplying by \(e^{-i\pi/2} = -i\) rotates it clockwise by \(\frac{\pi}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>At vertex \(z_2\) of the anti-clockwise square \(z_1 z_2 z_3 z_4\), the side vector \(z_2 z_3\) is obtained by rotating the side vector \(z_2 z_1\) clockwise by \(\frac{\pi}{2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rotate \((z_1 - z_2)\) clockwise by \(\frac{\pi}{2}\):<br/>\[z_3 - z_2 = (z_1 - z_2)e^{-i\pi/2} = -i(z_1 - z_2) = -iz_1 + iz_2\]<br/>Solve for \(z_3\):<br/>\[z_3 = -iz_1 + (1 + i)z_2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with the unit square \(z_1 = 0, z_2 = 1, z_3 = 1 + i, z_4 = i\): \(-i(0) + (1 + i)(1) = 1 + i = z_3\). Testing with \(z_1 = 1, z_2 = 2, z_3 = 2 + i\): \(-i(1) + (1 + i)(2) = 2 + i = z_3\). Thus, \(z_3 = -iz_1 + (1 + i)z_2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>জটিল তলে ঘড়ির কাঁটার বিপরীত দিকে একটি বর্গক্ষেত্রের শীর্ষবিন্দুগুলি ক্রমান্বয়ে \(z_1, z_2, z_3\) ও \(z_4\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>কোনো জটিল ভেক্টরকে \(e^{i\theta}\) দ্বারা গুণ করলে সেটি ঘড়ির কাঁটার বিপরীতে \(\theta\) কোণে ঘোরে এবং \(e^{-i\pi/2} = -i\) দ্বারা গুণ করলে ঘড়ির কাঁটার দিকে \(\frac{\pi}{2}\) কোণে ঘোরে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(z_1 z_2 z_3 z_4\) বর্গক্ষেত্রের \(z_2\) শীর্ষবিন্দুতে \(z_2 z_1\) ভেক্টরকে ঘড়ির কাঁটার দিকে \(\frac{\pi}{2}\) কোণে ঘোরালে \(z_2 z_3\) ভেক্টর পাওয়া যায়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\((z_1 - z_2)\)-কে ঘড়ির কাঁটার দিকে \(\frac{\pi}{2}\) কোণে ঘুরিয়ে পাই:<br/>\[z_3 - z_2 = (z_1 - z_2)e^{-i\pi/2} = -i(z_1 - z_2) = -iz_1 + iz_2\]<br/>\(z_3\)-এর মান নির্ণয় করি:<br/>\[z_3 = -iz_1 + (1 + i)z_2\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>একক বর্গক্ষেত্র \(z_1 = 1, z_2 = 2, z_3 = 2 + i\) বসিয়ে পাই \(-i(1) + (1 + i)(2) = 2 + i = z_3\)। অতএব, \(z_3 = -iz_1 + (1 + i)z_2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-iz_1 - (1 + i) z_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(z_1 - (1 + i) z_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(z_1 + (1 + i) z_2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-iz_1 + (1 + i) z_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q44 - Variance of n terms in arithmetic progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the \(n\) terms \(a_1, a_2, \dots, a_n\) are in A.P. with increment \(r\), then the difference between the mean of their squares &amp; the square of their mean is</p><hr/><p>\(n\) সংখ্যক পদ \(a_1, a_2, \dots, a_n\) সমান্তর প্রগতিতে (A.P.) আছে, যেখানে সাধারণ অন্তর হল \(r\)। সেক্ষেত্রে সংখ্যাগুলির বর্গ সমূহের মধ্যক ও সংখ্যাগুলির মধ্যকের বর্গের অন্তর হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_1, a_2, \dots, a_n\) are \(n\) terms in A.P. with common difference \(r\), so \(a_k = a_1 + (k - 1)r\) for \(k = 1, 2, \dots, n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The difference between the mean of squares and the square of the mean is the variance \(\sigma^2\), which is invariant under shifting all observations by a constant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sigma^2 = \frac{1}{n}\sum_{k=1}^{n} a_k^2 - \left(\frac{1}{n}\sum_{k=1}^{n} a_k\right)^2\).<br/>2. \(\sum_{k=0}^{n-1} k = \frac{(n-1)n}{2}\) and \(\sum_{k=0}^{n-1} k^2 = \frac{(n-1)n(2n-1)}{6}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Subtract \(a_1\) from each term to get \(b_k = (k - 1)r\) for \(k = 1, \dots, n\). Since variance is shift-invariant:<br/>\[\sigma^2 = \frac{1}{n}\sum_{j=0}^{n-1} (jr)^2 - \left(\frac{1}{n}\sum_{j=0}^{n-1} jr\right)^2\]<br/>\[= r^2 \left[ \frac{(n - 1)n(2n - 1)}{6n} - \left(\frac{(n - 1)n}{2n}\right)^2 \right]\]<br/>\[= r^2 (n - 1)\left[\frac{2n - 1}{6} - \frac{n - 1}{4}\right] = r^2(n - 1)\left[\frac{4n - 2 - 3n + 3}{12}\right] = \frac{r^2(n^2 - 1)}{12}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\) with terms \(0, r\): mean of squares is \(\frac{r^2}{2}\), square of mean is \(\frac{r^2}{4}\), difference is \(\frac{r^2}{4} = \frac{r^2(2^2 - 1)}{12}\). Thus, the difference is \(\frac{r^2(n^2 - 1)}{12}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(a_1, a_2, \dots, a_n\) সমান্তর প্রগতিতে (A.P.) আছে যার সাধারণ অন্তর \(r\), অর্থাৎ \(k = 1, 2, \dots, n\)-এর জন্য \(a_k = a_1 + (k - 1)r\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>বর্গসমূহের মধ্যক ও মধ্যকের বর্গের অন্তর হল ভেদমান \(\sigma^2\), যা প্রতিটি রাশি থেকে একটি ধ্রুবক বিয়োগ করলেও অপরিবর্তিত থাকে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\sigma^2 = \frac{1}{n}\sum_{k=1}^{n} a_k^2 - \left(\frac{1}{n}\sum_{k=1}^{n} a_k\right)^2\)।<br/>২. \(\sum_{j=0}^{n-1} j = \frac{(n-1)n}{2}\) এবং \(\sum_{j=0}^{n-1} j^2 = \frac{(n-1)n(2n-1)}{6}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রতিটি পদ থেকে \(a_1\) বিয়োগ করে পাই \(b_k = (k - 1)r\)। যেহেতু ভেদমান মূলবিন্দু পরিবর্তনের ওপর নির্ভরশীল নয়:<br/>\[\sigma^2 = \frac{1}{n}\sum_{j=0}^{n-1} (jr)^2 - \left(\frac{1}{n}\sum_{j=0}^{n-1} jr\right)^2\]<br/>\[= r^2 \left[ \frac{(n - 1)n(2n - 1)}{6n} - \left(\frac{(n - 1)n}{2n}\right)^2 \right]\]<br/>\[= r^2 (n - 1)\left[\frac{2n - 1}{6} - \frac{n - 1}{4}\right] = r^2(n - 1)\left[\frac{n + 1}{12}\right] = \frac{r^2(n^2 - 1)}{12}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 2\)-এর জন্য \(0, r\) নিলে অন্তর হয় \(\frac{r^2}{2} - \frac{r^2}{4} = \frac{r^2}{4} = \frac{r^2(2^2 - 1)}{12}\)। অতএব, নির্ণেয় অন্তর হল \(\frac{r^2(n^2 - 1)}{12}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{r^2 \{(n-1)^2 - 1\}}{12}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{r^2}{12}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{r^2(n^2 - 1)}{12}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n^2 - 1}{12}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:statistics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q45 - Permutations of VERTICAL preserving vowel order</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of ways in which the letters of the word ‘VERTICAL’ can be arranged without changing the order of the vowels is</p><hr/><p>‘VERTICAL’ শব্দের স্বরবর্ণগুলির ক্রম পরিবর্তন না করে ঐ শব্দের অক্ষরগুলিকে যতভাবে বিন্যস্ত করা যায়, তার সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The word ‘VERTICAL’ has \(8\) distinct letters: \(3\) vowels (E, I, A) and \(5\) consonants (V, R, T, C, L). The relative order of the vowels (E before I before A) must remain unchanged.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(8\) letters are distinct.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Choosing \(r\) positions out of \(n\) for items whose relative order is fixed: \(\binom{n}{r} \times 1\).<br/>2. Permuting the remaining \(n - r\) distinct items: \((n - r)!\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Choose \(3\) positions out of \(8\) for the vowels in \(\binom{8}{3}\) ways; there is only \(1\) way to place E, I, A in those positions in their original order.<br/>Arrange the remaining \(5\) distinct consonants in the remaining \(5\) positions in \(5!\) ways.<br/>Total number of arrangements:<br/>\[\binom{8}{3} \times 5! = \frac{8!}{3!\,5!} \times 5! = \frac{8!}{3!}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equivalently, out of all \(8!\) permutations of the \(8\) distinct letters, \(\frac{1}{3!}\) preserve the given relative order of the \(3\) vowels, giving \(\frac{8!}{3!}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>‘VERTICAL’ শব্দটিতে \(8\)-টি পৃথক অক্ষর রয়েছে: \(3\)-টি স্বরবর্ণ (E, I, A) এবং \(5\)-টি ব্যঞ্জনবর্ণ (V, R, T, C, L)। স্বরবর্ণগুলির আপেক্ষিক ক্রম (E, তারপর I, তারপর A) অপরিবর্তিত রাখতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>সবকটি \(8\)-টি অক্ষরই পরস্পর পৃথক।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. নির্দিষ্ট ক্রমে \(r\)-টি বস্তু বসানোর জন্য \(n\)-টি স্থান থেকে নির্বাচন: \(\binom{n}{r} \times 1\)।<br/>২. অবশিষ্ট \((n - r)\)-টি পৃথক বস্তুর বিন্যাস: \((n - r)!\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(8\)-টি স্থানের মধ্যে \(3\)-টি স্থান নির্বাচন করা যায় \(\binom{8}{3}\) প্রকারে এবং সেই স্থানগুলিতে E, I, A-কে নির্দিষ্ট ক্রমে \(1\) ভাবে বসানো যায়।<br/>বাকি \(5\)-টি স্থানে \(5\)-টি ব্যঞ্জনবর্ণকে \(5!\) প্রকারে সাজানো যায়।<br/>মোট বিন্যাস সংখ্যা:<br/>\[\binom{8}{3} \times 5! = \frac{8!}{3!\,5!} \times 5! = \frac{8!}{3!}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>মোট \(8!\) বিন্যাসের মধ্যে \(\frac{1}{3!}\) অংশ স্বরবর্ণগুলির ক্রম বজায় রাখে, অর্থাৎ নির্ণেয় সংখ্যা \(\frac{8!}{3!}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6! \times 3!\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{8!}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6! \times 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{8!}{3!}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q46 - Distributing n distinct objects with at least one empty</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(n\) objects are distributed at random among \(n\) persons. The number of ways in which this can be done so that at least one of them will not get any object is</p><hr/><p>\(n\) সংখ্যক ব্যক্তির মধ্যে কমপক্ষে একজন কোন বস্তুই পাবেন না -এই শর্তাধীনে \(n\) সংখ্যক বস্তু যদৃচ্ছ ভাবে সমবেত ব্যক্তিদের মধ্যে বন্টন করা যাবে যে সংখ্যক পদ্ধতিতে, তা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n\) distinct objects are distributed among \(n\) distinct persons such that at least one person receives no object.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each object can independently go to any of the \(n\) persons (objects are distinct and persons are distinct).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Complementary counting: \(\text{Desired ways} = \text{Total ways} - \text{Ways where every person gets at least one object}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Total number of unrestricted distributions: each of the \(n\) objects has \(n\) choices, giving \(n^n\) ways.<br/>2. Number of distributions where every person gets at least one object: since there are \(n\) objects and \(n\) persons, each person must receive exactly \(1\) object, which can be done in \(n!\) ways.<br/>Subtracting gives:<br/>\[\text{Number of ways} = n^n - n!\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\), total ways \(= 2^2 = 4\), ways both get an object \(= 2! = 2\), so ways at least one gets nothing \(= 4 - 2 = 2 = 2^2 - 2!\). Thus, the answer is \(n^n - n!\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(n\)-টি পৃথক বস্তু \(n\)-জন ব্যক্তির মধ্যে এমনভাবে বণ্টন করতে হবে যাতে কমপক্ষে একজন ব্যক্তি কোনো বস্তু না পায়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>বস্তুগুলি ও ব্যক্তিরা পরস্পর পৃথক এবং প্রতিটি বস্তু স্বাধীনভাবে \(n\)-জন ব্যক্তির যেকোনো একজনকে দেওয়া যায়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পরিপূরক গণনা: \(\text{নির্ণেয় উপায়} = \text{মোট উপায়} - \text{প্রত্যেকে কমপক্ষে একটি করে বস্তু পাওয়ার উপায়}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. কোনো শর্ত ছাড়া মোট বণ্টন সংখ্যা: প্রতিটি বস্তুর জন্য \(n\)-টি বিকল্প থাকায় মোট উপায় \(n^n\)।<br/>২. প্রত্যেকে কমপক্ষে একটি বস্তু পাওয়ার উপায়: \(n\)-টি বস্তু \(n\)-জন ব্যক্তির মধ্যে প্রত্যেকে ঠিক \(1\)-টি করে পেতে পারে \(n!\) প্রকারে।<br/>অতএব, নির্ণেয় উপায় সংখ্যা \(= n^n - n!\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 2\)-এর জন্য \(2^2 - 2! = 4 - 2 = 2\), যা সঠিক। অতএব, উত্তর হল \(n^n - n!\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n! - n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n^n - n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n^n - n^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(n^n - n!\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q47 - Location of roots of quadratic equation around 2</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If one root of \(x^2 + px - q^2 = 0\), \(p\) and \(q\) are real, be less than \(2\) and other be greater than \(2\), then</p><hr/><p>\(x^2 + px - q^2 = 0\) সমীকরণের (\(p\) ও \(q\) বাস্তব) একটি বীজ \(2\)-র চেয়ে ছোটো ও অপরটি \(2\)-র চেয়ে বড় হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The quadratic equation is \(f(x) = x^2 + px - q^2 = 0\) with \(p, q \in \mathbb{R}\). One root is less than \(2\) and the other is greater than \(2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the leading coefficient of \(f(x)\) is \(1 > 0\), the parabola \(y = f(x)\) opens upward.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an upward-opening quadratic \(f(x) = ax^2 + bx + c\) (\(a > 0\)), a real number \(k\) lies strictly between its two roots if and only if \(f(k) < 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(2\) lies strictly between the two roots of \(f(x) = x^2 + px - q^2\), we must have \(f(2) < 0\):<br/>\[f(2) = 2^2 + p(2) - q^2 < 0 \implies 4 + 2p - q^2 < 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(p = 0, q = 3\), the roots are \(\pm 3\) (one \(< 2\), one \(> 2\)), and \(4 + 0 - 9 = -5 < 0\). Thus, \(4 + 2p - q^2 < 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(f(x) = x^2 + px - q^2 = 0\) (\(p, q \in \mathbb{R}\)) সমীকরণের একটি বীজ \(2\)-এর চেয়ে ছোট এবং অপরটি \(2\)-এর চেয়ে বড়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(x^2\)-এর সহগ \(1 > 0\) হওয়ায় \(y = f(x)\) অধিবৃত্তটি ঊর্ধ্বমুখী।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(a > 0\)-এর জন্য \(f(x) = ax^2 + bx + c = 0\) সমীকরণের দুটি বীজের মাঝখানে একটি বাস্তব সংখ্যা \(k\) অবস্থিত হবে যদি এবং কেবল যদি \(f(k) < 0\) হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(2\) সংখ্যাটি বীজদ্বয়ের মাঝখানে অবস্থিত, তাই \(f(2) < 0\) হবে:<br/>\[f(2) = 2^2 + p(2) - q^2 < 0 \implies 4 + 2p - q^2 < 0\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(p = 0, q = 3\) নিলে বীজদুটি হয় \(\pm 3\) এবং \(4 + 0 - 9 = -5 < 0\)। অতএব, \(4 + 2p - q^2 < 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4 + 2p + q^2 > 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4 + 2p + q^2 < 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4 + 2p - q^2 > 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4 + 2p - q^2 < 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q48 - Counting subsets P and Q with size difference one</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) be a set containing \(n\) elements. A subset \(P\) of \(A\) is chosen, and the set \(A\) is reconstructed by replacing the elements of \(P\). A subset \(Q\) of \(A\) is chosen again. The number of ways of choosing \(P\) and \(Q\) such that \(Q\) contains just one element more than \(P\) is</p><hr/><p>\(A\) একটি \(n\) সদস্য বিশিষ্ট সেট। \(P\), \(A\)-এর একটি উপসেট গঠন করা হল। \(P\) উপসেটের সদস্যগুলি দিয়ে \(A\) সেটটি পুনরায় গঠন করা হল। \(Q\), \(A\) এর আর একটি উপসেট গঠন করা হল। \(P\) ও \(Q\) যত রকম ভাবে গঠন করা যাবে যাতে \(Q\)-এর সদস্য সংখ্যা \(P\)-এর সদস্য সংখ্যার থেকে একটি বেশী হয় তার সংখ্যা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|A| = n\). Subsets \(P \subseteq A\) and \(Q \subseteq A\) are chosen independently such that \(|Q| = |P| + 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(|P| = k\), where \(0 \le k \le n - 1\) so that \(|Q| = k + 1 \le n\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Number of subsets of size \(k\) from \(n\) elements is \({}^nC_k\).<br/>2. Vandermonde's identity: \(\sum_{k=0}^{n-1} {}^nC_k \, {}^nC_{n - k - 1} = {}^{2n}C_{n-1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For a fixed \(k \in \{0, 1, \dots, n - 1\}\), \(P\) can be chosen in \({}^nC_k\) ways and \(Q\) can be chosen in \({}^nC_{k+1}\) ways. Summing over all valid \(k\):<br/>\[\text{Total ways} = \sum_{k=0}^{n-1} {}^nC_k \, {}^nC_{k+1} = \sum_{k=0}^{n-1} {}^nC_k \, {}^nC_{n - k - 1}\]<br/>Notice this is the coefficient of \(x^{n-1}\) in \((1 + x)^n(1 + x)^n = (1 + x)^{2n}\), which equals \({}^{2n}C_{n-1}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\): \((|P|, |Q|)\) can be \((0, 1)\) in \({}^2C_0 {}^2C_1 = 2\) ways or \((1, 2)\) in \({}^2C_1 {}^2C_2 = 2\) ways, totaling \(4 = {}^4C_1\). Thus, the number of ways is \({}^{2n}C_{n-1}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(|A| = n\)। \(A\)-এর দুটি উপসেট \(P\) ও \(Q\) এমনভাবে নির্বাচন করতে হবে যাতে \(|Q| = |P| + 1\) হয়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(|P| = k\), যেখানে \(0 \le k \le n - 1\), যাতে \(|Q| = k + 1 \le n\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(n\)-টি উপাদান থেকে \(k\)-টি উপাদানের উপসেট সংখ্যা \({}^nC_k\)।<br/>২. ভ্যানডারমন্ডের অভেদ: \(\sum_{k=0}^{n-1} {}^nC_k \, {}^nC_{n - k - 1} = {}^{2n}C_{n-1}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>নির্দিষ্ট \(k \in \{0, 1, \dots, n - 1\}\)-এর জন্য \(P\) নির্বাচন করা যায় \({}^nC_k\) প্রকারে এবং \(Q\) নির্বাচন করা যায় \({}^nC_{k+1}\) প্রকারে। সমস্ত \(k\)-এর জন্য সমষ্টি নিয়ে পাই:<br/>\[\text{মোট উপায়} = \sum_{k=0}^{n-1} {}^nC_k \, {}^nC_{k+1} = \sum_{k=0}^{n-1} {}^nC_k \, {}^nC_{n - k - 1}\]<br/>এটি \((1 + x)^{2n}\)-এর বিস্তৃতিতে \(x^{n-1}\)-এর সহগ, অর্থাৎ \({}^{2n}C_{n-1}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 2\)-এর জন্য মোট উপায় \({}^2C_0 {}^2C_1 + {}^2C_1 {}^2C_2 = 2 + 2 = 4 = {}^4C_1\)। অতএব, নির্ণেয় সংখ্যা হল \({}^{2n}C_{n-1}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\({}^{2n}C_{n-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{2n}C_n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{2n}C_{n+2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^{n+1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q49 - Singularity of sum of two orthogonal matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) and \(B\) are orthogonal matrices and \(\det A + \det B = 0\). Then</p><hr/><p>মনে কর, \(A\) ও \(B\) দুটি লম্ব ম্যাট্রিক্স এবং \(\det A + \det B = 0\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A square matrix \(M\) is orthogonal if \(M^T M = M M^T = I\), which implies \(\det M \in \{1, -1\}\). A matrix \(S\) is singular if \(\det S = 0\).</p><p><strong>Step 2: Evaluation</strong><br/>Since \(A\) and \(B\) are orthogonal, \(A^T A = I\) and \(B^T B = I\), and since \(\det A + \det B = 0\) with \(\det A, \det B \in \{1, -1\}\), we have \(\det A \cdot \det B = -1\).<br/>Consider the matrix product \(A^T(A + B)B^T\):<br/>\[A^T(A + B)B^T = A^T A B^T + A^T B B^T = I B^T + A^T I = B^T + A^T = (A + B)^T\]</p><p><strong>Step 3: Application</strong><br/>Taking determinants on both sides and using \(\det(M^T) = \det M\):<br/>\[\det(A^T)\det(A + B)\det(B^T) = \det((A + B)^T) \implies (\det A)(\det B)\det(A + B) = \det(A + B)\]<br/>Substituting \(\det A \cdot \det B = -1\):<br/>\[-\det(A + B) = \det(A + B) \implies 2\det(A + B) = 0 \implies \det(A + B) = 0\]</p><p><strong>Step 4: Final Conclusion</strong><br/>Since \(\det(A + B) = 0\), \(A + B\) is a singular matrix.</p><hr/><p><strong>ধাপ ১: তাত্ত্বিক নীতি</strong><br/>একটি বর্গ ম্যাট্রিক্স \(M\) লম্ব ম্যাট্রিক্স হবে যদি \(M^T M = M M^T = I\) হয়, ফলে \(\det M \in \{1, -1\}\)। কোনো ম্যাট্রিক্স \(S\) বিশিষ্ট (singular) হবে যদি \(\det S = 0\) হয়।</p><p><strong>ধাপ ২: মূল্যায়ন</strong><br/>যেহেতু \(A\) ও \(B\) লম্ব ম্যাট্রিক্স এবং \(\det A + \det B = 0\), তাই \(\det A \cdot \det B = -1\)।<br/>এখন \(A^T(A + B)B^T\) বিবেচনা করি:<br/>\[A^T(A + B)B^T = A^T A B^T + A^T B B^T = B^T + A^T = (A + B)^T\]</p><p><strong>ধাপ ৩: প্রয়োগ</strong><br/>উভয় পক্ষের নির্ণায়ক নিয়ে পাই:<br/>\[(\det A)(\det B)\det(A + B) = \det(A + B)\]<br/>\(\det A \cdot \det B = -1\) বসিয়ে পাই:<br/>\[-\det(A + B) = \det(A + B) \implies 2\det(A + B) = 0 \implies \det(A + B) = 0\]</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>যেহেতু \(\det(A + B) = 0\), তাই \(A + B\) একটি বিশিষ্ট ম্যাট্রিক্স (singular matrix)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A + B\) is singular</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A + B\) is non-singular</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A + B\) is orthogonal</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A + B\) is skew symmetric</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q50 - Prime divisibility of integer expression P(n)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(n) = 3n+1 + 2n+2\) where \(n \in \mathbb{N}\). Then</p><hr/><p>মনে কর, সকল \(n \in \mathbb{N}\) এর জন্য \(P(n) = 3n+1 + 2n+2\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By the Fundamental Theorem of Arithmetic, every integer greater than \(1\) is either prime itself or can be factored into primes; in either case, it is divisible by at least one prime integer.</p><p><strong>Step 2: Evaluation</strong><br/>For \(P(n) = 3n + 1 + 2n + 2 = 5n + 3\) with \(n \in \mathbb{N} = \{1, 2, 3, \dots\}\), we have \(P(n) \ge 8 > 1\).<br/>Checking divisibility by \(5\) or \(3\):<br/>- For \(n = 1\), \(P(1) = 8\), which is divisible by \(2\), not by \(5\) or \(3\).<br/>- For \(n = 2\), \(P(2) = 13\), which is prime and not divisible by \(5\) or \(3\).</p><p><strong>Step 3: Application</strong><br/>Since \(P(n) > 1\) is a positive integer for every \(n \in \mathbb{N}\), there always exists a prime integer that divides \(P(n)\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, there exists a prime integer which divides \(P(n)\).</p><hr/><p><strong>ধাপ ১: তাত্ত্বিক নীতি</strong><br/>পাটিগণিতের মৌলিক উপপাদ্য অনুযায়ী, \(1\)-এর চেয়ে বড় প্রতিটি ধনাত্মক পূর্ণসংখ্যাই অন্তত একটি মৌলিক সংখ্যা দ্বারা বিভাজ্য।</p><p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(n \in \mathbb{N} = \{1, 2, 3, \dots\}\)-এর জন্য \(P(n) = 3n + 1 + 2n + 2 = 5n + 3 \ge 8 > 1\)।<br/>- \(n = 1\)-এর জন্য \(P(1) = 8\), যা \(2\) দ্বারা বিভাজ্য কিন্তু \(5\) বা \(3\) দ্বারা বিভাজ্য নয়।<br/>- \(n = 2\)-এর জন্য \(P(2) = 13\), যা মৌলিক সংখ্যা এবং \(5\) বা \(3\) দ্বারা বিভাজ্য নয়।</p><p><strong>ধাপ ৩: প্রয়োগ</strong><br/>যেহেতু প্রতিটি \(n \in \mathbb{N}\)-এর জন্য \(P(n) > 1\) একটি ধনাত্মক পূর্ণসংখ্যা, তাই সর্বদাই এমন মৌলিক সংখ্যার অস্তিত্ব রয়েছে যা \(P(n)\)-কে ভাগ করে।</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, এমন মৌলিক সংখ্যার অস্তিত্ব রয়েছে যার দ্বারা \(P(n)\) বিভাজ্য হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(n)\) is not divisible by any prime integer.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there exists prime integer which divides \(P(n)\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(n)\) is divisible by \(5\) for all \(n \in \mathbb{N}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(n)\) is divisible by \(3\) for all \(n \in \mathbb{N}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:number-theory</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT2_MCQ_Q51 - Domain and range of linear relation on N</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\rho\) be a relation defined on set of natural numbers \(\mathbb{N}\), as \(\rho = \{(x, y) \in \mathbb{N} \times \mathbb{N} : 2x + y = 41\}\). Then domain \(A\) and range \(B\) are</p><hr/><p>স্বাভাবিক সংখ্যার সেট \(\mathbb{N}\)-এ সম্পর্ক \(\rho\) সংজ্ঞাত আছে যে \(\rho = \{(x, y) \in \mathbb{N} \times \mathbb{N} : 2x + y = 41\}\)। সেক্ষেত্রে সংজ্ঞার অঞ্চল \(A\) ও \(X\)-এ বিস্তার \(B\) হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\rho = \{(x, y) \in \mathbb{N} \times \mathbb{N} : 2x + y = 41\}\), where \(\mathbb{N} = \{1, 2, 3, \dots\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(x\) and \(y\) must be positive integers (\(\ge 1\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Domain \(A = \{x \in \mathbb{N} : \exists y \in \mathbb{N},\ 2x + y = 41\}\); Range \(B = \{y \in \mathbb{N} : \exists x \in \mathbb{N},\ 2x + y = 41\}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(2x + y = 41\), we get \(y = 41 - 2x\).<br/>Since \(y \ge 1\):<br/>\[41 - 2x \ge 1 \implies 2x \le 40 \implies x \le 20\]<br/>As \(x \in \mathbb{N}\), \(x\) can take all integer values from \(1\) to \(20\):<br/>\[A = \{1, 2, 3, \dots, 20\} \subset \{x \in \mathbb{N} : 1 \le x \le 20\}\]<br/>For \(x = 1, 2, \dots, 20\), \(y = 41 - 2x\) takes all odd integer values from \(1\) to \(39\):<br/>\[B = \{1, 3, 5, \dots, 39\} \subset \{y \in \mathbb{N} : 1 \le y \le 39\}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(A \subseteq \{x \in \mathbb{N} : 1 \le x \le 20\}\) and \(B \subset \{y \in \mathbb{N} : 1 \le y \le 39\}\), the required domain and range satisfy \(A \subset \{x \in \mathbb{N} : 1 \leq x \leq 20\}\) and \(B \subset \{y \in \mathbb{N} : 1 \leq y \leq 39\}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(\rho = \{(x, y) \in \mathbb{N} \times \mathbb{N} : 2x + y = 41\}\), যেখানে \(\mathbb{N} = \{1, 2, 3, \dots\}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(x\) এবং \(y\) উভয়ই ধনাত্মক পূর্ণসংখ্যা (\(\ge 1\))।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অঞ্চল \(A = \{x \in \mathbb{N} : \exists y \in \mathbb{N},\ 2x + y = 41\}\); বিস্তার \(B = \{y \in \mathbb{N} : \exists x \in \mathbb{N},\ 2x + y = 41\}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2x + y = 41\) থেকে পাই \(y = 41 - 2x\)। যেহেতু \(y \ge 1\):<br/>\[41 - 2x \ge 1 \implies 2x \le 40 \implies x \le 20\]<br/>তাই \(A = \{1, 2, 3, \dots, 20\} \subset \{x \in \mathbb{N} : 1 \le x \le 20\}\)।<br/>এবং \(y = 41 - 2x\) কেবল বিজোড় মানগুলি গ্রহণ করে, তাই \(B = \{1, 3, 5, \dots, 39\} \subset \{y \in \mathbb{N} : 1 \le y \le 39\}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(A \subset \{x \in \mathbb{N} : 1 \leq x \leq 20\}\) এবং \(B \subset \{y \in \mathbb{N} : 1 \leq y \leq 39\}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A \subset \{x \in \mathbb{N} : 1 \leq x \leq 20\}\) and \(B \subset \{y \in \mathbb{N} : 1 \leq y \leq 39\}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = \{x \in \mathbb{N} : 1 \leq x \leq 15\}\) and \(B = \{y \in \mathbb{N} : 2 \leq y \leq 30\}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A \equiv \mathbb{N},\ B \equiv \mathbb{Q}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = \mathbb{Q},\ B = \mathbb{Q}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT2_MCQ_Q52 - Reflected ray from focus of parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From the focus of the parabola \(y^2 = 12x\), a ray of light is directed in a direction making an angle \(\tan^{-1} \frac{3}{4}\) with \(x\)-axis. Then the equation of the line along which the reflected ray leaves the parabola is</p><hr/><p>অধিবৃত্ত \(y^2 = 12x\)-এর নাভি থেকে একটি আলোকরশ্মি \(x\)-অক্ষের সঙ্গে \(\tan^{-1} \frac{3}{4}\) কোণে নত অভিমুখে ধাবিত হয়। সেক্ষেত্রে প্রতিফলিত রশ্মি যে লাইন বরাবর অধিবৃত্ত ত্যাগ করে তাহার সমীকরণ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(y^2 = 12x\). A light ray starts from its focus and travels in the direction making an angle \(\theta = \tan^{-1}\frac{3}{4}\) with the positive \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\tan\theta = \frac{3}{4} > 0\), the ray travels upward and rightward from the focus, so it strikes the parabola in the first quadrant (\(y > 0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(y^2 = 4ax\), the focus is \((a, 0)\).<br/>2. Optical reflection property of a parabola: any ray originating from the focus reflects off the parabola parallel to its axis of symmetry (here, the \(x\)-axis).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Comparing \(y^2 = 12x\) with \(y^2 = 4ax\), we get \(4a = 12 \implies a = 3\), so the focus is \(S(3, 0)\).<br/>The equation of the incident ray from \(S(3, 0)\) with slope \(m = \frac{3}{4}\) is:<br/>\[y - 0 = \frac{3}{4}(x - 3) \implies x = \frac{4y + 9}{3}\]<br/>Find its intersection with \(y^2 = 12x\):<br/>\[y^2 = 12\left(\frac{4y + 9}{3}\right) = 16y + 36 \implies y^2 - 16y - 36 = 0 \implies (y - 18)(y + 2) = 0\]<br/>Since the ray travels in the direction \(\theta = \tan^{-1}\frac{3}{4} \in \left(0, \frac{\pi}{2}\right)\), we have \(y > 0\), so the point of incidence has \(y = 18\).<br/>By the reflection property, the reflected ray leaves parallel to the \(x\)-axis along the horizontal line \(y = 18\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(y = 18\), \(x = \frac{18^2}{12} = 27\), and the slope from \((3, 0)\) to \((27, 18)\) is \(\frac{18}{24} = \frac{3}{4}\). Thus, the reflected ray travels along \(y = 18\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>অধিবৃত্তটি হল \(y^2 = 12x\)। এর নাভি থেকে একটি আলোকরশ্মি \(x\)-অক্ষের সাথে \(\theta = \tan^{-1}\frac{3}{4}\) কোণে নির্গত হয়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>যেহেতু \(\tan\theta = \frac{3}{4} > 0\), রশ্মিটি নাভি থেকে ডানদিকে ও উপরের দিকে যায়, তাই প্রথম পাদে (\(y > 0\)) অধিবৃত্তকে আঘাত করে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(y^2 = 4ax\)-এর নাভি \((a, 0)\)।<br/>২. অধিবৃত্তের প্রতিফলন ধর্ম: নাভি থেকে নির্গত কোনো রশ্মি অধিবৃত্তে প্রতিফলিত হয়ে অক্ষের (\(x\)-অক্ষের) সমান্তরালে নির্গত হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(4a = 12 \implies a = 3\), অর্থাৎ নাভি হল \(S(3, 0)\)।<br/>\(S(3, 0)\) বিন্দুগামী ও \(\frac{3}{4}\) নতিবিশিষ্ট আপতিত রশ্মির সমীকরণ:<br/>\[y = \frac{3}{4}(x - 3) \implies x = \frac{4y + 9}{3}\]<br/>\(y^2 = 12x\)-এর সাথে ছেদবিন্দু নির্ণয় করি:<br/>\[y^2 = 12\left(\frac{4y + 9}{3}\right) = 16y + 36 \implies y^2 - 16y - 36 = 0 \implies (y - 18)(y + 2) = 0\]<br/>যেহেতু \(y > 0\), তাই আপতন বিন্দুর কোটি \(y = 18\)।<br/>প্রতিফলন ধর্ম অনুযায়ী প্রতিফলিত রশ্মি \(x\)-অক্ষের সমান্তরাল সরলরেখা \(y = 18\) বরাবর নির্গত হবে।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y = 18\) হলে \(x = 27\) এবং \((3, 0)\) ও \((27, 18)\)-এর সংযোজক রেখার নতি \(\frac{18}{24} = \frac{3}{4}\)। অতএব, নির্ণেয় সমীকরণ হল \(y = 18\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y = 18\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = 36\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT2_MCQ_Q53 - Orthogonal similarity transformation between three by three matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}\), \(B = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}\) and \(P = \begin{pmatrix} 0 & 1 & 0 \\ x & 0 & 0 \\ 0 & 0 & y \end{pmatrix}\) be an orthogonal matrix such that \(B = PAP^{-1}\) holds. Then</p><hr/><p>মনে কর, \(A = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}\), \(B = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}\) ও \(P = \begin{pmatrix} 0 & 1 & 0 \\ x & 0 & 0 \\ 0 & 0 & y \end{pmatrix}\) একটি লম্ব ম্যাট্রিক্স (orthogonal matrix) এরূপ যে \(B = PAP^{-1}\) সিদ্ধ করে। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}\), \(B = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}\), and \(P = \begin{pmatrix} 0 & 1 & 0 \\ x & 0 & 0 \\ 0 & 0 & y \end{pmatrix}\) is orthogonal with \(B = PAP^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(P\) is orthogonal, \(P\) is invertible and \(B = PAP^{-1}\) is equivalent to \(BP = PA\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Matrix multiplication.<br/>2. Orthogonal matrix condition: \(P^T P = I\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(BP\):<br/>\[BP = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}\begin{pmatrix} 0 & 1 & 0 \\ x & 0 & 0 \\ 0 & 0 & y \end{pmatrix} = \begin{pmatrix} x & 0 & 0 \\ 0 & 0 & y \\ 0 & 0 & 0 \end{pmatrix}\]<br/>Compute \(PA\):<br/>\[PA = \begin{pmatrix} 0 & 1 & 0 \\ x & 0 & 0 \\ 0 & 0 & y \end{pmatrix}\begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & x \\ 0 & 0 & 0 \end{pmatrix}\]<br/>Equating \(BP = PA\) entry by entry gives \(x = 1\) and \(y = x = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(x = 1, y = 1\), \(P^T P = I\) holds, confirming \(P\) is orthogonal. Thus, \(x = 1 = y\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(A = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}\), \(B = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}\) এবং \(P = \begin{pmatrix} 0 & 1 & 0 \\ x & 0 & 0 \\ 0 & 0 & y \end{pmatrix}\) একটি লম্ব ম্যাট্রিক্স যা \(B = PAP^{-1}\)-কে সিদ্ধ করে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>যেহেতু \(P\) লম্ব ম্যাট্রিক্স, তাই \(P\) বিপরীতযোগ্য এবং \(B = PAP^{-1} \iff BP = PA\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. ম্যাট্রিক্স গুণন।<br/>২. লম্ব ম্যাট্রিক্সের শর্ত: \(P^T P = I\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(BP\) নির্ণয় করি:<br/>\[BP = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}\begin{pmatrix} 0 & 1 & 0 \\ x & 0 & 0 \\ 0 & 0 & y \end{pmatrix} = \begin{pmatrix} x & 0 & 0 \\ 0 & 0 & y \\ 0 & 0 & 0 \end{pmatrix}\]<br/>\(PA\) নির্ণয় করি:<br/>\[PA = \begin{pmatrix} 0 & 1 & 0 \\ x & 0 & 0 \\ 0 & 0 & y \end{pmatrix}\begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & x \\ 0 & 0 & 0 \end{pmatrix}\]<br/>\(BP = PA\) তুলনা করে পাই \(x = 1\) এবং \(y = x = 1\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 1, y = 1\)-এর জন্য \(P^T P = I\) সিদ্ধ হয়। অতএব, \(x = 1 = y\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x = 1 = y\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = 1,\ y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = 0,\ y = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = -1,\ y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

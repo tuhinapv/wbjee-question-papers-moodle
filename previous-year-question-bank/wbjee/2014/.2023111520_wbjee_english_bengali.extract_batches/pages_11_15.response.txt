@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q28 - Differentiability condition at origin for modulus function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f(x) = a\sin|x| + be^{|x|}\) is differentiable at \(x = 0\) when</p><hr/><p>\(f(x) = a\sin|x| + be^{|x|}\) অপেক্ষকটি \(x = 0\) বিন্দুতে অন্তরকলনযোগ্য হবে যখন</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function is \(f(x) = a\sin|x| + be^{|x|}\), and it is given to be differentiable at \(x = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By definition of modulus, \(|x| = x\) for \(x \ge 0\) and \(|x| = -x\) for \(x < 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f(x)\) is differentiable at \(x = 0\) if and only if its right-hand derivative \(RHD(0)\) and left-hand derivative \(LHD(0)\) both exist, are finite, and are equal: \(\lim_{h \to 0^+} \frac{f(h) - f(0)}{h} = \lim_{h \to 0^+} \frac{f(-h) - f(0)}{-h}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(x = 0\), \(f(0) = a\sin 0 + be^0 = b\).<br/>For the right-hand derivative (\(h > 0\)):<br/>\[RHD(0) = \lim_{h \to 0^+} \frac{a\sin h + b e^h - b}{h} = \lim_{h \to 0^+} \left(a\frac{\sin h}{h} + b\frac{e^h - 1}{h}\right) = a(1) + b(1) = a + b\]<br/>For the left-hand derivative (\(h > 0\)):<br/>\[LHD(0) = \lim_{h \to 0^+} \frac{a\sin|-h| + be^{|-h|} - b}{-h} = \lim_{h \to 0^+} \frac{a\sin h + b e^h - b}{-h} = -(a + b)\]<br/>Equating \(RHD(0)\) and \(LHD(0)\):<br/>\[a + b = -(a + b) \implies 2(a + b) = 0 \implies a + b = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(a + b = 0\), \(b = -a\), so \(RHD(0) = LHD(0) = 0\), and \(f(x)\) is indeed differentiable at \(x = 0\). Therefore, \(a + b = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত অপেক্ষকটি হল \(f(x) = a\sin|x| + be^{|x|}\), এবং এটি \(x = 0\) বিন্দুতে অন্তরকলনযোগ্য।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরম মানের সংজ্ঞা অনুযায়ী, \(x \ge 0\)-এর জন্য \(|x| = x\) এবং \(x < 0\)-এর জন্য \(|x| = -x\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কোনো অপেক্ষক \(f(x)\), \(x = 0\) বিন্দুতে অন্তরকলনযোগ্য হবে যদি এবং কেবল যদি তার ডানপক্ষের অন্তরকলজ \(RHD(0)\) ও বামপক্ষের অন্তরকলজ \(LHD(0)\) উভয়ের সসীম অস্তিত্ব থাকে এবং তারা পরস্পর সমান হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 0\) বিন্দুতে \(f(0) = a\sin 0 + be^0 = b\)।<br/>ডানপক্ষের অন্তরকলজ (\(h > 0\)):<br/>\[RHD(0) = \lim_{h \to 0^+} \frac{a\sin h + b e^h - b}{h} = \lim_{h \to 0^+} \left(a\frac{\sin h}{h} + b\frac{e^h - 1}{h}\right) = a + b\]<br/>বামপক্ষের অন্তরকলজ (\(h > 0\)):<br/>\[LHD(0) = \lim_{h \to 0^+} \frac{a\sin|-h| + be^{|-h|} - b}{-h} = \lim_{h \to 0^+} \frac{a\sin h + b e^h - b}{-h} = -(a + b)\]<br/>\(RHD(0) = LHD(0)\) করে পাই:<br/>\[a + b = -(a + b) \implies 2(a + b) = 0 \implies a + b = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a + b = 0\) হলে \(RHD(0) = LHD(0) = 0\) হয় এবং \(f(x)\), \(x = 0\) বিন্দুতে অন্তরকলনযোগ্য হয়। অতএব, নির্ণেয় শর্তটি হল \(a + b = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3a + b = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3a - b = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a + b = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a - b = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q29 - Relation between parameters from equal binomial coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the coefficient of \(x^8\) in \(\left(ax^2 + \frac{1}{bx}\right)^{13}\) is equal to the coefficient of \(x^{-8}\) in \(\left(ax - \frac{1}{bx^2}\right)^{13}\) then \(a\) and \(b\) will satisfy the relation</p><hr/><p>যদি \(\left(ax^2 + \frac{1}{bx}\right)^{13}\)-এর বিস্তারে \(x^8\)-এর সহগ এবং \(\left(ax - \frac{1}{bx^2}\right)^{13}\)-এর বিস্তারে \(x^{-8}\)-এর সহগ সমান হয়, তা হলে \(a\) এবং \(b\) যে সম্পর্কটি সিদ্ধ করে তা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The coefficient of \(x^8\) in \(\left(ax^2 + \frac{1}{bx}\right)^{13}\) equals the coefficient of \(x^{-8}\) in \(\left(ax - \frac{1}{bx^2}\right)^{13}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a\) and \(b\) appear in the binomial terms (with \(b\) in the denominator), we assume \(a \ne 0\) and \(b \ne 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \((r+1)\)-th term in the binomial expansion of \((A + B)^n\) is \(T_{r+1} = {}^{n}C_r A^{n-r} B^r\). Also, \({}^{n}C_r = {}^{n}C_{n-r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(\left(ax^2 + \frac{1}{bx}\right)^{13}\), the general term is:<br/>\[T_{r+1} = {}^{13}C_r (ax^2)^{13-r} \left(\frac{1}{bx}\right)^r = {}^{13}C_r \frac{a^{13-r}}{b^r} x^{26 - 3r}\]<br/>Setting \(26 - 3r = 8 \implies 3r = 18 \implies r = 6\). So the coefficient of \(x^8\) is \({}^{13}C_6 \frac{a^7}{b^6}\).<br/>For \(\left(ax - \frac{1}{bx^2}\right)^{13}\), the general term is:<br/>\[T'_{k+1} = {}^{13}C_k (ax)^{13-k} \left(-\frac{1}{bx^2}\right)^k = {}^{13}C_k (-1)^k \frac{a^{13-k}}{b^k} x^{13 - 3k}\]<br/>Setting \(13 - 3k = -8 \implies 3k = 21 \implies k = 7\). So the coefficient of \(x^{-8}\) is \(-{}^{13}C_7 \frac{a^6}{b^7}\).<br/>Equating the two coefficients (using \({}^{13}C_6 = {}^{13}C_7\)):<br/>\[{}^{13}C_6 \frac{a^7}{b^6} = -{}^{13}C_6 \frac{a^6}{b^7} \implies a = -\frac{1}{b} \implies ab + 1 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(ab = -1\), then \(\frac{a^7}{b^6} = \frac{a^6}{b^7}(ab) = -\frac{a^6}{b^7}\), confirming equality of the two coefficients. Therefore, \(ab + 1 = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(\left(ax^2 + \frac{1}{bx}\right)^{13}\)-এর বিস্তারে \(x^8\)-এর সহগ এবং \(\left(ax - \frac{1}{bx^2}\right)^{13}\)-এর বিস্তারে \(x^{-8}\)-এর সহগ সমান।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(b\) হরে আছে, তাই \(a \ne 0\) এবং \(b \ne 0\) ধরা হয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((A + B)^n\)-এর দ্বিপদ বিস্তারে \((r+1)\)-তম পদ হল \(T_{r+1} = {}^{n}C_r A^{n-r} B^r\)। এছাড়া \({}^{n}C_r = {}^{n}C_{n-r}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\left(ax^2 + \frac{1}{bx}\right)^{13}\)-এর সাধারণ পদ হল:<br/>\[T_{r+1} = {}^{13}C_r (ax^2)^{13-r} \left(\frac{1}{bx}\right)^r = {}^{13}C_r \frac{a^{13-r}}{b^r} x^{26 - 3r}\]<br/>\(26 - 3r = 8 \implies 3r = 18 \implies r = 6\)। সুতরাং \(x^8\)-এর সহগ হল \({}^{13}C_6 \frac{a^7}{b^6}\)।<br/>\(\left(ax - \frac{1}{bx^2}\right)^{13}\)-এর সাধারণ পদ হল:<br/>\[T'_{k+1} = {}^{13}C_k (ax)^{13-k} \left(-\frac{1}{bx^2}\right)^k = {}^{13}C_k (-1)^k \frac{a^{13-k}}{b^k} x^{13 - 3k}\]<br/>\(13 - 3k = -8 \implies 3k = 21 \implies k = 7\)। সুতরাং \(x^{-8}\)-এর সহগ হল \(-{}^{13}C_7 \frac{a^6}{b^7}\)।<br/>উভয় সহগ সমান করে (যেহেতু \({}^{13}C_6 = {}^{13}C_7\)) পাই:<br/>\[{}^{13}C_6 \frac{a^7}{b^6} = -{}^{13}C_6 \frac{a^6}{b^7} \implies a = -\frac{1}{b} \implies ab + 1 = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(ab = -1\) হলে \(\frac{a^7}{b^6} = \frac{a^6}{b^7}(ab) = -\frac{a^6}{b^7}\) হয়। অতএব, নির্ণেয় সম্পর্কটি হল \(ab + 1 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(ab + 1 = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(ab = 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a = 1 - b\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a + b = -1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q30 - Interval containing parameter for vanishing definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(I = \int_0^2 e^{x^4}(x - \alpha)\,dx = 0\), then \(\alpha\) lies in the interval</p><hr/><p>যদি \(I = \int_0^2 e^{x^4}(x - \alpha)\,dx = 0\), তা হলে \(\alpha\)-এর মান যে অন্তরে থাকে তা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(I = \int_0^2 e^{x^4}(x - \alpha)\,dx = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \([0, 2]\), the exponential function satisfies \(e^{x^4} > 0\) everywhere.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If a continuous function \(g(x)\) is strictly positive (or strictly negative) on \((a, b)\), then \(\int_a^b g(x)\,dx > 0\) (or \(< 0\)). Thus, for \(\int_0^2 e^{x^4}(x - \alpha)\,dx = 0\), the factor \((x - \alpha)\) must change sign inside \((0, 2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the equation:<br/>\[\int_0^2 x e^{x^4}\,dx - \alpha \int_0^2 e^{x^4}\,dx = 0 \implies \alpha = \frac{\int_0^2 x e^{x^4}\,dx}{\int_0^2 e^{x^4}\,dx}\]<br/>For all \(x \in (0, 2)\), we have \(0 < x < 2\). Multiplying by \(e^{x^4} > 0\):<br/>\[0 < x e^{x^4} < 2 e^{x^4}\]<br/>Integrating over \([0, 2]\):<br/>\[0 < \int_0^2 x e^{x^4}\,dx < 2 \int_0^2 e^{x^4}\,dx\]<br/>Dividing by \(\int_0^2 e^{x^4}\,dx > 0\):<br/>\[0 < \alpha < 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(\alpha \le 0\), the integrand is positive on \((0, 2]\) so \(I > 0\); if \(\alpha \ge 2\), the integrand is negative on \([0, 2)\) so \(I < 0\). Therefore, \(\alpha\) lies in the interval \((0, 2)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত আছে \(I = \int_0^2 e^{x^4}(x - \alpha)\,dx = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\([0, 2]\) অন্তরালে সর্বত্র \(e^{x^4} > 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((a, b)\) অন্তরালে কোনো সন্তত অপেক্ষক সর্বদা ধনাত্মক (বা ঋণাত্মক) হলে তার নির্দিষ্ট সমাকল শূন্য হতে পারে না। তাই \(\int_0^2 e^{x^4}(x - \alpha)\,dx = 0\) হওয়ার জন্য \((x - \alpha)\)-কে \((0, 2)\)-এর মধ্যে চিহ্ন পরিবর্তন করতে হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমীকরণটি থেকে পাই:<br/>\[\int_0^2 x e^{x^4}\,dx - \alpha \int_0^2 e^{x^4}\,dx = 0 \implies \alpha = \frac{\int_0^2 x e^{x^4}\,dx}{\int_0^2 e^{x^4}\,dx}\]<br/>সকল \(x \in (0, 2)\)-এর জন্য \(0 < x < 2\)। \(e^{x^4} > 0\) দিয়ে গুণ করে পাই:<br/>\[0 < x e^{x^4} < 2 e^{x^4}\]<br/>\([0, 2]\) বিস্তারে সমাকলন করে পাই:<br/>\[0 < \int_0^2 x e^{x^4}\,dx < 2 \int_0^2 e^{x^4}\,dx\]<br/>\(\int_0^2 e^{x^4}\,dx > 0\) দিয়ে ভাগ করে পাই:<br/>\[0 < \alpha < 2\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\alpha \le 0\) হলে \(I > 0\) এবং \(\alpha \ge 2\) হলে \(I < 0\) হয়। অতএব, \(\alpha\)-এর মান \((0, 2)\) অন্তরে থাকে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((0, 2)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((-1, 0)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((2, 3)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((-2, -1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q31 - General solution of a homogeneous-type differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The solution of the differential equation \(y\frac{dy}{dx} = x\left[\frac{y^2}{x^2} + \frac{\varphi\left(\frac{y^2}{x^2}\right)}{\varphi'\left(\frac{y^2}{x^2}\right)}\right]\) is (where \(c\) is a constant)</p><hr/><p>\(y\frac{dy}{dx} = x\left[\frac{y^2}{x^2} + \frac{\varphi\left(\frac{y^2}{x^2}\right)}{\varphi'\left(\frac{y^2}{x^2}\right)}\right]\) এই অন্তরকল সমীকরণের সমাধান (\(c\) একটি ধ্রুবক) হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(y\frac{dy}{dx} = x\left[\frac{y^2}{x^2} + \frac{\varphi\left(\frac{y^2}{x^2}\right)}{\varphi'\left(\frac{y^2}{x^2}\right)}\right]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(v = \frac{y^2}{x^2}\), so that \(y^2 = v x^2\), assuming \(x \ne 0\) and \(\varphi'(v) \ne 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating \(y^2 = v x^2\) with respect to \(x\) gives \(2y\frac{dy}{dx} = 2vx + x^2\frac{dv}{dx}\), i.e., \(y\frac{dy}{dx} = x\left(v + \frac{x}{2}\frac{dv}{dx}\right)\). Also, \(\int \frac{\varphi'(v)}{\varphi(v)}\,dv = \ln|\varphi(v)|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(y^2/x^2 = v\) and \(y\frac{dy}{dx} = x\left(v + \frac{x}{2}\frac{dv}{dx}\right)\) into the differential equation:<br/>\[x\left(v + \frac{x}{2}\frac{dv}{dx}\right) = x\left(v + \frac{\varphi(v)}{\varphi'(v)}\right)\]<br/>Cancelling \(x\) and \(v\) from both sides:<br/>\[\frac{x}{2}\frac{dv}{dx} = \frac{\varphi(v)}{\varphi'(v)}\]<br/>Separating variables:<br/>\[\frac{\varphi'(v)}{\varphi(v)}\,dv = \frac{2}{x}\,dx\]<br/>Integrating both sides:<br/>\[\ln|\varphi(v)| = 2\ln|x| + \ln|c| = \ln|cx^2|\]<br/>\[\varphi\left(\frac{y^2}{x^2}\right) = cx^2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\varphi(y^2/x^2) = cx^2\) with respect to \(x\) recovers the original differential equation. Therefore, the solution is \(\varphi\left(\frac{y^2}{x^2}\right) = cx^2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত অন্তরকল সমীকরণটি হল \(y\frac{dy}{dx} = x\left[\frac{y^2}{x^2} + \frac{\varphi\left(\frac{y^2}{x^2}\right)}{\varphi'\left(\frac{y^2}{x^2}\right)}\right]\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(v = \frac{y^2}{x^2}\), অর্থাৎ \(y^2 = v x^2\), যেখানে \(x \ne 0\) এবং \(\varphi'(v) \ne 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y^2 = v x^2\)-কে \(x\)-এর সাপেক্ষে অন্তরকলন করে পাই \(2y\frac{dy}{dx} = 2vx + x^2\frac{dv}{dx}\), অর্থাৎ \(y\frac{dy}{dx} = x\left(v + \frac{x}{2}\frac{dv}{dx}\right)\)। এছাড়া \(\int \frac{\varphi'(v)}{\varphi(v)}\,dv = \ln|\varphi(v)|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অন্তরকল সমীকরণে \(y^2/x^2 = v\) এবং \(y\frac{dy}{dx} = x\left(v + \frac{x}{2}\frac{dv}{dx}\right)\) বসিয়ে পাই:<br/>\[x\left(v + \frac{x}{2}\frac{dv}{dx}\right) = x\left(v + \frac{\varphi(v)}{\varphi'(v)}\right)\]<br/>উভয় পক্ষ থেকে \(x\) এবং \(v\) বাদ দিয়ে পাই:<br/>\[\frac{x}{2}\frac{dv}{dx} = \frac{\varphi(v)}{\varphi'(v)}\]<br/>চলরাশি পৃথক করে পাই:<br/>\[\frac{\varphi'(v)}{\varphi(v)}\,dv = \frac{2}{x}\,dx\]<br/>উভয় পক্ষকে সমাকলন করে পাই:<br/>\[\ln|\varphi(v)| = 2\ln|x| + \ln|c| = \ln|cx^2|\]<br/>\[\varphi\left(\frac{y^2}{x^2}\right) = cx^2\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\varphi(y^2/x^2) = cx^2\)-কে \(x\)-এর সাপেক্ষে অন্তরকলন করলে মূল সমীকরণটি ফিরে পাওয়া যায়। অতএব, নির্ণেয় সমাধান হল \(\varphi\left(\frac{y^2}{x^2}\right) = cx^2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\varphi\left(\frac{y^2}{x^2}\right) = cx\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(x\varphi\left(\frac{y^2}{x^2}\right) = c\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\varphi\left(\frac{y^2}{x^2}\right) = cx^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(x^2\varphi\left(\frac{y^2}{x^2}\right) = c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q32 - Angle of tangent at midpoint of roots of parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose that the equation \(f(x) = x^2 + bx + c = 0\) has two distinct real roots \(\alpha\) and \(\beta\). The angle between the tangent to the curve \(y = f(x)\) at the point \(\left(\frac{\alpha+\beta}{2}, f\left(\frac{\alpha+\beta}{2}\right)\right)\) and the positive direction of the \(x\)-axis is</p><hr/><p>ধরা যাক \(f(x) = x^2 + bx + c = 0\) সমীকরণটির দুটি পৃথক বাস্তব বীজ \(\alpha, \beta\)। \(y = f(x)\) বক্ররেখাটির \(\left(\frac{\alpha+\beta}{2}, f\left(\frac{\alpha+\beta}{2}\right)\right)\) বিন্দুতে স্পর্শক ও ধনাত্মক \(x\)-অক্ষের মধ্যে কোণের পরিমাপ</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = x^2 + bx + c = 0\) has two distinct real roots \(\alpha\) and \(\beta\). We want the angle between the tangent to \(y = f(x)\) at \(x = \frac{\alpha+\beta}{2}\) and the positive \(x\)-axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta \in [0^\circ, 180^\circ)\) be the inclination of the tangent with the positive \(x\)-axis, so its slope is \(\tan\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the quadratic \(x^2 + bx + c = 0\), the sum of roots is \(\alpha + \beta = -b\). The slope of the tangent to \(y = f(x)\) at \(x = x_0\) is \(f'(x_0)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\alpha + \beta = -b\), the \(x\)-coordinate of the point of tangency is:<br/>\[x_0 = \frac{\alpha + \beta}{2} = -\frac{b}{2}\]<br/>Differentiating \(f(x) = x^2 + bx + c\) gives \(f'(x) = 2x + b\).<br/>Evaluating the slope at \(x_0 = -\frac{b}{2}\):<br/>\[\tan\theta = f'\left(-\frac{b}{2}\right) = 2\left(-\frac{b}{2}\right) + b = -b + b = 0\]<br/>Therefore, \(\theta = 0^\circ\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, \(x = \frac{\alpha+\beta}{2}\) is the axis of symmetry of the parabola \(y = x^2 + bx + c\), so the point is the vertex where the tangent is horizontal. Therefore, the required angle is \(0^\circ\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(f(x) = x^2 + bx + c = 0\) সমীকরণের দুটি পৃথক বাস্তব বীজ হল \(\alpha\) এবং \(\beta\)। \(x = \frac{\alpha+\beta}{2}\) বিন্দুতে \(y = f(x)\)-এর স্পর্শক এবং ধনাত্মক \(x\)-অক্ষের মধ্যবর্তী কোণ নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি ধনাত্মক \(x\)-অক্ষের সাথে স্পর্শকটির নতি কোণ \(\theta \in [0^\circ, 180^\circ)\), অর্থাৎ স্পর্শকের নতি হল \(\tan\theta\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x^2 + bx + c = 0\) দ্বিঘাত সমীকরণের বীজদ্বয়ের সমষ্টি \(\alpha + \beta = -b\)। \(x = x_0\) বিন্দুতে \(y = f(x)\) বক্ররেখার স্পর্শকের নতি হল \(f'(x_0)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(\alpha + \beta = -b\), তাই স্পর্শবিন্দুর \(x\)-স্থানাঙ্ক হল:<br/>\[x_0 = \frac{\alpha + \beta}{2} = -\frac{b}{2}\]<br/>\(f(x) = x^2 + bx + c\)-কে অন্তরকলন করে পাই \(f'(x) = 2x + b\)।<br/>\(x_0 = -\frac{b}{2}\) বিন্দুতে স্পর্শকের নতি:<br/>\[\tan\theta = f'\left(-\frac{b}{2}\right) = 2\left(-\frac{b}{2}\right) + b = 0\]<br/>সুতরাং, \(\theta = 0^\circ\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>জ্যামিতিকভাবে, \(x = \frac{\alpha+\beta}{2}\) হল অধিবৃত্তটির শীর্ষবিন্দু, যেখানে স্পর্শক \(x\)-অক্ষের সমান্তরাল হয়। অতএব, নির্ণেয় কোণের পরিমাপ হল \(0^\circ\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(30^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(60^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(90^\circ\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q33 - Injectivity and surjectivity of a real quadratic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f(x) = x^2 + bx + c\), where \(b\) and \(c\) are real constants, describes</p><hr/><p>\(f(x) = x^2 + bx + c\) অপেক্ষকটি (function), যেখানে \(b\) এবং \(c\) বাস্তব ধ্রুবক</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>We consider \(f: \mathbb{R} \to \mathbb{R}\) given by \(f(x) = x^2 + bx + c\), where \(b, c \in \mathbb{R}\). A function is one-to-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if its range equals its codomain \(\mathbb{R}\).</p>
+<p><strong>Step 2: Evaluation of Injectivity</strong><br/>Completing the square gives \(f(x) = \left(x + \frac{b}{2}\right)^2 + \left(c - \frac{b^2}{4}\right)\). For any \(h > 0\), \(f\left(-\frac{b}{2} + h\right) = f\left(-\frac{b}{2} - h\right)\) even though \(-\frac{b}{2} + h \ne -\frac{b}{2} - h\). Hence, \(f\) is not one-to-one.</p>
+<p><strong>Step 3: Evaluation of Surjectivity</strong><br/>Since \(\left(x + \frac{b}{2}\right)^2 \ge 0\) for all \(x \in \mathbb{R}\), we have \(f(x) \ge c - \frac{b^2}{4}\). Thus, the range of \(f\) is \(\left[c - \frac{b^2}{4}, \infty\right)\), which is a proper subset of \(\mathbb{R}\). Any real number strictly less than \(c - \frac{b^2}{4}\) has no preimage, so \(f\) is not onto.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f(x)\) describes neither a one-to-one nor an onto mapping.</p><hr/><p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>ধরা যাক \(f: \mathbb{R} \to \mathbb{R}\) যেখানে \(f(x) = x^2 + bx + c\) এবং \(b, c \in \mathbb{R}\)। কোনো অপেক্ষক একেক চিত্রণ (one-to-one) হবে যদি \(f(x_1) = f(x_2) \implies x_1 = x_2\) হয়, এবং উপরিচিত্রণ (onto) হবে যদি এর পাল্লা (range) উপক্ষেত্র \(\mathbb{R}\)-এর সমান হয়।</p>
+<p><strong>ধাপ ২: একেক চিত্রণ পরীক্ষা</strong><br/>পূর্ণবর্গ আকারে প্রকাশ করে পাই \(f(x) = \left(x + \frac{b}{2}\right)^2 + \left(c - \frac{b^2}{4}\right)\)। যেকোনো \(h > 0\)-এর জন্য \(f\left(-\frac{b}{2} + h\right) = f\left(-\frac{b}{2} - h\right)\), যদিও \(-\frac{b}{2} + h \ne -\frac{b}{2} - h\)। সুতরাং, \(f\) একেক চিত্রণ নয়।</p>
+<p><strong>ধাপ ৩: উপরিচিত্রণ পরীক্ষা</strong><br/>সকল \(x \in \mathbb{R}\)-এর জন্য \(\left(x + \frac{b}{2}\right)^2 \ge 0\) হওয়ায় \(f(x) \ge c - \frac{b^2}{4}\)। ফলে \(f\)-এর পাল্লা হল \(\left[c - \frac{b^2}{4}, \infty\right)\), যা \(\mathbb{R}\)-এর একটি প্রকৃত উপসেট। \(c - \frac{b^2}{4}\)-এর চেয়ে ছোট কোনো বাস্তব সংখ্যার প্রাক্-বিম্ব নেই, তাই \(f\) উপরিচিত্রণ নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(f(x)\) একেক চিত্রণ বা উপরিচিত্রণ কোনোটিই নির্দেশ করে না।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>one-to-one mapping</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>onto mapping</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>not one-to-one but onto mapping</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>neither one-to-one nor onto mapping</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q34 - Order of a 3x3 orthogonal rotation matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n \ge 2\) be an integer, \(A = \begin{pmatrix} \cos(2\pi/n) & \sin(2\pi/n) & 0 \\ -\sin(2\pi/n) & \cos(2\pi/n) & 0 \\ 0 & 0 & 1 \end{pmatrix}\) and \(I\) is the identity matrix of order \(3\). Then</p><hr/><p>\(n \ge 2\) একটি পূর্ণসংখ্যা (integer), \(A = \begin{pmatrix} \cos(2\pi/n) & \sin(2\pi/n) & 0 \\ -\sin(2\pi/n) & \cos(2\pi/n) & 0 \\ 0 & 0 & 1 \end{pmatrix}\) এবং \(I\) হল \(3 \times 3\) একসম ম্যাট্রিক্স (identity matrix)। তা হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given an integer \(n \ge 2\), the \(3 \times 3\) matrix \(A = \begin{pmatrix} \cos\theta & \sin\theta & 0 \\ -\sin\theta & \cos\theta & 0 \\ 0 & 0 & 1 \end{pmatrix}\) with \(\theta = \frac{2\pi}{n}\), and the \(3 \times 3\) identity matrix \(I\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n \ge 2\) implies \(0 < \theta \le \pi\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the \(2 \times 2\) rotation matrix \(R(\theta) = \begin{pmatrix} \cos\theta & \sin\theta \\ -\sin\theta & \cos\theta \end{pmatrix}\), matrix multiplication yields \(R(\theta_1)R(\theta_2) = R(\theta_1 + \theta_2)\), and by induction \(R(\theta)^k = R(k\theta)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(A\) is block diagonal with \(R(\theta)\) and \(1\), for any positive integer \(k\):<br/>\[A^k = \begin{pmatrix} \cos(k\theta) & \sin(k\theta) & 0 \\ -\sin(k\theta) & \cos(k\theta) & 0 \\ 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} \cos(2k\pi/n) & \sin(2k\pi/n) & 0 \\ -\sin(2k\pi/n) & \cos(2k\pi/n) & 0 \\ 0 & 0 & 1 \end{pmatrix}\]<br/>For \(k = n\): \(\frac{2n\pi}{n} = 2\pi\), so \(\cos(2\pi) = 1\) and \(\sin(2\pi) = 0\), giving \(A^n = I\).<br/>For \(k = n - 1\): \(\cos\left(\frac{2(n-1)\pi}{n}\right) = \cos\left(2\pi - \frac{2\pi}{n}\right) = \cos\left(\frac{2\pi}{n}\right) \ne 1\) since \(0 < \frac{2\pi}{n} \le \pi\). Thus \(A^{n-1} \ne I\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Also \(\det(A) = \cos^2\theta + \sin^2\theta = 1 \ne 0\), so \(A\) is invertible and \(A^m\) can never be \(0\). Therefore, \(A^n = I\) and \(A^{n-1} \ne I\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত আছে \(n \ge 2\) একটি পূর্ণসংখ্যা, \(3 \times 3\) ম্যাট্রিক্স \(A = \begin{pmatrix} \cos\theta & \sin\theta & 0 \\ -\sin\theta & \cos\theta & 0 \\ 0 & 0 & 1 \end{pmatrix}\) যেখানে \(\theta = \frac{2\pi}{n}\), এবং \(I\) হল \(3 \times 3\) একসম ম্যাট্রিক্স।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(n \ge 2\) হওয়ায় \(0 < \theta \le \pi\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(R(\theta) = \begin{pmatrix} \cos\theta & \sin\theta \\ -\sin\theta & \cos\theta \end{pmatrix}\) ম্যাট্রিক্সের জন্য \(R(\theta_1)R(\theta_2) = R(\theta_1 + \theta_2)\) এবং গাণিতিক আরোহণ পদ্ধতিতে \(R(\theta)^k = R(k\theta)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেকোনো ধনাত্মক পূর্ণসংখ্যা \(k\)-এর জন্য:<br/>\[A^k = \begin{pmatrix} \cos(2k\pi/n) & \sin(2k\pi/n) & 0 \\ -\sin(2k\pi/n) & \cos(2k\pi/n) & 0 \\ 0 & 0 & 1 \end{pmatrix}\]<br/>\(k = n\) হলে \(\frac{2n\pi}{n} = 2\pi\), ফলে \(\cos(2\pi) = 1\) এবং \(\sin(2\pi) = 0\), অর্থাৎ \(A^n = I\)।<br/>\(k = n - 1\) হলে \(\cos\left(\frac{2(n-1)\pi}{n}\right) = \cos\left(2\pi - \frac{2\pi}{n}\right) = \cos\left(\frac{2\pi}{n}\right) \ne 1\) কারণ \(0 < \frac{2\pi}{n} \le \pi\)। সুতরাং \(A^{n-1} \ne I\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>তাছাড়া \(\det(A) = 1 \ne 0\), তাই \(A\) বিপরীতকরণযোগ্য এবং \(A^m\) কখনোই শূন্য ম্যাট্রিক্স হবে না। অতএব, \(A^n = I\) এবং \(A^{n-1} \ne I\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A^n = I\) and \(A^{n-1} \ne I\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(A^m \ne I\) for any positive integer \(m\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(A\) is not invertible</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(A^m = 0\) for a positive integer \(m\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q35 - Conditional probability of second child being a girl</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Ram is visiting a friend. Ram knows that his friend has 2 children and 1 of them is a boy. Assuming that a child is equally likely to be a boy or a girl, then the probability that the other child is a girl, is</p><hr/><p>রাম এক বন্ধুর বাড়ি যাবে। রাম জানে যে তার বন্ধুর দুই সন্তান এবং তাদের মধ্যে একজন অন্তত ছেলে। যদি ধরে নেওয়া হয় যে ছেলে অথবা মেয়ে জন্মানোর সম্ভাবনা সমান, তা হলে বন্ধুটির অন্য সন্তানটি মেয়ে হওয়ার সম্ভাবনা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A friend has \(2\) children, and at least one of them is known to be a boy. Each child is equally likely to be a boy (\(B\)) or a girl (\(G\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Representing the two children in order (older, younger), the sample space of all equally likely outcomes is \(S = \{BB, BG, GB, GG\}\), each with probability \(\frac{1}{4}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By conditional probability, \(P(E \mid F) = \frac{P(E \cap F)}{P(F)}\), where \(F\) is the event that at least one child is a boy, and \(E\) is the event that the other child is a girl.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The event \(F\) ("at least one child is a boy") is:<br/>\[F = \{BB, BG, GB\}, \quad P(F) = \frac{3}{4}\]<br/>Within \(F\), the outcomes where the other child is a girl form the event \(E \cap F\):<br/>\[E \cap F = \{BG, GB\}, \quad P(E \cap F) = \frac{2}{4}\]<br/>Computing the conditional probability:<br/>\[P(E \mid F) = \frac{2/4}{3/4} = \frac{2}{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Out of the \(3\) equally likely cases with at least one boy, \(2\) cases have one girl and one boy. Therefore, the required probability is \(\frac{2}{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>বন্ধুটির \(2\)টি সন্তান আছে এবং তাদের মধ্যে অন্তত একজন ছেলে। ছেলে (\(B\)) অথবা মেয়ে (\(G\)) হওয়ার সম্ভাবনা সমান।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সন্তান দুটির ক্রম (বড়, ছোট) অনুযায়ী নমুনা দেশ হল \(S = \{BB, BG, GB, GG\}\), যেখানে প্রতিটি ফলাফলের সম্ভাবনা \(\frac{1}{4}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>শর্তাধীন সম্ভাবনার সূত্র অনুযায়ী, \(P(E \mid F) = \frac{P(E \cap F)}{P(F)}\), যেখানে \(F\) হল অন্তত একজন ছেলে হওয়ার ঘটনা এবং \(E\) হল অন্য সন্তানটি মেয়ে হওয়ার ঘটনা।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অন্তত একজন ছেলে হওয়ার ঘটনা \(F\):<br/>\[F = \{BB, BG, GB\}, \quad P(F) = \frac{3}{4}\]<br/>এর মধ্যে অন্য সন্তানটি মেয়ে হওয়ার অনুকূল ঘটনা \(E \cap F\):<br/>\[E \cap F = \{BG, GB\}, \quad P(E \cap F) = \frac{2}{4}\]<br/>নির্ণেয় শর্তাধীন সম্ভাবনা:<br/>\[P(E \mid F) = \frac{2/4}{3/4} = \frac{2}{3}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অন্তত একজন ছেলে থাকার \(3\)টি সমসম্ভব ঘটনার মধ্যে \(2\)টিতে একটি মেয়ে আছে। অতএব, নির্ণেয় সম্ভাবনা হল \(\frac{2}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1/2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1/3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2/3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(7/10\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q36 - Sum of squares of binomial coefficients starting from C1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the sum \(\left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \left({}^nC_3\right)^2 + \dots + \left({}^nC_n\right)^2\) is</p><hr/><p>\(\left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \left({}^nC_3\right)^2 + \dots + \left({}^nC_n\right)^2\) এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the sum \(S = \left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \dots + \left({}^nC_n\right)^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n\) is a positive integer, and \({}^nC_0 = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Comparing the coefficient of \(x^n\) in \((1+x)^n (x+1)^n = (1+x)^{2n}\) gives the standard binomial identity \(\sum_{r=0}^n \left({}^nC_r\right)^2 = {}^{2n}C_n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Writing out the identity starting from \(r = 0\):<br/>\[\left({}^nC_0\right)^2 + \left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \dots + \left({}^nC_n\right)^2 = {}^{2n}C_n\]<br/>Subtracting \(\left({}^nC_0\right)^2 = 1^2 = 1\) from both sides:<br/>\[S = \left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \dots + \left({}^nC_n\right)^2 = {}^{2n}C_n - 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\): \(({}^2C_1)^2 + ({}^2C_2)^2 = 2^2 + 1^2 = 5\), and \({}^4C_2 - 1 = 6 - 1 = 5\). Therefore, the value of the sum is \({}^{2n}C_n - 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আমাদের \(S = \left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \dots + \left({}^nC_n\right)^2\) সমষ্টিটির মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(n\) একটি ধনাত্মক পূর্ণসংখ্যা এবং \({}^nC_0 = 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((1+x)^n (x+1)^n = (1+x)^{2n}\)-এর বিস্তারে \(x^n\)-এর সহগ তুলনা করে প্রমিত দ্বিপদ অভেদটি পাওয়া যায়: \(\sum_{r=0}^n \left({}^nC_r\right)^2 = {}^{2n}C_n\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(r = 0\) থেকে শুরু করে অভেদটি লিখে পাই:<br/>\[\left({}^nC_0\right)^2 + \left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \dots + \left({}^nC_n\right)^2 = {}^{2n}C_n\]<br/>উভয় পক্ষ থেকে \(\left({}^nC_0\right)^2 = 1\) বিয়োগ করে পাই:<br/>\[S = \left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \dots + \left({}^nC_n\right)^2 = {}^{2n}C_n - 1\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 2\) হলে \(({}^2C_1)^2 + ({}^2C_2)^2 = 4 + 1 = 5\) এবং \({}^4C_2 - 1 = 6 - 1 = 5\)। অতএব, নির্ণেয় মান হল \({}^{2n}C_n - 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\left({}^{2n}C_n\right)^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\({}^{2n}C_n\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\({}^{2n}C_n + 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\({}^{2n}C_n - 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q37 - Remainder of sum of factorials divided by 12</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The remainder obtained when \(1! + 2! + 3! + \dots + 11!\) is divided by \(12\) is</p><hr/><p>\(1! + 2! + 3! + \dots + 11!\)-কে \(12\) দিয়ে ভাগ করলে ভাগশেষ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the remainder when \(S = 1! + 2! + 3! + \dots + 11!\) is divided by \(12\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(S\) is a positive integer, and the remainder upon division by \(12\) lies in \(\{0, 1, 2, \dots, 11\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any integer \(k \ge 4\), \(k! = k \cdot (k-1) \cdots 4!\) where \(4! = 24 = 2 \times 12\), so \(k!\) is divisible by \(12\) (i.e., \(k! \equiv 0 \pmod{12}\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the first three terms:<br/>\[1! = 1, \quad 2! = 2, \quad 3! = 6\]<br/>Their sum is \(1 + 2 + 6 = 9\).<br/>Every term from \(4!\) to \(11!\) contains \(4! = 24\) as a factor and is therefore divisible by \(12\):<br/>\[S = (1! + 2! + 3!) + (4! + 5! + \dots + 11!) = 9 + 12m\]<br/>for some positive integer \(m\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 \le 9 < 12\), the remainder when \(S\) is divided by \(12\) is \(9\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(S = 1! + 2! + 3! + \dots + 11!\)-কে \(12\) দিয়ে ভাগ করলে প্রাপ্ত ভাগশেষ নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(S\) একটি ধনাত্মক পূর্ণসংখ্যা এবং \(12\) দ্বারা ভাগের ভাগশেষ \(\{0, 1, 2, \dots, 11\}\)-এর মধ্যে থাকবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো \(k \ge 4\)-এর জন্য \(k!\)-এর মধ্যে \(4! = 24 = 2 \times 12\) উৎপাদক হিসেবে থাকে, তাই \(k!\) সংখ্যাটি \(12\) দ্বারা বিভাজ্য।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম তিনটি পদের মান হল:<br/>\[1! = 1, \quad 2! = 2, \quad 3! = 6\]<br/>এদের সমষ্টি \(1 + 2 + 6 = 9\)।<br/>\(4!\) থেকে \(11!\) পর্যন্ত প্রতিটি পদ \(12\) দ্বারা বিভাজ্য হওয়ায়:<br/>\[S = (1! + 2! + 3!) + (4! + 5! + \dots + 11!) = 9 + 12m\]<br/>যেখানে \(m\) একটি ধনাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(0 \le 9 < 12\), তাই \(12\) দিয়ে ভাগ করলে ভাগশেষ হবে \(9\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(7\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:number-theory</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q38 - Number of words formed from consonants and vowels</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Out of \(7\) consonants and \(4\) vowels, the number of words (not necessarily meaningful) that can be made, each consisting of \(3\) consonants and \(2\) vowels, is</p><hr/><p>\(7\) টি কনসোনেন্ট (consonant) এবং \(4\) টি ভাওয়েল (vowel) এর থেকে \(3\) টি কনসোনেন্ট (consonant) ও \(2\) টি ভাওয়েল (vowel) ব্যবহার করে যতগুলি শব্দ (অর্থপূর্ণ না হলেও চলবে) তৈরি করা যায়, তার সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(7\) distinct consonants and \(4\) distinct vowels. Each word must contain \(3\) consonants and \(2\) vowels (so \(5\) letters in total).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(7\) consonants and \(4\) vowels are distinct, and repetition of letters is not allowed.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the fundamental principle of counting, we first select the letters using combinations \({}^nC_r = \frac{n!}{r!(n-r)!}\), and then arrange the \(5\) selected distinct letters in \(5!\) ways.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Number of ways to choose \(3\) consonants from \(7\):<br/>\[{}^7C_3 = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35\]<br/>Number of ways to choose \(2\) vowels from \(4\):<br/>\[{}^4C_2 = \frac{4 \times 3}{2 \times 1} = 6\]<br/>Number of ways to arrange the \(3 + 2 = 5\) chosen letters:<br/>\[5! = 120\]<br/>Total number of words:<br/>\[35 \times 6 \times 120 = 210 \times 120 = 25200\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(35 \times 6 = 210\) combinations of letters, each giving \(120\) permutations, resulting in \(25200\) words. Therefore, the required number of words is \(25200\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আমাদের কাছে \(7\)টি পৃথক কনসোনেন্ট এবং \(4\)টি পৃথক ভাওয়েল আছে। প্রতিটি শব্দে \(3\)টি কনসোনেন্ট ও \(2\)টি ভাওয়েল (মোট \(5\)টি অক্ষর) থাকতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল অক্ষর পৃথক এবং অক্ষরের পুনরাবৃত্তি অনুমোদিত নয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>গণনার মৌলিক নীতি অনুযায়ী, প্রথমে সমবায় \({}^nC_r = \frac{n!}{r!(n-r)!}\)-এর মাধ্যমে অক্ষর নির্বাচন করে, তারপর নির্বাচিত \(5\)টি পৃথক অক্ষরকে \(5!\) উপায়ে সাজানো যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(7\)টি থেকে \(3\)টি কনসোনেন্ট নির্বাচনের উপায়:<br/>\[{}^7C_3 = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35\]<br/>\(4\)টি থেকে \(2\)টি ভাওয়েল নির্বাচনের উপায়:<br/>\[{}^4C_2 = \frac{4 \times 3}{2 \times 1} = 6\]<br/>নির্বাচিত \(5\)টি অক্ষর সাজানোর উপায়:<br/>\[5! = 120\]<br/>মোট শব্দ সংখ্যা:<br/>\[35 \times 6 \times 120 = 210 \times 120 = 25200\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অক্ষর নির্বাচনের \(210\)টি উপায়ের প্রতিটির জন্য \(120\)টি বিন্যাস সম্ভব, যা \(25200\) হয়। অতএব, নির্ণেয় শব্দ সংখ্যা হল \(25200\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(24800\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(25100\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(25200\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(25400\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q39 - Summation of binomial series by integration</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \frac{2}{1}{}^nC_0 + \frac{2^2}{2}{}^nC_1 + \frac{2^3}{3}{}^nC_2 + \dots + \frac{2^{n+1}}{n+1}{}^nC_n\). Then \(S\) equals</p><hr/><p>ধরা যাক \(S = \frac{2}{1}{}^nC_0 + \frac{2^2}{2}{}^nC_1 + \frac{2^3}{3}{}^nC_2 + \dots + \frac{2^{n+1}}{n+1}{}^nC_n\)। তা হলে \(S\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(S = \sum_{r=0}^n \frac{2^{r+1}}{r+1}{}^nC_r\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n\) is a positive integer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the binomial theorem, \((1+x)^n = \sum_{r=0}^n {}^nC_r x^r\). Integrating both sides with respect to \(x\) from \(0\) to \(2\) introduces the denominators \(r+1\) and powers \(2^{r+1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating \((1+x)^n = \sum_{r=0}^n {}^nC_r x^r\) from \(0\) to \(2\):<br/>\[\int_0^2 (1+x)^n\,dx = \sum_{r=0}^n {}^nC_r \int_0^2 x^r\,dx\]<br/>Evaluating the right-hand side:<br/>\[\sum_{r=0}^n {}^nC_r \left[\frac{x^{r+1}}{r+1}\right]_0^2 = \sum_{r=0}^n \frac{2^{r+1}}{r+1}{}^nC_r = S\]<br/>Evaluating the left-hand side:<br/>\[\int_0^2 (1+x)^n\,dx = \left[\frac{(1+x)^{n+1}}{n+1}\right]_0^2 = \frac{3^{n+1} - 1^{n+1}}{n+1} = \frac{3^{n+1} - 1}{n+1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\): \(S = 2({}^1C_0) + \frac{4}{2}({}^1C_1) = 4\), and \(\frac{3^2 - 1}{2} = 4\). Therefore, \(S = \frac{3^{n+1} - 1}{n+1}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আমাদের \(S = \sum_{r=0}^n \frac{2^{r+1}}{r+1}{}^nC_r\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(n\) একটি ধনাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দ্বিপদ উপপাদ্য অনুযায়ী, \((1+x)^n = \sum_{r=0}^n {}^nC_r x^r\)। উভয় পক্ষকে \(0\) থেকে \(2\) সীমায় সমাকলন করলে হরে \(r+1\) এবং লবে \(2^{r+1}\) পাওয়া যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\((1+x)^n = \sum_{r=0}^n {}^nC_r x^r\)-কে \(0\) থেকে \(2\) সীমায় সমাকলন করে পাই:<br/>\[\int_0^2 (1+x)^n\,dx = \sum_{r=0}^n {}^nC_r \int_0^2 x^r\,dx\]<br/>ডানপক্ষের মান:<br/>\[\sum_{r=0}^n {}^nC_r \left[\frac{x^{r+1}}{r+1}\right]_0^2 = \sum_{r=0}^n \frac{2^{r+1}}{r+1}{}^nC_r = S\]<br/>বামপক্ষের মান:<br/>\[\int_0^2 (1+x)^n\,dx = \left[\frac{(1+x)^{n+1}}{n+1}\right]_0^2 = \frac{3^{n+1} - 1}{n+1}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\) হলে \(S = 2 + 2 = 4\) এবং \(\frac{3^2 - 1}{2} = 4\)। অতএব, \(S = \frac{3^{n+1} - 1}{n+1}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2^{n+1}-1}{n+1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3^{n+1}-1}{n+1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3^n-1}{n}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2^n-1}{n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q40 - Applicability of Rolle and Lagrange theorems to oscillating function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) be the set of all real numbers and \(f: [-1, 1] \to \mathbb{R}\) be defined by</p><p>\(f(x) = \begin{cases} x\sin\frac{1}{x}, & x \ne 0 \\ 0, & x = 0 \end{cases}\)</p><p>Then</p><hr/><p>\(\mathbb{R}\) সমগ্র বাস্তব সংখ্যার সেট এবং \(f: [-1, 1] \to \mathbb{R}\) একটি অপেক্ষক যার সংজ্ঞা হল</p><p>\(f(x) = \begin{cases} x\sin\frac{1}{x}, & x \ne 0 \\ 0, & x = 0 \end{cases}\)</p><p>সে ক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's theorem on \([a, b]\) requires: (1) continuity on \([a, b]\), (2) differentiability on \((a, b)\), and (3) \(f(a) = f(b)\). Lagrange's Mean Value Theorem on \([a, b]\) requires only (1) continuity on \([a, b]\) and (2) differentiability on \((a, b)\).</p>
+<p><strong>Step 2: Evaluation of Continuity and Differentiability</strong><br/>For \(x \ne 0\), \(x\sin\frac{1}{x}\) is continuous and differentiable. At \(x = 0\), since \(\left|x\sin\frac{1}{x}\right| \le |x|\), \(\lim_{x \to 0} f(x) = 0 = f(0)\), so \(f\) is continuous at \(x = 0\) and hence on \([-1, 1]\) as well as \([0, 1]\). However, the derivative at \(x = 0\) is \(\lim_{h \to 0} \frac{h\sin(1/h) - 0}{h} = \lim_{h \to 0} \sin\frac{1}{h}\), which does not exist due to oscillation between \(-1\) and \(1\).</p>
+<p><strong>Step 3: Application to Intervals \([-1, 1]\) and \([0, 1]\)</strong><br/>On \([-1, 1]\), \(0 \in (-1, 1)\), so \(f\) is not differentiable on the open interval \((-1, 1)\); thus neither Rolle's theorem nor Lagrange's Mean Value Theorem holds on \([-1, 1]\). On \([0, 1]\), \(f\) is continuous on \([0, 1]\) and differentiable on \((0, 1)\). Since \(f(0) = 0\) and \(f(1) = \sin 1 \ne 0\), Rolle's theorem does not apply on \([0, 1]\), but Lagrange's Mean Value Theorem does apply.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f\) satisfies the conditions of Lagrange's Mean Value Theorem on \([0, 1]\).</p><hr/><p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>\([a, b]\) অন্তরালে রোল-এর উপপাদ্যের শর্তগুলি হল: (১) \([a, b]\)-তে সন্তত, (২) \((a, b)\)-তে অন্তরকলনযোগ্য এবং (৩) \(f(a) = f(b)\)। ল্যাগ্রাঞ্জের মধ্যম মান উপপাদ্যের জন্য কেবল (১) \([a, b]\)-তে সন্তত এবং (২) \((a, b)\)-তে অন্তরকলনযোগ্য হওয়া প্রয়োজন।</p>
+<p><strong>ধাপ ২: সন্ততা ও অন্তরকলনযোগ্যতা পরীক্ষা</strong><br/>\(x \ne 0\)-এর জন্য \(x\sin\frac{1}{x}\) সন্তত এবং অন্তরকলনযোগ্য। \(x = 0\) বিন্দুতে \(\left|x\sin\frac{1}{x}\right| \le |x|\) হওয়ায় \(\lim_{x \to 0} f(x) = 0 = f(0)\), অর্থাৎ \(f\) সর্বত্র সন্তত। কিন্তু \(x = 0\) বিন্দুতে \(\lim_{h \to 0} \frac{h\sin(1/h)}{h} = \lim_{h \to 0} \sin\frac{1}{h}\)-এর অস্তিত্ব নেই, কারণ এটি \(-1\) ও \(1\)-এর মধ্যে দোলায়মান।</p>
+<p><strong>ধাপ ৩: \([-1, 1]\) ও \([0, 1]\) অন্তরালে প্রয়োগ</strong><br/>\([-1, 1]\) অন্তরালে \(0 \in (-1, 1)\) হওয়ায় \(f\) মুক্ত অন্তরাল \((-1, 1)\)-এ অন্তরকলনযোগ্য নয়, তাই রোল বা ল্যাগ্রাঞ্জ কোনো উপপাদ্যই প্রযোজ্য নয়। অন্যদিকে \([0, 1]\) অন্তরালে \(f\) সন্তত এবং \((0, 1)\)-এ অন্তরকলনযোগ্য। যেহেতু \(f(0) = 0 \ne f(1) = \sin 1\), তাই রোল-এর উপপাদ্য প্রযোজ্য নয়, কিন্তু ল্যাগ্রাঞ্জের মধ্যম মান উপপাদ্য প্রযোজ্য।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \([0, 1]\) অন্তরালে \(f\) ল্যাগ্রাঞ্জের মধ্যম মান উপপাদ্যের শর্তগুলি সিদ্ধ করে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\) satisfies the conditions of Rolle's theorem on \([-1, 1]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\) satisfies the conditions of Lagrange's Mean Value Theorem on \([-1, 1]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\) satisfies the conditions of Rolle's theorem on \([0, 1]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) satisfies the conditions of Lagrange's Mean Value Theorem on \([0, 1]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:mean-value-theorem</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q41 - Roots of quadratic equation with logarithmic coefficients in GP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a, b\) and \(c\) are positive numbers in a G.P., then the roots of the quadratic equation \((\log_e a)x^2 - (2\log_e b)x + (\log_e c) = 0\) are</p><hr/><p>\(a, b, c\) যদি গুণোত্তর প্রগতিভুক্ত হয়, তা হলে \((\log_e a)x^2 - (2\log_e b)x + (\log_e c) = 0\) দ্বিঘাত সমীকরণটির বীজগুলি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, c\) are positive numbers in a Geometric Progression (G.P.), and the quadratic equation is \((\log_e a)x^2 - (2\log_e b)x + (\log_e c) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the equation to be quadratic, \(\log_e a \ne 0\), i.e., \(a \ne 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(a, b, c\) are in G.P., then \(b^2 = ac\), so \(2\log_e b = \log_e a + \log_e c\). Also, by the change-of-base formula, \(\frac{\log_e c}{\log_e a} = \log_a c\), and for \(Ax^2 + Bx + C = 0\), the product of roots is \(\frac{C}{A}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(2\log_e b = \log_e a + \log_e c\) into the quadratic equation:<br/>\[(\log_e a)x^2 - (\log_e a + \log_e c)x + (\log_e c) = 0\]<br/>Factoring the left-hand side:<br/>\[(\log_e a)x(x - 1) - (\log_e c)(x - 1) = 0\]<br/>\[(x - 1)((\log_e a)x - \log_e c) = 0\]<br/>Thus the roots are \(x = 1\) and \(x = \frac{\log_e c}{\log_e a} = \log_a c\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The sum of roots is \(1 + \frac{\log_e c}{\log_e a} = \frac{\log_e a + \log_e c}{\log_e a} = \frac{2\log_e b}{\log_e a}\), which matches \(-\frac{B}{A}\). Therefore, the roots are \(1\) and \(\log_a c\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(a, b, c\) তিনটি ধনাত্মক সংখ্যা গুণোত্তর প্রগতিতে (G.P.) আছে এবং প্রদত্ত দ্বিঘাত সমীকরণটি হল \((\log_e a)x^2 - (2\log_e b)x + (\log_e c) = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমীকরণটি দ্বিঘাত হওয়ার জন্য \(\log_e a \ne 0\), অর্থাৎ \(a \ne 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(a, b, c\) গুণোত্তর প্রগতিতে থাকলে \(b^2 = ac\), অর্থাৎ \(2\log_e b = \log_e a + \log_e c\)। এছাড়া নিধান পরিবর্তনের সূত্র অনুযায়ী \(\frac{\log_e c}{\log_e a} = \log_a c\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমীকরণে \(2\log_e b = \log_e a + \log_e c\) বসিয়ে পাই:<br/>\[(\log_e a)x^2 - (\log_e a + \log_e c)x + (\log_e c) = 0\]<br/>উৎপাদকে বিশ্লেষণ করে পাই:<br/>\[(\log_e a)x(x - 1) - (\log_e c)(x - 1) = 0\]<br/>\[(x - 1)((\log_e a)x - \log_e c) = 0\]<br/>সুতরাং বীজ দুটি হল \(x = 1\) এবং \(x = \frac{\log_e c}{\log_e a} = \log_a c\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বীজদ্বয়ের সমষ্টি \(1 + \frac{\log_e c}{\log_e a} = \frac{2\log_e b}{\log_e a}\), যা মূল সমীকরণের সাথে মিলে যায়। অতএব, সমীকরণটির বীজগুলি হল \(1\) এবং \(\log_a c\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-1\) and \(\frac{\log_e c}{\log_e a}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1\) and \(-\frac{\log_e c}{\log_e a}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\) and \(\log_a c\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-1\) and \(\log_c a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

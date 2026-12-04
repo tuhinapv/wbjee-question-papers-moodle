@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q63 - Properties of linear relation on natural numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\rho\) be a relation defined on \(\mathbb{N}\), the set of natural numbers, as</p><p>\[\rho = \{(x, y) \in \mathbb{N} \times \mathbb{N} : 2x + y = 41\}\]</p><p>Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{N}\) is reflexive if \((x, x) \in \rho\) for all \(x \in \mathbb{N}\), symmetric if \((x, y) \in \rho \implies (y, x) \in \rho\), and transitive if \((x, y) \in \rho\) and \((y, z) \in \rho \implies (x, z) \in \rho\).</p><p><strong>Step 2: Evaluation of Reflexivity and Symmetry</strong><br/>- <strong>Reflexivity:</strong> If \((x, x) \in \rho\), then \(2x + x = 41 \implies 3x = 41\), which has no solution in \(\mathbb{N}\). Thus, \(\rho\) is not reflexive.<br/>- <strong>Symmetry:</strong> Take \(x = 1\) and \(y = 39\). Since \(2(1) + 39 = 41\), \((1, 39) \in \rho\). However, \(2(39) + 1 = 79 \ne 41\), so \((39, 1) \notin \rho\). Thus, \(\rho\) is not symmetric.</p><p><strong>Step 3: Application to Transitivity</strong><br/>Take \(x = 15, y = 11,\) and \(z = 19\):<br/>- \(2(15) + 11 = 30 + 11 = 41 \implies (15, 11) \in \rho\).<br/>- \(2(11) + 19 = 22 + 19 = 41 \implies (11, 19) \in \rho\).<br/>- However, \(2(15) + 19 = 30 + 19 = 49 \ne 41 \implies (15, 19) \notin \rho\).<br/>Thus, \(\rho\) is not transitive.</p><p><strong>Step 4: Final Conclusion</strong><br/>Since \(\rho\) is neither reflexive, nor symmetric, nor transitive, \(\rho\) is not transitive.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is an equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is only reflexive relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is only symmetric relation</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is not transitive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q64 - Constant term of polynomial determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the polynomial \(f(x) = \begin{vmatrix} (1+x)^a &amp; (2+x)^b &amp; 1 \\ 1 &amp; (1+x)^a &amp; (2+x)^b \\ (2+x)^b &amp; 1 &amp; (1+x)^a \end{vmatrix}\), then the constant term of \(f(x)\) is</p><p>[\(a\) and \(b\) are positive integers]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a polynomial \(f(x)\) defined by a \(3 \times 3\) determinant, where \(a\) and \(b\) are positive integers.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The constant term of any polynomial \(f(x)\) is obtained by evaluating \(f(0)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a circulant determinant \(\begin{vmatrix} p &amp; q &amp; r \\ r &amp; p &amp; q \\ q &amp; r &amp; p \end{vmatrix}\), expanding directly yields \(p^3 + q^3 + r^3 - 3pqr\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = 0\) into \(f(x)\):<br/>\[f(0) = \begin{vmatrix} 1^a &amp; 2^b &amp; 1 \\ 1 &amp; 1^a &amp; 2^b \\ 2^b &amp; 1 &amp; 1^a \end{vmatrix} = \begin{vmatrix} 1 &amp; 2^b &amp; 1 \\ 1 &amp; 1 &amp; 2^b \\ 2^b &amp; 1 &amp; 1 \end{vmatrix}\]<br/>Applying the circulant determinant formula with \(p = 1\), \(q = 2^b\), and \(r = 1\):<br/>\[f(0) = 1^3 + (2^b)^3 + 1^3 - 3(1)(2^b)(1) = 2 - 3 \cdot 2^b + 2^{3b}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(b = 0\) gives a determinant with all \(1\)'s, which is \(0\), and \(2 - 3(1) + 1 = 0\). Therefore, the constant term of \(f(x)\) is \(2 - 3 \cdot 2^b + 2^{3b}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 - 3 \cdot 2^b + 2^{3b}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 + 3 \cdot 2^b + 2^{3b}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 + 3 \cdot 2^b - 2^{3b}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 - 3 \cdot 2^b - 2^{3b}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q65 - Locus of intersection using orthocenter property</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A line cuts the \(x\)-axis at \(A(5, 0)\) and the \(y\)-axis at \(B(0, -3)\). A variable line \(PQ\) is drawn perpendicular to \(AB\) cutting the \(x\)-axis at \(P\) and the \(y\)-axis at \(Q\). If \(AQ\) and \(BP\) meet at \(R\), then the locus of \(R\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(AB\) meets the \(x\)-axis at \(A(5, 0)\) and the \(y\)-axis at \(B(0, -3)\). A variable line \(PQ \perp AB\) meets the \(x\)-axis at \(P\) and the \(y\)-axis at \(Q\), and \(AQ\) and \(BP\) intersect at \(R\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(O(0, 0)\) be the origin. Since \(P, A\) lie on the \(x\)-axis and \(Q, B\) lie on the \(y\)-axis, \(OQ \perp AP\) and \(BO \perp AP\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. In any triangle, the three altitudes are concurrent at the orthocenter.<br/>2. The locus of a point \(R\) such that \(\angle ARB = 90^\circ\) is the circle with \(AB\) as diameter: \((x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Consider \(\triangle ABP\):<br/>- \(BO\) is perpendicular to side \(AP\) (since \(B\) is on the \(y\)-axis and \(A, P\) are on the \(x\)-axis).<br/>- \(PQ\) is perpendicular to side \(AB\) (given).<br/>The lines \(BO\) (the \(y\)-axis) and \(PQ\) intersect at \(Q\). Therefore, \(Q\) is the orthocenter of \(\triangle ABP\).<br/>Consequently, the line \(AQ\) passing through vertex \(A\) and orthocenter \(Q\) must be perpendicular to the opposite side \(BP\).<br/>Since \(AQ\) and \(BP\) meet at \(R\), we have \(\angle ARB = 90^\circ\).<br/>Hence, \(R\) lies on the circle with \(AB\) as diameter:<br/>\[(x - 5)(x - 0) + (y - 0)(y - (-3)) = 0\]<br/>\[x^2 - 5x + y^2 + 3y = 0 \implies x^2 + y^2 - 5x + 3y = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(A(5, 0)\) and \(B(0, -3)\) satisfy \(x^2 + y^2 - 5x + 3y = 0\). Therefore, the locus of \(R\) is \(x^2 + y^2 - 5x + 3y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 5x + 3y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 5x + 3y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 5x - 3y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 5x - 3y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q66 - Properties of third order skew symmetric matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a third order matrix \(A\), \(a_{ij}\) denotes the element in the \(i\)-th row and \(j\)-th column.</p><p>If \(a_{ij} = \begin{cases} 0 &amp; \text{for } i = j \\ 1 &amp; \text{for } i > j \\ -1 &amp; \text{for } i < j \end{cases}\)</p><p>Then the matrix is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = [a_{ij}]\) is a \(3 \times 3\) matrix with \(a_{ij} = 0\) for \(i = j\), \(a_{ij} = 1\) for \(i > j\), and \(a_{ij} = -1\) for \(i < j\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A square matrix \(A\) is skew-symmetric if \(A^T = -A\), symmetric if \(A^T = A\), and singular (not invertible) if \(\det(A) = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The determinant of any skew-symmetric matrix of odd order is always zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Write out the matrix \(A\) explicitly:<br/>\[A = \begin{pmatrix} 0 &amp; -1 &amp; -1 \\ 1 &amp; 0 &amp; -1 \\ 1 &amp; 1 &amp; 0 \end{pmatrix}\]<br/>Take the transpose of \(A\):<br/>\[A^T = \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ -1 &amp; 0 &amp; 1 \\ -1 &amp; -1 &amp; 0 \end{pmatrix} = -A\]<br/>Thus, \(A\) is skew-symmetric (and not symmetric).<br/>Compute the determinant of \(A\):<br/>\[\det(A) = 0 - (-1)(0 + 1) - 1(1 - 0) = 1 - 1 = 0\]<br/>Since \(\det(A) = 0\), \(A\) is singular, so it is not invertible.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the matrix \(A\) is skew-symmetric and not invertible.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>skew symmetric</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>symmetric</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>not invertible</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>non-singular</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q67 - Locus of point from triangle area condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the triangle formed by the intersection of a line parallel to \(x\)-axis and passing through \(P(h, k)\), with the lines \(y = x\) and \(x + y = 2\) is \(h^2\). The locus of the point \(P\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A horizontal line through \(P(h, k)\) intersects the lines \(y = x\) and \(x + y = 2\) to form a triangle of area \(h^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The line parallel to the \(x\)-axis through \(P(h, k)\) has equation \(y = k\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area of a triangle with base \(b\) and height \(H\) is \(\frac{1}{2} b H\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the three vertices of the triangle:<br/>1. Intersection of \(y = k\) and \(y = x\): \(A = (k, k)\).<br/>2. Intersection of \(y = k\) and \(x + y = 2\): \(B = (2 - k, k)\).<br/>3. Intersection of \(y = x\) and \(x + y = 2\): \(2x = 2 \implies x = 1, y = 1\), so \(C = (1, 1)\).<br/>The horizontal base \(AB\) has length:<br/>\[b = |(2 - k) - k| = |2 - 2k| = 2|1 - k|\]<br/>The vertical height from \(C(1, 1)\) to the line \(y = k\) is:<br/>\[H = |1 - k|\]<br/>Thus, the area of \(\triangle ABC\) is:<br/>\[\text{Area} = \frac{1}{2} \cdot 2|1 - k| \cdot |1 - k| = (1 - k)^2\]<br/>Equating this to \(h^2\):<br/>\[(1 - k)^2 = h^2 \implies h = \pm(1 - k)\]<br/>- Taking the positive sign: \(h = 1 - k \implies x = -(y - 1)\).<br/>- Taking the negative sign: \(h = -(1 - k) = k - 1 \implies x = y - 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(x = y - 1\) and \(x = -(y - 1)\) satisfy \(x^2 = (1 - y)^2\). Therefore, the locus of \(P\) is given by \(x = y - 1\) and \(x = -(y - 1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x = y - 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x = -(y - 1)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(x = 1 + y\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(x = -(1 + y)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q68 - Equation of hyperbola confocal with ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A hyperbola, having the transverse axis of length \(2\sin\theta\) is confocal with the ellipse \(3x^2 + 4y^2 = 12\). Its equation is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The hyperbola has transverse axis length \(2\sin\theta\) and shares the same foci (is confocal) with the ellipse \(3x^2 + 4y^2 = 12\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\sin\theta \ne 0\) and \(\cos\theta \ne 0\). Since the ellipse has its major axis along the \(x\)-axis, the hyperbola also has its transverse axis along the \(x\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For an ellipse \(\frac{x^2}{a_E^2} + \frac{y^2}{b_E^2} = 1\) (\(a_E > b_E\)), the focal distance \(c\) satisfies \(c^2 = a_E^2 - b_E^2\).<br/>2. For a hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), the focal distance \(c\) satisfies \(c^2 = a^2 + b^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the ellipse equation in standard form:<br/>\[\frac{x^2}{4} + \frac{y^2}{3} = 1\]<br/>Here \(a_E^2 = 4\) and \(b_E^2 = 3\), so \(c^2 = 4 - 3 = 1\), giving foci at \((\pm 1, 0)\).<br/>For the confocal hyperbola, \(c = 1\) and the transverse axis is \(2a = 2\sin\theta\), so \(a = \sin\theta\) and \(a^2 = \sin^2\theta\).<br/>Using \(c^2 = a^2 + b^2\):<br/>\[1 = \sin^2\theta + b^2 \implies b^2 = 1 - \sin^2\theta = \cos^2\theta\]<br/>Thus, the equation of the hyperbola is:<br/>\[\frac{x^2}{\sin^2\theta} - \frac{y^2}{\cos^2\theta} = 1 \implies x^2 \csc^2\theta - y^2 \sec^2\theta = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>In standard form, the equation is \(x^2 \operatorname{cosec}^2\theta - y^2 \sec^2\theta = 1\). None of the other algebraic forms are equivalent to this equation.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(x^2 \sin^2\theta - y^2 \cos^2\theta = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 \operatorname{cosec}^2\theta - y^2 \sec^2\theta = 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((x^2 + y^2) \sin^2\theta = 1 + y^2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(x^2 \operatorname{cosec}^2\theta = x^2 + y^2 + \sin^2\theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q69 - Monotonicity intervals of cosine reciprocal function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \cos\left(\frac{\pi}{x}\right)\), \(x \ne 0\) then assuming \(k\) as an integer.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \cos\left(\frac{\pi}{x}\right)\) for \(x \ne 0\), and \(k\) is an integer (such that the interval endpoints are defined).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(f(x)\) is differentiable on every open interval not containing \(0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(f(x)\) is increasing on an interval if \(f'(x) > 0\) and decreasing if \(f'(x) < 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\):<br/>\[f'(x) = -\sin\left(\frac{\pi}{x}\right) \cdot \left(-\frac{\pi}{x^2}\right) = \frac{\pi}{x^2}\sin\left(\frac{\pi}{x}\right)\]<br/>Since \(\frac{\pi}{x^2} > 0\) for all \(x \ne 0\), the sign of \(f'(x)\) is determined by \(\sin\left(\frac{\pi}{x}\right)\).<br/>1. On \(\left(\frac{1}{2k+1}, \frac{1}{2k}\right)\):<br/>   Taking reciprocals reverses the inequality, so \(2k < \frac{1}{x} < 2k + 1\), which implies:<br/>   \[2k\pi < \frac{\pi}{x} < (2k + 1)\pi\]<br/>   On \((2k\pi, (2k+1)\pi)\), \(\sin\left(\frac{\pi}{x}\right) > 0\), so \(f'(x) > 0\). Hence, \(f(x)\) increases on \(\left(\frac{1}{2k+1}, \frac{1}{2k}\right)\).<br/>2. On \(\left(\frac{1}{2k+2}, \frac{1}{2k+1}\right)\):<br/>   Taking reciprocals gives \(2k + 1 < \frac{1}{x} < 2k + 2\), which implies:<br/>   \[(2k + 1)\pi < \frac{\pi}{x} < (2k + 2)\pi\]<br/>   On \(((2k+1)\pi, (2k+2)\pi)\), \(\sin\left(\frac{\pi}{x}\right) < 0\), so \(f'(x) < 0\). Hence, \(f(x)\) decreases on \(\left(\frac{1}{2k+2}, \frac{1}{2k+1}\right)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(k = 1\): on \(\left(\frac{1}{3}, \frac{1}{2}\right)\), \(f\) goes from \(\cos(3\pi) = -1\) to \(\cos(2\pi) = 1\) (increasing); on \(\left(\frac{1}{4}, \frac{1}{3}\right)\), \(f\) goes from \(\cos(4\pi) = 1\) to \(\cos(3\pi) = -1\) (decreasing). Therefore, \(f(x)\) increases in \(\left(\frac{1}{2k+1}, \frac{1}{2k}\right)\) and decreases in \(\left(\frac{1}{2k+2}, \frac{1}{2k+1}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) increases in the interval \(\left(\frac{1}{2k+1}, \frac{1}{2k}\right)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x)\) decreases in the interval \(\left(\frac{1}{2k+1}, \frac{1}{2k}\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) decreases in the interval \(\left(\frac{1}{2k+2}, \frac{1}{2k+1}\right)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x)\) increases in the interval \(\left(\frac{1}{2k+2}, \frac{1}{2k+1}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q70 - Inverse of logarithmic hyperbolic sine function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(y = \log_a\left(x + \sqrt{x^2 + 1}\right)\), \(a > 0\), \(a \ne 1\). The inverse of the function</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(y = \log_a\left(x + \sqrt{x^2 + 1}\right)\) with \(a > 0\) and \(a \ne 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\ln\) denotes the natural logarithm, and \(\sinh u = \frac{e^u - e^{-u}}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Change of base: \(\log_a u = \frac{\ln u}{\ln a}\).<br/>2. Rationalizing: \(\left(\sqrt{x^2 + 1} + x\right)\left(\sqrt{x^2 + 1} - x\right) = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Convert to natural logarithm:<br/>\[y \ln a = \ln\left(x + \sqrt{x^2 + 1}\right) \implies x + \sqrt{x^2 + 1} = e^{y \ln a} \quad \text{(1)}\]<br/>Taking the reciprocal gives:<br\[\sqrt{x^2 + 1} - x = \frac{1}{\sqrt{x^2 + 1} + x} = e^{-y \ln a} \quad \text{(2)}\]<br/>Subtract equation (2) from equation (1):<br/>\[2x = e^{y \ln a} - e^{-y \ln a} \implies x = \frac{e^{y \ln a} - e^{-y \ln a}}{2} = \sinh(y \ln a)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(x = \sinh(y \ln a)\) is strictly monotonic in \(y\) for \(a > 0, a \ne 1\), the inverse exists and is given by \(x = \sinh(y \ln a)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>is \(x = \log_{1/a}\left(y + \sqrt{y^2 + 1}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is \(x = \sinh(y \ln a)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>is \(x = \cosh\left(-y \ln \frac{1}{a}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q71 - Bounds on definite integral with cosine factor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I = \int_0^1 \frac{x^3 \cos 3x}{2 + x^2} \, dx\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the definite integral \(I = \int_0^1 \frac{x^3 \cos 3x}{2 + x^2} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \([0, 1]\), \(x \ge 0\), \(2 + x^2 \ge 2\), and \(|\cos 3x| \le 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the triangle inequality for integrals, \(\left|\int_a^b f(x) \, dx\right| \le \int_a^b |f(x)| \, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Bound the absolute value of \(I\):<br/>\[|I| = \left|\int_0^1 \frac{x^3 \cos 3x}{2 + x^2} \, dx\right| \le \int_0^1 \frac{x^3 |\cos 3x|}{2 + x^2} \, dx\]<br/>Since \(|\cos 3x| \le 1\) and \(2 + x^2 \ge 2\) on \([0, 1]\) (with strict inequality for \(x > 0\)):<br/>\[|I| < \int_0^1 \frac{x^3}{2} \, dx = \frac{1}{2} \left[\frac{x^4}{4}\right]_0^1 = \frac{1}{8}\]<br/>Thus, \(-\frac{1}{8} < I < \frac{1}{8}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(\frac{1}{8} < \frac{1}{3} < \frac{1}{2} < 1 < \frac{3}{2}\), the interval \(\left(-\frac{1}{8}, \frac{1}{8}\right)\) is contained inside all four intervals: \(\left(-\frac{1}{2}, \frac{1}{2}\right)\), \(\left(-\frac{1}{3}, \frac{1}{3}\right)\), \((-1, 1)\), and \(\left(-\frac{3}{2}, \frac{3}{2}\right)\). Therefore, all four inequalities hold.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(-\frac{1}{2} < I < \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(-\frac{1}{3} < I < \frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(-1 < I < 1\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(-\frac{3}{2} < I < \frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q72 - Comparing rates of change along cubic curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle is in motion along a curve \(12y = x^3\). The rate of change of its ordinate exceeds that of abscissa in</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle moves along the curve \(12y = x^3\). We need the values of \(x\) where the rate of change of the ordinate \(\frac{dy}{dt}\) exceeds the rate of change of the abscissa \(\frac{dx}{dt}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\frac{dx}{dt} > 0\) (abscissa is increasing with time \(t\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating with respect to \(t\) using the chain rule gives \(\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(12y = x^3\) with respect to \(t\):<br/>\[12 \frac{dy}{dt} = 3x^2 \frac{dx}{dt} \implies \frac{dy}{dt} = \frac{x^2}{4} \frac{dx}{dt}\]<br/>For \(\frac{dy}{dt} > \frac{dx}{dt}\) (with \(\frac{dx}{dt} > 0\)):<br/>\[\frac{x^2}{4} > 1 \implies x^2 > 4\]<br/>Taking square roots:<br/>\[|x| > 2 \implies x < -2 \text{ or } x > 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 3\), \(\frac{dy}{dt} = \frac{9}{4}\frac{dx}{dt} > \frac{dx}{dt}\); at \(x = -3\), \(\frac{dy}{dt} = \frac{9}{4}\frac{dx}{dt} > \frac{dx}{dt}\). Therefore, the condition holds for \(x < -2\) and \(x > 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(-2 < x < 2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(x = \pm 2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x < -2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x > 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q73 - Area bounded between circle and parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region lying above \(x\)-axis, and included between the circle \(x^2 + y^2 = 2ax\) &amp; the parabola \(y^2 = ax\), \(a > 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the area of the region above the \(x\)-axis (\(y \ge 0\)) bounded between the circle \(x^2 + y^2 = 2ax\) and the parabola \(y^2 = ax\), where \(a > 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(y \ge 0\), the upper semicircle is \(y = \sqrt{2ax - x^2}\) and the upper branch of the parabola is \(y = \sqrt{ax}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area between two curves \(y = f(x)\) and \(y = g(x)\) with \(f(x) \ge g(x)\) on \([x_1, x_2]\) is \(\int_{x_1}^{x_2} [f(x) - g(x)] \, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection above the \(x\)-axis by substituting \(y^2 = ax\) into \(x^2 + y^2 = 2ax\):<br/>\[x^2 + ax = 2ax \implies x^2 - ax = 0 \implies x(x - a) = 0 \implies x = 0, \, a\]<br/>On \([0, a]\), \(2ax - x^2 \ge ax\) (since \(ax - x^2 = x(a - x) \ge 0\)), so the circle lies above the parabola.<br/>The area of the bounded region is:<br/>\[A = \int_0^a \left(\sqrt{2ax - x^2} - \sqrt{ax}\right) dx = \int_0^a \sqrt{a^2 - (x - a)^2} \, dx - \sqrt{a} \int_0^a x^{1/2} \, dx\]<br/>The first integral represents the area of a quarter-circle of radius \(a\), which equals \(\frac{\pi a^2}{4}\).<br/>The second integral is:<br/>\[\sqrt{a} \left[\frac{2}{3}x^{3/2}\right]_0^a = \frac{2}{3} a^2\]<br/>Therefore:<br/>\[A = \frac{\pi a^2}{4} - \frac{2}{3} a^2 = a^2\left(\frac{\pi}{4} - \frac{2}{3}\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{\pi}{4} \approx 0.7854 > \frac{2}{3} \approx 0.6667\), the area is positive. Therefore, the area of the region is \(a^2\left(\frac{\pi}{4} - \frac{2}{3}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(8\pi a^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a^2 \left(\frac{\pi}{4} - \frac{2}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{16\pi a^2}{9}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\pi \left(\frac{27}{8} + 3a^2\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:applications-of-integrals</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q74 - Nature of roots using fourth power transformation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the equation \(x^2 - cx + d = 0\) has roots equal to the fourth powers of the roots of \(x^2 + ax + b = 0\), where \(a^2 > 4b\), then the roots of \(x^2 - 4bx + 2b^2 - c = 0\) will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(\alpha, \beta\) be the roots of \(x^2 + ax + b = 0\) with \(a^2 > 4b\). The equation \(x^2 - cx + d = 0\) has roots \(\alpha^4\) and \(\beta^4\). We examine the roots of \(x^2 - 4bx + 2b^2 - c = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a^2 > 4b\), \(\alpha\) and \(\beta\) are real and distinct, and \(a, b \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. By Vieta's formulas: \(\alpha + \beta = -a\), \(\alpha\beta = b\), and \(c = \alpha^4 + \beta^4\).<br/>2. A quadratic equation \(Ax^2 + Bx + C = 0\) with real coefficients has real roots if its discriminant \(D = B^2 - 4AC \ge 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Express \(c\) in terms of \(a\) and \(b\):<br/>\[\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta = a^2 - 2b\]<br/>\[c = \alpha^4 + \beta^4 = (\alpha^2 + \beta^2)^2 - 2\alpha^2\beta^2 = (a^2 - 2b)^2 - 2b^2\]<br/>Now compute the discriminant \(D\) of \(x^2 - 4bx + 2b^2 - c = 0\):<br/>\[D = (-4b)^2 - 4(1)(2b^2 - c) = 16b^2 - 8b^2 + 4c = 8b^2 + 4\left[(a^2 - 2b)^2 - 2b^2\right] = 4(a^2 - 2b)^2\]<br/>Since \(a, b \in \mathbb{R}\), \(D = 4(a^2 - 2b)^2 \ge 0\), so both roots are real.<br/>Moreover, solving for the roots explicitly gives:<br/>\[x = \frac{4b \pm 2(a^2 - 2b)}{2} = 2b \pm (a^2 - 2b) \implies x = a^2 \text{ or } x = 4b - a^2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(4b - a^2 < 0\) always (since \(a^2 > 4b\)), while \(a^2 \ge 0\) (which equals \(0\) if \(a = 0, b < 0\), so the roots need not be one positive and one negative). Thus, the only statement guaranteed for all \(a, b\) with \(a^2 > 4b\) is that the roots are both real.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>both real</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>both negative</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>both positive</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>one positive and one negative</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT3_MCQ_Q75 - Number of greeting cards exchanged among students</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On the occasion of Dipawali festival each student of a class sends greeting cards to others. If there are \(20\) students in the class, the number of cards sends by students is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(20\) students in a class, and each student sends a greeting card to every other student.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A student does not send a card to themselves, and sending a card from student \(A\) to student \(B\) is distinct from \(B\) sending one to \(A\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The number of ordered pairs of \(2\) distinct items chosen from \(n\) items is \({}^nP_2 = n(n - 1)\).<br/>2. Since \({}^nC_2 = \frac{n(n - 1)}{2}\), we also have \({}^nP_2 = 2 \times {}^nC_2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Each of the \(20\) students sends cards to the remaining \(19\) students, so the total number of cards sent is:<br/>\[20 \times 19 = 380\]<br/>Compare with the standard combinatorial expressions for \(n = 20\):<br/>- \({}^{20}P_2 = 20 \times 19 = 380\).<br/>- \(2 \times {}^{20}C_2 = 2 \times \frac{20 \times 19}{2} = 20 \times 19 = 380\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \({}^{20}P_2\) and \(2 \times {}^{20}C_2\) equal \(380\). Therefore, the number of cards sent is \({}^{20}P_2\) and \(2 \times {}^{20}C_2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\({}^{20}C_2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\({}^{20}P_2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(2 \times {}^{20}C_2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(2 \times {}^{20}P_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

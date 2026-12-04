@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT3_Q59 - Thin rod rotating about one end</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A thin rod AB is held horizontally so that it can freely rotate in a vertical plane about the end A as shown in the figure. The potential energy of the rod when it hangs vertically is taken to be zero. The end B of the rod is released from rest from a horizontal position. At the instant the rod makes an angle \(\theta\) with the horizontal,</p><p><img src="@@PLUGINFILE@@/img-26.jpeg" alt="Thin rod AB rotating in a vertical plane about end A" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A thin uniform rod AB of mass \(M\) and length \(L\) is pivoted at end A so that it can rotate freely in a vertical plane. The rod is released from rest from a horizontal position (\(\theta = 0\)). The gravitational potential energy is defined as zero when the rod hangs vertically downward (\(\theta = \frac{\pi}{2}\)). We analyze the motion at the instant the rod makes an angle \(\theta\) below the horizontal.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The rod is assumed to be uniform with its centre of mass located at its midpoint, at distance \(\frac{L}{2}\) from the pivot A. Friction at the pivot and air resistance are neglected, so total mechanical energy is conserved. Downward angular displacement from the horizontal is taken as positive \(\theta\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of a uniform rod about one end: \(I = \frac{1}{3} M L^2\).<br/>2. Gravitational potential energy: \(U = M g h\), where \(h\) is the height of the centre of mass above the reference level.<br/>3. Conservation of mechanical energy: \(K_i + U_i = K_f + U_f\).<br/>4. Torque about the pivot: \(\tau_A = r_\perp M g\).<br/>5. Rotational equation of motion: \(\tau_A = I \alpha\), and tangential speed of end B: \(v_B = L \omega\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>When the rod hangs vertically, its centre of mass is \(\frac{L}{2}\) below A. When the rod makes an angle \(\theta\) below the horizontal, its centre of mass is \(\frac{L}{2} \sin\theta\) below A. Thus, the height of the centre of mass above the vertical reference position is:<br/>\(h = \frac{L}{2} - \frac{L}{2}\sin\theta = \frac{L}{2}(1 - \sin\theta)\)<br/>Hence, the potential energy at angle \(\theta\) is:<br/>\(U(\theta) = \frac{1}{2} M g L (1 - \sin\theta)\)<br/>This shows that the potential energy is proportional to \((1 - \sin\theta)\), not \((1 - \cos\theta)\).<br/><br/>Initially, at \(\theta = 0\), \(K_i = 0\) and \(U_i = \frac{1}{2} M g L\). Applying conservation of mechanical energy:<br/>\(\frac{1}{2} I \omega^2 + \frac{1}{2} M g L (1 - \sin\theta) = \frac{1}{2} M g L\)<br/>\(\frac{1}{2} \left(\frac{1}{3} M L^2\right) \omega^2 = \frac{1}{2} M g L \sin\theta\)<br/>\(\omega = \sqrt{\frac{3g}{L} \sin\theta}\)<br/>Therefore, the speed of end B is:<br/>\(v_B = L \omega = \sqrt{3 g L \sin\theta}\)<br/>Thus, the speed of end B is proportional to \(\sqrt{\sin\theta}\).<br/><br/>The weight \(M g\) acts vertically downward at the centre of mass. The perpendicular distance from A to the line of action of the weight is \(\frac{L}{2} \cos\theta\). Thus, the torque about A is:<br/>\(\tau_A = \frac{1}{2} M g L \cos\theta\)<br/>Since \(\tau_A\) varies with \(\cos\theta\), it decreases as \(\theta\) increases and does not remain equal to its initial value \(\frac{1}{2} M g L\).<br/><br/>The angular acceleration \(\alpha\) is:<br/>\(\alpha = \frac{\tau_A}{I} = \frac{\frac{1}{2} M g L \cos\theta}{\frac{1}{3} M L^2} = \frac{3g}{2L} \cos\theta\)<br/>Thus, the angular acceleration is proportional to \(\cos\theta\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = 0\), \(v_B = 0\) and \(\alpha = \frac{3g}{2L}\); at \(\theta = \frac{\pi}{2}\), \(v_B = \sqrt{3gL}\) (maximum) and \(\alpha = 0\) (equilibrium). All limiting behaviours are physically consistent. Therefore, the speed of end B is proportional to \(\sqrt{\sin\theta}\), and the angular acceleration is proportional to \(\cos\theta\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>the speed of end B is proportional to \(\sqrt{\sin \theta}\)</p>]]></text>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text><![CDATA[<p>the potential energy is proportional to \((1 - \cos \theta)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>the angular acceleration is proportional to \(\cos \theta\)</p>]]></text>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text><![CDATA[<p>the torque about A remains the same as its initial value</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT3_Q60 - Correct statements about photoelectric effect</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Find the correct statement(s) about photoelectric effect.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to Einstein's quantum theory of the photoelectric effect, light consists of discrete packets of energy called photons, each carrying energy \(E = h\nu\). When a photon of frequency \(\nu\) strikes a metal surface with work function \(\phi_0 = h\nu_0\) (where \(\nu_0\) is the threshold frequency), it transfers its entire energy instantaneously to a single electron in a one-to-one interaction. The maximum kinetic energy of the emitted photoelectron is given by Einstein's photoelectric equation:<br/>\(K_{\max} = h\nu - \phi_0 = h(\nu - \nu_0)\)</p><p><strong>Step 2: Evaluation</strong><br/>1. <em>Time lag:</em> Because the energy transfer occurs via an instantaneous collision between a single photon and an electron (provided \(\nu \ge \nu_0\)), there is no significant time delay (less than \(10^{-9}\text{ s}\)) between the absorption of suitable radiation and the emission of electrons.<br/>2. <em>Threshold frequency:</em> Emission occurs only when the incident frequency \(\nu\) is greater than or equal to the threshold frequency \(\nu_0\). Thus, no electrons are emitted <em>below</em> the threshold frequency, not above it.<br/>3. <em>Dependence on frequency:</em> From \(K_{\max} = h\nu - \phi_0\), the maximum kinetic energy varies linearly with the frequency \(\nu\) with a negative intercept \(-\phi_0\); it is not directly proportional to \(\nu\).<br/>4. <em>Dependence on intensity:</em> Increasing the intensity of radiation increases the number of photons arriving per unit area per unit time, which increases the photocurrent, but does not change the energy \(h\nu\) of individual photons. Therefore, the maximum kinetic energy of the emitted electrons does not depend on the intensity of radiation.</p><p><strong>Step 3: Final Conclusion</strong><br/>The correct statements are that there is no significant time delay between the absorption of a suitable radiation and the emission of electrons, and that the maximum kinetic energy of electrons does not depend on the intensity of radiation.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>There is no significant time delay between the absorption of a suitable radiation and the emission of electrons</p>]]></text>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text><![CDATA[<p>Einstein analysis gives a threshold frequency above which no electron can be emitted</p>]]></text>
+    </answer>
+    <answer fraction="-100" format="html">
+      <text><![CDATA[<p>The maximum kinetic energy of the emitted photoelectrons is proportional to the frequency of incident radiation</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The maximum kinetic energy of electrons does not depend on the intensity of radiation</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:photoelectric-effect</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

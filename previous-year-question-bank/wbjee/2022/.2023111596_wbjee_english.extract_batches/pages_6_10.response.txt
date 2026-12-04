@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q11 - Force between charges inside conducting cavities</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Neutral conducting solid sphere with two spherical cavities containing charges qa and qb" /></p><p>A neutral conducting solid sphere of radius \(R\) has two spherical cavities of radius \(a\) and \(b\) as shown in the figure. Centre to centre distance between two cavities is \(c\). \(q_a\) and \(q_b\) charges are placed at the centres of cavities respectively. The force between \(q_a\) and \(q_b\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A neutral solid conducting sphere of radius \(R\) contains two spherical cavities of radii \(a\) and \(b\) whose centres are separated by distance \(c\). Point charges \(q_a\) and \(q_b\) are placed at the centres of the respective cavities.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The system is in electrostatic equilibrium. Inside the bulk of a conductor in electrostatic equilibrium, the net electric field is zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law and electrostatic shielding, a closed conducting shell completely shields its interior from external electric fields, and the induced charge on the inner wall of a spherical cavity with a point charge at its centre distributes uniformly.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>When \(q_a\) is placed at the centre of the cavity of radius \(a\), an induced charge \(-q_a\) appears uniformly on the inner surface of that cavity. The electric field due to \(q_a\) and its induced charge \(-q_a\) is completely confined within cavity \(a\) and is zero everywhere outside cavity \(a\) (inside the conductor and inside cavity \(b\)).<br/>Similarly, the electric field due to \(q_b\) and its induced charge \(-q_b\) is zero everywhere outside cavity \(b\).<br/>Any charge \(q_a + q_b\) induced on the outer surface of the sphere of radius \(R\) produces zero electric field inside the sphere. Therefore, the net electric field at the position of \(q_a\) due to \(q_b\) (and vice versa) is zero, so the force between them is:<br/>\[F = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Electrostatic shielding by the intervening conductor prevents any electrostatic interaction between the two charges in separate cavities. Thus, the force between \(q_a\) and \(q_b\) is zero.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4\pi\epsilon_0} \frac{q_a q_b}{c^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4\pi\epsilon_0} q_a q_b \left(\frac{1}{a^2} + \frac{1}{b^2}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>zero</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>insufficient data</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q12 - Potential between concentric conducting spheres</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider two concentric conducting sphere of radii \(R\) and \(2R\) respectively. The inner sphere is given a charge \(+Q\). The other sphere is grounded. The potential at \(r = \frac{3R}{2}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two concentric conducting spheres have radii \(R\) and \(2R\). The inner sphere has charge \(+Q\), and the outer sphere (radius \(2R\)) is grounded. We need the electric potential at radial distance \(r = \frac{3R}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The reference potential at infinity (and at the grounded outer sphere) is taken as \(0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The potential at distance \(r\) due to a spherical shell of radius \(a\) carrying charge \(q\) is:<br/>\[V(r) = \begin{cases} \frac{1}{4\pi\epsilon_0}\frac{q}{r}, & r \ge a \\ \frac{1}{4\pi\epsilon_0}\frac{q}{a}, & r < a \end{cases}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Because the outer sphere is grounded, its potential is zero, and the charge induced on its inner surface is \(-Q\) (with zero charge on its outer surface).<br/>At \(r = \frac{3R}{2}\), we have \(R < r < 2R\).<br/>The potential due to the inner sphere of charge \(+Q\) is:<br/>\[V_1 = \frac{1}{4\pi\epsilon_0}\frac{Q}{3R/2} = \frac{1}{4\pi\epsilon_0}\frac{2Q}{3R}\]<br/>The potential due to the outer sphere of charge \(-Q\) and radius \(2R\) at an interior point \(r < 2R\) is:<br/>\[V_2 = \frac{1}{4\pi\epsilon_0}\frac{-Q}{2R}\]<br/>By superposition, the net potential at \(r = \frac{3R}{2}\) is:<br/>\[V = V_1 + V_2 = \frac{1}{4\pi\epsilon_0}\left(\frac{2Q}{3R} - \frac{Q}{2R}\right) = \frac{1}{4\pi\epsilon_0}\frac{Q}{6R}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(r = 2R\), \(V = \frac{1}{4\pi\epsilon_0}\left(\frac{Q}{2R} - \frac{Q}{2R}\right) = 0\), which satisfies the grounding boundary condition. Thus, the potential at \(r = \frac{3R}{2}\) is \(\frac{1}{4\pi\epsilon_0}\frac{Q}{6R}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{4\pi\epsilon_0} \frac{Q}{6R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4\pi\epsilon_0} \frac{2Q}{3R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4\pi\epsilon_0} \frac{Q}{R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q13 - Balance of magnetic and electric forces on line charges</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Two parallel infinite line charges separated by distance d moving with velocity v" /></p><p>Two infinite line-charges parallel to each other are moving with a constant velocity \(v\) in the same direction as shown in the figure. The separation between two line-charges is \(d\). The magnetic attraction balances the electric repulsion when, \([c = \text{speed of light in free space}]\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two infinite parallel line charges, separated by distance \(d\), move with the same constant velocity \(v\) in the same direction. Let each have linear charge density \(\lambda\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both line charges have the same sign of charge density \(\lambda\), so the electrostatic force is repulsive and the magnetic force between parallel currents in the same direction is attractive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Electric field due to an infinite line charge at distance \(d\): \(E = \frac{\lambda}{2\pi\epsilon_0 d}\).<br/>Current equivalent to a moving line charge: \(I = \lambda v\).<br/>Magnetic force per unit length between two parallel currents \(I\) separated by \(d\): \(f_m = \frac{\mu_0 I^2}{2\pi d}\).<br/>Speed of light in free space: \(c = \frac{1}{\sqrt{\mu_0\epsilon_0}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The electrostatic repulsive force per unit length is:<br/>\[f_e = \lambda E = \frac{\lambda^2}{2\pi\epsilon_0 d}\]<br/>The magnetic attractive force per unit length is:<br/>\[f_m = \frac{\mu_0 (\lambda v)^2}{2\pi d} = \frac{\mu_0 \lambda^2 v^2}{2\pi d}\]<br/>Equating \(f_m = f_e\):<br/>\begin{aligned}\frac{\mu_0 \lambda^2 v^2}{2\pi d} &= \frac{\lambda^2}{2\pi\epsilon_0 d} \\ v^2 &= \frac{1}{\mu_0 \epsilon_0} = c^2 \\ v &= c\end{aligned}</p><p><strong>Step 5: Check and Final Answer</strong><br/>The speed \(v = c\) has the correct dimensions of velocity and is independent of \(\lambda\) and \(d\). Thus, the magnetic attraction balances the electric repulsion when \(v = c\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v = \sqrt{2} c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v = \frac{c}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(v = c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v = \frac{c}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q14 - Electric field plot from potential vs position graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The electric potential for an electric field directed parallel to X-axis is shown in the figure. Choose the correct plot of electric field strength.</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Graph of electric potential V(X) versus X" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the \(V(X)\) versus \(X\) graph:<br/>1. For \(-4 < X < -2\): \(V\) increases linearly from \(0\) to \(10\).<br/>2. For \(-2 < X < 2\): \(V\) remains constant at \(10\).<br/>3. For \(2 < X < 7\): \(V\) decreases linearly from \(10\) to \(0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the electric field is parallel to the \(X\)-axis, \(E_X\) is given by the negative slope of the \(V(X)\) graph.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[E = -\frac{dV}{dX}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(E = -\frac{\Delta V}{\Delta X}\) in each interval:<br/>1. For \(-4 < X < -2\):<br/>\[E = -\frac{10 - 0}{-2 - (-4)} = -\frac{10}{2} = -5\]<br/>2. For \(-2 < X < 2\):<br/>\[E = -\frac{10 - 10}{2 - (-2)} = 0\]<br/>3. For \(2 < X < 7\):<br/>\[E = -\frac{0 - 10}{7 - 2} = -\left(\frac{-10}{5}\right) = +2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Where potential increases with \(X\), the electric field is negative (\(-5\) on \([-4, -2]\)); where potential is constant, the field is zero (on \([-2, 2]\)); and where potential decreases with \(X\), the field is positive (\(+2\) on \([2, 7]\)). Thus, the step plot showing \(E = -5\) for \([-4,-2]\), \(0\) for \([-2,2]\), and \(+2\) for \([2,7]\) is correct.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Plot showing E=-5 on [-4,-2], 0 on [-2,2], and 2 on [2,7]" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Plot showing E=5 on [-4,-2], 0 on [-2,2], and -2 on [2,7]" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Plot showing E=5, 2.5, and 2" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Plot showing E=-5, -2.5, and -2" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q15 - Magnetic force on current-carrying wire in non-uniform field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A straight wire is placed in a magnetic field that varies with distance \(x\) from origin as \(\vec{B} = B_0 \left(2 - \frac{x}{a}\right) \hat{k}\). Ends of wire are at \((a, 0)\) and \((2a, 0)\) and it carries a current \(I\). If force on wire is \(\vec{F} = I B_0 \left(\frac{ka}{2}\right) \hat{j}\), then value of \(k\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Magnetic field: \(\vec{B} = B_0\left(2 - \frac{x}{a}\right)\hat{k}\).<br/>The straight wire extends from \((a, 0)\) to \((2a, 0)\) and carries current \(I\).<br/>The magnetic force is given as \(\vec{F} = I B_0 \left(\frac{ka}{2}\right)\hat{j}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The current flows along the \(+x\) direction from \((a, 0)\) to \((2a, 0)\), so an infinitesimal length element is \(d\vec{l} = dx\,\hat{i}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic force on a current-carrying wire in a non-uniform magnetic field is:<br/>\[\vec{F} = \int I\,(d\vec{l} \times \vec{B})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(d\vec{l} = dx\,\hat{i}\) and \(\vec{B} = B_0\left(2 - \frac{x}{a}\right)\hat{k}\):<br/>\begin{aligned}\vec{F} &= \int_{a}^{2a} I\,(dx\,\hat{i}) \times B_0\left(2 - \frac{x}{a}\right)\hat{k} \\ &= I B_0 (\hat{i} \times \hat{k}) \int_{a}^{2a} \left(2 - \frac{x}{a}\right) dx\end{aligned}<br/>Since \(\hat{i} \times \hat{k} = -\hat{j}\):<br/>\begin{aligned}\vec{F} &= -I B_0 \hat{j} \left[2x - \frac{x^2}{2a}\right]_{a}^{2a} \\ &= -I B_0 \hat{j} \left[\left(4a - \frac{4a^2}{2a}\right) - \left(2a - \frac{a^2}{2a}\right)\right] \\ &= -I B_0 \hat{j} \left[2a - \frac{3a}{2}\right] \\ &= -I B_0 \left(\frac{a}{2}\right)\hat{j}\end{aligned}<br/>Comparing with \(\vec{F} = I B_0 \left(\frac{ka}{2}\right)\hat{j}\), we obtain \(k = -1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Between \(x = a\) and \(x = 2a\), \(2 - \frac{x}{a} \ge 0\), so \(\vec{B}\) is along \(+\hat{k}\). With current along \(+\hat{i}\), \(\hat{i} \times \hat{k} = -\hat{j}\), confirming the negative sign. Hence, \(k = -1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q16 - Induced charge flow due to magnetic flux change</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a closed circuit there is only a coil of inductance \(L\) and resistance \(100\ \Omega\). The coil is situated in a uniform magnetic field. All on a sudden, the magnetic flux linked with the circuit changes by \(5\text{ Weber}\). What amount of charge will flow in the circuit as a result ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Resistance of the closed coil circuit, \(R = 100\ \Omega\).<br/>Inductance of the coil \(= L\).<br/>Change in external magnetic flux linked with the circuit, \(|\Delta \Phi| = 5\text{ Wb}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Initially and finally (after the transient current decays to zero), the current in the circuit is zero: \(I_i = 0\) and \(I_f = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Faraday's law and Kirchhoff's voltage law, the total EMF (external plus self-induced) drives the current \(I\):<br/>\[-\frac{d\Phi}{dt} - L\frac{dI}{dt} = I R\]<br/>Charge flown is \(q = \int I\,dt\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating both sides over the entire duration of the process (from \(t = 0\) to \(t \to \infty\)):<br/>\begin{aligned}-\int d\Phi - L\int_{I_i}^{I_f} dI &= R\int I\,dt \\ -\Delta\Phi - L(I_f - I_i) &= R q\end{aligned}<br/>Since \(I_i = 0\) and \(I_f = 0\), the self-inductance term vanishes completely:<br/>\[q = \frac{|\Delta\Phi|}{R} = \frac{5\text{ Wb}}{100\ \Omega} = 0.05\text{ C}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The total charge flown depends only on the net change in magnetic flux and the resistance of the circuit, not on the inductance \(L\). Thus, the charge that flows in the circuit is \(0.05\text{ C}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(500\text{ C}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.05\text{ C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(20\text{ C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Value of \(L\) is to be known to find the charge flown</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:electromagnetic-induction</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q17 - Relation between torque and angular momentum of electron</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An electron revolves around the nucleus in a circular path with angular momentum \(\vec{L}\). A uniform magnetic field \(\vec{B}\) is applied perpendicular to the plane of its orbit. If the electron experiences a torque \(\vec{T}\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>An orbiting electron behaves as a current loop with magnetic dipole moment \(\vec{\mu}\) given by \(\vec{\mu} = -\frac{e}{2m}\vec{L}\), where \(e\) is the magnitude of the electronic charge and \(m\) is its mass. Thus, \(\vec{\mu}\) is strictly collinear (anti-parallel) to the orbital angular momentum \(\vec{L}\).</p><p><strong>Step 2: Application of Formula</strong><br/>The torque \(\vec{T}\) experienced by a magnetic dipole in a uniform magnetic field \(\vec{B}\) is:<br/>\[\vec{T} = \vec{\mu} \times \vec{B} = -\frac{e}{2m}(\vec{L} \times \vec{B})\]</p><p><strong>Step 3: Evaluation of Dot Product</strong><br/>Because the cross product \(\vec{L} \times \vec{B}\) is always perpendicular to \(\vec{L}\) (and vanishes when \(\vec{B}\) is perpendicular to the orbital plane, i.e., parallel to \(\vec{L}\)), the dot product of \(\vec{T}\) and \(\vec{L}\) is:<br/>\[\vec{T} \cdot \vec{L} = 0\]</p><p><strong>Step 4: Final Conclusion</strong><br/>The torque \(\vec{T}\) and angular momentum \(\vec{L}\) are orthogonal (or \(\vec{T} = \vec{0}\)), so \(\vec{T} \cdot \vec{L} = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{T} \parallel \vec{L}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{T}\) is anti-parallel to \(\vec{L}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\vec{T} \cdot \vec{L} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Angle between \(\vec{T}\) and \(\vec{L}\) is \(45^\circ\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q18 - Identifying RC or RL circuit from AC waveform</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When an AC source of emf \(E\) with frequency \(\omega = 100\text{ Hz}\) is connected across a circuit, the phase difference between \(E\) and current \(I\) in the circuit is observed to be \(\frac{\pi}{4}\) as shown in the figure. If the circuit consist of only \(RC\) or \(RL\) in series, then</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="AC waveforms of current I and emf E showing I leading E" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Angular frequency \(\omega = 100\text{ rad/s}\) (denoted as \(\omega = 100\text{ Hz}\) in the problem).<br/>Phase difference between \(E\) and \(I\) is \(\phi = \frac{\pi}{4}\).<br/>From the waveform graph, the solid curve \(I\) reaches its positive zero-crossing and peak earlier than the dashed curve \(E\), meaning current \(I\) leads emf \(E\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since current leads emf, the series circuit must be capacitive (\(RC\)) rather than inductive (\(RL\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In a series \(RC\) circuit, the phase angle \(\phi\) by which current leads voltage satisfies:<br/>\[\tan\phi = \frac{X_C}{R} = \frac{1}{\omega R C}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(\phi = \frac{\pi}{4}\):<br/>\[\tan\left(\frac{\pi}{4}\right) = 1 \implies \frac{1}{\omega R C} = 1 \implies R C = \frac{1}{\omega}\]<br/>With \(\omega = 100\text{ s}^{-1}\) and \(R = 1\text{ k}\Omega = 10^3\ \Omega\):<br/>\[C = \frac{1}{\omega R} = \frac{1}{100 \times 10^3} = 10^{-5}\text{ F} = 10\ \mu\text{F}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(R = 1\text{ k}\Omega\) and \(C = 10\ \mu\text{F}\), \(X_C = \frac{1}{100 \times 10 \times 10^{-6}} = 1000\ \Omega = R\), giving \(\phi = \frac{\pi}{4}\) with current leading voltage. Thus, \(R = 1\text{ k}\Omega, C = 10\ \mu\text{F}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R = 1\text{ k}\Omega, C = 5\ \mu\text{F}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R = 1\text{ k}\Omega, L = 10\text{ H}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R = 1\text{ k}\Omega, L = 1\text{ H}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(R = 1\text{ k}\Omega, C = 10\ \mu\text{F}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:alternating-current</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q19 - Condition for battery to act as constant voltage source</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Circuit with battery of emf E and internal resistance r connected to external resistance R" /></p><p>A battery of emf \(E\) and internal resistance \(r\) is connected with an external resistance \(R\) as shown in the figure. The battery will act as a constant voltage source if</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A battery of emf \(E\) and internal resistance \(r\) is connected across an external load resistance \(R\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A constant voltage source maintains a terminal potential difference \(V \approx E\) regardless of variations in the load resistance \(R\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The current in the circuit is \(I = \frac{E}{R + r}\), and the terminal voltage across the battery is:<br/>\[V = I R = \frac{E R}{R + r} = \frac{E}{1 + \frac{r}{R}}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the terminal voltage \(V\) to remain nearly constant and equal to \(E\), the denominator \(1 + \frac{r}{R}\) must be approximately \(1\), which requires:<br/>\[\frac{r}{R} \ll 1 \implies r \ll R\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(r \ll R\), the internal potential drop \(Ir\) is negligible compared to \(E\), so \(V \approx E\). Thus, the battery acts as a constant voltage source if \(r \ll R\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(r \ll R\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(r \gg R\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(r = R\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>It will never act as a constant voltage source.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:current-electricity</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q20 - Ratio of intensities in Young's double slit experiment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In Young's double slit experiment with a monochromatic light, maximum intensity is 4 times the minimum intensity in the interference pattern. What is the ratio of the intensities of the two interfering waves?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In Young's double slit interference pattern, the ratio of maximum to minimum intensity is \(\frac{I_{\max}}{I_{\min}} = 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the intensities of the two coherent interfering waves be \(I_1\) and \(I_2\) (with \(I_2 \le I_1\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The maximum and minimum intensities in interference are:<br/>\[I_{\max} = (\sqrt{I_1} + \sqrt{I_2})^2, \qquad I_{\min} = (\sqrt{I_1} - \sqrt{I_2})^2\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the ratio:<br/>\begin{aligned}\frac{I_{\max}}{I_{\min}} &= \left(\frac{\sqrt{I_1} + \sqrt{I_2}}{\sqrt{I_1} - \sqrt{I_2}}\right)^2 = 4 \\ \frac{\sqrt{I_1} + \sqrt{I_2}}{\sqrt{I_1} - \sqrt{I_2}} &= 2 \\ \sqrt{I_1} + \sqrt{I_2} &= 2\sqrt{I_1} - 2\sqrt{I_2} \\ 3\sqrt{I_2} &= \sqrt{I_1} \\ \frac{\sqrt{I_2}}{\sqrt{I_1}} &= \frac{1}{3}\end{aligned}<br/>Squaring both sides gives the ratio of intensities:<br/>\[\frac{I_2}{I_1} = \frac{1}{9}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(I_1 = 9\) and \(I_2 = 1\) gives \(I_{\max} = (3+1)^2 = 16\) and \(I_{\min} = (3-1)^2 = 4\), so \(I_{\max}/I_{\min} = 4\). Hence, the ratio of the intensities of the two interfering waves is \(1/9\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1/9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:wave-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q21 - Minimal viewing distance for resolving printed dots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The human eye has an approximate angular resolution of \(\theta = 5.8 \times 10^{-4}\text{ rad}\) and typical photo printer prints a minimum of \(300\text{ dpi}\) (dots per inch, \(1\text{ inch} = 2.54\text{ cm}\)). At what minimal distance \(d\) should a printed page be held so that one does not see the individual dots?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Angular resolution of the human eye, \(\theta = 5.8 \times 10^{-4}\text{ rad}\).<br/>Printer resolution \(= 300\text{ dpi}\), with \(1\text{ inch} = 2.54\text{ cm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\theta\) is very small, the small-angle approximation \(\theta \approx \frac{y}{d}\) holds, where \(y\) is the centre-to-centre spacing between adjacent dots.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the eye to not resolve two dots separated by distance \(y\) at viewing distance \(d\), the angular separation must be at most \(\theta\):<br/>\[\frac{y}{d} \le \theta \implies d_{\min} = \frac{y}{\theta}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The linear spacing between two consecutive dots is:<br/>\[y = \frac{2.54\text{ cm}}{300}\]<br/>Substituting \(y\) and \(\theta\) into the formula for \(d_{\min}\):<br/>\[d_{\min} = \frac{2.54\text{ cm}}{300 \times 5.8 \times 10^{-4}} = \frac{2.54\text{ cm}}{0.174} \approx 14.597\text{ cm} \approx 14.59\text{ cm}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The units are in cm, and \(\approx 14.6\text{ cm}\) is physically reasonable for normal reading distance. Thus, the minimal distance is \(14.59\text{ cm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(20.32\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(29.50\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(14.59\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6.85\text{ cm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:wave-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q22 - Kinetic energies of particles with same de-Broglie wavelength</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the kinetic energies of an electron, an alpha particle and a proton having same de-Broglie wavelength are \(\epsilon_1\), \(\epsilon_2\) and \(\epsilon_3\) respectively, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An electron (kinetic energy \(\epsilon_1\)), an alpha particle (kinetic energy \(\epsilon_2\)), and a proton (kinetic energy \(\epsilon_3\)) all have the same de-Broglie wavelength \(\lambda\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Non-relativistic relation between kinetic energy and momentum applies, and the particle masses satisfy \(m_e < m_p < m_\alpha\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The de-Broglie wavelength \(\lambda\) of a particle of mass \(m\) and kinetic energy \(\epsilon\) is:<br/>\[\lambda = \frac{h}{p} = \frac{h}{\sqrt{2m\epsilon}}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rearranging for kinetic energy \(\epsilon\):<br/>\[\epsilon = \frac{h^2}{2m\lambda^2}\]<br/>Since \(h\) and \(\lambda\) are the same for all three particles, kinetic energy is inversely proportional to mass:<br/>\[\epsilon \propto \frac{1}{m}\]<br/>Because \(m_e < m_p < m_\alpha\), the kinetic energies are ordered inversely:<br/>\[\epsilon_1 > \epsilon_3 > \epsilon_2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The lightest particle (electron) requires the highest kinetic energy to have the same momentum \(p = h/\lambda\), while the heaviest particle (alpha particle) requires the least. Hence, \(\epsilon_1 > \epsilon_3 > \epsilon_2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\epsilon_1 > \epsilon_3 > \epsilon_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\epsilon_1 = \epsilon_2 = \epsilon_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\epsilon_1 < \epsilon_3 < \epsilon_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\epsilon_1 > \epsilon_2 > \epsilon_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:dual-nature-of-radiation-and-matter</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q23 - Intensity at path difference lambda/4 in YDSE</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a Young's double slit experiment, the intensity of light at a point on the screen where the path difference between the interfering waves is \(\lambda\), (\(\lambda\) being the wavelength of light used) is \(1\). The intensity at a point where the path difference is \(\frac{\lambda}{4}\) will be (assume two waves have same amplitude)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In Young's double slit experiment with two waves of equal amplitude (and hence equal individual intensity \(I_0\)), the resultant intensity at path difference \(\Delta x_1 = \lambda\) is \(I_1 = 1\). We need the intensity \(I_2\) at path difference \(\Delta x_2 = \frac{\lambda}{4}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The two interfering waves are coherent and monochromatic of wavelength \(\lambda\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Phase difference \(\phi\) corresponding to path difference \(\Delta x\) is:<br/>\[\phi = \frac{2\pi}{\lambda}\Delta x\]<br/>Resultant intensity of two equal-intensity coherent waves is:<br/>\[I = 4I_0\cos^2\left(\frac{\phi}{2}\right)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(\Delta x_1 = \lambda\), the phase difference is \(\phi_1 = \frac{2\pi}{\lambda}(\lambda) = 2\pi\), so:<br/>\[I_1 = 4I_0\cos^2(\pi) = 4I_0 = 1\]<br/>For \(\Delta x_2 = \frac{\lambda}{4}\), the phase difference is \(\phi_2 = \frac{2\pi}{\lambda}\left(\frac{\lambda}{4}\right) = \frac{\pi}{2}\). Substituting into the intensity formula:<br/>\[I_2 = 4I_0\cos^2\left(\frac{\pi}{4}\right) = 1 \times \left(\frac{1}{\sqrt{2}}\right)^2 = \frac{1}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At path difference \(\lambda/4\), the intensity is half of the maximum intensity \(1\). Thus, the intensity at that point is \(\frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>zero</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:wave-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

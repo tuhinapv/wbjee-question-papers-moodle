@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q19 - Magnetic field on perpendicular bisector of wire segment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The magnetic field due to a current in a straight wire segment of length \(L\) at a point on its perpendicular bisector at a distance \(r\) (\(r \gg L\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A straight wire segment of length \(L\) carries a steady electric current \(I\).<br/>The observation point lies on the perpendicular bisector of the wire at a distance \(r\), with \(r \gg L\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The wire is thin and straight, located in free space with magnetic permeability \(\mu_0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Biot-Savart law, the magnetic field \(B\) at a perpendicular distance \(r\) on the perpendicular bisector of a straight current-carrying wire of length \(L\) is:<br/>\[B = \frac{\mu_0 I}{4\pi r} (2 \sin\theta)\]<br/>where \(\theta\) is the angle subtended by each half of the wire at the observation point, so \(\sin\theta = \frac{L/2}{\sqrt{r^2 + (L/2)^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\sin\theta\) into the magnetic field formula:<br/>\[B = \frac{\mu_0 I}{2\pi r} \cdot \frac{L/2}{\sqrt{r^2 + (L/2)^2}} = \frac{\mu_0 I L}{4\pi r \sqrt{r^2 + L^2/4}}\]<br/>For \(r \gg L\), \(L^2/4\) is negligible compared to \(r^2\), so \(\sqrt{r^2 + L^2/4} \approx r\):<br/>\[B \approx \frac{\mu_0 I L}{4\pi r^2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At large distances (\(r \gg L\)), a short current element acts like a point current element in the Biot-Savart law, whose field follows an inverse-square dependence on distance. Therefore, the magnetic field decreases as \(\frac{1}{r^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>decreases as \(\frac{1}{r}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>decreases as \(\frac{1}{r^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>decreases as \(\frac{1}{r^3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>approaches a finite limit as \(r \to \infty\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q20 - Ratio of torques on square and circular galvanometer coils</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The magnets of two suspended coil galvanometers are of the same strength so that they produce identical uniform magnetic fields in the region of the coils. The coil of the first one is in the shape of a square of side \(a\) and that of the second one is circular of radius \(\frac{a}{\sqrt{\pi}}\). When the same current is passed through the coils, the ratio of the torque experienced by the first coil to that experienced by the second one is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Both galvanometers have identical uniform magnetic fields \(B\) and carry the same current \(I\).<br/>First coil: square of side \(a\).<br/>Second coil: circle of radius \(r = \frac{a}{\sqrt{\pi}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both coils have the same number of turns \(N\) and are oriented identically with respect to the magnetic field.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic torque \(\tau\) experienced by a current-carrying coil of area \(A\) and \(N\) turns in a uniform magnetic field \(B\) is:<br/>\[\tau = N I A B \sin\theta\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Area of the square coil:<br/>\[A_1 = a^2\]<br/>Area of the circular coil:<br/>\[A_2 = \pi r^2 = \pi \left(\frac{a}{\sqrt{\pi}}\right)^2 = \pi \cdot \frac{a^2}{\pi} = a^2\]<br/>Since \(N\), \(I\), \(B\), and \(\sin\theta\) are identical for both coils, the ratio of the torques is:<br/>\[\frac{\tau_1}{\tau_2} = \frac{A_1}{A_2} = \frac{a^2}{a^2} = \frac{1}{1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because both coils enclose the exact same area \(a^2\), they have the same magnetic dipole moment for a given current and thus experience equal torques. Therefore, the ratio is \(1 : 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : \frac{1}{\sqrt{\pi}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : \pi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q21 - Radius of circular path of proton in magnetic field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A proton is moving with a uniform velocity of \(10^6\text{ ms}^{-1}\) along the \(Y\)-axis, under the joint action of a magnetic field along \(Z\)-axis and an electric field of magnitude \(2 \times 10^4\text{ Vm}^{-1}\) along the negative \(X\)-axis. If the electric field is switched off, the proton starts moving in a circle. The radius of the circle is nearly (given : \(\frac{e}{m}\) ratio for proton \(= 10^8\text{ Ckg}^{-1}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Uniform velocity of the proton, \(v = 10^6\text{ m s}^{-1}\) along the \(Y\)-axis.<br/>Electric field magnitude, \(E = 2 \times 10^4\text{ V m}^{-1}\) along the negative \(X\)-axis.<br/>Magnetic field \(\mathbf{B}\) is along the \(Z\)-axis.<br/>Charge-to-mass ratio of the proton, \(\frac{e}{m} = 10^8\text{ C kg}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The proton moves undeflected in crossed electric and magnetic fields before the electric field is turned off, meaning the net Lorentz force is zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Velocity selector condition (zero net force): \(eE = evB \implies B = \frac{E}{v}\).<br/>2. Radius of circular motion in a perpendicular magnetic field: \(r = \frac{mv}{eB} = \frac{v}{(e/m)B}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the magnitude of the magnetic field \(B\):<br/>\[B = \frac{E}{v} = \frac{2 \times 10^4\text{ V m}^{-1}}{10^6\text{ m s}^{-1}} = 2 \times 10^{-2}\text{ T}\]<br/>When the electric field is switched off, calculate the radius \(r\) of the circular path:<br/>\[r = \frac{v}{(e/m)B} = \frac{10^6\text{ m s}^{-1}}{(10^8\text{ C kg}^{-1})(2 \times 10^{-2}\text{ T})} = \frac{10^6}{2 \times 10^6} = 0.5\text{ m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Unit check: \(\frac{\text{m s}^{-1}}{(\text{C kg}^{-1})(\text{kg s}^{-1}\text{ C}^{-1})} = \text{m}\). The radius of the circular path is \(0.5\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.5\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.2\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.1\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.05\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q22 - Variation of impedance with frequency in series LCR circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When the frequency of the AC voltage applied to a series LCR circuit is gradually increased from a low value, the impedance of the circuit</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The impedance \(Z\) of a series LCR circuit driven at angular frequency \(\omega = 2\pi f\) is given by:<br/>\[Z = \sqrt{R^2 + \left(\omega L - \frac{1}{\omega C}\right)^2}\]<br/>where \(R\) is resistance, \(L\) is inductance, and \(C\) is capacitance.</p>
+<p><strong>Step 2: Evaluation</strong><br/>At very low frequencies (\(\omega \to 0\)), the capacitive reactance \(X_C = \frac{1}{\omega C}\) is very large, making \(Z\) large. As the frequency increases, \(X_C\) decreases while \(X_L = \omega L\) increases, so the net reactance \(|X_L - X_C|\) decreases until it becomes zero at the resonant frequency \(\omega_0 = \frac{1}{\sqrt{LC}}\), where \(Z\) reaches its minimum value \(Z_{\min} = R\).</p>
+<p><strong>Step 3: Application</strong><br/>As the frequency is increased further beyond \(\omega_0\), \(X_L\) becomes greater than \(X_C\), and \(|X_L - X_C|\) grows without bound, causing the impedance \(Z\) to increase.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>As the frequency is gradually increased from a low value, the impedance of the series LCR circuit first decreases and then increases.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>monotonically increases</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>first increases and then decreases</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>first decreases and then increases</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>monotonically decreases</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q23 - Equivalent resistance of a tetrahedron of equal resistors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Six wires, each of resistance \(r\), are connected so as to form a tetrahedron. The equivalent resistance of the combination when current enters through one corner and leaves through some other corner is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Six identical wires, each of resistance \(r\), form the six edges of a regular tetrahedron with four corners (nodes), say \(A, B, C, D\).<br/>Current enters at corner \(A\) and leaves at corner \(B\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All wires are purely ohmic and junctions have negligible resistance.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. By symmetry, nodes \(C\) and \(D\) are at the same electric potential (\(V_C = V_D\)), so no current flows through the edge \(CD\), which can be removed.<br/>2. Series resistance: \(R_s = R_1 + R_2\).<br/>3. Parallel resistance: \(\frac{1}{R_{\text{eq}}} = \sum \frac{1}{R_i}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>After removing the equipotential edge \(CD\), three parallel paths remain between \(A\) and \(B\):<br/>- Direct edge \(AB\) of resistance \(r\).<br/>- Path \(A - C - B\) consisting of two resistors in series: \(r + r = 2r\).<br/>- Path \(A - D - B\) consisting of two resistors in series: \(r + r = 2r\).<br/>Combining these three parallel branches:<br/>\[\frac{1}{R_{\text{eq}}} = \frac{1}{r} + \frac{1}{2r} + \frac{1}{2r} = \frac{2 + 1 + 1}{2r} = \frac{2}{r}\]<br/>\[R_{\text{eq}} = \frac{r}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The equivalent resistance \(\frac{r}{2}\) is less than the smallest single branch resistance \(r\), as expected for a parallel combination. Thus, the equivalent resistance is \(\frac{r}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(r\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2r\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{r}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{r}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q24 - Maximum power transfer condition in resistive circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Circuit with battery E, two resistors R, and load resistor X" /></p><p>Consider the circuit shown in the figure. The value of the resistance \(X\) for which the thermal power generated in it is practically independent of small variation of its resistance is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A battery of emf \(E\) (with negligible internal resistance) is connected in series with a resistor \(R\), and this combination feeds a parallel pair of resistors \(R\) and \(X\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For thermal power \(P_X\) in \(X\) to be practically independent of small variations in \(X\), the first derivative of \(P_X\) with respect to \(X\) must vanish: \(\frac{dP_X}{dX} = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Maximum Power Transfer Theorem, the power delivered to a variable load \(X\) is stationary (maximum) when \(X\) equals the Thevenin equivalent resistance \(R_{\text{th}}\) of the network connected across its terminals.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>To find \(R_{\text{th}}\) across the terminals of \(X\), short-circuit the ideal voltage source \(E\). The two resistors of value \(R\) then appear in parallel across the terminals of \(X\):<br/>\[R_{\text{th}} = R \parallel R = \frac{R \cdot R}{R + R} = \frac{R}{2}\]<br/>Setting \(X = R_{\text{th}}\) for \(\frac{dP_X}{dX} = 0\):<br/>\[X = \frac{R}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Directly computing \(P_X = \left(\frac{ER}{R^2 + 2RX}\right)^2 X\) and differentiating gives \(\frac{dP_X}{dX} = \frac{E^2 R^2 (R^2 - 2RX)}{(R^2 + 2RX)^3} = 0 \implies X = \frac{R}{2}\). Thus, the required value is \(X = \frac{R}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(X = R\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(X = \frac{R}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(X = \frac{R}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(X = 2R\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q25 - Potential difference across ladder network terminals</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Resistive ladder network between terminals A and B ending at resistor X" /></p><p>Consider the circuit shown in the figure where all the resistances are of magnitude \(1\text{ k}\Omega\). If the current in the extreme right resistance \(X\) is \(1\text{ mA}\), the potential difference between \(A\) and \(B\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ladder network between \(A\) and \(B\) consists of \(4\) top series resistors and \(5\) vertical shunt resistors (including \(X\) at the extreme right), each of resistance \(R = 1\text{ k}\Omega\).<br/>Current through the extreme right resistor \(X\) is \(I_X = 1\text{ mA}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We work backward from the rightmost resistor \(X\) to the input terminals \(A\) and \(B\), using \(V = IR\) in volts when \(I\) is in \(\text{mA}\) and \(R\) is in \(\text{k}\Omega\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Ohm's law (\(V = IR\)), Kirchhoff's current law (KCL) at each upper node, and Kirchhoff's voltage law (KVL) around each mesh.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Potential difference across \(X\) (5th vertical resistor):<br/>\[V_5 = (1\text{ mA})(1\text{ k}\Omega) = 1\text{ V}\]<br/>2. Current in the 4th horizontal resistor is \(1\text{ mA}\), so potential difference across the 4th vertical resistor is:<br/>\[V_4 = V_5 + (1\text{ mA})(1\text{ k}\Omega) = 1 + 1 = 2\text{ V}\]<br/>Current through the 4th vertical resistor is \(\frac{2\text{ V}}{1\text{ k}\Omega} = 2\text{ mA}\).<br/>3. Current in the 3rd horizontal resistor is \(1 + 2 = 3\text{ mA}\), so potential difference across the 3rd vertical resistor is:<br/>\[V_3 = V_4 + (3\text{ mA})(1\text{ k}\Omega) = 2 + 3 = 5\text{ V}\]<br/>Current through the 3rd vertical resistor is \(5\text{ mA}\).<br/>4. Current in the 2nd horizontal resistor is \(3 + 5 = 8\text{ mA}\), so potential difference across the 2nd vertical resistor is:<br/>\[V_2 = V_3 + (8\text{ mA})(1\text{ k}\Omega) = 5 + 8 = 13\text{ V}\]<br/>Current through the 2nd vertical resistor is \(13\text{ mA}\).<br/>5. Current in the 1st horizontal resistor is \(8 + 13 = 21\text{ mA}\), so potential difference across the 1st vertical resistor (which is connected directly between \(A\) and \(B\)) is:<br/>\[V_{AB} = V_1 = V_2 + (21\text{ mA})(1\text{ k}\Omega) = 13 + 21 = 34\text{ V}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The node voltages follow the Fibonacci sequence (\(1, 2, 5, 13, 34\text{ V}\)) for a uniform \(1\text{ k}\Omega\) ladder. Thus, the potential difference between \(A\) and \(B\) is \(34\text{ V}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(34\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(21\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(68\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(55\text{ V}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q26 - Diameter of sun image formed by concave mirror</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The ratio of the diameter of the sun to the distance between the earth and the sun is approximately \(0.009\). The approximate diameter of the image of the sun formed by a concave spherical mirror of radius of curvature \(0.4\text{ m}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Angular diameter of the sun, \(\theta = \frac{D}{u} \approx 0.009\text{ rad}\).<br/>Radius of curvature of the concave spherical mirror, \(R = 0.4\text{ m}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the sun is at a very large distance compared to the focal length of the mirror, its image is formed in the focal plane of the mirror, and the small-angle approximation holds.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Focal length of a spherical mirror: \(f = \frac{R}{2}\).<br/>2. Diameter of the image formed at the focal plane: \(d = f \theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the focal length of the concave mirror:<br/>\[f = \frac{0.4\text{ m}}{2} = 0.2\text{ m}\]<br/>Calculate the diameter of the sun's image:<br/>\[d = f \theta = 0.2\text{ m} \times 0.009 = 0.0018\text{ m} = 1.8 \times 10^{-3}\text{ m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The result is positive and in meters, representing a small real image of \(1.8\text{ mm}\) at the focus. Thus, the approximate diameter of the image is \(1.8 \times 10^{-3}\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4.5 \times 10^{-6}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4.0 \times 10^{-6}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3.6 \times 10^{-3}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1.8 \times 10^{-3}\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q27 - Maximum and minimum intensities of superposed coherent beams</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two monochromatic coherent light beams \(A\) and \(B\) have intensities \(L\) and \(\frac{L}{4}\) respectively. If these beams are superposed, the maximum and minimum intensities will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Intensity of beam \(A\): \(I_1 = L\).<br/>Intensity of beam \(B\): \(I_2 = \frac{L}{4}\).<br/>Both beams are monochromatic and coherent.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Maximum intensity occurs during constructive interference (phase difference \(0\)), and minimum intensity occurs during destructive interference (phase difference \(\pi\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two coherent waves of intensities \(I_1\) and \(I_2\):<br/>\[I_{\max} = \left(\sqrt{I_1} + \sqrt{I_2}\right)^2\]<br/>\[I_{\min} = \left(\sqrt{I_1} - \sqrt{I_2}\right)^2\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(I_1 = L\) and \(I_2 = \frac{L}{4}\):<br/>\[I_{\max} = \left(\sqrt{L} + \sqrt{\frac{L}{4}}\right)^2 = \left(\sqrt{L} + \frac{\sqrt{L}}{2}\right)^2 = \left(\frac{3\sqrt{L}}{2}\right)^2 = \frac{9L}{4}\]<br/>\[I_{\min} = \left(\sqrt{L} - \sqrt{\frac{L}{4}}\right)^2 = \left(\sqrt{L} - \frac{\sqrt{L}}{2}\right)^2 = \left(\frac{\sqrt{L}}{2}\right)^2 = \frac{L}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The average of \(I_{\max}\) and \(I_{\min}\) is \(\frac{1}{2}\left(\frac{9L}{4} + \frac{L}{4}\right) = \frac{5L}{4} = I_1 + I_2\), confirming energy conservation. Thus, the maximum and minimum intensities are \(\frac{9L}{4}\) and \(\frac{L}{4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{9L}{4}, \frac{L}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5L}{4}, 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5L}{2}, 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2L, \frac{L}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q28 - Final image position for lens on plane mirror</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A point object is held above a thin equiconvex lens at its focus. The focal length is \(0.1\text{ m}\) and the lens rests on a horizontal thin plane mirror. The final image will be formed at</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A thin converging lens renders rays from a point object placed at its focal point parallel to the principal axis. A plane mirror reflects a normally incident parallel beam straight back along itself.</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. Rays from the point object located \(0.1\text{ m}\) above the lens (at its upper focus) pass through the equiconvex lens and emerge downward as a parallel beam perpendicular to the horizontal plane mirror.<br/>2. The parallel beam strikes the plane mirror at normal incidence and reflects vertically upward as a parallel beam.</p>
+<p><strong>Step 3: Application</strong><br/>3. The upward-travelling parallel beam passes through the equiconvex lens a second time and is focused at the lens's upper focal point, which is \(0.1\text{ m}\) above the center of the lens (coinciding with the object position).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The final image will be formed \(0.1\text{ m}\) above the center of the lens.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinite distance above the lens.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.1\text{ m}\) above the center of the lens.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinite distance below the lens.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.1\text{ m}\) below the center of the lens.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q29 - Nearest distance of light patch from quarter-cylinder prism</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Parallel light beam incident on a quarter-cylinder glass prism of radius R and refractive index n" /></p><p>A parallel beam of light is incident on a glass prism in the shape of a quarter cylinder of radius \(R = 0.05\text{ m}\) and refractive index \(n = 1.5\), placed on a horizontal table as shown in the figure. Beyond the cylinder, a patch of light is found whose nearest distance \(x\) from the cylinder is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the quarter-cylinder glass prism, \(R = 0.05\text{ m}\).<br/>Refractive index of glass, \(n = 1.5 = \frac{3}{2}\).<br/>A parallel horizontal beam of light enters the vertical flat face normally and strikes the curved cylindrical surface from inside.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the bottom-left corner (the center of curvature of the quarter-cylinder) as the origin \((0, 0)\), with the horizontal table along \(Y = 0\) and the rightmost edge of the cylinder at \(X = R\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Critical angle for total internal reflection at the glass-air interface: \(\sin i_c = \frac{1}{n}\).<br/>2. A ray incident at the critical angle \(i_c\) emerges tangentially along the curved surface (angle of refraction \(r = 90^\circ\)) and hits the table at the closest point to the cylinder; rays with \(i &gt; i_c\) undergo total internal reflection, while rays with \(i &lt; i_c\) bend less steeply and hit the table farther away.<br/>3. Equation of the tangent to the circle \(X^2 + Y^2 = R^2\) at \((R\cos i_c, R\sin i_c)\) is \(X\cos i_c + Y\sin i_c = R\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate \(\sin i_c\) and \(\cos i_c\):<br/>\[\sin i_c = \frac{1}{1.5} = \frac{2}{3}\]<br/>\[\cos i_c = \sqrt{1 - \sin^2 i_c} = \sqrt{1 - \frac{4}{9}} = \frac{\sqrt{5}}{3}\]<br/>Find the \(X\)-coordinate where the critical tangent ray strikes the horizontal table (\(Y = 0\)):<br/>\[X_{\text{hit}} = \frac{R}{\cos i_c} = \frac{R}{\sqrt{5}/3} = \frac{3R}{\sqrt{5}} = \frac{3\sqrt{5}}{5} R\]<br/>The nearest distance \(x\) from the rightmost edge of the cylinder (\(X = R\)) is:<br/>\[x = X_{\text{hit}} - R = R\left(\frac{3\sqrt{5}}{5} - 1\right) = 0.05\left(\frac{3\sqrt{5} - 5}{5}\right) = (3\sqrt{5} - 5) \times 10^{-2}\text{ m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(3\sqrt{5} \approx 6.708 &gt; 5\), \(x \approx 1.708 \times 10^{-2}\text{ m} &gt; 0\), which is physically valid. Thus, the nearest distance \(x\) from the cylinder is \((3\sqrt{5} - 5) \times 10^{-2}\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((3\sqrt{3} - 4) \times 10^{-2}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2\sqrt{3} - 2) \times 10^{-2}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((3\sqrt{5} - 5) \times 10^{-2}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((3\sqrt{2} - 3) \times 10^{-2}\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q30 - Kinetic energy of electron from de Broglie wavelength</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The de Broglie wavelength of an electron is \(0.4 \times 10^{-10}\text{ m}\) when its kinetic energy is \(1.0\text{ keV}\). Its wavelength will be \(1.0 \times 10^{-10}\text{ m}\), when its kinetic energy is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial de Broglie wavelength, \(\lambda_1 = 0.4 \times 10^{-10}\text{ m}\), at kinetic energy \(K_1 = 1.0\text{ keV}\).<br/>Final de Broglie wavelength, \(\lambda_2 = 1.0 \times 10^{-10}\text{ m}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(K_1 = 1.0\text{ keV} \ll m_e c^2 \approx 511\text{ keV}\), the non-relativistic relation between momentum and kinetic energy applies.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The de Broglie wavelength \(\lambda\) of a particle of mass \(m\) and kinetic energy \(K\) is:<br/>\[\lambda = \frac{h}{\sqrt{2mK}} \implies K \propto \frac{1}{\lambda^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the ratio for the two states:<br/>\[\frac{K_2}{K_1} = \left(\frac{\lambda_1}{\lambda_2}\right)^2 = \left(\frac{0.4 \times 10^{-10}\text{ m}}{1.0 \times 10^{-10}\text{ m}}\right)^2 = (0.4)^2 = 0.16\]<br/>Solving for \(K_2\):<br/>\[K_2 = 0.16 \times 1.0\text{ keV} = 0.16\text{ keV}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the wavelength increased by a factor of \(2.5\), the kinetic energy must decrease by a factor of \(2.5^2 = 6.25\), and \(\frac{1.0\text{ keV}}{6.25} = 0.16\text{ keV}\). Thus, the kinetic energy is \(0.16\text{ keV}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.2\text{ keV}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.8\text{ keV}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.63\text{ keV}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.16\text{ keV}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

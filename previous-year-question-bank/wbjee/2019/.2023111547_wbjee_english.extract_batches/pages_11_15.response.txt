@@ -1,0 +1,592 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q21 - Alpha particle emission rate in secular equilibrium</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A parent nucleus \(X\) undergoes \(\alpha\)-decay with a half-life of \(75000\text{ years}\). The daughter nucleus \(Y\) undergoes \(\beta\)-decay with a half-life of \(9\text{ months}\). In a particular sample, it is found that the rate of emission of \(\beta\)-particles is nearly constant (over several months) at \(10^7\text{/hour}\). What will be the number of \(\alpha\)-particles emitted in an hour?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Half-life of parent nucleus \(X\) (\(\alpha\)-decay): \(T_{1/2, X} = 75000\text{ years}\).
+Half-life of daughter nucleus \(Y\) (\(\beta\)-decay): \(T_{1/2, Y} = 9\text{ months}\).
+Rate of \(\beta\)-particle emission (activity of \(Y\)): \(A_Y = 10^7\text{ hour}^{-1}\), which is nearly constant over several months.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(T_{1/2, X} \gg T_{1/2, Y}\) and the activity of the daughter nucleus is observed to be constant over several months, the parent-daughter decay system has reached secular (radioactive) equilibrium.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In a parent-daughter decay chain \(X \to Y \to Z\), the net rate of change of the number of daughter nuclei \(N_Y\) is:
+\[\frac{dN_Y}{dt} = \lambda_X N_X - \lambda_Y N_Y\]
+At secular equilibrium, \(\frac{dN_Y}{dt} = 0\), which implies:
+\[\lambda_X N_X = \lambda_Y N_Y \implies A_X = A_Y\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The rate of \(\alpha\)-particle emission equals the activity of the parent nucleus \(A_X = \lambda_X N_X\), and the rate of \(\beta\)-particle emission equals the activity of the daughter nucleus \(A_Y = \lambda_Y N_Y\).
+Using the secular equilibrium condition \(A_X = A_Y\):
+\[A_X = 10^7\text{ hour}^{-1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because \(75000\text{ years}\) is orders of magnitude longer than \(9\text{ months}\), the parent's activity remains virtually constant over months, maintaining equal production and decay rates for \(Y\). Therefore, the number of \(\alpha\)-particles emitted in an hour is \(10^7\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10^7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^{12}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^{14}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q22 - Relation between proton and electron de Broglie wavelengths</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A proton and an electron initially at rest are accelerated by the same potential difference. Assuming that a proton is \(2000\) times heavier than an electron, what will be the relation between the de Broglie wavelength of the proton (\(\lambda_p\)) and that of electron (\(\lambda_e\))?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Both the proton and the electron start from rest and are accelerated through the same potential difference \(V\).
+Mass ratio: \(m_p = 2000\, m_e\).
+Magnitude of charge on both particles: \(q_p = q_e = e\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Non-relativistic kinetic energy formula applies.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>When a particle of mass \(m\) and charge \(q\) is accelerated from rest through a potential difference \(V\), its kinetic energy is \(K = qV\) and its momentum is \(p = \sqrt{2mK} = \sqrt{2mqV}\).
+The de Broglie wavelength is:
+\[\lambda = \frac{h}{p} = \frac{h}{\sqrt{2mqV}}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(h\), \(q = e\), and \(V\) are the same for both the proton and the electron, \(\lambda \propto \frac{1}{\sqrt{m}}\). Taking the ratio \(\frac{\lambda_p}{\lambda_e}\):
+\[\frac{\lambda_p}{\lambda_e} = \sqrt{\frac{m_e}{m_p}} = \sqrt{\frac{1}{2000}} = \frac{1}{\sqrt{400 \times 5}} = \frac{1}{20\sqrt{5}}\]
+Therefore:
+\[\lambda_p = \frac{\lambda_e}{20\sqrt{5}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the proton is much heavier, it acquires greater momentum at the same kinetic energy, resulting in a shorter de Broglie wavelength (\(\lambda_p &lt; \lambda_e\)). Thus, \(\lambda_p = \frac{\lambda_e}{20\sqrt{5}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\lambda_p = 2000\lambda_e\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\lambda_p = \frac{\lambda_e}{2000}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\lambda_p = 20\sqrt{5}\lambda_e\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\lambda_p = \frac{\lambda_e}{20\sqrt{5}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q23 - Angular velocity of electron in Bohr orbit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>To which of the following the angular velocity of the electron in the \(n\)-th Bohr orbit is proportional?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In the Bohr model of the hydrogen atom, the orbital radius and speed of an electron in the \(n\)-th stationary orbit depend on the principal quantum number \(n\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>For the \(n\)-th Bohr orbit:
+1. Radius \(r_n \propto n^2\)
+2. Speed \(v_n \propto \frac{1}{n}\)</p>
+<p><strong>Step 3: Application</strong><br/>The angular velocity \(\omega_n\) of the electron in a circular orbit of radius \(r_n\) with speed \(v_n\) is:
+\[\omega_n = \frac{v_n}{r_n} \propto \frac{1/n}{n^2} = \frac{1}{n^3}\]</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The angular velocity of the electron in the \(n\)-th Bohr orbit is proportional to \(\frac{1}{n^3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{n^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{n^{3/2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{n^3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q24 - Current through Zener diode in voltage divider</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the circuit shown, what will be the current through the \(6\text{ V}\) zener?</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="10 V DC source with 1 kOhm series resistor, 1 kOhm load resistor, and 6 V Zener diode in parallel across AB" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Supply voltage, \(V_{\text{in}} = 10\text{ V}\).
+Series resistor, \(R_s = 1\text{ k}\Omega\).
+Load resistor across \(AB\), \(R_L = 1\text{ k}\Omega\).
+Zener breakdown voltage, \(V_Z = 6\text{ V}\), connected in reverse bias across \(AB\) (cathode at \(A\), anode at \(B\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The Zener diode is ideal: it conducts zero current when the reverse voltage across it is less than \(V_Z = 6\text{ V}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First, check whether the Zener diode enters breakdown by calculating the open-circuit voltage \(V_{AB}\) across the load resistor \(R_L\) using the voltage divider rule (assuming the Zener branch is open):
+\[V_{AB} = V_{\text{in}} \cdot \frac{R_L}{R_s + R_L}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate \(V_{AB}\):
+\[V_{AB} = 10\text{ V} \times \frac{1\text{ k}\Omega}{1\text{ k}\Omega + 1\text{ k}\Omega} = 10\text{ V} \times \frac{1}{2} = 5\text{ V}\]
+Compare \(V_{AB}\) with \(V_Z\):
+Since \(V_{AB} = 5\text{ V} &lt; V_Z = 6\text{ V}\), the reverse voltage across the Zener diode is insufficient to cause Zener breakdown. Hence, the Zener diode acts as an open circuit.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because the Zener diode is below its breakdown voltage and is reverse-biased, no current flows through it. Therefore, the current through the \(6\text{ V}\) zener is zero.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\text{ mA}\), from \(A\) to \(B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\text{ mA}\), from \(A\) to \(B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\text{ mA}\), from \(B\) to \(A\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Zero</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q25 - Boolean identity using De Morgan's theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Each of the two inputs \(A\) and \(B\) can assume values either \(0\) or \(1\). Then which of the following will be equal to \(\overline{A} \cdot \overline{B}\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Boolean algebra obeys De Morgan's laws, which relate logical conjunction (AND), disjunction (OR), and negation (NOT).</p>
+<p><strong>Step 2: Evaluation</strong><br/>According to De Morgan's first theorem, the complement of a logical sum (OR) equals the logical product (AND) of the individual complements:
+\[\overline{A + B} = \overline{A} \cdot \overline{B}\]</p>
+<p><strong>Step 3: Application</strong><br/>Checking with a truth table for \((A, B) \in \{0, 1\}^2\):
+- When \(A = 0, B = 0\): \(\overline{A}\cdot\overline{B} = 1\cdot 1 = 1\), and \(\overline{A+B} = \overline{0} = 1\).
+- For any other combination where at least one input is \(1\): \(\overline{A}\cdot\overline{B} = 0\), and \(\overline{A+B} = \overline{1} = 0\).
+This confirms the NOR gate equivalence.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The expression \(\overline{A} \cdot \overline{B}\) is equal to \(\overline{A + B}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A + B\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\overline{A + B}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\overline{A \cdot B}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\overline{A} + \overline{B}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q26 - Dimensional formula for mechanical impulse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The correct dimensional formula for impulse is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Impulse is defined as the product of average force and the time interval for which it acts, and by the impulse-momentum theorem it equals the change in linear momentum.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Using \(\text{Impulse} = \text{Force} \times \text{Time}\):
+- Dimensions of Force: \([F] = [M L T^{-2}]\)
+- Dimensions of Time: \([t] = [T]\)</p>
+<p><strong>Step 3: Application</strong><br/>Multiplying the dimensions:
+\[[\text{Impulse}] = [M L T^{-2}] \times [T] = [M L T^{-1}]\]
+Alternatively, using change in momentum \(\Delta p = m\Delta v\): \([M] \times [L T^{-1}] = [M L T^{-1}]\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The dimensional formula for impulse is \(MLT^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(ML^2T^{-2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(MLT^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(ML^2T^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(MLT^{-2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q27 - Maximum percentage error in cube density</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The density of the material of a cube can be estimated by measuring its mass and the length of one of its sides. If the maximum error in the measurement of mass and length are \(0.3\%\) and \(0.2\%\) respectively, the maximum error in the estimation of the density of the cube is approximately</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Maximum percentage error in mass: \(\frac{\Delta M}{M} \times 100\% = 0.3\%\).
+Maximum percentage error in side length: \(\frac{\Delta L}{L} \times 100\% = 0.2\%\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For small measurement errors, the maximum fractional error in a product or quotient is obtained by adding the absolute values of the fractional errors weighted by their exponents.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The density \(\rho\) of a cube of mass \(M\) and side length \(L\) is:
+\[\rho = \frac{M}{V} = \frac{M}{L^3}\]
+The maximum fractional error in \(\rho\) is:
+\[\frac{\Delta\rho}{\rho} = \frac{\Delta M}{M} + 3\frac{\Delta L}{L}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply by \(100\%\) and substitute the given percentage errors:
+\[\frac{\Delta\rho}{\rho} \times 100\% = \left(\frac{\Delta M}{M} \times 100\%\right) + 3\left(\frac{\Delta L}{L} \times 100\%\right)\]
+\[\frac{\Delta\rho}{\rho} \times 100\% = 0.3\% + 3(0.2\%) = 0.3\% + 0.6\% = 0.9\%\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both contributions are positive because maximum error adds worst-case uncertainties. Therefore, the maximum error in the estimation of the density of the cube is approximately \(0.9\%\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1.1\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.5\%\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.9\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.7\%\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q28 - Acceleration of two masses over pulley</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two weights of the mass \(m_1\) and \(m_2\) (\(&gt; m_1\)) are joined by an inextensible string of negligible mass passing over a fixed frictionless pulley. The magnitude of the acceleration of the loads is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two masses \(m_1\) and \(m_2\) with \(m_2 &gt; m_1\) are connected by a massless inextensible string over a fixed, frictionless pulley.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(m_2 &gt; m_1\), mass \(m_2\) accelerates downward with magnitude \(a\) and mass \(m_1\) accelerates upward with the same magnitude \(a\). The tension \(T\) is uniform throughout the massless string.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton's second law of motion (\(F_{\text{net}} = ma\)) applied to each mass:
+For \(m_2\) (moving downward): \(m_2 g - T = m_2 a\)
+For \(m_1\) (moving upward): \(T - m_1 g = m_1 a\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Add the two equations of motion to eliminate \(T\):
+\[(m_2 g - T) + (T - m_1 g) = m_2 a + m_1 a\]
+\[(m_2 - m_1)g = (m_2 + m_1)a\]
+Solve for \(a\):
+\[a = \frac{m_2 - m_1}{m_2 + m_1}g\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(m_2 = m_1\), \(a = 0\) (equilibrium); when \(m_1 \to 0\), \(a \to g\) (free fall). Both limits are physically consistent. Therefore, the magnitude of the acceleration of the loads is \(\frac{m_2 - m_1}{m_2 + m_1}g\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{m_2 - m_1}{m_2}g\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{m_1}{m_2 + m_1}g\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{m_2 - m_1}{m_2 + m_1}g\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q29 - Displacement under constant power engine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A body starts from rest, under the action of an engine working at a constant power and moves along a straight line. The displacement \(S\) is given as a function of time (\(t\)) as</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A body of mass \(m\) starts from rest (\(v = 0, S = 0\) at \(t = 0\)) and moves along a straight line under a constant power \(P\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion is one-dimensional along the positive direction, with no resistive or dissipative forces.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the work-energy theorem, the rate of change of kinetic energy equals the power delivered:
+\[P = \frac{dK}{dt} \implies K(t) = \frac{1}{2}mv^2 = Pt\]
+Velocity is the time derivative of displacement: \(v = \frac{dS}{dt}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\frac{1}{2}mv^2 = Pt\):
+\[v(t) = \sqrt{\frac{2P}{m}}\, t^{1/2}\]
+Integrate with respect to time \(t\) from \(0\) to \(t\):
+\[S(t) = \int_0^t \sqrt{\frac{2P}{m}}\, t^{1/2}\, dt = \sqrt{\frac{2P}{m}} \cdot \frac{t^{3/2}}{3/2} = \frac{2}{3}\sqrt{\frac{2P}{m}}\, t^{3/2}\]
+Letting \(a = \frac{2}{3}\sqrt{\frac{2P}{m}}\) (a constant):
+\[S = a t^{3/2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), \(S = 0\) and \(v = \frac{dS}{dt} = 0\), satisfying the initial conditions. Therefore, \(S = a t^{3/2}\), where \(a\) is a constant.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S = at + bt^2\), \(a, b\) are constants</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S = bt^2\), \(b\) is a constant</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(S = at^{3/2}\), \(a\) is a constant</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S = at\), \(a\) is a constant</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q30 - Separation between two oppositely projected particles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two particles are simultaneously projected in the horizontal direction from a point \(P\) at a certain height. The initial velocities of the particles are oppositely directed to each other and have magnitude \(v\) each. The separation between the particles at a time when their position vectors (drawn from the point \(P\)) are mutually perpendicular, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two particles are projected simultaneously from point \(P\) with horizontal velocities \(+v\hat{i}\) and \(-v\hat{i}\) respectively, under uniform downward gravitational acceleration \(-g\hat{j}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take point \(P\) as the origin \((0, 0)\), with \(+x\) horizontal to the right and \(+y\) vertically upward. Air resistance is neglected.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Position vector of a projectile at time \(t\):
+\[\vec{r}(t) = \vec{u}t + \frac{1}{2}\vec{g}t^2\]
+Two vectors \(\vec{r}_1\) and \(\vec{r}_2\) are mutually perpendicular when their dot product is zero:
+\[\vec{r}_1 \cdot \vec{r}_2 = 0\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At time \(t\), the position vectors of the two particles from \(P\) are:
+\[\vec{r}_1 = (vt)\hat{i} - \left(\frac{1}{2}gt^2\right)\hat{j}\]
+\[\vec{r}_2 = (-vt)\hat{i} - \left(\frac{1}{2}gt^2\right)\hat{j}\]
+Set \(\vec{r}_1 \cdot \vec{r}_2 = 0\):
+\[(vt)(-vt) + \left(-\frac{1}{2}gt^2\right)\left(-\frac{1}{2}gt^2\right) = 0\]
+\[-v^2 t^2 + \frac{1}{4}g^2 t^4 = 0\]
+For \(t &gt; 0\), divide by \(t^2\):
+\[\frac{1}{4}g^2 t^2 = v^2 \implies t = \frac{2v}{g}\]
+The separation between the two particles at time \(t\) is:
+\[d = |\vec{r}_1 - \vec{r}_2| = |2vt\,\hat{i}| = 2vt = 2v\left(\frac{2v}{g}\right) = \frac{4v^2}{g}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Dimensional check: \(\left[\frac{v^2}{g}\right] = \frac{\text{m}^2\text{ s}^{-2}}{\text{m s}^{-2}} = \text{m}\). Therefore, the separation between the particles is \(\frac{4v^2}{g}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{v^2}{2g}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{v^2}{g}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4v^2}{g}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2v^2}{g}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT2_MCQ_Q31 - Minimum speed to melt colliding ice blocks</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two identical blocks of ice move in opposite directions with equal speed and collide with each other. What will be the minimum speed required to make both the blocks melt completely, if the initial temperatures of the blocks were \(-8^\circ\text{C}\) each?</p><p>(Specific heat of ice is \(2100\text{ J kg}^{-1}\text{K}^{-1}\) and Latent heat of fusion of ice is \(3.36 \times 10^5\text{ J kg}^{-1}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two identical ice blocks, each of mass \(m\), move in opposite directions with equal speed \(v\).
+Initial temperature of each block, \(T_i = -8^\circ\text{C}\).
+Melting point of ice, \(T_f = 0^\circ\text{C}\), so \(\Delta T = 0 - (-8) = 8\text{ K}\).
+Specific heat of ice, \(c = 2100\text{ J kg}^{-1}\text{K}^{-1}\).
+Latent heat of fusion of ice, \(L = 3.36 \times 10^5\text{ J kg}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the minimum required speed, the collision is completely inelastic (the blocks come to rest) and \(100\%\) of the total initial kinetic energy is converted into thermal energy to heat and melt both blocks, with no heat lost to the surroundings.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Total initial kinetic energy of the two blocks:
+\[K_{\text{total}} = \frac{1}{2}mv^2 + \frac{1}{2}mv^2 = mv^2\]
+Total heat required to raise both blocks from \(-8^\circ\text{C}\) to \(0^\circ\text{C}\) and melt them completely:
+\[Q_{\text{total}} = 2m(c\Delta T + L)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating \(K_{\text{total}} = Q_{\text{total}}\):
+\[mv^2 = 2m(c\Delta T + L)\]
+\[v^2 = 2\left[(2100 \times 8) + 3.36 \times 10^5\right]\]
+\[v^2 = 2\left[16800 + 336000\right] = 2 \times 352800 = 705600\text{ m}^2\text{ s}^{-2}\]
+Taking the square root:
+\[v = \sqrt{705600} = \sqrt{70.56 \times 10^4} = 8.4 \times 10^2 = 840\text{ m s}^{-1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(8.4^2 = 70.56\), so \(840^2 = 705600\). Therefore, the minimum speed required is \(840\text{ m s}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(840\text{ m s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(420\text{ m s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8.4\text{ m s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(84\text{ m s}^{-1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT2_MCQ_Q32 - Velocity selector condition in crossed fields</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle with charge \(q\) moves with a velocity \(v\) in a direction perpendicular to the directions of uniform electric and magnetic fields, \(E\) and \(B\) respectively, which are mutually perpendicular to each other. Which one of the following gives the condition for which the particle moves undeflected in its original trajectory?</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Mutually perpendicular axes showing velocity v along x, electric field E along y, and magnetic field B along z" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>As shown in the coordinate diagram, a particle of charge \(q\) moves with velocity \(\vec{v} = v\hat{i}\) along the \(+x\)-axis, in a region with a uniform electric field \(\vec{E} = E\hat{j}\) along the \(+y\)-axis and a uniform magnetic field \(\vec{B} = B\hat{k}\) along the \(+z\)-axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Gravitational force is negligible compared to the electromagnetic forces. The particle is undeflected if the net Lorentz force on it is zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total Lorentz force on a charge \(q\) is:
+\[\vec{F} = q\vec{E} + q(\vec{v} \times \vec{B})\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\vec{v} = v\hat{i}\), \(\vec{E} = E\hat{j}\), and \(\vec{B} = B\hat{k}\):
+\[\vec{F} = qE\hat{j} + q(v\hat{i} \times B\hat{k})\]
+Since \(\hat{i} \times \hat{k} = -\hat{j}\):
+\[\vec{F} = q(E - vB)\hat{j}\]
+For the particle to move undeflected along its original trajectory, \(\vec{F} = \vec{0}\):
+\[q(E - vB) = 0 \implies vB = E \implies v = \frac{E}{B}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Dimensional check: \(\left[\frac{E}{B}\right] = \frac{\text{N C}^{-1}}{\text{N A}^{-1}\text{ m}^{-1}} = \frac{\text{A m}}{\text{C}} = \text{m s}^{-1}\), which is velocity. Therefore, the required condition is \(v = \frac{E}{B}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(v = \frac{E}{B}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v = \frac{B}{E}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v = \sqrt{\frac{E}{B}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v = q\frac{B}{E}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT2_MCQ_Q33 - Charge stored in capacitor from RLC resonance</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A parallel plate capacitor in series with a resistance of \(100\ \Omega\), an inductor of \(20\text{ mH}\) and an AC voltage source of variable frequency shows resonance at a frequency of \(\frac{1250}{\pi}\text{ Hz}\). If this capacitor is charged by a DC voltage source to a voltage \(25\text{ V}\), what amount of charge will be stored in each plate of the capacitor?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Resistance, \(R = 100\ \Omega\).
+Inductance, \(L = 20\text{ mH} = 20 \times 10^{-3}\text{ H}\).
+Resonant frequency, \(f_r = \frac{1250}{\pi}\text{ Hz}\).
+DC charging voltage, \(V = 25\text{ V}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The series \(RLC\) components are ideal. In the DC circuit, the capacitor is fully charged to the steady-state voltage \(V = 25\text{ V}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>At resonance in a series \(RLC\) circuit, the inductive reactance equals the capacitive reactance (\(X_L = X_C\)):
+\[\omega_r = 2\pi f_r = \frac{1}{\sqrt{LC}} \implies C = \frac{1}{\omega_r^2 L}\]
+The magnitude of charge stored on each plate of a capacitor of capacitance \(C\) charged to voltage \(V\) is:
+\[Q = CV\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the resonant angular frequency \(\omega_r\):
+\[\omega_r = 2\pi \left(\frac{1250}{\pi}\text{ Hz}\right) = 2500\text{ rad s}^{-1}\]
+Next, find the capacitance \(C\):
+\[C = \frac{1}{(2500)^2 \times (20 \times 10^{-3})} = \frac{1}{6.25 \times 10^6 \times 2 \times 10^{-2}} = \frac{1}{1.25 \times 10^5} = 8 \times 10^{-6}\text{ F} = 8\ \mu\text{F}\]
+Now calculate the charge stored when charged to \(25\text{ V}\):
+\[Q = CV = (8 \times 10^{-6}\text{ F}) \times 25\text{ V} = 200 \times 10^{-6}\text{ C} = 0.2 \times 10^{-3}\text{ C} = 0.2\text{ mC}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(\frac{1}{2\pi\sqrt{20\times 10^{-3} \times 8\times 10^{-6}}} = \frac{1}{2\pi\sqrt{16\times 10^{-8}}} = \frac{1}{2\pi \times 4 \times 10^{-4}} = \frac{1250}{\pi}\text{ Hz}\). Matches the given resonant frequency. Therefore, the charge stored on each plate is \(0.2\text{ mC}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.2\ \mu\text{C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\text{ mC}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.2\text{ mC}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.2\text{ C}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT2_MCQ_Q34 - Energy dissipated during charging of capacitor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A capacitor of capacitance \(C\) is connected in series with a resistance \(R\) and a DC source of emf \(E\) through a key. The capacitor starts charging when the key is closed. By the time the capacitor has been fully charged, what amount of energy is dissipated in the resistance \(R\)?</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Series RC circuit with capacitor C, resistor R, DC source E, and a switch" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A series \(RC\) circuit consists of an initially uncharged capacitor of capacitance \(C\), a resistor \(R\), an ideal DC source of emf \(E\), and a switch, as shown in the diagram. The switch is closed until the capacitor is fully charged.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The DC source has zero internal resistance and the connecting wires are ideal.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>When fully charged, the potential difference across the capacitor equals \(E\), and the total charge that has flowed through the battery is \(Q = CE\).
+1. Work done by the battery: \(W_b = QE\)
+2. Electrostatic energy stored in the capacitor: \(U_C = \frac{1}{2}CE^2\)
+By conservation of energy, the heat dissipated in the resistor is \(H = W_b - U_C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the work done by the DC source:
+\[W_b = (CE) \cdot E = CE^2\]
+Subtract the energy stored in the capacitor:
+\[H = W_b - U_C = CE^2 - \frac{1}{2}CE^2 = \frac{1}{2}CE^2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that the energy dissipated in \(R\) during complete charging from zero initial charge is \(\frac{1}{2}CE^2\), independent of the value of \(R\). Therefore, the energy dissipated in the resistance \(R\) is \(\frac{1}{2}CE^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}CE^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(CE^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{E^2}{R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+            <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT2_MCQ_Q35 - Maximum temperature rise of water hitting wall</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A horizontal fire hose with a nozzle of cross-sectional area \(\frac{5}{\sqrt{21}} \times 10^{-3}\text{ m}^2\) delivers a cubic metre of water in \(10\text{ s}\). What will be the maximum possible increase in the temperature of water while it hits a rigid wall (neglecting the effect of gravity)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Cross-sectional area of the nozzle, \(A = \frac{5}{\sqrt{21}} \times 10^{-3}\text{ m}^2\).
+Volume of water delivered, \(V = 1\text{ m}^3\) in time \(t = 10\text{ s}\).
+Mechanical equivalent of heat, \(J = 4.2\text{ J cal}^{-1}\), so the specific heat capacity of water is \(s = 1\text{ cal g}^{-1}\text{ K}^{-1} = 4200\text{ J kg}^{-1}\text{ K}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Water is incompressible. For the maximum possible temperature rise, the entire kinetic energy of the water stream is converted into internal thermal energy of the water upon hitting the rigid wall, with no heat lost to the wall or surroundings.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Volume flow rate: \(\frac{V}{t} = A v\), where \(v\) is the speed of the water jet.
+Energy conservation: \(\frac{1}{2}m v^2 = m s \Delta T \implies \Delta T = \frac{v^2}{2s}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the speed \(v\) of the water jet:
+\[v = \frac{V/t}{A} = \frac{1/10}{\frac{5}{\sqrt{21}} \times 10^{-3}} = \frac{0.1 \times \sqrt{21}}{5 \times 10^{-3}} = 20\sqrt{21}\text{ m s}^{-1}\]
+Now compute the maximum temperature increase \(\Delta T\):
+\[\Delta T = \frac{v^2}{2s} = \frac{(20\sqrt{21})^2}{2 \times 4200} = \frac{400 \times 21}{8400} = \frac{8400}{8400} = 1\text{ K} = 1^\circ\text{C}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The numerical values simplify cleanly to \(1\text{ K}\), which corresponds to a \(1^\circ\text{C}\) increase. Therefore, the maximum possible increase in the temperature of water is \(1^\circ\text{C}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1^\circ\text{C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.1^\circ\text{C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^\circ\text{C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.01^\circ\text{C}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

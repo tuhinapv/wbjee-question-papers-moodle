@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q01 - Height of seconds pendulum bob after passing lowest point</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The bob of a swinging seconds pendulum (one whose time period is 2 s) has a small speed \(v_0\) at its lowest point. Its height from this lowest point \(2.25\text{ s}\) after passing through it is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Time period of the seconds pendulum, \(T = 2\text{ s}\). Speed of the bob at its lowest point (mean position) at \(t = 0\) is \(v_0\) (small speed). Time elapsed after passing through the lowest point is \(t = 2.25\text{ s}\). Acceleration due to gravity is \(g\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the speed \(v_0\) is small, the angular amplitude is small and the motion of the pendulum bob is Simple Harmonic Motion (SHM). We take the lowest point as the reference level for zero gravitational potential energy (\(h = 0\)) and \(t = 0\) at this point.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Angular frequency of SHM: \(\omega = \frac{2\pi}{T}\).<br/>Velocity as a function of time when starting from the mean position: \(v(t) = v_0 \cos(\omega t)\).<br/>Conservation of mechanical energy between the lowest point and height \(h\): \(\frac{1}{2}mv_0^2 = \frac{1}{2}mv^2 + mgh\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the angular frequency:<br/>\(\omega = \frac{2\pi}{2} = \pi\text{ rad s}^{-1}\).<br/>Next, find the phase at \(t = 2.25\text{ s}\):<br/>\(\omega t = \pi \times 2.25 = 2.25\pi = 2\pi + \frac{\pi}{4}\).<br/>Substitute into the velocity equation:<br/>\(v = v_0 \cos\left(2\pi + \frac{\pi}{4}\right) = v_0 \cos\left(\frac{\pi}{4}\right) = \frac{v_0}{\sqrt{2}}\).<br/>Now apply conservation of mechanical energy:<br/>\(gh = \frac{1}{2}\left(v_0^2 - v^2\right) = \frac{1}{2}\left(v_0^2 - \frac{v_0^2}{2}\right) = \frac{v_0^2}{4}\).<br/>Therefore, \(h = \frac{v_0^2}{4g}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions of \(\frac{v_0^2}{4g}\) are \(\frac{(\text{L T}^{-1})^2}{\text{L T}^{-2}} = \text{L}\), which matches height. Also, \(0 &lt; \frac{v_0^2}{4g} &lt; \frac{v_0^2}{2g}\), which is physically consistent since the bob is halfway in energy between the mean position and the extreme position. The height is \(\frac{v_0^2}{4g}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{v_0^2}{2g}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{v_0^2}{g}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{v_0^2}{4g}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{9v_0^2}{4g}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:oscillations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q02 - Load position on horizontal bar suspended by steel and brass wires</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A steel and a brass wire, each of length \(50\text{ cm}\) and cross-sectional area \(0.005\text{ cm}^2\) hang from a ceiling and are \(15\text{ cm}\) apart. Lower ends of the wires are attached to a light horizontal bar. A suitable downward load is applied to the bar so that each of the wires extends in length by \(0.1\text{ cm}\). At what distance from the steel wire the load must be applied?</p><p>[Young's modulus of steel is \(2 \times 10^{12}\text{ dynes/cm}^2\) and that of brass is \(1 \times 10^{12}\text{ dynes/cm}^2\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Length of each wire, \(L = 50\text{ cm}\). Cross-sectional area of each wire, \(A = 0.005\text{ cm}^2\). Separation between the wires, \(d = 15\text{ cm}\). Extension in each wire, \(\Delta L = 0.1\text{ cm}\). Young's modulus of steel, \(Y_s = 2 \times 10^{12}\text{ dynes/cm}^2\). Young's modulus of brass, \(Y_b = 1 \times 10^{12}\text{ dynes/cm}^2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The horizontal bar is light (massless) and remains horizontal in static equilibrium under the action of the two upward wire tensions \(T_s\) (steel) and \(T_b\) (brass) and the downward load \(W\) applied at a distance \(x\) from the steel wire (and hence \(15 - x\) from the brass wire).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Hooke's law for tensile stress and strain: \(T = Y A \frac{\Delta L}{L}\).<br/>Condition for rotational equilibrium about the point of application of the load: \(\sum \tau = 0 \implies T_s x = T_b (d - x)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(L\), \(A\), and \(\Delta L\) are identical for both wires, the ratio of tensions is:<br/>\(\frac{T_s}{T_b} = \frac{Y_s}{Y_b} = \frac{2 \times 10^{12}}{1 \times 10^{12}} = 2 \implies T_s = 2T_b\).<br/>Applying rotational equilibrium about the load application point:<br/>\(T_s x = T_b (15 - x)\).<br/>Substitute \(T_s = 2T_b\):<br/>\(2T_b x = T_b (15 - x)\)<br/>\(2x = 15 - x\)<br/>\(3x = 15 \implies x = 5\text{ cm}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since steel has twice the Young's modulus of brass, it bears twice the tension for the same extension, so the load must be placed closer to the steel wire at one-third of the \(15\text{ cm}\) span. The distance from the steel wire is \(5\text{ cm}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(7.5\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\text{ cm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:elasticity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q03 - Graph of terminal velocity versus liquid viscosity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following diagrams correctly shows the relation between the terminal velocity \(V_T\) of a spherical body falling in a liquid and viscosity \(\eta\) of the liquid?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>When a small spherical body falls through a viscous liquid, it attains a constant terminal velocity \(V_T\) when the net downward force (weight minus buoyant force) balances the upward viscous drag force.</p>
+      <p><strong>Step 2: Mathematical Relationship</strong><br/>According to Stokes' law, the terminal velocity of a sphere of radius \(r\) and density \(\rho\) falling in a fluid of density \(\sigma\) and coefficient of viscosity \(\eta\) is given by:<br/>\(V_T = \frac{2 r^2 (\rho - \sigma) g}{9 \eta}\).</p>
+      <p><strong>Step 3: Graphical Evaluation</strong><br/>For a given sphere and liquid densities, \(V_T\) is inversely proportional to \(\eta\), that is, \(V_T \propto \frac{1}{\eta}\). A plot of \(V_T\) on the vertical axis against \(\eta\) on the horizontal axis is a rectangular hyperbola in the first quadrant, where \(V_T\) decreases monotonically as \(\eta\) increases.</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>The diagram showing a hyperbolic curve with \(V_T\) decreasing as \(\eta\) increases correctly represents the relation between terminal velocity and viscosity.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Graph of terminal velocity vs viscosity rising and flattening" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Graph of terminal velocity vs viscosity as a straight line through origin" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Graph of terminal velocity vs viscosity as a decreasing hyperbola" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Graph of terminal velocity vs viscosity rising steeply" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:fluid-mechanics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q04 - Area of closed curve in cyclic thermodynamic process</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="P-V diagram of cyclic process abca" /></p><p>An ideal gas undergoes the cyclic process \(abca\) as shown in the given P-V diagram. It rejects \(50\text{ J}\) of heat during \(ab\) and absorbs \(80\text{ J}\) of heat during \(ca\). During \(bc\), there is no transfer of heat and \(40\text{ J}\) of work is done by the gas. What should be the area of the closed curve \(abca\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Heat rejected during process \(ab\): \(Q_{ab} = -50\text{ J}\).<br/>Heat absorbed during process \(ca\): \(Q_{ca} = +80\text{ J}\).<br/>Heat transfer during process \(bc\): \(Q_{bc} = 0\text{ J}\) (adiabatic).<br/>Work done by the gas during \(bc\): \(W_{bc} = +40\text{ J}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard thermodynamic sign convention where heat absorbed by the gas is positive (\(Q &gt; 0\)), heat rejected is negative (\(Q &lt; 0\)), and work done by the gas is positive (\(W &gt; 0\)). For a complete cyclic process, the initial and final states are identical.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First law of thermodynamics: \(\Delta U = Q - W\).<br/>For any cyclic process, the net change in internal energy is zero: \(\Delta U_{\text{cycle}} = 0\), so \(W_{\text{net}} = Q_{\text{net}}\).<br/>On a \(P\)-\(V\) diagram, the magnitude of the net work done in a cycle equals the area enclosed by the closed loop.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the net heat supplied to the gas over the complete cycle \(abca\):<br/>\(Q_{\text{net}} = Q_{ab} + Q_{bc} + Q_{ca}\)<br/>\(Q_{\text{net}} = -50\text{ J} + 0\text{ J} + 80\text{ J} = 30\text{ J}\).<br/>Using \(\Delta U_{\text{cycle}} = 0\):<br/>\(W_{\text{net}} = Q_{\text{net}} = 30\text{ J}\).<br/>Therefore, the area enclosed by the closed curve \(abca\) is \(30\text{ J}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The net work done in a cyclic process depends only on the net heat exchanged over the full cycle. The area of the closed curve \(abca\) is \(30\text{ J}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(30\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(40\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(90\text{ J}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q05 - Equilibrium position of movable partition between two ideal gases</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Rectangular container AB of length 5 m divided by movable partition P" /></p><p>A container AB in the shape of a rectangular parallelepiped of length \(5\text{ m}\) is divided internally by a movable partition P as shown in the figure. The left compartment is filled with a given mass of an ideal gas of molar mass \(32\) while the right compartment is filled with an equal mass of another ideal gas of molar mass \(18\) at same temperature. What will be the distance of P from the left wall A when equilibrium is established?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Total length of the container, \(L = 5\text{ m}\). Molar mass of the gas in the left compartment, \(M_1 = 32\). Molar mass of the gas in the right compartment, \(M_2 = 18\). Both gases have equal mass \(m\) and are at the same temperature \(T\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the uniform cross-sectional area of the container be \(A\), and let the distance of the movable partition P from the left wall A at equilibrium be \(x\). Then the length of the right compartment is \(5 - x\). At mechanical equilibrium, the pressures on both sides of the frictionless movable partition are equal (\(P_1 = P_2 = P\)).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Ideal gas equation: \(PV = nRT\), where \(n = \frac{m}{M}\) is the number of moles.<br/>Volume of each compartment: \(V_1 = Ax\) and \(V_2 = A(5 - x)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since pressure \(P\) and temperature \(T\) are the same for both compartments:<br/>\(\frac{V_1}{V_2} = \frac{n_1}{n_2}\).<br/>Substitute \(n_1 = \frac{m}{M_1}\) and \(n_2 = \frac{m}{M_2}\):<br/>\(\frac{Ax}{A(5 - x)} = \frac{m/32}{m/18} = \frac{18}{32} = \frac{9}{16}\).<br/>Cross-multiplying gives:<br/>\(16x = 9(5 - x)\)<br/>\(16x = 45 - 9x\)<br/>\(25x = 45 \implies x = \frac{45}{25} = 1.8\text{ m}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since the left gas has a higher molar mass, it has fewer moles for the same mass and therefore occupies a smaller volume at the same pressure and temperature, so \(x &lt; 2.5\text{ m}\). The distance of P from the left wall A is \(1.8\text{ m}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2.5\text{ m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1.8\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3.2\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2.1\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:kinetic-theory-of-gases</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q06 - Specific heat of metallic block using calorimetry</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When \(100\text{ g}\) of boiling water at \(100\ ^\circ\text{C}\) is added into a calorimeter containing \(300\text{ g}\) of cold water at \(10\ ^\circ\text{C}\), temperature of the mixture becomes \(20\ ^\circ\text{C}\). Then a metallic block of mass \(1\text{ kg}\) at \(10\ ^\circ\text{C}\) is dipped into the mixture in the calorimeter. After reaching thermal equilibrium, the final temperature becomes \(19\ ^\circ\text{C}\). What is the specific heat of the metal in C.G.S. unit?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>First mixing: mass of hot water \(m_1 = 100\text{ g}\) at \(100\ ^\circ\text{C}\); mass of cold water \(m_2 = 300\text{ g}\) at \(10\ ^\circ\text{C}\); equilibrium temperature \(T_1 = 20\ ^\circ\text{C}\).<br/>Second mixing: mass of metallic block \(m_m = 1\text{ kg} = 1000\text{ g}\) at \(10\ ^\circ\text{C}\); initial temperature of mixture and calorimeter is \(20\ ^\circ\text{C}\); final equilibrium temperature \(T_2 = 19\ ^\circ\text{C}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No heat is lost to the surroundings. The specific heat of water in C.G.S. units is \(s_w = 1\text{ cal g}^{-1}\ ^\circ\text{C}^{-1}\). Let \(W\) be the water equivalent of the calorimeter in grams, initially at \(10\ ^\circ\text{C}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Principle of calorimetry: \(\text{Heat lost} = \text{Heat gained}\), where \(Q = m s \Delta T\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the first mixing, equate heat lost by boiling water to heat gained by cold water and calorimeter:<br/>\(100 \times 1 \times (100 - 20) = (300 + W) \times 1 \times (20 - 10)\)<br/>\(8000 = (300 + W) \times 10\)<br/>\(300 + W = 800 \implies W = 500\text{ g}\).<br/>Now the total water in the calorimeter is \(100\text{ g} + 300\text{ g} = 400\text{ g}\), so the total water equivalent of the water and calorimeter together is \(400 + 500 = 900\text{ g}\).<br/>From the second mixing, equate heat lost by the water and calorimeter to heat gained by the metallic block:<br/>\(900 \times 1 \times (20 - 19) = 1000 \times s_m \times (19 - 10)\)<br/>\(900 = 9000 s_m \implies s_m = \frac{900}{9000} = 0.1\text{ cal g}^{-1}\ ^\circ\text{C}^{-1}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The value \(0.1\text{ cal g}^{-1}\ ^\circ\text{C}^{-1}\) is typical for metals (close to iron/copper). The specific heat of the metal in C.G.S. units is \(0.1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.01\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.09\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:calorimetry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q01 - Condition for unique solution of linear system</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Under which of the following condition(s) does(do) the system of equations</p><p>\[\begin{pmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & (a-4) \end{pmatrix} \begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} 6 \\ 4 \\ a \end{pmatrix}\]</p><p>possess(es) unique solution?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a system of three linear equations in three unknowns \(x, y, z\) in matrix form \(AX = B\), where the coefficient matrix is \(A = \begin{pmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & a-4 \end{pmatrix}\) and the constant column vector is \(B = \begin{pmatrix} 6 \\ 4 \\ a \end{pmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The parameter \(a\) is a real number, and standard matrix multiplication and determinant rules over \(\mathbb{R}\) apply.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A system of linear equations \(AX = B\) with a square coefficient matrix \(A\) possesses a unique solution if and only if \(A\) is non-singular, i.e., \(\det(A) \neq 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the determinant of \(A\):<br/>\[\det(A) = \begin{vmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & a-4 \end{vmatrix}\]<br/>Applying the row operation \(R_3 \to R_3 - R_1\):<br/>\[\det(A) = \begin{vmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 0 & 0 & a-8 \end{vmatrix}\]<br/>Expanding along the third row:<br/>\[\det(A) = (a - 8)(1 \cdot 1 - 2 \cdot 2) = (a - 8)(1 - 4) = -3(a - 8)\]<br/>For a unique solution, we require \(\det(A) \neq 0\):<br/>\[-3(a - 8) \neq 0 \implies a - 8 \neq 0 \implies a \neq 8\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(a = 8\), the third row of \(A\) becomes identical to the first row, making \(\det(A) = 0\) and preventing a unique solution. For any \(a \neq 8\), \(\det(A) \neq 0\) and \(A^{-1}\) exists. Thus, the system possesses a unique solution for \(a \neq 8\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\forall a \in \mathbb{R}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(a = 8\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>for all integral values of \(a\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(a \neq 8\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:system-of-linear-equations</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q02 - Coefficient of x in polynomial determinant</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ x-1 & x^2 & (x+1)^3 \\ x & (x+1)^2 & (x+2)^3 \end{vmatrix}\), then coefficient of \(x\) in \(\Delta(x)\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a \(3 \times 3\) determinant whose entries are polynomials in \(x\):<br/>\[\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ x-1 & x^2 & (x+1)^3 \\ x & (x+1)^2 & (x+2)^3 \end{vmatrix}\]<br/>We need to find the coefficient of \(x\) in the polynomial expansion of \(\Delta(x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Row operations that add a multiple of one row to another leave the value of the determinant unchanged.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using elementary row operations \(R_i \to R_i - R_j\) simplifies the polynomial entries before expansion, reducing algebraic complexity.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply \(R_3 \to R_3 - R_2\) and \(R_2 \to R_2 - R_1\):<br/>\[\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ 1 & 2x-1 & 3x^2+3x+1 \\ 1 & 2x+1 & 3x^2+9x+7 \end{vmatrix}\]<br/>Now apply \(R_3 \to R_3 - R_2\):<br/>\[\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ 1 & 2x-1 & 3x^2+3x+1 \\ 0 & 2 & 6x+6 \end{vmatrix}\]<br/>Expanding along the first column:<br/>\[\Delta(x) = (x-2)\left[(2x-1)(6x+6) - 2(3x^2+3x+1)\right] - 1\left[(x-1)^2(6x+6) - 2x^3\right]\]<br/>Simplify the first bracket:<br/>\[(2x-1)(6x+6) - 2(3x^2+3x+1) = (12x^2 + 6x - 6) - (6x^2 + 6x + 2) = 6x^2 - 8\]<br/>So the first term is \((x-2)(6x^2 - 8) = 6x^3 - 12x^2 - 8x + 16\), which has an \(x\)-coefficient of \(-8\).<br/>In the second term, \(-[(x^2 - 2x + 1)(6x + 6) - 2x^3]\), the \(x\)-term inside \((x^2 - 2x + 1)(6x + 6)\) is \(6x - 12x = -6x\). With the leading minus sign, this contributes \(+6x\).<br/>Adding both contributions gives the total coefficient of \(x\) as \(-8 + 6 = -2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, evaluating \(\Delta'(0)\) via column/row differentiation yields \(-17 - 2 + 17 = -2\). Thus, the coefficient of \(x\) in \(\Delta(x)\) is \(-2\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(2\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(-2\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(3\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(-4\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:properties-of-determinants</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q03 - Sum of diagonal entries of matrix power</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(A = \begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix}\) and \(A^{2018} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}\), then \((a + d)\) equals</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(2 \times 2\) upper triangular matrix \(A = \begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix}\) and \(A^{2018} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}\), where \(i = \sqrt{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard complex number arithmetic applies, where \(i^2 = -1\) and \(i^4 = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \(n\)-th power of an upper triangular matrix \(\begin{pmatrix} \lambda_1 & k \\ 0 & \lambda_2 \end{pmatrix}\) is also upper triangular with diagonal entries \(\lambda_1^n\) and \(\lambda_2^n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(A\) is upper triangular with diagonal entries \(1\) and \(i\), for any positive integer \(n\):<br/>\[A^n = \begin{pmatrix} 1^n & b_n \\ 0 & i^n \end{pmatrix}\]<br/>For \(n = 2018\), we have \(a = 1^{2018} = 1\) and \(d = i^{2018}\).<br/>Divide \(2018\) by \(4\):<br/>\[2018 = 4 \times 504 + 2\]<br/>Therefore:<br/>\[i^{2018} = (i^4)^{504} \cdot i^2 = 1^{504} \cdot (-1) = -1\]<br/>Summing the diagonal entries:<br/>\[a + d = 1 + (-1) = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Verifying small powers: \(A^2 = \begin{pmatrix} 1 & 1+i \\ 0 & -1 \end{pmatrix}\), \(A^4 = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = I\). Thus \(A^{2018} = A^{2016} A^2 = I \cdot A^2 = A^2\), whose trace is \(1 + (-1) = 0\). The value of \((a + d)\) is \(0\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(1 + i\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(0\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(2\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(2018\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:powers-of-matrices</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q04 - Injectivity of composed mapping and components</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S, T, U\) be three non-void sets and \(f : S \rightarrow T\), \(g : T \rightarrow U\) and composed mapping \(g \circ f : S \rightarrow U\) be defined. Let \(g \circ f\) be injective mapping. Then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A mapping \(h : X \to Y\) is injective (one-one) if for all \(x_1, x_2 \in X\), \(h(x_1) = h(x_2) \implies x_1 = x_2\). The composed mapping \(g \circ f : S \to U\) is defined by \((g \circ f)(x) = g(f(x))\) for all \(x \in S\).</p><p><strong>Step 2: Evaluation</strong><br/>Suppose \(x_1, x_2 \in S\) satisfy \(f(x_1) = f(x_2)\). Applying the function \(g\) to both sides gives \(g(f(x_1)) = g(f(x_2))\), which means \((g \circ f)(x_1) = (g \circ f)(x_2)\). Since \(g \circ f\) is given to be injective, it follows that \(x_1 = x_2\). Therefore, \(f\) must be injective.</p><p><strong>Step 3: Application</strong><br/>To check whether \(g\) must be injective, consider a counterexample: let \(S = \{1\}\), \(T = \{1, 2\}\), \(U = \{1\}\), with \(f(1) = 1\) and \(g(1) = g(2) = 1\). Here \(g \circ f : S \to U\) maps \(1 \mapsto 1\), which is injective, even though \(g\) is not injective. Thus, \(g\) is not necessarily injective.</p><p><strong>Step 4: Final Conclusion</strong><br/>Whenever the composition \(g \circ f\) is injective, the inner mapping \(f\) is obviously injective, while \(g\) need not be injective.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(f, g\) both are injective.</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>neither \(f\) nor \(g\) is injective.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(f\) is obviously injective.</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(g\) is obviously injective.</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:composition-of-functions</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q05 - Finding unknown entry in adjoint matrix</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(p = \begin{bmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{bmatrix}\) is the adjoint of the \(3 \times 3\) matrix \(A\) and \(\det A = 4\), then \(\alpha\) is equal to</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(p = \operatorname{adj}(A) = \begin{bmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{bmatrix}\), where \(A\) is a \(3 \times 3\) matrix with \(\det A = 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard determinant properties for square matrices of order \(n = 3\) apply.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any \(n \times n\) matrix \(A\), the determinant of its adjoint satisfies:<br/>\[\det(\operatorname{adj} A) = (\det A)^{n-1}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(n = 3\) and \(\det A = 4\):<br/>\[\det(p) = (\det A)^{3-1} = 4^2 = 16\]<br/>Now compute \(\det(p)\) by expanding along the first row:<br/>\[\det(p) = \begin{vmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{vmatrix} = 1(3 \cdot 4 - 3 \cdot 4) - \alpha(1 \cdot 4 - 3 \cdot 2) + 3(1 \cdot 4 - 3 \cdot 2)\]<br/>\[\det(p) = 1(0) - \alpha(4 - 6) + 3(4 - 6) = 2\alpha - 6\]<br/>Equating \(\det(p)\) to \(16\):<br/>\[2\alpha - 6 = 16 \implies 2\alpha = 22 \implies \alpha = 11\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(\alpha = 11\) back gives \(\det(p) = 2(11) - 6 = 16 = 4^2\), confirming the result. Thus, \(\alpha = 11\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(4\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(11\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(5\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:adjoint-of-a-matrix</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q06 - Possible values of x for mutually exclusive events</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>\(A, B, C\) are mutually exclusive events such that \(P(A) = \frac{3x+1}{3}\), \(P(B) = \frac{1-x}{4}\) and \(P(C) = \frac{1-2x}{2}\). Then the set of possible values of \(x\) are in</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A, B, C\) are mutually exclusive events with probabilities \(P(A) = \frac{3x+1}{3}\), \(P(B) = \frac{1-x}{4}\), and \(P(C) = \frac{1-2x}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All probabilities must satisfy the fundamental axioms of probability over a sample space.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any event \(E\), \(0 \le P(E) \le 1\). Furthermore, for mutually exclusive events \(A, B, C\), \(P(A \cup B \cup C) = P(A) + P(B) + P(C)\), so \(0 \le P(A) + P(B) + P(C) \le 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply \(0 \le P(E) \le 1\) to each event:<br/>1. \(0 \le \frac{3x+1}{3} \le 1 \implies 0 \le 3x+1 \le 3 \implies -\frac{1}{3} \le x \le \frac{2}{3}\).<br/>2. \(0 \le \frac{1-x}{4} \le 1 \implies 0 \le 1-x \le 4 \implies -3 \le x \le 1\).<br/>3. \(0 \le \frac{1-2x}{2} \le 1 \implies 0 \le 1-2x \le 2 \implies -\frac{1}{2} \le x \le \frac{1}{2}\).<br/>Now apply \(0 \le P(A) + P(B) + P(C) \le 1\):<br/>\[P(A) + P(B) + P(C) = \frac{3x+1}{3} + \frac{1-x}{4} + \frac{1-2x}{2} = \frac{4(3x+1) + 3(1-x) + 6(1-2x)}{12} = \frac{13 - 3x}{12}\]<br/>Thus:<br/>\[0 \le \frac{13 - 3x}{12} \le 1 \implies 0 \le 13 - 3x \le 12 \implies 1 \le 3x \le 13 \implies \frac{1}{3} \le x \le \frac{13}{3}\]<br/>Taking the intersection of all four intervals:<br/>\[x \in \left[-\frac{1}{3}, \frac{2}{3}\right] \cap [-3, 1] \cap \left[-\frac{1}{2}, \frac{1}{2}\right] \cap \left[\frac{1}{3}, \frac{13}{3}\right] = \left[\frac{1}{3}, \frac{1}{2}\right]\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \frac{1}{3}\), \(P(A) = \frac{2}{3}, P(B) = \frac{1}{6}, P(C) = \frac{1}{6}\), which sum to \(1\). At \(x = \frac{1}{2}\), \(P(A) = \frac{5}{6}, P(B) = \frac{1}{8}, P(C) = 0\), which sum to \(\frac{23}{24} \le 1\). Hence, the set of possible values of \(x\) is \(\left[\frac{1}{3}, \frac{1}{2}\right]\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\([0, 1]\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\left[\frac{1}{3}, \frac{1}{2}\right]\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\left[\frac{1}{3}, \frac{2}{3}\right]\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\left[\frac{1}{3}, \frac{13}{3}\right]\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:mutually-exclusive-events</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q07 - Probability of non-zero binary 2x2 determinant</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A determinant is chosen at random from the set of all determinants of order 2 with elements 0 or 1 only. The probability that the determinant chosen is non-zero is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We consider all \(2 \times 2\) determinants \(\Delta = \begin{vmatrix} a & b \\ c & d \end{vmatrix}\) where each entry \(a, b, c, d \in \{0, 1\}\). One determinant is chosen uniformly at random.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each of the 4 positions can independently take 2 values, so all outcomes are equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The value of the determinant is \(\Delta = ad - bc\). The probability of an event is the ratio of the number of favourable outcomes to the total number of equally likely outcomes.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The total number of \(2 \times 2\) determinants with entries from \(\{0, 1\}\) is \(2^4 = 16\).<br/>Since \(a, b, c, d \in \{0, 1\}\), both \(ad\) and \(bc\) can only be \(0\) or \(1\). Thus, \(ad - bc \neq 0\) occurs in exactly two mutually exclusive cases:<br/>Case 1: \(ad = 1\) and \(bc = 0\). Here \(a = 1, d = 1\) (1 way), while \((b, c)\) can be \((0,0), (0,1),\) or \((1,0)\) (3 ways). This gives \(1 \times 3 = 3\) determinants.<br/>Case 2: \(ad = 0\) and \(bc = 1\). Here \(b = 1, c = 1\) (1 way), while \((a, d)\) can be \((0,0), (0,1),\) or \((1,0)\) (3 ways). This gives \(1 \times 3 = 3\) determinants.<br/>Total number of non-zero determinants \(= 3 + 3 = 6\).<br/>Therefore, the required probability is:<br/>\[P(\Delta \neq 0) = \frac{6}{16} = \frac{3}{8}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The probability lies in \((0, 1)\) and accounts for all \(6\) non-zero cases out of \(16\). Thus, the probability is \(\frac{3}{8}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{3}{16}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{3}{8}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{5}{8}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:classical-probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q08 - Injectivity and surjectivity of rational mapping</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For the mapping \(f : \mathbb{R} - \{1\} \rightarrow \mathbb{R} - \{2\}\), given by \(f(x) = \frac{2x}{x-1}\), which of the following is correct?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : A \to B\) is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\) for all \(x_1, x_2 \in A\). It is onto (surjective) if for every \(y \in B\), there exists \(x \in A\) such that \(f(x) = y\).</p><p><strong>Step 2: Evaluation of One-One Property</strong><br/>Let \(x_1, x_2 \in \mathbb{R} - \{1\}\) such that \(f(x_1) = f(x_2)\):<br/>\[\frac{2x_1}{x_1 - 1} = \frac{2x_2}{x_2 - 1} \implies x_1(x_2 - 1) = x_2(x_1 - 1) \implies x_1 x_2 - x_1 = x_1 x_2 - x_2 \implies x_1 = x_2\]<br/>Hence, \(f\) is one-one.</p><p><strong>Step 3: Evaluation of Onto Property</strong><br/>Let \(y \in \mathbb{R} - \{2\}\) be any element in the codomain. Setting \(y = \frac{2x}{x-1}\):<br/>\[yx - y = 2x \implies x(y - 2) = y \implies x = \frac{y}{y - 2}\]<br/>Since \(y \neq 2\), \(x\) is a well-defined real number. Moreover, \(x = \frac{y}{y-2}\) can never equal \(1\) because \(\frac{y}{y-2} = 1 \implies y = y - 2 \implies 0 = -2\), which is impossible. Thus \(x \in \mathbb{R} - \{1\}\) and \(f(x) = y\), so \(f\) is onto.</p><p><strong>Step 4: Final Conclusion</strong><br/>Since \(f\) satisfies both injectivity and surjectivity on the given domain and codomain, \(f\) is both one-one and onto.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(f\) is one-one but not onto</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(f\) is onto but not one-one</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(f\) is neither one-one nor onto</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(f\) is both one-one and onto</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:bijective-functions</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q09 - Fixed point of variable straight line</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the algebraic sum of the distances from the points \((2, 0), (0, 2)\) and \((1, 1)\) to a variable straight line be zero, then the line passes through the fixed point</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three fixed points \(P_1(2, 0)\), \(P_2(0, 2)\), and \(P_3(1, 1)\) are given. The algebraic sum of the perpendicular distances from these three points to a variable straight line is zero.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the equation of the variable straight line be \(ax + by + c = 0\), where \(a, b, c \in \mathbb{R}\) and \(a^2 + b^2 \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The algebraic (signed) perpendicular distance from a point \((x_0, y_0)\) to the line \(ax + by + c = 0\) is given by \(\frac{ax_0 + by_0 + c}{\sqrt{a^2 + b^2}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Setting the sum of the algebraic distances from the three points to zero:<br/>\[\frac{a(2) + b(0) + c}{\sqrt{a^2 + b^2}} + \frac{a(0) + b(2) + c}{\sqrt{a^2 + b^2}} + \frac{a(1) + b(1) + c}{\sqrt{a^2 + b^2}} = 0\]<br/>Multiply through by \(\sqrt{a^2 + b^2}\):<br/>\[(2a + c) + (2b + c) + (a + b + c) = 0\]<br/>\[3a + 3b + 3c = 0 \implies a(1) + b(1) + c = 0\]<br/>This equation shows that the coordinates \((1, 1)\) satisfy \(ax + by + c = 0\) for all \(a, b, c\) meeting the condition.</p><p><strong>Step 5: Check and Final Answer</strong><br/>In general, a line for which the algebraic sum of distances from \(n\) points is zero always passes through their centroid, which here is \(\left(\frac{2+0+1}{3}, \frac{0+2+1}{3}\right) = (1, 1)\). Thus, the fixed point is \((1, 1)\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\((-1, 1)\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\((1, -1)\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\((-1, -1)\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\((1, 1)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:family-of-straight-lines</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q10 - Locus of triangle vertex with constant angle</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The side \(AB\) of \(\triangle ABC\) is fixed and is of length \(2a\) unit. The vertex moves in the plane such that the vertical angle is always constant and is \(\alpha\). Let \(x\)-axis be along \(AB\) and the origin be at \(A\). Then the locus of the vertex is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), the base \(AB\) is fixed with length \(2a\), the origin \(A\) is at \((0, 0)\), and \(B\) lies along the positive \(x\)-axis at \((2a, 0)\). The vertex \(C(x, y)\) moves such that \(\angle ACB = \alpha\) (constant).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Consider the vertex \(C(x, y)\) in the upper half-plane (\(y > 0\)) with \(0 < \alpha < \frac{\pi}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angle \(\theta\) between two lines with slopes \(m_1\) and \(m_2\) satisfies \(\tan \theta = \left|\frac{m_2 - m_1}{1 + m_1 m_2}\right|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The slopes of \(AC\) and \(BC\) are:<br/>\[m_1 = \frac{y}{x}, \quad m_2 = \frac{y}{x - 2a}\]<br/>Since \(C\) is in the upper half-plane, moving from \(BC\) to \(AC\) counterclockwise gives the interior angle \(\alpha\):<br/>\[\tan \alpha = \frac{m_2 - m_1}{1 + m_1 m_2} = \frac{\frac{y}{x - 2a} - \frac{y}{x}}{1 + \frac{y^2}{x(x - 2a)}}\]<br/>Multiply numerator and denominator by \(x(x - 2a)\):<br/>\[\tan \alpha = \frac{y x - y(x - 2a)}{x(x - 2a) + y^2} = \frac{2ay}{x^2 + y^2 - 2ax}\]<br/>Rearranging gives:<br/>\[x^2 + y^2 - 2ax = 2ay \cot \alpha \implies x^2 + y^2 - 2ax - 2ay \cot \alpha = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>This represents a circle passing through \(A(0, 0)\) and \(B(2a, 0)\) with centre \((a, a \cot \alpha)\), where the chord \(AB\) subtends angle \(2\alpha\) at the centre and hence \(\alpha\) at any point on the upper arc. Thus, the locus is \(x^2 + y^2 - 2ax - 2ay \cot \alpha = 0\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(x^2 + y^2 + 2ax \sin \alpha + a^2 \cos \alpha = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(x^2 + y^2 - 2ax - 2ay \cot \alpha = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(x^2 + y^2 - 2ax \cos \alpha - a^2 = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(x^2 + y^2 - ax \sin \alpha - ay \cos \alpha = 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:locus-problems</text></tag>
+      <tag><text>chapter:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_MATHEMATICS_2022_CAT1_Q11 - Maximum value of product of cosines</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \((\cot \alpha_1)(\cot \alpha_2) \dots (\cot \alpha_n) = 1\), \(0 < \alpha_1, \alpha_2, \dots, \alpha_n < \pi/2\), then the maximum value of \((\cos \alpha_1)(\cos \alpha_2) \dots (\cos \alpha_n)\) is given by</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \((\cot \alpha_1)(\cot \alpha_2) \dots (\cot \alpha_n) = 1\) where \(0 < \alpha_i < \frac{\pi}{2}\) for \(i = 1, 2, \dots, n\). We need to maximize \(P = (\cos \alpha_1)(\cos \alpha_2) \dots (\cos \alpha_n)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 < \alpha_i < \frac{\pi}{2}\), both \(\sin \alpha_i > 0\) and \(\cos \alpha_i > 0\), so \(P > 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(\cot \alpha_i = \frac{\cos \alpha_i}{\sin \alpha_i}\) and the double-angle identity \(\sin 2\alpha_i = 2\sin \alpha_i \cos \alpha_i\), together with the bound \(\sin 2\alpha_i \le 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the given condition:<br/>\[\frac{\cos \alpha_1 \cos \alpha_2 \dots \cos \alpha_n}{\sin \alpha_1 \sin \alpha_2 \dots \sin \alpha_n} = 1 \implies \sin \alpha_1 \sin \alpha_2 \dots \sin \alpha_n = \cos \alpha_1 \cos \alpha_2 \dots \cos \alpha_n = P\]<br/>Squaring \(P\):<br/>\[P^2 = (\cos \alpha_1 \cos \alpha_2 \dots \cos \alpha_n)(\sin \alpha_1 \sin \alpha_2 \dots \sin \alpha_n) = \prod_{i=1}^{n} (\sin \alpha_i \cos \alpha_i) = \frac{1}{2^n} \prod_{i=1}^{n} \sin 2\alpha_i\]<br/>Since \(0 < 2\alpha_i < \pi\), we have \(0 < \sin 2\alpha_i \le 1\) for every \(i\), which yields:<br/>\[P^2 \le \frac{1}{2^n} \implies P \le \frac{1}{2^{n/2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equality is achieved when \(\sin 2\alpha_i = 1\), i.e., \(\alpha_1 = \alpha_2 = \dots = \alpha_n = \frac{\pi}{4}\), which satisfies \(\cot(\pi/4) = 1\). Thus, the maximum value of the product is \(\frac{1}{2^{n/2}}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{1}{2^{n/2}}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{1}{2^n}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{1}{2^n}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(1\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:trigonometric-inequalities</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

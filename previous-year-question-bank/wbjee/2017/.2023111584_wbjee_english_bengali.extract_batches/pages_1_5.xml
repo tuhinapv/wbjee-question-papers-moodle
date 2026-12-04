@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_Q01 - Transforming to parallel axes through a point</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Transforming to parallel axes through a point \((p, q)\), the equation \(2x^2 + 3xy + 4y^2 + x + 18y + 25 = 0\) becomes \(2x^2 + 3xy + 4y^2 = 1\). Then</p><hr/><p>অক্ষদ্বয়কে \((p, q)\) বিন্দুগামী সমান্তরাল অক্ষে পরিবর্তন করা হলে \(2x^2 + 3xy + 4y^2 + x + 18y + 25 = 0\) সমীকরণটির পরিবর্তিত আকার হয় \(2x^2 + 3xy + 4y^2 = 1\) । সেক্ষেত্রে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Original equation: \(2x^2 + 3xy + 4y^2 + x + 18y + 25 = 0\).<br/>New origin: \((p, q)\) with axes parallel to the original axes.<br/>Transformed equation: \(2x^2 + 3xy + 4y^2 = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the new coordinates of any point \((x, y)\) be \((X, Y)\), so that \(x = X + p\) and \(y = Y + q\). Since the transformed equation has no first-degree terms in \(X\) and \(Y\), the coefficients of \(X\) and \(Y\) after shifting must be zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a general second-degree equation \(f(x, y) = ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0\), shifting the origin to \((p, q)\) eliminates the linear terms if and only if:<br/>\[\frac{\partial f}{\partial x}\Big|_{(p,q)} = 0 \quad \text{and} \quad \frac{\partial f}{\partial y}\Big|_{(p,q)} = 0\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x, y) = 2x^2 + 3xy + 4y^2 + x + 18y + 25\) partially with respect to \(x\) and \(y\) at \((p, q)\):<br/>\[4p + 3q + 1 = 0 \implies 4p + 3q = -1 \quad \text{--- (1)}\]<br/>\[3p + 8q + 18 = 0 \implies 3p + 8q = -18 \quad \text{--- (2)}\]<br/>Multiplying equation (1) by \(3\) and equation (2) by \(4\):<br/>\[12p + 9q = -3\]<br/>\[12p + 32q = -72\]<br/>Subtracting the first from the second gives:<br/>\[23q = -69 \implies q = -3\]<br/>Substituting \(q = -3\) into equation (1):<br/>\[4p + 3(-3) = -1 \implies 4p - 9 = -1 \implies 4p = 8 \implies p = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the new constant term \(f(2, -3)\):<br/>\[2(2)^2 + 3(2)(-3) + 4(-3)^2 + 2 + 18(-3) + 25 = 8 - 18 + 36 + 2 - 54 + 25 = -1\]<br/>Thus the transformed equation is \(2X^2 + 3XY + 4Y^2 - 1 = 0\), i.e., \(2X^2 + 3XY + 4Y^2 = 1\).<br/>Hence, \(p = 2, q = -3\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>প্রদত্ত সমীকরণ: \(2x^2 + 3xy + 4y^2 + x + 18y + 25 = 0\) ।<br/>নতুন মূলবিন্দু: \((p, q)\), যেখানে নতুন অক্ষদ্বয় মূল অক্ষদ্বয়ের সমান্তরাল।<br/>পরিবর্তিত সমীকরণ: \(2x^2 + 3xy + 4y^2 = 1\) ।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি যেকোনো বিন্দু \((x, y)\)-এর নতুন স্থানাঙ্ক \((X, Y)\), যেখানে \(x = X + p\) এবং \(y = Y + q\) । যেহেতু পরিবর্তিত সমীকরণে \(X\) ও \(Y\)-এর কোনো একঘাত পদ নেই, তাই অক্ষ পরিবর্তনের পর \(X\) ও \(Y\)-এর সহগ শূন্য হবে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একটি সাধারণ দ্বিঘাত সমীকরণ \(f(x, y) = 0\)-এর মূলবিন্দু \((p, q)\)-তে স্থানান্তরিত করলে একঘাত পদগুলি অপসারিত হয় যদি এবং কেবল যদি:<br/>\[\frac{\partial f}{\partial x}\Big|_{(p,q)} = 0 \quad \text{এবং} \quad \frac{\partial f}{\partial y}\Big|_{(p,q)} = 0\]</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(f(x, y) = 2x^2 + 3xy + 4y^2 + x + 18y + 25\)-কে \(x\) ও \(y\)-এর সাপেক্ষে আংশিক অবকলন করে \((p, q)\) বিন্দুতে শূন্য বসিয়ে পাই:<br/>\[4p + 3q + 1 = 0 \implies 4p + 3q = -1 \quad \text{--- (1)}\]<br/>\[3p + 8q + 18 = 0 \implies 3p + 8q = -18 \quad \text{--- (2)}\]<br/>(1) নং সমীকরণকে \(3\) দিয়ে এবং (2) নং সমীকরণকে \(4\) দিয়ে গুণ করে পাই:<br/>\[12p + 9q = -3\]<br/>\[12p + 32q = -72\]<br/>প্রথম সমীকরণ থেকে দ্বিতীয় সমীকরণ বিয়োগ করে পাই:<br/>\[23q = -69 \implies q = -3\]<br/>(1) নং সমীকরণে \(q = -3\) বসিয়ে পাই:<br/>\[4p + 3(-3) = -1 \implies 4p - 9 = -1 \implies 4p = 8 \implies p = 2\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>নতুন ধ্রুবক পদ \(f(2, -3)\) যাচাই করে পাই:<br/>\[2(2)^2 + 3(2)(-3) + 4(-3)^2 + 2 + 18(-3) + 25 = 8 - 18 + 36 + 2 - 54 + 25 = -1\]<br/>অতএব পরিবর্তিত সমীকরণটি হলো \(2X^2 + 3XY + 4Y^2 - 1 = 0\) বা \(2X^2 + 3XY + 4Y^2 = 1\) ।<br/>সুতরাং, \(p = 2, q = -3\) ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = -2, q = 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p = 2, q = -3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = 3, q = -4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = -4, q = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_Q02 - Locus of the third vertex of a triangle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(A(2, -3)\) and \(B(-2, 1)\) be two angular points of \(\triangle ABC\). If the centroid of the triangle moves on the line \(2x + 3y = 1\), then the locus of the angular point \(C\) is given by</p><hr/><p>\(\triangle ABC\)-এর দুটি কৌণিক বিন্দু হল \(A(2, -3)\) ও \(B(-2, 1)\) । যদি ত্রিভুজের ভরকেন্দ্র \(2x + 3y = 1\) সরলরেখার উপরিস্থ হয় তবে অপর কৌণিক বিন্দু \(C\)-এর সঞ্চারণপথ হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vertices of \(\triangle ABC\): \(A(2, -3)\) and \(B(-2, 1)\).<br/>The centroid \(G\) moves on the straight line \(2x + 3y = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the coordinates of the third angular point \(C\) be \((h, k)\), and let the coordinates of the centroid \(G\) be \((x_G, y_G)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The centroid \(G\) of a triangle with vertices \((x_1, y_1)\), \((x_2, y_2)\), and \((x_3, y_3)\) is given by:<br/>\[G = \left(\frac{x_1 + x_2 + x_3}{3}, \frac{y_1 + y_2 + y_3}{3}\right)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the coordinates of \(A\), \(B\), and \(C\):<br/>\[x_G = \frac{2 + (-2) + h}{3} = \frac{h}{3}\]<br/>\[y_G = \frac{-3 + 1 + k}{3} = \frac{k - 2}{3}\]<br/>Since \(G(x_G, y_G)\) lies on the line \(2x + 3y = 1\):<br/>\[2\left(\frac{h}{3}\right) + 3\left(\frac{k - 2}{3}\right) = 1\]<br/>\[\frac{2h}{3} + k - 2 = 1\]<br/>\[\frac{2h}{3} + k = 3\]<br/>Multiplying both sides by \(3\):<br/>\[2h + 3k = 9\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Replacing \((h, k)\) by \((x, y)\) to obtain the locus of \(C\), we get \(2x + 3y = 9\).<br/>For instance, if \(C = (0, 3)\), then \(G = (0, \frac{1}{3})\), which satisfies \(2(0) + 3(\frac{1}{3}) = 1\).<br/>Hence, the locus of \(C\) is \(2x + 3y = 9\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\triangle ABC\)-এর দুটি শীর্ষবিন্দু: \(A(2, -3)\) এবং \(B(-2, 1)\) ।<br/>ত্রিভুজটির ভরকেন্দ্র \(G\) সর্বদা \(2x + 3y = 1\) সরলরেখার উপর অবস্থিত।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি তৃতীয় কৌণিক বিন্দু \(C\)-এর স্থানাঙ্ক \((h, k)\) এবং ভরকেন্দ্র \(G\)-এর স্থানাঙ্ক \((x_G, y_G)\) ।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((x_1, y_1)\), \((x_2, y_2)\) এবং \((x_3, y_3)\) শীর্ষবিন্দুবিশিষ্ট ত্রিভুজের ভরকেন্দ্র \(G\)-এর স্থানাঙ্ক হলো:<br/>\[G = \left(\frac{x_1 + x_2 + x_3}{3}, \frac{y_1 + y_2 + y_3}{3}\right)\]</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(A\), \(B\) এবং \(C\)-এর স্থানাঙ্ক বসিয়ে পাই:<br/>\[x_G = \frac{2 + (-2) + h}{3} = \frac{h}{3}\]<br/>\[y_G = \frac{-3 + 1 + k}{3} = \frac{k - 2}{3}\]<br/>যেহেতু \(G(x_G, y_G)\) বিন্দুটি \(2x + 3y = 1\) সরলরেখার উপর অবস্থিত:<br/>\[2\left(\frac{h}{3}\right) + 3\left(\frac{k - 2}{3}\right) = 1\]<br/>\[\frac{2h}{3} + k - 2 = 1\]<br/>\[\frac{2h}{3} + k = 3\]<br/>উভয় পক্ষকে \(3\) দিয়ে গুণ করে পাই:<br/>\[2h + 3k = 9\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(C\)-এর সঞ্চারণপথ নির্ণয়ের জন্য \((h, k)\)-এর পরিবর্তে \((x, y)\) বসিয়ে পাই \(2x + 3y = 9\) ।<br/>উদাহরণস্বরূপ, \(C = (0, 3)\) হলে \(G = (0, \frac{1}{3})\), যা \(2(0) + 3(\frac{1}{3}) = 1\) সমীকরণকে সিদ্ধ করে।<br/>সুতরাং, \(C\)-এর সঞ্চারণপথ হলো \(2x + 3y = 9\) ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2x + 3y = 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2x - 3y = 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 2y = 5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x - 2y = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_Q03 - Circumcentre of triangle formed by reflections</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The point \(P(3, 6)\) is first reflected on the line \(y = x\) and then the image point \(Q\) is again reflected on the line \(y = -x\) to get the image point \(Q'\). Then the circumcentre of the \(\triangle PQQ'\) is</p><hr/><p>\(P(3, 6)\) বিন্দুটি প্রথমে \(y = x\) রেখার দ্বারা প্রতিফলিত হয় এবং প্রতিবিম্ব বিন্দু \(Q\) আবার \(y = -x\) রেখার দ্বারা প্রতিফলিত হয়, প্রতিবিম্ব বিন্দু হল \(Q'\) । তবে \(\triangle PQQ'\)-এর পরিকেন্দ্র হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P = (3, 6)\).<br/>\(Q\) is the reflection of \(P\) in the line \(y = x\).<br/>\(Q'\) is the reflection of \(Q\) in the line \(y = -x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian coordinate system with origin \(O(0, 0)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Reflection of a point \((a, b)\) in the line \(y = x\) is \((b, a)\).<br/>2. Reflection of a point \((a, b)\) in the line \(y = -x\) is \((-b, -a)\).<br/>3. The circumcentre of a right-angled triangle is the midpoint of its hypotenuse.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Reflecting \(P(3, 6)\) in the line \(y = x\) gives:<br/>\[Q = (6, 3)\]<br/>Reflecting \(Q(6, 3)\) in the line \(y = -x\) gives:<br/>\[Q' = (-3, -6)\]<br/>Now, check the slopes of \(PQ\) and \(QQ'\):<br/>\[m_{PQ} = \frac{3 - 6}{6 - 3} = \frac{-3}{3} = -1\]<br/>\[m_{QQ'} = \frac{-6 - 3}{-3 - 6} = \frac{-9}{-9} = 1\]<br/>Since \(m_{PQ} \cdot m_{QQ'} = (-1)(1) = -1\), \(\angle PQQ' = 90^\circ\).<br/>Therefore, \(\triangle PQQ'\) is a right-angled triangle with hypotenuse \(PQ'\).<br/>The circumcentre is the midpoint of \(PQ'\):<br\[\left(\frac{3 + (-3)}{2}, \frac{6 + (-6)}{2}\right) = (0, 0)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking distances from \(O(0, 0)\): \(OP = \sqrt{3^2 + 6^2} = \sqrt{45}\), \(OQ = \sqrt{6^2 + 3^2} = \sqrt{45}\), and \(OQ' = \sqrt{(-3)^2 + (-6)^2} = \sqrt{45}\). Since \(OP = OQ = OQ'\), the circumcentre is indeed \((0, 0)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>প্রদত্ত বিন্দু \(P = (3, 6)\) ।<br/>\(y = x\) রেখার সাপেক্ষে \(P\)-এর প্রতিবিম্ব \(Q\) ।<br/>\(y = -x\) রেখার সাপেক্ষে \(Q\)-এর প্রতিবিম্ব \(Q'\) ।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>মূলবিন্দু \(O(0, 0)\) ধরে প্রচলিত কার্তেসীয় স্থানাঙ্ক ব্যবস্থা ব্যবহার করা হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(y = x\) রেখার সাপেক্ষে \((a, b)\) বিন্দুর প্রতিবিম্ব হলো \((b, a)\) ।<br/>২. \(y = -x\) রেখার সাপেক্ষে \((a, b)\) বিন্দুর প্রতিবিম্ব হলো \((-b, -a)\) ।<br/>৩. একটি সমকোণী ত্রিভুজের পরিকেন্দ্র হলো তার অতিভুজের মধ্যবিন্দু।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(P(3, 6)\) বিন্দুটি \(y = x\) রেখায় প্রতিফলিত হয়ে পায়:<br/>\[Q = (6, 3)\]<br/>\(Q(6, 3)\) বিন্দুটি \(y = -x\) রেখায় প্রতিফলিত হয়ে পায়:<br/>\[Q' = (-3, -6)\]<br/>এখন, \(PQ\) এবং \(QQ'\) রেখাংশের প্রবণতা:<br/>\[m_{PQ} = \frac{3 - 6}{6 - 3} = \frac{-3}{3} = -1\]<br/>\[m_{QQ'} = \frac{-6 - 3}{-3 - 6} = \frac{-9}{-9} = 1\]<br/>যেহেতু \(m_{PQ} \cdot m_{QQ'} = (-1)(1) = -1\), তাই \(\angle PQQ' = 90^\circ\) ।<br/>অতএব, \(\triangle PQQ'\) একটি সমকোণী ত্রিভুজ এবং এর অতিভুজ হলো \(PQ'\) ।<br/>সুতরাং পরিকেন্দ্র হলো \(PQ'\)-এর মধ্যবিন্দু:<br/>\[\left(\frac{3 + (-3)}{2}, \frac{6 + (-6)}{2}\right) = (0, 0)\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(O(0, 0)\) থেকে দূরত্ব যাচাই করে পাই: \(OP = \sqrt{3^2 + 6^2} = \sqrt{45}\), \(OQ = \sqrt{6^2 + 3^2} = \sqrt{45}\) এবং \(OQ' = \sqrt{(-3)^2 + (-6)^2} = \sqrt{45}\) । যেহেতু \(OP = OQ = OQ'\), তাই পরিকেন্দ্র হলো \((0, 0)\) ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((6, 3)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((6, -3)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((3, -6)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((0, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_Q04 - Perpendicular distances from a point on a line</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(d_1\) and \(d_2\) be the lengths of the perpendiculars drawn from any point of the line \(7x - 9y + 10 = 0\) upon the lines \(3x + 4y = 5\) and \(12x + 5y = 7\) respectively. Then</p><hr/><p>\(7x - 9y + 10 = 0\) সরলরেখার উপরিস্থ যেকোন বিন্দু থেকে \(3x + 4y = 5\) ও \(12x + 5y = 7\) এর উপর অঙ্কিত লম্বদ্বয়ের দৈর্ঘ্য হল যথাক্রমে \(d_1\) ও \(d_2\) । সেক্ষেত্রে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line containing the arbitrary point: \(7x - 9y + 10 = 0\).<br/>Two target lines: \(L_1: 3x + 4y - 5 = 0\) and \(L_2: 12x + 5y - 7 = 0\).<br/>\(d_1\) and \(d_2\) are the perpendicular distances from any point on \(7x - 9y + 10 = 0\) to \(L_1\) and \(L_2\) respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \((h, k)\) be any point on the line \(7x - 9y + 10 = 0\), so \(7h - 9k + 10 = 0\). Distances \(d_1, d_2 \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equations of the angle bisectors of two intersecting lines \(a_1x + b_1y + c_1 = 0\) and \(a_2x + b_2y + c_2 = 0\) are:<br/>\[\frac{a_1x + b_1y + c_1}{\sqrt{a_1^2 + b_1^2}} = \pm \frac{a_2x + b_2y + c_2}{\sqrt{a_2^2 + b_2^2}}\]<br/>Any point lying on an angle bisector of two lines is equidistant from both lines.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the angle bisectors of \(3x + 4y - 5 = 0\) and \(12x + 5y - 7 = 0\):<br/>\[\frac{3x + 4y - 5}{\sqrt{3^2 + 4^2}} = \pm \frac{12x + 5y - 7}{\sqrt{12^2 + 5^2}}\]<br/>\[\frac{3x + 4y - 5}{5} = \pm \frac{12x + 5y - 7}{13}\]<br/>Taking the positive sign:<br/>\[13(3x + 4y - 5) = 5(12x + 5y - 7)\]<br/>\[39x + 52y - 65 = 60x + 25y - 35\]<br/>\[21x - 27y + 30 = 0\]<br/>Dividing throughout by \(3\):<br/>\[7x - 9y + 10 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(7x - 9y + 10 = 0\) is itself one of the angle bisectors of the two given lines, every point on this line is equidistant from \(3x + 4y = 5\) and \(12x + 5y = 7\).<br/>Therefore, \(d_1 = d_2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>যেকোনো বিন্দুর অবস্থানরেখা: \(7x - 9y + 10 = 0\) ।<br/>দুটি সরলরেখা: \(L_1: 3x + 4y - 5 = 0\) এবং \(L_2: 12x + 5y - 7 = 0\) ।<br/>\(7x - 9y + 10 = 0\) রেখার উপরিস্থ যেকোনো বিন্দু থেকে \(L_1\) ও \(L_2\)-এর লম্ব দূরত্ব যথাক্রমে \(d_1\) এবং \(d_2\) ।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(7x - 9y + 10 = 0\) সরলরেখার উপর অবস্থিত একটি বিন্দু \((h, k)\), অর্থাৎ \(7h - 9k + 10 = 0\) । দূরত্ব সর্বদা অঋণাত্মক (\(d_1, d_2 \ge 0\))।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(a_1x + b_1y + c_1 = 0\) এবং \(a_2x + b_2y + c_2 = 0\) সরলরেখা দুটির অন্তর্ভুক্ত কোণের সমদ্বিখণ্ডকের সমীকরণ হলো:<br/>\[\frac{a_1x + b_1y + c_1}{\sqrt{a_1^2 + b_1^2}} = \pm \frac{a_2x + b_2y + c_2}{\sqrt{a_2^2 + b_2^2}}\]<br/>কোণের সমদ্বিখণ্ডকের উপর অবস্থিত যেকোনো বিন্দু উভয় সরলরেখা থেকে সমদূরবর্তী হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(3x + 4y - 5 = 0\) এবং \(12x + 5y - 7 = 0\) সরলরেখা দুটির কোণের সমদ্বিখণ্ডকের সমীকরণ:<br/>\[\frac{3x + 4y - 5}{\sqrt{3^2 + 4^2}} = \pm \frac{12x + 5y - 7}{\sqrt{12^2 + 5^2}}\]<br/>\[\frac{3x + 4y - 5}{5} = \pm \frac{12x + 5y - 7}{13}\]<br/>ধনাত্মক চিহ্ন নিয়ে পাই:<br/>\[13(3x + 4y - 5) = 5(12x + 5y - 7)\]<br/>\[39x + 52y - 65 = 60x + 25y - 35\]<br/>\[21x - 27y + 30 = 0\]<br/>উভয় পক্ষকে \(3\) দিয়ে ভাগ করে পাই:<br/>\[7x - 9y + 10 = 0\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(7x - 9y + 10 = 0\) নিজেই প্রদত্ত সরলরেখা দুটির একটি কোণের সমদ্বিখণ্ডক, তাই এই রেখার প্রতিটি বিন্দু \(3x + 4y = 5\) ও \(12x + 5y = 7\) থেকে সমদূরবর্তী।<br/>সুতরাং, \(d_1 = d_2\) ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(d_1 > d_2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(d_1 = d_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(d_1 < d_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(d_1 = 2d_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_Q05 - Angle subtended by common chord at origin</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The common chord of the circles \(x^2 + y^2 - 4x - 4y = 0\) and \(2x^2 + 2y^2 = 32\) subtends at the origin an angle equal to</p><hr/><p>বৃত্তদ্বয় \(x^2 + y^2 - 4x - 4y = 0\) ও \(2x^2 + 2y^2 = 32\) এর অভিন্ন জ্যা-টি মূলবিন্দুতে যে কোণ উৎপন্ন করে, সেটি হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle 1: \(S_1 \equiv x^2 + y^2 - 4x - 4y = 0\).<br/>Circle 2: \(2x^2 + 2y^2 = 32\), which simplifies to \(S_2 \equiv x^2 + y^2 - 16 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The angle subtended by a chord \(AB\) at the origin \(O(0, 0)\) is the angle \(\angle AOB\) between the lines \(OA\) and \(OB\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The equation of the common chord of two intersecting circles \(S_1 = 0\) and \(S_2 = 0\) (in standard form with coefficient of \(x^2\) and \(y^2\) equal to \(1\)) is \(S_1 - S_2 = 0\).<br/>2. Homogenizing the equation of a curve using a line \(lx + my = 1\) gives the pair of straight lines joining the origin to their points of intersection. If \(ax^2 + 2hxy + by^2 = 0\) has \(a + b = 0\), the lines are perpendicular.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of the common chord is:<br/>\[S_1 - S_2 = 0 \implies (x^2 + y^2 - 4x - 4y) - (x^2 + y^2 - 16) = 0\]<br/>\[-4x - 4y + 16 = 0 \implies x + y = 4 \implies \frac{x + y}{4} = 1\]<br/>Homogenizing the second circle \(x^2 + y^2 = 16\) with \(\frac{x + y}{4} = 1\):<br/>\[x^2 + y^2 - 16\left(\frac{x + y}{4}\right)^2 = 0\]<br/>\[x^2 + y^2 - (x + y)^2 = 0\]<br/>\[x^2 + y^2 - (x^2 + 2xy + y^2) = 0 \implies -2xy = 0 \implies xy = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The pair of lines joining the origin to the endpoints of the common chord is \(xy = 0\), which represents the coordinate axes \(x = 0\) and \(y = 0\). Since the axes are perpendicular, the angle subtended at the origin is \(\frac{\pi}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>প্রথম বৃত্ত: \(S_1 \equiv x^2 + y^2 - 4x - 4y = 0\) ।<br/>দ্বিতীয় বৃত্ত: \(2x^2 + 2y^2 = 32\), অর্থাৎ \(S_2 \equiv x^2 + y^2 - 16 = 0\) ।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>মূলবিন্দু \(O(0, 0)\)-তে জ্যা \(AB\) দ্বারা উৎপন্ন কোণ হলো \(OA\) এবং \(OB\) সরলরেখা দুটির মধ্যবর্তী কোণ \(\angle AOB\) ।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x^2\) ও \(y^2\)-এর সহগ \(1\) বিশিষ্ট দুটি বৃত্ত \(S_1 = 0\) ও \(S_2 = 0\)-এর সাধারণ জ্যা-এর সমীকরণ হলো \(S_1 - S_2 = 0\) ।<br/>২. একটি সরলরেখা \(lx + my = 1\)-এর সাহায্যে বক্ররেখার সমীকরণকে সমমাত্রিক (homogenize) করলে মূলবিন্দু ও ছেদবিন্দুগুলির সংযোগকারী সরলরেখা যুগলের সমীকরণ পাওয়া যায়। যদি \(ax^2 + 2hxy + by^2 = 0\) সমীকরণে \(a + b = 0\) হয়, তবে রেখা দুটি পরস্পর লম্ব হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>সাধারণ জ্যা-এর সমীকরণ হলো:<br/>\[S_1 - S_2 = 0 \implies (x^2 + y^2 - 4x - 4y) - (x^2 + y^2 - 16) = 0\]<br/>\[-4x - 4y + 16 = 0 \implies x + y = 4 \implies \frac{x + y}{4} = 1\]<br/>\(\frac{x + y}{4} = 1\)-এর সাহায্যে দ্বিতীয় বৃত্ত \(x^2 + y^2 = 16\)-কে সমমাত্রিক করে পাই:<br/>\[x^2 + y^2 - 16\left(\frac{x + y}{4}\right)^2 = 0\]<br/>\[x^2 + y^2 - (x + y)^2 = 0\]<br/>\[x^2 + y^2 - (x^2 + 2xy + y^2) = 0 \implies -2xy = 0 \implies xy = 0\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সাধারণ জ্যা-এর প্রান্তবিন্দু দুটি ও মূলবিন্দুর সংযোগকারী সরলরেখা যুগলের সমীকরণ হলো \(xy = 0\), যা স্থানাঙ্ক অক্ষদ্বয় \(x = 0\) এবং \(y = 0\)-কে নির্দেশ করে। যেহেতু অক্ষদ্বয় পরস্পর লম্ব, তাই মূলবিন্দুতে উৎপন্ন কোণ হলো \(\frac{\pi}{2}\) ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_Q06 - Locus of mid-points of chords of a circle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The locus of the mid-points of the chords of the circle \(x^2 + y^2 + 2x - 2y - 2 = 0\) which make an angle of \(90^\circ\) at the centre is</p><hr/><p>বৃত্ত \(x^2 + y^2 + 2x - 2y - 2 = 0\) - এর যে সমস্ত জ্যা কেন্দ্রে \(90^\circ\) কোণ উৎপন্ন করে তাদের মধ্যবিন্দু সমূহের সঞ্চারণপথ হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Equation of the circle: \(x^2 + y^2 + 2x - 2y - 2 = 0\).<br/>The chords subtend an angle of \(90^\circ\) at the centre of the circle.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C\) be the centre of the circle and \(M(h, k)\) be the mid-point of a chord \(AB\) such that \(\angle ACB = 90^\circ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For the circle \(x^2 + y^2 + 2gx + 2fy + c = 0\), the centre is \((-g, -f)\) and the radius is \(r = \sqrt{g^2 + f^2 - c}\).<br/>2. The perpendicular from the centre to a chord bisects the chord. In isosceles right-angled \(\triangle ACB\) (where \(CA = CB = r\)), the altitude \(CM\) makes an angle of \(45^\circ\) with \(CA\), so \(CM = r \cos 45^\circ\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Here, \(2g = 2 \implies g = 1\), \(2f = -2 \implies f = -1\), and \(c = -2\).<br/>Centre \(C = (-1, 1)\).<br/>Radius \(r = \sqrt{1^2 + (-1)^2 - (-2)} = \sqrt{1 + 1 + 2} = 2\).<br/>Distance of the mid-point \(M(h, k)\) from \(C(-1, 1)\):<br/>\[CM = r \cos 45^\circ = 2 \cdot \frac{1}{\sqrt{2}} = \sqrt{2}\]<br/>Squaring both sides gives \(CM^2 = 2\):<br/>\[(h + 1)^2 + (k - 1)^2 = 2\]<br/>\[h^2 + 2h + 1 + k^2 - 2k + 1 = 2\]<br/>\[h^2 + k^2 + 2h - 2k = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Replacing \((h, k)\) with \((x, y)\), the locus of the mid-points is \(x^2 + y^2 + 2x - 2y = 0\).<br/>Note that this represents a circle concentric with the given circle, with radius \(\sqrt{2} < 2\), which lies strictly inside the given circle as expected.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>বৃত্তের সমীকরণ: \(x^2 + y^2 + 2x - 2y - 2 = 0\) ।<br/>জ্যা-গুলি বৃত্তের কেন্দ্রে \(90^\circ\) কোণ উৎপন্ন করে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি বৃত্তের কেন্দ্র \(C\) এবং \(AB\) জ্যা-এর মধ্যবিন্দু \(M(h, k)\), যেখানে \(\angle ACB = 90^\circ\) ।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x^2 + y^2 + 2gx + 2fy + c = 0\) বৃত্তের কেন্দ্র \((-g, -f)\) এবং ব্যাসার্ধ \(r = \sqrt{g^2 + f^2 - c}\) ।<br/>২. কেন্দ্র থেকে জ্যা-এর উপর অঙ্কিত লম্ব জ্যা-টিকে সমদ্বিখণ্ডিত করে। সমদ্বিবাহু সমকোণী ত্রিভুজ \(\triangle ACB\)-তে (\(CA = CB = r\)), \(CM\) লম্বটি \(CA\)-এর সাথে \(45^\circ\) কোণ উৎপন্ন করে, ফলে \(CM = r \cos 45^\circ\) হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>এখানে \(2g = 2 \implies g = 1\), \(2f = -2 \implies f = -1\) এবং \(c = -2\) ।<br/>কেন্দ্র \(C = (-1, 1)\) ।<br/>ব্যাসার্ধ \(r = \sqrt{1^2 + (-1)^2 - (-2)} = \sqrt{1 + 1 + 2} = 2\) ।<br/>\(C(-1, 1)\) থেকে \(M(h, k)\)-এর দূরত্ব:<br/>\[CM = r \cos 45^\circ = 2 \cdot \frac{1}{\sqrt{2}} = \sqrt{2}\]<br/>উভয় পক্ষকে বর্গ করে পাই \(CM^2 = 2\):<br/>\[(h + 1)^2 + (k - 1)^2 = 2\]<br/>\[h^2 + 2h + 1 + k^2 - 2k + 1 = 2\]<br/>\[h^2 + k^2 + 2h - 2k = 0\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\((h, k)\)-এর পরিবর্তে \((x, y)\) বসিয়ে পাই সঞ্চারণপথটি হলো \(x^2 + y^2 + 2x - 2y = 0\) ।<br/>এটি প্রদত্ত বৃত্তের সমকেন্দ্রীয় একটি বৃত্ত, যার ব্যাসার্ধ \(\sqrt{2} < 2\), অর্থাৎ এটি প্রদত্ত বৃত্তের অভ্যন্তরে অবস্থিত।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 2x - 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 2x + 2y = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 2x - 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 2x - 2y - 1 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_Q07 - Area of rectangle from hyperbola focus and asymptote</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(P\) be the foot of the perpendicular from focus \(S\) of hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) on the line \(bx - ay = 0\) and let \(C\) be the centre of the hyperbola. Then the area of the rectangle whose sides are equal to that of \(SP\) and \(CP\) is</p><hr/><p>মনে কর পরাবৃত্ত \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) এর নাভি \(S\) থেকে \(bx - ay = 0\) সরলরেখার উপর অঙ্কিত লম্বের পাদবিন্দু \(P\) এবং মনে কর \(C\) পরাবৃত্তটির কেন্দ্র। তবে \(SP\) ও \(CP\) বাহুবিশিষ্ট আয়তক্ষেত্রের ক্ষেত্রফল হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Hyperbola: \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), with centre \(C(0, 0)\) and focus \(S\).<br/>\(P\) is the foot of the perpendicular from \(S\) to the asymptote \(bx - ay = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take \(a > 0, b > 0\), and by symmetry take the focus \(S = (ae, 0)\), where \(e > 1\) is the eccentricity of the hyperbola.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), \(b^2 = a^2(e^2 - 1)\), so \(a^2e^2 = a^2 + b^2\).<br/>2. Perpendicular distance from \((x_1, y_1)\) to \(Ax + By + C = 0\) is \(\frac{|Ax_1 + By_1 + C|}{\sqrt{A^2 + B^2}}\).<br/>3. In right-angled \(\triangle CPS\) (right-angled at \(P\)), \(CS^2 = CP^2 + SP^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The perpendicular distance \(SP\) from \(S(ae, 0)\) to \(bx - ay = 0\) is:<br/>\[SP = \frac{|b(ae) - a(0)|}{\sqrt{b^2 + (-a)^2}} = \frac{abe}{\sqrt{a^2 + b^2}}\]<br/>Since \(\sqrt{a^2 + b^2} = ae\):<br/>\[SP = \frac{abe}{ae} = b\]<br/>Now, in right-angled \(\triangle CPS\), \(CS = ae\):<br/>\[CP^2 = CS^2 - SP^2 = a^2e^2 - b^2 = (a^2 + b^2) - b^2 = a^2 \implies CP = a\]<br/>Therefore, the area of the rectangle with sides \(SP\) and \(CP\) is:<br/>\[\text{Area} = SP \cdot CP = b \cdot a = ab\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions \(SP = b\) and \(CP = a\) match the semi-conjugate and semi-transverse axes, and their product \(ab\) has the dimension of area (square of length).<br/>Hence, the area of the rectangle is \(ab\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>পরাবৃত্ত: \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), যার কেন্দ্র \(C(0, 0)\) এবং নাভি \(S\) ।<br/>\(bx - ay = 0\) সরলরেখার উপর \(S\) থেকে অঙ্কিত লম্বের পাদবিন্দু \(P\) ।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(a > 0, b > 0\) এবং প্রতিসাম্য অনুযায়ী নাভি \(S = (ae, 0)\) ধরা হলো, যেখানে \(e > 1\) হলো পরাবৃত্তটির উৎকেন্দ্রতা।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) পরাবৃত্তের ক্ষেত্রে \(b^2 = a^2(e^2 - 1)\), অর্থাৎ \(a^2e^2 = a^2 + b^2\) ।<br/>২. \((x_1, y_1)\) বিন্দু থেকে \(Ax + By + C = 0\) সরলরেখার লম্ব দূরত্ব হলো \(\frac{|Ax_1 + By_1 + C|}{\sqrt{A^2 + B^2}}\) ।<br/>৩. সমকোণী ত্রিভুজ \(\triangle CPS\) (\(P\) বিন্দুতে সমকোণ)-এ \(CS^2 = CP^2 + SP^2\) ।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(S(ae, 0)\) থেকে \(bx - ay = 0\) রেখার লম্ব দূরত্ব \(SP\):<br/>\[SP = \frac{|b(ae) - a(0)|}{\sqrt{b^2 + (-a)^2}} = \frac{abe}{\sqrt{a^2 + b^2}}\]<br/>যেহেতু \(\sqrt{a^2 + b^2} = ae\):<br/>\[SP = \frac{abe}{ae} = b\]<br/>সমকোণী ত্রিভুজ \(\triangle CPS\)-এ \(CS = ae\):<br/>\[CP^2 = CS^2 - SP^2 = a^2e^2 - b^2 = (a^2 + b^2) - b^2 = a^2 \implies CP = a\]<br/>অতএব, \(SP\) ও \(CP\) বাহুবিশিষ্ট আয়তক্ষেত্রের ক্ষেত্রফল:<br/>\[\text{ক্ষেত্রফল} = SP \cdot CP = b \cdot a = ab\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(SP = b\) ও \(CP = a\) যথাক্রমে অর্ধ-অনুবন্ধী ও অর্ধ-তির্যক অক্ষের দৈর্ঘ্যের সমান এবং এদের গুণফল \(ab\) ক্ষেত্রফলের মাত্রা নির্দেশ করে।<br/>সুতরাং, আয়তক্ষেত্রের ক্ষেত্রফল \(ab\) ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2ab\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(ab\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{a^2 + b^2}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{a}{b}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_Q08 - Eccentricity of an ellipse from minor axis angle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>\(B\) is an extremity of the minor axis of an ellipse whose foci are \(S\) and \(S'\). If \(\angle SBS'\) is a right angle, then the eccentricity of the ellipse is</p><hr/><p>একটি উপবৃত্তের উপাক্ষের একটি প্রান্তবিন্দু হল \(B\) এবং নাভিদ্বয় \(S\) ও \(S'\) । যদি \(\angle SBS'\) সমকোণ হয়, তবে উপবৃত্তটির উৎকেন্দ্রতা হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(B\) is an extremity of the minor axis of an ellipse.<br/>\(S\) and \(S'\) are the two foci of the ellipse.<br/>\(\angle SBS' = 90^\circ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the standard equation of the ellipse be \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a > b > 0\) and eccentricity \(e\) (\(0 < e < 1\)).<br/>Then \(S = (ae, 0)\), \(S' = (-ae, 0)\), and \(B = (0, b)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For any point on the ellipse, the sum of focal distances equals \(2a\); by symmetry, \(BS = BS' = a\).<br/>2. In right-angled \(\triangle SBS'\), by the Pythagorean theorem: \(BS^2 + BS'^2 = SS'^2\).<br/>3. Distance between the two foci is \(SS' = 2ae\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the Pythagorean theorem to \(\triangle SBS'\):<br/>\[BS^2 + BS'^2 = SS'^2\]<br/>\[a^2 + a^2 = (2ae)^2\]<br/>\[2a^2 = 4a^2e^2\]<br/>Dividing both sides by \(2a^2\) (since \(a > 0\)):<br/>\[1 = 2e^2 \implies e^2 = \frac{1}{2} \implies e = \frac{1}{\sqrt{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 < \frac{1}{\sqrt{2}} < 1\), this is a valid eccentricity for an ellipse.<br/>Hence, the eccentricity of the ellipse is \(\frac{1}{\sqrt{2}}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>একটি উপবৃত্তের উপাক্ষের একটি প্রান্তবিন্দু \(B\) এবং নাভিদ্বয় \(S\) ও \(S'\) ।<br/>\(\angle SBS' = 90^\circ\) ।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি উপবৃত্তের আদর্শ সমীকরণ \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\), যেখানে \(a > b > 0\) এবং উৎকেন্দ্রতা \(e\) (\(0 < e < 1\)) ।<br/>তাহলে \(S = (ae, 0)\), \(S' = (-ae, 0)\) এবং \(B = (0, b)\) ।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. উপবৃত্তের উপর অবস্থিত যেকোনো বিন্দু থেকে নাভিদ্বয়ের দূরত্বের সমষ্টি \(2a\); প্রতিসাম্য থেকে \(BS = BS' = a\) ।<br/>২. সমকোণী ত্রিভুজ \(\triangle SBS'\)-এ পিথাগোরাসের উপপাদ্য অনুযায়ী: \(BS^2 + BS'^2 = SS'^2\) ।<br/>৩. নাভিদ্বয়ের মধ্যবর্তী দূরত্ব \(SS' = 2ae\) ।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(\triangle SBS'\)-এ পিথাগোরাসের উপপাদ্য প্রয়োগ করে পাই:<br/>\[BS^2 + BS'^2 = SS'^2\]<br/>\[a^2 + a^2 = (2ae)^2\]<br/>\[2a^2 = 4a^2e^2\]<br/>উভয় পক্ষকে \(2a^2\) (\(a > 0\)) দিয়ে ভাগ করে পাই:<br/>\[1 = 2e^2 \implies e^2 = \frac{1}{2} \implies e = \frac{1}{\sqrt{2}}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(0 < \frac{1}{\sqrt{2}} < 1\), তাই এটি উপবৃত্তের একটি বৈধ উৎকেন্দ্রতা।<br/>সুতরাং, উপবৃত্তটির উৎকেন্দ্রতা হলো \(\frac{1}{\sqrt{2}}\) ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

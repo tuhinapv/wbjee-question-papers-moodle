@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q72 - Relation between accelerations times and distances</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two particles \(A\) and \(B\) move from rest along a straight line with constant accelerations \(f\) and \(h\) respectively. If \(A\) takes \(m\) seconds more than \(B\) and describes \(n\) units more than that of \(B\) acquiring the same speed, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Particles \(A\) and \(B\) start from rest (\(u = 0\)) with constant accelerations \(f\) and \(h\) respectively. \(A\) takes \(m\) seconds more than \(B\) and travels \(n\) units more than \(B\) to reach the same final speed \(v\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(B\) take time \(t\) seconds and cover distance \(s\) units. Then \(A\) takes \(t + m\) seconds and covers \(s + n\) units. Both \(f &gt; 0\) and \(h &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kinematics equations for motion from rest with constant acceleration \(a\):<br/>\[v = at \quad \text{and} \quad v^2 = 2as \implies s = \frac{v^2}{2a}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the final speeds of \(A\) and \(B\):<br/>\[v = f(t + m) = ht \implies (h - f)t = fm \implies t = \frac{fm}{h - f}\]<br/>Substituting \(t\) back to find \(v\):<br/>\[v = ht = \frac{fhm}{h - f}\]<br/>Now, the difference in distances covered is \(n\):<br/>\[n = s_A - s_B = \frac{v^2}{2f} - \frac{v^2}{2h} = \frac{v^2(h - f)}{2fh}\]<br/>Substitute \(v = \frac{fhm}{h - f}\):<br/>\[n = \left(\frac{fhm}{h - f}\right)^2 \cdot \frac{h - f}{2fh} = \frac{fhm^2}{2(h - f)}\]<br/>Multiplying both sides by \((h - f)\):<br/>\[(h - f)n = \frac{1}{2}fhm^2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check dimensions: \([h - f][n] = (LT^{-2})(L) = L^2 T^{-2}\), and \([f][h][m^2] = (LT^{-2})(LT^{-2})(T^2) = L^2 T^{-2}\). Also, since \(A\) takes more time (\(m &gt; 0\)) to reach the same speed, \(f &lt; h\), so \(h - f &gt; 0\) and \(n &gt; 0\). Thus, \((h - f)n = \frac{1}{2}fhm^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((f + h)m^2 = fhn\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((f - fh)m^2 = fhn\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((h - f)n = \frac{1}{2}fhm^2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{1}{2}(f + h)n = fhm^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:kinematics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q73 - Area bounded by line cosine and x-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area bounded by \(y = x + 1\) and \(y = \cos x\) and the \(x\)-axis, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the area of the region bounded by the line \(y = x + 1\), the curve \(y = \cos x\), and the \(x\)-axis (\(y = 0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Determine the intersection points of the three boundaries to identify the enclosed region above the \(x\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area under a curve \(y = f(x) \ge 0\) from \(x = a\) to \(x = b\) is \(\int_a^b f(x)\, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Intersection of \(y = x + 1\) with the \(x\)-axis: \(x + 1 = 0 \implies x = -1\).<br/>2. Intersection of \(y = \cos x\) with the \(x\)-axis (nearest to the right of \(0\)): \(\cos x = 0 \implies x = \frac{\pi}{2}\).<br/>3. Intersection of \(y = x + 1\) and \(y = \cos x\): at \(x = 0\), \(y = 0 + 1 = 1 = \cos 0\), so they intersect at \((0, 1)\). On \([-1, 0]\), \(x + 1 \le \cos x\) because \(x + 1\) is linear from \((-1, 0)\) to \((0, 1)\) while \(\cos x\) is concave down with \(\cos(-1) &gt; 0\).<br/>Thus, the enclosed area above the \(x\)-axis is:<br/>\[A = \int_{-1}^0 (x + 1)\, dx + \int_0^{\pi/2} \cos x\, dx\]<br/>\[A = \left[\frac{(x + 1)^2}{2}\right]_{-1}^0 + \left[\sin x\right]_0^{\pi/2} = \left(\frac{1}{2} - 0\right) + (1 - 0) = \frac{3}{2}\text{ sq. units}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The triangular part on \([-1, 0]\) has base \(1\) and height \(1\), giving area \(\frac{1}{2}\); the cosine arch on \([0, \pi/2]\) has area \(1\). Their sum is \(\frac{3}{2}\text{ sq. unit}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(1\) sq. unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3}{2}\) sq. unit</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{1}{4}\) sq. unit</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{1}{8}\) sq. unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q74 - Product of coefficients from quadratic roots in GP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(x_1, x_2\) be the roots of \(x^2 - 3x + a = 0\) and \(x_3, x_4\) be the roots of \(x^2 - 12x + b = 0\). If \(x_1 &lt; x_2 &lt; x_3 &lt; x_4\) and \(x_1, x_2, x_3, x_4\) are in G.P then \(ab\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(x_1, x_2\) are the roots of \(x^2 - 3x + a = 0\), and \(x_3, x_4\) are the roots of \(x^2 - 12x + b = 0\). Moreover, \(x_1 &lt; x_2 &lt; x_3 &lt; x_4\) and \(x_1, x_2, x_3, x_4\) form a G.P.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the G.P. be \(x_1 = A\), \(x_2 = Ar\), \(x_3 = Ar^2\), \(x_4 = Ar^3\), where \(A\) is the first term and \(r\) is the common ratio.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Vieta's formulas for \(x^2 + px + q = 0\), the sum of roots is \(-p\) and the product of roots is \(q\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the two quadratics:<br/>\[x_1 + x_2 = A(1 + r) = 3, \quad a = x_1 x_2 = A^2 r\]<br/>\[x_3 + x_4 = Ar^2(1 + r) = 12, \quad b = x_3 x_4 = A^2 r^5\]<br/>Dividing the second sum by the first sum:<br/>\[r^2 = \frac{12}{3} = 4 \implies r = \pm 2\]<br/>- If \(r = 2\): \(A(1 + 2) = 3 \implies A = 1\). Then the terms are \(1, 2, 4, 8\), which satisfy \(x_1 &lt; x_2 &lt; x_3 &lt; x_4\).<br/>- If \(r = -2\): \(A(1 - 2) = 3 \implies A = -3\). Then the terms are \(-3, 6, -12, 24\), which do not satisfy \(x_1 &lt; x_2 &lt; x_3 &lt; x_4\).<br/>Hence \(A = 1\) and \(r = 2\), giving:<br/>\[a = 1 \times 2 = 2 \quad \text{and} \quad b = 4 \times 8 = 32\]<br/>\[ab = 2 \times 32 = 64\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The quadratics are \(x^2 - 3x + 2 = 0\) (roots \(1, 2\)) and \(x^2 - 12x + 32 = 0\) (roots \(4, 8\)). Thus, \(ab = 64\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{24}{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(64\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q75 - Values of theta making complex fraction real</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\theta \in \mathbb{R}\) and \(\frac{1 - i\cos\theta}{1 + 2i\cos\theta}\) is real number, then \(\theta\) will be (when \(I\): Set of integers)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\theta \in \mathbb{R}\) and \(z = \frac{1 - i\cos\theta}{1 + 2i\cos\theta}\) is a purely real number.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A complex number \(x + iy\) (\(x, y \in \mathbb{R}\)) is real if and only if its imaginary part \(y = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rationalize the denominator by multiplying numerator and denominator by the complex conjugate \(1 - 2i\cos\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\[z = \frac{(1 - i\cos\theta)(1 - 2i\cos\theta)}{(1 + 2i\cos\theta)(1 - 2i\cos\theta)} = \frac{1 - 2i\cos\theta - i\cos\theta + 2i^2\cos^2\theta}{1 + 4\cos^2\theta}\]<br/>\[z = \frac{(1 - 2\cos^2\theta) - 3i\cos\theta}{1 + 4\cos^2\theta}\]<br/>Setting the imaginary part to zero:<br/>\[-\frac{3\cos\theta}{1 + 4\cos^2\theta} = 0 \implies \cos\theta = 0\]<br/>The general solution to \(\cos\theta = 0\) is:<br/>\[\theta = (2n + 1)\frac{\pi}{2},\; n \in I\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(\theta = (2n + 1)\frac{\pi}{2}\), \(\cos\theta = 0\), so \(z = \frac{1}{1} = 1\), which is real. Thus, \(\theta = (2n + 1)\frac{\pi}{2}, n \in I\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2n + 1)\frac{\pi}{2},\; n \in I\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{3n\pi}{2},\; n \in I\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(n\pi,\; n \in I\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(2n\pi,\; n \in I\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

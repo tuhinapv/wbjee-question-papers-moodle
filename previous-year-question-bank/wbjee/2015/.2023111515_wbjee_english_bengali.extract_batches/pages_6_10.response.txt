@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q10 - Vector magnitude inequalities and parallelogram law</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following is not always true?</p><hr/><p>নীচের কোনটি সাধারণ ভাবে সত্য নয়?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For any two vectors \(\vec{a}\) and \(\vec{b}\), the squared magnitude of a linear combination \(\vec{a} + \lambda \vec{b}\) (where \(\lambda \in \mathbb{R}\)) is given by \(|\vec{a} + \lambda \vec{b}|^2 = |\vec{a}|^2 + \lambda^2 |\vec{b}|^2 + 2\lambda (\vec{a} \cdot \vec{b})\).</p>
+<p><strong>Step 2: Evaluation of Perpendicularity and Parallelogram Identities</strong><br/>When \(\vec{a}\) and \(\vec{b}\) are perpendicular, \(\vec{a} \cdot \vec{b} = 0\). Substituting this gives \(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2\), and more generally \(|\vec{a} + \lambda \vec{b}|^2 = |\vec{a}|^2 + \lambda^2 |\vec{b}|^2 \geq |\vec{a}|^2\) for all \(\lambda \in \mathbb{R}\), which implies \(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\). Moreover, adding \(|\vec{a} + \vec{b}|^2\) and \(|\vec{a} - \vec{b}|^2\) cancels the dot product terms, yielding the parallelogram law \(|\vec{a} + \vec{b}|^2 + |\vec{a} - \vec{b}|^2 = 2(|\vec{a}|^2 + |\vec{b}|^2)\) for all vectors.</p>
+<p><strong>Step 3: Application to Parallel Vectors</strong><br/>When \(\vec{a}\) is parallel to \(\vec{b}\) and \(\vec{a} \neq \vec{0}\), \(\vec{b}\) can be written as \(k\vec{a}\) for some \(k \neq 0\) (provided \(\vec{b} \neq \vec{0}\)). Choosing \(\lambda = -\frac{1}{k}\) gives \(\vec{a} + \lambda \vec{b} = \vec{a} - \vec{a} = \vec{0}\), so \(|\vec{a} + \lambda \vec{b}| = 0 < |\vec{a}|\). Thus, the inequality \(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) does not hold for all \(\lambda \in \mathbb{R}\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the statement that \(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) for all \(\lambda \in \mathbb{R}\) if \(\vec{a}\) is parallel to \(\vec{b}\) is not always true.</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>যেকোনো দুটি ভেক্টর \(\vec{a}\) এবং \(\vec{b}\)-এর জন্য রৈখিক সমবায় \(\vec{a} + \lambda \vec{b}\) (যেখানে \(\lambda \in \mathbb{R}\))-এর মানের বর্গ হলো \(|\vec{a} + \lambda \vec{b}|^2 = |\vec{a}|^2 + \lambda^2 |\vec{b}|^2 + 2\lambda (\vec{a} \cdot \vec{b})\)।</p>
+<p><strong>ধাপ ২: লম্ব ভেক্টর ও সামান্তরিক সূত্রের মূল্যায়ন</strong><br/>যখন \(\vec{a}\) এবং \(\vec{b}\) পরস্পর লম্ব হয়, তখন \(\vec{a} \cdot \vec{b} = 0\)। এর ফলে \(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2\) এবং যেকোনো \(\lambda \in \mathbb{R}\)-এর জন্য \(|\vec{a} + \lambda \vec{b}|^2 = |\vec{a}|^2 + \lambda^2 |\vec{b}|^2 \geq |\vec{a}|^2\), অর্থাৎ \(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) সর্বদা সত্য হয়। এছাড়া \(|\vec{a} + \vec{b}|^2\) এবং \(|\vec{a} - \vec{b}|^2\) যোগ করলে ডট গুণফল পদটি কেটে গিয়ে \(|\vec{a} + \vec{b}|^2 + |\vec{a} - \vec{b}|^2 = 2(|\vec{a}|^2 + |\vec{b}|^2)\) পাওয়া যায়, যা সর্বদা সত্য।</p>
+<p><strong>ধাপ ৩: সমান্তরাল ভেক্টরের ক্ষেত্রে প্রয়োগ</strong><br/>যখন \(\vec{a}\) এবং \(\vec{b}\) পরস্পর সমান্তরাল এবং \(\vec{a} \neq \vec{0}\), \(\vec{b} \neq \vec{0}\) হয়, তখন \(\vec{b} = k\vec{a}\) (\(k \neq 0\)) লেখা যায়। এখন \(\lambda = -\frac{1}{k}\) নিলে \(\vec{a} + \lambda \vec{b} = \vec{a} - \vec{a} = \vec{0}\) হয়, ফলে \(|\vec{a} + \lambda \vec{b}| = 0 < |\vec{a}|\)। অর্থাৎ সকল \(\lambda \in \mathbb{R}\)-এর জন্য \(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) সত্য নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(\vec{a}\) এবং \(\vec{b}\) পরস্পর সমান্তরাল হলে সকল বাস্তব \(\lambda \in \mathbb{R}\)-এর জন্য \(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) হবে — এই বক্তব্যটি সাধারণ ভাবে সত্য নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2\) if \(\vec{a}\) and \(\vec{b}\) are perpendicular to each other</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) for all \(\lambda \in \mathbb{R}\) if \(\vec{a}\) and \(\vec{b}\) are perpendicular to each other</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|\vec{a} + \vec{b}|^2 + |\vec{a} - \vec{b}|^2 = 2(|\vec{a}|^2 + |\vec{b}|^2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) for all \(\lambda \in \mathbb{R}\) if \(\vec{a}\) is parallel to \(\vec{b}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q11 - Coplanarity of four given position vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the four points with position vectors \(-2\hat{i} + \hat{j} + \hat{k}\), \(\hat{i} + \hat{j} + \hat{k}\), \(\hat{j} - \hat{k}\) and \(\lambda \hat{j} + \hat{k}\) are coplanar, then \(\lambda =\)</p><hr/><p>যদি চারটি বিন্দু, যাদের অবস্থান ভেক্টর (position vectors) \(-2\hat{i} + \hat{j} + \hat{k}\), \(\hat{i} + \hat{j} + \hat{k}\), \(\hat{j} - \hat{k}\) এবং \(\lambda \hat{j} + \hat{k}\), সামতলিক (coplanar) হয় তবে \(\lambda =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four points \(A, B, C, D\) have position vectors \(\vec{a} = -2\hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{c} = \hat{j} - \hat{k}\), and \(\vec{d} = \lambda \hat{j} + \hat{k}\). The four points are coplanar.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard right-handed Cartesian basis \(\{\hat{i}, \hat{j}, \hat{k}\}\) and take point \(A\) as the common reference point to form three vectors \(\overrightarrow{AB}\), \(\overrightarrow{AC}\), and \(\overrightarrow{AD}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Four points \(A, B, C, D\) are coplanar if and only if the scalar triple product of \(\overrightarrow{AB}\), \(\overrightarrow{AC}\), and \(\overrightarrow{AD}\) vanishes: \([\overrightarrow{AB}\ \overrightarrow{AC}\ \overrightarrow{AD}] = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the three displacement vectors:<br/>\(\overrightarrow{AB} = \vec{b} - \vec{a} = (1 - (-2))\hat{i} + (1 - 1)\hat{j} + (1 - 1)\hat{k} = 3\hat{i}\)<br/>\(\overrightarrow{AC} = \vec{c} - \vec{a} = (0 - (-2))\hat{i} + (1 - 1)\hat{j} + (-1 - 1)\hat{k} = 2\hat{i} - 2\hat{k}\)<br/>\(\overrightarrow{AD} = \vec{d} - \vec{a} = (0 - (-2))\hat{i} + (\lambda - 1)\hat{j} + (1 - 1)\hat{k} = 2\hat{i} + (\lambda - 1)\hat{j}\)<br/>Setting the scalar triple product to zero:<br/>\[\begin{vmatrix} 3 & 0 & 0 \\ 2 & 0 & -2 \\ 2 & \lambda - 1 & 0 \end{vmatrix} = 0\]<br/>Expanding along the first row:<br/>\(3\bigl(0 \cdot 0 - (-2)(\lambda - 1)\bigr) = 0 \implies 6(\lambda - 1) = 0 \implies \lambda = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(\lambda = 1\) gives \(\overrightarrow{AD} = 2\hat{i}\), which is parallel to \(\overrightarrow{AB} = 3\hat{i}\), confirming that the four points lie in a single plane. Thus, \(\lambda = 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>চারটি বিন্দু \(A, B, C, D\)-এর অবস্থান ভেক্টর যথাক্রমে \(\vec{a} = -2\hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{c} = \hat{j} - \hat{k}\) এবং \(\vec{d} = \lambda \hat{j} + \hat{k}\)। বিন্দু চারটি সামতলিক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রমাণ ডান-হাতি কার্তেসীয় ভিত্তি \(\{\hat{i}, \hat{j}, \hat{k}\}\) ব্যবহার করে এবং \(A\) বিন্দুকে সাধারণ প্রসঙ্গ বিন্দু ধরে \(\overrightarrow{AB}\), \(\overrightarrow{AC}\) ও \(\overrightarrow{AD}\) ভেক্টর তিনটি গঠন করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>চারটি বিন্দু \(A, B, C, D\) সামতলিক হবে যদি এবং কেবল যদি \(\overrightarrow{AB}\), \(\overrightarrow{AC}\) এবং \(\overrightarrow{AD}\) ভেক্টর তিনটির স্কেলার ত্রিগুণফল শূন্য হয়: \([\overrightarrow{AB}\ \overrightarrow{AC}\ \overrightarrow{AD}] = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সরণ ভেক্টর তিনটি নির্ণয় করে পাই:<br/>\(\overrightarrow{AB} = \vec{b} - \vec{a} = (1 - (-2))\hat{i} + (1 - 1)\hat{j} + (1 - 1)\hat{k} = 3\hat{i}\)<br/>\(\overrightarrow{AC} = \vec{c} - \vec{a} = (0 - (-2))\hat{i} + (1 - 1)\hat{j} + (-1 - 1)\hat{k} = 2\hat{i} - 2\hat{k}\)<br/>\(\overrightarrow{AD} = \vec{d} - \vec{a} = (0 - (-2))\hat{i} + (\lambda - 1)\hat{j} + (1 - 1)\hat{k} = 2\hat{i} + (\lambda - 1)\hat{j}\)<br/>স্কেলার ত্রিগুণফল শূন্য বসিয়ে পাই:<br/>\[\begin{vmatrix} 3 & 0 & 0 \\ 2 & 0 & -2 \\ 2 & \lambda - 1 & 0 \end{vmatrix} = 0\]<br/>প্রথম সারি বরাবর বিস্তৃত করে:<br/>\(3\bigl(0 \cdot 0 - (-2)(\lambda - 1)\bigr) = 0 \implies 6(\lambda - 1) = 0 \implies \lambda = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\lambda = 1\) বসালে \(\overrightarrow{AD} = 2\hat{i}\) পাওয়া যায়, যা \(\overrightarrow{AB} = 3\hat{i}\)-এর সমান্তরাল; ফলে চারটি বিন্দুই একই সমতলে থাকে। অতএব, \(\lambda = 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q12 - Infinite geometric series inside inverse sine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\sin^{-1}\left(x - \frac{x^2}{2} + \frac{x^3}{4} - \frac{x^4}{8} + \dots\right) = \frac{\pi}{6}\) where \(|x| < 2\) then the value of \(x\) is</p><hr/><p>যদি \(\sin^{-1}\left(x - \frac{x^2}{2} + \frac{x^3}{4} - \frac{x^4}{8} + \dots\right) = \frac{\pi}{6}\) হয় যখন \(|x| < 2\), তবে \(x =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\sin^{-1}\left(x - \frac{x^2}{2} + \frac{x^3}{4} - \frac{x^4}{8} + \dots\right) = \frac{\pi}{6}\) with the condition \(|x| < 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The series inside \(\sin^{-1}\) is an infinite geometric progression with first term \(a = x\) and common ratio \(r = -\frac{x}{2}\). Since \(|x| < 2\), we have \(|r| = \frac{|x|}{2} < 1\), so the infinite series converges.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of a convergent infinite geometric series is \(S_\infty = \frac{a}{1 - r}\) for \(|r| < 1\). Also, \(\sin^{-1}(u) = \frac{\pi}{6} \implies u = \sin\left(\frac{\pi}{6}\right) = \frac{1}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the sum of the series:<br/>\(S_\infty = \frac{x}{1 - \left(-\frac{x}{2}\right)} = \frac{x}{1 + \frac{x}{2}} = \frac{2x}{2 + x}\).<br/>Substitute into the inverse sine equation:<br/>\(\sin^{-1}\left(\frac{2x}{2 + x}\right) = \frac{\pi}{6} \implies \frac{2x}{2 + x} = \sin\left(\frac{\pi}{6}\right) = \frac{1}{2}\).<br/>Cross-multiplying gives:<br/>\(4x = 2 + x \implies 3x = 2 \implies x = \frac{2}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the convergence condition: \(|x| = \frac{2}{3} < 2\), which is satisfied, and \(\frac{2(2/3)}{2 + 2/3} = \frac{4/3}{8/3} = \frac{1}{2}\), whose principal \(\sin^{-1}\) is \(\frac{\pi}{6}\). Thus, \(x = \frac{2}{3}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>প্রদত্ত সমীকরণ হলো \(\sin^{-1}\left(x - \frac{x^2}{2} + \frac{x^3}{4} - \frac{x^4}{8} + \dots\right) = \frac{\pi}{6}\), যেখানে শর্ত হলো \(|x| < 2\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\sin^{-1}\)-এর ভেতরের ধারাটি একটি অসীম গুণোত্তর প্রগতি, যার প্রথম পদ \(a = x\) এবং সাধারণ অনুপাত \(r = -\frac{x}{2}\)। যেহেতু \(|x| < 2\), তাই \(|r| = \frac{|x|}{2} < 1\), অর্থাৎ অসীম ধারাটি অভিসারী।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অভিসারী অসীম গুণোত্তর প্রগতির সমষ্টি \(S_\infty = \frac{a}{1 - r}\) যখন \(|r| < 1\)। এছাড়া \(\sin^{-1}(u) = \frac{\pi}{6} \implies u = \sin\left(\frac{\pi}{6}\right) = \frac{1}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধারাটির সমষ্টি নির্ণয় করে পাই:<br/>\(S_\infty = \frac{x}{1 - \left(-\frac{x}{2}\right)} = \frac{x}{1 + \frac{x}{2}} = \frac{2x}{2 + x}\)।<br/>সমীকরণে বসিয়ে পাই:<br/>\(\sin^{-1}\left(\frac{2x}{2 + x}\right) = \frac{\pi}{6} \implies \frac{2x}{2 + x} = \sin\left(\frac{\pi}{6}\right) = \frac{1}{2}\)।<br/>বজ্রগুণন করে পাই:<br/>\(4x = 2 + x \implies 3x = 2 \implies x = \frac{2}{3}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অভিসারিতার শর্ত যাচাই করে দেখা যায় \(|x| = \frac{2}{3} < 2\) সিদ্ধ হয় এবং \(\frac{2(2/3)}{2 + 2/3} = \frac{1}{2}\), যার মুখ্য \(\sin^{-1}\) মান \(\frac{\pi}{6}\)। অতএব, \(x = \frac{2}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q13 - Area bounded by cubic curve tangent and x-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region bounded by the curve \(y = x^3\), its tangent at \((1, 1)\) and \(x\)-axis is</p><hr/><p>\(x\) অক্ষ, \(y = x^3\) বক্ররেখা এবং \((1, 1)\) বিন্দুতে ঐ বক্র রেখার স্পর্শক দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region is bounded by the curve \(y = x^3\), the tangent line to this curve at the point \((1, 1)\), and the \(x\)-axis (\(y = 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \geq 0\), \(y = x^3 \geq 0\). Since \(y = x^3\) is convex on \([0, \infty)\), the curve lies above its tangent line at \((1, 1)\) for \(x \in [0, 1]\). We integrate with respect to \(x\) to find the positive area.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent at \((x_1, y_1)\) is \(m = \left.\frac{dy}{dx}\right|_{(x_1, y_1)}\), and the tangent equation is \(y - y_1 = m(x - x_1)\). The area between curves \(y_{\text{upper}}\) and \(y_{\text{lower}}\) on \([a, b]\) is \(\int_a^b (y_{\text{upper}} - y_{\text{lower}})\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y = x^3\) gives \(\frac{dy}{dx} = 3x^2\). At \((1, 1)\), the slope is \(m = 3(1)^2 = 3\).<br/>The equation of the tangent at \((1, 1)\) is:<br/>\(y - 1 = 3(x - 1) \implies y = 3x - 2\).<br/>This tangent meets the \(x\)-axis (\(y = 0\)) at \(3x - 2 = 0 \implies x = \frac{2}{3}\).<br/>The curve \(y = x^3\) meets the \(x\)-axis at \(x = 0\).<br/>Therefore, the required area is the area under \(y = x^3\) from \(x = 0\) to \(x = 1\) minus the area of the right triangle formed by the tangent \(y = 3x - 2\), the \(x\)-axis, and \(x = 1\) from \(x = \frac{2}{3}\) to \(x = 1\):<br/>\(\text{Area} = \int_0^1 x^3\,dx - \int_{2/3}^1 (3x - 2)\,dx\)<br/>\(= \left[\frac{x^4}{4}\right]_0^1 - \frac{1}{2}\left(1 - \frac{2}{3}\right)(1) = \frac{1}{4} - \frac{1}{6} = \frac{3 - 2}{12} = \frac{1}{12}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{1}{4} > \frac{1}{6}\), the area \(\frac{1}{12}\) is positive and geometrically consistent. Thus, the required area is \(\frac{1}{12}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>ক্ষেত্রটি \(y = x^3\) বক্ররেখা, \((1, 1)\) বিন্দুতে ওই বক্ররেখার স্পর্শক এবং \(x\)-অক্ষ (\(y = 0\)) দ্বারা সীমাবদ্ধ।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x \geq 0\)-এর জন্য \(y = x^3 \geq 0\)। যেহেতু \([0, \infty)\) অন্তরালে \(y = x^3\) উত্তল, তাই \(x \in [0, 1]\)-এ বক্ররেখাটি \((1, 1)\) বিন্দুতে অঙ্কিত স্পর্শকের উপরে অবস্থান করে। ক্ষেত্রফল নির্ণয়ের জন্য \(x\)-এর সাপেক্ষে সমাকলন করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((x_1, y_1)\) বিন্দুতে স্পর্শকের নতি \(m = \left.\frac{dy}{dx}\right|_{(x_1, y_1)}\) এবং স্পর্শকের সমীকরণ \(y - y_1 = m(x - x_1)\)। \([a, b]\) অন্তরালে \(y_{\text{upper}}\) ও \(y_{\text{lower}}\)-এর মধ্যবর্তী ক্ষেত্রফল \(\int_a^b (y_{\text{upper}} - y_{\text{lower}})\,dx\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = x^3\)-কে অবকলন করে পাই \(\frac{dy}{dx} = 3x^2\)। \((1, 1)\) বিন্দুতে নতি \(m = 3(1)^2 = 3\)।<br/>\((1, 1)\) বিন্দুতে স্পর্শকের সমীকরণ:<br/>\(y - 1 = 3(x - 1) \implies y = 3x - 2\)।<br/>স্পর্শকটি \(x\)-অক্ষকে (\(y = 0\)) ছেদ করে \(3x - 2 = 0 \implies x = \frac{2}{3}\) বিন্দুতে।<br/>\(y = x^3\) বক্ররেখা \(x\)-অক্ষকে \(x = 0\) বিন্দুতে ছেদ করে।<br/>সুতরাং, নির্ণেয় ক্ষেত্রফল হবে \(x = 0\) থেকে \(x = 1\) পর্যন্ত \(y = x^3\)-এর নিচের ক্ষেত্রফল থেকে \(x = \frac{2}{3}\) থেকে \(x = 1\) পর্যন্ত স্পর্শক \(y = 3x - 2\) এবং \(x\)-অক্ষ দ্বারা গঠিত সমকোণী ত্রিভুজের ক্ষেত্রফলের বিয়োগফল:<br/>\(\text{ক্ষেত্রফল} = \int_0^1 x^3\,dx - \int_{2/3}^1 (3x - 2)\,dx\)<br/>\(= \left[\frac{x^4}{4}\right]_0^1 - \frac{1}{2}\left(1 - \frac{2}{3}\right)(1) = \frac{1}{4} - \frac{1}{6} = \frac{3 - 2}{12} = \frac{1}{12}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\frac{1}{4} > \frac{1}{6}\), ক্ষেত্রফল \(\frac{1}{12}\) ধনাত্মক ও জ্যামিতিকভাবে সঙ্গতিপূর্ণ। অতএব, নির্ণেয় ক্ষেত্রফল \(\frac{1}{12}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{12}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{17}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{15}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q14 - Logarithmic inequality with fractional base</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\log_{0.2}(x-1) > \log_{0.04}(x+5)\) then</p><hr/><p>যদি \(\log_{0.2}(x-1) > \log_{0.04}(x+5)\) হয় তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the logarithmic inequality \(\log_{0.2}(x-1) > \log_{0.04}(x+5)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the logarithms to be defined in \(\mathbb{R}\), the arguments must be strictly positive: \(x - 1 > 0\) and \(x + 5 > 0\), which together require \(x > 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the base-power identity \(\log_{a^k}(b) = \frac{1}{k}\log_a(b)\), and noting that for \(0 < a < 1\), \(\log_a(u) > \log_a(v) \iff u < v\) (the inequality sign reverses).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(0.04 = (0.2)^2\), we rewrite the right-hand side:<br/>\(\log_{0.04}(x+5) = \frac{1}{2}\log_{0.2}(x+5)\).<br/>The inequality becomes:<br/>\(\log_{0.2}(x-1) > \frac{1}{2}\log_{0.2}(x+5) \implies 2\log_{0.2}(x-1) > \log_{0.2}(x+5) \implies \log_{0.2}(x-1)^2 > \log_{0.2}(x+5)\).<br/>Since the base \(0.2\) lies in \((0, 1)\), reversing the inequality gives:<br/>\((x - 1)^2 < x + 5 \implies x^2 - 2x + 1 < x + 5 \implies x^2 - 3x - 4 < 0\).<br/>Factoring the quadratic:<br/>\((x - 4)(x + 1) < 0 \implies -1 < x < 4\).<br/>Intersecting this with the domain \(x > 1\) yields \(1 < x < 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(x = 2\) (which lies in \((1, 4)\)): \(\log_{0.2}(1) = 0\) and \(\log_{0.04}(7) < 0\), so \(0 > \log_{0.04}(7)\) holds. Thus, \(1 < x < 4\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>প্রদত্ত লগারিদমীয় অসমীকরণ হলো \(\log_{0.2}(x-1) > \log_{0.04}(x+5)\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বাস্তব সংখ্যায় লগারিদম সংজ্ঞায়িত হওয়ার জন্য \(x - 1 > 0\) এবং \(x + 5 > 0\) হতে হবে, অর্থাৎ ডোমেইন শর্ত হলো \(x > 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নিধানের ঘাত সূত্র \(\log_{a^k}(b) = \frac{1}{k}\log_a(b)\) এবং \(0 < a < 1\)-এর জন্য \(\log_a(u) > \log_a(v) \iff u < v\) (অসমতার চিহ্ন উল্টে যায়)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(0.04 = (0.2)^2\), তাই ডানপক্ষকে লেখা যায়:<br/>\(\log_{0.04}(x+5) = \frac{1}{2}\log_{0.2}(x+5)\)।<br/>অতএব অসমীকরণটি দাঁড়ায়:<br/>\(\log_{0.2}(x-1) > \frac{1}{2}\log_{0.2}(x+5) \implies 2\log_{0.2}(x-1) > \log_{0.2}(x+5) \implies \log_{0.2}(x-1)^2 > \log_{0.2}(x+5)\)।<br/>যেহেতু নিধান \(0.2 \in (0, 1)\), তাই অসমতার চিহ্ন উল্টে পাই:<br/>\((x - 1)^2 < x + 5 \implies x^2 - 2x + 1 < x + 5 \implies x^2 - 3x - 4 < 0\)।<br/>উৎপাদকে বিশ্লেষণ করে পাই:<br/>\((x - 4)(x + 1) < 0 \implies -1 < x < 4\)।<br/>ডোমেইন শর্ত \(x > 1\)-এর সাথে ছেদ করে পাই \(1 < x < 4\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 2 \in (1, 4)\) বসিয়ে যাচাই করলে \(\log_{0.2}(1) = 0 > \log_{0.04}(7)\) সত্য হয়। অতএব, \(1 < x < 4\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1 < x < 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 < x < 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 < x < 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 < x < 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:logarithms-and-inequalities</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q15 - Number of real roots of logarithmic equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of real roots of equation \(\log_e x + ex = 0\)</p><hr/><p>\(\log_e x + ex = 0\) সমীকরণের বাস্তব বীজের সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of real roots of the equation \(\log_e x + ex = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\log_e x\) to be real-valued, we must have \(x \in (0, \infty)\). Let \(f(x) = \log_e x + ex\) on \((0, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A continuous and strictly monotonic function on an interval \((a, b)\) can cross zero at most once. By the Intermediate Value Theorem, if it takes both negative and positive values on \((a, b)\), it has a unique root.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\) on \((0, \infty)\):<br/>\(f'(x) = \frac{1}{x} + e\).<br/>Since \(x > 0\) and \(e > 0\), \(f'(x) > 0\) for all \(x \in (0, \infty)\), so \(f\) is strictly increasing.<br/>Checking the limiting values:<br/>As \(x \to 0^+\), \(\log_e x \to -\infty\) and \(ex \to 0\), so \(\lim_{x \to 0^+} f(x) = -\infty\).<br/>At \(x = 1\), \(f(1) = \log_e 1 + e(1) = e > 0\).<br/>Since \(f\) is continuous, strictly increasing, negative near \(0^+\), and positive at \(x = 1\), it crosses the \(x\)-axis exactly once in \((0, 1)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f'(x) > 0\) everywhere on \((0, \infty)\), no second root can exist. Thus, the number of real roots is 1.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\log_e x + ex = 0\) সমীকরণটির বাস্তব বীজের সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\log_e x\) বাস্তব হওয়ার জন্য \(x \in (0, \infty)\) হতে হবে। \((0, \infty)\) ব্যবধিতে \(f(x) = \log_e x + ex\) ধরা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কোনো ব্যবধিতে একটি সন্তত ও যথার্থ একদিষ্ট অপেক্ষক সর্বাধিক একবার শূন্য হতে পারে। অন্তর্বর্তী মান উপপাদ্য অনুযায়ী, এটি ঋণাত্মক ও ধনাত্মক উভয় মান গ্রহণ করলে একটি অনন্য বাস্তব বীজ থাকে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\((0, \infty)\) ব্যবধিতে \(f(x)\)-কে অবকলন করে পাই:<br/>\(f'(x) = \frac{1}{x} + e\)।<br/>যেহেতু \(x > 0\) এবং \(e > 0\), তাই সকল \(x \in (0, \infty)\)-এর জন্য \(f'(x) > 0\), অর্থাৎ \(f\) যথার্থ বর্ধিষ্ণু।<br/>সীমান্ত মান পরীক্ষা করে:<br/>\(x \to 0^+\) হলে \(\log_e x \to -\infty\) এবং \(ex \to 0\), তাই \(\lim_{x \to 0^+} f(x) = -\infty\)।<br/>\(x = 1\)-এ \(f(1) = \log_e 1 + e(1) = e > 0\)।<br/>সুতরাং \(f\) সন্তত, যথার্থ বর্ধিষ্ণু এবং \((0, 1)\) ব্যবধিতে চিহ্ন পরিবর্তন করে বলে \(x\)-অক্ষকে ঠিক একবার ছেদ করে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\((0, \infty)\)-এ সর্বত্র \(f'(x) > 0\) হওয়ায় দ্বিতীয় কোনো বীজ থাকা সম্ভব নয়। অতএব, বাস্তব বীজের সংখ্যা 1।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q16 - Application of Rolle's theorem to polynomial root</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For all real values of \(a_0, a_1, a_2, a_3\) satisfying \(a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\), the equation \(a_0 + a_1x + a_2x^2 + a_3x^3 = 0\) has a real root in the interval</p><hr/><p>\(a_0, a_1, a_2, a_3\) -এর সকল বাস্তব মানের জন্য যদি \(a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\) হয়, নিম্নলিখিত কোন কিভাবে \(a_0 + a_1x + a_2x^2 + a_3x^3 = 0\) সমীকরণের একটি বাস্তব বীজ থাকবে?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>To relate the given linear condition on coefficients \(a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\) to the polynomial equation \(a_0 + a_1x + a_2x^2 + a_3x^3 = 0\), we construct an antiderivative function \(g(x)\) whose derivative is \(a_0 + a_1x + a_2x^2 + a_3x^3\) and apply Rolle's theorem.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Define \(g(x) = a_0x + \frac{a_1}{2}x^2 + \frac{a_2}{3}x^3 + \frac{a_3}{4}x^4\). Since \(g(x)\) is a polynomial, it is continuous on \([0, 1]\) and differentiable on \((0, 1)\), with \(g'(x) = a_0 + a_1x + a_2x^2 + a_3x^3\).</p>
+<p><strong>Step 3: Application</strong><br/>Evaluating \(g(x)\) at the endpoints of \([0, 1]\), we obtain \(g(0) = 0\) and \(g(1) = a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\) by the given condition. Since \(g(0) = g(1) = 0\), Rolle's theorem guarantees the existence of at least one real number \(c \in (0, 1) \subset [0, 1]\) such that \(g'(c) = 0\), i.e., \(a_0 + a_1c + a_2c^2 + a_3c^3 = 0\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Hence, for all real values of \(a_0, a_1, a_2, a_3\) satisfying the given condition, the equation has a real root in the interval \([0, 1]\).</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>সহগগুলোর ওপর প্রদত্ত শর্ত \(a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\)-এর সাথে বহুপদী সমীকরণ \(a_0 + a_1x + a_2x^2 + a_3x^3 = 0\)-কে যুক্ত করতে একটি প্রতি-অবকলজ অপেক্ষক \(g(x)\) গঠন করে রোলের উপপাদ্য প্রয়োগ করা হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>ধরি \(g(x) = a_0x + \frac{a_1}{2}x^2 + \frac{a_2}{3}x^3 + \frac{a_3}{4}x^4\)। যেহেতু \(g(x)\) একটি বহুপদী অপেক্ষক, তাই এটি \([0, 1]\) বদ্ধ অন্তরালে সন্তত এবং \((0, 1)\) মুক্ত অন্তরালে অবকলনযোগ্য, যেখানে \(g'(x) = a_0 + a_1x + a_2x^2 + a_3x^3\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\([0, 1]\) অন্তরালের প্রান্তবিন্দুতে মান নির্ণয় করে পাই \(g(0) = 0\) এবং প্রদত্ত শর্ত অনুযায়ী \(g(1) = a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\)। যেহেতু \(g(0) = g(1) = 0\), তাই রোলের উপপাদ্য অনুসারে \((0, 1) \subset [0, 1]\) অন্তরালে অন্তত একটি বাস্তব সংখ্যা \(c\) থাকবে যাতে \(g'(c) = 0\), অর্থাৎ \(a_0 + a_1c + a_2c^2 + a_3c^3 = 0\) হয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, প্রদত্ত শর্ত সিদ্ধ হলে সমীকরণটির \([0, 1]\) অন্তরালে একটি বাস্তব বীজ থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([0, 1]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([-1, 0]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([1, 2]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([-2, -1]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q17 - Continuity of piecewise rational-irrational sine function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : R \rightarrow R\) be defined as</p><p>\[f(x) = \begin{cases} 0, & x \text{ is irrational} \\ \sin|x|, & x \text{ is rational} \end{cases}\]</p><p>Then which of the following is true?</p><hr/><p>যদি \(f : R \rightarrow R\) অপেক্ষকের সংজ্ঞা</p><p>\[f(x) = \begin{cases} 0, & x \text{ অমূলদ} \\ \sin|x|, & x \text{ মূলদ} \end{cases}\]</p><p>হয়, তবে নীচের কোনটি সত্য?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function defined piecewise on rational and irrational numbers (both of which are dense in \(\mathbb{R}\)) is continuous at a point \(x_0 \in \mathbb{R}\) if and only if the limiting values along rational sequences and irrational sequences approaching \(x_0\) coincide with \(f(x_0)\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>As \(x \to x_0\) through irrational values, \(f(x) = 0\), so the limit along irrationals is \(0\). As \(x \to x_0\) through rational values, \(f(x) = \sin|x| \to \sin|x_0|\) because \(\sin|x|\) is continuous everywhere on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Application</strong><br/>For \(f\) to be continuous at \(x_0\), these two limits must be equal: \(\sin|x_0| = 0\). This holds if and only if \(|x_0| = n\pi\) for some non-negative integer \(n\), which is equivalent to \(x_0 = k\pi\) where \(k\) is an integer (\(k \in \mathbb{Z}\)). At every \(x_0 = k\pi\), both \(f(x_0) = 0\) and \(\lim_{x \to x_0} f(x) = 0\). At all other points, \(\sin|x_0| \neq 0\), so \(f\) is discontinuous.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f\) is continuous at \(x = k\pi\), where \(k\) is an integer.</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>মূলদ এবং অমূলদ সংখ্যার ওপর খণ্ডিতভাবে সংজ্ঞায়িত কোনো অপেক্ষক (যেহেতু উভয় সেটই \(\mathbb{R}\)-এ ঘন) একটি বিন্দু \(x_0 \in \mathbb{R}\)-এ সন্তত হবে যদি এবং কেবল যদি \(x_0\)-এর দিকে অগ্রসরমান মূলদ অনুক্রম ও অমূলদ অনুক্রমের সীমা \(f(x_0)\)-এর সমান হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>অমূলদ মানের মধ্য দিয়ে \(x \to x_0\) হলে \(f(x) = 0\), ফলে সীমা \(0\)। মূলদ মানের মধ্য দিয়ে \(x \to x_0\) হলে \(\sin|x|\) সর্বত্র সন্তত হওয়ায় \(f(x) = \sin|x| \to \sin|x_0|\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(x_0\) বিন্দুতে \(f\) সন্তত হওয়ার শর্ত হলো \(\sin|x_0| = 0\)। এটি সত্য হয় যদি এবং কেবল যদি কোনো অঋণাত্মক পূর্ণসংখ্যা \(n\)-এর জন্য \(|x_0| = n\pi\) হয়, অর্থাৎ \(x_0 = k\pi\) যেখানে \(k\) একটি পূর্ণসংখ্যা (\(k \in \mathbb{Z}\))। প্রতিটি \(x_0 = k\pi\) বিন্দুতে \(f(x_0) = 0\) এবং \(\lim_{x \to x_0} f(x) = 0\)। অন্য সকল বিন্দুতে \(\sin|x_0| \neq 0\) হওয়ায় \(f\) অসন্তত।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(x = k\pi\)-এ \(f\) সন্তত, যেখানে \(k\) একটি পূর্ণ সংখ্যা।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is discontinuous for all \(x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous for all \(x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is discontinuous at \(x = k\pi\), where \(k\) is an integer.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is continuous at \(x = k\pi\), where \(k\) is an integer.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q18 - Vertex of parabola between two parallel lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the vertex of the conic \(y^2 - 4y = 4x - 4a\) always lies between the straight lines \(x + y = 3\) and \(2x + 2y - 1 = 0\) then</p><hr/><p>যদি \(y^2 - 4y = 4x - 4a\) কনিকের শীর্ষবিন্দু(vertex) সর্বদাই \(x + y = 3\) এবং \(2x + 2y - 1 = 0\) সরলরেখা দুটির অন্তর্বর্তী হয় তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The conic is \(y^2 - 4y = 4x - 4a\). Its vertex lies strictly between the straight lines \(x + y = 3\) and \(2x + 2y - 1 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We rewrite the two parallel lines in the common form \(x + y - c = 0\). A point \((x_0, y_0)\) lies between two parallel lines \(x + y - c_1 = 0\) and \(x + y - c_2 = 0\) (\(c_1 < c_2\)) if and only if \(c_1 < x_0 + y_0 < c_2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Completing the square on \(y\) puts the parabola in standard vertex form \((y - k)^2 = 4p(x - h)\), whose vertex is \((h, k)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the square for \(y^2 - 4y = 4x - 4a\):<br/>\(y^2 - 4y + 4 = 4x - 4a + 4 \implies (y - 2)^2 = 4\bigl(x - (a - 1)\bigr)\).<br/>Thus, the vertex of the parabola is \((x_0, y_0) = (a - 1, 2)\).<br/>Rewrite the two lines as \(x + y - 3 = 0\) and \(x + y - \frac{1}{2} = 0\).<br/>For the vertex \((a - 1, 2)\) to lie between these lines:<br/>\(\frac{1}{2} < (a - 1) + 2 < 3 \implies \frac{1}{2} < a + 1 < 3\).<br/>Subtracting \(1\) from all parts:<br/>\(\frac{1}{2} - 1 < a < 3 - 1 \implies -\frac{1}{2} < a < 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(a = 0\), the vertex is \((-1, 2)\), giving \(x_0 + y_0 = 1\), which lies strictly between \(\frac{1}{2}\) and \(3\). Thus, \(-\frac{1}{2} < a < 2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>কনিকটির সমীকরণ \(y^2 - 4y = 4x - 4a\)। এর শীর্ষবিন্দু \(x + y = 3\) এবং \(2x + 2y - 1 = 0\) সরলরেখা দুটির অন্তর্বর্তী।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমান্তরাল সরলরেখা দুটিকে \(x + y - c = 0\) আকারে প্রকাশ করা হলো। একটি বিন্দু \((x_0, y_0)\) দুটি সমান্তরাল সরলরেখা \(x + y - c_1 = 0\) এবং \(x + y - c_2 = 0\) (\(c_1 < c_2\))-এর মধ্যবর্তী হবে যদি এবং কেবল যদি \(c_1 < x_0 + y_0 < c_2\) হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y\)-এর পূর্ণবর্গ করে অধিবৃত্তটিকে আদর্শ আকার \((y - k)^2 = 4p(x - h)\)-এ আনলে এর শীর্ষবিন্দু হয় \((h, k)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y^2 - 4y = 4x - 4a\)-কে পূর্ণবর্গ করে পাই:<br/>\(y^2 - 4y + 4 = 4x - 4a + 4 \implies (y - 2)^2 = 4\bigl(x - (a - 1)\bigr)\)।<br/>সুতরাং অধিবৃত্তটির শীর্ষবিন্দু \((x_0, y_0) = (a - 1, 2)\)।<br/>সরলরেখা দুটিকে লেখা যায় \(x + y - 3 = 0\) এবং \(x + y - \frac{1}{2} = 0\)।<br/>শীর্ষবিন্দু \((a - 1, 2)\) রেখা দুটির মধ্যবর্তী হওয়ার শর্ত:<br/>\(\frac{1}{2} < (a - 1) + 2 < 3 \implies \frac{1}{2} < a + 1 < 3\)।<br/>সব অংশ থেকে \(1\) বিয়োগ করে পাই:<br/>\(\frac{1}{2} - 1 < a < 3 - 1 \implies -\frac{1}{2} < a < 2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 0\) নিলে শীর্ষবিন্দু হয় \((-1, 2)\), যার জন্য \(x_0 + y_0 = 1\), যা \(\frac{1}{2}\) ও \(3\)-এর মধ্যবর্তী। অতএব, \(-\frac{1}{2} < a < 2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 < a < 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{1}{2} < a < 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0 < a < 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{2} < a < \frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q19 - Number of intersection points of two ellipses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Number of intersecting points of the conic \(4x^2 + 9y^2 = 1\) and \(4x^2 + y^2 = 4\) is</p><hr/><p>\(4x^2 + 9y^2 = 1\) এবং \(4x^2 + y^2 = 4\) কনিক দুটির ছেদ বিন্দুর সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two conics (ellipses) in the real \(xy\)-plane: \(4x^2 + 9y^2 = 1\) and \(4x^2 + y^2 = 4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>An intersection point \((x, y)\) must have real coordinates \(x, y \in \mathbb{R}\), so \(x^2 \geq 0\) and \(y^2 \geq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Simultaneous solutions of the two equations give the coordinates of any intersection points.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Subtract the first equation from the second equation to eliminate \(x^2\):<br/>\((4x^2 + y^2) - (4x^2 + 9y^2) = 4 - 1 \implies -8y^2 = 3 \implies y^2 = -\frac{3}{8}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(y^2 \geq 0\) for all real \(y\), \(y^2 = -\frac{3}{8}\) has no real solution. Geometrically, the first ellipse lies strictly inside the second ellipse because for any point on \(4x^2 + 9y^2 = 1\), \(4x^2 + y^2 \leq 4x^2 + 9y^2 = 1 < 4\). Hence, the number of intersecting points is 0 (zero).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>বাস্তব \(xy\)-সমতলে দুটি কনিক (উপবৃত্ত) প্রদত্ত: \(4x^2 + 9y^2 = 1\) এবং \(4x^2 + y^2 = 4\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেকোনো ছেদবিন্দু \((x, y)\)-এর স্থানাঙ্ক বাস্তব হতে হবে (\(x, y \in \mathbb{R}\)), তাই \(x^2 \geq 0\) এবং \(y^2 \geq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমীকরণ দুটির যুগপৎ সমাধান থেকে ছেদবিন্দুগুলোর স্থানাঙ্ক পাওয়া যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>দ্বিতীয় সমীকরণ থেকে প্রথম সমীকরণ বিয়োগ করে \(x^2\) অপনয়ন করে পাই:<br/>\((4x^2 + y^2) - (4x^2 + 9y^2) = 4 - 1 \implies -8y^2 = 3 \implies y^2 = -\frac{3}{8}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু সকল বাস্তব \(y\)-এর জন্য \(y^2 \geq 0\), তাই \(y^2 = -\frac{3}{8}\)-এর কোনো বাস্তব সমাধান নেই। জ্যামিতিকভাবে প্রথম উপবৃত্তটি দ্বিতীয় উপবৃত্তের সম্পূর্ণ ভেতরে অবস্থিত, কারণ \(4x^2 + 9y^2 = 1\)-এর ওপর যেকোনো বিন্দুর জন্য \(4x^2 + y^2 \leq 4x^2 + 9y^2 = 1 < 4\)। অতএব, ছেদবিন্দুর সংখ্যা 0 (শূন্য)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q20 - Condition for a straight line to lie on a plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lambda\) for which the straight line \(\frac{x-\lambda}{3} = \frac{y-1}{2+\lambda} = \frac{z-3}{-1}\) may lie on the plane \(x - 2y = 0\) is</p><hr/><p>\(\lambda\)-র যে মানের জন্য \(\frac{x-\lambda}{3} = \frac{y-1}{2+\lambda} = \frac{z-3}{-1}\) সরলরেখাটি \(x - 2y = 0\) সমতলের উপরে থাকতে পারে, সেটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The straight line is \(\frac{x-\lambda}{3} = \frac{y-1}{2+\lambda} = \frac{z-3}{-1}\) and the plane is \(x - 2y = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The line passes through the point \(P(\lambda, 1, 3)\) and has direction vector \(\vec{d} = (3, 2+\lambda, -1)\). The plane \(x - 2y + 0z = 0\) has normal vector \(\vec{n} = (1, -2, 0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A line lies on a plane if and only if:<br/>1. A point on the line satisfies the plane equation.<br/>2. The direction vector of the line is perpendicular to the normal vector of the plane, i.e., \(\vec{d} \cdot \vec{n} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Condition 1: Substitute \(P(\lambda, 1, 3)\) into \(x - 2y = 0\):<br/>\(\lambda - 2(1) = 0 \implies \lambda = 2\).<br/>Condition 2: Set \(\vec{d} \cdot \vec{n} = 0\):<br/>\(3(1) + (2 + \lambda)(-2) + (-1)(0) = 0 \implies 3 - 4 - 2\lambda = 0 \implies -2\lambda = 1 \implies \lambda = -\frac{1}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both conditions must hold simultaneously for the line to lie on the plane, but \(\lambda = 2\) and \(\lambda = -\frac{1}{2}\) are incompatible. Thus, there is no such \(\lambda\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>সরলরেখাটির সমীকরণ \(\frac{x-\lambda}{3} = \frac{y-1}{2+\lambda} = \frac{z-3}{-1}\) এবং সমতলটির সমীকরণ \(x - 2y = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সরলরেখাটি \(P(\lambda, 1, 3)\) বিন্দুগামী এবং এর দিক-ভেক্টর \(\vec{d} = (3, 2+\lambda, -1)\)। \(x - 2y + 0z = 0\) সমতলের অভিলম্ব ভেক্টর \(\vec{n} = (1, -2, 0)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একটি সরলরেখা কোনো সমতলের ওপর থাকবে যদি এবং কেবল যদি:<br/>১. সরলরেখার ওপর অবস্থিত একটি বিন্দু সমতলের সমীকরণকে সিদ্ধ করে।<br/>২. সরলরেখার দিক-ভেক্টর সমতলের অভিলম্ব ভেক্টরের সাথে লম্ব হয়, অর্থাৎ \(\vec{d} \cdot \vec{n} = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>শর্ত ১: \(P(\lambda, 1, 3)\) বিন্দুটি \(x - 2y = 0\) সমীকরণে বসিয়ে পাই:<br/>\(\lambda - 2(1) = 0 \implies \lambda = 2\)।<br/>শর্ত ২: \(\vec{d} \cdot \vec{n} = 0\) বসিয়ে পাই:<br/>\(3(1) + (2 + \lambda)(-2) + (-1)(0) = 0 \implies 3 - 4 - 2\lambda = 0 \implies -2\lambda = 1 \implies \lambda = -\frac{1}{2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সরলরেখাটি সমতলের ওপর থাকতে হলে উভয় শর্ত একসাথে সিদ্ধ হওয়া আবশ্যক, কিন্তু \(\lambda = 2\) এবং \(\lambda = -\frac{1}{2}\) একই সাথে সম্ভব নয়। অতএব, \(\lambda\)-র এরূপ কোনো মান নেই।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there is no such \(\lambda\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q21 - Range of a trigonometric determinant function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f : [0, \pi/2) \rightarrow R\) is defined as</p><p>\[f(\theta) = \begin{vmatrix} 1 & \tan \theta & 1 \\ -\tan \theta & 1 & \tan \theta \\ -1 & -\tan \theta & 1 \end{vmatrix}\text{. Then the range of } f \text{ is}\]</p><hr/><p>\(f : [0, \pi/2) \rightarrow R\) অপেক্ষকটি এইরূপে সংজ্ঞায়িত :</p><p>\[f(\theta) = \begin{vmatrix} 1 & \tan \theta & 1 \\ -\tan \theta & 1 & \tan \theta \\ -1 & -\tan \theta & 1 \end{vmatrix}\]</p><p>তবে \(f\) -এর প্রসার (range) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f : [0, \pi/2) \rightarrow \mathbb{R}\) defined by the \(3 \times 3\) determinant \(f(\theta) = \begin{vmatrix} 1 & \tan\theta & 1 \\ -\tan\theta & 1 & \tan\theta \\ -1 & -\tan\theta & 1 \end{vmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\theta \in [0, \pi/2)\), \(\tan\theta\) is well-defined and takes all values in \([0, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We expand the \(3 \times 3\) determinant along the first row and use \(1 + \tan^2\theta = \sec^2\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding the determinant along the first row:<br/>\(f(\theta) = 1\bigl(1 - (-\tan^2\theta)\bigr) - \tan\theta\bigl(-\tan\theta - (-\tan\theta)\bigr) + 1\bigl(\tan^2\theta - (-1)\bigr)\)<br/>\(= (1 + \tan^2\theta) - \tan\theta(0) + (1 + \tan^2\theta)\)<br/>\(= 2(1 + \tan^2\theta) = 2\sec^2\theta\).<br/>Since \(\theta \in [0, \pi/2)\), we have \(\tan\theta \in [0, \infty)\), so \(\tan^2\theta \in [0, \infty)\).<br/>Therefore, \(2(1 + \tan^2\theta) \in [2, \infty)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = 0\), \(f(0) = 2(1 + 0) = 2\); as \(\theta \to \frac{\pi}{2}^-\), \(f(\theta) \to \infty\). By continuity, the range of \(f\) is \([2, \infty)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>প্রদত্ত অপেক্ষক \(f : [0, \pi/2) \rightarrow \mathbb{R}\) সংজ্ঞায়িত হয়েছে \(f(\theta) = \begin{vmatrix} 1 & \tan\theta & 1 \\ -\tan\theta & 1 & \tan\theta \\ -1 & -\tan\theta & 1 \end{vmatrix}\) দ্বারা।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\theta \in [0, \pi/2)\)-এর জন্য \(\tan\theta\) সংজ্ঞায়িত এবং এর মান \([0, \infty)\) ব্যবধিতে থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রথম সারি বরাবর \(3 \times 3\) নির্ণায়কটি বিস্তৃত করে \(1 + \tan^2\theta = \sec^2\theta\) অভেদ ব্যবহার করা হলো।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম সারি বরাবর নির্ণায়কটি বিস্তৃত করে পাই:<br/>\(f(\theta) = 1\bigl(1 - (-\tan^2\theta)\bigr) - \tan\theta\bigl(-\tan\theta - (-\tan\theta)\bigr) + 1\bigl(\tan^2\theta - (-1)\bigr)\)<br/>\(= (1 + \tan^2\theta) - \tan\theta(0) + (1 + \tan^2\theta)\)<br/>\(= 2(1 + \tan^2\theta) = 2\sec^2\theta\)।<br/>যেহেতু \(\theta \in [0, \pi/2)\), তাই \(\tan\theta \in [0, \infty)\) এবং \(\tan^2\theta \in [0, \infty)\)।<br/>সুতরাং \(2(1 + \tan^2\theta) \in [2, \infty)\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\theta = 0\)-তে \(f(0) = 2\) এবং \(\theta \to \frac{\pi}{2}^-\) হলে \(f(\theta) \to \infty\)। সন্তত হওয়ায় \(f\)-এর প্রসার হলো \([2, \infty)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-\infty, -2]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([2, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-\infty, 2]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q22 - Matrix identity from AB equals B and BA equals A</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(A\) and \(B\) are two matrices such that \(AB = B\) and \(BA = A\), then \(A^2 + B^2\) equals</p><hr/><p>\(A\) এবং \(B\) দুটি এমন ম্যাট্রিক্স যাদের জন্য \(AB = B\) এবং \(BA = A\) । তবে \(A^2 + B^2 =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) and \(B\) are two matrices satisfying \(AB = B\) and \(BA = A\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since both \(AB\) and \(BA\) are defined and \(AB = B\), \(BA = A\), \(A\) and \(B\) are conformable square matrices of the same order, and matrix multiplication is associative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Associativity of matrix multiplication: \(X(YZ) = (XY)Z\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(A^2\):<br/>\(A^2 = A \cdot A = A(BA) = (AB)A = BA = A\).<br/>Next, compute \(B^2\):<br/>\(B^2 = B \cdot B = B(AB) = (BA)B = AB = B\).<br/>Adding the two results:<br/>\(A^2 + B^2 = A + B\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(A = B = I\) (the identity matrix): \(AB = I = B\) and \(BA = I = A\), and \(A^2 + B^2 = I + I = 2I = A + B\). Thus, \(A^2 + B^2 = A + B\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(A\) এবং \(B\) দুটি ম্যাট্রিক্স যেখানে \(AB = B\) এবং \(BA = A\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(AB = B\) এবং \(BA = A\), তাই \(A\) এবং \(B\) একই ক্রমের বর্গ ম্যাট্রিক্স এবং ম্যাট্রিক্স গুণন সংযোগ নিয়ম মেনে চলে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ম্যাট্রিক্স গুণনের সংযোগ সূত্র: \(X(YZ) = (XY)Z\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(A^2\) নির্ণয় করি:<br/>\(A^2 = A \cdot A = A(BA) = (AB)A = BA = A\)।<br/>এরপর \(B^2\) নির্ণয় করি:<br/>\(B^2 = B \cdot B = B(AB) = (BA)B = AB = B\)।<br/>উভয় সমীকরণ যোগ করে পাই:<br/>\(A^2 + B^2 = A + B\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A = B = I\) (একক ম্যাট্রিক্স) ধরে যাচাই করলে \(AB = B\), \(BA = A\) এবং \(A^2 + B^2 = 2I = A + B\)। অতএব, \(A^2 + B^2 = A + B\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2AB\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2BA\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A + B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(AB\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q23 - Determinant involving imaginary cube root of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\omega\) is an imaginary cube root of unity, then the value of the determinant</p><p>\[\begin{vmatrix} 1+\omega & \omega^2 & -\omega \\ 1+\omega^2 & \omega & -\omega^2 \\ \omega+\omega^2 & \omega & -\omega^2 \end{vmatrix} \text{ is}\]</p><hr/><p>যদি \(\omega\) একের একটি অবাস্তব ঘনমূল হয় তবে</p><p>\[\begin{vmatrix} 1+\omega & \omega^2 & -\omega \\ 1+\omega^2 & \omega & -\omega^2 \\ \omega+\omega^2 & \omega & -\omega^2 \end{vmatrix} =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\omega\) is an imaginary (complex) cube root of unity, and we need to evaluate \(\Delta = \begin{vmatrix} 1+\omega & \omega^2 & -\omega \\ 1+\omega^2 & \omega & -\omega^2 \\ \omega+\omega^2 & \omega & -\omega^2 \end{vmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use standard properties of the complex cube roots of unity.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an imaginary cube root of unity \(\omega\): \(1 + \omega + \omega^2 = 0\) and \(\omega^3 = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using \(1 + \omega + \omega^2 = 0\), we replace \(1 + \omega = -\omega^2\), \(1 + \omega^2 = -\omega\), and \(\omega + \omega^2 = -1\):<br/>\(\Delta = \begin{vmatrix} -\omega^2 & \omega^2 & -\omega \\ -\omega & \omega & -\omega^2 \\ -1 & \omega & -\omega^2 \end{vmatrix}\).<br/>Apply the row operation \(R_2 \rightarrow R_2 - R_3\):<br/>\(\Delta = \begin{vmatrix} -\omega^2 & \omega^2 & -\omega \\ 1 - \omega & 0 & 0 \\ -1 & \omega & -\omega^2 \end{vmatrix}\).<br/>Expanding along the second row:<br/>\(= -(1 - \omega)\bigl((-\omega^2)(-\omega^2) - (-\omega)(\omega)\bigr) = (\omega - 1)(\omega^4 + \omega^2)\)... wait: let us check the signs in the \(2 \times 2\) minor carefully:<br/>Minor of \((2, 1)\) entry is \(\begin{vmatrix} \omega^2 & -\omega \\ \omega & -\omega^2 \end{vmatrix} = (\omega^2)(-\omega^2) - (-\omega)(\omega) = -\omega^4 + \omega^2\).<br/>Therefore:<br/>\(\Delta = -(1 - \omega)(-\omega^4 + \omega^2) = (\omega - 1)(-\omega + \omega^2)\) (since \(\omega^4 = \omega^3 \cdot \omega = \omega\))<br/>\(= -\omega^2 + \omega^3 + \omega - \omega^2 = 1 + \omega - 2\omega^2\).<br/>Substituting \(1 + \omega = -\omega^2\):<br/>\(\Delta = -\omega^2 - 2\omega^2 = -3\omega^2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Expanding along the first row directly also yields \((-\omega^2)(-\omega^3 + \omega^3) - \omega^2(\omega^3 - \omega^2) - \omega(-\omega^2 + \omega) = -\omega^2(1 - \omega^2) + \omega^3 - \omega^2 = -\omega^2 + \omega^4 + 1 - \omega^2 = 1 + \omega - 2\omega^2 = -3\omega^2\). Thus, the value of the determinant is \(-3\omega^2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\omega\) একের একটি অবাস্তব ঘনমূল এবং নির্ণায়ক \(\Delta = \begin{vmatrix} 1+\omega & \omega^2 & -\omega \\ 1+\omega^2 & \omega & -\omega^2 \\ \omega+\omega^2 & \omega & -\omega^2 \end{vmatrix}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>একের অবাস্তব ঘনমূলের প্রমাণ ধর্মাবলি ব্যবহার করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\omega\) একের একটি অবাস্তব ঘনমূল হলে \(1 + \omega + \omega^2 = 0\) এবং \(\omega^3 = 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(1 + \omega + \omega^2 = 0\) ব্যবহার করে \(1 + \omega = -\omega^2\), \(1 + \omega^2 = -\omega\) এবং \(\omega + \omega^2 = -1\) বসিয়ে পাই:<br/>\(\Delta = \begin{vmatrix} -\omega^2 & \omega^2 & -\omega \\ -\omega & \omega & -\omega^2 \\ -1 & \omega & -\omega^2 \end{vmatrix}\)।<br/>\(R_2 \rightarrow R_2 - R_3\) প্রক্রিয়া প্রয়োগ করে পাই:<br/>\(\Delta = \begin{vmatrix} -\omega^2 & \omega^2 & -\omega \\ 1 - \omega & 0 & 0 \\ -1 & \omega & -\omega^2 \end{vmatrix}\)।<br/>দ্বিতীয় সারি বরাবর বিস্তৃত করে পাই:<br/>\(\Delta = -(1 - \omega)\begin{vmatrix} \omega^2 & -\omega \\ \omega & -\omega^2 \end{vmatrix} = (\omega - 1)(-\omega^4 + \omega^2)\)<br/>\(= (\omega - 1)(-\omega + \omega^2)\) (যেহেতু \(\omega^4 = \omega^3 \cdot \omega = \omega\))<br/>\(= -\omega^2 + \omega^3 + \omega - \omega^2 = 1 + \omega - 2\omega^2\)।<br/>\(1 + \omega = -\omega^2\) বসিয়ে পাই:<br/>\(\Delta = -\omega^2 - 2\omega^2 = -3\omega^2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রথম সারি বরাবর সরাসরি বিস্তৃত করলেও \((-\omega^2)(0) - \omega^2(\omega^3 - \omega^2) - \omega(-\omega^2 + \omega) = -\omega^2 + \omega + 1 - \omega^2 = -3\omega^2\) পাওয়া যায়। অতএব, নির্ণায়কটির মান \(-3\omega^2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2\omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-3\omega^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

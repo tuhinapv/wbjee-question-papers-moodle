@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_PHYSICS_2018_CAT1_Q01 - Electric flux through five faces of cube</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider a region in free space bounded by the surfaces of an imaginary cube having sides of length 'a' as shown in the diagram. A charge \(+Q\) is placed at the centre 'O' of the cube. P is such a point outside the cube that the line OP perpendicularly intersects the surface ABCD at R and also \(OR = RP = \frac{a}{2}\). A charge \(+Q\) is placed at point P also. What is the total electric flux through the five faces of the cube other than ABCD?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Cube of side a with charge +Q at centre O and charge +Q at external point P" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An imaginary cube of side length \(a\) is in free space. A point charge \(+Q\) is located at the centre \(O\) of the cube. Another point charge \(+Q\) is located outside the cube at point \(P\) such that the line \(OP\) is perpendicular to the face \(ABCD\), intersects it at its centre \(R\), and satisfies \(OR = RP = \frac{a}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Outward electric flux from the closed cubic surface is taken as positive, and inward electric flux is taken as negative. The permittivity of free space is \(\epsilon_0\), and the principle of superposition applies to electric flux.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law, the net outward electric flux through any closed surface enclosing a total charge \(q_{\text{enc}}\) is \(\Phi = \frac{q_{\text{enc}}}{\epsilon_0}\). For an external charge, the net flux through a closed surface is zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, consider only the charge \(+Q\) at the centre \(O\). By Gauss's law, the total outward flux through all six faces of the cube is \(\frac{Q}{\epsilon_0}\). By symmetry, each of the six identical faces receives an equal outward flux of \(\frac{Q}{6\epsilon_0}\). Therefore, the outward flux through the five faces other than \(ABCD\) due to the charge at \(O\) is:<br/>\[\Phi_1 = 5 \times \frac{Q}{6\epsilon_0} = \frac{5Q}{6\epsilon_0}\]<br/>Next, consider only the external charge \(+Q\) at \(P\). Since \(P\) lies outside the closed cube, the total outward flux through all six faces due to \(P\) is zero:<br/>\[\Phi_{P,\text{total}} = \Phi_{P,ABCD} + \Phi_{P,\text{5 faces}} = 0\]<br/>Because \(P\) is positioned at a perpendicular distance \(\frac{a}{2}\) from the centre \(R\) of the square face \(ABCD\) (symmetric to \(O\) on the opposite side of \(ABCD\)), the magnitude of the flux passing through \(ABCD\) due to the charge at \(P\) is \(\frac{Q}{6\epsilon_0}\). Since the field lines from \(+Q\) at \(P\) enter the cube through \(ABCD\), this flux is inward:<br/>\[\Phi_{P,ABCD} = -\frac{Q}{6\epsilon_0}\]<br/>Hence, the outward flux through the remaining five faces due to the charge at \(P\) is:<br/>\[\Phi_2 = \Phi_{P,\text{5 faces}} = -\Phi_{P,ABCD} = +\frac{Q}{6\epsilon_0}\]<br/>By superposition, the total outward electric flux through the five faces other than \(ABCD\) due to both charges is:<br/>\[\Phi_{\text{total}} = \Phi_1 + \Phi_2 = \frac{5Q}{6\epsilon_0} + \frac{Q}{6\epsilon_0} = \frac{Q}{\epsilon_0}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, the net flux through face \(ABCD\) is \(\frac{Q}{6\epsilon_0} - \frac{Q}{6\epsilon_0} = 0\), and the total flux through the entire cube is \(\frac{Q}{\epsilon_0}\) (from the enclosed charge at \(O\)). Subtracting the zero flux of \(ABCD\) leaves \(\frac{Q}{\epsilon_0}\) through the other five faces. The total electric flux is \(\frac{Q}{\epsilon_0}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{Q}{\epsilon_0}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{5Q}{6\epsilon_0}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{10Q}{6\epsilon_0}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>zero</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_PHYSICS_2018_CAT1_Q02 - Maximum electric field at centre of hexagon</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Four equal charges of value \(+Q\) are placed at any four vertices of a regular hexagon of side 'a'. By suitably choosing the vertices, what can be the maximum possible magnitude of electric field at the centre of the hexagon?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A regular hexagon has side length \(a\). Four equal point charges, each of value \(+Q\), are placed at four distinct vertices of the hexagon.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each vertex of a regular hexagon of side \(a\) is at a distance \(r = a\) from the centre. The electric field due to a positive charge points radially away from that vertex toward the centre.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnitude of the electric field at distance \(a\) from a point charge \(+Q\) is \(E_0 = \frac{Q}{4\pi\epsilon_0 a^2}\). By vector superposition, the net electric field at the centre is the vector sum of the fields from the four chosen charges. Moreover, if all six vertices had equal charges \(+Q\), the net field at the centre would be zero by symmetry.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(\vec{E}_1, \vec{E}_2, \ldots, \vec{E}_6\) be the electric field vectors at the centre due to charges \(+Q\) at the six vertices, each of magnitude \(E_0\). Since \(\sum_{i=1}^{6} \vec{E}_i = \vec{0}\), the vector sum of the fields from any four chosen vertices equals the negative of the vector sum of the fields from the two unoccupied vertices:<br/>\[\vec{E}_{\text{net}} = -\left(\vec{E}_{\text{unoccupied, 1}} + \vec{E}_{\text{unoccupied, 2}}\right)\]<br/>To maximize \(|\vec{E}_{\text{net}}|\), we must maximize the resultant of the two unoccupied vertex vectors, which means minimizing the angle \(\theta\) between them. The minimum angle between two distinct vertices of a regular hexagon is \(60^\circ\) (adjacent vertices). Thus, the maximum magnitude is:<br/>\[E_{\max} = \sqrt{E_0^2 + E_0^2 + 2E_0^2 \cos 60^\circ} = \sqrt{2E_0^2 + 2E_0^2\left(\frac{1}{2}\right)} = \sqrt{3} E_0\]<br/>Substituting \(E_0 = \frac{Q}{4\pi\epsilon_0 a^2}\) gives:<br/>\[E_{\max} = \frac{\sqrt{3}Q}{4\pi\epsilon_0 a^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equivalently, choosing four consecutive vertices cancels one opposite pair and leaves two fields separated by \(60^\circ\), yielding the same resultant \(\sqrt{3}E_0\). The maximum possible magnitude of the electric field at the centre is \(\frac{\sqrt{3}Q}{4\pi\epsilon_0 a^2}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{Q}{4\pi\epsilon_0 a^2}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{\sqrt{2}Q}{4\pi\epsilon_0 a^2}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{\sqrt{3}Q}{4\pi\epsilon_0 a^2}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{2Q}{4\pi\epsilon_0 a^2}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_PHYSICS_2018_CAT1_Q03 - Time period of proton in magnetic field</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A proton of mass 'm' moving with a speed \(v\) (\(\ll c\), velocity of light in vacuum) completes a circular orbit in time 'T' in a uniform magnetic field. If the speed of the proton is increased to \(\sqrt{2} v\), what will be time needed to complete the circular orbit?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A proton of mass \(m\) and charge \(q\) moves with speed \(v \ll c\) in a uniform magnetic field \(B\), completing one circular orbit in time \(T\). Its speed is then increased to \(v' = \sqrt{2}v\) (still non-relativistic).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(v \ll c\), relativistic mass variation is negligible and \(m\) remains constant. The motion is perpendicular to the uniform magnetic field so the path is circular.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic Lorentz force provides the centripetal force:<br/>\[qvB = \frac{mv^2}{r}\]<br/>The time period of revolution in a circular orbit of radius \(r\) is:<br/>\[T = \frac{2\pi r}{v}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the force balance equation, the radius of the circular orbit is:<br/>\[r = \frac{mv}{qB}\]<br/>Substituting \(r\) into the expression for the time period \(T\):<br/>\[T = \frac{2\pi}{v}\left(\frac{mv}{qB}\right) = \frac{2\pi m}{qB}\]<br/>Because \(T = \frac{2\pi m}{qB}\) depends only on the mass \(m\), charge \(q\), and magnetic field \(B\), it is independent of the speed \(v\). When the speed is increased to \(\sqrt{2}v\), the radius increases by a factor of \(\sqrt{2}\), and the new time period \(T'\) remains:<br/>\[T' = \frac{2\pi m}{qB} = T\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both circumference \(2\pi r\) and speed \(v\) scale proportionally, keeping the ratio constant. Therefore, the time needed to complete the circular orbit is \(T\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\sqrt{2} T\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(T\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{T}{\sqrt{2}}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{T}{2}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_PHYSICS_2018_CAT1_Q04 - Magnetic field plot for hollow cylinder</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A uniform current is flowing along the length of an infinite, straight, thin, hollow cylinder of radius 'R'. The magnetic field 'B' produced at a perpendicular distance 'd' from the axis of the cylinder is plotted in a graph. Which of the following figures looks like the plot?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform steady current \(I\) flows along the length of an infinitely long, straight, thin, hollow cylindrical conductor of radius \(R\). The magnitude of the magnetic field \(B\) is evaluated at a perpendicular distance \(d\) from the axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The cylinder is infinitely long and thin-walled, so all current resides on the surface at \(d = R\). By cylindrical symmetry, the magnetic field lines are concentric circles centred on the axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Ampere's circuital law states that for a closed Amperian loop:<br/>\[\oint \vec{B} \cdot d\vec{l} = \mu_0 I_{\text{enc}}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Choose a circular Amperian loop of radius \(d\) coaxial with the cylinder. By symmetry, \(B\) is constant in magnitude and tangent to the loop everywhere, so \(\oint \vec{B} \cdot d\vec{l} = B(2\pi d)\).<br/>Case 1: Inside the hollow cylinder (\(0 \le d &lt; R\)).<br/>The loop encloses no current (\(I_{\text{enc}} = 0\)). Thus:<br/>\[B(2\pi d) = 0 \implies B = 0\]<br/>Case 2: Outside the hollow cylinder (\(d &gt; R\)).<br/>The loop encloses the entire current \(I\) (\(I_{\text{enc}} = I\)). Thus:<br/>\[B(2\pi d) = \mu_0 I \implies B = \frac{\mu_0 I}{2\pi d}\]<br/>At \(d = R\), the field jumps from \(0\) to its maximum value \(B_{\max} = \frac{\mu_0 I}{2\pi R}\), and for \(d &gt; R\) it decreases hyperbolically as \(\frac{1}{d}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>As \(d \to \infty\), \(B \to 0\). Therefore, the correct plot shows \(B = 0\) for \(0 \le d &lt; R\), a sharp jump to a peak at \(d = R\), and an inverse-distance (\(1/d\)) decay for \(d &gt; R\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Graph showing B increasing linearly from 0 to R then decreasing as 1/d" /></p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Graph showing B constant from 0 to R then decreasing as 1/d" /></p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Graph showing B equal to 0 for d less than R, jumping at R, and decreasing as 1/d for d greater than R" /></p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Graph showing B equal to 0 for d less than R, jumping at R, and remaining constant for d greater than R" /></p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name>
+      <text>WBJEE_PHYSICS_2018_CAT1_Q05 - Magnetic field at centre of circular loop</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A circular loop of radius 'r' of conducting wire connected with a voltage source of zero internal resistance produces a magnetic field 'B' at its centre. If instead, a circular loop of radius '2r', made of same material, having the same cross section is connected to the same voltage source, what will be the magnetic field at its centre?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A circular loop of radius \(r\) is connected to an ideal voltage source of emf \(V\) (zero internal resistance) and produces a magnetic field \(B\) at its centre. A second circular loop of radius \(2r\), made of the same material (same resistivity \(\rho\)) and having the same cross-sectional area \(A\), is connected to the same voltage source.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The conducting wires obey Ohm's law, and the voltage source maintains a constant terminal potential difference \(V\) across each loop.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic field at the centre of a circular loop of radius \(R_0\) carrying current \(I\) is:<br/>\[B = \frac{\mu_0 I}{2 R_0}\]<br/>The electrical resistance of a wire of length \(L\), resistivity \(\rho\), and cross-sectional area \(A\) is:<br/>\[R = \rho \frac{L}{A}\]<br/>By Ohm's law, \(I = \frac{V}{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first loop of radius \(r\), the wire length is \(L_1 = 2\pi r\), so its resistance is \(R_1 = \rho \frac{2\pi r}{A}\), and the current is \(I_1 = \frac{V}{R_1}\). The magnetic field at its centre is:<br/>\[B = \frac{\mu_0 I_1}{2r} = \frac{\mu_0 V A}{4\pi \rho r^2}\]<br/>For the second loop of radius \(2r\), the wire length doubles to \(L_2 = 2\pi(2r) = 4\pi r\). Since \(\rho\) and \(A\) are unchanged, its resistance doubles: \(R_2 = 2R_1\). Therefore, the current is halved:<br/>\[I_2 = \frac{V}{R_2} = \frac{I_1}{2}\]<br/>The magnetic field \(B'\) at the centre of the second loop is:<br/>\[B' = \frac{\mu_0 I_2}{2(2r)} = \frac{\mu_0 (I_1 / 2)}{4r} = \frac{1}{4}\left(\frac{\mu_0 I_1}{2r}\right) = \frac{B}{4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(B \propto \frac{1}{r^2}\) for a fixed voltage, resistivity, and cross-section, doubling the radius reduces the magnetic field by a factor of \(2^2 = 4\). The magnetic field at the centre is \(\frac{B}{4}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{B}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{B}{4}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(2B\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(B\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

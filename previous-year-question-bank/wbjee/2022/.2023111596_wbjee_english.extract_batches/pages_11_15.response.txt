@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q24 - Maximum series resistance for Zener voltage regulator</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A Zener diode having break down voltage \(V_z = 6\text{ V}\) is used in a voltage regulator circuit as shown in the figure. The minimum current required to pass through the Zener to act as a voltage regulator is \(10\text{ mA}\) and maximum allowed current through Zener is \(40\text{ mA}\). The maximum value of \(R_s\) for Zener to act as a voltage regulator is</p><p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Zener diode voltage regulator circuit with 10V source, series resistor Rs, 6V Zener diode, and variable load RL" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Input supply voltage, \(V_{in} = 10\text{ V}\).<br/>Zener breakdown voltage, \(V_z = 6\text{ V}\).<br/>Minimum Zener current for regulation, \(I_{z,\min} = 10\text{ mA} = 10 \times 10^{-3}\text{ A}\).<br/>Maximum allowed Zener current, \(I_{z,\max} = 40\text{ mA}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>When the variable load resistance \(R_L\) is disconnected (open circuit, \(I_L = 0\)), the entire series current \(I_s\) flows through the Zener diode (\(I_s = I_z\)). For \(R_s\) to be as large as possible while still maintaining regulation, \(I_s\) must take its minimum allowable value \(I_{z,\min}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Kirchhoff's voltage law across the input loop:<br/>\[V_{in} - I_s R_s - V_z = 0 \implies R_s = \frac{V_{in} - V_z}{I_s}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The voltage drop across \(R_s\) is:<br/>\[V_s = V_{in} - V_z = 10\text{ V} - 6\text{ V} = 4\text{ V}\]<br/>Setting \(I_s = I_{z,\min} = 10\text{ mA}\) to maximize \(R_s\):<br/>\[R_{s,\max} = \frac{4\text{ V}}{10 \times 10^{-3}\text{ A}} = 400\ \Omega\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(R_s > 400\ \Omega\), the total current \(I_s\) falls below \(10\text{ mA}\), so the Zener diode cannot regulate the voltage even at zero load current. Thus, the maximum value of \(R_s\) is \(400\ \Omega\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(100\ \Omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(400\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.4\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(950\ \Omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:semiconductor-electronics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q25 - Simplification of Boolean algebra expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The expression \(\bar{A}(A+B)+(B+AA)(A+\bar{B})\) simplifies to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given Boolean expression is \(Y = \bar{A}(A+B)+(B+AA)(A+\bar{B})\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Variables \(A\) and \(B\) are Boolean variables taking values \(0\) or \(1\), and standard Boolean algebra identities apply.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Idempotent law: \(A \cdot A = A\)<br/>2. Complementarity laws: \(\bar{A} \cdot A = 0\), \(B \cdot \bar{B} = 0\), \(A + \bar{A} = 1\)<br/>3. Absorption/Identity laws: \(1 + X = 1\), \(A + \bar{A}B = A + B\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding the first term:<br/>\[\bar{A}(A+B) = \bar{A}A + \bar{A}B = 0 + \bar{A}B = \bar{A}B\]<br/>Simplifying the second term using \(AA = A\):<br/>\begin{aligned}(B+AA)(A+\bar{B}) &= (B+A)(A+\bar{B}) \\ &= BA + B\bar{B} + AA + A\bar{B} \\ &= AB + 0 + A + A\bar{B} \\ &= A(B + 1 + \bar{B}) \\ &= A \cdot 1 = A\end{aligned}<br/>Combining both simplified terms:<br/>\[Y = \bar{A}B + A = (A + \bar{A})(A + B) = 1 \cdot (A + B) = A + B\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(A=0, B=0\): \(\bar{0}(0+0)+(0+0)(0+1) = 0 = 0+0\). Checking with \(A=0, B=1\): \(1(1)+(1)(0) = 1 = 0+1\). Checking with \(A=1, B=0\): \(0+(1)(1) = 1 = 1+0\). Thus, the expression simplifies to \(A + B\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A+B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(AB\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\bar{A}+\bar{B}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\bar{A}+\bar{B}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:semiconductor-electronics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q26 - Largest visible wavelength in modified Bohr atom</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose in a hypothetical world the angular momentum is quantized to be even integral multiples of \(\frac{h}{2\pi}\). The largest possible wavelength emitted by hydrogen atoms in visible range in a world according to Bohr's model will be, (Consider \(hc = 1242\text{ MeV}\cdot\text{fm}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Angular momentum quantization condition: \(L = 2n\frac{h}{2\pi}\) for \(n = 1, 2, 3, \dots\)<br/>Product \(hc = 1242\text{ MeV}\cdot\text{fm} = 1242\text{ eV}\cdot\text{nm}\).<br/>The visible spectrum spans approximately \(380\text{ nm}\) to \(750\text{ nm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the standard Bohr model for hydrogen, \(E_N = -\frac{13.6}{N^2}\text{ eV}\) corresponds to \(L = N\frac{h}{2\pi}\). Here, only even values \(N = 2n\) are permitted.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The allowed energy levels in this hypothetical hydrogen atom are:<br/>\[E_n = -\frac{13.6}{(2n)^2}\text{ eV} = -\frac{3.4}{n^2}\text{ eV}\]<br/>The emitted photon wavelength for a transition \(n_i \to n_f\) is:<br/>\[\lambda = \frac{hc}{\Delta E}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Calculating the energy levels:<br/>\[E_1 = -3.4\text{ eV}, \qquad E_2 = -\frac{3.4}{4} = -0.85\text{ eV}, \qquad E_3 = -\frac{3.4}{9} \approx -0.378\text{ eV}\]<br/>For transitions ending at \(n_f = 2\) or higher, the maximum possible energy difference is \(|E_2| = 0.85\text{ eV}\), which gives \(\lambda_{\min} = \frac{1242}{0.85} \approx 1461\text{ nm}\) (infrared, outside the visible range).<br/>Therefore, visible photons must arise from transitions ending at \(n_f = 1\). The largest wavelength corresponds to the smallest energy gap, which is \(n_i = 2 \to n_f = 1\):<br/>\[\Delta E = E_2 - E_1 = -0.85 - (-3.4) = 2.55\text{ eV}\]<br/>\[\lambda = \frac{1242\text{ eV}\cdot\text{nm}}{2.55\text{ eV}} \approx 487.06\text{ nm} \approx 487\text{ nm}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(487\text{ nm}\) lies squarely in the visible range (blue-green region), and any higher transition (\(n_i \ge 3 \to 1\)) yields a smaller wavelength (\(\le 411\text{ nm}\)). Thus, the largest possible wavelength in the visible range is \(487\text{ nm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(153\text{ nm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(409\text{ nm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(121\text{ nm}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(487\text{ nm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:atoms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q27 - Maximum percentage error in Z</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given : The percentage error in the measurements of \(A\), \(B\), \(C\) and \(D\) are respectively, \(4\%\), \(2\%\), \(3\%\) and \(1\%\). The relative error in \(Z = \frac{A^4 B^{\frac{1}{3}}}{CD^{\frac{3}{2}}}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Percentage errors:<br/>\(\frac{\Delta A}{A}\times 100\% = 4\%\), \(\frac{\Delta B}{B}\times 100\% = 2\%\), \(\frac{\Delta C}{C}\times 100\% = 3\%\), \(\frac{\Delta D}{D}\times 100\% = 1\%\).<br/>Relation: \(Z = \frac{A^4 B^{\frac{1}{3}}}{C D^{\frac{3}{2}}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Errors in independent measurements combine to give the maximum possible relative (percentage) error by taking the sum of absolute magnitudes of individual contributions.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(Z = \frac{A^p B^q}{C^r D^s}\), the maximum percentage error is:<br/>\[\frac{\Delta Z}{Z}\times 100\% = p\left(\frac{\Delta A}{A}\times 100\%\right) + q\left(\frac{\Delta B}{B}\times 100\%\right) + r\left(\frac{\Delta C}{C}\times 100\%\right) + s\left(\frac{\Delta D}{D}\times 100\%\right)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(p = 4\), \(q = \frac{1}{3}\), \(r = 1\), and \(s = \frac{3}{2}\):<br/>\begin{aligned}\frac{\Delta Z}{Z}\times 100\% &= 4(4\%) + \frac{1}{3}(2\%) + 1(3\%) + \frac{3}{2}(1\%) \\ &= 16\% + \frac{2}{3}\% + 3\% + \frac{3}{2}\% \\ &= 19\% + \frac{4 + 9}{6}\% \\ &= 19\% + \frac{13}{6}\% \\ &= \frac{114 + 13}{6}\% = \frac{127}{6}\%\end{aligned}</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{127}{6} \approx 21.17\%\), which is slightly above \(4 \times 4\% + 3\% = 19\%\), the arithmetic is consistent. Thus, the relative error in \(Z\) is \(\frac{127}{6}\%\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{127}{2}\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{127}{5}\%\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{127}{6}\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{127}{7}\%\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:11</text></tag>
+      <tag><text>chapter:units-and-measurements</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q28 - Dimension of constant in black hole entropy formula</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The Entropy (\(S\)) of a black hole can be written as \(S = \beta k_B A\), where \(k_B\) is the Boltzmann constant and \(A\) is the area of the black hole. Then \(\beta\) has dimension of</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Black hole entropy is given by \(S = \beta k_B A\), where \(k_B\) is the Boltzmann constant and \(A\) is the area of the black hole.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard dimensional symbols \([M]\), \([L]\), \([T]\), and \([\Theta]\) are used.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Entropy \(S = \frac{\Delta Q}{T}\) has dimensions \([S] = \frac{[M L^2 T^{-2}]}{[\Theta]} = [M L^2 T^{-2} \Theta^{-1}]\).<br/>Boltzmann constant \(k_B\) appears in thermal energy \(E \sim k_B T\), so \([k_B] = \frac{[E]}{[T_{temp}]} = [M L^2 T^{-2} \Theta^{-1}]\).<br/>Area has dimensions \([A] = [L^2]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>By dimensional homogeneity:<br/>\[[\beta] = \frac{[S]}{[k_B][A]}\]<br/>Since \([S] = [k_B]\), they cancel out:<br/>\[[\beta] = \frac{1}{[A]} = \frac{1}{[L^2]} = [L^{-2}]\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>In statistical mechanics, \(S = k_B \ln \Omega\) shows directly that \(S/k_B\) is dimensionless, so \(\beta A\) must be dimensionless. Thus, \(\beta\) has the dimension of \(L^{-2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(L^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(ML^2 T^{-1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(L^{-2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>dimensionless</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:11</text></tag>
+      <tag><text>chapter:units-and-measurements</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q29 - Force from kinetic energy versus position graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The kinetic energy (\(E_k\)) of a particle moving along X-axis varies with its position (\(X\)) as shown in the figure. The force acting on the particle at \(X = 10\text{ m}\) is</p><p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Graph of kinetic energy Ek(J) versus position X(m)" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the \(E_k\) versus \(X\) graph, in the interval from \(X = 8\text{ m}\) to \(X = 12\text{ m}\), the kinetic energy decreases linearly from \(E_k = 40\text{ J}\) to \(E_k = 20\text{ J}\). We need the force at \(X = 10\text{ m}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The particle moves strictly along the \(X\)-axis, so the unit vector along the positive \(X\)-axis is \(\hat{i}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the work-energy theorem, infinitesimal work done equals the change in kinetic energy:<br/>\[dE_k = F_x\,dX \implies F_x = \frac{dE_k}{dX}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(X = 10\text{ m}\) lies on the straight-line segment between \(X = 8\text{ m}\) and \(X = 12\text{ m}\), the derivative \(\frac{dE_k}{dX}\) equals the constant slope of this segment:<br/>\[F_x = \frac{20\text{ J} - 40\text{ J}}{12\text{ m} - 8\text{ m}} = \frac{-20}{4}\text{ N} = -5\text{ N}\]<br/>In vector form:<br/>\[\vec{F} = -5\hat{i}\text{ N}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because the kinetic energy is decreasing as \(X\) increases at \(X = 10\text{ m}\), the force must oppose the \(+X\) motion, confirming the negative sign. Thus, the force acting on the particle is \(-5\hat{i}\text{ N}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\hat{i}\text{ N}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\text{ N}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(97.5\hat{i}\text{ N}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-5\hat{i}\text{ N}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:11</text></tag>
+      <tag><text>chapter:work-energy-and-power</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_MCQ_Q30 - Direction of cross product of momentum and angular momentum</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Particle moving counter-clockwise in an elliptical orbit with focus O and point A on the positive x-axis" /></p><p>A particle is moving in an elliptical orbit as shown in figure. If \(\vec{p}\), \(\vec{L}\) and \(\vec{r}\) denote the linear momentum, angular momentum and position vector of the particle (from focus \(O\)) respectively at a point \(A\), then the direction of \(\vec{\alpha} = \vec{p} \times \vec{L}\) is along.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle moves counter-clockwise in an elliptical orbit in the \(x\)-\(y\) plane around focus \(O\). Point \(A\) lies on the positive \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard right-handed Cartesian coordinate system is used, with \(\hat{i}\), \(\hat{j}\), and \(\hat{k}\) along the \(+x\), \(+y\), and \(+z\) axes, respectively.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Angular momentum about \(O\) is \(\vec{L} = \vec{r} \times \vec{p}\).<br/>Cyclic cross-product rules: \(\hat{i} \times \hat{j} = \hat{k}\) and \(\hat{j} \times \hat{k} = \hat{i}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At point \(A\) on the positive \(x\)-axis, the position vector from \(O\) is along the \(+x\) direction:<br/>\[\vec{r} = r\hat{i}\]<br/>Since the particle moves counter-clockwise, its velocity and linear momentum at \(A\) are tangent to the ellipse in the \(+y\) direction:<br/>\[\vec{p} = p\hat{j}\]<br/>The angular momentum \(\vec{L}\) is:<br/>\[\vec{L} = \vec{r} \times \vec{p} = (r\hat{i}) \times (p\hat{j}) = rp\hat{k}\]<br/>Therefore, the vector \(\vec{\alpha} = \vec{p} \times \vec{L}\) has the direction:<br/>\[\vec{\alpha} = (p\hat{j}) \times (rp\hat{k}) = rp^2(\hat{j} \times \hat{k}) = rp^2\hat{i}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using the right-hand rule, \(\vec{p}\) points along \(+y\) and \(\vec{L}\) points out of the plane (\(+z\)), so \(\vec{p} \times \vec{L}\) points along the positive \(x\)-axis. Thus, the direction of \(\vec{\alpha}\) is along the +ve \(x\)-axis.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>+ve x axis</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-ve x axis</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>+ve y axis</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-ve y axis</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:11</text></tag>
+      <tag><text>chapter:rotational-motion</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_MCQ_Q31 - Total heat absorbed in polytropic expansion PV^3=constant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of an ideal monoatomic gas expands along the polytrope \(PV^3 = \text{constant}\) from \(V_1\) to \(V_2\) at a constant pressure \(P_1\). The temperature during the process is such that molar specific heat \(C_v = \frac{3R}{2}\). The total heat absorbed during the process can be expressed as</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles, \(n_{\text{mol}} = 1\) (ideal monoatomic gas).<br/>Process equation: \(PV^3 = \text{constant}\) (polytropic index \(n = 3\)).<br/>Volume changes from \(V_1\) (at initial pressure \(P_1\)) to \(V_2\) (at final pressure \(P_2\)).<br/>Molar specific heat at constant volume, \(C_v = \frac{3R}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Heat absorbed by the gas \(Q\) is taken as positive. The gas obeys the ideal gas law \(PV = RT\) for \(1\) mole.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a polytropic process \(PV^n = \text{constant}\), the molar heat capacity \(C\) is:<br/>\[C = C_v + \frac{R}{1 - n}\]<br/>Total heat absorbed by \(1\) mole of gas is:<br/>\[Q = C(T_2 - T_1)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(C_v = \frac{3R}{2}\) and \(n = 3\):<br/>\[C = \frac{3R}{2} + \frac{R}{1 - 3} = \frac{3R}{2} - \frac{R}{2} = R\]<br/>Using \(RT_1 = P_1 V_1\) and \(RT_2 = P_2 V_2\):<br/>\[Q = R(T_2 - T_1) = P_2 V_2 - P_1 V_1\]<br/>From the polytropic relation \(P_1 V_1^3 = P_2 V_2^3\), we have \(P_2 = P_1 \frac{V_1^3}{V_2^3}\). Substituting \(P_2\):<br/>\[Q = P_1 \left(\frac{V_1^3}{V_2^3}\right) V_2 - P_1 V_1 = P_1 V_1 \left(\frac{V_1^2}{V_2^2} - 1\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Dimensionally, \(P_1 V_1\) has dimensions of energy, and \(\frac{V_1^2}{V_2^2} - 1\) is dimensionless. For \(V_2 > V_1\), \(Q < 0\) (heat is actually released because \(C = R > 0\) while temperature drops). Thus, the total heat absorbed is \(P_1 V_1 \left(\frac{V_1^2}{V_2^2} - 1\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P_1 V_1 \left(\frac{V_1^2}{V_2^2} + 1\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P_1 V_1 \left(\frac{V_1^2}{V_2^2} - 1\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P_1 V_1 \left(\frac{V_1^3}{V_2^2} - 1\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P_1 V_1 \left(\frac{V_1}{V_2^2} - 1\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:11</text></tag>
+      <tag><text>chapter:thermodynamics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_MCQ_Q32 - Potential of middle shell among three concentric shells</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three concentric metallic shells \(A\), \(B\) and \(C\) of radii \(a\), \(b\) and \(c\) (\(a < b < c\)) have surface charge densities \(+\sigma\), \(-\sigma\) and \(+\sigma\) respectively. The potential of shell \(B\) is</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Three concentric metallic shells A, B, and C of radii a, b, and c" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three concentric metallic shells \(A\), \(B\), and \(C\) have radii \(a\), \(b\), and \(c\) (\(a < b < c\)) and uniform surface charge densities \(+\sigma\), \(-\sigma\), and \(+\sigma\), respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The reference potential at infinity is zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Total charge on a spherical shell of radius \(r\) and surface charge density \(\sigma_i\) is \(q_i = 4\pi r^2 \sigma_i\).<br/>By superposition, the potential on shell \(B\) (at radius \(b\)) is the sum of potentials due to all three shells:<br/>\[V_B = \frac{1}{4\pi\epsilon_0}\left(\frac{q_A}{b} + \frac{q_B}{b} + \frac{q_C}{c}\right)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The charges on the shells are:<br/>\[q_A = 4\pi a^2 \sigma, \qquad q_B = -4\pi b^2 \sigma, \qquad q_C = 4\pi c^2 \sigma\]<br/>Substituting these into the expression for \(V_B\):<br/>\begin{aligned}V_B &= \frac{1}{4\pi\epsilon_0}\left(\frac{4\pi a^2 \sigma}{b} - \frac{4\pi b^2 \sigma}{b} + \frac{4\pi c^2 \sigma}{c}\right) \\ &= \frac{\sigma}{\epsilon_0}\left(\frac{a^2}{b} - b + c\right)\end{aligned}</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each term inside the parentheses has the dimension of length, so \(\frac{\sigma \cdot \text{length}}{\epsilon_0}\) has the correct dimension of electric potential. Thus, the potential of shell \(B\) is \(\left(\frac{a^2}{b} - b + c\right)\frac{\sigma}{\epsilon_0}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((a + b + c)\frac{\sigma}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sigma c}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{a^2}{c} - \frac{b^2}{c} + c\right)\frac{\sigma}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{a^2}{b} - b + c\right)\frac{\sigma}{\epsilon_0}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_MCQ_Q33 - Force on each spring supporting semi-circular wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A horizontal semi-circular wire of radius \(r\) is connected to a battery through two similar springs \(X\) and \(Y\) to an electric cell, which sends current \(I\) through it. A vertically downward uniform magnetic field \(B\) is applied on the wire, as shown in the figure. What is the force acting on each spring?</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Horizontal semi-circular wire of radius r carrying current I connected to two springs X and Y in a downward magnetic field B" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A horizontal semi-circular wire of radius \(r\) carries current \(I\) and is supported at its two ends by two identical springs \(X\) and \(Y\). A uniform magnetic field \(B\) is directed vertically downward (perpendicular to the plane of the wire).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The wire is in static equilibrium in the horizontal plane, and the two springs share the magnetic force equally by symmetry.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The net magnetic force on a curved current-carrying wire in a uniform magnetic field \(\vec{B}\) depends only on the effective displacement vector \(\vec{L}_{\text{eff}}\) connecting its ends:<br/>\[\vec{F}_{\text{mag}} = I(\vec{L}_{\text{eff}} \times \vec{B})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The distance between the two ends of the semi-circular wire is its diameter, so \(L_{\text{eff}} = 2r\).<br/>Since \(\vec{L}_{\text{eff}}\) is horizontal and \(\vec{B}\) is vertically downward, the angle between them is \(90^\circ\). Thus, the magnitude of the total magnetic force on the wire is:<br/>\[F_{\text{mag}} = I(2r)B\sin 90^\circ = 2BIr\]<br/>In equilibrium, this force is balanced equally by the two identical springs \(X\) and \(Y\):<br/>\[2F_{\text{spring}} = F_{\text{mag}} \implies F_{\text{spring}} = \frac{2BIr}{2} = BIr\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The units \(B \cdot I \cdot r\) correspond to force (\(\text{T}\cdot\text{A}\cdot\text{m} = \text{N}\)). Thus, the force acting on each spring is \(BIr\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\pi rBI\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\pi rBI\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(BIr\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2BIr\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_MCQ_Q34 - Equivalent capacitance of three-capacitor bridge network</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Find the equivalent capacitance between \(A\) and \(B\) of the following arrangement :</p><p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Three capacitors of capacitance C connected with shorting wires between A and B" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three identical capacitors, each of capacitance \(C\), are connected in series along the main line between terminals \(A\) and \(B\), with two ideal conducting bypass wires as shown in the figure.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Connecting wires have zero resistance/impedance, so all points connected by a continuous conducting wire are at the same electric potential.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For capacitors connected in parallel between the same two potential nodes, the equivalent capacitance is the sum of their individual capacitances:<br/>\[C_{\text{eq}} = C_1 + C_2 + C_3\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let the potential at terminal \(A\) be \(V_A\) and at terminal \(B\) be \(V_B\).<br/>1. The bottom wire connects terminal \(A\) directly to the node between the second and third capacitors, so that node is also at potential \(V_A\).<br/>2. The top wire connects terminal \(B\) directly to the node between the first and second capacitors, so that node is also at potential \(V_B\).<br/>Checking the potential difference across each of the three capacitors:<br/>- First capacitor: connected between \(V_A\) and \(V_B\).<br/>- Second capacitor: connected between \(V_B\) and \(V_A\).<br/>- Third capacitor: connected between \(V_A\) and \(V_B\).<br/>Since all three capacitors are connected directly across \(A\) and \(B\), they are in parallel:<br/>\[C_{\text{eq}} = C + C + C = 3C\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>By nodal analysis, all three capacitors experience the full potential difference \(|V_A - V_B|\). Hence, the equivalent capacitance between \(A\) and \(B\) is \(3C\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(C\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3C\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2C}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3C}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:12</text></tag>
+      <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_MCQ_Q35 - Initial force on golf ball with linear impulse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A golf ball of mass \(50\text{ gm}\) placed on a tee, is struck by a golf-club. The speed of the golf ball as it leaves the tee is \(100\text{ m/s}\), the time of contact on the ball is \(0.02\text{ s}\). If the force decreases to zero linearly with time, then the force at the beginning of the contact is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the golf ball, \(m = 50\text{ gm} = 0.05\text{ kg}\).<br/>Initial speed, \(u = 0\).<br/>Final speed, \(v = 100\text{ m/s}\).<br/>Time of contact, \(\Delta t = 0.02\text{ s}\).<br/>The force decreases linearly with time from \(F_0\) at \(t = 0\) to \(0\) at \(t = \Delta t\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The motion is along the direction of the applied force.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the impulse-momentum theorem, the impulse imparted to the ball equals its change in linear momentum:<br/>\[J = \int_0^{\Delta t} F(t)\,dt = \Delta p = m(v - u)\]<br/>For a force decreasing linearly from \(F_0\) to \(0\) over \(\Delta t\), the impulse is the area of the triangle on the \(F\)-\(t\) graph:<br/>\[J = \frac{1}{2} F_0 \Delta t\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Change in momentum:<br/>\[\Delta p = 0.05\text{ kg} \times (100\text{ m/s} - 0) = 5\text{ kg}\cdot\text{m/s}\]<br/>Equating impulse to change in momentum:<br/>\begin{aligned}\frac{1}{2} F_0 (0.02\text{ s}) &= 5\text{ kg}\cdot\text{m/s} \\ 0.01 F_0 &= 5 \\ F_0 &= \frac{5}{0.01} = 500\text{ N}\end{aligned}</p><p><strong>Step 5: Check and Final Answer</strong><br/>The average force is \(F_{\text{avg}} = \frac{\Delta p}{\Delta t} = \frac{5}{0.02} = 250\text{ N}\), and for a linear decrease to zero, the initial peak force is \(2 F_{\text{avg}} = 500\text{ N}\). Thus, the force at the beginning of the contact is \(500\text{ N}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(100\text{ N}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(200\text{ N}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(250\text{ N}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(500\text{ N}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:11</text></tag>
+      <tag><text>chapter:laws-of-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

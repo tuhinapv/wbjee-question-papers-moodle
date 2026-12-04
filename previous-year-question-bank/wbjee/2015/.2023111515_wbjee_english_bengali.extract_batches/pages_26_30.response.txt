@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q71 - Linear combinations of solutions to homogeneous ODE</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\cos x\) and \(\sin x\) are solutions of the differential equation</p><p>\[a_0 \frac{d^2y}{dx^2} + a_1 \frac{dy}{dx} + a_2 y = 0,\]</p><p>where \(a_0, a_1, a_2\) are real constants then which of the followings is/are always true?</p><hr/><p>যদি \(\cos x\) এবং \(\sin x\)</p><p>\[a_0 \frac{d^2y}{dx^2} + a_1 \frac{dy}{dx} + a_2 y = 0,\]</p><p>অন্তরকল সমীকরণের দুটি সমাধান হয় (\(a_0, a_1, a_2\) বাস্তব ধ্রুবক) তবে নীচের কোনটি / কোনগুলি সর্বদাই সত্য?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\cos x\) and \(\sin x\) are both solutions of the linear homogeneous differential equation \(a_0 \frac{d^2y}{dx^2} + a_1 \frac{dy}{dx} + a_2 y = 0\), where \(a_0, a_1, a_2 \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(A\) and \(B\) are arbitrary real constants.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Principle of Superposition for linear homogeneous differential equations, if \(y_1(x)\) and \(y_2(x)\) are solutions, then any linear combination \(c_1 y_1(x) + c_2 y_2(x)\) is also a solution.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. \(A\cos x + B\sin x\) is directly a linear combination of \(\cos x\) and \(\sin x\), so it is always a solution.<br/>2. \(A\cos\left(x + \frac{\pi}{4}\right) = \frac{A}{\sqrt{2}}\cos x - \frac{A}{\sqrt{2}}\sin x\), which is a linear combination of \(\cos x\) and \(\sin x\), so it is always a solution.<br/>3. \(A\cos x \sin x = \frac{A}{2}\sin 2x\), which is not a linear combination of \(\cos x\) and \(\sin x\) (for instance, \(\frac{d^2y}{dx^2} + y = 0\) has \(\cos x\) and \(\sin x\) as solutions, but \(\sin 2x\) does not satisfy it).<br/>4. \(A\cos\left(x + \frac{\pi}{4}\right) + B\sin\left(x - \frac{\pi}{4}\right) = \frac{A}{\sqrt{2}}(\cos x - \sin x) + \frac{B}{\sqrt{2}}(\sin x - \cos x) = \frac{A - B}{\sqrt{2}}\cos x + \frac{B - A}{\sqrt{2}}\sin x\), which is a linear combination of \(\cos x\) and \(\sin x\), so it is always a solution.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All linear combinations of \(\cos x\) and \(\sin x\) satisfy the equation, whereas \(\frac{A}{2}\sin 2x\) does not. Thus, \(A\cos x + B\sin x\), \(A\cos\left(x + \frac{\pi}{4}\right)\), and \(A\cos\left(x + \frac{\pi}{4}\right) + B\sin\left(x - \frac{\pi}{4}\right)\) are always solutions.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\cos x\) এবং \(\sin x\) হলো \(a_0 \frac{d^2y}{dx^2} + a_1 \frac{dy}{dx} + a_2 y = 0\) রৈখিক সমমাত্রিক অবকল সমীকরণের দুটি সমাধান, যেখানে \(a_0, a_1, a_2 \in \mathbb{R}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(A\) এবং \(B\) যেকোনো বাস্তব ধ্রুবক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>উপরিপাতন নীতি (Principle of Superposition) অনুযায়ী, রৈখিক সমমাত্রিক অবকল সমীকরণের দুটি সমাধান \(y_1\) ও \(y_2\) হলে এদের যেকোনো রৈখিক সমবায় \(c_1 y_1 + c_2 y_2\)-ও একটি সমাধান হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. \(A\cos x + B\sin x\) সরাসরি \(\cos x\) ও \(\sin x\)-এর রৈখিক সমবায়, তাই এটি সর্বদা সমাধান।<br/>২. \(A\cos\left(x + \frac{\pi}{4}\right) = \frac{A}{\sqrt{2}}\cos x - \frac{A}{\sqrt{2}}\sin x\), যা \(\cos x\) ও \(\sin x\)-এর রৈখিক সমবায়, তাই এটি সর্বদা সমাধান।<br/>৩. \(A\cos x \sin x = \frac{A}{2}\sin 2x\), যা \(\cos x\) ও \(\sin x\)-এর রৈখিক সমবায় নয় (যেমন \(\frac{d^2y}{dx^2} + y = 0\)-এর ক্ষেত্রে এটি সমাধান নয়)।<br/>৪. \(A\cos\left(x + \frac{\pi}{4}\right) + B\sin\left(x - \frac{\pi}{4}\right) = \frac{A - B}{\sqrt{2}}\cos x + \frac{B - A}{\sqrt{2}}\sin x\), যা \(\cos x\) ও \(\sin x\)-এর রৈখিক সমবায়, তাই এটিও সর্বদা সমাধান।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(A\cos x + B\sin x\), \(A\cos\left(x + \frac{\pi}{4}\right)\) এবং \(A\cos\left(x + \frac{\pi}{4}\right) + B\sin\left(x - \frac{\pi}{4}\right)\) সর্বদাই সমাধান।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(A \cos x + B \sin x\) is a solution, where \(A\) and \(B\) are real constants.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(A \cos\left(x + \frac{\pi}{4}\right)\) is a solution, where \(A\) is real constant.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(A \cos x \sin x\) is a solution, where \(A\) is real constant.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(A \cos\left(x + \frac{\pi}{4}\right) + B \sin\left(x - \frac{\pi}{4}\right)\) is a solution, where \(A\) and \(B\) are real constants.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q72 - Concavity inequalities for fractional powers of cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following statements is/are correct for \(0 < \theta < \frac{\pi}{2}\)?</p><hr/><p>যদি \(0 < \theta < \frac{\pi}{2}\) হয়, তাহলে নিম্নলিখিত উক্তিগুলির মধ্যে কোনগুলি সঠিক?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are comparing \(\cos(k\theta)\) and \((\cos\theta)^k\) for \(0 < \theta < \frac{\pi}{2}\) with \(k \in \left\{\frac{1}{2}, \frac{3}{4}, \frac{5}{6}, \frac{7}{8}\right\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in \left[0, \frac{\pi}{2}\right)\), \(\cos x > 0\), so \(g(x) = \ln(\cos x)\) is well-defined and smooth.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A twice-differentiable function \(g\) is strictly concave on an interval if \(g''(x) < 0\). By Jensen's inequality for strictly concave functions, for \(k \in (0, 1)\) and \(x_1 \neq x_2\):<br/>\(g\bigl(k x_1 + (1 - k)x_2\bigr) > k g(x_1) + (1 - k)g(x_2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(g(x) = \ln(\cos x)\) twice:<br/>\(g'(x) = -\tan x\) and \(g''(x) = -\sec^2 x < 0\) for all \(x \in \left[0, \frac{\pi}{2}\right)\).<br/>Thus, \(g(x) = \ln(\cos x)\) is strictly concave on \(\left[0, \frac{\pi}{2}\right)\).<br/>Applying Jensen's inequality with \(x_1 = \theta\), \(x_2 = 0\), and \(k \in (0, 1)\):<br/>\(\ln(\cos(k\theta)) > k\ln(\cos\theta) + (1 - k)\ln(\cos 0) = k\ln(\cos\theta) = \ln\bigl((\cos\theta)^k\bigr)\) (since \(\ln(\cos 0) = \ln 1 = 0\)).<br/>Since \(\ln\) is strictly increasing:<br/>\(\cos(k\theta) > (\cos\theta)^k\) for all \(k \in (0, 1)\) and \(\theta \in \left(0, \frac{\pi}{2}\right)\).<br/>Therefore:<br/>- \((\cos\theta)^{1/2} \leq \cos\frac{\theta}{2}\) is true.<br/>- \((\cos\theta)^{3/4} \geq \cos\frac{3\theta}{4}\) is false.<br/>- \(\cos\frac{5\theta}{6} \geq (\cos\theta)^{5/6}\) is true.<br/>- \(\cos\frac{7\theta}{8} \leq (\cos\theta)^{7/8}\) is false.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking at \(\theta = \frac{\pi}{3}\) (\(\cos\theta = \frac{1}{2}\)): \(\cos\frac{\pi}{6} = \frac{\sqrt{3}}{2} \approx 0.866 > \frac{1}{\sqrt{2}} \approx 0.707\). Thus, \((\cos\theta)^{1/2} \leq \cos\frac{\theta}{2}\) and \(\cos\frac{5\theta}{6} \geq (\cos\theta)^{5/6}\) are correct.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(0 < \theta < \frac{\pi}{2}\)-এর জন্য \(k \in \left\{\frac{1}{2}, \frac{3}{4}, \frac{5}{6}, \frac{7}{8}\right\}\) মানগুলির ক্ষেত্রে \(\cos(k\theta)\) এবং \((\cos\theta)^k\)-এর তুলনা করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x \in \left[0, \frac{\pi}{2}\right)\)-এর জন্য \(\cos x > 0\), ফলে \(g(x) = \ln(\cos x)\) সংজ্ঞায়িত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(g''(x) < 0\) হলে \(g(x)\) যথার্থ অবতল (strictly concave) হয়। জেনসেনের অসমতা অনুযায়ী, \(k \in (0, 1)\) হলে \(g(kx_1 + (1-k)x_2) > k g(x_1) + (1-k)g(x_2)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(g'(x) = -\tan x\) এবং \(g''(x) = -\sec^2 x < 0\), তাই \(g(x)\) যথার্থ অবতল।<br/>\(x_1 = \theta\) এবং \(x_2 = 0\) নিয়ে জেনসেনের অসমতা প্রয়োগ করে পাই:<br/>\(\ln(\cos(k\theta)) > k\ln(\cos\theta) + (1 - k)\ln(1) = \ln\bigl((\cos\theta)^k\bigr)\)<br/>\(\implies \cos(k\theta) > (\cos\theta)^k\) সকল \(k \in (0, 1)\)-এর জন্য।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \((\cos\theta)^{1/2} \leq \cos\frac{\theta}{2}\) এবং \(\cos\frac{5\theta}{6} \geq (\cos\theta)^{5/6}\) উক্তি দুটি সঠিক।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((\cos \theta)^{1/2} \leq \cos \frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((\cos \theta)^{3/4} \geq \cos \frac{3\theta}{4}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\cos \frac{5\theta}{6} \geq (\cos \theta)^{5/6}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\cos \frac{7\theta}{8} \leq (\cos \theta)^{7/8}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q73 - Nature of roots of quadratic equations by coefficient type</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following is/are always false?</p><hr/><p>নীচের কোনটি / কোনগুলি সর্বদাই অসত্য?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For a quadratic equation \(ax^2 + bx + c = 0\) (\(a \neq 0\)), the nature of its roots depends on the coefficient field and the discriminant \(\Delta = b^2 - 4ac\).</p>
+<p><strong>Step 2: Evaluation of Each Statement</strong><br/>1. <em>Rational (or integer) coefficients:</em> The roots are \(\frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\). If \(\sqrt{b^2 - 4ac}\) is rational, both roots are rational (zero irrational roots). If \(\sqrt{b^2 - 4ac}\) is irrational, both roots are irrational conjugates (two irrational roots). Thus, a quadratic equation with rational or integer coefficients always has either zero or two irrational roots.<br/>2. <em>Real coefficients:</em> If \(\Delta \geq 0\), both roots are real (zero non-real roots). If \(\Delta < 0\), the two roots are complex conjugates \(p \pm iq\) with \(q \neq 0\) (two non-real roots). Thus, a quadratic equation with real coefficients always has either zero or two non-real roots.<br/>3. <em>Irrational coefficients:</em> A quadratic equation with irrational coefficients can have exactly one rational root and one irrational root. For example, \((x - 1)(x - \sqrt{2}) = x^2 - (1 + \sqrt{2})x + \sqrt{2} = 0\) has irrational coefficients and has \(1\) rational root (\(x = 1\)) and \(1\) irrational root (\(x = \sqrt{2}\)).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the statement that a quadratic equation with irrational coefficients has zero or two rational roots is false.</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>\(ax^2 + bx + c = 0\) (\(a \neq 0\)) দ্বিঘাত সমীকরণের বীজগুলোর প্রকৃতি এর সহগগুলোর প্রকৃতি এবং নিরূপক \(\Delta = b^2 - 4ac\)-এর ওপর নির্ভর করে।</p>
+<p><strong>ধাপ ২: প্রতিটি বক্তব্যের মূল্যায়ন</strong><br/>১. <em>মূলদ (বা পূর্ণসংখ্যা) সহগ:</em> \(\sqrt{b^2 - 4ac}\) মূলদ হলে দুটি বীজই মূলদ (শূন্যটি অমূলদ বীজ), আর অমূলদ হলে দুটি বীজই অনুবন্ধী অমূলদ (দুটি অমূলদ বীজ)। তাই মূলদ বা পূর্ণসংখ্যা সহগবিশিষ্ট দ্বিঘাত সমীকরণের অমূলদ বীজের সংখ্যা সর্বদা শূন্য অথবা দুই।<br/>২. <em>বাস্তব সহগ:</em> \(\Delta \geq 0\) হলে দুটি বীজই বাস্তব (শূন্যটি অবাস্তব বীজ) এবং \(\Delta < 0\) হলে দুটি বীজই অনুবন্ধী জটিল (দুটি অবাস্তব বীজ)।<br/>৩. <em>অমূলদ সহগ:</em> অমূলদ সহগবিশিষ্ট একটি দ্বিঘাত সমীকরণের ঠিক একটি মূলদ ও একটি অমূলদ বীজ থাকতে পারে; যেমন \((x - 1)(x - \sqrt{2}) = x^2 - (1 + \sqrt{2})x + \sqrt{2} = 0\) সমীকরণটির একটি মূলদ বীজ \(1\) এবং একটি অমূলদ বীজ \(\sqrt{2}\)।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, অমূলদ সহগ বিশিষ্ট একটি দ্বিঘাত সমীকরণের মূলদ বীজের সংখ্যা শূন্য অথবা দুই — এই উক্তিটি অসত্য।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>A quadratic equation with rational coefficients has zero or two irrational roots</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>A quadratic equation with real coefficients has zero or two non-real roots</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>A quadratic equation with irrational coefficients has zero or two rational roots</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>A quadratic equation with integer coefficients has zero or two irrational roots</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q74 - Impossible parameter signs for normal to rectangular hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the straight line \((a - 1)x - by + 4 = 0\) is normal to the hyperbola \(xy = 1\) then which of the followings does not hold?</p><hr/><p>\((a - 1)x - by + 4 = 0\) সরলরেখাটি \(xy = 1\) পরাবৃত্তের অভিলম্ব হলে নীচের কোনটি / কোনগুলি হওয়া সম্ভব নয়?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The straight line \((a - 1)x - by + 4 = 0\) is normal to the rectangular hyperbola \(xy = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any point on \(xy = 1\) can be parameterized as \(\left(t, \frac{1}{t}\right)\) with \(t \in \mathbb{R} \setminus \{0\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent to \(y = \frac{1}{x}\) at \(x = t\) is \(m_T = \left.\frac{dy}{dx}\right|_{x=t} = -\frac{1}{t^2}\). The slope of the normal is \(m_N = -\frac{1}{m_T} = t^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(t \neq 0\) is real, the slope of any normal to \(xy = 1\) is strictly positive and finite:<br/>\(m_N = t^2 > 0\).<br/>For the given line \((a - 1)x - by + 4 = 0\) (which must have \(b \neq 0\) since \(m_N\) is finite), its slope is:<br/>\(m = \frac{a - 1}{b}\).<br/>Equating \(m = m_N > 0\):<br/>\(\frac{a - 1}{b} > 0\).<br/>This requires \(a - 1\) and \(b\) to have the same sign: either (\(a > 1\) and \(b > 0\)) or (\(a < 1\) and \(b < 0\)).<br/>Consequently, opposite signs — namely (\(a > 1, b < 0\)) and (\(a < 1, b > 0\)) — cannot hold.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(a > 1, b < 0\) or \(a < 1, b > 0\), then \(\frac{a - 1}{b} < 0\), which can never equal \(t^2 > 0\). Thus, \(a > 1, b < 0\) and \(a < 1, b > 0\) do not hold.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\((a - 1)x - by + 4 = 0\) সরলরেখাটি \(xy = 1\) পরাবৃত্তের একটি অভিলম্ব।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(xy = 1\)-এর ওপর যেকোনো বিন্দু \(\left(t, \frac{1}{t}\right)\) (\(t \neq 0\)) ধরা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x = t\) বিন্দুতে স্পর্শকের নতি \(m_T = -\frac{1}{t^2}\) এবং অভিলম্বের নতি \(m_N = -\frac{1}{m_T} = t^2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অভিলম্বের নতি \(m_N = t^2 > 0\)। প্রদত্ত সরলরেখার নতি \(m = \frac{a - 1}{b}\)।<br/>সুতরাং \(\frac{a - 1}{b} > 0\), অর্থাৎ \((a - 1)\) ও \(b\)-কে একই চিহ্নবিশিষ্ট হতে হবে।<br/>তাই বিপরীত চিহ্নযুক্ত জোড়া (\(a > 1, b < 0\)) এবং (\(a < 1, b > 0\)) হওয়া সম্ভব নয়।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(a > 1, b < 0\) এবং \(a < 1, b > 0\) হওয়া সম্ভব নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a > 1, b > 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a > 1, b < 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a < 1, b < 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a < 1, b > 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q75 - Repeated application of Rolle's theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be any continuously differentiable function on \([a, b]\) and twice differentiable on \((a, b)\) such that \(f(a) = f'(a) = 0\) and \(f(b) = 0\). Then</p><hr/><p>যদি \(f(x)\) \([a, b]\) বিস্তারে সন্তত এবং অবকলনযোগ্য হয়, \((a, b)\) বিস্তারে দুবার অবকলনযোগ্য হয় এবং \(f(a) = f'(a) = 0\), \(f(b) = 0\) হয় তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is continuously differentiable on \([a, b]\) (so \(f\) and \(f'\) are continuous on \([a, b]\)), \(f\) is twice differentiable on \((a, b)\) (so \(f'\) is differentiable on \((a, b)\)), and \(f(a) = f'(a) = 0\), \(f(b) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(a < b\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rolle's Theorem: If a function \(g\) is continuous on \([u, v]\), differentiable on \((u, v)\), and \(g(u) = g(v)\), then there exists \(c \in (u, v)\) such that \(g'(c) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Apply Rolle's theorem to \(f\) on \([a, b]\): since \(f(a) = f(b) = 0\), there exists \(c \in (a, b)\) such that \(f'(c) = 0\).<br/>2. Apply Rolle's theorem to \(f'\) on \([a, c]\): since \(f'\) is continuous on \([a, c] \subset [a, b]\), differentiable on \((a, c) \subset (a, b)\), and \(f'(a) = f'(c) = 0\), there exists \(d \in (a, c) \subset (a, b)\) such that \(f''(d) = 0\).<br/>3. For the counterexample \(f(x) = (x - a)^2 (x - b)\), we have \(f(a) = f'(a) = f(b) = 0\), yet \(f''(a) = 2(a - b) \neq 0\) and \(f'''(x) = 6 \neq 0\) everywhere on \((a, b)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f'(x) = 0\) for some \(x \in (a, b)\) and \(f''(x) = 0\) for some \(x \in (a, b)\) must always hold.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\([a, b]\)-এ \(f\) সন্ততভাবে অবকলনযোগ্য, \((a, b)\)-এ দুবার অবকলনযোগ্য এবং \(f(a) = f'(a) = 0\), \(f(b) = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(a < b\) ধরা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>রোলের উপপাদ্য অনুযায়ী, \([u, v]\)-এ সন্তত ও \((u, v)\)-এ অবকলনযোগ্য কোনো অপেক্ষক \(g\)-এর জন্য \(g(u) = g(v)\) হলে \((u, v)\)-এ অন্তত একটি \(c\) থাকবে যেখানে \(g'(c) = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. \([a, b]\)-এ \(f\)-এর ওপর রোলের উপপাদ্য প্রয়োগ করে: \(f(a) = f(b) = 0\) হওয়ায় \((a, b)\)-এ এমন একটি \(c\) আছে যাতে \(f'(c) = 0\)।<br/>২. \([a, c]\)-এ \(f'\)-এর ওপর রোলের উপপাদ্য প্রয়োগ করে: \(f'(a) = f'(c) = 0\) হওয়ায় \((a, c) \subset (a, b)\)-এ এমন একটি \(d\) আছে যাতে \(f''(d) = 0\)।<br/>৩. \(f(x) = (x - a)^2 (x - b)\) উদাহরণে \(f''(a) = 2(a - b) \neq 0\) এবং \(f'''(x) = 6 \neq 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \((a, b)\) বিস্তারে কোনো \(x\)-এর জন্য \(f'(x) = 0\) এবং \((a, b)\) বিস্তারে কোনো \(x\)-এর জন্য \(f''(x) = 0\) সঠিক।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f''(a) = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f'(x) = 0\) for some \(x \in (a, b)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f''(x) = 0\) for some \(x \in (a, b)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f'''(x) = 0\) for some \(x \in (a, b)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q76 - Properties of positive product relation on real numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A relation \(\rho\) on the set of real number \(R\) is defined as follows :<br/>\(x \rho y\) if and only if \(xy > 0\). Then which of the followings is/are true ?</p><hr/><p>বাস্তব রাশির সেট \(R\)-এর উপর \(\rho\) এমন একটি সম্বন্ধ যেখানে \(x \rho y\) যদি এবং কেবলমাত্র যদি \(xy > 0\) হয়। তবে নীচের কোনটি বা কোনগুলি সত্য?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is:<br/>- Reflexive if \(x \rho x\) for all \(x \in \mathbb{R}\).<br/>- Symmetric if \(x \rho y \implies y \rho x\) for all \(x, y \in \mathbb{R}\).<br/>- Transitive if \(x \rho y\) and \(y \rho z \implies x \rho z\) for all \(x, y, z \in \mathbb{R}\).</p>
+<p><strong>Step 2: Evaluation of Reflexivity, Symmetry, and Transitivity</strong><br/>1. <em>Reflexivity:</em> Take \(x = 0 \in \mathbb{R}\). Since \(0 \cdot 0 = 0 \not> 0\), \(0 \rho 0\) is false. Hence, \(\rho\) is not reflexive (and therefore not an equivalence relation).<br/>2. <em>Symmetry:</em> If \(x \rho y\), then \(xy > 0\). Since multiplication of real numbers is commutative, \(yx = xy > 0\), so \(y \rho x\). Hence, \(\rho\) is symmetric.<br/>3. <em>Transitivity:</em> Suppose \(x \rho y\) and \(y \rho z\). Then \(xy > 0\) and \(yz > 0\), which implies \(y \neq 0\) and \(xz = \frac{(xy)(yz)}{y^2} > 0\) (since \(y^2 > 0\)). Thus, \(x \rho z\), so \(\rho\) is transitive.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, \(\rho\) is symmetric but not reflexive, and \(\rho\) is symmetric and transitive.</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>\(\mathbb{R}\)-এর ওপর কোনো সম্বন্ধ \(\rho\) হলো:<br/>- স্বসম (reflexive) যদি সকল \(x \in \mathbb{R}\)-এর জন্য \(x \rho x\) হয়।<br/>- প্রতিসম (symmetric) যদি \(x \rho y \implies y \rho x\) হয়।<br/>- সংক্রমণ (transitive) যদি \(x \rho y\) ও \(y \rho z \implies x \rho z\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>১. <em>স্বসমতা:</em> \(x = 0 \in \mathbb{R}\)-এর জন্য \(0 \cdot 0 = 0 \not> 0\), তাই \(0 \rho 0\) সত্য নয়। সুতরাং \(\rho\) স্বসম নয় (এবং সমতুল্যতা সম্বন্ধও নয়)।<br/>২. <em>প্রতিসাম্য:</em> \(x \rho y \implies xy > 0 \implies yx > 0 \implies y \rho x\), তাই \(\rho\) প্রতিসম।<br/>৩. <em>সংক্রমণতা:</em> \(xy > 0\) এবং \(yz > 0\) হলে \(y \neq 0\) এবং \(xz = \frac{(xy)(yz)}{y^2} > 0\), অর্থাৎ \(x \rho z\), তাই \(\rho\) সংক্রমণ।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(\rho\) প্রতিসম কিন্তু স্বসম নয়, এবং \(\rho\) প্রতিসম এবং সংক্রমণ।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and symmetric</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\rho\) is symmetric but not reflexive</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\rho\) is symmetric and transitive</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\rho\) is an equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q77 - Number of parts for at least half defective probability</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose a machine produces metal parts that contain some defective parts with probability 0.05. How many parts should be produced in order that the probability of at least one part being defective is 1/2 or more? (Given \(\log_{10}95 = 1.977\) and \(\log_{10}2 = 0.3\))</p><hr/><p>একটি মেশিন ধাতব যন্ত্রাংশ তৈরী করে। মেশিনটির এক বা একাধিক ত্রুটি পূর্ণ যন্ত্রাংশ তৈরী করার সম্ভাবনা (probability) হল 0.05। অন্তত পক্ষে একটি ত্রুটিপূর্ণ যন্ত্রাংশ পাওয়ার সম্ভাবনা 1/2 অথবা তার বেশি হতে গেলে কতগুলি যন্ত্রাংশ তৈরি করতে হবে (প্রদত্ত \(\log_{10}95 = 1.977\) এবং \(\log_{10}2 = 0.3\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA

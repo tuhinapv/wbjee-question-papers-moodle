@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q25 - Limit of logarithmic expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{x \to 0} \left( \frac{1}{x} \ln \sqrt{\frac{1+x}{1-x}} \right)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit \(L = \lim_{x \to 0} \left( \frac{1}{x} \ln \sqrt{\frac{1+x}{1-x}} \right)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In a small neighborhood of \(x = 0\) (i.e., \(|x| &lt; 1\)), both \(1 + x &gt; 0\) and \(1 - x &gt; 0\), so the square root and natural logarithm are real and well-defined.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using properties of logarithms, \(\ln \sqrt{\frac{a}{b}} = \frac{1}{2}\left(\ln a - \ln b\right)\). Also, the standard limit is \(\lim_{u \to 0} \frac{\ln(1+u)}{u} = 1\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the expression:<br/>\(L = \lim_{x \to 0} \frac{1}{2x} \left[ \ln(1+x) - \ln(1-x) \right]\)<br/>\(L = \frac{1}{2} \lim_{x \to 0} \left[ \frac{\ln(1+x)}{x} + \frac{\ln(1-x)}{-x} \right]\).<br/>Applying the standard limit \(\lim_{u \to 0} \frac{\ln(1+u)}{u} = 1\) to both terms (with \(u = x\) and \(u = -x\) respectively):<br/>\(L = \frac{1}{2}(1 + 1) = 1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Using Maclaurin series, \(\ln\sqrt{\frac{1+x}{1-x}} = x + \frac{x^3}{3} + \cdots\), so dividing by \(x\) gives \(1 + \frac{x^2}{3} + \cdots \to 1\) as \(x \to 0\). Thus, the limit is \(1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q26 - Application of Rolle's theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : [a, b] \to \mathbb{R}\) be continuous in \([a, b]\), differentiable in \((a, b)\) and \(f(a) = 0 = f(b)\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A function \(f : [a, b] \to \mathbb{R}\) is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(f(a) = 0 = f(b)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Construct an auxiliary function \(g(x) = e^{-x} f(x)\) on \([a, b]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Rolle's Theorem, if a function \(g(x)\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(g(a) = g(b)\), then there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(e^{-x}\) is continuous and differentiable everywhere and \(f(x)\) is continuous on \([a, b]\) and differentiable on \((a, b)\), their product \(g(x) = e^{-x}f(x)\) is also continuous on \([a, b]\) and differentiable on \((a, b)\).<br/>At the endpoints:<br/>\(g(a) = e^{-a}f(a) = 0\) and \(g(b) = e^{-b}f(b) = 0\), so \(g(a) = g(b)\).<br/>By Rolle's Theorem, there exists at least one point \(c \in (a, b)\) such that \(g'(c) = 0\).<br/>Differentiating \(g(x)\) using the product rule:<br/>\(g'(x) = e^{-x}f'(x) - e^{-x}f(x) = e^{-x}\left(f'(x) - f(x)\right)\).<br/>At \(x = c\), \(e^{-c}\left(f'(c) - f(c)\right) = 0\). Since \(e^{-c} &gt; 0\), we obtain \(f'(c) = f(c)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>This holds for any such function \(f\) (for instance, \(f(x) = (x-a)(x-b)\) or \(f(x) = 0\)). Therefore, there exists at least one point \(c \in (a, b)\) for which \(f'(c) = f(c)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there exists at least one point \(c \in (a, b)\) for which \(f'(c) = f(c)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(x) = f(x)\) does not hold at any point of \((a, b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at every point of \((a, b)\), \(f'(x) &gt; f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at every point of \((a, b)\), \(f'(x) &lt; f(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q27 - Indefinite integral of cos(ln x)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(I = \int \cos(\ln x) \, dx\). Then \(I =\) (where \(c\) denotes constant of integration)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the indefinite integral \(I = \int \cos(\ln x) \, dx\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x &gt; 0\) so that \(\ln x\) is real. Let \(t = \ln x\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using substitution \(x = e^t \implies dx = e^t \, dt\), and the standard integral \(\int e^{at}\cos(bt) \, dt = \frac{e^{at}}{a^2 + b^2}\left(a\cos(bt) + b\sin(bt)\right) + c\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(t = \ln x\) and \(dx = e^t \, dt\):<br/>\(I = \int e^t \cos t \, dt\).<br/>Applying the standard formula with \(a = 1, b = 1\) (or integrating by parts twice):<br/>\(I = \frac{e^t}{1^2 + 1^2}\left(\cos t + \sin t\right) + c = \frac{e^t}{2}\left(\cos t + \sin t\right) + c\).<br/>Substituting back \(e^t = x\) and \(t = \ln x\):<br/>\(I = \frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\} + c\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\}\) gives \(\frac{1}{2}\{\cos(\ln x) + \sin(\ln x)\} + \frac{x}{2}\left\{-\frac{\sin(\ln x)}{x} + \frac{\cos(\ln x)}{x}\right\} = \cos(\ln x)\). Thus, \(I = \frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\} + c\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{x}{2} \{\cos(\ln x) + \sin(\ln x)\} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 \{\cos(\ln x) - \sin(\ln x)\} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 \sin(\ln x) + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x \cos(\ln x) + c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q28 - Rolle's theorem with integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be derivable in \([0, 1]\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is a differentiable (derivable) function on \([0, 1]\), which implies \(f\) is also continuous on \([0, 1]\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define an auxiliary function \(g(x) = (1 - x) \int_0^x f(t) \, dt\) for \(x \in [0, 1]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus, since \(f\) is continuous on \([0, 1]\), \(F(x) = \int_0^x f(t) \, dt\) is differentiable on \([0, 1]\) with \(F'(x) = f(x)\). By Rolle's Theorem, if \(g\) is continuous on \([0, 1]\), differentiable on \((0, 1)\), and \(g(0) = g(1)\), then there exists \(c \in (0, 1)\) with \(g'(c) = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(1 - x\) and \(F(x) = \int_0^x f(t) \, dt\) are both continuous on \([0, 1]\) and differentiable on \((0, 1)\), their product \(g(x) = (1 - x)F(x)\) satisfies the hypotheses of Rolle's Theorem on \([0, 1]\).<br/>Evaluating at the endpoints:<br/>\(g(0) = (1 - 0)\int_0^0 f(t) \, dt = 0\)<br/>\(g(1) = (1 - 1)\int_0^1 f(t) \, dt = 0\).<br/>Since \(g(0) = g(1) = 0\), there exists \(c \in (0, 1)\) such that \(g'(c) = 0\).<br/>Differentiating \(g(x)\) by the product rule:<br/>\(g'(x) = -\int_0^x f(t) \, dt + (1 - x)f(x)\).<br/>Setting \(g'(c) = 0\) gives:<br/>\(-\int_0^c f(t) \, dt + (1 - c)f(c) = 0 \implies \int_0^c f(x) \, dx = (1 - c)f(c)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For example, if \(f(x) = 1\), \(\int_0^c 1 \, dx = c = 1 - c \implies c = \frac{1}{2} \in (0, 1)\). Thus, there exists \(c \in (0, 1)\) such that \(\int_0^c f(x) \, dx = (1 - c) f(c)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there exists \(c \in (0, 1)\) such that \(\int_0^c f(x) \, dx = (1 - c) f(c)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>there does not exist any point \(d \in (0, 1)\) for which \(\int_0^d f(x) \, dx = (1 - d) f(d)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\int_0^c f(x) \, dx\) does not exist, for any \(c \in (0, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\int_0^c f(x) \, dx\) is independent of \(c\), \(c \in (0, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q29 - Definite integral using symmetry property</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral \(I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the open interval \(\left(0, \frac{\pi}{2}\right)\), both \(\sin x &gt; 0\) and \(\cos x &gt; 0\), so the integrand is continuous and bounded between \(0\) and \(1\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use the definite integral property \(\int_0^a f(x) \, dx = \int_0^a f(a - x) \, dx\), together with \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\) and \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx\) ... (1)<br/>Replacing \(x\) by \(\frac{\pi}{2} - x\):<br/>\(I = \int_0^{\pi/2} \frac{(\sin x)^{\cos x}}{(\sin x)^{\cos x} + (\cos x)^{\sin x}} \, dx\) ... (2)<br/>Adding equations (1) and (2):<br/>\(2I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x} + (\sin x)^{\cos x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx = \int_0^{\pi/2} 1 \, dx = \frac{\pi}{2}\).<br/>Dividing by \(2\):<br/>\(I = \frac{\pi}{4}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand lies strictly between \(0\) and \(1\) on \(\left(0, \frac{\pi}{2}\right)\), the integral must lie between \(0\) and \(\frac{\pi}{2}\). Hence, the value of the integral is \(\frac{\pi}{4}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q30 - Finding constants in improper definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\lim_{\epsilon \to 0^+} \int_{\epsilon}^x \frac{bt \cos 4t - a \sin 4t}{t^2} \, dt = \frac{a \sin 4x}{x} - 1\), \((0 &lt; x &lt; \frac{\pi}{4})\). Then \(a\) and \(b\) are given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\lim_{\epsilon \to 0^+} \int_{\epsilon}^x \frac{bt \cos 4t - a \sin 4t}{t^2} \, dt = \frac{a \sin 4x}{x} - 1\) for \(0 &lt; x &lt; \frac{\pi}{4}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(0 &lt; \epsilon &lt; x\), the integrand is continuous on \([\epsilon, x]\), so the Fundamental Theorem of Calculus applies.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating \(\int_\epsilon^x g(t) \, dt\) with respect to \(x\) gives \(g(x)\). Also, \(\frac{d}{dt}\left(\frac{\sin 4t}{t}\right) = \frac{4t\cos 4t - \sin 4t}{t^2}\) and \(\lim_{\epsilon \to 0^+} \frac{\sin 4\epsilon}{\epsilon} = 4\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating both sides of the given identity with respect to \(x\):<br/>\(\frac{bx \cos 4x - a \sin 4x}{x^2} = \frac{d}{dx}\left(\frac{a\sin 4x}{x} - 1\right) = \frac{4ax \cos 4x - a \sin 4x}{x^2}\).<br/>Comparing the numerators for \(0 &lt; x &lt; \frac{\pi}{4}\) gives \(b = 4a\).<br/>Substituting \(b = 4a\) back into the integral:<br/>\(\int_\epsilon^x \frac{4at \cos 4t - a \sin 4t}{t^2} \, dt = a \int_\epsilon^x \frac{d}{dt}\left(\frac{\sin 4t}{t}\right) dt = a\left[\frac{\sin 4x}{x} - \frac{\sin 4\epsilon}{\epsilon}\right]\).<br/>Taking the limit as \(\epsilon \to 0^+\):<br/>\(\lim_{\epsilon \to 0^+} a\left[\frac{\sin 4x}{x} - \frac{\sin 4\epsilon}{\epsilon}\right] = \frac{a\sin 4x}{x} - 4a\).<br/>Equating this to the given right-hand side \(\frac{a\sin 4x}{x} - 1\):<br/>\(-4a = -1 \implies a = \frac{1}{4}\).<br/>Then \(b = 4a = 4\left(\frac{1}{4}\right) = 1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = \frac{1}{4}\) and \(b = 1\), the integrand is \(\frac{1}{4}\frac{d}{dt}\left(\frac{\sin 4t}{t}\right)\), whose integral from \(0^+\) to \(x\) is \(\frac{\sin 4x}{4x} - 1\). Therefore, \(a = \frac{1}{4}\) and \(b = 1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 2, b = 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a = \frac{1}{4}, b = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = -1, b = 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 2, b = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q31 - Indefinite integral by substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\int \frac{x^{\frac{1}{2}}}{\sqrt{1-x^3}} \, dx = \frac{2}{3} g(f(x)) + c\); then (where \(c\) denotes constant of integration)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\int \frac{x^{1/2}}{\sqrt{1 - x^3}} \, dx = \frac{2}{3} g(f(x)) + c\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(0 \le x &lt; 1\) so that \(x^{1/2}\) and \(\sqrt{1 - x^3}\) are real-valued. Let \(u = x^{3/2}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the substitution \(u = x^{3/2}\), we have \(u^2 = x^3\), and the standard integral \(\int \frac{du}{\sqrt{1 - u^2}} = \sin^{-1} u + c\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(u = x^{3/2}\):<br/>\(du = \frac{3}{2} x^{1/2} \, dx \implies x^{1/2} \, dx = \frac{2}{3} \, du\).<br/>Substituting into the integral:<br/>\(\int \frac{x^{1/2}}{\sqrt{1 - x^3}} \, dx = \frac{2}{3} \int \frac{du}{\sqrt{1 - u^2}} = \frac{2}{3} \sin^{-1}(u) + c = \frac{2}{3} \sin^{-1}\left(x^{3/2}\right) + c\).<br/>Comparing with \(\frac{2}{3} g(f(x)) + c\), we identify \(f(x) = x^{3/2}\) and \(g(x) = \sin^{-1} x\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{2}{3}\sin^{-1}(x^{3/2})\) yields \(\frac{2}{3} \cdot \frac{1}{\sqrt{1 - x^3}} \cdot \frac{3}{2} x^{1/2} = \frac{x^{1/2}}{\sqrt{1 - x^3}}\). Thus, \(f(x) = x^{\frac{3}{2}}\) and \(g(x) = \sin^{-1} x\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \sqrt{x}, g(x) = x^{\frac{3}{2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x) = x^{\frac{3}{2}}, g(x) = \sin^{-1} x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \sqrt{x}, g(x) = \sin^{-1} x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \sin^{-1} x, g(x) = x^{\frac{3}{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q32 - Differential equation with product substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x \frac{dy}{dx} + y = x \frac{f(xy)}{f'(xy)}\), then \(|f(xy)|\) is equal to (where \(C\) is the constant of integration)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(x \frac{dy}{dx} + y = x \frac{f(xy)}{f'(xy)}\), where \(f'(xy) \neq 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(u = xy\). Assume \(f(u) \neq 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the product rule, \(\frac{d}{dx}(xy) = x \frac{dy}{dx} + y\). Also, \(\int \frac{f'(u)}{f(u)} \, du = \ln|f(u)| + k\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(u = xy\) and \(\frac{du}{dx} = x \frac{dy}{dx} + y\) into the differential equation:<br/>\(\frac{du}{dx} = x \frac{f(u)}{f'(u)}\).<br/>Separating the variables \(u\) and \(x\):<br/>\(\frac{f'(u)}{f(u)} \, du = x \, dx\).<br/>Integrating both sides:<br/>\(\int \frac{f'(u)}{f(u)} \, du = \int x \, dx\)<br/>\(\ln |f(u)| = \frac{x^2}{2} + k\).<br/>Exponentiating both sides and setting \(C = e^k &gt; 0\):<br/>\(|f(u)| = e^{\frac{x^2}{2} + k} = C e^{x^2/2}\).<br/>Replacing \(u = xy\) gives \(|f(xy)| = C e^{x^2/2}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\ln|f(xy)| = \frac{x^2}{2} + k\) with respect to \(x\) gives \(\frac{f'(xy)}{f(xy)}\left(x\frac{dy}{dx} + y\right) = x\), which matches the original equation. Thus, \(|f(xy)| = Ce^{x^2/2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(Ce^{x^2/2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Ce^{x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Ce^{2x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Ce^{x^2/3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q33 - Curve whose tangent segment is bisected</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A curve passes through the point \((3, 2)\) for which the segment of the tangent line contained between the co-ordinate axes is bisected at the point of contact. The equation of the curve is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The curve passes through \((3, 2)\), and at every point \((x, y)\) on the curve, the segment of the tangent line intercepted between the coordinate axes is bisected at \((x, y)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the tangent at \(P(x, y)\) meet the \(x\)-axis at \(A(a, 0)\) and the \(y\)-axis at \(B(0, b)\), where \(x \neq 0, y \neq 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(P(x, y)\) is the midpoint of \(AB\), \(x = \frac{a + 0}{2}\) and \(y = \frac{0 + b}{2}\). The slope of the tangent line \(AB\) is \(\frac{dy}{dx} = \frac{b - 0}{0 - a}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the midpoint condition:<br/>\(a = 2x\) and \(b = 2y\).<br/>Thus, the slope of the tangent at \((x, y)\) is:<br/>\(\frac{dy}{dx} = \frac{2y - 0}{0 - 2x} = -\frac{y}{x}\).<br/>Separating variables:<br/>\(\frac{dy}{y} + \frac{dx}{x} = 0\).<br/>Integrating both sides:<br/>\(\ln|y| + \ln|x| = \ln|k| \implies xy = k\).<br/>Since the curve passes through \((3, 2)\):<br/>\(k = 3 \times 2 = 6\).<br/>Hence, the equation of the curve is \(xy = 6\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For \(xy = 6\) at \((3, 2)\), the tangent is \(\frac{x}{6} + \frac{y}{4} = 1\), which meets the axes at \((6, 0)\) and \((0, 4)\). Their midpoint is \((3, 2)\), confirming the property. Thus, the equation of the curve is \(xy = 6\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = x^2 - 7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = \frac{y^2}{2} + 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(xy = 6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 5x + 7y + 11 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q34 - Derivative of definite integral using Leibniz rule</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \int_{\sin x}^{\cos x} e^{-t^2} \, dt\). Then \(f'\left(\frac{\pi}{4}\right)\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \int_{\sin x}^{\cos x} e^{-t^2} \, dt\), and we need to find \(f'\left(\frac{\pi}{4}\right)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand \(e^{-t^2}\) is continuous everywhere on \(\mathbb{R}\), and the limits \(\sin x\) and \(\cos x\) are differentiable everywhere.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Leibniz's rule for differentiation under the integral sign:<br/>\(\frac{d}{dx}\int_{u(x)}^{v(x)} h(t) \, dt = h(v(x)) v'(x) - h(u(x)) u'(x)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Applying Leibniz's rule to \(f(x)\):<br/>\(f'(x) = e^{-(\cos x)^2}\frac{d}{dx}(\cos x) - e^{-(\sin x)^2}\frac{d}{dx}(\sin x)\)<br/>\(f'(x) = -\sin x \, e^{-\cos^2 x} - \cos x \, e^{-\sin^2 x}\).<br/>Evaluating at \(x = \frac{\pi}{4}\), where \(\sin\frac{\pi}{4} = \cos\frac{\pi}{4} = \frac{1}{\sqrt{2}}\) and \(\sin^2\frac{\pi}{4} = \cos^2\frac{\pi}{4} = \frac{1}{2}\):<br/>\(f'\left(\frac{\pi}{4}\right) = -\frac{1}{\sqrt{2}} e^{-1/2} - \frac{1}{\sqrt{2}} e^{-1/2} = -\frac{2}{\sqrt{2}} \cdot \frac{1}{\sqrt{e}} = -\sqrt{2} \cdot \frac{1}{\sqrt{e}} = -\sqrt{\frac{2}{e}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Near \(x = \frac{\pi}{4}\), as \(x\) increases, \(\cos x\) decreases and \(\sin x\) increases, so the interval \([\sin x, \cos x]\) shrinks, making \(f'\left(\frac{\pi}{4}\right) &lt; 0\). Thus, \(f'\left(\frac{\pi}{4}\right) = -\sqrt{\frac{2}{e}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{1}{e}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\sqrt{\frac{2}{e}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2}{e}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\sqrt{\frac{1}{e}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q35 - Point of contact of tangent to parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The point of contact of the tangent to the parabola \(y^2 = 9x\) which passes through the point \((4, 10)\) and makes an angle \(\theta\) with the positive side of the axis of the parabola where \(\tan\theta &gt; 2\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A tangent to the parabola \(y^2 = 9x\) passes through the point \((4, 10)\) and has slope \(m = \tan\theta &gt; 2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing \(y^2 = 9x\) with the standard parabola \(y^2 = 4ax\), we have \(4a = 9 \implies a = \frac{9}{4}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A tangent to \(y^2 = 4ax\) with slope \(m\) (\(m \neq 0\)) has equation \(y = mx + \frac{a}{m}\), and its point of contact with the parabola is \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of the tangent with slope \(m = \tan\theta\) is:<br/>\(y = mx + \frac{9}{4m}\).<br/>Since it passes through \((4, 10)\):<br/>\(10 = 4m + \frac{9}{4m}\)<br/>Multiplying by \(4m\):<br/>\(40m = 16m^2 + 9 \implies 16m^2 - 40m + 9 = 0\).<br/>Factoring the quadratic:<br/>\((4m - 1)(4m - 9) = 0 \implies m = \frac{1}{4} \text{ or } m = \frac{9}{4}\).<br/>Since \(m = \tan\theta &gt; 2\), we select \(m = \frac{9}{4}\).<br/>Finding the point of contact \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\):<br/>\(x = \frac{9/4}{(9/4)^2} = \frac{4}{9}\)<br/>\(y = \frac{2(9/4)}{9/4} = 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking that \(\left(\frac{4}{9}, 2\right)\) lies on \(y^2 = 9x\): \(2^2 = 4 = 9\left(\frac{4}{9}\right)\). Also, the slope of the line joining \(\left(\frac{4}{9}, 2\right)\) and \((4, 10)\) is \(\frac{10 - 2}{4 - 4/9} = \frac{8}{32/9} = \frac{9}{4} &gt; 2\). Thus, the point of contact is \(\left(\frac{4}{9}, 2\right)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{4}{9}, 2\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((4, 6)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((4, 5)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{1}{4}, \frac{1}{6}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q36 - Local extremum nature at critical point</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = (x - 2)^{17} (x + 5)^{24}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial function \(f(x) = (x - 2)^{17}(x + 5)^{24}\), and we need to analyze its behavior at \(x = 2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)\) is a polynomial, it is continuous and differentiable for all \(x \in \mathbb{R}\). Consider a small neighborhood \((2 - \delta, 2 + \delta)\) around \(x = 2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A point \(x = c\) is a critical point if \(f'(c) = 0\). By the First Derivative Test, \(f\) has a local extremum at \(x = c\) only if \(f'(x)\) changes sign as \(x\) passes through \(c\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\) using the product rule:<br/>\(f'(x) = 17(x - 2)^{16}(x + 5)^{24} + 24(x - 2)^{17}(x + 5)^{23}\)<br/>\(f'(x) = (x - 2)^{16}(x + 5)^{23}\left[17(x + 5) + 24(x - 2)\right]\)<br/>\(f'(x) = (x - 2)^{16}(x + 5)^{23}(41x + 37)\).<br/>At \(x = 2\), \(f'(2) = 0\), so \(x = 2\) is a critical point.<br/>Checking the sign of \(f'(x)\) in a small neighborhood of \(x = 2\) (for \(x \neq 2\)):<br/>\((x - 2)^{16} &gt; 0\) on both sides of \(x = 2\) (since \(16\) is even);<br/>\((x + 5)^{23} &gt; 0\) near \(x = 2\) (since \(2 + 5 = 7 &gt; 0\));<br/>\(41x + 37 &gt; 0\) near \(x = 2\) (since \(41(2) + 37 = 119 &gt; 0\)).<br/>Hence, \(f'(x) &gt; 0\) for both \(x &lt; 2\) and \(x &gt; 2\) near \(x = 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, directly from \(f(x) = (x - 2)^{17}(x + 5)^{24}\), \(f(2) = 0\), \(f(x) &lt; 0\) for \(x \in (2 - \delta, 2)\), and \(f(x) &gt; 0\) for \(x \in (2, 2 + \delta)\). Thus, \(f\) has neither a maximum nor a minimum at \(x = 2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) does not have a critical point at \(x = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has a minimum at \(x = 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) has neither a maximum nor a minimum at \(x = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has a maximum at \(x = 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q37 - Variable separable differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The solution of \(\cos y \frac{dy}{dx} = e^{x+\sin y} + x^2 e^{\sin y}\) is \(f(x) + e^{-\sin y} = C\) (\(C\) is arbitrary real constant) where \(f(x)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(\cos y \frac{dy}{dx} = e^{x + \sin y} + x^2 e^{\sin y}\), and its solution is given in the form \(f(x) + e^{-\sin y} = C\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the substitution \(u = e^{-\sin y}\) (or \(\sin y = v\)) after separating variables.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By laws of exponents, \(e^{x + \sin y} = e^x e^{\sin y}\). Also, \(\int e^{-\sin y}\cos y \, dy = -e^{-\sin y}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring \(e^{\sin y}\) on the right-hand side:<br/>\(\cos y \frac{dy}{dx} = e^{\sin y}\left(e^x + x^2\right)\).<br/>Separating variables by dividing by \(e^{\sin y}\):<br/>\(e^{-\sin y} \cos y \, dy = \left(e^x + x^2\right) dx\).<br/>Integrating both sides:<br/>\(\int e^{-\sin y} \cos y \, dy = \int \left(e^x + x^2\right) dx\)<br/>\(-e^{-\sin y} = e^x + \frac{x^3}{3} - C\)<br/>Rearranging terms:<br/>\(e^x + \frac{1}{3}x^3 + e^{-\sin y} = C\).<br/>Comparing with \(f(x) + e^{-\sin y} = C\), we get \(f(x) = e^x + \frac{1}{3}x^3\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(e^x + \frac{1}{3}x^3 + e^{-\sin y} = C\) with respect to \(x\) gives \(e^x + x^2 - e^{-\sin y}\cos y \frac{dy}{dx} = 0\), which recovers the original differential equation. Thus, \(f(x) = e^x + \frac{1}{3}x^3\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^x + \frac{1}{2}x^3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{-x} + \frac{1}{3}x^3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{-x} + \frac{1}{2}x^3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e^x + \frac{1}{3}x^3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

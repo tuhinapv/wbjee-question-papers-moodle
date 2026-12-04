@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q01 - Probability of owning car or house only</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a certain town, 60% of the families own a car, 30% own a house and 20% own both a car and a house. If a family is randomly chosen, what is the probability that this family owns a car or a house but not both?</p><hr/><p>একটি শহরে 60% পরিবারের গাড়ি আছে, 30% পরিবারের বাড়ি আছে এবং 20% পরিবারের গাড়ি এবং বাড়ি দুটিই আছে। যদি যে কোন একটি পরিবারকে যদৃচ্ছ ভাবে নির্বাচন করা হয় তবে পরিবারটির গাড়ি থাকবে অথবা বাড়ি থাকবে কিন্তু দুটিই থাকবেনা -এই সম্ভাবনা (probability) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Percentage of families owning a car = \(60\%\), so \(P(C) = 0.60\).<br/>Percentage of families owning a house = \(30\%\), so \(P(H) = 0.30\).<br/>Percentage of families owning both a car and a house = \(20\%\), so \(P(C \cap H) = 0.20\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C\) denote the event that a randomly chosen family owns a car, and \(H\) denote the event that the family owns a house. All probabilities lie in \([0, 1]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The probability of the symmetric difference of two events (occurring in \(C\) or \(H\) but not both) is given by:<br/>\[P(C \triangle H) = P(C) + P(H) - 2P(C \cap H)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given probabilities into the formula:<br/>\[P(C \triangle H) = 0.60 + 0.30 - 2(0.20)\]<br/>\[P(C \triangle H) = 0.90 - 0.40 = 0.50\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, \(P(\text{car only}) = 0.60 - 0.20 = 0.40\) and \(P(\text{house only}) = 0.30 - 0.20 = 0.10\), whose sum is \(0.40 + 0.10 = 0.50 \in [0, 1]\). Thus, the required probability is \(0.5\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>গাড়ি আছে এমন পরিবারের শতকরা হার = \(60\%\), অর্থাৎ \(P(C) = 0.60\)।<br/>বাড়ি আছে এমন পরিবারের শতকরা হার = \(30\%\), অর্থাৎ \(P(H) = 0.30\)।<br/>গাড়ি এবং বাড়ি দুটিই আছে এমন পরিবারের শতকরা হার = \(20\%\), অর্থাৎ \(P(C \cap H) = 0.20\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(C\) হল যদৃচ্ছভাবে নির্বাচিত একটি পরিবারের গাড়ি থাকার ঘটনা এবং \(H\) হল বাড়ি থাকার ঘটনা। সকল সম্ভাবনার মান \([0, 1]\) অন্তরে অবস্থিত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দুটি ঘটনার মধ্যে যেকোনো একটি ঘটবে কিন্তু দুটিই ঘটবে না (প্রতিসম অন্তর), তার সম্ভাবনা:<br/>\[P(C \triangle H) = P(C) + P(H) - 2P(C \cap H)\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রদত্ত মানগুলি সূত্রে বসিয়ে পাই:<br/>\[P(C \triangle H) = 0.60 + 0.30 - 2(0.20)\]<br/>\[P(C \triangle H) = 0.90 - 0.40 = 0.50\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বিকল্পভাবে, \(P(\text{শুধুমাত্র গাড়ি}) = 0.60 - 0.20 = 0.40\) এবং \(P(\text{শুধুমাত্র বাড়ি}) = 0.30 - 0.20 = 0.10\), যাদের যোগফল \(0.40 + 0.10 = 0.50 \in [0, 1]\)। সুতরাং, নির্ণেয় সম্ভাবনা হল \(0.5\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0.5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0.7</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0.1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0.9</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q02 - Dictionary rank of the word COCHIN</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The letters of the word COCHIN are permuted and all the permutations are arranged in alphabetical order as in English dictionary. The number of words that appear before the word COCHIN is</p><hr/><p>COCHIN শব্দের অক্ষর গুলিকে বিন্যাস করে ইংরাজি অভিধানের বর্ণক্রম অনুসারে সাজানো হলে COCHIN শব্দের আগে কতগুলি শব্দ আসবে?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given word is COCHIN, which consists of \(6\) letters: C, O, C, H, I, N. Here, the letter C appears twice, while H, I, N, and O each appear once.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All permutations of the letters are arranged in strictly increasing alphabetical (lexicographical) order: C, H, I, N, O.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of distinct permutations of \(n\) objects where one object repeats \(p\) times and the rest are distinct is \(\frac{n!}{p!}\). We count all words lexicographically smaller than COCHIN by fixing prefixes.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since C is the alphabetically smallest letter, all words before COCHIN must start with C.<br/>Next, consider the second letter before O (which can be C, H, I, or N):<br/>- Words starting with CC: remaining \(4\) letters are H, I, N, O (all distinct), giving \(4! = 24\) words.<br/>- Words starting with CH: remaining \(4\) letters are C, I, N, O (all distinct), giving \(4! = 24\) words.<br/>- Words starting with CI: remaining \(4\) letters are C, H, N, O (all distinct), giving \(4! = 24\) words.<br/>- Words starting with CN: remaining \(4\) letters are C, H, I, O (all distinct), giving \(4! = 24\) words.<br/>Now consider words starting with CO: the remaining letters are C, H, I, N. Arranging them in alphabetical order gives C, H, I, N, so the very first word starting with CO is COCHIN itself.<br/>Total number of words appearing before COCHIN:<br/>\[24 + 24 + 24 + 24 = 96\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The total number of distinct permutations of COCHIN is \(\frac{6!}{2!} = 360\), and \(96 &lt; 360\). Thus, the number of words that appear before COCHIN is \(96\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত শব্দটি হল COCHIN, যাতে \(6\)টি অক্ষর আছে: C, O, C, H, I, N। এখানে C অক্ষরটি দুইবার এবং H, I, N, O অক্ষরগুলি একবার করে আছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমস্ত বিন্যাসগুলিকে ইংরেজি অভিধানের বর্ণক্রম অনুসারে সাজানো হয়েছে: C, H, I, N, O।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\)-টি বস্তুর মধ্যে একটি বস্তু \(p\) বার পুনরাবৃত্তি হলে এবং বাকিগুলি ভিন্ন হলে মোট ভিন্ন বিন্যাসের সংখ্যা \(\frac{n!}{p!}\)। উপসর্গ (prefix) স্থির রেখে COCHIN-এর পূর্ববর্তী শব্দগুলি গণনা করা হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>বর্ণক্রম অনুসারে C সবচেয়ে ছোটো অক্ষর হওয়ায় COCHIN-এর আগের প্রতিটি শব্দ C দিয়ে শুরু হবে।<br/>দ্বিতীয় অক্ষর হিসেবে O-এর আগের অক্ষরগুলি (C, H, I, বা N) বসিয়ে পাই:<br/>- CC দিয়ে শুরু শব্দ: বাকি \(4\)টি ভিন্ন অক্ষর H, I, N, O নিয়ে মোট \(4! = 24\)টি শব্দ।<br/>- CH দিয়ে শুরু শব্দ: বাকি \(4\)টি ভিন্ন অক্ষর C, I, N, O নিয়ে মোট \(4! = 24\)টি শব্দ।<br/>- CI দিয়ে শুরু শব্দ: বাকি \(4\)টি ভিন্ন অক্ষর C, H, N, O নিয়ে মোট \(4! = 24\)টি শব্দ।<br/>- CN দিয়ে শুরু শব্দ: বাকি \(4\)টি ভিন্ন অক্ষর C, H, I, O নিয়ে মোট \(4! = 24\)টি শব্দ।<br/>এরপর CO দিয়ে শুরু শব্দের জন্য বাকি অক্ষরগুলি হল C, H, I, N, যাদের বর্ণক্রম হল C, H, I, N। অর্থাৎ CO দিয়ে শুরু প্রথম শব্দটিই হল COCHIN।<br/>সুতরাং, COCHIN-এর আগে মোট শব্দের সংখ্যা:<br/>\[24 + 24 + 24 + 24 = 96\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>COCHIN-এর মোট বিন্যাস সংখ্যা \(\frac{6!}{2!} = 360\), এবং \(96 &lt; 360\)। অতএব, COCHIN শব্দের আগে \(96\)টি শব্দ আসবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>360</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>192</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>96</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>48</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q03 - Integral equation for continuous function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : R \rightarrow R\) be a continuous function which satisfies \(f(x) = \int_0^x f(t)dt\). Then the value of \(f(\log_e 5)\) is</p><hr/><p>\(f : R \rightarrow R\) একটি সন্তত অপেক্ষক হলে এবং \(f(x) = \int_0^x f(t)dt\) হলে \(f(\log_e 5) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \rightarrow \mathbb{R}\) is a continuous function satisfying \(f(x) = \int_0^x f(t)\,dt\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is continuous on \(\mathbb{R}\), the definite integral \(\int_0^x f(t)\,dt\) is differentiable everywhere on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus, \(\frac{d}{dx}\int_0^x f(t)\,dt = f(x)\). Also, a linear first-order differential equation \(f'(x) - f(x) = 0\) can be solved using the integrating factor \(e^{-x}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the given equation at \(x = 0\):<br/>\[f(0) = \int_0^0 f(t)\,dt = 0\]<br/>Differentiating both sides with respect to \(x\):<br/>\[f'(x) = f(x) \implies f'(x) - f(x) = 0\]<br/>Multiplying by the integrating factor \(e^{-x}\):<br/>\[\frac{d}{dx}\left(e^{-x}f(x)\right) = 0\]<br/>Integrating both sides gives:<br/>\[e^{-x}f(x) = C \implies f(x) = C e^x\]<br/>Using the initial condition \(f(0) = 0\):<br/>\[0 = C e^0 \implies C = 0\]<br/>Therefore, \(f(x) = 0\) for all \(x \in \mathbb{R}\), and in particular:<br/>\[f(\log_e 5) = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(f(t) = 0\) into \(\int_0^x 0\,dt = 0 = f(x)\) verifies the solution. Hence, \(f(\log_e 5) = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(f : \mathbb{R} \rightarrow \mathbb{R}\) একটি সন্তত অপেক্ষক যা সকল \(x \in \mathbb{R}\)-এর জন্য \(f(x) = \int_0^x f(t)\,dt\) শর্তটি সিদ্ধ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(f\) সর্বত্র সন্তত, তাই নির্দিষ্ট সমাকলন \(\int_0^x f(t)\,dt\) সর্বত্র অবকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কলনবিদ্যার মৌলিক উপপাদ্য অনুযায়ী, \(\frac{d}{dx}\int_0^x f(t)\,dt = f(x)\)। প্রথম ক্রমের রৈখিক অবকল সমীকরণ \(f'(x) - f(x) = 0\) সমাধানের জন্য সমাকলন গুণক \(e^{-x}\) ব্যবহার করা হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রদত্ত সমীকরণে \(x = 0\) বসিয়ে পাই:<br/>\[f(0) = \int_0^0 f(t)\,dt = 0\]<br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[f'(x) = f(x) \implies f'(x) - f(x) = 0\]<br/>সমাকলন গুণক \(e^{-x}\) দ্বারা গুণ করে পাই:<br/>\[\frac{d}{dx}\left(e^{-x}f(x)\right) = 0\]<br/>উভয় পক্ষে সমাকলন করে পাই:<br/>\[e^{-x}f(x) = C \implies f(x) = C e^x\]<br/>প্রাথমিক শর্ত \(f(0) = 0\) বসিয়ে পাই:<br/>\[0 = C e^0 \implies C = 0\]<br/>অতএব, সকল \(x \in \mathbb{R}\)-এর জন্য \(f(x) = 0\), এবং বিশেষত:<br/>\[f(\log_e 5) = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(f(t) = 0\) বসালে \(\int_0^x 0\,dt = 0 = f(x)\) সিদ্ধ হয়। সুতরাং, \(f(\log_e 5) = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q04 - Limit of a definite integral quotient</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \[\lim_{x \rightarrow 2} \int_2^x \frac{3t^2}{x-2} dt\] is</p><hr/><p>\[\lim_{x \rightarrow 2} \int_2^x \frac{3t^2}{x-2} dt\] -র মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit \(L = \lim_{x \rightarrow 2} \int_2^x \frac{3t^2}{x-2}\,dt\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integration variable is \(t\), so \(x - 2\) is constant with respect to \(t\) and can be factored outside the integral for \(x \ne 2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus and L'Hôpital's rule for the \(\frac{0}{0}\) indeterminate form, or by direct integration using \(\int t^n\,dt = \frac{t^{n+1}}{n+1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the limit as:<br/>\[L = \lim_{x \rightarrow 2} \frac{\int_2^x 3t^2\,dt}{x-2}\]<br/>As \(x \rightarrow 2\), both the numerator and denominator approach \(0\) (an indeterminate \(\frac{0}{0}\) form). Applying L'Hôpital's rule and differentiating the numerator using the Fundamental Theorem of Calculus:<br/>\[L = \lim_{x \rightarrow 2} \frac{\frac{d}{dx}\int_2^x 3t^2\,dt}{\frac{d}{dx}(x-2)} = \lim_{x \rightarrow 2} \frac{3x^2}{1} = 3(2)^2 = 12\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking by direct integration: \(\int_2^x 3t^2\,dt = \left[t^3\right]_2^x = x^3 - 8\), so \(\lim_{x \rightarrow 2}\frac{x^3 - 8}{x - 2} = \lim_{x \rightarrow 2}(x^2 + 2x + 4) = 4 + 4 + 4 = 12\). Thus, the value of the limit is \(12\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(L = \lim_{x \rightarrow 2} \int_2^x \frac{3t^2}{x-2}\,dt\) সীমাটির মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে সমাকলন চলরাশি হল \(t\), তাই \(x - 2\) রাশিটি \(t\)-এর সাপেক্ষে ধ্রুবক এবং \(x \ne 2\)-এর জন্য এটিকে সমাকলনের বাইরে আনা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\frac{0}{0}\) অনির্ণেয় আকারের জন্য ল'হসপিটাল (L'Hôpital) নিয়ম এবং কলনবিদ্যার মৌলিক উপপাদ্য, অথবা \(\int t^n\,dt = \frac{t^{n+1}}{n+1}\) সূত্র ব্যবহার করা যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>সীমাটিকে এভাবে লেখা যায়:<br/>\[L = \lim_{x \rightarrow 2} \frac{\int_2^x 3t^2\,dt}{x-2}\]<br/>\(x \rightarrow 2\) হলে লব ও হর উভয়ই \(0\)-এর দিকে অগ্রসর হয় (\(\frac{0}{0}\) আকার)। ল'হসপিটাল নিয়ম ও কলনবিদ্যার মৌলিক উপপাদ্য প্রয়োগ করে পাই:<br/>\[L = \lim_{x \rightarrow 2} \frac{\frac{d}{dx}\int_2^x 3t^2\,dt}{\frac{d}{dx}(x-2)} = \lim_{x \rightarrow 2} \frac{3x^2}{1} = 3(2)^2 = 12\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সরাসরি সমাকলন করে যাচাই: \(\int_2^x 3t^2\,dt = \left[t^3\right]_2^x = x^3 - 8\), ফলে \(\lim_{x \rightarrow 2}\frac{x^3 - 8}{x - 2} = \lim_{x \rightarrow 2}(x^2 + 2x + 4) = 4 + 4 + 4 = 12\)। সুতরাং, নির্ণেয় মান হল \(12\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>10</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>12</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>8</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>16</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q05 - Trigonometric identity for cotangent and tangent</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \[\cot \frac{2x}{3} + \tan \frac{x}{3} = \csc \frac{kx}{3}\], then the value of \(k\) is</p><hr/><p>যদি \[\cot \frac{2x}{3} + \tan \frac{x}{3} = \csc \frac{kx}{3}\] হয়, তবে \(k =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given trigonometric identity is \(\cot \frac{2x}{3} + \tan \frac{x}{3} = \csc \frac{kx}{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x\) is such that all trigonometric functions in the identity are well-defined (\(\sin \frac{2x}{3} \ne 0\), \(\cos \frac{x}{3} \ne 0\)). Let \(\theta = \frac{x}{3}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use the quotient identities \(\cot A = \frac{\cos A}{\sin A}\), \(\tan B = \frac{\sin B}{\cos B}\), and the cosine difference formula \(\cos(A - B) = \cos A \cos B + \sin A \sin B\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(\theta = \frac{x}{3}\) into the left-hand side:<br/>\[\cot 2\theta + \tan \theta = \frac{\cos 2\theta}{\sin 2\theta} + \frac{\sin \theta}{\cos \theta}\]<br/>Combining over a common denominator:<br/>\[= \frac{\cos 2\theta \cos \theta + \sin 2\theta \sin \theta}{\sin 2\theta \cos \theta} = \frac{\cos(2\theta - \theta)}{\sin 2\theta \cos \theta} = \frac{\cos \theta}{\sin 2\theta \cos \theta}\]<br/>Canceling \(\cos \theta \ne 0\):<br/>\[= \frac{1}{\sin 2\theta} = \csc 2\theta = \csc \frac{2x}{3}\]<br/>Comparing with \(\csc \frac{kx}{3}\), we obtain \(k = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing at \(x = \frac{\pi}{2}\) (\(\theta = \frac{\pi}{6}\)): \(\cot \frac{\pi}{3} + \tan \frac{\pi}{6} = \frac{1}{\sqrt{3}} + \frac{1}{\sqrt{3}} = \frac{2}{\sqrt{3}} = \csc \frac{\pi}{3}\), which matches \(\csc \frac{2x}{3}\). Thus, \(k = 2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত ত্রিকোণমিতিক অভেদটি হল \(\cot \frac{2x}{3} + \tan \frac{x}{3} = \csc \frac{kx}{3}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(x\)-এর মানের জন্য অভেদটির সমস্ত ত্রিকোণমিতিক অপেক্ষক সংজ্ঞাত (\(\sin \frac{2x}{3} \ne 0\), \(\cos \frac{x}{3} \ne 0\))। ধরি \(\theta = \frac{x}{3}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ভাগফল অভেদ \(\cot A = \frac{\cos A}{\sin A}\), \(\tan B = \frac{\sin B}{\cos B}\), এবং \(\cos(A - B) = \cos A \cos B + \sin A \sin B\) সূত্র ব্যবহার করা হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>বামপক্ষে \(\theta = \frac{x}{3}\) বসিয়ে পাই:<br/>\[\cot 2\theta + \tan \theta = \frac{\cos 2\theta}{\sin 2\theta} + \frac{\sin \theta}{\cos \theta}\]<br/>সাধারণ হরে যোগ করে পাই:<br/>\[= \frac{\cos 2\theta \cos \theta + \sin 2\theta \sin \theta}{\sin 2\theta \cos \theta} = \frac{\cos(2\theta - \theta)}{\sin 2\theta \cos \theta} = \frac{\cos \theta}{\sin 2\theta \cos \theta}\]<br/>\(\cos \theta \ne 0\) অপসারণ করে পাই:<br/>\[= \frac{1}{\sin 2\theta} = \csc 2\theta = \csc \frac{2x}{3}\]<br/>\(\csc \frac{kx}{3}\)-এর সাথে তুলনা করে পাই \(k = 2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = \frac{\pi}{2}\) (\(\theta = \frac{\pi}{6}\)) বসিয়ে যাচাই: \(\cot \frac{\pi}{3} + \tan \frac{\pi}{6} = \frac{1}{\sqrt{3}} + \frac{1}{\sqrt{3}} = \frac{2}{\sqrt{3}} = \csc \frac{\pi}{3}\), যা \(\csc \frac{2x}{3}\)-এর সমান। সুতরাং, \(k = 2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q06 - Simplifying trigonometric expression in second and third quadrants</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \[\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\], then the value of \[\sqrt{4\cos^4 \theta + \sin^2 2\theta} + 4\cot \theta \cos^2 \left(\frac{\pi}{4} - \frac{\theta}{2}\right)\] is</p><hr/><p>যদি \[\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\] হয়, তবে \[\sqrt{4\cos^4 \theta + \sin^2 2\theta} + 4\cot \theta \cos^2 \left(\frac{\pi}{4} - \frac{\theta}{2}\right) =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) and the expression \(E = \sqrt{4\cos^4 \theta + \sin^2 2\theta} + 4\cot \theta \cos^2 \left(\frac{\pi}{4} - \frac{\theta}{2}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), \(\theta\) lies in the second or third quadrant, where \(\cos \theta &lt; 0\). Therefore, \(\sqrt{\cos^2 \theta} = |\cos \theta| = -\cos \theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use \(\sin 2\theta = 2\sin\theta \cos\theta\), \(\sin^2\theta + \cos^2\theta = 1\), and the half-angle identity \(2\cos^2 A = 1 + \cos 2A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the first term:<br/>\[\sqrt{4\cos^4 \theta + \sin^2 2\theta} = \sqrt{4\cos^4 \theta + 4\sin^2 \theta \cos^2 \theta} = \sqrt{4\cos^2 \theta (\cos^2 \theta + \sin^2 \theta)} = 2|\cos \theta| = -2\cos \theta\]<br/>Simplify the second term using \(2\cos^2\left(\frac{\pi}{4} - \frac{\theta}{2}\right) = 1 + \cos\left(\frac{\pi}{2} - \theta\right) = 1 + \sin \theta\):<br/>\[4\cot \theta \cos^2 \left(\frac{\pi}{4} - \frac{\theta}{2}\right) = 2\cot \theta (1 + \sin \theta) = 2\cot \theta + 2\frac{\cos \theta}{\sin \theta}\sin \theta = 2\cot \theta + 2\cos \theta\]<br/>Adding both terms:<br/>\[E = -2\cos \theta + 2\cot \theta + 2\cos \theta = 2\cot \theta\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{3\pi}{4} \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\): \(\sqrt{4(\frac{1}{4}) + 1} + 4(-1)\cos^2(-\frac{\pi}{8}) = \sqrt{2} - 2(1 + \frac{1}{\sqrt{2}}) = -2 = 2\cot\frac{3\pi}{4}\). Hence, the value of the expression is \(2\cot \theta\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত \(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) এবং রাশিমালাটি হল \(E = \sqrt{4\cos^4 \theta + \sin^2 2\theta} + 4\cot \theta \cos^2 \left(\frac{\pi}{4} - \frac{\theta}{2}\right)\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) হওয়ায় \(\theta\) দ্বিতীয় বা তৃতীয় পাদে অবস্থিত, যেখানে \(\cos \theta &lt; 0\)। সুতরাং \(\sqrt{\cos^2 \theta} = |\cos \theta| = -\cos \theta\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\sin 2\theta = 2\sin\theta \cos\theta\), \(\sin^2\theta + \cos^2\theta = 1\), এবং অর্ধ-কোণ অভেদ \(2\cos^2 A = 1 + \cos 2A\) ব্যবহার করা হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রথম পদটি সরল করে পাই:<br/>\[\sqrt{4\cos^4 \theta + \sin^2 2\theta} = \sqrt{4\cos^4 \theta + 4\sin^2 \theta \cos^2 \theta} = \sqrt{4\cos^2 \theta (\cos^2 \theta + \sin^2 \theta)} = 2|\cos \theta| = -2\cos \theta\]<br/>দ্বিতীয় পদটিতে \(2\cos^2\left(\frac{\pi}{4} - \frac{\theta}{2}\right) = 1 + \cos\left(\frac{\pi}{2} - \theta\right) = 1 + \sin \theta\) বসিয়ে পাই:<br/>\[4\cot \theta \cos^2 \left(\frac{\pi}{4} - \frac{\theta}{2}\right) = 2\cot \theta (1 + \sin \theta) = 2\cot \theta + 2\frac{\cos \theta}{\sin \theta}\sin \theta = 2\cot \theta + 2\cos \theta\]<br/>উভয় পদ যোগ করে পাই:<br/>\[E = -2\cos \theta + 2\cot \theta + 2\cos \theta = 2\cot \theta\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\theta = \frac{3\pi}{4} \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) বসিয়ে যাচাই: \(\sqrt{4(\frac{1}{4}) + 1} + 4(-1)\cos^2(-\frac{\pi}{8}) = \sqrt{2} - 2(1 + \frac{1}{\sqrt{2}}) = -2 = 2\cot\frac{3\pi}{4}\)। অতএব, রাশিমালাটির মান হল \(2\cot \theta\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2\cot \theta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\cot \theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\cos \theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sin \theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q07 - Number of real roots of transcendental equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of real solutions of the equation \[(\sin x - x)(\cos x - x^2) = 0\] is</p><hr/><p>\[(\sin x - x)(\cos x - x^2) = 0\] সমীকরণের বাস্তব বীজের সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation is \((\sin x - x)(\cos x - x^2) = 0\), where \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A product is zero if and only if at least one factor is zero. We must count distinct real solutions from \(\sin x - x = 0\) and \(\cos x - x^2 = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use monotonicity via the first derivative test, symmetry of even functions, and the Intermediate Value Theorem for continuous functions.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(\sin x - x = 0\).<br/>Let \(g(x) = \sin x - x\). Then \(g'(x) = \cos x - 1 \le 0\) for all \(x \in \mathbb{R}\), with equality only at isolated points \(x = 2n\pi\). Hence \(g(x)\) is strictly decreasing on \(\mathbb{R}\). Since \(g(0) = 0\), \(x = 0\) is the unique real solution of \(\sin x - x = 0\).<br/>Case 2: \(\cos x - x^2 = 0\).<br/>Since \(\cos x \le 1\), any real solution must satisfy \(x^2 \le 1\), so \(x \in [-1, 1]\). Let \(h(x) = \cos x - x^2\). Note that \(h(-x) = h(x)\) (even function) and \(h(0) = 1 \ne 0\).<br/>On \([0, 1]\), \(h(0) = 1 &gt; 0\) and \(h(1) = \cos 1 - 1 &lt; 0\). Also, for \(x \in (0, 1)\), \(h'(x) = -\sin x - 2x &lt; 0\), so \(h(x)\) is strictly decreasing on \([0, 1]\). By the Intermediate Value Theorem, \(h(x) = 0\) has exactly one root in \((0, 1)\). By even symmetry, it also has exactly one root in \((-1, 0)\).<br/>Thus \(\cos x - x^2 = 0\) has \(2\) non-zero real solutions.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(x = 0\) is not a root of \(\cos x - x^2 = 0\), there is no overlap between the two sets of roots. The total number of real solutions is \(1 + 2 = 3\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত সমীকরণটি হল \((\sin x - x)(\cos x - x^2) = 0\), যেখানে \(x \in \mathbb{R}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>দুটি রাশির গুণফল শূন্য হবে যদি এবং কেবল যদি অন্তত একটি রাশি শূন্য হয়। আমাদের \(\sin x - x = 0\) এবং \(\cos x - x^2 = 0\) সমীকরণ দুটির ভিন্ন বাস্তব বীজের মোট সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রথম অন্তরকলজ পরীক্ষার মাধ্যমে একদিষ্টতা (monotonicity), যুগ্ম অপেক্ষকের প্রতিসাম্য এবং সন্তত অপেক্ষকের মধ্যবর্তী মান উপপাদ্য (Intermediate Value Theorem) ব্যবহার করা হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>ক্ষেত্রে ১: \(\sin x - x = 0\)।<br/>ধরি \(g(x) = \sin x - x\)। তাহলে সকল \(x \in \mathbb{R}\)-এর জন্য \(g'(x) = \cos x - 1 \le 0\), এবং কেবল বিচ্ছিন্ন বিন্দু \(x = 2n\pi\)-তে সমান হয়। সুতরাং \(g(x)\) সর্বত্র যথার্থ হ্রাসমান। যেহেতু \(g(0) = 0\), তাই \(\sin x - x = 0\)-এর একমাত্র বাস্তব বীজ হল \(x = 0\)।<br/>ক্ষেত্রে ২: \(\cos x - x^2 = 0\)।<br/>যেহেতু \(\cos x \le 1\), তাই যেকোনো বাস্তব বীজের জন্য \(x^2 \le 1\), অর্থাৎ \(x \in [-1, 1]\)। ধরি \(h(x) = \cos x - x^2\)। লক্ষ্য করি \(h(-x) = h(x)\) (যুগ্ম অপেক্ষক) এবং \(h(0) = 1 \ne 0\)।<br/>\([0, 1]\) অন্তরে \(h(0) = 1 &gt; 0\) এবং \(h(1) = \cos 1 - 1 &lt; 0\)। আবার \(x \in (0, 1)\)-এর জন্য \(h'(x) = -\sin x - 2x &lt; 0\), অর্থাৎ \(h(x)\) যথার্থ হ্রাসমান। মধ্যবর্তী মান উপপাদ্য অনুযায়ী \((0, 1)\) অন্তরে \(h(x) = 0\)-এর ঠিক একটি বীজ আছে। প্রতিসাম্য অনুযায়ী \((-1, 0)\) অন্তরেও ঠিক একটি বীজ আছে।<br/>সুতরাং \(\cos x - x^2 = 0\)-এর \(2\)টি অশূন্য বাস্তব বীজ আছে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(x = 0\) দ্বিতীয় সমীকরণটির বীজ নয়, তাই দুই ক্ষেত্রে কোনো সাধারণ বীজ নেই। অতএব, মোট বাস্তব বীজের সংখ্যা \(1 + 2 = 3\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q08 - Value of lambda for inconsistent linear system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lambda\), such that the following system of equations has no solution, is</p><p>\[\begin{aligned} 2x - y - 2z &= 2 \\ x - 2y + z &= -4 \\ x + y + \lambda z &= 4 \end{aligned}\]</p><hr/><p>\[\begin{aligned} 2x - y - 2z &= 2 \\ x - 2y + z &= -4 \\ x + y + \lambda z &= 4 \end{aligned}\]</p><p>উপরের সমীকরণত্রয়ের সমাধান পাওয়া যাবে না যদি \(\lambda\) -এর মান হয়</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The system of linear equations is:<br/>\(2x - y - 2z = 2\)<br/>\(x - 2y + z = -4\)<br/>\(x + y + \lambda z = 4\)</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We represent the system in matrix form \(AX = B\), where \(A\) is the \(3 \times 3\) coefficient matrix.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Cramer's rule, a system of three linear equations has no solution (is inconsistent) only if the determinant of the coefficient matrix \(\Delta = \det(A) = 0\), and at least one of the determinants \(\Delta_x, \Delta_y, \Delta_z\) is non-zero (or the equations yield a contradiction).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\Delta\):<br/>\[\Delta = \begin{vmatrix} 2 & -1 & -2 \\ 1 & -2 & 1 \\ 1 & 1 & \lambda \end{vmatrix}\]<br/>Expanding along the first row:<br/>\[\Delta = 2(-2\lambda - 1) - (-1)(\lambda - 1) + (-2)(1 - (-2))\]<br/>\[\Delta = -4\lambda - 2 + \lambda - 1 - 6 = -3\lambda - 9\]<br/>Setting \(\Delta = 0\) gives:<br/>\[-3\lambda - 9 = 0 \implies \lambda = -3\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(\lambda = -3\) into the third equation gives \(x + y - 3z = 4\). Subtracting the second equation from the first gives \((2x - y - 2z) - (x - 2y + z) = x + y - 3z = 2 - (-4) = 6\), which contradicts \(x + y - 3z = 4\). Hence, the system has no solution for \(\lambda = -3\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>রৈখিক সমীকরণত্রয় হল:<br/>\(2x - y - 2z = 2\)<br/>\(x - 2y + z = -4\)<br/>\(x + y + \lambda z = 4\)</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমীকরণগুলিকে ম্যাট্রিক্স আকারে \(AX = B\) হিসেবে প্রকাশ করা হয়, যেখানে \(A\) হল \(3 \times 3\) সহগ ম্যাট্রিক্স।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ক্রেমারের নিয়ম (Cramer's rule) অনুযায়ী, সমীকরণত্রয়ের কোনো সমাধান না থাকার (অসঙ্গত হওয়ার) প্রয়োজনীয় শর্ত হল সহগ নির্ণায়ক \(\Delta = \det(A) = 0\) এবং সমীকরণগুলি পরস্পরবিরোধী হওয়া।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(\Delta\) নির্ণয় করে পাই:<br/>\[\Delta = \begin{vmatrix} 2 & -1 & -2 \\ 1 & -2 & 1 \\ 1 & 1 & \lambda \end{vmatrix}\]<br/>প্রথম সারি বরাবর বিস্তৃত করে পাই:<br/>\[\Delta = 2(-2\lambda - 1) - (-1)(\lambda - 1) + (-2)(1 - (-2))\]<br/>\[\Delta = -4\lambda - 2 + \lambda - 1 - 6 = -3\lambda - 9\]<br/>\(\Delta = 0\) বসিয়ে পাই:<br/>\[-3\lambda - 9 = 0 \implies \lambda = -3\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>তৃতীয় সমীকরণে \(\lambda = -3\) বসালে পাই \(x + y - 3z = 4\)। কিন্তু প্রথম সমীকরণ থেকে দ্বিতীয় সমীকরণ বিয়োগ করলে পাই \((2x - y - 2z) - (x - 2y + z) = x + y - 3z = 2 - (-4) = 6\), যা \(x + y - 3z = 4\)-এর সাথে পরস্পরবিরোধী। সুতরাং, \(\lambda = -3\)-এর জন্য কোনো সমাধান পাওয়া যাবে না।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>-3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q09 - Evaluating a 3x3 polynomial determinant at x=100</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If</p><p>\[f(x) = \begin{vmatrix} 1 & x & x+1 \\ 2x & x(x-1) & (x+1)x \\ 3x(x-1) & x(x-1)(x-2) & (x+1)x(x-1) \end{vmatrix}\]</p><p>Then \(f(100)\) is equal to</p><hr/><p>যদি</p><p>\[f(x) = \begin{vmatrix} 1 & x & x+1 \\ 2x & x(x-1) & (x+1)x \\ 3x(x-1) & x(x-1)(x-2) & (x+1)x(x-1) \end{vmatrix}\]</p><p>হয়, তবে \(f(100) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) determinant:<br/>\[f(x) = \begin{vmatrix} 1 & x & x+1 \\ 2x & x(x-1) & (x+1)x \\ 3x(x-1) & x(x-1)(x-2) & (x+1)x(x-1) \end{vmatrix}\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C_1, C_2, C_3\) denote the first, second, and third columns of the determinant, respectively.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Applying an elementary column operation of the form \(C_3 \rightarrow C_3 - C_2\) does not change the value of a determinant. Also, if two columns of a determinant are identical, its value is \(0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the column operation \(C_3 \rightarrow C_3 - C_2\):<br/>- First row entry: \((x + 1) - x = 1\)<br/>- Second row entry: \((x + 1)x - x(x - 1) = x[(x + 1) - (x - 1)] = 2x\)<br/>- Third row entry: \((x + 1)x(x - 1) - x(x - 1)(x - 2) = x(x - 1)[(x + 1) - (x - 2)] = 3x(x - 1)\)<br/>Thus,<br/>\[f(x) = \begin{vmatrix} 1 & x & 1 \\ 2x & x(x-1) & 2x \\ 3x(x-1) & x(x-1)(x-2) & 3x(x-1) \end{vmatrix}\]<br/>Since \(C_1\) and \(C_3\) are identical, \(f(x) = 0\) for all \(x \in \mathbb{R}\).<br/>Therefore, \(f(100) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing at \(x = 1\): \(f(1) = \begin{vmatrix} 1 & 1 & 2 \\ 2 & 0 & 2 \\ 0 & 0 & 0 \end{vmatrix} = 0\). Hence, \(f(100) = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত \(3 \times 3\) নির্ণায়কটি হল:<br/>\[f(x) = \begin{vmatrix} 1 & x & x+1 \\ 2x & x(x-1) & (x+1)x \\ 3x(x-1) & x(x-1)(x-2) & (x+1)x(x-1) \end{vmatrix}\]</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(C_1, C_2, C_3\) হল নির্ণায়কটির যথাক্রমে প্রথম, দ্বিতীয় এবং তৃতীয় স্তম্ভ।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(C_3 \rightarrow C_3 - C_2\) স্তম্ভ প্রক্রিয়া প্রয়োগ করলে নির্ণায়কের মানের কোনো পরিবর্তন হয় না। এছাড়া কোনো নির্ণায়কের দুটি স্তম্ভ অভিন্ন হলে তার মান \(0\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(C_3 \rightarrow C_3 - C_2\) প্রক্রিয়া প্রয়োগ করে পাই:<br/>- প্রথম সারির পদ: \((x + 1) - x = 1\)<br/>- দ্বিতীয় সারির পদ: \((x + 1)x - x(x - 1) = x[(x + 1) - (x - 1)] = 2x\)<br/>- তৃতীয় সারির পদ: \((x + 1)x(x - 1) - x(x - 1)(x - 2) = x(x - 1)[(x + 1) - (x - 2)] = 3x(x - 1)\)<br/>সুতরাং,<br/>\[f(x) = \begin{vmatrix} 1 & x & 1 \\ 2x & x(x-1) & 2x \\ 3x(x-1) & x(x-1)(x-2) & 3x(x-1) \end{vmatrix}\]<br/>যেহেতু \(C_1\) এবং \(C_3\) স্তম্ভ দুটি অভিন্ন, তাই সকল \(x \in \mathbb{R}\)-এর জন্য \(f(x) = 0\)।<br/>অতএব, \(f(100) = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 1\) বসিয়ে যাচাই: \(f(1) = \begin{vmatrix} 1 & 1 & 2 \\ 2 & 0 & 2 \\ 0 & 0 & 0 \end{vmatrix} = 0\)। সুতরাং, \(f(100) = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>100</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>10</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

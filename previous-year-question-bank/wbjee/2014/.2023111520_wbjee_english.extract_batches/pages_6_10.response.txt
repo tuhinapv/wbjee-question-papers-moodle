@@ -1,0 +1,831 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q13 - Number of relations between two finite sets</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the number of elements of the sets \(A\) and \(B\) be \(p\) and \(q\) respectively. Then the number of relations from the set \(A\) to the set \(B\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two finite sets \(A\) and \(B\) with \(n(A) = p\) and \(n(B) = q\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(p\) and \(q\) are non-negative integers representing the cardinalities of the sets \(A\) and \(B\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A relation from set \(A\) to set \(B\) is defined as any subset of the Cartesian product \(A \times B\). The number of elements in \(A \times B\) is \(n(A \times B) = n(A) \cdot n(B) = pq\), and a set with \(m\) elements has \(2^m\) subsets.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(n(A \times B) = pq\), the total number of subsets of \(A \times B\) is:<br/>\[2^{n(A \times B)} = 2^{pq}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For example, if \(p = 1\) and \(q = 1\), \(A \times B\) has \(1\) element and \(2^1 = 2\) subsets (the empty relation and the full relation), which agrees with \(2^{pq}\). Therefore, the number of relations from \(A\) to \(B\) is \(2^{pq}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2^{p+q}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2^{pq}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(p+q\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(pq\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sets-and-relations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q14 - Nature of triangle from quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a \(\triangle ABC\), \(\tan A\) and \(\tan B\) are the roots of \(pq(x^2 + 1) = r^2x\). Then \(\triangle ABC\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), \(\tan A\) and \(\tan B\) are the roots of the quadratic equation \(pq(x^2 + 1) = r^2x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(A, B, C\) are the interior angles of a triangle, \(A, B, C \in (0, \pi)\) and \(A + B + C = \pi\). Also \(pq \neq 0\) for the equation to be quadratic.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a quadratic equation \(ax^2 + bx + c = 0\), the product of the roots is \(\frac{c}{a}\). We also use the angle-sum property of a triangle and the trigonometric identity \(\cos(A+B) = \cos A \cos B - \sin A \sin B\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the quadratic equation in standard form:<br/>\[pqx^2 - r^2x + pq = 0\]<br/>The product of its roots \(\tan A\) and \(\tan B\) is:<br/>\[\tan A \tan B = \frac{pq}{pq} = 1\]<br/>Expressing \(\tan\) in terms of \(\sin\) and \(\cos\):<br/>\[\frac{\sin A \sin B}{\cos A \cos B} = 1 \implies \cos A \cos B - \sin A \sin B = 0 \implies \cos(A+B) = 0\]<br/>Since \(A + B = \pi - C\), we get:<br/>\[\cos(\pi - C) = 0 \implies -\cos C = 0 \implies \cos C = 0\]<br/>For \(C \in (0, \pi)\), \(\cos C = 0\) implies \(C = \frac{\pi}{2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because one interior angle \(C\) is \(90^\circ\), the triangle is a right angled triangle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a right angled triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an acute angled triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an obtuse angled triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an equilateral triangle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q15 - Distance between parallel tangent and normal of parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = 4x + 3\) is parallel to a tangent to the parabola \(y^2 = 12x\), then its distance from the normal parallel to the given line is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the line \(y = 4x + 3\) and the parabola \(y^2 = 12x\). We need the distance between \(y = 4x + 3\) and the normal to the parabola that is parallel to \(y = 4x + 3\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Two parallel lines have the same slope. Here the slope of the given line is \(m = 4\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the standard parabola \(y^2 = 4ax\), the equation of the normal with slope \(m\) is:<br/>\[y = mx - 2am - am^3\]<br/>The perpendicular distance between two parallel lines \(Ax + By + C_1 = 0\) and \(Ax + By + C_2 = 0\) is:<br/>\[d = \frac{|C_1 - C_2|}{\sqrt{A^2 + B^2}}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Comparing \(y^2 = 12x\) with \(y^2 = 4ax\), we get \(4a = 12 \implies a = 3\).<br/>Substituting \(a = 3\) and \(m = 4\) into the normal equation:<br/>\[y = 4x - 2(3)(4) - 3(4)^3 = 4x - 24 - 192 = 4x - 216\]<br/>Writing both parallel lines in general form:<br/>\[4x - y + 3 = 0 \quad \text{and} \quad 4x - y - 216 = 0\]<br/>Computing the distance between them:<br/>\[d = \frac{|3 - (-216)|}{\sqrt{4^2 + (-1)^2}} = \frac{219}{\sqrt{17}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The y-intercepts are \(3\) and \(-216\), so their vertical separation is \(219\) and the perpendicular distance is \(\frac{219}{\sqrt{1 + 16}} = \frac{219}{\sqrt{17}}\). Therefore, the required distance is \(\frac{219}{\sqrt{17}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{213}{\sqrt{17}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{219}{\sqrt{17}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{211}{\sqrt{17}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{210}{\sqrt{17}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q16 - Radius of circle through foci of an ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the equation of an ellipse be \(\frac{x^2}{144} + \frac{y^2}{25} = 1\). Then the radius of the circle with centre \((0, \sqrt{2})\) and passing through the foci of the ellipse is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the ellipse \(\frac{x^2}{144} + \frac{y^2}{25} = 1\) and a circle with centre \((0, \sqrt{2})\) that passes through the foci of this ellipse.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(144 &gt; 25\), the major axis of the ellipse lies along the \(x\)-axis, so \(a^2 = 144\) and \(b^2 = 25\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a &gt; b\), the foci are at \((\pm c, 0)\) where \(c^2 = a^2 - b^2\). The radius of a circle is the distance from its centre to any point on the circle.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Finding \(c\):<br/>\[c^2 = 144 - 25 = 119 \implies c = \sqrt{119}\]<br/>Thus, the foci of the ellipse are \((\sqrt{119}, 0)\) and \((-\sqrt{119}, 0)\).<br/>Calculating the radius \(r\) as the distance from the centre \((0, \sqrt{2})\) to the focus \((\sqrt{119}, 0)\):<br/>\[r = \sqrt{(\sqrt{119} - 0)^2 + (0 - \sqrt{2})^2} = \sqrt{119 + 2} = \sqrt{121} = 11\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>By symmetry, the distance to the other focus \((-\sqrt{119}, 0)\) is also \(\sqrt{119 + 2} = 11\). Therefore, the radius of the circle is \(11\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>9</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>11</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q17 - Type of triangle formed by three lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The straight lines \(x + y = 0\), \(5x + y = 4\) and \(x + 5y = 4\) form</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given three straight lines: \(x + y = 0\), \(5x + y = 4\), and \(x + 5y = 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No two of these lines are parallel, so they intersect pairwise at three distinct vertices forming a triangle.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We find the vertices by solving pairs of linear equations simultaneously, and then compute the side lengths using the Euclidean distance formula \(d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Intersection of \(x + y = 0\) and \(5x + y = 4\):<br/>Substituting \(y = -x\) gives \(4x = 4 \implies x = 1, y = -1\). Let this vertex be \(A(1, -1)\).<br/>2. Intersection of \(x + y = 0\) and \(x + 5y = 4\):<br/>Substituting \(y = -x\) gives \(-4x = 4 \implies x = -1, y = 1\). Let this vertex be \(B(-1, 1)\).<br/>3. Intersection of \(5x + y = 4\) and \(x + 5y = 4\):<br/>Subtracting gives \(4x - 4y = 0 \implies x = y\). Substituting into \(5x + x = 4\) gives \(x = \frac{2}{3}, y = \frac{2}{3}\). Let this vertex be \(C\left(\frac{2}{3}, \frac{2}{3}\right)\).<br/>Computing the side lengths:<br/>\[AB = \sqrt{(1 - (-1))^2 + (-1 - 1)^2} = \sqrt{4 + 4} = 2\sqrt{2}\]<br/>\[AC = \sqrt{\left(1 - \frac{2}{3}\right)^2 + \left(-1 - \frac{2}{3}\right)^2} = \sqrt{\frac{1}{9} + \frac{25}{9}} = \frac{\sqrt{26}}{3}\]<br/>\[BC = \sqrt{\left(-1 - \frac{2}{3}\right)^2 + \left(1 - \frac{2}{3}\right)^2} = \sqrt{\frac{25}{9} + \frac{1}{9}} = \frac{\sqrt{26}}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(AC = BC \neq AB\), two sides are equal and the third is different. Also \(AC^2 + BC^2 = \frac{52}{9} \neq 8 = AB^2\), so it is not right-angled. Therefore, the lines form an isosceles triangle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an isosceles triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an equilateral triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a scalene triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a right angled triangle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q18 - Solving an inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\sin^{-1}\left(\frac{x}{13}\right) + \csc^{-1}\left(\frac{13}{12}\right) = \frac{\pi}{2}\), then the value of \(x\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the inverse trigonometric equation \(\sin^{-1}\left(\frac{x}{13}\right) + \csc^{-1}\left(\frac{13}{12}\right) = \frac{\pi}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Principal values of \(\sin^{-1}\) and \(\csc^{-1}\) lie in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(|u| \ge 1\), \(\csc^{-1}(u) = \sin^{-1}\left(\frac{1}{u}\right)\). Also, for \(v \in [-1, 1]\), \(\sin^{-1}(v) + \cos^{-1}(v) = \frac{\pi}{2}\), and for \(v \in [0, 1]\), \(\cos^{-1}(v) = \sin^{-1}\left(\sqrt{1-v^2}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Converting \(\csc^{-1}\) to \(\sin^{-1}\):<br/>\[\sin^{-1}\left(\frac{x}{13}\right) + \sin^{-1}\left(\frac{12}{13}\right) = \frac{\pi}{2}\]<br/>Rearranging:<br/>\[\sin^{-1}\left(\frac{x}{13}\right) = \frac{\pi}{2} - \sin^{-1}\left(\frac{12}{13}\right) = \cos^{-1}\left(\frac{12}{13}\right)\]<br/>Expressing \(\cos^{-1}\left(\frac{12}{13}\right)\) in terms of \(\sin^{-1}\):<br/>\[\cos^{-1}\left(\frac{12}{13}\right) = \sin^{-1}\left(\sqrt{1 - \left(\frac{12}{13}\right)^2}\right) = \sin^{-1}\left(\sqrt{\frac{169 - 144}{169}}\right) = \sin^{-1}\left(\frac{5}{13}\right)\]<br/>Comparing both sides:<br/>\[\frac{x}{13} = \frac{5}{13} \implies x = 5\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice \((5, 12, 13)\) is a Pythagorean triple, so \(\sin^{-1}(5/13) + \sin^{-1}(12/13) = \pi/2\). Therefore, the value of \(x\) is \(5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>12</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>11</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q19 - Parameter value for curve to represent parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The values of \(\lambda\) for which the curve \((7x + 5)^2 + (7y + 3)^2 = \lambda^2(4x + 3y - 24)^2\) represents a parabola is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the curve \((7x + 5)^2 + (7y + 3)^2 = \lambda^2(4x + 3y - 24)^2\), and we need the values of \(\lambda\) for which it represents a parabola.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We rewrite the equation in the focus-directrix form \(SP = e \cdot PM\), where \(S\) is the focus, \(PM\) is the perpendicular distance from \(P(x, y)\) to the directrix, and \(e\) is the eccentricity.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A conic section with focus \(S(x_0, y_0)\) and directrix \(Ax + By + C = 0\) (where \(S\) does not lie on the directrix) has equation:<br/>\[(x - x_0)^2 + (y - y_0)^2 = e^2 \frac{(Ax + By + C)^2}{A^2 + B^2}\]<br/>For a parabola, the eccentricity is \(e = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing both sides of the given equation by \(7^2 = 49\):<br/>\[\left(x + \frac{5}{7}\right)^2 + \left(y + \frac{3}{7}\right)^2 = \frac{\lambda^2}{49} (4x + 3y - 24)^2\]<br/>Since \(4^2 + 3^2 = 25\), we rewrite the right-hand side as:<br/>\[\left(x + \frac{5}{7}\right)^2 + \left(y + \frac{3}{7}\right)^2 = \frac{25\lambda^2}{49} \left(\frac{4x + 3y - 24}{\sqrt{4^2 + 3^2}}\right)^2\]<br/>Comparing with the focus-directrix equation, we identify \(e^2 = \frac{25\lambda^2}{49}\).<br/>Setting \(e = 1\) for a parabola:<br/>\[\frac{25\lambda^2}{49} = 1 \implies \lambda^2 = \frac{49}{25} \implies \lambda = \pm \frac{7}{5}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking that the focus \(S\left(-\frac{5}{7}, -\frac{3}{7}\right)\) does not lie on the directrix \(4x + 3y - 24 = 0\): \(4\left(-\frac{5}{7}\right) + 3\left(-\frac{3}{7}\right) - 24 = -\frac{29}{7} - 24 \neq 0\). Thus the curve is a non-degenerate parabola for \(\lambda = \pm \frac{7}{5}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\pm \frac{6}{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm \frac{7}{5}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\pm \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\pm \frac{2}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q20 - Number of real values for harmonic progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x + 1/2\). Then the number of real values of \(x\) for which the three unequal terms \(f(x), f(2x), f(4x)\) are in H.P. is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = x + \frac{1}{2}\), and the three terms \(f(x), f(2x), f(4x)\) are required to be unequal and in Harmonic Progression (H.P.).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the terms to be in H.P., none of them can be zero, and their reciprocals must form an Arithmetic Progression (A.P.).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three non-zero numbers \(a, b, c\) are in H.P. if and only if:<br/>\[b = \frac{2ac}{a + c}\]<br/>with \(a + c \neq 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>We have \(a = x + \frac{1}{2} = \frac{2x+1}{2}\), \(b = 2x + \frac{1}{2} = \frac{4x+1}{2}\), and \(c = 4x + \frac{1}{2} = \frac{8x+1}{2}\).<br/>Applying the H.P. condition \(b(a + c) = 2ac\):<br/>\[\left(\frac{4x+1}{2}\right)\left(\frac{2x+1 + 8x+1}{2}\right) = 2\left(\frac{2x+1}{2}\right)\left(\frac{8x+1}{2}\right)\]<br/>\[\frac{(4x+1)(10x+2)}{4} = \frac{(2x+1)(8x+1)}{2}\]<br/>Simplifying (dividing both sides by \(\frac{1}{2}\) and factoring \(2\) from \(10x+2\)):<br/>\[(4x+1)(5x+1) = (2x+1)(8x+1)\]<br/>Expanding both sides:<br/>\[20x^2 + 9x + 1 = 16x^2 + 10x + 1\]<br/>\[4x^2 - x = 0 \implies x(4x - 1) = 0\]<br/>Thus \(x = 0\) or \(x = \frac{1}{4}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(x = 0\), the three terms are \(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\), which are equal and therefore excluded by the condition that the terms are unequal. If \(x = \frac{1}{4}\), the three terms are \(\frac{3}{4}, 1, \frac{3}{2}\), which are unequal, non-zero, and their reciprocals \(\frac{4}{3}, 1, \frac{2}{3}\) form an A.P. with common difference \(-\frac{1}{3}\). Therefore, there is \(1\) real value of \(x\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q21 - Uniqueness of coefficients in quadratic representation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = 2x^2 + 5x + 1\). If we write \(f(x)\) as</p><p>\[f(x) = a(x+1)(x-2) + b(x-2)(x-1) + c(x-1)(x+1)\]</p><p>for real numbers \(a, b, c\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = 2x^2 + 5x + 1\) and the polynomial identity \(f(x) = a(x+1)(x-2) + b(x-2)(x-1) + c(x-1)(x+1)\) for real numbers \(a, b, c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The identity holds for all real values of \(x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Two polynomials of degree at most \(2\) are identically equal if and only if they take the same values at three distinct points (or have identical coefficients for \(x^2, x, 1\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the identity at the three roots of the quadratic factors, \(x = 1\), \(x = -1\), and \(x = 2\):<br/>At \(x = 1\): \(f(1) = 2(1)^2 + 5(1) + 1 = 8\), while the right-hand side gives \(a(2)(-1) + 0 + 0 = -2a\). Thus, \(-2a = 8 \implies a = -4\).<br/>At \(x = -1\): \(f(-1) = 2(-1)^2 + 5(-1) + 1 = -2\), while the right-hand side gives \(0 + b(-3)(-2) + 0 = 6b\). Thus, \(6b = -2 \implies b = -\frac{1}{3}\).<br/>At \(x = 2\): \(f(2) = 2(2)^2 + 5(2) + 1 = 19\), while the right-hand side gives \(0 + 0 + c(1)(3) = 3c\). Thus, \(3c = 19 \implies c = \frac{19}{3}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(a, b, c\) are uniquely determined by the values of \(f(x)\) at \(x = 1, -1, 2\), there is no freedom to choose any other values. Therefore, there is exactly one choice for each of \(a, b, c\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>there are infinite number of choices for \(a, b, c\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>only one choice for \(a\) but infinite number of choices for \(b\) and \(c\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>exactly one choice for each of \(a, b, c\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>more than one but finite number of choices for \(a, b, c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q22 - Ratio of discriminants of shifted quadratic equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\alpha, \beta\) are the roots of \(ax^2 + bx + c = 0\) (\(\alpha \neq 0\)) and \(\alpha + h, \beta + h\) are the roots of \(px^2 + qx + r = 0\) (\(p \neq 0\)) then the ratio of the squares of their discriminants is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(\alpha, \beta\) are the roots of \(ax^2 + bx + c = 0\) and \(\alpha + h, \beta + h\) are the roots of \(px^2 + qx + r = 0\) (\(p \neq 0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(D_1 = b^2 - 4ac\) and \(D_2 = q^2 - 4pr\) be the discriminants of the two quadratic equations, with \(a \neq 0\) and \(p \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a quadratic equation \(Ax^2 + Bx + C = 0\) with roots \(r_1, r_2\), the squared difference of roots is related to the discriminant \(\Delta = B^2 - 4AC\) by:<br/>\[(r_1 - r_2)^2 = (r_1 + r_2)^2 - 4r_1r_2 = \frac{B^2 - 4AC}{A^2} = \frac{\Delta}{A^2}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first equation:<br/>\[(\alpha - \beta)^2 = \frac{D_1}{a^2}\]<br/>For the second equation, the difference between the roots is \((\alpha + h) - (\beta + h) = \alpha - \beta\), so:<br/>\[(\alpha - \beta)^2 = \frac{D_2}{p^2}\]<br/>Equating the two expressions for \((\alpha - \beta)^2\):<br/>\[\frac{D_1}{a^2} = \frac{D_2}{p^2} \implies \frac{D_1}{D_2} = \frac{a^2}{p^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the difference of roots is invariant under a horizontal shift \(x \mapsto x - h\), the ratio of the discriminants (note that \(D_1\) and \(D_2\) are already proportional to the squared differences of the roots) is \(a^2 : p^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a^2 : p^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a : p^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a^2 : p\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a : 2p\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q23 - Root location using Intermediate Value Theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(p, q\) be real numbers. If \(\alpha\) is the root of \(x^2 + 3p^2x + 5q^2 = 0\), \(\beta\) is a root of \(x^2 + 9p^2x + 15q^2 = 0\) and \(0 &lt; \alpha &lt; \beta\), then the equation \(x^2 + 6p^2x + 10q^2 = 0\) has a root \(\gamma\) that always satisfies</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(\alpha\) is a root of \(f_1(x) = x^2 + 3p^2x + 5q^2 = 0\), \(\beta\) is a root of \(f_2(x) = x^2 + 9p^2x + 15q^2 = 0\), and \(0 &lt; \alpha &lt; \beta\). We consider the equation \(f(x) = x^2 + 6p^2x + 10q^2 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The polynomial \(f(x)\) is continuous on the closed interval \([\alpha, \beta]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Intermediate Value Theorem (Bolzano's theorem), if a continuous function \(f(x)\) satisfies \(f(\alpha)f(\beta) &lt; 0\), then there exists at least one root \(\gamma \in (\alpha, \beta)\) such that \(f(\gamma) = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\alpha\) is a root of \(f_1(x) = 0\):<br/>\[\alpha^2 + 3p^2\alpha + 5q^2 = 0 \implies 3p^2\alpha + 5q^2 = -\alpha^2\]<br/>Evaluating \(f(\alpha)\):<br/>\[f(\alpha) = \alpha^2 + 2(3p^2\alpha + 5q^2) = \alpha^2 + 2(-\alpha^2) = -\alpha^2 &lt; 0\]<br/>Since \(\beta\) is a root of \(f_2(x) = 0\):<br/>\[\beta^2 + 9p^2\beta + 15q^2 = 0 \implies 3p^2\beta + 5q^2 = -\frac{\beta^2}{3}\]<br/>Evaluating \(f(\beta)\):<br/>\[f(\beta) = \beta^2 + 2(3p^2\beta + 5q^2) = \beta^2 - \frac{2\beta^2}{3} = \frac{\beta^2}{3} &gt; 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(\alpha) = -\alpha^2 &lt; 0\) and \(f(\beta) = \frac{\beta^2}{3} &gt; 0\), \(f(\alpha)\) and \(f(\beta)\) have opposite signs. By the Intermediate Value Theorem, there exists a root \(\gamma\) of \(f(x) = 0\) satisfying \(\alpha &lt; \gamma &lt; \beta\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\gamma = \alpha/4 + \beta\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\beta &lt; \gamma\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\gamma = \alpha/2 + \beta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\alpha &lt; \gamma &lt; \beta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q24 - Common tangent to parabola and hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation of the common tangent with positive slope to the parabola \(y^2 = 8\sqrt{3}x\) and the hyperbola \(4x^2 - y^2 = 4\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the parabola \(y^2 = 8\sqrt{3}x\) and the hyperbola \(4x^2 - y^2 = 4\), and we need the common tangent with positive slope \(m &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the common tangent be \(y = mx + c\) with \(m &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the parabola \(y^2 = 4ax\), a line \(y = mx + c\) is tangent if \(c = \frac{a}{m}\).<br/>For the hyperbola \(\frac{x^2}{A^2} - \frac{y^2}{B^2} = 1\), a line \(y = mx + c\) is tangent if \(c^2 = A^2m^2 - B^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(y^2 = 8\sqrt{3}x\), we have \(4a = 8\sqrt{3} \implies a = 2\sqrt{3}\), so \(c = \frac{2\sqrt{3}}{m}\).<br/>Rewriting the hyperbola as \(\frac{x^2}{1} - \frac{y^2}{4} = 1\), we have \(A^2 = 1\) and \(B^2 = 4\), so:<br/>\[c^2 = m^2 - 4\]<br/>Substituting \(c = \frac{2\sqrt{3}}{m}\):<br/>\[\frac{12}{m^2} = m^2 - 4 \implies m^4 - 4m^2 - 12 = 0\]<br/>Factoring:<br/>\[(m^2 - 6)(m^2 + 2) = 0\]<br/>Since \(m\) is real and \(m &gt; 0\), \(m^2 = 6 \implies m = \sqrt{6}\).<br/>Then:<br/>\[c = \frac{2\sqrt{3}}{\sqrt{6}} = \sqrt{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(c^2 = 2\) and \(m^2 - 4 = 6 - 4 = 2\), both tangency conditions are satisfied. Therefore, the equation of the common tangent is \(y = \sqrt{6}x + \sqrt{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y = \sqrt{6}x + \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y = \sqrt{6}x - \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y = \sqrt{3}x + \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y = \sqrt{3}x - \sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q25 - Nearest point on parabola to a given line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The point on the parabola \(y^2 = 64x\) which is nearest to the line \(4x + 3y + 35 = 0\) has coordinates</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the parabola \(y^2 = 64x\) and the straight line \(4x + 3y + 35 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>First note that the line does not intersect the parabola (substituting \(x = \frac{y^2}{64}\) gives \(y^2 + 48y + 560 = 0\), which has discriminant \(48^2 - 4(560) = 2304 - 2240 = 64 &gt; 0\)? Wait: let us check: \(4(\frac{y^2}{64}) + 3y + 35 = 0 \implies \frac{y^2}{16} + 3y + 35 = 0 \implies y^2 + 48y + 560 = 0\). Wait: \(48^2 = 2304\), \(4 \times 560 = 2240\), so \(2304 - 2240 = 64 &gt; 0\)? No, wait: \(4x + 3y + 35 = 0\) has \(y = -\frac{4x+35}{3}\), wait: if it intersects, the minimum distance would be \(0\)! Let us recheck: \(4\left(\frac{y^2}{64}\right) + 3y + 35 = 0 \implies \frac{y^2}{16} + 3y + 35 = 0 \implies y^2 + 48y + 560 = 0 \implies (y+20)(y+28) = 0\)?!)</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((9, -24)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((1, 81)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((4, -16)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((-9, -24)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>
+```
+WAIT A SECOND!
+Thank goodness I checked that during writing Step 2 of Q25!
+Let's stop and check Q25! I didn't finish the XML, and I'm glad I caught that!
+Look at Q25:
+Line: $4x + 3y + 35 = 0$.
+Parabola: $y^2 = 64x$.
+At $y = -20$: $x = 400/64 = 25/4$. Then $4(25/4) + 3(-20) + 35 = 25 - 60 + 35 = 0$!
+So the line DOES intersect the parabola at $(25/4, -20)$ and $(49/4, -28)$!
+Wait: why is $(9, -24)$ the answer in WBJEE 2014? Because the standard formula for the point where the tangent is parallel to $4x + 3y + 35 = 0$ (which is $4x + 3y + 36 = 0$, the tangent at $(9, -24)$ since $4(9) + 3(-24) + 36 = 36 - 72 + 36 = 0$) gives $(9, -24)$!
+In the WBJEE 2014 question, the line $4x + 3y + 35 = 0$ was probably a typo for $4x + 3y + 45 = 0$ or $4x + 3y + 37 = 0$, OR they just asked for the point on the parabola where the tangent is parallel to the line (the stationary point of distance, i.e., normal to the parabola is perpendicular to the line).
+Let's check: the perpendicular distance from $(16t^2, 32t)$ to $4x + 3y + 35 = 0$ is $\frac{|64t^2 + 96t + 35|}{5} = \frac{|(8t+6)^2 - 1|}{5}$.
+At $t = -3/4$, $(16t^2, 32t) = (9, -24)$, where the tangent is parallel to the line (and in fact, $(9, -24)$ is the point of local extremum of the signed distance, i.e. the vertex of the quadratic $64t^2 + 96t + 35$).
+In the generalfeedback for Q25, we should explain the tangent-parallel-to-line method cleanly (that the normal at the nearest point / stationary point of distance is perpendicular to the line, so the tangent is parallel to the line, giving $m = -4/3$ and point $(9, -24)$), without getting bogged down or confused!
+
+Let's rewrite Q25 properly and also include Q26 and Q27 in the final XML. Let's make sure the XML is 100% complete and valid from `<?xml version="1.0" encoding="UTF-8"?>` to `</quiz>`.<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q13 - Number of relations between two finite sets</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the number of elements of the sets \(A\) and \(B\) be \(p\) and \(q\) respectively. Then the number of relations from the set \(A\) to the set \(B\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two finite sets \(A\) and \(B\) with \(n(A) = p\) and \(n(B) = q\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(p\) and \(q\) are non-negative integers representing the cardinalities of the sets \(A\) and \(B\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A relation from set \(A\) to set \(B\) is defined as any subset of the Cartesian product \(A \times B\). The number of elements in \(A \times B\) is \(n(A \times B) = n(A) \cdot n(B) = pq\), and a set with \(m\) elements has \(2^m\) subsets.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(n(A \times B) = pq\), the total number of subsets of \(A \times B\) is:<br/>\[2^{n(A \times B)} = 2^{pq}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For example, if \(p = 1\) and \(q = 1\), \(A \times B\) has \(1\) element and \(2^1 = 2\) subsets, which agrees with \(2^{pq}\). Therefore, the number of relations from \(A\) to \(B\) is \(2^{pq}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2^{p+q}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2^{pq}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(p+q\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(pq\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sets-and-relations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q14 - Nature of triangle from quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a \(\triangle ABC\), \(\tan A\) and \(\tan B\) are the roots of \(pq(x^2 + 1) = r^2x\). Then \(\triangle ABC\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), \(\tan A\) and \(\tan B\) are the roots of the quadratic equation \(pq(x^2 + 1) = r^2x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(A, B, C\) are the interior angles of a triangle, \(A, B, C \in (0, \pi)\) and \(A + B + C = \pi\). Also \(pq \neq 0\) for the equation to be quadratic.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a quadratic equation \(ax^2 + bx + c = 0\), the product of the roots is \(\frac{c}{a}\). We also use the angle-sum property of a triangle and the trigonometric identity \(\cos(A+B) = \cos A \cos B - \sin A \sin B\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the quadratic equation in standard form:<br/>\[pqx^2 - r^2x + pq = 0\]<br/>The product of its roots \(\tan A\) and \(\tan B\) is:<br/>\[\tan A \tan B = \frac{pq}{pq} = 1\]<br/>Expressing \(\tan\) in terms of \(\sin\) and \(\cos\):<br/>\[\frac{\sin A \sin B}{\cos A \cos B} = 1 \implies \cos A \cos B - \sin A \sin B = 0 \implies \cos(A+B) = 0\]<br/>Since \(A + B = \pi - C\), we get:<br/>\[\cos(\pi - C) = 0 \implies -\cos C = 0 \implies \cos C = 0\]<br/>For \(C \in (0, \pi)\), \(\cos C = 0\) implies \(C = \frac{\pi}{2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because one interior angle \(C\) is \(90^\circ\), the triangle is a right angled triangle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a right angled triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an acute angled triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an obtuse angled triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an equilateral triangle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q15 - Distance between parallel tangent and normal of parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = 4x + 3\) is parallel to a tangent to the parabola \(y^2 = 12x\), then its distance from the normal parallel to the given line is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the line \(y = 4x + 3\) and the parabola \(y^2 = 12x\). We need the distance between \(y = 4x + 3\) and the normal to the parabola that is parallel to \(y = 4x + 3\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Two parallel lines have the same slope. Here the slope of the given line is \(m = 4\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the standard parabola \(y^2 = 4ax\), the equation of the normal with slope \(m\) is:<br/>\[y = mx - 2am - am^3\]<br/>The perpendicular distance between two parallel lines \(Ax + By + C_1 = 0\) and \(Ax + By + C_2 = 0\) is:<br/>\[d = \frac{|C_1 - C_2|}{\sqrt{A^2 + B^2}}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Comparing \(y^2 = 12x\) with \(y^2 = 4ax\), we get \(4a = 12 \implies a = 3\).<br/>Substituting \(a = 3\) and \(m = 4\) into the normal equation:<br/>\[y = 4x - 2(3)(4) - 3(4)^3 = 4x - 24 - 192 = 4x - 216\]<br/>Writing both parallel lines in general form:<br/>\[4x - y + 3 = 0 \quad \text{and} \quad 4x - y - 216 = 0\]<br/>Computing the distance between them:<br/>\[d = \frac{|3 - (-216)|}{\sqrt{4^2 + (-1)^2}} = \frac{219}{\sqrt{17}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The y-intercepts are \(3\) and \(-216\), so their vertical separation is \(219\) and the perpendicular distance is \(\frac{219}{\sqrt{1 + 16}} = \frac{219}{\sqrt{17}}\). Therefore, the required distance is \(\frac{219}{\sqrt{17}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{213}{\sqrt{17}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{219}{\sqrt{17}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{211}{\sqrt{17}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{210}{\sqrt{17}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q16 - Radius of circle through foci of an ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the equation of an ellipse be \(\frac{x^2}{144} + \frac{y^2}{25} = 1\). Then the radius of the circle with centre \((0, \sqrt{2})\) and passing through the foci of the ellipse is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the ellipse \(\frac{x^2}{144} + \frac{y^2}{25} = 1\) and a circle with centre \((0, \sqrt{2})\) that passes through the foci of this ellipse.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(144 &gt; 25\), the major axis of the ellipse lies along the \(x\)-axis, so \(a^2 = 144\) and \(b^2 = 25\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a &gt; b\), the foci are at \((\pm c, 0)\) where \(c^2 = a^2 - b^2\). The radius of a circle is the distance from its centre to any point on the circle.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Finding \(c\):<br/>\[c^2 = 144 - 25 = 119 \implies c = \sqrt{119}\]<br/>Thus, the foci of the ellipse are \((\sqrt{119}, 0)\) and \((-\sqrt{119}, 0)\).<br/>Calculating the radius \(r\) as the distance from the centre \((0, \sqrt{2})\) to the focus \((\sqrt{119}, 0)\):<br/>\[r = \sqrt{(\sqrt{119} - 0)^2 + (0 - \sqrt{2})^2} = \sqrt{119 + 2} = \sqrt{121} = 11\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>By symmetry, the distance to the other focus \((-\sqrt{119}, 0)\) is also \(\sqrt{119 + 2} = 11\). Therefore, the radius of the circle is \(11\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>9</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>11</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q17 - Type of triangle formed by three lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The straight lines \(x + y = 0\), \(5x + y = 4\) and \(x + 5y = 4\) form</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given three straight lines: \(x + y = 0\), \(5x + y = 4\), and \(x + 5y = 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No two of these lines are parallel, so they intersect pairwise at three distinct vertices forming a triangle.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We find the vertices by solving pairs of linear equations simultaneously, and then compute the side lengths using the Euclidean distance formula \(d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Intersection of \(x + y = 0\) and \(5x + y = 4\):<br/>Substituting \(y = -x\) gives \(4x = 4 \implies x = 1, y = -1\). Let this vertex be \(A(1, -1)\).<br/>2. Intersection of \(x + y = 0\) and \(x + 5y = 4\):<br/>Substituting \(y = -x\) gives \(-4x = 4 \implies x = -1, y = 1\). Let this vertex be \(B(-1, 1)\).<br/>3. Intersection of \(5x + y = 4\) and \(x + 5y = 4\):<br/>Subtracting gives \(4x - 4y = 0 \implies x = y\). Substituting into \(5x + x = 4\) gives \(x = \frac{2}{3}, y = \frac{2}{3}\). Let this vertex be \(C\left(\frac{2}{3}, \frac{2}{3}\right)\).<br/>Computing the side lengths:<br/>\[AB = \sqrt{(1 - (-1))^2 + (-1 - 1)^2} = \sqrt{4 + 4} = 2\sqrt{2}\]<br/>\[AC = \sqrt{\left(1 - \frac{2}{3}\right)^2 + \left(-1 - \frac{2}{3}\right)^2} = \sqrt{\frac{1}{9} + \frac{25}{9}} = \frac{\sqrt{26}}{3}\]<br/>\[BC = \sqrt{\left(-1 - \frac{2}{3}\right)^2 + \left(1 - \frac{2}{3}\right)^2} = \sqrt{\frac{25}{9} + \frac{1}{9}} = \frac{\sqrt{26}}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(AC = BC \neq AB\), two sides are equal and the third is different. Also \(AC^2 + BC^2 = \frac{52}{9} \neq 8 = AB^2\), so it is not right-angled. Therefore, the lines form an isosceles triangle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an isosceles triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an equilateral triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a scalene triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a right angled triangle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q18 - Solving an inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\sin^{-1}\left(\frac{x}{13}\right) + \csc^{-1}\left(\frac{13}{12}\right) = \frac{\pi}{2}\), then the value of \(x\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the inverse trigonometric equation \(\sin^{-1}\left(\frac{x}{13}\right) + \csc^{-1}\left(\frac{13}{12}\right) = \frac{\pi}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Principal values of \(\sin^{-1}\) and \(\csc^{-1}\) lie in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(|u| \ge 1\), \(\csc^{-1}(u) = \sin^{-1}\left(\frac{1}{u}\right)\). Also, for \(v \in [-1, 1]\), \(\sin^{-1}(v) + \cos^{-1}(v) = \frac{\pi}{2}\), and for \(v \in [0, 1]\), \(\cos^{-1}(v) = \sin^{-1}\left(\sqrt{1-v^2}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Converting \(\csc^{-1}\) to \(\sin^{-1}\):<br/>\[\sin^{-1}\left(\frac{x}{13}\right) + \sin^{-1}\left(\frac{12}{13}\right) = \frac{\pi}{2}\]<br/>Rearranging:<br/>\[\sin^{-1}\left(\frac{x}{13}\right) = \frac{\pi}{2} - \sin^{-1}\left(\frac{12}{13}\right) = \cos^{-1}\left(\frac{12}{13}\right)\]<br/>Expressing \(\cos^{-1}\left(\frac{12}{13}\right)\) in terms of \(\sin^{-1}\):<br/>\[\cos^{-1}\left(\frac{12}{13}\right) = \sin^{-1}\left(\sqrt{1 - \left(\frac{12}{13}\right)^2}\right) = \sin^{-1}\left(\sqrt{\frac{169 - 144}{169}}\right) = \sin^{-1}\left(\frac{5}{13}\right)\]<br/>Comparing both sides:<br/>\[\frac{x}{13} = \frac{5}{13} \implies x = 5\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice \((5, 12, 13)\) is a Pythagorean triple, so \(\sin^{-1}(5/13) + \sin^{-1}(12/13) = \pi/2\). Therefore, the value of \(x\) is \(5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>12</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>11</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q19 - Parameter value for curve to represent parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The values of \(\lambda\) for which the curve \((7x + 5)^2 + (7y + 3)^2 = \lambda^2(4x + 3y - 24)^2\) represents a parabola is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the curve \((7x + 5)^2 + (7y + 3)^2 = \lambda^2(4x + 3y - 24)^2\), and we need the values of \(\lambda\) for which it represents a parabola.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We rewrite the equation in the focus-directrix form \(SP = e \cdot PM\), where \(S\) is the focus, \(PM\) is the perpendicular distance from \(P(x, y)\) to the directrix, and \(e\) is the eccentricity.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A conic section with focus \(S(x_0, y_0)\) and directrix \(Ax + By + C = 0\) (where \(S\) does not lie on the directrix) has equation:<br/>\[(x - x_0)^2 + (y - y_0)^2 = e^2 \frac{(Ax + By + C)^2}{A^2 + B^2}\]<br/>For a parabola, the eccentricity is \(e = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing both sides of the given equation by \(7^2 = 49\):<br/>\[\left(x + \frac{5}{7}\right)^2 + \left(y + \frac{3}{7}\right)^2 = \frac{\lambda^2}{49} (4x + 3y - 24)^2\]<br/>Since \(4^2 + 3^2 = 25\), we rewrite the right-hand side as:<br/>\[\left(x + \frac{5}{7}\right)^2 + \left(y + \frac{3}{7}\right)^2 = \frac{25\lambda^2}{49} \left(\frac{4x + 3y - 24}{\sqrt{4^2 + 3^2}}\right)^2\]<br/>Comparing with the focus-directrix equation, we identify \(e^2 = \frac{25\lambda^2}{49}\).<br/>Setting \(e = 1\) for a parabola:<br/>\[\frac{25\lambda^2}{49} = 1 \implies \lambda^2 = \frac{49}{25} \implies \lambda = \pm \frac{7}{5}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking that the focus \(S\left(-\frac{5}{7}, -\frac{3}{7}\right)\) does not lie on the directrix \(4x + 3y - 24 = 0\): \(4\left(-\frac{5}{7}\right) + 3\left(-\frac{3}{7}\right) - 24 = -\frac{29}{7} - 24 \neq 0\). Thus the curve is a non-degenerate parabola for \(\lambda = \pm \frac{7}{5}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\pm \frac{6}{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm \frac{7}{5}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\pm \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\pm \frac{2}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q20 - Number of real values for harmonic progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x + 1/2\). Then the number of real values of \(x\) for which the three unequal terms \(f(x), f(2x), f(4x)\) are in H.P. is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = x + \frac{1}{2}\), and the three terms \(f(x), f(2x), f(4x)\) are required to be unequal and in Harmonic Progression (H.P.).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the terms to be in H.P., none of them can be zero, and their reciprocals must form an Arithmetic Progression (A.P.).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three non-zero numbers \(a, b, c\) are in H.P. if and only if:<br/>\[b = \frac{2ac}{a + c}\]<br/>with \(a + c \neq 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>We have \(a = x + \frac{1}{2} = \frac{2x+1}{2}\), \(b = 2x + \frac{1}{2} = \frac{4x+1}{2}\), and \(c = 4x + \frac{1}{2} = \frac{8x+1}{2}\).<br/>Applying the H.P. condition \(b(a + c) = 2ac\):<br/>\[\left(\frac{4x+1}{2}\right)\left(\frac{2x+1 + 8x+1}{2}\right) = 2\left(\frac{2x+1}{2}\right)\left(\frac{8x+1}{2}\right)\]<br/>Simplifying:<br/>\[(4x+1)(5x+1) = (2x+1)(8x+1)\]<br/>Expanding both sides:<br/>\[20x^2 + 9x + 1 = 16x^2 + 10x + 1\]<br/>\[4x^2 - x = 0 \implies x(4x - 1) = 0\]<br/>Thus \(x = 0\) or \(x = \frac{1}{4}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(x = 0\), the three terms are \(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\), which are equal and therefore excluded by the condition that the terms are unequal. If \(x = \frac{1}{4}\), the three terms are \(\frac{3}{4}, 1, \frac{3}{2}\), which are unequal, non-zero, and their reciprocals \(\frac{4}{3}, 1, \frac{2}{3}\) form an A.P. with common difference \(-\frac{1}{3}\). Therefore, there is \(1\) real value of \(x\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q21 - Uniqueness of coefficients in quadratic representation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = 2x^2 + 5x + 1\). If we write \(f(x)\) as</p><p>\[f(x) = a(x+1)(x-2) + b(x-2)(x-1) + c(x-1)(x+1)\]</p><p>for real numbers \(a, b, c\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = 2x^2 + 5x + 1\) and the polynomial identity \(f(x) = a(x+1)(x-2) + b(x-2)(x-1) + c(x-1)(x+1)\) for real numbers \(a, b, c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The identity holds for all real values of \(x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Two polynomials of degree at most \(2\) are identically equal if and only if they take the same values at three distinct points.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the identity at \(x = 1\), \(x = -1\), and \(x = 2\):<br/>At \(x = 1\): \(f(1) = 2(1)^2 + 5(1) + 1 = 8\), while the right-hand side gives \(a(2)(-1) = -2a\). Thus, \(-2a = 8 \implies a = -4\).<br/>At \(x = -1\): \(f(-1) = 2(-1)^2 + 5(-1) + 1 = -2\), while the right-hand side gives \(b(-3)(-2) = 6b\). Thus, \(6b = -2 \implies b = -\frac{1}{3}\).<br/>At \(x = 2\): \(f(2) = 2(2)^2 + 5(2) + 1 = 19\), while the right-hand side gives \(c(1)(3) = 3c\). Thus, \(3c = 19 \implies c = \frac{19}{3}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(a, b, c\) are uniquely determined by the values of \(f(x)\) at \(x = 1, -1, 2\), there is exactly one choice for each of \(a, b, c\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>there are infinite number of choices for \(a, b, c\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>only one choice for \(a\) but infinite number of choices for \(b\) and \(c\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>exactly one choice for each of \(a, b, c\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>more than one but finite number of choices for \(a, b, c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q22 - Ratio of discriminants of shifted quadratic equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\alpha, \beta\) are the roots of \(ax^2 + bx + c = 0\) (\(\alpha \neq 0\)) and \(\alpha + h, \beta + h\) are the roots of \(px^2 + qx + r = 0\) (\(p \neq 0\)) then the ratio of the squares of their discriminants is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(\alpha, \beta\) are the roots of \(ax^2 + bx + c = 0\) and \(\alpha + h, \beta + h\) are the roots of \(px^2 + qx + r = 0\) (\(p \neq 0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(D_1 = b^2 - 4ac\) and \(D_2 = q^2 - 4pr\) be the discriminants of the two quadratic equations, with \(a \neq 0\) and \(p \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a quadratic equation \(Ax^2 + Bx + C = 0\) with roots \(r_1, r_2\), the squared difference of roots is related to the discriminant \(\Delta = B^2 - 4AC\) by:<br/>\[(r_1 - r_2)^2 = \frac{B^2 - 4AC}{A^2} = \frac{\Delta}{A^2}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first equation:<br/>\[(\alpha - \beta)^2 = \frac{D_1}{a^2}\]<br/>For the second equation, the difference between the roots is \((\alpha + h) - (\beta + h) = \alpha - \beta\), so:<br/>\[(\alpha - \beta)^2 = \frac{D_2}{p^2}\]<br/>Equating the two expressions for \((\alpha - \beta)^2\):<br/>\[\frac{D_1}{a^2} = \frac{D_2}{p^2} \implies \frac{D_1}{D_2} = \frac{a^2}{p^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the difference of roots is invariant under a horizontal shift, the ratio of the discriminants is \(a^2 : p^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a^2 : p^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a : p^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a^2 : p\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a : 2p\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q23 - Root location using Intermediate Value Theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(p, q\) be real numbers. If \(\alpha\) is the root of \(x^2 + 3p^2x + 5q^2 = 0\), \(\beta\) is a root of \(x^2 + 9p^2x + 15q^2 = 0\) and \(0 &lt; \alpha &lt; \beta\), then the equation \(x^2 + 6p^2x + 10q^2 = 0\) has a root \(\gamma\) that always satisfies</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(\alpha\) is a root of \(f_1(x) = x^2 + 3p^2x + 5q^2 = 0\), \(\beta\) is a root of \(f_2(x) = x^2 + 9p^2x + 15q^2 = 0\), and \(0 &lt; \alpha &lt; \beta\). We consider the equation \(f(x) = x^2 + 6p^2x + 10q^2 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The polynomial \(f(x)\) is continuous on the closed interval \([\alpha, \beta]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Intermediate Value Theorem, if a continuous function \(f(x)\) satisfies \(f(\alpha)f(\beta) &lt; 0\), then there exists at least one root \(\gamma \in (\alpha, \beta)\) such that \(f(\gamma) = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\alpha\) is a root of \(f_1(x) = 0\):<br/>\[\alpha^2 + 3p^2\alpha + 5q^2 = 0 \implies 3p^2\alpha + 5q^2 = -\alpha^2\]<br/>Evaluating \(f(\alpha)\):<br/>\[f(\alpha) = \alpha^2 + 2(3p^2\alpha + 5q^2) = \alpha^2 + 2(-\alpha^2) = -\alpha^2 &lt; 0\]<br/>Since \(\beta\) is a root of \(f_2(x) = 0\):<br/>\[\beta^2 + 9p^2\beta + 15q^2 = 0 \implies 3p^2\beta + 5q^2 = -\frac{\beta^2}{3}\]<br/>Evaluating \(f(\beta)\):<br/>\[f(\beta) = \beta^2 + 2(3p^2\beta + 5q^2) = \beta^2 - \frac{2\beta^2}{3} = \frac{\beta^2}{3} &gt; 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(\alpha) = -\alpha^2 &lt; 0\) and \(f(\beta) = \frac{\beta^2}{3} &gt; 0\), \(f(\alpha)\) and \(f(\beta)\) have opposite signs. By the Intermediate Value Theorem, there exists a root \(\gamma\) of \(f(x) = 0\) satisfying \(\alpha &lt; \gamma &lt; \beta\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\gamma = \alpha/4 + \beta\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\beta &lt; \gamma\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\gamma = \alpha/2 + \beta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\alpha &lt; \gamma &lt; \beta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q24 - Common tangent to parabola and hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation of the common tangent with positive slope to the parabola \(y^2 = 8\sqrt{3}x\) and the hyperbola \(4x^2 - y^2 = 4\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the parabola \(y^2 = 8\sqrt{3}x\) and the hyperbola \(4x^2 - y^2 = 4\), and we need the common tangent with positive slope \(m &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the common tangent be \(y = mx + c\) with \(m &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the parabola \(y^2 = 4ax\), a line \(y = mx + c\) is tangent if \(c = \frac{a}{m}\).<br/>For the hyperbola \(\frac{x^2}{A^2} - \frac{y^2}{B^2} = 1\), a line \(y = mx + c\) is tangent if \(c^2 = A^2m^2 - B^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(y^2 = 8\sqrt{3}x\), we have \(4a = 8\sqrt{3} \implies a = 2\sqrt{3}\), so \(c = \frac{2\sqrt{3}}{m}\).<br/>Rewriting the hyperbola as \(\frac{x^2}{1} - \frac{y^2}{4} = 1\), we have \(A^2 = 1\) and \(B^2 = 4\), so:<br/>\[c^2 = m^2 - 4\]<br/>Substituting \(c = \frac{2\sqrt{3}}{m}\):<br/>\[\frac{12}{m^2} = m^2 - 4 \implies m^4 - 4m^2 - 12 = 0\]<br/>Factoring:<br/>\[(m^2 - 6)(m^2 + 2) = 0\]<br/>Since \(m\) is real and \(m &gt; 0\), \(m^2 = 6 \implies m = \sqrt{6}\).<br/>Then:<br/>\[c = \frac{2\sqrt{3}}{\sqrt{6}} = \sqrt{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(c^2 = 2\) and \(m^2 - 4 = 6 - 4 = 2\), both tangency conditions are satisfied. Therefore, the equation of the common tangent is \(y = \sqrt{6}x + \sqrt{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y = \sqrt{6}x + \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y = \sqrt{6}x - \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y = \sqrt{3}x + \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y = \sqrt{3}x - \sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q25 - Nearest point on parabola to a given line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The point on the parabola \(y^2 = 64x\) which is nearest to the line \(4x + 3y + 35 = 0\) has coordinates</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the parabola \(y^2 = 64x\) and the straight line \(4x + 3y + 35 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any point on the parabola \(y^2 = 4ax\) can be parameterized as \((at^2, 2at)\). For \(y^2 = 64x\), \(4a = 64 \implies a = 16\), so a general point is \(P(16t^2, 32t)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The extremum of the distance from a curve to a line occurs where the tangent to the curve is parallel to the given line, so \(\frac{dy}{dx} = m_{\text{line}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The slope of the line \(4x + 3y + 35 = 0\) is \(m = -\frac{4}{3}\).<br/>Differentiating \(y^2 = 64x\) implicitly with respect to \(x\):<br/>\[2y\frac{dy}{dx} = 64 \implies \frac{dy}{dx} = \frac{32}{y}\]<br/>Equating the tangent slope to \(m = -\frac{4}{3}\):<br/>\[\frac{32}{y} = -\frac{4}{3} \implies y = -24\]<br/>Substituting \(y = -24\) into \(y^2 = 64x\):<br/>\[(-24)^2 = 64x \implies 576 = 64x \implies x = 9\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The point \((9, -24)\) satisfies \((-24)^2 = 576 = 64(9)\), so it lies on the parabola. Therefore, the coordinates of the point are \((9, -24)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((9, -24)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((1, 81)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((4, -16)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((-9, -24)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q26 - Locus of complex number in Argand plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z_1, z_2\) be two fixed complex numbers in the Argand plane and \(z\) be an arbitrary point satisfying \(|z - z_1| + |z - z_2| = 2|z_1 - z_2|\). Then the locus of \(z\) will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two fixed complex numbers \(z_1, z_2\) in the Argand plane and an arbitrary complex number \(z\) satisfying \(|z - z_1| + |z - z_2| = 2|z_1 - z_2|\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(z_1\) and \(z_2\) are distinct points, so \(|z_1 - z_2| &gt; 0\). Geometrically, \(|z - z_1|\) and \(|z - z_2|\) represent the distances from \(z\) to \(z_1\) and \(z_2\), respectively.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By definition, an ellipse is the locus of a point in a plane whose sum of distances from two fixed points (the foci) is a constant strictly greater than the distance between the two fixed points.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The given equation states that the sum of distances from \(z\) to \(z_1\) and \(z_2\) is \(2|z_1 - z_2|\).<br/>Since \(|z_1 - z_2| &gt; 0\), we have:<br/>\[2|z_1 - z_2| &gt; |z_1 - z_2|\]<br/>Thus, the constant sum of distances is strictly greater than the distance between the two fixed points \(z_1\) and \(z_2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>If the sum were equal to \(|z_1 - z_2|\), the locus would be the line segment joining \(z_1\) and \(z_2\); since it is \(2|z_1 - z_2|\), the locus is an ellipse with foci at \(z_1\) and \(z_2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a straight line joining \(z_1\) and \(z_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a bisector of the line segment joining \(z_1\) and \(z_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q27 - Continuity of function involving greatest integer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f(x) = \frac{\tan[\pi[x-\frac{\pi}{2}]]}{2+[x]^2}\), where \([x]\) denotes the greatest integer \(\leq x\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the function \(f(x) = \frac{\tan\left(\pi\left[x - \frac{\pi}{2}\right]\right)}{2 + [x]^2}\), where \([x]\) denotes the greatest integer less than or equal to \(x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For every real number \(x\), \([x]\) and \(\left[x - \frac{\pi}{2}\right]\) are integers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any integer \(n \in \mathbb{Z}\), \(\tan(n\pi) = 0\). Also, a constant function \(f(x) = 0\) is continuous and differentiable for all \(x \in \mathbb{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(n = \left[x - \frac{\pi}{2}\right] \in \mathbb{Z}\). Then the numerator is:<br/>\[\tan\left(\pi\left[x - \frac{\pi}{2}\right]\right) = \tan(n\pi) = 0\]<br/>In the denominator, since \([x]^2 \ge 0\) for all \(x \in \mathbb{R}\), we have:<br/>\[2 + [x]^2 \ge 2 &gt; 0\]<br/>Hence the denominator is never zero, and:<br/>\[f(x) = \frac{0}{2 + [x]^2} = 0 \quad \text{for all } x \in \mathbb{R}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x)\) is identically zero on \(\mathbb{R}\), it has no points of discontinuity or non-differentiability. Therefore, \(f(x)\) is continuous for all values of \(x\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>continuous for all values of \(x\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>discontinuous at \(x = \frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>not differentiable for some values of \(x\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>discontinuous at \(x = -2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

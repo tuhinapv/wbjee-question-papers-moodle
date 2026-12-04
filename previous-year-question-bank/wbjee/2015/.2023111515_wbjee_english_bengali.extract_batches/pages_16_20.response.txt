@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q42 - Least positive parameter for concurrent lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The least positive value of \(l\) so that the lines \(x = t + \alpha, y + 16 = 0\) and \(y = \alpha x\) are concurrent is</p><hr/><p>\(x = t + \alpha, y + 16 = 0\) এবং \(y = \alpha x\) সরলরেখাত্র সমবিন্দুগামী হলে \(t\)-এর সর্বনিম্ন ধনাত্মক মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three straight lines are given: \(x = t + \alpha\), \(y + 16 = 0\), and \(y = \alpha x\), where \(t > 0\) (denoted as \(l\) in the English wording) and \(\alpha \in \mathbb{R}\). The three lines are concurrent.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the lines \(y + 16 = 0\) and \(y = \alpha x\) to intersect, we must have \(\alpha \neq 0\). Since we seek a positive value of \(t\), we will check the sign of \(\alpha\) required for \(t > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three lines are concurrent if the point of intersection of two of them lies on the third line. For any positive real number \(u > 0\), the AM-GM inequality states \(u + \frac{16}{u} \geq 2\sqrt{u \cdot \frac{16}{u}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(y + 16 = 0\), we have \(y = -16\). Substituting this into \(y = \alpha x\) gives:<br/>\(-16 = \alpha x \implies x = -\frac{16}{\alpha}\).<br/>Since the line \(x = t + \alpha\) passes through this intersection point \(\left(-\frac{16}{\alpha}, -16\right)\):<br/>\(-\frac{16}{\alpha} = t + \alpha \implies t = -\left(\alpha + \frac{16}{\alpha}\right)\).<br/>For \(t > 0\), we must have \(\alpha < 0\). Setting \(\alpha = -u\) where \(u > 0\):<br/>\(t = u + \frac{16}{u}\).<br/>By the AM-GM inequality:<br/>\(t = u + \frac{16}{u} \geq 2\sqrt{u \cdot \frac{16}{u}} = 2 \times 4 = 8\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Equality holds when \(u = \frac{16}{u} \implies u = 4\) (i.e., \(\alpha = -4\)), giving \(t = 8\). Thus, the least positive value is 8.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>তিনটি সরলরেখা প্রদত্ত: \(x = t + \alpha\), \(y + 16 = 0\) এবং \(y = \alpha x\), যেখানে \(t > 0\) এবং \(\alpha \in \mathbb{R}\)। সরলরেখা তিনটি সমবিন্দুগামী।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(y + 16 = 0\) ও \(y = \alpha x\) সরলরেখা দুটি ছেদ করার জন্য \(\alpha \neq 0\) হতে হবে। \(t\)-এর ধনাত্মক মানের জন্য \(\alpha\)-এর চিহ্ন নির্ধারণ করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দুটি সরলরেখার ছেদবিন্দু তৃতীয় সরলরেখার ওপর অবস্থিত হলে রেখা তিনটি সমবিন্দুগামী হয়। যেকোনো \(u > 0\)-এর জন্য AM-GM অসমতা অনুযায়ী \(u + \frac{16}{u} \geq 2\sqrt{u \cdot \frac{16}{u}}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y + 16 = 0\) থেকে পাই \(y = -16\)। এটি \(y = \alpha x\) সমীকরণে বসিয়ে পাই:<br/>\(-16 = \alpha x \implies x = -\frac{16}{\alpha}\)।<br/>যেহেতু \(x = t + \alpha\) সরলরেখাটি \(\left(-\frac{16}{\alpha}, -16\right)\) বিন্দু দিয়ে যায়, তাই:<br/>\(-\frac{16}{\alpha} = t + \alpha \implies t = -\left(\alpha + \frac{16}{\alpha}\right)\)।<br/>\(t > 0\) হওয়ার জন্য \(\alpha < 0\) হতে হবে। ধরি \(\alpha = -u\) যেখানে \(u > 0\):<br/>\(t = u + \frac{16}{u}\)।<br/>AM-GM অসমতা প্রয়োগ করে পাই:<br/>\(t = u + \frac{16}{u} \geq 2\sqrt{u \cdot \frac{16}{u}} = 2 \times 4 = 8\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(u = \frac{16}{u} \implies u = 4\) (অর্থাৎ \(\alpha = -4\)) হলে সমতা অর্জিত হয় এবং \(t = 8\) পাওয়া যায়। অতএব, সর্বনিম্ন ধনাত্মক মান 8।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>16</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>8</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q43 - Angle range in triangle using cosine rule</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If in a triangle \(\triangle ABC, a^2 \cos^2 A - b^2 - c^2 = 0\), then</p><hr/><p>একটি ত্রিভুজ \(\triangle ABC\) -তে \(a^2 \cos^2 A - b^2 - c^2 = 0\) হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), the side lengths \(a, b, c\) and angle \(A\) satisfy \(a^2 \cos^2 A - b^2 - c^2 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In any non-degenerate triangle \(\triangle ABC\), \(a, b, c > 0\) and \(0 < A < \pi\), so \(\sin A > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Law of Cosines, \(a^2 = b^2 + c^2 - 2bc \cos A\), and the Pythagorean identity gives \(1 - \cos^2 A = \sin^2 A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the given equation, \(b^2 + c^2 = a^2 \cos^2 A\).<br/>Substitute this into the Law of Cosines:<br/>\(a^2 = a^2 \cos^2 A - 2bc \cos A\)<br/>\(\implies a^2(1 - \cos^2 A) = -2bc \cos A\)<br/>\(\implies a^2 \sin^2 A = -2bc \cos A\).<br/>Since \(a > 0, b > 0, c > 0\), and \(\sin A > 0\), the left-hand side \(a^2 \sin^2 A > 0\).<br/>Therefore, \(-2bc \cos A > 0 \implies \cos A < 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(A \in (0, \pi)\), \(\cos A < 0\) holds if and only if \(\frac{\pi}{2} < A < \pi\) (an obtuse angle). Thus, \(\frac{\pi}{2} < A < \pi\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\triangle ABC\) ত্রিভুজে বাহুগুলি \(a, b, c\) এবং কোণ \(A\) প্রদত্ত শর্ত \(a^2 \cos^2 A - b^2 - c^2 = 0\) সিদ্ধ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেকোনো ত্রিভুজে \(a, b, c > 0\) এবং \(0 < A < \pi\), ফলে \(\sin A > 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কোসাইন সূত্র অনুযায়ী \(a^2 = b^2 + c^2 - 2bc \cos A\) এবং ত্রিকোণমিতিক অভেদ \(1 - \cos^2 A = \sin^2 A\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণ থেকে পাই \(b^2 + c^2 = a^2 \cos^2 A\)।<br/>কোসাইন সূত্রে বসিয়ে পাই:<br/>\(a^2 = a^2 \cos^2 A - 2bc \cos A\)<br/>\(\implies a^2(1 - \cos^2 A) = -2bc \cos A\)<br/>\(\implies a^2 \sin^2 A = -2bc \cos A\)।<br/>যেহেতু \(a > 0, b > 0, c > 0\) এবং \(\sin A > 0\), তাই বামপক্ষ \(a^2 \sin^2 A > 0\)।<br/>অতএব, \(-2bc \cos A > 0 \implies \cos A < 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A \in (0, \pi)\)-এর জন্য \(\cos A < 0\) হয় যদি এবং কেবল যদি \(\frac{\pi}{2} < A < \pi\) হয়। অতএব, \(\frac{\pi}{2} < A < \pi\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4} < A < \frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2} < A < \pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = \frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A < \frac{\pi}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q44 - Trigonometric inequality with absolute cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\{x \in R : |\cos x| \geq \sin x\} \cap \left[0, \frac{3\pi}{2}\right] =\)</p><hr/><p>\(\{x \in R : |\cos x| \geq \sin x\} \cap \left[0, \frac{3\pi}{2}\right] =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the set of all \(x \in \left[0, \frac{3\pi}{2}\right]\) satisfying \(|\cos x| \geq \sin x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We split \(\left[0, \frac{3\pi}{2}\right]\) according to the sign of \(\cos x\): \(\cos x \geq 0\) on \(\left[0, \frac{\pi}{2}\right]\) and \(\cos x \leq 0\) on \(\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(|\cos x| = \cos x\) when \(\cos x \geq 0\), and \(|\cos x| = -\cos x\) when \(\cos x \leq 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(x \in \left[0, \frac{\pi}{2}\right]\). Here \(\cos x \geq 0\), so the inequality becomes \(\cos x \geq \sin x\). Since \(\cos x \geq \sin x\) on \(\left[0, \frac{\pi}{4}\right]\) and \(\cos x < \sin x\) on \(\left(\frac{\pi}{4}, \frac{\pi}{2}\right]\), the solution in this interval is \(\left[0, \frac{\pi}{4}\right]\).<br/>Case 2: \(x \in \left[\frac{\pi}{2}, \pi\right]\). Here \(\cos x \leq 0\), so \(|\cos x| = -\cos x\). The inequality becomes \(-\cos x \geq \sin x \implies \sin x + \cos x \leq 0 \implies \sqrt{2}\sin\left(x + \frac{\pi}{4}\right) \leq 0\). Since \(x + \frac{\pi}{4} \in \left[\frac{3\pi}{4}, \frac{5\pi}{4}\right]\), \(\sin\left(x + \frac{\pi}{4}\right) \leq 0\) holds on \(\left[\pi, \frac{5\pi}{4}\right]\), which gives \(x \in \left[\frac{3\pi}{4}, \pi\right]\).<br/>Case 3: \(x \in \left[\pi, \frac{3\pi}{2}\right]\). Here \(\sin x \leq 0\) while \(|\cos x| \geq 0\), so \(|\cos x| \geq \sin x\) holds for all \(x \in \left[\pi, \frac{3\pi}{2}\right]\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Combining all three cases gives \(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{3\pi}{4}, \frac{3\pi}{2}\right]\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\left[0, \frac{3\pi}{2}\right]\) অন্তরালে \(|\cos x| \geq \sin x\) অসমীকরণের সমাধান সেট নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\cos x\)-এর চিহ্ন অনুযায়ী \(\left[0, \frac{3\pi}{2}\right]\) অন্তরালকে ভাগ করা হলো: \(\left[0, \frac{\pi}{2}\right]\)-এ \(\cos x \geq 0\) এবং \(\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\)-এ \(\cos x \leq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\cos x \geq 0\) হলে \(|\cos x| = \cos x\) এবং \(\cos x \leq 0\) হলে \(|\cos x| = -\cos x\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ক্ষেত্র ১: \(x \in \left[0, \frac{\pi}{2}\right]\)। এখানে \(\cos x \geq \sin x\) সিদ্ধ হয় যখন \(x \in \left[0, \frac{\pi}{4}\right]\)।<br/>ক্ষেত্র ২: \(x \in \left[\frac{\pi}{2}, \pi\right]\)। এখানে \(-\cos x \geq \sin x \implies \sin x + \cos x \leq 0 \implies \sqrt{2}\sin\left(x + \frac{\pi}{4}\right) \leq 0\), যা \(x \in \left[\frac{3\pi}{4}, \pi\right]\)-এ সত্য।<br/>ক্ষেত্র ৩: \(x \in \left[\pi, \frac{3\pi}{2}\right]\)। এখানে \(\sin x \leq 0 \leq |\cos x|\), তাই সম্পূর্ণ অন্তরালেই অসমীকরণটি সত্য।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>তিনটি ক্ষেত্র একত্র করে পাই \(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{3\pi}{4}, \frac{3\pi}{2}\right]\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{3\pi}{4}, \frac{3\pi}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{5\pi}{4}, \frac{3\pi}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[0, \frac{3\pi}{2}\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q45 - Distinct real roots of trigonometric determinant equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of distinct real roots of</p><p>\[\begin{vmatrix} \sin x & \cos x & \cos x \\ \cos x & \sin x & \cos x \\ \cos x & \cos x & \sin x \end{vmatrix} = 0 \text{ in the interval } -\frac{\pi}{4} \leq x \leq \frac{\pi}{4} \text{ is}\]</p><hr/><p>\(-\frac{\pi}{4} \leq x \leq \frac{\pi}{4}\) অভ্যন্তরে</p><p>\[\begin{vmatrix} \sin x & \cos x & \cos x \\ \cos x & \sin x & \cos x \\ \cos x & \cos x & \sin x \end{vmatrix} = 0\]</p><p>সমীকরণের বাস্তব পৃথক বীজের সংখ্যা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the number of distinct real roots of \(\begin{vmatrix} \sin x & \cos x & \cos x \\ \cos x & \sin x & \cos x \\ \cos x & \cos x & \sin x \end{vmatrix} = 0\) for \(x \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), \(\cos x > 0\) and \(\tan x \in [-1, 1]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Elementary row and column operations simplify the symmetric circulant-type determinant into factored form.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the column operation \(C_1 \rightarrow C_1 + C_2 + C_3\):<br/>\(\begin{vmatrix} \sin x + 2\cos x & \cos x & \cos x \\ \sin x + 2\cos x & \sin x & \cos x \\ \sin x + 2\cos x & \cos x & \sin x \end{vmatrix} = (\sin x + 2\cos x) \begin{vmatrix} 1 & \cos x & \cos x \\ 1 & \sin x & \cos x \\ 1 & \cos x & \sin x \end{vmatrix} = 0\).<br/>Now apply \(R_2 \rightarrow R_2 - R_1\) and \(R_3 \rightarrow R_3 - R_1\):<br/>\((\sin x + 2\cos x) \begin{vmatrix} 1 & \cos x & \cos x \\ 0 & \sin x - \cos x & 0 \\ 0 & 0 & \sin x - \cos x \end{vmatrix} = (\sin x + 2\cos x)(\sin x - \cos x)^2 = 0\).<br/>Since \(\cos x > 0\) on \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), we can divide by \(\cos x\):<br/>1. \(\sin x - \cos x = 0 \implies \tan x = 1 \implies x = \frac{\pi}{4}\), which lies in \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\).<br/>2. \(\sin x + 2\cos x = 0 \implies \tan x = -2\), which has no solution in \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\) because \(\tan x \in [-1, 1]\) there.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \frac{\pi}{4}\), all entries of the determinant equal \(\frac{1}{\sqrt{2}}\), so the determinant is indeed \(0\). Thus, there is only 1 distinct real root in the given interval.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(x \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\) অন্তরালে \(\begin{vmatrix} \sin x & \cos x & \cos x \\ \cos x & \sin x & \cos x \\ \cos x & \cos x & \sin x \end{vmatrix} = 0\) সমীকরণের পৃথক বাস্তব বীজের সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\) অন্তরালে \(\cos x > 0\) এবং \(\tan x \in [-1, 1]\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>স্তম্ভ ও সারি প্রক্রিয়া প্রয়োগ করে নির্ণায়কটিকে উৎপাদকে বিশ্লেষণ করা হলো।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(C_1 \rightarrow C_1 + C_2 + C_3\) প্রয়োগ করে পাই:<br/>\((\sin x + 2\cos x) \begin{vmatrix} 1 & \cos x & \cos x \\ 1 & \sin x & \cos x \\ 1 & \cos x & \sin x \end{vmatrix} = 0\)।<br/>\(R_2 \rightarrow R_2 - R_1\) এবং \(R_3 \rightarrow R_3 - R_1\) প্রয়োগ করে পাই:<br/>\((\sin x + 2\cos x)(\sin x - \cos x)^2 = 0\)।<br/>\(\cos x > 0\) হওয়ায়:<br/>১. \(\sin x - \cos x = 0 \implies \tan x = 1 \implies x = \frac{\pi}{4} \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\)।<br/>২. \(\sin x + 2\cos x = 0 \implies \tan x = -2\), যার \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\)-এ কোনো সমাধান নেই কারণ সেখানে \(\tan x \in [-1, 1]\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = \frac{\pi}{4}\)-এ নির্ণায়কের সব পদ সমান হওয়ায় এর মান শূন্য হয়। অতএব, পৃথক বাস্তব বীজের সংখ্যা 1।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>&gt; 2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q46 - Product of shifted distinct permutations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(x_1, x_2, \dots, x_{15}\) be 15 distinct numbers chosen from \(1, 2, 3, \dots, 15\). Then the value of \((x_1 - 1)(x_2 - 1)(x_3 - 1) \dots (x_{15} - 1)\) is</p><hr/><p>\(x_1, x_2, \dots, x_{15}\) হল 15 টি ভিন্ন সংখ্যা যাদের \(1, 2, 3, \dots, 15\) থেকে নেওয়া হয়েছে। তা হলে \((x_1 - 1)(x_2 - 1)(x_3 - 1) \dots (x_{15} - 1)\) -র মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By the Pigeonhole Principle (or bijection of finite sets of equal size), choosing \(15\) distinct numbers from a set of \(15\) numbers \(\{1, 2, 3, \dots, 15\}\) must exhaust the entire set.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Thus, the tuple \((x_1, x_2, \dots, x_{15})\) is simply a permutation of \((1, 2, 3, \dots, 15)\). In particular, there exists a unique index \(k \in \{1, 2, \dots, 15\}\) such that \(x_k = 1\).</p>
+<p><strong>Step 3: Application</strong><br/>For this index \(k\), the factor \((x_k - 1)\) equals \(1 - 1 = 0\). Since one factor in the product \((x_1 - 1)(x_2 - 1) \dots (x_{15} - 1)\) is zero, the entire product equals \(0\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the value of the product is 0 (zero).</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>\(15\)টি উপাদানের সেট \(\{1, 2, 3, \dots, 15\}\) থেকে \(15\)টি ভিন্ন সংখ্যা নিলে সেটটির প্রতিটি সংখ্যাই নির্বাচিত হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>সুতরাং \((x_1, x_2, \dots, x_{15})\) হলো \((1, 2, 3, \dots, 15)\)-এর একটি বিন্যাস মাত্র। অর্থাৎ অবশ্যই একটি সূচক \(k \in \{1, 2, \dots, 15\}\) থাকবে যার জন্য \(x_k = 1\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>এই \(k\)-এর জন্য উৎপাদক \((x_k - 1) = 1 - 1 = 0\)। যেহেতু গুণফলের একটি উৎপাদক শূন্য, তাই সম্পূর্ণ গুণফলটিই শূন্য হবে।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, গুণফলটির মান 0 (শূন্য)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>always \(\leq 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>always even</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>always odd</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q47 - Continuity using greatest integer of negative square</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \([x]\) denote the greatest integer less than or equal to \(x\). Then the value of \(\alpha\) for which the function</p><p>\[f(x) = \begin{cases} \frac{\sin[-x^2]}{[-x^2]}, & x \neq 0 \\ \alpha, & x = 0 \end{cases} \text{ is continuous at } x = 0 \text{ is}\]</p><hr/><p>\([x]\) হল \(x\) অপেক্ষা ছোট বা সমান সর্ববৃহৎ পূর্ণ সংখ্যা।</p><p>\[f(x) = \begin{cases} \frac{\sin[-x^2]}{[-x^2]}, & x \neq 0 \\ \alpha, & x = 0 \end{cases}\]</p><p>\(x = 0\) বিন্দুতে সন্তত হবে যদি \(\alpha =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{\sin[-x^2]}{[-x^2]}\) for \(x \neq 0\), and \(f(0) = \alpha\), where \([t]\) is the greatest integer \(\leq t\). The function \(f\) is continuous at \(x = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For continuity at \(x = 0\), we examine \(x\) in a punctured neighborhood \(0 < |x| < 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f\) is continuous at \(x = 0\) if and only if \(\lim_{x \to 0} f(x) = f(0)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>When \(0 < |x| < 1\), we have \(0 < x^2 < 1\), so \(-1 < -x^2 < 0\).<br/>By definition of the greatest integer function, \([-x^2] = -1\) for all \(0 < |x| < 1\).<br/>Therefore, for \(0 < |x| < 1\):<br/>\(f(x) = \frac{\sin(-1)}{-1} = \frac{-\sin(1)}{-1} = \sin(1)\).<br/>Taking the limit as \(x \to 0\):<br/>\(\lim_{x \to 0} f(x) = \sin(1)\).<br/>For continuity at \(x = 0\), we need \(\alpha = f(0) = \lim_{x \to 0} f(x) = \sin(1)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x)\) is identically equal to \(\sin(1)\) on \((-1, 0) \cup (0, 1)\), setting \(\alpha = \sin(1)\) makes \(f\) constant and hence continuous at \(x = 0\). Thus, \(\alpha = \sin(1)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(x \neq 0\)-এর জন্য \(f(x) = \frac{\sin[-x^2]}{[-x^2]}\) এবং \(f(0) = \alpha\), যেখানে \([t]\) হলো \(t\) অপেক্ষা ছোট বা সমান সর্ববৃহৎ পূর্ণসংখ্যা। \(x = 0\) বিন্দুতে \(f\) সন্তত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x = 0\)-তে সন্তততা পরীক্ষার জন্য \(0 < |x| < 1\) প্রতিবেশ বিবেচনা করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x = 0\) বিন্দুতে \(f\) সন্তত হবে যদি এবং কেবল যদি \(\lim_{x \to 0} f(x) = f(0)\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(0 < |x| < 1\) হলে \(0 < x^2 < 1\), অর্থাৎ \(-1 < -x^2 < 0\)।<br/>সুতরাং \(0 < |x| < 1\)-এর জন্য \([-x^2] = -1\)।<br/>তাহলে \(f(x) = \frac{\sin(-1)}{-1} = \frac{-\sin(1)}{-1} = \sin(1)\)।<br/>সুতরাং \(\lim_{x \to 0} f(x) = \sin(1)\) এবং সন্তততার শর্তানুযায়ী \(\alpha = \sin(1)\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\((-1, 0) \cup (0, 1)\) অন্তরালে \(f(x) = \sin(1)\) হওয়ায় \(\alpha = \sin(1)\) হলে \(x = 0\)-তে \(f\) সন্তত হয়। অতএব, \(\alpha = \sin(1)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = \sin(-1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\alpha = \sin(1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q48 - Kinematics parameters from distance-time relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle starts moving from rest from a fixed point in a fixed direction. The distance \(s\) from the fixed point at a time \(t\) is given by \(s = t^2 + at - b + 17\), where \(a, b\) are real numbers. If the particle comes to rest after 5 sec at a distance of \(s = 25\) units from the fixed point, then values of \(a\) and \(b\) are respectively</p><hr/><p>একটি কণা একটি নির্দিষ্ট বিন্দুতে স্থিতাবস্থা থেকে একটি নির্দিষ্ট দিকে যাত্রা শুরু করে। কণাটির \(t\) সময়ে ওই নির্দিষ্ট বিন্দু থেকে দূরত্ব \(s\) এবং \(s = t^2 + at - b + 17\); \(a, b\) বাস্তব সংখ্যা। কণাটি যদি আবার স্থিতাবস্থায় আসে 5 sec পরে \(s = 25\) একক দূরত্বে (প্রারম্ভিক বিন্দু থেকে) তবে \(a\) এবং \(b\) -র মান হল যথাক্রমে হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The position of the particle at time \(t\) is \(s = t^2 + at - b + 17\). At \(t = 5\text{ s}\), the particle comes to rest (\(v = 0\)) at \(s = 25\text{ units}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Velocity is the first derivative of distance with respect to time: \(v(t) = \frac{ds}{dt}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(v(t) = \frac{ds}{dt} = 0\) when the particle is at rest.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(s(t) = t^2 + at - b + 17\) with respect to \(t\):<br/>\(v(t) = \frac{ds}{dt} = 2t + a\).<br/>Since the particle comes to rest at \(t = 5\text{ s}\):<br/>\(v(5) = 2(5) + a = 0 \implies 10 + a = 0 \implies a = -10\).<br/>Next, using \(s = 25\) at \(t = 5\text{ s}\):<br/>\(25 = (5)^2 + a(5) - b + 17\)<br/>\(\implies 25 = 25 + (-10)(5) - b + 17\)<br/>\(\implies 25 = 25 - 50 - b + 17 \implies 25 = -8 - b \implies b = -33\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(a = -10\) and \(b = -33\) gives \(s(t) = t^2 - 10t + 50\), so \(s(5) = 25 - 50 + 50 = 25\) and \(v(5) = 10 - 10 = 0\). Thus, the values of \(a\) and \(b\) are \(-10\) and \(-33\), respectively.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(t\) সময়ে কণাটির দূরত্ব \(s = t^2 + at - b + 17\)। \(t = 5\text{ sec}\) সময়ে কণাটি \(s = 25\) একক দূরত্বে স্থিতাবস্থায় আসে (\(v = 0\))।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সময়ের সাপেক্ষে দূরত্বের প্রথম অবকলজ হলো বেগ: \(v(t) = \frac{ds}{dt}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কণাটি স্থিতাবস্থায় থাকলে \(v(t) = \frac{ds}{dt} = 0\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(s(t) = t^2 + at - b + 17\)-কে \(t\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(v(t) = \frac{ds}{dt} = 2t + a\)।<br/>\(t = 5\text{ sec}\) সময়ে \(v(5) = 0\) হওয়ায়:<br/>\(2(5) + a = 0 \implies a = -10\)।<br/>এখন \(t = 5\) সময়ে \(s = 25\) বসিয়ে পাই:<br/>\(25 = 5^2 + (-10)(5) - b + 17 \implies 25 = 25 - 50 - b + 17 \implies 25 = -8 - b \implies b = -33\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = -10\) ও \(b = -33\) বসালে \(s(5) = 25\) এবং \(v(5) = 0\) সিদ্ধ হয়। অতএব, \(a\) এবং \(b\)-এর মান যথাক্রমে \(-10, -33\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>10, -33</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>-10, -33</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-8, 33</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-10, 33</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q49 - Limit of sum via definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\[\lim_{n \rightarrow \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} =\]</p><hr/><p>\[\lim_{n \rightarrow \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\lim_{n \to \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We rewrite the expression as a Riemann sum on the interval \([0, 1]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a continuous function \(f\) on \([0, 1]\), \(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{n-1} f\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factor out \(n\sqrt{n} = n \cdot n^{1/2}\):<br/>\(\frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} = \frac{1}{n} \sum_{k=1}^{n-1} \sqrt{\frac{k}{n}}\).<br/>Taking the limit as \(n \to \infty\) and converting to a definite integral:<br/>\(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{n-1} \sqrt{\frac{k}{n}} = \int_0^1 \sqrt{x}\,dx = \int_0^1 x^{1/2}\,dx = \left[\frac{x^{3/2}}{3/2}\right]_0^1 = \frac{2}{3}(1 - 0) = \frac{2}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(x^{1/2}\) is continuous and bounded on \([0, 1]\), the Riemann sum converges to \(\frac{2}{3}\). Thus, the limit is \(\frac{2}{3}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\lim_{n \to \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>রাশিটিকে \([0, 1]\) অন্তরালে একটি রিমান সমষ্টি হিসেবে প্রকাশ করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\([0, 1]\)-এ সন্তত অপেক্ষক \(f\)-এর জন্য \(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{n-1} f\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>রাশিটিকে সাজিয়ে পাই:<br/>\(\frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} = \frac{1}{n} \sum_{k=1}^{n-1} \sqrt{\frac{k}{n}}\)।<br/>\(n \to \infty\) সীমা নিয়ে নির্দিষ্ট সমাকলে রূপান্তর করে পাই:<br/>\(\int_0^1 \sqrt{x}\,dx = \left[\frac{2}{3}x^{3/2}\right]_0^1 = \frac{2}{3}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x^{1/2}\) অপেক্ষকটি \([0, 1]\)-এ সন্তত হওয়ায় রিমান সমষ্টি \(\frac{2}{3}\)-তে অভিসারী হয়। অতএব, নির্ণেয় সীমা \(\frac{2}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q50 - Finding parameters from finite exponential-logarithmic limit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\lim_{x \rightarrow 0} \frac{axe^x - b \log(1+x)}{x^2} = 3\) then the values of \(a, b\) are respectively</p><hr/><p>যদি \(\lim_{x \rightarrow 0} \frac{axe^x - b \log(1+x)}{x^2} = 3\) হয় তবে \(a\) এবং \(b\) -র মান হবে যথাক্রমে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\lim_{x \to 0} \frac{axe^x - b\log(1+x)}{x^2} = 3\), where \(a, b \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\log(1+x)\) denotes the natural logarithm \(\ln(1+x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maclaurin series expansions around \(x = 0\):<br/>\(e^x = 1 + x + \frac{x^2}{2!} + O(x^3)\) and \(\log(1+x) = x - \frac{x^2}{2} + O(x^3)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expand the numerator:<br/>\(axe^x - b\log(1+x) = ax\left(1 + x + O(x^2)\right) - b\left(x - \frac{x^2}{2} + O(x^3)\right)\)<br/>\(= (a - b)x + \left(a + \frac{b}{2}\right)x^2 + O(x^3)\).<br/>Dividing by \(x^2\):<br/>\(\frac{axe^x - b\log(1+x)}{x^2} = \frac{a - b}{x} + \left(a + \frac{b}{2}\right) + O(x)\).<br/>For the limit as \(x \to 0\) to be finite, the coefficient of \(\frac{1}{x}\) must vanish:<br/>\(a - b = 0 \implies a = b\).<br/>Then the limit equals:<br/>\(a + \frac{b}{2} = 3 \implies a + \frac{a}{2} = 3 \implies \frac{3a}{2} = 3 \implies a = 2\),<br/>and consequently \(b = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = 2, b = 2\), the numerator is \(2x(1+x+\dots) - 2(x - x^2/2 + \dots) = 3x^2 + O(x^3)\), whose ratio to \(x^2\) approaches \(3\). Thus, \(a = 2\) and \(b = 2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>প্রদত্ত সীমা \(\lim_{x \to 0} \frac{axe^x - b\log(1+x)}{x^2} = 3\), যেখানে \(a, b \in \mathbb{R}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(\log(1+x)\) বলতে স্বাভাবিক লগারিদম \(\ln(1+x)\) বোঝায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x = 0\)-এর চারপাশে ম্যাকলরিন ধারা:<br/>\(e^x = 1 + x + \frac{x^2}{2!} + O(x^3)\) এবং \(\log(1+x) = x - \frac{x^2}{2} + O(x^3)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>লবটি বিস্তৃত করে পাই:<br/>\(axe^x - b\log(1+x) = (a - b)x + \left(a + \frac{b}{2}\right)x^2 + O(x^3)\)।<br/>\(x^2\) দিয়ে ভাগ করে পাই:<br/>\(\frac{axe^x - b\log(1+x)}{x^2} = \frac{a - b}{x} + \left(a + \frac{b}{2}\right) + O(x)\)।<br/>\(x \to 0\)-তে সীমা সসীম হওয়ার জন্য \(\frac{1}{x}\)-এর সহগ শূন্য হতে হবে:<br/>\(a - b = 0 \implies a = b\)।<br/>তাহলে সীমাটির মান হয়:<br/>\(a + \frac{b}{2} = 3 \implies \frac{3a}{2} = 3 \implies a = 2\), এবং \(b = 2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 2, b = 2\) বসালে সীমার মান \(3\) পাওয়া যায়। অতএব, \(a\) এবং \(b\)-এর মান যথাক্রমে \(2, 2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2, 2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1, 2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2, 1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2, 0</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q51 - Area bounded by two absolute value graphs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Area of the region bounded by \(y = |x|\) and \(y = -|x| + 2\) is</p><hr/><p>\(y = |x|\) এবং \(y = -|x| + 2\) দ্বারা সীমাবদ্ধ অঞ্চলের ক্ষেত্রফল হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region is bounded by the two curves \(y = |x|\) and \(y = -|x| + 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both functions are even, so the bounded region is symmetric about the \(y\)-axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area bounded between \(y_{\text{upper}}\) and \(y_{\text{lower}}\) from \(x = -a\) to \(x = a\) for even functions is \(2\int_0^a (y_{\text{upper}} - y_{\text{lower}})\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection:<br/>\(|x| = -|x| + 2 \implies 2|x| = 2 \implies |x| = 1 \implies x = \pm 1\).<br/>For \(x \in [-1, 1]\), \(-|x| + 2 \geq |x|\).<br/>Using symmetry about the \(y\)-axis (for \(x \geq 0\), \(|x| = x\)):<br/>\(\text{Area} = 2\int_0^1 \bigl((-x + 2) - x\bigr)\,dx = 2\int_0^1 (2 - 2x)\,dx\)<br/>\(= 2\left[2x - x^2\right]_0^1 = 2(2 - 1) = 2\text{ sq. units}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, the region is a square with vertices \((0, 0), (1, 1), (0, 2), (-1, 1)\) and diagonals of length \(2\) along \(x = 0\) and \(y = 1\), so its area is \(\frac{1}{2} \times 2 \times 2 = 2\text{ sq. units}\). Thus, the area is 2 sq. units.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>ক্ষেত্রটি \(y = |x|\) এবং \(y = -|x| + 2\) রেখা দুটি দ্বারা সীমাবদ্ধ।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>উভয় অপেক্ষকই যুগ্ম হওয়ায় সীমাবদ্ধ অঞ্চলটি \(y\)-অক্ষের সাপেক্ষে প্রতিসম।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যুগ্ম অপেক্ষকের জন্য \(x = -a\) থেকে \(x = a\) পর্যন্ত মধ্যবর্তী ক্ষেত্রফল \(= 2\int_0^a (y_{\text{upper}} - y_{\text{lower}})\,dx\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ছেদবিন্দু নির্ণয় করে পাই:<br/>\(|x| = -|x| + 2 \implies 2|x| = 2 \implies |x| = 1 \implies x = \pm 1\)।<br/>\(x \in [-1, 1]\)-এ \(-|x| + 2 \geq |x|\)।<br/>\(y\)-অক্ষের প্রতিসাম্য ব্যবহার করে (\(x \geq 0\)-এ \(|x| = x\)):<br/>\(\text{ক্ষেত্রফল} = 2\int_0^1 \bigl((-x + 2) - x\bigr)\,dx = 2\int_0^1 (2 - 2x)\,dx = 2\left[2x - x^2\right]_0^1 = 2\text{ বর্গ একক}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>জ্যামিতিকভাবে এটি \((0, 0), (1, 1), (0, 2), (-1, 1)\) শীর্ষবিন্দুবিশিষ্ট একটি বর্গক্ষেত্র যার কর্ণদ্বয়ের দৈর্ঘ্য \(2\), ফলে ক্ষেত্রফল \(\frac{1}{2} \times 2 \times 2 = 2\) বর্গ একক। অতএব, নির্ণেয় ক্ষেত্রফল 2 বর্গ একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4 sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3 sq. units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2 sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1 sq. units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q52 - Progression of divisor counts of integers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(d(n)\) denote the number of divisors of \(n\) including 1 and itself. Then \(d(225)\), \(d(1125)\) and \(d(640)\) are</p><hr/><p>\(d(n)\) হল \(n\) -এর উৎপাদকের সংখ্যা (1 এবং \(n\) সমেত)। তবে \(d(225)\), \(d(1125)\) এবং \(d(640)\) সংখ্যাগুলি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(d(n)\) denotes the total number of positive divisors of \(n\) (including \(1\) and \(n\)). We need to classify the progression formed by \(d(225)\), \(d(1125)\), and \(d(640)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the unique prime factorization of positive integers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}\) where \(p_i\) are distinct primes, then \(d(n) = (a_1 + 1)(a_2 + 1)\cdots(a_k + 1)\). Three numbers \(x, y, z\) are in GP if \(y^2 = xz\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factorize each integer into primes:<br/>1. \(225 = 9 \times 25 = 3^2 \times 5^2 \implies d(225) = (2 + 1)(2 + 1) = 3 \times 3 = 9\).<br/>2. \(1125 = 9 \times 125 = 3^2 \times 5^3 \implies d(1125) = (2 + 1)(3 + 1) = 3 \times 4 = 12\).<br/>3. \(640 = 128 \times 5 = 2^7 \times 5^1 \implies d(640) = (7 + 1)(1 + 1) = 8 \times 2 = 16\).<br/>Checking the relation among \(9, 12, 16\):<br/>\(12^2 = 144\) and \(9 \times 16 = 144\), so \(12^2 = 9 \times 16\) (with common ratio \(\frac{12}{9} = \frac{16}{12} = \frac{4}{3}\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the ratio between consecutive terms is constant (\(\frac{4}{3}\)), the three numbers \(9, 12, 16\) are in GP.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(d(n)\) হলো \(1\) এবং \(n\) সমেত \(n\)-এর মোট ধনাত্মক উৎপাদকের সংখ্যা। \(d(225)\), \(d(1125)\) এবং \(d(640)\) সংখ্যা তিনটি কোন প্রগতিতে আছে তা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধনাত্মক পূর্ণসংখ্যার মৌলিক উৎপাদকে বিশ্লেষণ পদ্ধতি ব্যবহার করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}\) হলে \(d(n) = (a_1 + 1)(a_2 + 1)\cdots(a_k + 1)\)। তিনটি সংখ্যা \(x, y, z\) গুণোত্তর প্রগতিতে (GP) থাকে যদি \(y^2 = xz\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রতিটি সংখ্যাকে মৌলিক উৎপাদকে বিশ্লেষণ করে পাই:<br/>১. \(225 = 3^2 \times 5^2 \implies d(225) = (2 + 1)(2 + 1) = 9\)।<br/>২. \(1125 = 3^2 \times 5^3 \implies d(1125) = (2 + 1)(3 + 1) = 12\)।<br/>৩. \(640 = 2^7 \times 5^1 \implies d(640) = (7 + 1)(1 + 1) = 16\)।<br/>\(9, 12, 16\)-এর মধ্যে সম্পর্ক যাচাই করে পাই:<br/>\(12^2 = 144 = 9 \times 16\) (সাধারণ অনুপাত \(\frac{4}{3}\))।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>পরপর পদগুলোর অনুপাত ধ্রুবক (\(\frac{4}{3}\)) হওয়ায় সংখ্যা তিনটি গুণোত্তর প্রগতিতে (GP) থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in AP</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in HP</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>in GP</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>consecutive integers</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q53 - Condition for real solution of inverse sine equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The trigonometric equation \(\sin^{-1} x = 2\sin^{-1} 2a\) has a real solution if</p><hr/><p>\(\sin^{-1} x = 2\sin^{-1} 2a\) সমীকরণের বাস্তব বীজ থাকবে যদি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation \(\sin^{-1} x = 2\sin^{-1}(2a)\) must have a real solution \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the principal domain \([-1, 1]\) and principal range \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) of the \(\sin^{-1}\) function.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(\sin^{-1} u\) to be defined, \(|u| \leq 1\), and its output lies in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). An equation \(\sin^{-1} x = \theta\) has a real solution \(x \in [-1, 1]\) if and only if \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(\sin^{-1}(2a)\) to be real-valued: \(|2a| \leq 1 \implies |a| \leq \frac{1}{2}\).<br/>2. For \(\sin^{-1} x = 2\sin^{-1}(2a)\) to have a solution \(x \in [-1, 1]\), the right-hand side must lie in the range of \(\sin^{-1} x\):<br/>\(-\frac{\pi}{2} \leq 2\sin^{-1}(2a) \leq \frac{\pi}{2}\)<br/>\(\implies -\frac{\pi}{4} \leq \sin^{-1}(2a) \leq \frac{\pi}{4}\).<br/>Since \(\sin\) is strictly increasing on \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), taking the sine of all parts gives:<br/>\(-\frac{1}{\sqrt{2}} \leq 2a \leq \frac{1}{\sqrt{2}} \implies |2a| \leq \frac{1}{\sqrt{2}} \implies |a| \leq \frac{1}{2\sqrt{2}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(\frac{1}{2\sqrt{2}} < \frac{1}{2}\), so \(|a| \leq \frac{1}{2\sqrt{2}}\) automatically satisfies the domain condition \(|a| \leq \frac{1}{2}\). For \(a = \frac{1}{2\sqrt{2}}\), \(2\sin^{-1}\left(\frac{1}{\sqrt{2}}\right) = \frac{\pi}{2} = \sin^{-1}(1)\). Thus, the condition is \(|a| \leq \frac{1}{2\sqrt{2}}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\sin^{-1} x = 2\sin^{-1}(2a)\) সমীকরণটির একটি বাস্তব সমাধান \(x \in \mathbb{R}\) থাকতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\sin^{-1}\) অপেক্ষকের মুখ্য ডোমেইন \([-1, 1]\) এবং মুখ্য প্রসার \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) ব্যবহার করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\sin^{-1} u\) সংজ্ঞায়িত হওয়ার শর্ত \(|u| \leq 1\)। \(\sin^{-1} x = \theta\) সমীকরণের বাস্তব সমাধান \(x \in [-1, 1]\) থাকবে যদি এবং কেবল যদি \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. \(\sin^{-1}(2a)\) বাস্তব হওয়ার শর্ত: \(|2a| \leq 1 \implies |a| \leq \frac{1}{2}\)।<br/>২. সমীকরণটির বাস্তব বীজ থাকার জন্য ডানপক্ষকে \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) অন্তরালে থাকতে হবে:<br/>\(-\frac{\pi}{2} \leq 2\sin^{-1}(2a) \leq \frac{\pi}{2} \implies -\frac{\pi}{4} \leq \sin^{-1}(2a) \leq \frac{\pi}{4}\)।<br/>যেহেতু \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)-এ \(\sin\) বর্ধিষ্ণু, তাই:<br/>\(-\frac{1}{\sqrt{2}} \leq 2a \leq \frac{1}{\sqrt{2}} \implies |a| \leq \frac{1}{2\sqrt{2}}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\frac{1}{2\sqrt{2}} < \frac{1}{2}\), তাই \(|a| \leq \frac{1}{2\sqrt{2}}\) হলে উভয় শর্তই সিদ্ধ হয়। অতএব, নির্ণেয় শর্ত হলো \(|a| \leq \frac{1}{2\sqrt{2}}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|a| > \frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2\sqrt{2}} < |a| < \frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|a| > \frac{1}{2\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(|a| \leq \frac{1}{2\sqrt{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q54 - Product of all roots of quartic with complex roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(2 + i\) and \(\sqrt{5} - 2i\) are the roots of the equation \((x^2 + ax + b)(x^2 + cx + d) = 0\), where \(a, b, c, d\) are real constants, then product of all roots of the equation is</p><hr/><p>\((x^2 + ax + b)(x^2 + cx + d) = 0\) সমীকরণে \(a, b, c, d\) বাস্তব ধ্রুবক। যদি এই সমীকরণে \(2 + i\), \(\sqrt{5} - 2i\) দুটি বীজ হয়, তবে ঐ সমীকরণের সমুদয় বীজগুলির গুণফল হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation \((x^2 + ax + b)(x^2 + cx + d) = 0\) has real constants \(a, b, c, d\), and two of its roots are \(2 + i\) and \(\sqrt{5} - 2i\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a, b, c, d \in \mathbb{R}\), each quadratic factor has real coefficients.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Complex roots of a polynomial equation with real coefficients occur in conjugate pairs: if \(\alpha + i\beta\) (\(\beta \neq 0\)) is a root, then \(\alpha - i\beta\) is also a root of the same quadratic factor.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(2 + i\) is a root of one quadratic factor with real coefficients, its conjugate \(2 - i\) must also be a root of that factor.<br/>Similarly, since \(\sqrt{5} - 2i\) is a root of the other quadratic factor (as its real and imaginary parts differ from \(2 \pm i\)), its conjugate \(\sqrt{5} + 2i\) must also be a root.<br/>Therefore, the four roots of the equation are \(2 + i\), \(2 - i\), \(\sqrt{5} - 2i\), and \(\sqrt{5} + 2i\).<br/>Their product is:<br/>\((2 + i)(2 - i)(\sqrt{5} - 2i)(\sqrt{5} + 2i) = \bigl(2^2 - i^2\bigr)\bigl((\sqrt{5})^2 - (2i)^2\bigr)\)<br/>\(= (4 + 1)(5 + 4) = 5 \times 9 = 45\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Here \(b = (2+i)(2-i) = 5\) and \(d = (\sqrt{5}-2i)(\sqrt{5}+2i) = 9\), so the product of all four roots is \(bd = 5 \times 9 = 45\). Thus, the product of all roots is 45.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\((x^2 + ax + b)(x^2 + cx + d) = 0\) সমীকরণে \(a, b, c, d\) বাস্তব ধ্রুবক এবং \(2 + i\) ও \(\sqrt{5} - 2i\) হলো এর দুটি বীজ।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(a, b, c, d \in \mathbb{R}\) হওয়ায় প্রতিটি দ্বিঘাত উৎপাদকের সহগ বাস্তব।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>বাস্তব সহগবিশিষ্ট বহুপদী সমীকরণের জটিল বীজ সর্বদা অনুবন্ধী (conjugate) জোড়ায় থাকে: \(\alpha + i\beta\) (\(\beta \neq 0\)) একটি বীজ হলে \(\alpha - i\beta\)-ও একটি বীজ হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বাস্তব সহগ থাকায় \(2 + i\)-এর অনুবন্ধী \(2 - i\) এবং \(\sqrt{5} - 2i\)-এর অনুবন্ধী \(\sqrt{5} + 2i\) এই সমীকরণের অপর দুটি বীজ হবে।<br/>সুতরাং চারটি বীজের গুণফল:<br/>\((2 + i)(2 - i)(\sqrt{5} - 2i)(\sqrt{5} + 2i) = (4 + 1)(5 + 4) = 5 \times 9 = 45\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>এখানে \(b = 5\) এবং \(d = 9\), ফলে সব বীজের গুণফল \(bd = 45\)। অতএব, নির্ণেয় গুণফল 45।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>40</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9\sqrt{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>45</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>35</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q55 - Remainder of polynomial divided by quadratic factor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(x)\) be a polynomial, which when divided by \(x - 3\) and \(x - 5\) leaves remainders 10 and 6 respectively. If the polynomial is divided by \((x - 3)(x - 5)\) then the remainder is</p><hr/><p>\(P(x)\) একটি বহুপদ রাশি (polynomial) যাকে \(x - 3\) এবং \(x - 5\) দিয়ে ভাগ করলে ভাগশেষ যথাক্রমে 10 এবং 6 হয়। \(P(x)\) -কে \((x - 3)(x - 5)\) দিয়ে ভাগ করলে ভাগশেষ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(x)\) is a polynomial leaving remainder \(10\) when divided by \(x - 3\) and remainder \(6\) when divided by \(x - 5\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the Division Algorithm for polynomials, dividing \(P(x)\) by a degree-\(2\) polynomial \((x - 3)(x - 5)\) yields a remainder \(R(x)\) of degree at most \(1\), so we write \(R(x) = ax + b\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Remainder Theorem, \(P(3) = 10\) and \(P(5) = 6\). Also, \(P(x) = (x - 3)(x - 5)Q(x) + (ax + b)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = 3\) and \(x = 5\) into \(P(x) = (x - 3)(x - 5)Q(x) + ax + b\):<br/>For \(x = 3\): \(P(3) = 0 + 3a + b = 10 \implies 3a + b = 10\).<br/>For \(x = 5\): \(P(5) = 0 + 5a + b = 6 \implies 5a + b = 6\).<br/>Subtracting the first equation from the second:<br/>\((5a + b) - (3a + b) = 6 - 10 \implies 2a = -4 \implies a = -2\).<br/>Substituting \(a = -2\) into \(3a + b = 10\):<br/>\(3(-2) + b = 10 \implies b = 16\).<br/>Therefore, the remainder is \(R(x) = -2x + 16\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 3\), \(-2(3) + 16 = 10\); at \(x = 5\), \(-2(5) + 16 = 6\). Both remainder conditions are satisfied. Thus, the remainder is \(-2x + 16\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(P(x)\) বহুপদ রাশিকে \(x - 3\) এবং \(x - 5\) দ্বারা ভাগ করলে ভাগশেষ যথাক্রমে \(10\) এবং \(6\) থাকে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>২ মাত্রার বহুপদ রাশি \((x - 3)(x - 5)\) দিয়ে ভাগ করলে ভাগশেষ \(R(x)\)-এর মাত্রা অনূর্ধ্ব \(1\) হবে, তাই ধরি \(R(x) = ax + b\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ভাগশেষ উপপাদ্য অনুযায়ী \(P(3) = 10\) এবং \(P(5) = 6\)। এবং \(P(x) = (x - 3)(x - 5)Q(x) + (ax + b)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 3\) এবং \(x = 5\) বসিয়ে পাই:<br/>\(3a + b = 10\) এবং \(5a + b = 6\)।<br/>দ্বিতীয় সমীকরণ থেকে প্রথম সমীকরণ বিয়োগ করে পাই:<br/>\(2a = -4 \implies a = -2\)।<br/>\(3a + b = 10\)-এ \(a = -2\) বসিয়ে পাই:<br/>\(-6 + b = 10 \implies b = 16\)।<br/>অতএব, ভাগশেষ \(R(x) = -2x + 16\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 3\)-এ \(-2(3) + 16 = 10\) এবং \(x = 5\)-এ \(-2(5) + 16 = 6\)। অতএব, নির্ণেয় ভাগশেষ \(-2x + 16\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-2x + 16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>16</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2x - 16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>60</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:polynomials</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q56 - Integrating factor of reducible linear differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The integrating factor of the differential equation</p><p>\[\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0 \text{ is}\]</p><hr/><p>\[\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0\]</p><p>অন্তরকল সমীকরণের সমাকল গুণক (integrating factor) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the first-order differential equation \(\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(1 + y^2 > 0\) for all \(y \in \mathbb{R}\), we can divide the equation by \(1 + y^2\) and substitute \(u = \tan^{-1} y\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a linear differential equation \(\frac{du}{dx} + P(x)u = Q(x)\), the integrating factor is \(\text{I.F.} = e^{\int P(x)\,dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Divide both sides by \(1 + y^2\):<br/>\(\frac{1}{1 + y^2}\frac{dy}{dx} + 3x^2 \tan^{-1} y - x^3 = 0 \implies \frac{1}{1 + y^2}\frac{dy}{dx} + 3x^2 \tan^{-1} y = x^3\).<br/>Let \(u = \tan^{-1} y\). Differentiating with respect to \(x\) gives \(\frac{du}{dx} = \frac{1}{1 + y^2}\frac{dy}{dx}\).<br/>Substituting into the equation:<br/>\(\frac{du}{dx} + (3x^2)u = x^3\).<br/>This is a linear first-order differential equation in \(u\) with \(P(x) = 3x^2\).<br/>Therefore, the integrating factor is:<br/>\(\text{I.F.} = e^{\int 3x^2\,dx} = e^{x^3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Multiplying \(\frac{du}{dx} + 3x^2 u = x^3\) by \(e^{x^3}\) gives \(\frac{d}{dx}(u e^{x^3}) = x^3 e^{x^3}\), an exact derivative. Thus, the integrating factor is \(e^{x^3}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>প্রদত্ত প্রথম ক্রমের অবকল সমীকরণ হলো \(\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল বাস্তব \(y\)-এর জন্য \(1 + y^2 > 0\) হওয়ায় সমীকরণটিকে \(1 + y^2\) দিয়ে ভাগ করে \(u = \tan^{-1} y\) প্রতিস্থাপন করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\frac{du}{dx} + P(x)u = Q(x)\) আকারের রৈখিক অবকল সমীকরণের সমাকল গুণক \(\text{I.F.} = e^{\int P(x)\,dx}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উভয় পক্ষকে \(1 + y^2\) দ্বারা ভাগ করে পাই:<br/>\(\frac{1}{1 + y^2}\frac{dy}{dx} + 3x^2 \tan^{-1} y = x^3\)।<br/>\(u = \tan^{-1} y\) ধরলে \(\frac{du}{dx} = \frac{1}{1 + y^2}\frac{dy}{dx}\), ফলে সমীকরণটি হয়:<br/>\(\frac{du}{dx} + (3x^2)u = x^3\)।<br/>এখানে \(P(x) = 3x^2\), সুতরাং সমাকল গুণক:<br/>\(\text{I.F.} = e^{\int 3x^2\,dx} = e^{x^3}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(e^{x^3}\) দ্বারা গুণ করলে বামপক্ষ \(\frac{d}{dx}(u e^{x^3})\) রূপে পূর্ণ অবকলজ হয়। অতএব, নির্ণেয় সমাকল গুণক \(e^{x^3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{x^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e^{x^3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{3x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{3x^3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q57 - Second-order differential equation satisfied by damped cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = e^{-x} \cos 2x\) then which of the following differential equations is satisfied?</p><hr/><p>\(y = e^{-x} \cos 2x\) নীচের কোন সমীকরণকে সিদ্ধ করে ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the function \(y = e^{-x}\cos 2x\) and need to find the second-order linear differential equation it satisfies.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(y\) is twice differentiable for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the product rule for differentiation: \((uv)' = u'v + uv'\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(y = e^{-x}\cos 2x\) with respect to \(x\):<br/>\(\frac{dy}{dx} = -e^{-x}\cos 2x - 2e^{-x}\sin 2x = -y - 2e^{-x}\sin 2x\).<br/>Hence, \(2e^{-x}\sin 2x = -\left(\frac{dy}{dx} + y\right)\).<br/>Differentiate \(\frac{dy}{dx}\) again with respect to \(x\):<br/>\(\frac{d^2y}{dx^2} = -\frac{dy}{dx} - 2\left(-e^{-x}\sin 2x + 2e^{-x}\cos 2x\right)\)<br/>\(= -\frac{dy}{dx} + 2e^{-x}\sin 2x - 4e^{-x}\cos 2x\).<br/>Substitute \(2e^{-x}\sin 2x = -\left(\frac{dy}{dx} + y\right)\) and \(e^{-x}\cos 2x = y\):<br/>\(\frac{d^2y}{dx^2} = -\frac{dy}{dx} - \left(\frac{dy}{dx} + y\right) - 4y = -2\frac{dy}{dx} - 5y\).<br/>Rearranging gives:<br/>\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The characteristic equation of \(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\) is \(r^2 + 2r + 5 = 0\), whose roots are \(r = -1 \pm 2i\), corresponding to the solution \(e^{-x}\cos 2x\). Thus, the satisfied differential equation is \(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(y = e^{-x}\cos 2x\) অপেক্ষকটি কোন দ্বিতীয় ক্রমের অবকল সমীকরণকে সিদ্ধ করে তা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল \(x \in \mathbb{R}\)-এর জন্য \(y\) দুইবার অবকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>গুণফলের অবকলন সূত্র \((uv)' = u'v + uv'\) ব্যবহার করা হলো।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = e^{-x}\cos 2x\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(\frac{dy}{dx} = -e^{-x}\cos 2x - 2e^{-x}\sin 2x = -y - 2e^{-x}\sin 2x\)।<br/>সুতরাং \(2e^{-x}\sin 2x = -\left(\frac{dy}{dx} + y\right)\)।<br/>পুনরায় \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(\frac{d^2y}{dx^2} = -\frac{dy}{dx} + 2e^{-x}\sin 2x - 4e^{-x}\cos 2x\)<br/>\(= -\frac{dy}{dx} - \left(\frac{dy}{dx} + y\right) - 4y = -2\frac{dy}{dx} - 5y\)।<br/>পক্ষান্তর করে পাই:<br/>\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)-এর সহায়ক সমীকরণ \(r^2 + 2r + 5 = 0\)-এর বীজ \(r = -1 \pm 2i\), যা \(e^{-x}\cos 2x\) সমাধান নির্দেশ করে। অতএব, নির্ণেয় সমীকরণ হলো \(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} + 5\frac{dy}{dx} + 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} - 5\frac{dy}{dx} - 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} - 5y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

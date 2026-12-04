@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q24 - Existence of zero second derivative using Rolles theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be twice continuously differentiable (or \(f''\) exists and is continuous) such that \(f(0) = f(1) = f'(0) = 0\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a function \(f : \mathbb{R} \rightarrow \mathbb{R}\) that is twice continuously differentiable on \(\mathbb{R}\), meaning \(f\), \(f'\), and \(f''\) are continuous everywhere. Additionally, \(f(0) = 0\), \(f(1) = 0\), and \(f'(0) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard real-valued calculus conventions apply on the closed and open intervals within \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Rolle's Theorem, if a function \(g\) is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(g(a) = g(b)\), then there exists at least one point \(c \in (a, b)\) such that \(g'(c) = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, apply Rolle's Theorem to \(f\) on the interval \([0, 1]\). Since \(f\) is continuous on \([0, 1]\), differentiable on \((0, 1)\), and \(f(0) = f(1) = 0\), there exists \(c_1 \in (0, 1)\) such that:<br/>\[f'(c_1) = 0\]<br/>Next, consider \(f'\) on the interval \([0, c_1]\). Since \(f\) is twice continuously differentiable, \(f'\) is continuous on \([0, c_1]\) and differentiable on \((0, c_1)\). Moreover, \(f'(0) = 0\) and \(f'(c_1) = 0\). Applying Rolle's Theorem to \(f'\) on \([0, c_1]\), there exists \(c \in (0, c_1) \subset \mathbb{R}\) such that:<br/>\[f''(c) = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For example, \(f(x) = x^2(x - 1)\) satisfies \(f(0) = f(1) = f'(0) = 0\), and \(f''(x) = 6x - 2\) vanishes at \(c = \frac{1}{3} \in (0, 1)\). Thus, \(f''(c) = 0\) for some \(c \in \mathbb{R}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f''(c) = 0\) for some \(c \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>there is no point for which \(f''(x) = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at all points \(f''(x) &gt; 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at all points \(f''(x) &lt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q25 - Number of real roots of an odd degree polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x^{13} + x^{11} + x^9 + x^7 + x^5 + x^3 + x + 12\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial function \(f(x) = x^{13} + x^{11} + x^9 + x^7 + x^5 + x^3 + x + 12\) defined for \(x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The polynomial has real coefficients and is continuous and differentiable on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>An odd-degree polynomial with real coefficients takes both negative and positive values as \(x \to -\infty\) and \(x \to +\infty\), so by the Intermediate Value Theorem it has at least one real root. Furthermore, if \(f'(x) &gt; 0\) for all \(x \in \mathbb{R}\), then \(f\) is strictly increasing and can have at most one real root.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the degree of \(f(x)\) is \(13\) (odd) and the leading coefficient is \(1 &gt; 0\):<br/>\[\lim_{x \to -\infty} f(x) = -\infty \quad \text{and} \quad \lim_{x \to +\infty} f(x) = +\infty\]<br/>By the Intermediate Value Theorem, \(f(x) = 0\) has at least one real root.<br/>Now differentiate \(f(x)\) with respect to \(x\):<br/>\[f'(x) = 13x^{12} + 11x^{10} + 9x^8 + 7x^6 + 5x^4 + 3x^2 + 1\]<br/>Since every power of \(x\) in \(f'(x)\) is even, each term \(c_k x^{2k} \ge 0\) for all \(x \in \mathbb{R}\). Adding the constant term \(1\) gives:<br/>\[f'(x) \ge 1 &gt; 0 \quad \forall \, x \in \mathbb{R}\]<br/>Therefore, \(f(x)\) is strictly increasing on \(\mathbb{R}\), meaning it can intersect the \(x\)-axis at most once.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Combining existence (at least one real root) and uniqueness (at most one real root), \(f(x)\) has exactly one real root.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) has 13 non-zero real roots.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x)\) has exactly one real root.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) has exactly one pair of imaginary roots.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) has no real root.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:monotonicity</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q26 - Second order differential relation from inverse cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\cos^{-1}\left(\frac{y}{b}\right) = \log\left(\frac{x}{n}\right)^n\). Then</p><p>(Here \(y_2 \equiv \frac{d^2y}{dx^2}, y_1 \equiv \frac{dy}{dx}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\cos^{-1}\left(\frac{y}{b}\right) = \log\left(\frac{x}{n}\right)^n\), where \(y_1 = \frac{dy}{dx}\) and \(y_2 = \frac{d^2y}{dx^2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(b \neq 0\), \(x &gt; 0\), \(n \neq 0\), and \(|y| &lt; |b|\) so that the derivatives are well-defined. Here \(\log\) denotes the natural logarithm.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using logarithm properties, \(\log\left(\frac{x}{n}\right)^n = n\log\left(\frac{x}{n}\right)\). Also, \(\frac{d}{du}(\cos^{-1} u) = -\frac{1}{\sqrt{1 - u^2}}\) and \(\frac{d}{dx}\log\left(\frac{x}{n}\right) = \frac{1}{x}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the given equation as:<br/>\[\cos^{-1}\left(\frac{y}{b}\right) = n\log\left(\frac{x}{n}\right)\]<br/>Differentiating both sides with respect to \(x\):<br/>\[-\frac{1}{\sqrt{1 - \frac{y^2}{b^2}}} \cdot \frac{y_1}{b} = \frac{n}{x}\]<br/>Simplifying the left-hand side:<br/>\[-\frac{y_1}{\sqrt{b^2 - y^2}} = \frac{n}{x} \implies x y_1 = -n\sqrt{b^2 - y^2}\]<br/>Squaring both sides gives:<br/>\[x^2 y_1^2 = n^2(b^2 - y^2)\]<br/>Differentiating both sides with respect to \(x\):<br/>\[2x y_1^2 + x^2(2 y_1 y_2) = n^2(-2y y_1)\]<br/>Dividing through by \(2y_1\) (for \(y_1 \neq 0\), and extending by continuity):<br/>\[x y_1 + x^2 y_2 = -n^2 y\]<br/>Rearranging the terms yields:<br/>\[x^2 y_2 + x y_1 + n^2 y = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All terms match standard Euler-Cauchy form with constant \(n^2\). Therefore, the correct relation is \(x^2 y_2 + x y_1 + n^2 y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2y_2 + xy_1 + n^2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(xy_2 - xy_1 + 2n^2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2y_2 + 3xy_1 - n^2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(xy_2 + 5xy_1 - 3y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:higher-order-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q27 - Monotonicity of symmetric function with negative second derivative</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\varphi(x) = f(x) + f(1-x)\) and \(f''(x) &lt; 0\) in \([0, 1]\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\varphi(x) = f(x) + f(1 - x)\) on \([0, 1]\), and \(f''(x) &lt; 0\) for all \(x \in [0, 1]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f''\) exists on \([0, 1]\), \(f'\) is continuous and differentiable on \([0, 1]\). Also, if \(x \in [0, 1]\), then \(1 - x \in [0, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A differentiable function \(\varphi\) is monotonic increasing on an interval if \(\varphi'(x) \ge 0\) there, and monotonic decreasing if \(\varphi'(x) \le 0\) there. If \(\varphi''(x) &lt; 0\), then \(\varphi'(x)\) is strictly decreasing.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(\varphi(x)\) with respect to \(x\):<br/>\[\varphi'(x) = f'(x) - f'(1 - x)\]<br/>At \(x = \frac{1}{2}\), we obtain:<br/>\[\varphi'\left(\frac{1}{2}\right) = f'\left(\frac{1}{2}\right) - f'\left(\frac{1}{2}\right) = 0\]<br/>Differentiating \(\varphi'(x)\) again gives:<br/>\[\varphi''(x) = f''(x) + f''(1 - x)\]<br/>Since \(f''(t) &lt; 0\) for all \(t \in [0, 1]\), both \(f''(x) &lt; 0\) and \(f''(1 - x) &lt; 0\) for \(x \in [0, 1]\). Hence:<br/>\[\varphi''(x) &lt; 0 \quad \forall \, x \in [0, 1]\]<br/>This implies \(\varphi'(x)\) is strictly decreasing on \([0, 1]\). Since \(\varphi'\left(\frac{1}{2}\right) = 0\):<br/>- For \(x \in \left[0, \frac{1}{2}\right]\), \(\varphi'(x) \ge \varphi'\left(\frac{1}{2}\right) = 0\), so \(\varphi\) is monotonic increasing in \(\left[0, \frac{1}{2}\right]\).<br/>- For \(x \in \left[\frac{1}{2}, 1\right]\), \(\varphi'(x) \le \varphi'\left(\frac{1}{2}\right) = 0\), so \(\varphi\) is monotonic decreasing in \(\left[\frac{1}{2}, 1\right]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(f(x) = -x^2\) (where \(f''(x) = -2 &lt; 0\)) gives \(\varphi(x) = -x^2 - (1-x)^2 = -2x^2 + 2x - 1\), which increases on \(\left[0, \frac{1}{2}\right]\) and decreases on \(\left[\frac{1}{2}, 1\right]\). Thus, \(\varphi\) is monotonic increasing in \(\left[0, \frac{1}{2}\right]\) and monotonic decreasing in \(\left[\frac{1}{2}, 1\right]\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\varphi\) is monotonic increasing in \(\left[0, \frac{1}{2}\right]\) and monotonic decreasing in \(\left[\frac{1}{2}, 1\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\varphi\) is monotonic increasing in \(\left[\frac{1}{2}, 1\right]\) and monotonic decreasing in \(\left[0, \frac{1}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\varphi\) is neither increasing nor decreasing in any sub interval of \([0, 1]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\varphi\) is increasing in \([0, 1]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:monotonicity</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q28 - Indefinite integral involving product of functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\[\int \frac{f(x)\varphi'(x)+\varphi(x)f'(x)}{(f(x)\varphi(x)+1)\sqrt{f(x)\varphi(x)-1}}\,dx =\]</p><p>Where \(c\) is the constant of integration.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the indefinite integral:<br/>\[I = \int \frac{f(x)\varphi'(x)+\varphi(x)f'(x)}{(f(x)\varphi(x)+1)\sqrt{f(x)\varphi(x)-1}}\,dx\]</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(f(x)\varphi(x) &gt; 1\) on the domain of integration so that \(\sqrt{f(x)\varphi(x) - 1} &gt; 0\) is real and non-zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Product rule: \(\frac{d}{dx}[f(x)\varphi(x)] = f(x)\varphi'(x) + \varphi(x)f'(x)\).<br/>Standard integral: \(\int \frac{dt}{t^2 + a^2} = \frac{1}{a}\tan^{-1}\left(\frac{t}{a}\right) + c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = f(x)\varphi(x)\). Then \(du = [f(x)\varphi'(x) + \varphi(x)f'(x)]\,dx\). The integral becomes:<br/>\[I = \int \frac{du}{(u + 1)\sqrt{u - 1}}\]<br/>Now substitute \(t = \sqrt{u - 1}\), so that \(t^2 = u - 1\), \(u + 1 = t^2 + 2\), and \(du = 2t\,dt\):<br/>\[I = \int \frac{2t\,dt}{(t^2 + 2)t} = 2\int \frac{dt}{t^2 + (\sqrt{2})^2}\]<br/>Evaluating the standard arctangent integral:<br/>\[I = 2 \cdot \frac{1}{\sqrt{2}}\tan^{-1}\left(\frac{t}{\sqrt{2}}\right) + c = \sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x) - 1}{2}} + c\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\sqrt{2}\tan^{-1}\sqrt{\frac{u - 1}{2}}\) with respect to \(u\) gives \(\frac{\sqrt{2}}{1 + \frac{u-1}{2}} \cdot \frac{1}{2\sqrt{2}\sqrt{u-1}} = \frac{1}{(u+1)\sqrt{u-1}}\), confirming the result. Thus, the integral equals \(\sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x)-1}{2}} + c\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sin^{-1}\sqrt{\frac{f(x)}{\varphi(x)}}+c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos^{-1}\sqrt{(f(x))^2-(\varphi(x))^2}+c\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x)-1}{2}}+c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x)+1}{2}}+c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:indefinite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q29 - Sum of definite integrals of odd sine power</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\sum_{n=1}^{10}\int_{-2n-1}^{-2n}\sin^{27}x\,dx+\sum_{n=1}^{10}\int_{2n}^{2n+1}\sin^{27}x\,dx\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the sum:<br/>\[S = \sum_{n=1}^{10}\int_{-2n-1}^{-2n}\sin^{27}x\,dx+\sum_{n=1}^{10}\int_{2n}^{2n+1}\sin^{27}x\,dx\]</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand \(\sin^{27}x\) is continuous on \(\mathbb{R}\) and is an odd function because \(\sin(-x) = -\sin(x)\) and \(27\) is an odd integer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Substitution in definite integrals: if \(x = -t\), then \(dx = -dt\) and \(\int_a^b g(x)\,dx = -\int_{-a}^{-b} g(-t)\,dt = \int_{-b}^{-a} g(-t)\,dt\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For each integer \(n \in \{1, 2, \dots, 10\}\), consider the integral in the first sum:<br/>\[I_n = \int_{-2n-1}^{-2n}\sin^{27}x\,dx\]<br/>Substitute \(x = -t\), so \(dx = -dt\). When \(x = -2n - 1\), \(t = 2n + 1\); when \(x = -2n\), \(t = 2n\). Using \(\sin^{27}(-t) = -\sin^{27}(t)\):<br/>\[I_n = \int_{2n+1}^{2n} (-\sin^{27}t)(-dt) = \int_{2n+1}^{2n} \sin^{27}t\,dt = -\int_{2n}^{2n+1} \sin^{27}t\,dt\]<br/>Adding the corresponding term from the second sum:<br/>\[\int_{-2n-1}^{-2n}\sin^{27}x\,dx + \int_{2n}^{2n+1}\sin^{27}x\,dx = -\int_{2n}^{2n+1}\sin^{27}x\,dx + \int_{2n}^{2n+1}\sin^{27}x\,dx = 0\]<br/>Summing over \(n = 1\) to \(10\) gives \(S = \sum_{n=1}^{10} 0 = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the integration intervals are symmetric about \(0\) and the integrand is odd, the total integral over the union of symmetric intervals is \(0\). Thus, the value is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(27\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(54\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-54\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q30 - Definite integral of greatest integer of x squared</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\int_{0}^{2}[x^2]\,dx\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral \(\int_{0}^{2}[x^2]\,dx\), where \([\,\cdot\,]\) denotes the greatest integer function (floor function).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in [0, 2]\), \(x^2\) increases monotonically from \(0\) to \(4\). The greatest integer \([x^2]\) is piecewise constant and jumps at points where \(x^2\) is an integer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Additivity of definite integrals: \(\int_a^b f(x)\,dx = \sum_{k} \int_{x_k}^{x_{k+1}} f(x)\,dx\). Finite jump discontinuities do not affect the value of the Riemann integral.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Partition \([0, 2]\) at the points where \(x^2 = 1, 2, 3\), namely \(x = 1, \sqrt{2}, \sqrt{3}\):<br/>- For \(x \in [0, 1)\), \(0 \le x^2 &lt; 1 \implies [x^2] = 0\).<br/>- For \(x \in [1, \sqrt{2})\), \(1 \le x^2 &lt; 2 \implies [x^2] = 1\).<br/>- For \(x \in [\sqrt{2}, \sqrt{3})\), \(2 \le x^2 &lt; 3 \implies [x^2] = 2\).<br/>- For \(x \in [\sqrt{3}, 2)\), \(3 \le x^2 &lt; 4 \implies [x^2] = 3\).<br/>Integrating over each subinterval:<br/>\[\int_{0}^{2}[x^2]\,dx = \int_{0}^{1}0\,dx + \int_{1}^{\sqrt{2}}1\,dx + \int_{\sqrt{2}}^{\sqrt{3}}2\,dx + \int_{\sqrt{3}}^{2}3\,dx\]<br/>\[= 0 + (\sqrt{2} - 1) + 2(\sqrt{3} - \sqrt{2}) + 3(2 - \sqrt{3})\]<br/>\[= \sqrt{2} - 1 + 2\sqrt{3} - 2\sqrt{2} + 6 - 3\sqrt{3} = 5 - \sqrt{2} - \sqrt{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Approximating numerically: \(5 - 1.414 - 1.732 \approx 1.854\), which lies reasonably between \(0\) and \(\int_0^2 x^2\,dx = \frac{8}{3} \approx 2.667\). Therefore, the value of the integral is \(5 - \sqrt{2} - \sqrt{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5-\sqrt{2}-\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3-\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{8}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q31 - Tangent and normal to semicubical parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the tangent to the curve \(y^2=x^3\) at \((m^2, m^3)\) is also a normal to the curve at \((M^2, M^3)\), then the value of \(mM\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the curve \(y^2 = x^3\). The tangent at \((m^2, m^3)\) is also a normal to the curve at \((M^2, M^3)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(m \neq 0\) and \(M \neq 0\) so that the tangent and normal are non-vertical and non-horizontal at both points.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent at \((x, y)\) is \(\frac{dy}{dx}\), and the slope of the normal at \((x, y)\) is \(-\frac{dx}{dy} = -\frac{1}{\frac{dy}{dx}}\). Since the same straight line is both the tangent at \((m^2, m^3)\) and the normal at \((M^2, M^3)\), the two slopes must be equal.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(y^2 = x^3\) implicitly with respect to \(x\):<br/>\[2y\frac{dy}{dx} = 3x^2 \implies \frac{dy}{dx} = \frac{3x^2}{2y}\]<br/>At \((m^2, m^3)\), the slope of the tangent is:<br/>\[m_T = \frac{3(m^2)^2}{2m^3} = \frac{3m}{2}\]<br/>At \((M^2, M^3)\), the slope of the tangent is \(\frac{3M}{2}\), so the slope of the normal is:<br/>\[m_N = -\frac{2}{3M}\]<br/>Equating the two slopes:<br/>\[\frac{3m}{2} = -\frac{2}{3M} \implies 9mM = -4 \implies mM = -\frac{4}{9}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The slopes at \((m^2, m^3)\) and \((M^2, M^3)\) have opposite signs as required for a tangent and normal to coincide when the normal has a perpendicular tangent. Thus, \(mM = -\frac{4}{9}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{9}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{2}{9}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{4}{9}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:tangents-and-normals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q32 - Arc length integral of a circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x^2 + y^2 = a^2\), then \(\int_0^a \sqrt{1 + \left(\frac{dy}{dx}\right)^2} \, dx =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the circle \(x^2 + y^2 = a^2\) and asked to evaluate \(\int_0^a \sqrt{1 + \left(\frac{dy}{dx}\right)^2} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a &gt; 0\) (representing the radius of the circle). The integral represents the arc length of one quadrant of the circle from \(x = 0\) to \(x = a\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Implicit differentiation gives \(\frac{dy}{dx}\), and the standard integral \(\int \frac{dx}{\sqrt{a^2 - x^2}} = \sin^{-1}\left(\frac{x}{a}\right) + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(x^2 + y^2 = a^2\) with respect to \(x\):<br/>\[2x + 2y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{y}\]<br/>Substitute this into the integrand:<br/>\[1 + \left(\frac{dy}{dx}\right)^2 = 1 + \frac{x^2}{y^2} = \frac{x^2 + y^2}{y^2} = \frac{a^2}{a^2 - x^2}\]<br/>Taking the positive square root (for \(a &gt; 0\) and \(x \in [0, a)\)):<br/>\[\sqrt{1 + \left(\frac{dy}{dx}\right)^2} = \frac{a}{\sqrt{a^2 - x^2}}\]<br/>Now evaluate the definite integral:<br/>\[\int_0^a \frac{a}{\sqrt{a^2 - x^2}}\,dx = a\left[\sin^{-1}\left(\frac{x}{a}\right)\right]_0^a = a\left(\frac{\pi}{2} - 0\right) = \frac{1}{2}\pi a\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, the total circumference of a circle of radius \(a\) is \(2\pi a\), so the arc length of one quarter-circle (from \(x = 0\) to \(x = a\)) is \(\frac{2\pi a}{4} = \frac{1}{2}\pi a\). Thus, the integral equals \(\frac{1}{2}\pi a\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\pi a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi a\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\pi a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\pi a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q33 - Limit of a Riemann sum on unit interval</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\), be a continuous function in \([0, 1]\), then \(\lim_{n \rightarrow \infty} \sum_{j=0}^n \frac{1}{n} f\left(\frac{j}{n}\right)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a function \(f\) continuous on \([0, 1]\) and asked to evaluate \(\lim_{n \rightarrow \infty} \sum_{j=0}^n \frac{1}{n} f\left(\frac{j}{n}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is continuous on the closed bounded interval \([0, 1]\), \(f\) is bounded (say \(|f(x)| \le M\)) and Riemann integrable on \([0, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the definition of a definite integral as the limit of a Riemann sum:<br/>\[\lim_{n \to \infty} \sum_{j=1}^n \frac{1}{n} f\left(\frac{j}{n}\right) = \int_0^1 f(x)\,dx\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Separate the \(j = 0\) term from the summation:<br/>\[\sum_{j=0}^n \frac{1}{n} f\left(\frac{j}{n}\right) = \frac{1}{n}f(0) + \sum_{j=1}^n \frac{1}{n} f\left(\frac{j}{n}\right)\]<br/>Taking the limit as \(n \to \infty\):<br/>\[\lim_{n \to \infty} \left[\frac{1}{n}f(0) + \sum_{j=1}^n \frac{1}{n} f\left(\frac{j}{n}\right)\right] = 0 + \int_0^1 f(x)\,dx = \int_0^1 f(x)\,dx\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(f(x) = 1\), the sum is \(\frac{n+1}{n} \to 1 = \int_0^1 1\,dx\). Therefore, the limit equals \(\int_0^1 f(x)\,dx\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2} \int_0^{\frac{1}{2}} f(x) \, dx\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\int_{\frac{1}{2}}^1 f(x) \, dx\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\int_0^1 f(x) \, dx\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\int_0^{\frac{1}{2}} f(x) \, dx\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q34 - Linear first order differential equation with asymptotic condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a differentiable function with \(\lim_{x \rightarrow \infty} f(x) = 0\). If \(y' + yf'(x) - f(x)f'(x) = 0\), \(\lim_{x \rightarrow \infty} y(x) = 0\), then (where \(y' \equiv \frac{dy}{dx}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \(y' + yf'(x) - f(x)f'(x) = 0\) with \(\lim_{x \to \infty} f(x) = 0\) and \(\lim_{x \to \infty} y(x) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(f\) and \(y\) are differentiable functions of \(x\) for sufficiently large \(x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a linear first-order differential equation \(y' + P(x)y = Q(x)\), the integrating factor is \(\text{I.F.} = e^{\int P(x)\,dx}\). Also, \(\int u e^u\,du = (u - 1)e^u + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the equation in standard linear form:<br/>\[y' + f'(x)y = f(x)f'(x)\]<br/>The integrating factor is:<br/>\[\text{I.F.} = e^{\int f'(x)\,dx} = e^{f(x)}\]<br/>Multiplying both sides by \(e^{f(x)}\):<br/>\[\frac{d}{dx}\left(y e^{f(x)}\right) = f(x)e^{f(x)}f'(x)\]<br/>Integrating both sides with respect to \(x\) (using the substitution \(u = f(x)\), \(du = f'(x)\,dx\)):<br/>\[y e^{f(x)} = \int u e^u\,du = (u - 1)e^u + C = (f(x) - 1)e^{f(x)} + C\]<br/>Dividing by \(e^{f(x)}\):<br/>\[y(x) = f(x) - 1 + C e^{-f(x)}\]<br/>Taking the limit as \(x \to \infty\) and using \(\lim_{x \to \infty} f(x) = 0\) and \(\lim_{x \to \infty} y(x) = 0\):<br/>\[0 = 0 - 1 + C e^0 \implies C = 1\]<br/>Substituting \(C = 1\) back into the solution:<br/>\[y = f(x) - 1 + e^{-f(x)} \implies y + 1 = e^{-f(x)} + f(x)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(y = f(x) - 1 + e^{-f(x)}\) gives \(y' = f'(x) - e^{-f(x)}f'(x) = f'(x) - (y + 1 - f(x))f'(x) = (f(x) - y)f'(x)\), so \(y' + yf'(x) - f(x)f'(x) = 0\). Thus, \(y + 1 = e^{-f(x)} + f(x)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + 1 = e^{f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y - 1 = e^{f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y + 1 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y - 1 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q35 - Homogeneous differential equation with initial condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x \sin \left( \frac{y}{x} \right) \text{d}y = \left[ y \sin \left( \frac{y}{x} \right) - x \right] \text{d}x, x &gt; 0\) and \(y(1) = \frac{\pi}{2}\) then the value of \(\cos \left( \frac{y}{x} \right)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \(x \sin\left(\frac{y}{x}\right) dy = \left[y \sin\left(\frac{y}{x}\right) - x\right] dx\) for \(x &gt; 0\), with the initial condition \(y(1) = \frac{\pi}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x &gt; 0\), \(\log x\) is real and well-defined (here \(\log\) denotes the natural logarithm).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>This is a homogeneous first-order differential equation. Using the substitution \(y = vx\), we have \(\frac{dy}{dx} = v + x\frac{dv}{dx}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Divide both sides by \(x\,dx\):<br/>\[\sin\left(\frac{y}{x}\right)\frac{dy}{dx} = \frac{y}{x}\sin\left(\frac{y}{x}\right) - 1\]<br/>Substitute \(v = \frac{y}{x}\) and \(\frac{dy}{dx} = v + x\frac{dv}{dx}\):<br/>\[\sin(v)\left(v + x\frac{dv}{dx}\right) = v\sin(v) - 1\]<br/>\[v\sin(v) + x\sin(v)\frac{dv}{dx} = v\sin(v) - 1 \implies x\sin(v)\frac{dv}{dx} = -1\]<br/>Separating the variables:<br/>\[\sin(v)\,dv = -\frac{dx}{x}\]<br/>Integrating both sides:<br/>\[-\cos(v) = -\log x + C \implies \cos\left(\frac{y}{x}\right) = \log x - C\]<br/>Using the initial condition \(y(1) = \frac{\pi}{2}\):<br/>\[\cos\left(\frac{\pi/2}{1}\right) = \log(1) - C \implies 0 = 0 - C \implies C = 0\]<br/>Therefore:<br/>\[\cos\left(\frac{y}{x}\right) = \log x\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 1\), \(\cos\left(\frac{y(1)}{1}\right) = \cos\left(\frac{\pi}{2}\right) = 0 = \log(1)\), matching the initial condition. Thus, \(\cos\left(\frac{y}{x}\right) = \log x\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\log x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q36 - Extrema of absolute value function at origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = 1 - \sqrt{(x^2)}\) where the square root is to be taken positive, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = 1 - \sqrt{x^2}\), where the principal (non-negative) square root is taken.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all real \(x\), the principal square root satisfies \(\sqrt{x^2} = |x| \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f\) has a maximum at \(x = c\) if \(f(c) \ge f(x)\) for all \(x\) in a neighbourhood of \(c\). A function is differentiable at \(c\) only if the left-hand and right-hand derivatives at \(c\) are equal.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(f(x)\) using \(\sqrt{x^2} = |x|\):<br/>\[f(x) = 1 - |x| = \begin{cases} 1 - x, &amp; x \ge 0 \\ 1 + x, &amp; x &lt; 0 \end{cases}\]<br/>At \(x = 0\), \(f(0) = 1\). For all \(x \neq 0\), since \(|x| &gt; 0\), we have:<br/>\[f(x) = 1 - |x| &lt; 1 = f(0)\]<br/>Thus, \(f\) attains a maximum at \(x = 0\).<br/>Checking differentiability at \(x = 0\): the right-hand derivative is \(-1\) and the left-hand derivative is \(+1\), which are not equal, so \(f'(0)\) does not exist.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The graph of \(y = 1 - |x|\) forms an inverted V-shape with its peak at \((0, 1)\). Therefore, \(f\) has maxima at \(x = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has no extrema at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has minima at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) has maxima at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'\) exists at \(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q37 - Parameter value from cubic extrema relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the function \(f(x) = 2x^3 - 9ax^2 + 12a^2x + 1\) [\(a &gt; 0\)] attains its maximum and minimum at \(p\) and \(q\) respectively such that \(p^2 = q\), then \(a\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = 2x^3 - 9ax^2 + 12a^2x + 1\) with \(a &gt; 0\). It attains a local maximum at \(x = p\) and a local minimum at \(x = q\), where \(p^2 = q\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)\) is a cubic polynomial, its local extrema occur at stationary points where \(f'(x) = 0\), classified by the sign of \(f''(x)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First derivative test: \(f'(x) = 0\) gives critical points.<br/>Second derivative test: if \(f'(c) = 0\) and \(f''(c) &lt; 0\), \(c\) is a point of local maximum; if \(f''(c) &gt; 0\), \(c\) is a point of local minimum.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\) with respect to \(x\):<br/>\[f'(x) = 6x^2 - 18ax + 12a^2 = 6(x^2 - 3ax + 2a^2) = 6(x - a)(x - 2a)\]<br/>Setting \(f'(x) = 0\) gives \(x = a\) and \(x = 2a\).<br/>Differentiate again to find \(f''(x)\):<br/>\[f''(x) = 12x - 18a\]<br/>Since \(a &gt; 0\):<br/>- At \(x = a\): \(f''(a) = 12a - 18a = -6a &lt; 0\), so \(f\) attains its local maximum at \(p = a\).<br/>- At \(x = 2a\): \(f''(2a) = 24a - 18a = 6a &gt; 0\), so \(f\) attains its local minimum at \(q = 2a\).<br/>Using the given condition \(p^2 = q\):<br/>\[a^2 = 2a \implies a(a - 2) = 0\]<br/>Since \(a &gt; 0\), we obtain \(a = 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 2\), \(p = 2\) and \(q = 4\), satisfying \(p^2 = 2^2 = 4 = q\). Thus, \(a = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

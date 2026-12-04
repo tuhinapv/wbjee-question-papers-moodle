@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYIII_Q38 - Ray refraction and reflection in isosceles prism</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A ray of light is incident on a right angled isosceles prism parallel to its base as shown in the figure. Refractive index of the material of the prism is \(\sqrt{2}\). Then which of the following statement(s) is/are true ?</p><p><img src="@@PLUGINFILE@@/img-33.jpeg" alt="Light ray incident at S on a right-angled isosceles prism parallel to its base, reflecting at P and Q and emerging at R" /></p><hr/><p>প্রদর্শিত চিত্রের মতো একটি আগত রশ্মি একটি সমকোণী সমদ্বিবাহু প্রিজম-এর উপর তার ভূমির সঙ্গে সমান্তরাল ভাবে আপতিত হ'ল। প্রিজম-এর উপাদানের প্রতিসরাঙ্ক \(\sqrt{2}\) হলে নীচের কোন উক্তিটি/উক্তিগুলি সঠিক ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A light ray is incident at point \(S\) on the hypotenuse of a right-angled isosceles prism (angles \(45^\circ, 90^\circ, 45^\circ\)), travelling parallel to the horizontal base. The refractive index of the prism material is \(\mu = \sqrt{2}\), and the surrounding medium is air (\(\mu_{\text{air}} = 1\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Angles of incidence and refraction are measured with respect to the normal at each interface. Total internal reflection (TIR) occurs at a glass-to-air interface if and only if the angle of incidence exceeds the critical angle \(C\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Critical angle: \(\sin C = \frac{1}{\mu}\).<br/>2. Snell's law: \(\mu_1 \sin i = \mu_2 \sin r\).<br/>3. Law of reflection: angle of reflection equals angle of incidence.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the critical angle for the prism-air interface:<br/>\[\sin C = \frac{1}{\sqrt{2}} \implies C = 45^\circ\]<br/>At point \(S\) on the hypotenuse, since the incident ray is parallel to the base and the hypotenuse is inclined at \(45^\circ\) to the base, the angle of incidence is \(i_S = 45^\circ\). Applying Snell's law:<br/>\[1 \cdot \sin 45^\circ = \sqrt{2}\sin r_S \implies \sin r_S = \frac{1/\sqrt{2}}{\sqrt{2}} = \frac{1}{2} \implies r_S = 30^\circ\]<br/>Inside the prism, the normal to the hypotenuse makes an angle of \(45^\circ\) with the vertical. Since the ray bends towards the normal by \(15^\circ\) (from \(45^\circ\) to \(30^\circ\) relative to the normal), it travels downward and leftward at \(15^\circ\) below the horizontal.<br/>At point \(P\) on the horizontal base (whose normal is vertical), the angle of incidence is:<br/>\[i_P = 90^\circ - 15^\circ = 75^\circ\]<br/>Since \(i_P = 75^\circ &gt; C = 45^\circ\), total internal reflection occurs at \(P\).<br/>After reflecting at \(P\), the ray travels upward and leftward at \(15^\circ\) above the horizontal and strikes the vertical face at point \(Q\). Since the normal to the vertical face is horizontal, the angle of incidence at \(Q\) is:<br/>\[i_Q = 15^\circ\]<br/>Because \(i_Q = 15^\circ &lt; C = 45^\circ\), total internal reflection does not occur at \(Q\); instead, only partial reflection (along with refraction out of the prism) takes place.<br/>For the partially reflected ray from \(Q\), it travels upward and rightward at \(15^\circ\) above the horizontal and strikes the hypotenuse at point \(R\). The angle of incidence from inside at \(R\) is \(45^\circ - 15^\circ = 30^\circ &lt; C\). Applying Snell's law at \(R\):<br/>\[\sqrt{2}\sin 30^\circ = 1 \cdot \sin e \implies \sin e = \frac{\sqrt{2}}{2} = \frac{1}{\sqrt{2}} \implies e = 45^\circ\]<br/>Since the outward normal at \(R\) is at \(45^\circ\) above the horizontal and the ray bends away from the normal to \(45^\circ\) below the normal, the emerging ray at \(R\) is horizontal (parallel to the ray incident at \(S\), in the opposite direction). Thus, the total deviation is \(180^\circ\), not \(150^\circ\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Total internal reflection occurs at \(P\) (\(75^\circ &gt; 45^\circ\)), does not occur at \(Q\) (\(15^\circ &lt; 45^\circ\)), the emerging ray at \(R\) is parallel to the incident ray at \(S\), and the total deviation is \(180^\circ\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি সমকোণী সমদ্বিবাহু প্রিজমের (\(45^\circ, 90^\circ, 45^\circ\)) অতিভুজের ওপর \(S\) বিন্দুতে ভূমি-সমান্তরাল একটি আলোক রশ্মি আপতিত হয়েছে। প্রিজমের উপাদানের প্রতিসরাঙ্ক \(\mu = \sqrt{2}\) এবং পারিপার্শ্বিক মাধ্যম বায়ু (\(\mu_{\text{air}} = 1\))।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিটি তলে অভিলম্বের সাপেক্ষে আপতন ও প্রতিসরণ কোণ পরিমাপ করা হয়েছে। কাচ-বায়ু বিভেদতলে আপতন কোণ সংকট কোণ \(C\)-এর চেয়ে বড় হলে তবেই পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. সংকট কোণ: \(\sin C = \frac{1}{\mu}\)।<br/>২. স্নেলের সূত্র: \(\mu_1 \sin i = \mu_2 \sin r\)।<br/>৩. প্রতিফলনের সূত্র: প্রতিফলন কোণ \(=\) আপতন কোণ।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে কাচ-বায়ু মাধ্যমের সংকট কোণ নির্ণয় করি:<br/>\[\sin C = \frac{1}{\sqrt{2}} \implies C = 45^\circ\]<br/>\(S\) বিন্দুতে আপতিত রশ্মি ভূমির সমান্তরাল হওয়ায় অতিভুজের অভিলম্বের সাথে আপতন কোণ \(i_S = 45^\circ\)। স্নেলের সূত্র প্রয়োগ করে পাই:<br/>\[1 \cdot \sin 45^\circ = \sqrt{2}\sin r_S \implies \sin r_S = \frac{1}{2} \implies r_S = 30^\circ\]<br/>ফলে প্রিজমের ভেতরে প্রতিসৃত রশ্মি অনুভূমিকের নিচে \(15^\circ\) কোণে বাঁ দিকে অগ্রসর হয়ে ভূমির \(P\) বিন্দুতে আপতিত হয়। ভূমির অভিলম্ব উল্লম্ব হওয়ায় \(P\) বিন্দুতে আপতন কোণ:<br/>\[i_P = 90^\circ - 15^\circ = 75^\circ\]<br/>যেহেতু \(i_P = 75^\circ &gt; C = 45^\circ\), তাই \(P\) বিন্দুতে পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে।<br/>\(P\) থেকে প্রতিফলিত হয়ে রশ্মিটি অনুভূমিকের ওপরে \(15^\circ\) কোণে বাঁ দিকে গিয়ে উল্লম্ব তলের \(Q\) বিন্দুতে পড়ে। উল্লম্ব তলের অভিলম্ব অনুভূমিক হওয়ায় \(Q\) বিন্দুতে আপতন কোণ:<br/>\[i_Q = 15^\circ\]<br/>যেহেতু \(i_Q = 15^\circ &lt; C = 45^\circ\), তাই \(Q\) বিন্দুতে পূর্ণ অভ্যন্তরীণ প্রতিফলন হয় না; এখানে কেবল আংশিক প্রতিফলন ও প্রতিসরণ ঘটে।<br/>\(Q\) থেকে আংশিক প্রতিফলিত রশ্মি অনুভূমিকের ওপরে \(15^\circ\) কোণে ডান দিকে গিয়ে অতিভুজের \(R\) বিন্দুতে \(30^\circ\) আপতন কোণে পড়ে এবং \(\sqrt{2}\sin 30^\circ = \sin e \implies e = 45^\circ\) কোণে প্রতিসৃত হয়ে অনুভূমিকভাবে নির্গত হয়। অর্থাৎ \(R\) বিন্দু থেকে নির্গত রশ্মি \(S\) বিন্দুতে আপতিত রশ্মির সমান্তরাল (বিপরীতমুখী) এবং মোট চ্যুতি \(180^\circ\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(P\) বিন্দুতে পূর্ণ অভ্যন্তরীণ প্রতিফলন হয় এবং \(R\) বিন্দু থেকে নির্গত রশ্মি \(S\) বিন্দুতে আপতিত রশ্মির সমান্তরাল; \(Q\) বিন্দুতে পূর্ণ অভ্যন্তরীণ প্রতিফলন হয় না এবং মোট চ্যুতি \(180^\circ\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The reflection at P is total internal.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The reflection at Q is total internal.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The ray emerging at R is parallel to the ray incident at S.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Total deviation of the ray is \(150^\circ\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYIII_Q39 - Causes of periodic sound intensity</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The intensity of a sound appears to an observer to be periodic. Which of the following can be the cause of it ?</p><hr/><p>একজন শ্রোতার কানে আগত একটি শব্দের প্রাবল্য মনে হচ্ছে পর্যাবৃত্ত। নীচের কোনটি বা কোনগুলি এর কারণ হতে পারে ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Sound intensity at an observer's position is proportional to the square of the pressure amplitude arriving at the observer. For the observed intensity to vary periodically with time, the amplitude of the received wave must undergo periodic modulation.</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. If the intensity emitted by the source itself varies periodically with time, the intensity reaching the observer at a fixed distance will also vary periodically with time.<br/>2. If the source is moving steadily towards the observer, the distance \(r\) decreases continuously, causing the intensity (\(I \propto \frac{1}{r^2}\)) to increase monotonically rather than periodically.<br/>3. Similarly, if the observer is moving steadily away from the source (or the source away from the observer), the distance \(r\) increases continuously, causing the intensity to decrease monotonically rather than periodically.<br/>4. If the source emits two sound waves of slightly different (nearby) frequencies \(f_1\) and \(f_2\), their superposition produces beats, causing the resultant amplitude and intensity to vary periodically at the beat frequency \(|f_1 - f_2|\).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Periodic intensity at the observer can be caused either by the intensity of the source itself being periodic, or by the source producing a sound composed of two nearby frequencies (beats).</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>শ্রোতার অবস্থানে শব্দের প্রাবল্য আগত শব্দতরঙ্গের বিস্তারের বর্গের সমানুপাতিক। শ্রোতার কাছে প্রাবল্য পর্যাবৃত্ত মনে হওয়ার জন্য প্রাপ্ত তরঙ্গের বিস্তার সময়ের সাথে পর্যাবৃত্তভাবে পরিবর্তিত হতে হবে।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>১. যদি উৎসের নিজস্ব প্রাবল্যই সময়ের সাথে পর্যাবৃত্ত হয়, তবে শ্রোতার কাছে পৌঁছানো শব্দের প্রাবল্যও পর্যাবৃত্ত হবে।<br/>২. উৎসটি শ্রোতার দিকে ক্রমাগত এগিয়ে এলে দূরত্ব \(r\) কমার সাথে সাথে প্রাবল্য (\(I \propto \frac{1}{r^2}\)) একমুখীভাবে বাড়তে থাকে, পর্যাবৃত্ত হয় না।<br/>৩. একইভাবে, শ্রোতা বা উৎস পরস্পর থেকে ক্রমাগত দূরে সরে গেলে প্রাবল্য একমুখীভাবে কমতে থাকে, পর্যাবৃত্ত হয় না।<br/>৪. উৎসটি যদি দুটি কাছাকাছি ভিন্ন কম্পাঙ্কের (\(f_1\) ও \(f_2\)) মিশ্র শব্দ তৈরি করে, তবে উপরিপাতনের ফলে স্বরকম্প (beats) সৃষ্টি হয় এবং লব্ধি প্রাবল্য \(|f_1 - f_2|\) কম্পাঙ্কে পর্যাবৃত্তভাবে পরিবর্তিত হয়।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>উৎসের প্রাবল্য পর্যাবৃত্ত হওয়া এবং উৎসটি দুটি কাছাকাছি ভিন্ন কম্পাঙ্কের মিশ্র শব্দ তৈরি করা—এই দুটিই প্রাবল্য পর্যাবৃত্ত হওয়ার কারণ হতে পারে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The intensity of the source is periodic.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The source is moving towards the observer.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The observer is moving away from the source.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The source is producing a sound composed of two nearby frequencies.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:waves</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYIII_Q40 - Internal energy of ideal gas in processes</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following statement(s) is/are true ?</p><p>“Internal energy of an ideal gas ________”</p><hr/><p>নীচের কোন উক্তিটি/উক্তিগুলি সঠিক ?</p><p>“একটি আদর্শ গ্যাসের আভ্যন্তরীণ শক্তি ...”</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For an ideal gas, the internal energy \(U\) depends solely on the absolute temperature \(T\) and the number of moles \(n\): \(U = n C_V T\), so \(\Delta U = n C_V \Delta T\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. In an isothermal process, the temperature \(T\) remains constant (\(\Delta T = 0\)). Therefore, \(\Delta U = 0\), meaning the internal energy of an ideal gas remains constant (it does not decrease).<br/>2. In an isobaric process, pressure \(P\) is constant, so by the ideal gas law \(V \propto T\). Whether \(T\) (and hence \(U\)) increases or decreases depends on whether the gas undergoes expansion or compression; thus, stating without qualification that internal energy increases in an isobaric process is not universally true.<br/>3. In an isobaric expansion, volume \(V\) increases at constant pressure \(P\), which means temperature \(T = \frac{PV}{nR}\) must increase (\(\Delta T &gt; 0\)), so internal energy increases and does not decrease.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The only statement that is always true is that the internal energy of an ideal gas remains constant in an isothermal process.</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>একটি আদর্শ গ্যাসের অভ্যন্তরীণ শক্তি \(U\) কেবল পরম উষ্ণতা \(T\) এবং মোল সংখ্যা \(n\)-এর ওপর নির্ভর করে: \(U = n C_V T\), অর্থাৎ \(\Delta U = n C_V \Delta T\)।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>১. সমোষ্ণ প্রক্রিয়ায় উষ্ণতা \(T\) স্থির থাকে (\(\Delta T = 0\)), তাই অভ্যন্তরীণ শক্তি \(U\) স্থির থাকে (হ্রাস পায় না)।<br/>২. সমচাপ প্রক্রিয়ায় চাপ \(P\) স্থির থাকায় \(V \propto T\)। প্রক্রিয়াটি প্রসারণ না সংকোচন তা নির্দিষ্ট না থাকলে উষ্ণতা বা অভ্যন্তরীণ শক্তি বৃদ্ধি পাবে কি না তা সর্বদা বলা যায় না।<br/>৩. সমচাপ প্রসারণে স্থির চাপে আয়তন \(V\) বৃদ্ধি পায়, ফলে উষ্ণতা \(T\) ও অভ্যন্তরীণ শক্তি \(U\) বৃদ্ধি পায় (হ্রাস পায় না)।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>একটি আদর্শ গ্যাসের অভ্যন্তরীণ শক্তি সমোষ্ণ প্রক্রিয়ায় স্থির থাকে—এই উক্তিটিই সর্বদা সঠিক।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>decreases in an isothermal process.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>remains constant in an isothermal process.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>increases in an isobaric process.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>decreases in an isobaric expansion.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q41 - Equilibrium constant for oxidation of ammonia</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The following equilibrium constants are given :</p><p>\[\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3; \quad K_1\]</p><p>\[\text{N}_2 + \text{O}_2 \rightleftharpoons 2\text{NO}; \quad K_2\]</p><p>\[\text{H}_2 + \frac{1}{2}\text{O}_2 \rightleftharpoons \text{H}_2\text{O}; \quad K_3\]</p><p>The equilibrium constant for the oxidation of 2 mol of \(\text{NH}_3\) to give \(\text{NO}\) is</p><hr/><p>তিনটি বিক্রিয়ার সুস্থিতি ধ্রুবক দেওয়া হল:</p><p>\[\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3; \quad K_1\]</p><p>\[\text{N}_2 + \text{O}_2 \rightleftharpoons 2\text{NO}; \quad K_2\]</p><p>\[\text{H}_2 + \frac{1}{2}\text{O}_2 \rightleftharpoons \text{H}_2\text{O}; \quad K_3\]</p><p>2 মোল \(\text{NH}_3\) এর জারণ বিক্রিয়ার সাহায্যে \(\text{NO}\) প্রস্তুতির বিক্রিয়াটির সুস্থিতি ধ্রুবক হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three chemical equilibria and their equilibrium constants are given:<br/>(1) \(\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3 \quad (K_1)\)<br/>(2) \(\text{N}_2 + \text{O}_2 \rightleftharpoons 2\text{NO} \quad (K_2)\)<br/>(3) \(\text{H}_2 + \frac{1}{2}\text{O}_2 \rightleftharpoons \text{H}_2\text{O} \quad (K_3)\)</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All equilibrium constants are defined at the same temperature for the reactions as written.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Reversing a reaction inverts its equilibrium constant (\(K \to \frac{1}{K}\)).<br/>2. Multiplying a reaction by a factor \(n\) raises its equilibrium constant to the power \(n\) (\(K \to K^n\)).<br/>3. Adding two or more reactions multiplies their equilibrium constants.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The target reaction for the oxidation of 2 mol of \(\text{NH}_3\) to \(\text{NO}\) is:<br/>\[2\text{NH}_3 + \frac{5}{2}\text{O}_2 \rightleftharpoons 2\text{NO} + 3\text{H}_2\text{O}\]<br/>We obtain this by combining:<br/>- Reversing reaction (1): \(2\text{NH}_3 \rightleftharpoons \text{N}_2 + 3\text{H}_2\), equilibrium constant \(= \frac{1}{K_1}\).<br/>- Keeping reaction (2): \(\text{N}_2 + \text{O}_2 \rightleftharpoons 2\text{NO}\), equilibrium constant \(= K_2\).<br/>- Multiplying reaction (3) by 3: \(3\text{H}_2 + \frac{3}{2}\text{O}_2 \rightleftharpoons 3\text{H}_2\text{O}\), equilibrium constant \(= K_3^3\).<br/>Adding these three equations cancels \(\text{N}_2\) and \(3\text{H}_2\) and gives the target reaction. Multiplying their equilibrium constants gives:<br/>\[K = \left(\frac{1}{K_1}\right) \cdot K_2 \cdot K_3^3 = K_2 \cdot \frac{K_3^3}{K_1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Atom balance in the net reaction: \(2\text{N}\), \(6\text{H}\), and \(5\text{O}\) on both sides. Thus, the equilibrium constant is \(K_2 \cdot \frac{K_3^3}{K_1}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>তিনটি সাম্যাবস্থার বিক্রিয়া ও তাদের সাম্যধ্রুবক দেওয়া আছে:<br/>(১) \(\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3 \quad (K_1)\)<br/>(২) \(\text{N}_2 + \text{O}_2 \rightleftharpoons 2\text{NO} \quad (K_2)\)<br/>(৩) \(\text{H}_2 + \frac{1}{2}\text{O}_2 \rightleftharpoons \text{H}_2\text{O} \quad (K_3)\)</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>একই উষ্ণতায় সমস্ত সাম্যধ্রুবক সংজ্ঞায়িত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. কোনো বিক্রিয়াকে বিপরীত করলে সাম্যধ্রুবক ব্যস্তানুপাতিক হয় (\(\frac{1}{K}\))।<br/>২. বিক্রিয়াকে \(n\) দ্বারা গুণ করলে সাম্যধ্রুবকের ঘাত \(n\) হয় (\(K^n\))।<br/>৩. একাধিক বিক্রিয়া যোগ করলে তাদের সাম্যধ্রুবকগুলো গুণ হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>2 মোল \(\text{NH}_3\)-এর জারণে \(\text{NO}\) উৎপন্ন হওয়ার বিক্রিয়াটি হলো:<br/>\[2\text{NH}_3 + \frac{5}{2}\text{O}_2 \rightleftharpoons 2\text{NO} + 3\text{H}_2\text{O}\]<br/>এটি পেতে হলে:<br/>- বিক্রিয়া (১)-কে বিপরীত করে পাই: \(2\text{NH}_3 \rightleftharpoons \text{N}_2 + 3\text{H}_2\), সাম্যধ্রুবক \(= \frac{1}{K_1}\)।<br/>- বিক্রিয়া (২) অপরিবর্তিত থাকে: \(\text{N}_2 + \text{O}_2 \rightleftharpoons 2\text{NO}\), সাম্যধ্রুবক \(= K_2\)।<br/>- বিক্রিয়া (৩)-কে 3 দিয়ে গুণ করে পাই: \(3\text{H}_2 + \frac{3}{2}\text{O}_2 \rightleftharpoons 3\text{H}_2\text{O}\), সাম্যধ্রুবক \(= K_3^3\)।<br/>এই তিনটি সমীকরণ যোগ করলে নির্ণেয় বিক্রিয়াটি পাওয়া যায়, তাই মোট সাম্যধ্রুবক:<br/>\[K = \left(\frac{1}{K_1}\right) \cdot K_2 \cdot K_3^3 = K_2 \cdot \frac{K_3^3}{K_1}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমীকরণটিতে পরমাণুর সমতা বজায় আছে। সুতরাং, নির্ণেয় সুস্থিতি ধ্রুবক \(K_2 \cdot \frac{K_3^3}{K_1}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(K_1 \cdot \frac{K_2}{K_3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(K_2 \cdot \frac{K_3^3}{K_1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(K_2 \cdot \frac{K_3^2}{K_1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(K_2^2 \frac{K_3}{K_1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:equilibrium</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q42 - Identification of condensation polymer</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which one of the following is a condensation polymer ?</p><hr/><p>নীচের মধ্যে কোনটি condensation polymer ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Condensation polymers are formed by repeated condensation reactions between two different bifunctional or trifunctional monomer units, accompanied by the elimination of small molecules such as water, alcohol, or HCl. In contrast, addition polymers form by simple chain addition of unsaturated monomers without elimination of small molecules.</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. PVC (polyvinyl chloride), Teflon (polytetrafluoroethylene), and Polystyrene are addition (chain-growth) polymers formed from vinyl chloride, tetrafluoroethylene, and styrene, respectively.<br/>2. Dacron (terylene) is a polyester formed by the condensation polymerization of ethylene glycol (\(\text{HO}-\text{CH}_2-\text{CH}_2-\text{OH}\)) and terephthalic acid (\(\text{HOOC}-\text{C}_6\text{H}_4-\text{COOH}\)) with the elimination of water molecules.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Dacron is a condensation polymer.</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>কনডেনসেশন পলিমার (সংঘনন পলিমার) গঠিত হয় দুটি ভিন্ন দ্বি-কার্যকরী বা ত্রি-কার্যকরী মনোমারের মধ্যে সংঘনন বিক্রিয়ার মাধ্যমে, যেখানে জল, অ্যালকোহল বা HCl-এর মতো ক্ষুদ্র অণু অপসারিত হয়। বিপরীতে, অসম্পৃক্ত মনোমারের সরাসরি যুত বিক্রিয়ার মাধ্যমে কোনো ক্ষুদ্র অণু অপসারণ ছাড়াই যুত পলিমার গঠিত হয়।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>১. PVC, টেফলন এবং পলিস্টাইরিন হলো যুত পলিমার।<br/>২. ডেকন (টেরিলিন) একটি পলিয়েস্টার, যা ইথিলিন গ্লাইকল ও টেরেফথ্যালিক অ্যাসিডের সংঘনন পলিমারাইজেশনের মাধ্যমে জলের অণু অপসারণ করে গঠিত হয়।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>ডেকন একটি কনডেনসেশন পলিমার।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>PVC</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Teflon</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Dacron</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Polystyrene</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:polymers</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q43 - Maximum component in acid rain</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following is present in maximum amount in 'acid rain' ?</p><hr/><p>'অ্যাসিড বৃষ্টিতে' কোন পদার্থটি সবচেয়ে অধিক পরিমানে উপস্থিত থাকে ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Acid rain is formed when atmospheric sulfur dioxide (\(\text{SO}_2\)) and nitrogen oxides (\(\text{NO}_x\)) from fossil fuel combustion are oxidized and dissolve in rainwater to form strong mineral acids.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Sulfur dioxide (\(\text{SO}_2\)) is oxidized in the atmosphere to \(\text{SO}_3\), which reacts with water to form sulfuric acid (\(\text{H}_2\text{SO}_4\)):<br/>\[2\text{SO}_2 + \text{O}_2 + 2\text{H}_2\text{O} \to 2\text{H}_2\text{SO}_4\]<br/>Sulfuric acid (\(\text{H}_2\text{SO}_4\)) accounts for the largest proportion (typically 60–70%) of the acidity in acid rain, followed by nitric acid (\(\text{HNO}_3\)), with much smaller amounts of \(\text{HCl}\) and \(\text{H}_2\text{CO}_3\).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>\(\text{H}_2\text{SO}_4\) is present in the maximum amount in acid rain.</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>জীবাশ্ম জ্বালানি দহনের ফলে সৃষ্ট বায়ুমণ্ডলীয় সালফার ডাইঅক্সাইড (\(\text{SO}_2\)) ও নাইট্রোজেন অক্সাইডসমূহ (\(\text{NO}_x\)) জারিত হয়ে বৃষ্টির জলের সাথে মিশে তীব্র অ্যাসিড গঠন করে, যা অ্যাসিড বৃষ্টি নামে পরিচিত।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>বায়ুমণ্ডলে \(\text{SO}_2\) জারিত হয়ে জলের সাথে বিক্রিয়ায় সালফিউরিক অ্যাসিড (\(\text{H}_2\text{SO}_4\)) উৎপন্ন করে:<br/>\[2\text{SO}_2 + \text{O}_2 + 2\text{H}_2\text{O} \to 2\text{H}_2\text{SO}_4\]<br/>অ্যাসিড বৃষ্টির অম্লতার সবচেয়ে বড় অংশ (প্রায় ৬০–৭০%) আসে \(\text{H}_2\text{SO}_4\) থেকে, এরপর \(\text{HNO}_3\) থাকে এবং \(\text{HCl}\) ও \(\text{H}_2\text{CO}_3\) তুলনামূলকভাবে অনেক কম থাকে।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>অ্যাসিড বৃষ্টিতে \(\text{H}_2\text{SO}_4\) সবচেয়ে অধিক পরিমাণে উপস্থিত থাকে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{HNO}_3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{H}_2\text{SO}_4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{HCl}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{H}_2\text{CO}_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:environmental-chemistry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q44 - Order of basic, amphoteric, and acidic oxides</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the set of oxides are arranged in the proper order of basic, amphoteric, acidic ?</p><hr/><p>ক্ষারকীয়, উভধর্মী এবং আম্লিক – কোন অক্সাইডগুলি এই ক্রমে সাজানো আছে ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Oxides of electropositive metals (such as alkaline earth metals) are basic, oxides of certain metals/metalloids (such as aluminium) are amphoteric (reacting with both acids and bases), and oxides of non-metals in higher oxidation states (such as sulfur dioxide) are acidic.</p>
+<p><strong>Step 2: Evaluation</strong><br/>- \(\text{BaO}\) is a basic oxide (from alkaline earth metal barium).<br/>- \(\text{Al}_2\text{O}_3\) is an amphoteric oxide (reacts with both acids and alkalis).<br/>- \(\text{SO}_2\) is an acidic oxide (non-metal oxide forming sulfurous acid \(\text{H}_2\text{SO}_3\) in water).<br/>In contrast, \(\text{CO}\) is a neutral oxide, and \(\text{SiO}_2\) is acidic rather than amphoteric.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The set \(\text{BaO}, \text{Al}_2\text{O}_3, \text{SO}_2\) is arranged in the proper order of basic, amphoteric, and acidic oxides.</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>তড়িৎ-ধনাত্মক ধাতুর অক্সাইড ক্ষারকীয়, কিছু ধাতু যেমন অ্যালুমিনিয়ামের অক্সাইড উভধর্মী (অ্যাসিড ও ক্ষার উভয়ের সাথেই বিক্রিয়া করে) এবং অধাতুর অক্সাইড আম্লিক প্রকৃতির হয়।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>- \(\text{BaO}\) একটি ক্ষারকীয় অক্সাইড (ক্ষারীয় মৃত্তিকা ধাতু বেরিয়ামের অক্সাইড)।<br/>- \(\text{Al}_2\text{O}_3\) একটি উভধর্মী অক্সাইড।<br/>- \(\text{SO}_2\) একটি আম্লিক অক্সাইড (জলে \(\text{H}_2\text{SO}_3\) উৎপন্ন করে)।<br/>অন্যদিকে, \(\text{CO}\) প্রশম অক্সাইড এবং \(\text{SiO}_2\) আম্লিক অক্সাইড।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(\text{BaO}, \text{Al}_2\text{O}_3, \text{SO}_2\) ক্রমটি ক্ষারকীয়, উভধর্মী এবং আম্লিক অক্সাইডের সঠিক ক্রম।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{SO}_2, \text{P}_2\text{O}_5, \text{CO}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{BaO}, \text{Al}_2\text{O}_3, \text{SO}_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{CaO}, \text{SiO}_2, \text{Al}_2\text{O}_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{CO}_2, \text{Al}_2\text{O}_3, \text{CO}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:classification-of-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q45 - Highest oxidation state from outer electronic configuration</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Out of the following outer electronic configurations of atoms, the highest oxidation state is achieved by which one ?</p><hr/><p>নিম্নলিখিত পরমাণুগুলির যোজ্যতা কক্ষপথের ইলেকট্রন বিন্যাস অনুযায়ী, কোনটির ক্ষেত্রে সর্বোচ্চ জারণ স্তর পাওয়া যায় ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For transition elements, the maximum possible oxidation state corresponds to the involvement of both the outermost \(ns\) electrons and the unpaired \((n-1)d\) electrons in bonding.</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. \((n-1)d^8 ns^2\): Has 2 unpaired \(d\) electrons and 2 \(s\) electrons; typical maximum oxidation state is \(+4\) (e.g., Ni).<br/>2. \((n-1)d^5 ns^2\): Has 5 unpaired \(d\) electrons and 2 \(s\) electrons, giving a total of \(5 + 2 = 7\) valence electrons available for bonding, achieving the highest oxidation state of \(+7\) (e.g., Mn in \(\text{MnO}_4^-\)).<br/>3. \((n-1)d^3 ns^2\): Achieves a maximum oxidation state of \(+5\) (e.g., V in \(\text{V}_2\text{O}_5\)).<br/>4. \((n-1)d^5 ns^1\): Achieves a maximum oxidation state of \(+6\) (e.g., Cr in \(\text{CrO}_4^{2-}\)).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The highest oxidation state (\(+7\)) is achieved by the outer electronic configuration \((n-1)d^5 ns^2\).</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>সন্ধিগত মৌলগুলোর সর্বোচ্চ জারণ স্তর নির্ভর করে বহিঃস্থ \(ns\) ইলেকট্রন এবং \((n-1)d\) কক্ষকের অযুগ্ম ইলেকট্রনগুলোর মোট সংখ্যার ওপর।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>১. \((n-1)d^8 ns^2\)-এ সাধারণত সর্বোচ্চ জারণ স্তর \(+4\) পর্যন্ত পাওয়া যায়।<br/>২. \((n-1)d^5 ns^2\)-এ \(d\)-উপকক্ষে ৫টি অযুগ্ম ইলেকট্রন এবং \(s\)-উপকক্ষে ২টি ইলেকট্রন অর্থাৎ মোট \(5 + 2 = 7\)টি যোজ্যতা ইলেকট্রন থাকায় সর্বোচ্চ \(+7\) জারণ স্তর (যেমন \(\text{MnO}_4^-\)) পাওয়া যায়।<br/>৩. \((n-1)d^3 ns^2\)-এ সর্বোচ্চ জারণ স্তর \(+5\)।<br/>৪. \((n-1)d^5 ns^1\)-এ সর্বোচ্চ জারণ স্তর \(+6\)।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>\((n-1)d^5 ns^2\) ইলেকট্রন বিন্যাসের ক্ষেত্রে সর্বোচ্চ জারণ স্তর পাওয়া যায়।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((n - 1)d^8 ns^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((n - 1)d^5 ns^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((n - 1)d^3 ns^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((n - 1)d^5 ns^1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:d-and-f-block-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q46 - Reaction of fluorine with water at room temperature</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>At room temperature, the reaction between water and fluorine produces</p><hr/><p>সাধারণ উষ্ণতায়, ফ্লুরোরিনের সঙ্গে জলের বিক্রিয়ায় উৎপন্ন হয়</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Fluorine (\(\text{F}_2\)) is the strongest oxidizing agent among the halogens and has a standard reduction potential higher than that of oxygen, so it oxidizes water vigorously at room temperature.</p>
+<p><strong>Step 2: Evaluation</strong><br/>At room temperature, fluorine reacts with liquid water to liberate oxygen gas along with aqueous hydrofluoric acid, which exists in ionic form as \(\text{H}^+\) and \(\text{F}^-\) ions:<br/>\[2\text{F}_2(g) + 2\text{H}_2\text{O}(l) \to 4\text{H}^+(aq) + 4\text{F}^-(aq) + \text{O}_2(g)\]<br/>(Hypofluorous acid, \(\text{HOF}\), is only obtained when \(\text{F}_2\) reacts with ice at very low temperatures such as \(-40^\circ\text{C}\)).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>At room temperature, the reaction between water and fluorine produces \(\text{F}^-, \text{O}_2\) and \(\text{H}^+\).</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>ফ্লুওরিন (\(\text{F}_2\)) হ্যালোজেনগুলোর মধ্যে সবচেয়ে শক্তিশালী জারক পদার্থ, তাই এটি সাধারণ উষ্ণতায় জলকে জারিত করে।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>সাধারণ উষ্ণতায় ফ্লুওরিন তরল জলের সাথে বিক্রিয়া করে অক্সিজেন গ্যাস এবং জলীয় দ্রবণে \(\text{H}^+\) ও \(\text{F}^-\) আয়ন উৎপন্ন করে:<br/>\[2\text{F}_2(g) + 2\text{H}_2\text{O}(l) \to 4\text{H}^+(aq) + 4\text{F}^-(aq) + \text{O}_2(g)\]<br/>(\(\text{HOF}\) কেবল অতি নিম্ন উষ্ণতায় যেমন \(-40^\circ\text{C}\)-এ বরফের সাথে বিক্রিয়ায় উৎপন্ন হয়)।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>সাধারণ উষ্ণতায় ফ্লুওরিনের সাথে জলের বিক্রিয়ায় \(\text{F}^-, \text{O}_2\) এবং \(\text{H}^+\) উৎপন্ন হয়।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{HF}\) and \(\text{H}_2\text{O}_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{HF}\), \(\text{O}_2\) and \(\text{F}_2\text{O}_2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{F}^-\), \(\text{O}_2\) and \(\text{H}^+\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{HOF}\) and \(\text{HF}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:p-block-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q47 - Thermal stability of alkaline earth carbonates</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following is least thermally stable ?</p><hr/><p>নিম্নলিখিত যৌগগুলির মধ্যে কোনটির তাপ সহন ক্ষমতা সবচেয়ে কম ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to Fajan's rules, a smaller cation with higher charge density has a greater polarizing power, which distorts the electron cloud of the carbonate ion (\(\text{CO}_3^{2-}\)), weakens the \(\text{C}-\text{O}\) bonds, and lowers the thermal decomposition temperature of the carbonate.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Among the alkaline earth metal cations \(\text{Be}^{2+}, \text{Mg}^{2+}, \text{Ca}^{2+}, \text{Sr}^{2+}\), the ionic radius increases down Group 2:<br/>\[\text{Be}^{2+} &lt; \text{Mg}^{2+} &lt; \text{Ca}^{2+} &lt; \text{Sr}^{2+}\]<br/>Because \(\text{Be}^{2+}\) is the smallest cation, it has the highest polarizing power. Consequently, thermal stability increases down the group:<br/>\[\text{BeCO}_3 &lt; \text{MgCO}_3 &lt; \text{CaCO}_3 &lt; \text{SrCO}_3\]</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>\(\text{BeCO}_3\) is the least thermally stable among the given carbonates.</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>ফাজানের সূত্রানুসারে, ক্ষুদ্রাকার ও উচ্চ আধান ঘনত্ববিশিষ্ট ক্যাটায়নের ধ্রুবায়ন ক্ষমতা বেশি হয়, যা কার্বনেট আয়নের (\(\text{CO}_3^{2-}\)) ইলেকট্রন মেঘকে বিকৃত করে তাপীয় বিয়োজন সহজতর করে।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>গ্রুপ-২-এর ক্যাটায়নগুলোর আকার নিচের দিকে বৃদ্ধি পায় (\(\text{Be}^{2+} &lt; \text{Mg}^{2+} &lt; \text{Ca}^{2+} &lt; \text{Sr}^{2+}\))। \(\text{Be}^{2+}\) আকার সবচেয়ে ছোট হওয়ায় এর ধ্রুবায়ন ক্ষমতা সর্বাধিক। তাই তাপীয় স্থায়িত্বের ক্রম:<br/>\[\text{BeCO}_3 &lt; \text{MgCO}_3 &lt; \text{CaCO}_3 &lt; \text{SrCO}_3\]</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(\text{BeCO}_3\)-এর তাপ সহন ক্ষমতা সবচেয়ে কম।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{MgCO}_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{CaCO}_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{SrCO}_3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{BeCO}_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:s-block-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q48 - Acid corresponding to anhydride Cl2O7</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>\(\text{Cl}_2\text{O}_7\) is the anhydride of</p><hr/><p>নীচের কোন পদার্থটির অ্যানহাইড্রাইড হ'ল \(\text{Cl}_2\text{O}_7\) ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>An acidic anhydride reacts with water to form an oxoacid without changing the oxidation state of the central non-metal atom.</p>
+<p><strong>Step 2: Evaluation</strong><br/>In \(\text{Cl}_2\text{O}_7\), the oxidation state of chlorine is \(+7\) (since \(2x + 7(-2) = 0 \implies x = +7\)).<br/>Adding water to \(\text{Cl}_2\text{O}_7\) yields perchloric acid (\(\text{HClO}_4\)), where chlorine also has the \(+7\) oxidation state:<br/>\[\text{Cl}_2\text{O}_7 + \text{H}_2\text{O} \to 2\text{HClO}_4\]<br/>By contrast, \(\text{HOCl}, \text{HClO}_2,\) and \(\text{HClO}_3\) have chlorine in \(+1, +3,\) and \(+5\) oxidation states, respectively.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>\(\text{Cl}_2\text{O}_7\) is the anhydride of \(\text{HClO}_4\).</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>একটি আম্লিক অ্যানহাইড্রাইড জলের সাথে বিক্রিয়া করে কেন্দ্রীয় অধাতব পরমাণুর জারণ সংখ্যার পরিবর্তন না ঘটিয়ে সংশ্লিষ্ট অক্সো-অ্যাসিড গঠন করে।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>\(\text{Cl}_2\text{O}_7\)-এ ক্লোরিনের জারণ সংখ্যা \(+7\)। এটি জলের সাথে বিক্রিয়া করে পারক্লোরিক অ্যাসিড (\(\text{HClO}_4\)) উৎপন্ন করে, যেখানে ক্লোরিনের জারণ সংখ্যাও \(+7\):<br/>\[\text{Cl}_2\text{O}_7 + \text{H}_2\text{O} \to 2\text{HClO}_4\]</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(\text{Cl}_2\text{O}_7\) হলো \(\text{HClO}_4\)-এর অ্যানহাইড্রাইড।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{HOCl}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{HClO}_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{HClO}_3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{HClO}_4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:p-block-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q49 - Hydrolysis of SiCl4 compared to CCl4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The main reason that \(\text{SiCl}_4\) is easily hydrolysed as compared to \(\text{CCl}_4\) is that</p><hr/><p>প্রধান যে কারণটির জন্যে \(\text{CCl}_4\)-এর তুলনায় \(\text{SiCl}_4\) সহজেই আদ্রবিলম্বিত হয়, সেটি হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Hydrolysis of a covalent halide by water requires nucleophilic attack by a lone pair of electrons from the oxygen atom of \(\text{H}_2\text{O}\) onto the central atom, which is possible only if the central atom has energetically accessible vacant orbitals.</p>
+<p><strong>Step 2: Evaluation</strong><br/>In \(\text{SiCl}_4\), silicon (period 3) possesses vacant \(3d\) orbitals in its valence shell, allowing it to accept a lone pair from \(\text{H}_2\text{O}\) and expand its coordination number beyond four (forming a five- or six-coordinated intermediate). In contrast, carbon (period 2) in \(\text{CCl}_4\) has no \(d\) orbitals in its valence shell and cannot expand its coordination number beyond four, making \(\text{CCl}_4\) inert to hydrolysis.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The main reason \(\text{SiCl}_4\) is easily hydrolysed compared to \(\text{CCl}_4\) is that \(\text{Si}\) can extend its coordination number beyond four.</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>সমযোজী হ্যালাইডের আর্দ্রবিশ্লেষণের জন্য জলের অণুর অক্সিজেন পরমাণুর নিঃসঙ্গ ইলেকট্রন জোড়কে কেন্দ্রীয় পরমাণুর ফাঁকা কক্ষকে প্রবেশ করতে হয়।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>\(\text{SiCl}_4\)-এ সিলিকন পরমাণুর (তৃতীয় পর্যায়) যোজ্যতা কক্ষে ফাঁকা \(3d\) কক্ষক থাকায় এটি জলের অণু থেকে ইলেকট্রন জোড় গ্রহণ করে তার সংযুক্তি সংখ্যা (coordination number) ৪-এর বেশি (৫ বা ৬) বৃদ্ধি করতে পারে। কিন্তু \(\text{CCl}_4\)-এ কার্বনের যোজ্যতা কক্ষে কোনো \(d\)-কক্ষক না থাকায় এটি সংযুক্তি সংখ্যা ৪-এর বেশি বাড়াতে পারে না।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(\text{Si}\) তার সংযুক্তি সংখ্যা চারের বেশি বৃদ্ধি করতে পারে বলেই \(\text{CCl}_4\)-এর তুলনায় \(\text{SiCl}_4\) সহজে আর্দ্রবিশ্লেষিত হয়।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{Si} - \text{Cl}\) bond is weaker than \(\text{C} - \text{Cl}\) bond.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{SiCl}_4\) can form hydrogen bonds.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{SiCl}_4\) is covalent.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{Si}\) can extend its coordination number beyond four.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:p-block-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2018_CATEGORYI_Q50 - Complex cation formed by AgCl in NH4OH</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Silver chloride dissolves in excess of ammonium hydroxide solution. The cation present in the resulting solution is</p><hr/><p>অতিরিক্ত পরিমাণ অ্যামোনিয়াম হাইড্রক্সাইড দ্রবণে সিলভার ক্লোরাইড দ্রবীভূত হয় । উক্ত দ্রবণে উৎপন্ন ক্যাটায়নটি হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Sparingly soluble silver chloride (\(\text{AgCl}\)) dissolves in aqueous ammonia (\(\text{NH}_4\text{OH}\)) due to the formation of a soluble linear diammine silver(I) complex ion.</p>
+<p><strong>Step 2: Evaluation</strong><br/>The dissolution reaction is:<br/>\[\text{AgCl}(s) + 2\text{NH}_4\text{OH}(aq) \to [\text{Ag}(\text{NH}_3)_2]^+(aq) + \text{Cl}^-(aq) + 2\text{H}_2\text{O}(l)\]<br/>Here, \(\text{Ag}^+\) has a coordination number of 2 and forms the complex cation \([\text{Ag}(\text{NH}_3)_2]^+\).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The cation present in the resulting solution is \([\text{Ag}(\text{NH}_3)_2]^+\).</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>স্বল্প দ্রাব্য সিলভার ক্লোরাইড (\(\text{AgCl}\)) অতিরিক্ত অ্যামোনিয়াম হাইড্রক্সাইড (\(\text{NH}_4\text{OH}\)) দ্রবণে একটি দ্রাব্য জটিল ক্যাটায়ন গঠনের মাধ্যমে দ্রবীভূত হয়।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>বিক্রিয়াটি হলো:<br/>\[\text{AgCl}(s) + 2\text{NH}_4\text{OH}(aq) \to [\text{Ag}(\text{NH}_3)_2]^+(aq) + \text{Cl}^-(aq) + 2\text{H}_2\text{O}(l)\]<br/>এখানে \(\text{Ag}^+\)-এর সংযুক্তি সংখ্যা ২ এবং উৎপন্ন জটিল ক্যাটায়নটি হলো \([\text{Ag}(\text{NH}_3)_2]^+\)।</p>
+<p><strong>ধাপ ৩: চূড়ান্ত সিদ্ধান্ত</strong><br/>উক্ত দ্রবণে উৎপন্ন ক্যাটায়নটি হলো \([\text{Ag}(\text{NH}_3)_2]^+\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([\text{Ag}(\text{NH}_3)_6]^+\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([\text{Ag}(\text{NH}_3)_4]^+\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{Ag}^+\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([\text{Ag}(\text{NH}_3)_2]^+\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:coordination-compounds</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

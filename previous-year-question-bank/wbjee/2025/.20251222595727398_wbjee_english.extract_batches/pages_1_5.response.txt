@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q01 - Potential difference of domestic AC supply</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For a domestic AC supply of \(220\text{ V}\) at \(50\) cycles per sec, the potential difference between the terminals of a two-pin electric outlet in a room is given by</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The root-mean-square (rms) voltage of the domestic AC supply is \(V_{\text{rms}} = 220\text{ V}\) and the frequency is \(f = 50\text{ Hz}\) (cycles per second).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The domestic AC supply is assumed to be sinusoidal in time and can be represented using a cosine function of the form \(V(t) = V_0 \cos(\omega t)\), where \(V_0\) is the peak voltage and \(\omega\) is the angular frequency.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The peak voltage is related to the rms voltage by \(V_0 = V_{\text{rms}}\sqrt{2}\). The angular frequency is given by \(\omega = 2\pi f\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculating the peak voltage:<br/>\[V_0 = 220\sqrt{2}\text{ V}\]<br/>Calculating the angular frequency:<br/>\[\omega = 2\pi \times 50 = 100\pi\text{ rad/s}\]<br/>Substituting \(V_0\) and \(\omega\) into the instantaneous voltage expression gives:<br/>\[V(t) = 220\sqrt{2}\cos(100\pi t)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The amplitude \(220\sqrt{2}\text{ V}\) exceeds the rms value \(220\text{ V}\) by a factor of \(\sqrt{2}\), and \(100\pi\text{ rad/s}\) corresponds to \(50\text{ Hz}\). Thus, the potential difference is \(V(t) = 220\sqrt{2}\cos(100\pi t)\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(V(t) = 220\sqrt{2}\cos(100\pi t)\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(V(t) = 220\sin(50\pi t)\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(V(t) = 220\cos(100\pi t)\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(V(t) = 220\sqrt{2}\cos(50\pi t)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q02 - Coordinates of body under constant force</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A force \(\vec{F} = a\hat{i} + b\hat{j} + c\hat{k}\) is acting on a body of mass \(m\). The body was initially at rest at the origin. The co-ordinates of the body after time '\(t\)' will be</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A constant force \(\vec{F} = a\hat{i} + b\hat{j} + c\hat{k}\) acts on a body of mass \(m\). At \(t = 0\), the initial position is \(\vec{r}_0 = \vec{0}\) and the initial velocity is \(\vec{u} = \vec{0}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The motion is analyzed in a standard three-dimensional Cartesian coordinate system with unit vectors \(\hat{i}, \hat{j}, \hat{k}\) along the \(x, y, z\) axes respectively.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton's second law, the acceleration is \(\vec{a}_{\text{acc}} = \frac{\vec{F}}{m}\). Since the force is constant, the position vector at time \(t\) is given by the kinematic equation \(\vec{r}(t) = \vec{r}_0 + \vec{u}t + \frac{1}{2}\vec{a}_{\text{acc}}t^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The acceleration of the body is:<br/>\[\vec{a}_{\text{acc}} = \frac{a}{m}\hat{i} + \frac{b}{m}\hat{j} + \frac{c}{m}\hat{k}\]<br/>Since \(\vec{r}_0 = \vec{0}\) and \(\vec{u} = \vec{0}\), the position vector after time \(t\) is:<br/>\[\vec{r}(t) = \frac{1}{2}\left(\frac{a}{m}\hat{i} + \frac{b}{m}\hat{j} + \frac{c}{m}\hat{k}\right)t^2 = \frac{at^2}{2m}\hat{i} + \frac{bt^2}{2m}\hat{j} + \frac{ct^2}{2m}\hat{k}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each component has dimensions of length \([\text{L}]\) since \([a t^2 / m] = [\text{M L T}^{-2}][\text{T}^2][\text{M}^{-1}] = [\text{L}]\). Therefore, the coordinates of the body after time \(t\) are \(\frac{at^2}{2m}, \frac{bt^2}{2m}, \frac{ct^2}{2m}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{at^2}{2m}, \frac{bt^2}{2m}, \frac{ct^2}{2m}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{at^2}{2m}, \frac{bt^2}{m}, \frac{ct^2}{2m}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{at^2}{m}, \frac{bt^2}{2m}, \frac{ct^2}{2m}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{at^2}{2m}, \frac{bt^2}{2m}, \frac{ct^2}{m}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q03 - Maximum speed in oscillating electric field</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider a particle of mass \(1\text{ gm}\) and charge \(1.0\text{ Coulomb}\) is at rest. Now the particle is subjected to an electric field \(E(t) = E_0 \sin \omega t\) in the \(x\)-direction, where \(E_0 = 2\text{ Newton/Coulomb}\) and \(\omega = 1000\text{ rad/sec}\). The maximum speed attained by the particle is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the particle \(m = 1\text{ g} = 10^{-3}\text{ kg}\), charge \(q = 1.0\text{ C}\), initial velocity \(v(0) = 0\), electric field amplitude \(E_0 = 2\text{ N/C}\), and angular frequency \(\omega = 1000\text{ rad/s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion takes place along the positive \(x\)-axis, and the electric field is \(E(t) = E_0 \sin(\omega t)\) starting at \(t = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The electrostatic force is \(F(t) = qE(t)\), so the acceleration is \(a(t) = \frac{qE_0}{m}\sin(\omega t)\). Velocity is obtained by integrating acceleration with respect to time: \(v(t) = \int_0^t a(t')\,dt'\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating the acceleration from \(t' = 0\) to \(t\):<br/>\[v(t) = \int_0^t \frac{qE_0}{m}\sin(\omega t')\,dt' = \frac{qE_0}{m\omega}\left[-\cos(\omega t')\right]_0^t = \frac{qE_0}{m\omega}(1 - \cos\omega t)\]<br/>The maximum value of \((1 - \cos\omega t)\) occurs when \(\cos\omega t = -1\), giving a factor of \(2\):<br/>\[v_{\max} = \frac{2qE_0}{m\omega} = \frac{2 \times 1.0 \times 2}{10^{-3} \times 1000} = 4\text{ m/s}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(1 - \cos\omega t \ge 0\), the velocity never becomes negative and oscillates between \(0\) and \(4\text{ m/s}\). Thus, the maximum speed attained by the particle is \(4\text{ m/sec}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(2\text{ m/sec}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(4\text{ m/sec}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(6\text{ m/sec}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(8\text{ m/sec}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q04 - Relationship between undecayed nuclei and activity</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The number of undecayed nuclei \(N\) in a sample of radioactive material as a function of time (\(t\)) is shown in the figure. Which of the following graphs correctly show the relationship between \(N\) and the activity '\(A\)'?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Graph of undecayed nuclei N versus time t" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given graph shows an exponential decay of the number of undecayed nuclei \(N\) with time \(t\). We need the relationship between \(N\) and the activity \(A\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Radioactive decay follows first-order kinetics with a constant decay constant \(\lambda &gt; 0\), and activity \(A\) is defined as the magnitude of the rate of decay.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>According to the law of radioactive decay, \(N(t) = N_0 e^{-\lambda t}\), and the activity is given by \(A = \left|\frac{dN}{dt}\right| = \lambda N\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rearranging the activity equation to express \(N\) in terms of \(A\):<br/>\[N = \left(\frac{1}{\lambda}\right)A\]<br/>Since \(\frac{1}{\lambda}\) is a positive constant, \(N\) is directly proportional to \(A\). On a plot with \(N\) on the vertical axis and \(A\) on the horizontal axis, this equation represents a straight line passing through the origin \((0, 0)\) with a positive slope \(\frac{1}{\lambda}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(A = 0\), \(N = 0\), and as \(A\) increases, \(N\) increases linearly. Therefore, the correct graph is the straight line passing through the origin with a positive slope.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Linear graph of N versus A passing through origin with positive slope" /></p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Exponentially decreasing curve of N versus A" /></p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Straight line with negative slope of N versus A" /></p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Horizontal line of N versus A" /></p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q05 - Time taken to walk up moving escalator</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ruma reached the metro station and found that the escalator was not working. She walked up the stationary escalator with velocity \(v_1\) in time \(t_1\). On other day if she remains stationary on the escalator moving with velocity \(v_2\), then escalator takes her up in time \(t_2\). The time taken by her to walk up with velocity \(v_1\) on the moving escalator will be</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Time taken to walk up the stationary escalator at speed \(v_1\) is \(t_1\). Time taken to be carried up while standing on the moving escalator at speed \(v_2\) is \(t_2\). Let \(L\) be the length of the escalator.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both velocities \(v_1\) and \(v_2\) are constant and directed up the escalator. Here \(v_1\) is Ruma's walking speed relative to the escalator, and \(v_2\) is the escalator's speed relative to the ground.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For uniform motion, distance equals speed multiplied by time. By relative velocity addition, her speed relative to the ground when walking up the moving escalator is \(v = v_1 + v_2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the two given cases:<br/>\[v_1 = \frac{L}{t_1} \quad \text{and} \quad v_2 = \frac{L}{t_2}\]<br/>When she walks up the moving escalator, the time \(t\) taken to cover distance \(L\) is:<br/>\[t = \frac{L}{v_1 + v_2} = \frac{L}{\frac{L}{t_1} + \frac{L}{t_2}} = \frac{1}{\frac{1}{t_1} + \frac{1}{t_2}} = \frac{t_1 t_2}{t_2 + t_1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The expression \(\frac{t_1 t_2}{t_2 + t_1}\) has dimensions of time and is smaller than both \(t_1\) and \(t_2\), as expected when both speeds add up. Thus, the required time is \(\frac{t_1 t_2}{t_2 + t_1}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{t_1 t_2}{t_2 - t_1}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{t_1 t_2}{t_2 + t_1}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{t_1 - t_2}{t_1 + t_2}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(\frac{t_1 + t_2}{2(t_1 - t_2)}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q06 - Single slit diffraction with blue light</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A single slit diffraction pattern is obtained using a beam of red light. If red light is replaced by blue light then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In a single-slit diffraction pattern formed on a screen at distance \(D\) from a slit of width \(a\), the linear width of the central maximum is \(w_0 = \frac{2\lambda D}{a}\) and the width of each secondary fringe is \(\beta = \frac{\lambda D}{a}\), where \(\lambda\) is the wavelength of the light used.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Both the central maximum width and the secondary fringe widths are directly proportional to the wavelength \(\lambda\) of the incident light.</p>
+<p><strong>Step 3: Application</strong><br/>Blue light has a shorter wavelength than red light (\(\lambda_{\text{blue}} &lt; \lambda_{\text{red}}\)). When red light is replaced by blue light, the angular and linear widths of all diffraction fringes decrease.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Because the fringe widths decrease, the fringes will become narrower and crowded together.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>the diffraction pattern will disappear.</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>fringes will become narrower and crowded together.</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>fringes will become broader and will be further apart.</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>there is no change in the diffraction pattern.</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q07 - Dimension of quantity involving permittivity and voltage</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A quantity \(X\) is given by \(\varepsilon_0 L \frac{\Delta V}{\Delta t}\), where \(\varepsilon_0\) is the permittivity of free space, \(L\) is the length, \(\Delta V\) is a potential difference and \(\Delta t\) is a time interval. The dimension of \(X\) is same as that of</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The quantity is defined as \(X = \varepsilon_0 L \frac{\Delta V}{\Delta t}\), where \(\varepsilon_0\) is permittivity of free space, \(L\) is length, \(\Delta V\) is potential difference, and \(\Delta t\) is time interval.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard SI dimensional analysis is used with fundamental quantities mass \([\text{M}]\), length \([\text{L}]\), time \([\text{T}]\), and electric current \([\text{A}]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Capacitance \(C\) of a spherical conductor of radius \(L\) is \(C = 4\pi\varepsilon_0 L\), so \([\varepsilon_0 L] = [C]\). Also, electric charge is \(Q = C \Delta V\), and electric current is \(I = \frac{\Delta Q}{\Delta t}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the dimensional equivalence \([\varepsilon_0 L] = [C]\):<br/>\[[X] = [\varepsilon_0 L]\left[\frac{\Delta V}{\Delta t}\right] = \frac{[C][\Delta V]}{[\Delta t]} = \frac{[Q]}{[\Delta t]} = [I]\]<br/>Alternatively, in fundamental dimensions:<br/>\[[\varepsilon_0] = [\text{M}^{-1}\text{L}^{-3}\text{T}^4\text{A}^2], \quad [\Delta V] = [\text{M}\text{L}^2\text{T}^{-3}\text{A}^{-1}]\]<br/>\[[X] = [\text{M}^{-1}\text{L}^{-3}\text{T}^4\text{A}^2][\text{L}]\frac{[\text{M}\text{L}^2\text{T}^{-3}\text{A}^{-1}]}{[\text{T}]} = [\text{A}]\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both methods yield the dimension \([\text{A}]\), which is the dimension of electric current. Thus, the dimension of \(X\) is the same as that of Current.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>Resistance</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>Charge</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>Voltage</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Current</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q08 - Longitudinal strain in steel wire in elevator</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>One end of a steel wire is fixed to the ceiling of an elevator moving up with an acceleration \(2\text{ m/s}^2\) and a load of \(10\text{ kg}\) hangs from the other end. If the cross section of the wire is \(2\text{ cm}^2\), then the longitudinal strain in the wire will be (\(g = 10\text{ m/s}^2\) and \(Y = 2.0 \times 10^{11}\text{ N/m}^2\))</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="10 kg load hanging from ceiling of an elevator accelerating upwards at 2 m/s^2" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>As shown in the diagram, a load of mass \(m = 10\text{ kg}\) hangs from a steel wire attached to the ceiling of an elevator accelerating upwards at \(a = 2\text{ m/s}^2\). Cross-sectional area \(A = 2\text{ cm}^2 = 2 \times 10^{-4}\text{ m}^2\), acceleration due to gravity \(g = 10\text{ m/s}^2\), and Young's modulus \(Y = 2.0 \times 10^{11}\text{ N/m}^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Upward direction is taken as positive. The wire is assumed to be massless and obeys Hooke's law within the elastic limit.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton's second law for the hanging mass, \(T - mg = ma\). Longitudinal stress is \(\sigma = \frac{T}{A}\), and Young's modulus is \(Y = \frac{\text{Stress}}{\text{Strain}}\), so longitudinal strain is \(\epsilon = \frac{\sigma}{Y}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculating the tension \(T\) in the wire:<br/>\[T = m(g + a) = 10 \times (10 + 2) = 120\text{ N}\]<br/>Calculating the longitudinal stress:<br/>\[\sigma = \frac{T}{A} = \frac{120}{2 \times 10^{-4}} = 6 \times 10^5\text{ N/m}^2\]<br/>Calculating the longitudinal strain:<br/>\[\epsilon = \frac{\sigma}{Y} = \frac{6 \times 10^5}{2.0 \times 10^{11}} = 3 \times 10^{-6}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Strain is dimensionless and typically very small (on the order of \(10^{-6}\)) for steel under moderate loads. Therefore, the longitudinal strain in the wire is \(3 \times 10^{-6}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(4 \times 10^{11}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(3 \times 10^{-6}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(8 \times 10^{-6}\)</p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p>\(2 \times 10^{-6}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_Q09 - Current-voltage characteristic of diode in parallel with resistor</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A diode is connected in parallel with a resistance as shown in Figure. The most probable current (\(I\))-voltage (\(V\)) characteristic is</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Circuit showing a diode in parallel with resistor R connected to voltage source V" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circuit shows a p-n junction diode connected in parallel with a resistor \(R\) across a voltage source \(V\). The anode of the diode is connected to the positive terminal of the source for \(V &gt; 0\), and total current \(I\) leaves the positive terminal.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(V &gt; 0\), the diode is forward biased; for \(V &lt; 0\), the diode is reverse biased and treated as non-conducting (prior to breakdown).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Kirchhoff's current law, the total current is the sum of the current through the resistor and the current through the diode: \(I = I_R + I_D = \frac{V}{R} + I_D(V)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In reverse bias (\(V &lt; 0\)), the diode blocks current (\(I_D \approx 0\)), so the total current flows solely through the resistor: \(I = \frac{V}{R}\). This produces a straight line passing through the origin in the third quadrant with constant slope \(\frac{1}{R}\).<br/>In forward bias (\(V &gt; 0\)), initially the current increases linearly as \(\frac{V}{R}\), and once the forward voltage exceeds the knee voltage of the diode, the diode current \(I_D\) increases exponentially. Thus, the total current \(I = \frac{V}{R} + I_D\) curves sharply upwards in the first quadrant.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The \(I\)-\(V\) graph must be linear with a positive slope in the third quadrant (\(V &lt; 0\)) and curve upwards with increasing slope in the first quadrant (\(V &gt; 0\)).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="I-V graph linear in third quadrant and curving upwards in first quadrant" /></p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="I-V graph linear in third quadrant and saturating in first quadrant" /></p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="I-V graph showing half-wave rectified arches" /></p>]]></text>
+    </answer>
+    <answer fraction="-25" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="I-V graph zero for negative V and exponential for positive V" /></p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q51 - Angle between two vectors from norms</text></name>
+    <questiontext format="html"><text>&lt;p&gt;For non-zero vectors \(\vec{a}\) and \(\vec{b}\), if \(|\vec{a} + \vec{b}| &amp;lt; |\vec{a} - \vec{b}|\), then \(\vec{a}\) and \(\vec{b}\) are&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(\vec{a}\) and \(\vec{b}\) are non-zero vectors (\(|\vec{a}| &amp;gt; 0\), \(|\vec{b}| &amp;gt; 0\)) satisfying \(|\vec{a} + \vec{b}| &amp;lt; |\vec{a} - \vec{b}|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\theta \in [0, \pi]\) be the angle between \(\vec{a}\) and \(\vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since both sides of the inequality are non-negative, squaring preserves the inequality: \(|\vec{a} \pm \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 \pm 2\vec{a}\cdot\vec{b}\), where \(\vec{a}\cdot\vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Squaring both sides of \(|\vec{a} + \vec{b}| &amp;lt; |\vec{a} - \vec{b}|\):&lt;br/&gt;\(|\vec{a} + \vec{b}|^2 &amp;lt; |\vec{a} - \vec{b}|^2\)&lt;br/&gt;\(|\vec{a}|^2 + |\vec{b}|^2 + 2\vec{a}\cdot\vec{b} &amp;lt; |\vec{a}|^2 + |\vec{b}|^2 - 2\vec{a}\cdot\vec{b}\)&lt;br/&gt;\(4\vec{a}\cdot\vec{b} &amp;lt; 0 \implies \vec{a}\cdot\vec{b} &amp;lt; 0\)&lt;br/&gt;Since \(|\vec{a}||\vec{b}|\cos\theta &amp;lt; 0\) and \(|\vec{a}||\vec{b}| &amp;gt; 0\), we get \(\cos\theta &amp;lt; 0\).&lt;br/&gt;For \(\theta \in [0, \pi]\), \(\cos\theta &amp;lt; 0\) implies \(\frac{\pi}{2} &amp;lt; \theta \le \pi\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{a}\) and \(\vec{b}\) are non-zero and \(\cos\theta &amp;lt; 0\) (with \(\theta &amp;gt; \frac{\pi}{2}\)), the vectors are inclined at an obtuse angle.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;collinear&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;perpendicular to each other&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;inclined at an acute angle&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;inclined at an obtuse angle&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q52 - General solution of Bernoulli differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;General solution of \(y\frac{dy}{dx} + by^2 = a \cos x\), \(0 &amp;lt; x &amp;lt; 1\) is (here \(c\) is an arbitrary constant)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The differential equation is \(y\frac{dy}{dx} + by^2 = a\cos x\) on \(0 &amp;lt; x &amp;lt; 1\), where \(a, b\) are constants and \(c\) is an arbitrary constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We substitute \(v = y^2\) to reduce the equation to a first-order linear differential equation in \(v\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(\frac{dv}{dx} + Pv = Q\), the integrating factor is \(\text{I.F.} = e^{\int P\,dx}\), and the solution is \(v \cdot \text{I.F.} = \int Q \cdot \text{I.F.} \, dx + C\). Also, \(\int e^{kx}\cos x \, dx = \frac{e^{kx}}{k^2 + 1}(k\cos x + \sin x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(v = y^2\), so \(\frac{dv}{dx} = 2y\frac{dy}{dx}\), or \(y\frac{dy}{dx} = \frac{1}{2}\frac{dv}{dx}\).&lt;br/&gt;Substituting into the differential equation:&lt;br/&gt;\(\frac{1}{2}\frac{dv}{dx} + bv = a\cos x \implies \frac{dv}{dx} + 2bv = 2a\cos x\)&lt;br/&gt;The integrating factor is \(\text{I.F.} = e^{\int 2b\,dx} = e^{2bx}\).&lt;br/&gt;Multiplying through and integrating:&lt;br/&gt;\(v e^{2bx} = 2a \int e^{2bx}\cos x \, dx + C_1\)&lt;br/&gt;Using the standard integral with \(k = 2b\):&lt;br/&gt;\(y^2 e^{2bx} = 2a \cdot \frac{e^{2bx}}{4b^2 + 1}(2b\cos x + \sin x) + C_1\)&lt;br/&gt;Multiplying both sides by \((4b^2 + 1)e^{-2bx}\) and setting \(c = (4b^2 + 1)C_1\):&lt;br/&gt;\((4b^2 + 1)y^2 = 2a(\sin x + 2b\cos x) + ce^{-2bx}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \((4b^2 + 1)y^2 = 2a(\sin x + 2b\cos x) + ce^{-2bx}\) with respect to \(x\) gives \(2(4b^2 + 1)y\frac{dy}{dx} = 2a(\cos x - 2b\sin x) - 2bce^{-2bx}\), and adding \(2b(4b^2 + 1)y^2\) yields \(2(4b^2 + 1)a\cos x\), confirming the solution \((4b^2 + 1)y^2 = 2a(\sin x + 2b\cos x) + ce^{-2bx}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(y^2 = 2a(2b\sin x + \cos x) + ce^{-2bx}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\((4b^2 + 1)y^2 = 2a(\sin x + 2b\cos x) + ce^{-2bx}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((4b^2 + 1)y^2 = 2a(\sin x + 2b\cos x) + ce^{2bx}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(y^2 = 2a(2b\sin x + \cos x) + ce^{-2bx}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q53 - Points on ellipse with equal opposite rates</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The points of the ellipse \(16x^2 + 9y^2 = 400\) at which the ordinate decreases at the same rate at which the abscissa increases is/are given by&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse is \(16x^2 + 9y^2 = 400\). At the required point(s), the ordinate \(y\) decreases at the same rate as the abscissa \(x\) increases.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(t\) denote time (or parameter). "Ordinate decreases at the same rate at which abscissa increases" means \(\frac{dy}{dt} = -\frac{dx}{dt}\) (with \(\frac{dx}{dt} \neq 0\)), i.e., \(\frac{dy}{dx} = -1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Differentiating the implicit curve \(16x^2 + 9y^2 = 400\) with respect to \(t\) relates \(\frac{dx}{dt}\) and \(\frac{dy}{dt}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiating \(16x^2 + 9y^2 = 400\) with respect to \(t\):&lt;br/&gt;\(32x\frac{dx}{dt} + 18y\frac{dy}{dt} = 0\)&lt;br/&gt;Substitute \(\frac{dy}{dt} = -\frac{dx}{dt}\):&lt;br/&gt;\((32x - 18y)\frac{dx}{dt} = 0 \implies 32x = 18y \implies y = \frac{16}{9}x\)&lt;br/&gt;Substitute \(y = \frac{16}{9}x\) into the ellipse equation:&lt;br/&gt;\(16x^2 + 9\left(\frac{16}{9}x\right)^2 = 400\)&lt;br/&gt;\(16x^2 + \frac{256}{9}x^2 = 400 \implies \frac{400}{9}x^2 = 400 \implies x^2 = 9 \implies x = \pm 3\)&lt;br/&gt;Find the corresponding \(y\)-values:&lt;br/&gt;- For \(x = 3\): \(y = \frac{16}{9}(3) = \frac{16}{3}\).&lt;br/&gt;- For \(x = -3\): \(y = \frac{16}{9}(-3) = -\frac{16}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \((3, \frac{16}{3})\): \(16(9) + 9\left(\frac{256}{9}\right) = 144 + 256 = 400\). Therefore, the points are \(\left(3, \frac{16}{3}\right)\) and \(\left(-3, -\frac{16}{3}\right)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\left(3, \frac{16}{3}\right)\) &amp;amp; \(\left(-3, -\frac{16}{3}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(3, -\frac{16}{3}\right)\) &amp;amp; \(\left(-3, \frac{16}{3}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(\frac{1}{16}, \frac{1}{9}\right)\) &amp;amp; \(\left(-\frac{1}{16}, -\frac{1}{9}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(\frac{1}{16}, -\frac{1}{9}\right)\) &amp;amp; \(\left(-\frac{1}{16}, \frac{1}{9}\right)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q54 - Dictionary rank of the word COCHIN</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The letters of the word COCHIN are permuted and all permutations are arranged in an alphabetical order as in an English dictionary. The number of words that appear before the word COCHIN is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The word is COCHIN, containing \(6\) letters: C, C, H, I, N, O (with C appearing twice and H, I, N, O each appearing once).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All distinct permutations are listed in strict lexicographical (alphabetical) order.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a fixed prefix, the number of distinct completions using the remaining \(k\) letters (all distinct) is \(k!\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;List the letters in alphabetical order: C, C, H, I, N, O.&lt;br/&gt;Count words starting with `C` followed by a letter alphabetically earlier than `O`:&lt;br/&gt;- Words starting with `CC`: remaining letters `{H, I, N, O}` give \(4! = 24\) words.&lt;br/&gt;- Words starting with `CH`: remaining letters `{C, I, N, O}` give \(4! = 24\) words.&lt;br/&gt;- Words starting with `CI`: remaining letters `{C, H, N, O}` give \(4! = 24\) words.&lt;br/&gt;- Words starting with `CN`: remaining letters `{C, H, I, O}` give \(4! = 24\) words.&lt;br/&gt;Now consider words starting with `CO`: the remaining letters in alphabetical order are `C, H, I, N`.&lt;br/&gt;Thus, the very first word starting with `CO` in alphabetical order is `COCHIN` itself.&lt;br/&gt;Total number of words appearing before `COCHIN` is:&lt;br/&gt;\(24 + 24 + 24 + 24 = 96\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;There are \(4\) prefixes before `CO` (`CC, CH, CI, CN`), each with \(4! = 24\) permutations, giving \(4 \times 24 = 96\) words before `COCHIN`.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(96\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(48\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(183\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(267\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q55 - n-th power of lower triangular matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the matrix \(A = \begin{pmatrix} 2 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 2 &amp;amp; 0 \\ 2 &amp;amp; 0 &amp;amp; 2 \end{pmatrix}\), then \(A^n = \begin{pmatrix} a &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; a &amp;amp; 0 \\ b &amp;amp; 0 &amp;amp; a \end{pmatrix}\), \(n \in \mathbb{N}\) where&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A = \begin{pmatrix} 2 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 2 &amp;amp; 0 \\ 2 &amp;amp; 0 &amp;amp; 2 \end{pmatrix}\) and \(A^n = \begin{pmatrix} a &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; a &amp;amp; 0 \\ b &amp;amp; 0 &amp;amp; a \end{pmatrix}\) for \(n \in \mathbb{N}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(I\) denotes the \(3 \times 3\) identity matrix and \(N = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 2 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since \(2I\) and \(N\) commute (\(2I \cdot N = N \cdot 2I\)), the binomial theorem applies to \((2I + N)^n = \sum_{k=0}^{n} \binom{n}{k} (2I)^{n-k} N^k\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write \(A = 2I + N\), where \(N = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 2 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\).&lt;br/&gt;Compute \(N^2\):&lt;br/&gt;\(N^2 = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 2 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 2 &amp;amp; 0 &amp;amp; 0 \end{pmatrix} = O\) (zero matrix)&lt;br/&gt;Hence \(N^k = O\) for all \(k \ge 2\).&lt;br/&gt;Applying the binomial theorem:&lt;br/&gt;\(A^n = (2I + N)^n = \binom{n}{0}(2I)^n + \binom{n}{1}(2I)^{n-1} N = 2^n I + n \cdot 2^{n-1} N\)&lt;br/&gt;Substituting \(I\) and \(N\):&lt;br/&gt;\(A^n = \begin{pmatrix} 2^n &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 2^n &amp;amp; 0 \\ n \cdot 2^{n-1} \cdot 2 &amp;amp; 0 &amp;amp; 2^n \end{pmatrix} = \begin{pmatrix} 2^n &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 2^n &amp;amp; 0 \\ n 2^n &amp;amp; 0 &amp;amp; 2^n \end{pmatrix}\)&lt;br/&gt;Comparing with the given form of \(A^n\), we get \(a = 2^n\) and \(b = n 2^n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(n = 1\), \(a = 2^1 = 2\) and \(b = 1 \cdot 2^1 = 2\), matching \(A\). For \(n = 2\), \(A^2 = \begin{pmatrix} 4 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 4 &amp;amp; 0 \\ 8 &amp;amp; 0 &amp;amp; 4 \end{pmatrix}\), matching \(a = 2^2 = 4\) and \(b = 2 \cdot 2^2 = 8\). Therefore, \(a = 2^n, b = n2^n\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a = 2n, b = 2^n\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a = 2^n, b = 2n\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a = 2^n, b = n2^{n-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(a = 2^n, b = n2^n\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q56 - Sum of cubes of first n odd numbers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The sum of \(n\) terms of the following series: \(1^3 + 3^3 + 5^3 + 7^3 + \dots\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the sum \(S_n\) of the first \(n\) terms of the series \(1^3 + 3^3 + 5^3 + 7^3 + \dots\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The \(r\)-th term is \(t_r = (2r - 1)^3\) for \(r = 1, 2, \dots, n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Standard summation formulas:&lt;br/&gt;\(\sum_{r=1}^n r^3 = \left[\frac{n(n+1)}{2}\right]^2\), \(\sum_{r=1}^n r^2 = \frac{n(n+1)(2n+1)}{6}\), \(\sum_{r=1}^n r = \frac{n(n+1)}{2}\), \(\sum_{r=1}^n 1 = n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expand the \(r\)-th term:&lt;br/&gt;\(t_r = (2r - 1)^3 = 8r^3 - 12r^2 + 6r - 1\)&lt;br/&gt;Sum from \(r = 1\) to \(n\):&lt;br/&gt;\(S_n = 8\sum_{r=1}^n r^3 - 12\sum_{r=1}^n r^2 + 6\sum_{r=1}^n r - \sum_{r=1}^n 1\)&lt;br/&gt;\(S_n = 8 \cdot \frac{n^2(n+1)^2}{4} - 12 \cdot \frac{n(n+1)(2n+1)}{6} + 6 \cdot \frac{n(n+1)}{2} - n\)&lt;br/&gt;\(S_n = 2n^2(n^2 + 2n + 1) - 2n(2n^2 + 3n + 1) + 3n(n + 1) - n\)&lt;br/&gt;\(S_n = (2n^4 + 4n^3 + 2n^2) - (4n^3 + 6n^2 + 2n) + (3n^2 + 3n) - n\)&lt;br/&gt;\(S_n = 2n^4 - n^2 = n^2(2n^2 - 1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(n = 1\): \(1^2(2 - 1) = 1 = 1^3\). For \(n = 2\): \(2^2(8 - 1) = 28 = 1^3 + 3^3\). Thus, the sum is \(n^2(2n^2 - 1)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(n^2(2n^2 - 1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(n^3(n - 1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(n^3 + 8n + 4\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2n^4 + 3n^2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q57 - Quadratic equation whose roots are squares</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(\alpha\) and \(\beta\) are roots of \(ax^2 + bx + c = 0\), then the equation whose roots are \(\alpha^2\) and \(\beta^2\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(\alpha\) and \(\beta\) are the roots of \(ax^2 + bx + c = 0\) (with \(a \neq 0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We seek a quadratic equation with roots \(\alpha^2\) and \(\beta^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Vieta's formulas, \(\alpha + \beta = -\frac{b}{a}\) and \(\alpha\beta = \frac{c}{a}\). A quadratic equation with roots \(r_1, r_2\) is \(x^2 - (r_1 + r_2)x + r_1 r_2 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the sum and product of the new roots \(\alpha^2\) and \(\beta^2\):&lt;br/&gt;Sum: \(\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta = \left(-\frac{b}{a}\right)^2 - 2\left(\frac{c}{a}\right) = \frac{b^2 - 2ac}{a^2}\)&lt;br/&gt;Product: \(\alpha^2\beta^2 = (\alpha\beta)^2 = \left(\frac{c}{a}\right)^2 = \frac{c^2}{a^2}\)&lt;br/&gt;Form the quadratic equation:&lt;br/&gt;\(x^2 - \left(\frac{b^2 - 2ac}{a^2}\right)x + \frac{c^2}{a^2} = 0\)&lt;br/&gt;Multiplying through by \(a^2\):&lt;br/&gt;\(a^2 x^2 - (b^2 - 2ac)x + c^2 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x^2 - 5x + 6 = 0\) (roots \(2, 3\)), \(a=1, b=-5, c=6\), giving \(x^2 - (25 - 12)x + 36 = x^2 - 13x + 36 = 0\), whose roots are \(4, 9\). Therefore, the required equation is \(a^2 x^2 - (b^2 - 2ac)x + c^2 = 0\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(a^2x^2 - (b^2 - 2ac)x + c^2 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a^2x^2 + (b^2 - ac)x + c^2 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a^2x^2 + (b^2 + ac)x + c^2 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a^2x^2 + (b^2 + 2ac)x + c^2 = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q58 - Series involving imaginary cube root of unity</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(\omega\) is an imaginary cube root of unity, then the value of \[(2 - \omega)(2 - \omega^2) + 2(3 - \omega)(3 - \omega^2) + \dots + (n - 1)(n - \omega)(n - \omega^2)\] is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(\omega\) is an imaginary cube root of unity, and we need to evaluate:&lt;br/&gt;\(S = \sum_{k=2}^{n} (k - 1)(k - \omega)(k - \omega^2)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(n \ge 2\) is a positive integer. Since \(\omega\) is an imaginary cube root of unity, \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using \(\omega + \omega^2 = -1\) and \(\omega^3 = 1\):&lt;br/&gt;\((k - \omega)(k - \omega^2) = k^2 - k(\omega + \omega^2) + \omega^3 = k^2 + k + 1\).&lt;br/&gt;Also, \((k - 1)(k^2 + k + 1) = k^3 - 1\) and \(\sum_{k=1}^{n} k^3 = \frac{n^2(n+1)^2}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite each term for \(k = 2, 3, \dots, n\):&lt;br/&gt;\((k - 1)(k - \omega)(k - \omega^2) = (k - 1)(k^2 + k + 1) = k^3 - 1\)&lt;br/&gt;Note that for \(k = 1\), \(k^3 - 1 = 0\), so we can start the sum at \(k = 1\):&lt;br/&gt;\(S = \sum_{k=1}^{n} (k^3 - 1) = \sum_{k=1}^{n} k^3 - \sum_{k=1}^{n} 1 = \frac{n^2}{4}(n + 1)^2 - n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(n = 2\), the single term is \((2 - \omega)(2 - \omega^2) = 4 + 2 + 1 = 7\). Evaluating \(\frac{2^2}{4}(3)^2 - 2 = 9 - 2 = 7\), which matches. Therefore, the value is \(\frac{n^2}{4}(n + 1)^2 - n\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{n^2}{4}(n + 1)^2 - n\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{n^2}{4}(n + 1)^2 + n\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{n^2}{4}(n + 1)^2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{n^2}{4}(n + 1) - n\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q59 - Finding n from consecutive binomial coefficients</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \({}^nC_{r-1} = 36\), \({}^nC_r = 84\) and \({}^nC_{r+1} = 126\), then the value of \({}^nC_8\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\({}^nC_{r-1} = 36\), \({}^nC_r = 84\), and \({}^nC_{r+1} = 126\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(n\) and \(r\) are positive integers with \(1 \le r \le n - 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The ratio of consecutive binomial coefficients is \(\frac{{}^nC_r}{{}^nC_{r-1}} = \frac{n - r + 1}{r}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Divide \({}^nC_r\) by \({}^nC_{r-1}\):&lt;br/&gt;\(\frac{n - r + 1}{r} = \frac{84}{36} = \frac{7}{3} \implies 3n - 3r + 3 = 7r \implies 3n - 10r = -3\)&lt;br/&gt;Divide \({}^nC_{r+1}\) by \({}^nC_r\):&lt;br/&gt;\(\frac{n - r}{r + 1} = \frac{126}{84} = \frac{3}{2} \implies 2n - 2r = 3r + 3 \implies 2n - 5r = 3\)&lt;br/&gt;Multiply the second equation by \(2\) to get \(4n - 10r = 6\), and subtract the first equation:&lt;br/&gt;\((4n - 10r) - (3n - 10r) = 6 - (-3) \implies n = 9\)&lt;br/&gt;Substituting \(n = 9\) gives \(5r = 18 - 3 = 15 \implies r = 3\).&lt;br/&gt;Now compute \({}^nC_8 = {}^9C_8 = {}^9C_1 = 9\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking: \({}^9C_2 = 36\), \({}^9C_3 = 84\), \({}^9C_4 = 126\). Therefore, \({}^nC_8 = 9\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(10\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(7\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(9\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q60 - Conditional probability of age given female</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a group of \(14\) males and \(6\) females, \(8\) and \(3\) of the males and females respectively are aged above \(40\) years. The probability that a person selected at random from the group is aged above \(40\) years, given that the selected person is a female, is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total males \(= 14\), total females \(= 6\) (total group size \(= 20\)).&lt;br/&gt;Males aged above \(40 = 8\); females aged above \(40 = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Each person in the group is equally likely to be selected at random.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Conditional probability is given by \(P(A \mid F) = \frac{P(A \cap F)}{P(F)} = \frac{n(A \cap F)}{n(F)}\), where \(A\) is the event "aged above \(40\) years" and \(F\) is the event "selected person is a female".&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(n(F) = 6\) and \(n(A \cap F) = 3\).&lt;br/&gt;Therefore:&lt;br/&gt;\(P(A \mid F) = \frac{3}{6} = \frac{1}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Half of the \(6\) females are aged above \(40\) years, so the conditional probability is \(\frac{1}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{2}{7}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{5}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q61 - Curve represented by cubic algebraic equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The equation \(x^3 - yx^2 + x - y = 0\) represents&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The equation in the real plane \(\mathbb{R}^2\) is \(x^3 - yx^2 + x - y = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We consider real solutions \((x, y) \in \mathbb{R}^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A product \(A \cdot B = 0\) over \(\mathbb{R}\) holds if and only if \(A = 0\) or \(B = 0\). For any real \(x\), \(x^2 + 1 \ge 1 &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Factor the left-hand side by grouping:&lt;br/&gt;\(x^2(x - y) + 1(x - y) = 0\)&lt;br/&gt;\((x - y)(x^2 + 1) = 0\)&lt;br/&gt;Since \(x^2 + 1 \ge 1 &amp;gt; 0\) for all \(x \in \mathbb{R}\), the factor \(x^2 + 1\) can never be zero.&lt;br/&gt;Dividing by \(x^2 + 1\) gives:&lt;br/&gt;\(x - y = 0 \implies y = x\)&lt;br/&gt;which is the equation of a straight line.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Every point on \(y = x\) satisfies \(x^3 - x^3 + x - x = 0\), and no other real points satisfy it. Thus, the equation represents a straight line.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;a hyperbola and two straight lines&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;a straight line&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;a parabola and two straight lines&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;a straight line and a circle&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q62 - Locus of midpoints of right-angled chords</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The locus of the midpoints of chords of the circle \(x^2 + y^2 = 1\) which subtends a right angle at the origin is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The circle is \(x^2 + y^2 = 1\) (center \(O(0, 0)\), radius \(r = 1\)). Each chord \(PQ\) subtends \(\angle POQ = 90^\circ\) at the origin \(O\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(M(h, k)\) be the midpoint of chord \(PQ\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The line joining the center \(O\) to the midpoint \(M\) of a chord \(PQ\) is perpendicular to \(PQ\) and bisects \(\angle POQ\). Thus \(\triangle OMP\) is a right-angled triangle at \(M\) with \(\angle POM = \frac{90^\circ}{2} = 45^\circ\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;In right \(\triangle OMP\), the hypotenuse is \(OP = r = 1\), and \(OM = \sqrt{h^2 + k^2}\).&lt;br/&gt;Using trigonometry in \(\triangle OMP\):&lt;br/&gt;\(\cos 45^\circ = \frac{OM}{OP} = \frac{\sqrt{h^2 + k^2}}{1}\)&lt;br/&gt;Since \(\cos 45^\circ = \frac{1}{\sqrt{2}}\):&lt;br/&gt;\(\sqrt{h^2 + k^2} = \frac{1}{\sqrt{2}}\)&lt;br/&gt;Squaring both sides:&lt;br/&gt;\(h^2 + k^2 = \frac{1}{2}\)&lt;br/&gt;Replacing \((h, k)\) by \((x, y)\), the locus is \(x^2 + y^2 = \frac{1}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For the chord joining \((1, 0)\) and \((0, 1)\), which subtends \(90^\circ\) at \((0, 0)\), the midpoint is \((\frac{1}{2}, \frac{1}{2})\), and \((\frac{1}{2})^2 + (\frac{1}{2})^2 = \frac{1}{2}\). Thus, the locus is \(x^2 + y^2 = \frac{1}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x^2 + y^2 = \frac{1}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(x^2 + y^2 = \frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(xy = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x^2 - y^2 = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q63 - Directrix of locus of midpoints of focal-vertex chords</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The locus of the midpoints of all chords of the parabola \(y^2 = 4ax\) through its vertex is another parabola with directrix&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The given parabola is \(y^2 = 4ax\), whose vertex is \(O(0, 0)\). Chords pass through \(O(0, 0)\) and meet the parabola again at \(P\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Any point \(P\) on \(y^2 = 4ax\) (other than the vertex) can be parametrized as \((at^2, 2at)\) for \(t \in \mathbb{R} \setminus \{0\}\). Let \(M(h, k)\) be the midpoint of \(OP\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The midpoint of \((0, 0)\) and \((at^2, 2at)\) is \(\left(\frac{at^2}{2}, at\right)\). For a parabola \(y^2 = 4Ax\), the directrix is \(x = -A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Equate the coordinates of \(M(h, k)\):&lt;br/&gt;\(h = \frac{at^2}{2}\) and \(k = at\)&lt;br/&gt;From the second equation, \(t = \frac{k}{a}\). Substituting into the first equation:&lt;br/&gt;\(h = \frac{a}{2}\left(\frac{k}{a}\right)^2 = \frac{k^2}{2a} \implies k^2 = 2ah\)&lt;br/&gt;Replacing \((h, k)\) by \((x, y)\), the locus is \(y^2 = 2ax\).&lt;br/&gt;Comparing \(y^2 = 2ax\) with \(y^2 = 4Ax\), we have \(4A = 2a \implies A = \frac{a}{2}\).&lt;br/&gt;Therefore, the directrix of the new parabola is \(x = -A = -\frac{a}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the midpoint scales both coordinates by \(\frac{1}{2}\), the parabola \(y^2 = 4ax\) (with directrix \(x = -a\)) is scaled by \(\frac{1}{2}\) about the origin to \(y^2 = 2ax\), whose directrix is \(x = -\frac{a}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x = -a\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x = a\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(x = -\frac{a}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q64 - Definite integral with greatest integer function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \([x]\) denotes the greatest integer less than or equal to \(x\), then the value of the integral \[\int_0^2 x^2[x]\,dx\] equals&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(I = \int_0^2 x^2[x]\,dx\), where \([x]\) is the greatest integer function.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On \([0, 1)\), \([x] = 0\). On \([1, 2)\), \([x] = 1\). At the single point \(x = 2\), changing the integrand value does not affect the Riemann integral.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By additivity of the definite integral over intervals, \(\int_0^2 f(x)\,dx = \int_0^1 f(x)\,dx + \int_1^2 f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Split the integral at \(x = 1\):&lt;br/&gt;\(I = \int_0^1 x^2(0)\,dx + \int_1^2 x^2(1)\,dx = 0 + \int_1^2 x^2\,dx\)&lt;br/&gt;Evaluate the remaining integral:&lt;br/&gt;\(I = \left[\frac{x^3}{3}\right]_1^2 = \frac{2^3}{3} - \frac{1^3}{3} = \frac{8 - 1}{3} = \frac{7}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([1, 2]\), \(1 \le x^2 \le 4\), so the integral must lie between \(1\) and \(4\); \(\frac{7}{3} \approx 2.33\) is within these bounds. Therefore, the value of the integral is \(\frac{7}{3}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{5}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{7}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{8}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{4}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT2_Q65 - Points of non-differentiability of maximum function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The number of points at which the function \(f(x) = \max\{a - x, a + x, b\}\), \(-\infty &amp;lt; x &amp;lt; \infty\), \(0 &amp;lt; a &amp;lt; b\) cannot be differentiable is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(f(x) = \max\{a - x, a + x, b\}\) for all \(x \in (-\infty, \infty)\), where \(0 &amp;lt; a &amp;lt; b\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(0 &amp;lt; a &amp;lt; b\), we have \(b - a &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Note that \(\max\{a - x, a + x\} = a + |x|\). A piecewise linear continuous function fails to be differentiable precisely at points where its left-hand derivative and right-hand derivative differ (sharp corners).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite \(f(x)\) as:&lt;br/&gt;\(f(x) = \max\{a + |x|, b\}\)&lt;br/&gt;Compare \(a + |x|\) and \(b\):&lt;br/&gt;\(a + |x| \le b \iff |x| \le b - a \iff -(b - a) \le x \le b - a\).&lt;br/&gt;Hence, \(f(x)\) is given piecewise by:&lt;br/&gt;- For \(x &amp;lt; -(b - a)\): \(f(x) = a - x\), so \(f'(x) = -1\).&lt;br/&gt;- For \(-(b - a) &amp;lt; x &amp;lt; b - a\): \(f(x) = b\), so \(f'(x) = 0\).&lt;br/&gt;- For \(x &amp;gt; b - a\): \(f(x) = a + x\), so \(f'(x) = 1\).&lt;br/&gt;At \(x = -(b - a)\), the left derivative is \(-1\) and the right derivative is \(0\) (not differentiable).&lt;br/&gt;At \(x = b - a\), the left derivative is \(0\) and the right derivative is \(1\) (not differentiable).&lt;br/&gt;Everywhere else, \(f(x)\) is linear and therefore differentiable.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(b - a &amp;gt; 0\), the two corner points \(-(b - a)\) and \(b - a\) are distinct. Thus, there are \(2\) points where \(f(x)\) cannot be differentiable.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q66 - Parabola parameter from chord intercept length</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the parabola \(x^2 = ay\) makes an intercept of length \(\sqrt{40}\) unit on the line \(y - 2x = 1\), then \(a\) is equal to&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The parabola is \(x^2 = ay\) and the line is \(y - 2x = 1\). The length of the chord intercepted by the parabola on the line is \(\sqrt{40}\) units.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the points of intersection be \(P(x_1, y_1)\) and \(Q(x_2, y_2)\), with \(a \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The distance between \((x_1, y_1)\) and \((x_2, y_2)\) on a line \(y = mx + c\) is \(PQ = \sqrt{1 + m^2}|x_1 - x_2|\). For a quadratic \(Ax^2 + Bx + C = 0\), \((x_1 - x_2)^2 = \frac{B^2 - 4AC}{A^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(y = 2x + 1\) into \(x^2 = ay\):&lt;br/&gt;\(x^2 = a(2x + 1) \implies x^2 - 2ax - a = 0\)&lt;br/&gt;Here \(x_1\) and \(x_2\) are the roots, so:&lt;br/&gt;\(x_1 + x_2 = 2a\) and \(x_1 x_2 = -a\)&lt;br/&gt;Compute \((x_1 - x_2)^2\):&lt;br/&gt;\((x_1 - x_2)^2 = (x_1 + x_2)^2 - 4x_1 x_2 = (2a)^2 - 4(-a) = 4a^2 + 4a = 4a(a + 1)\)&lt;br/&gt;Since the slope of \(y = 2x + 1\) is \(m = 2\):&lt;br/&gt;\(PQ^2 = (1 + 2^2)(x_1 - x_2)^2 = 5 \cdot 4a(a + 1) = 20a(a + 1)\)&lt;br/&gt;Set \(PQ^2 = 40\):&lt;br/&gt;\(20a(a + 1) = 40 \implies a(a + 1) = 2 \implies a^2 + a - 2 = 0 \implies (a - 1)(a + 2) = 0\)&lt;br/&gt;Thus, \(a = 1\) or \(a = -2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For both \(a = 1\) and \(a = -2\), the discriminant \(4a(a + 1) = 8 &amp;gt; 0\), so the intersections are real and distinct, giving chord length \(\sqrt{5 \times 8} = \sqrt{40}\). Hence, \(a\) can be \(1\) or \(-2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="50" format="html"><text>&lt;p&gt;\(-2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(-1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-3</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q67 - Monotonicity and critical points from derivative</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(f(x)\) is a function such that \(f'(x) = (x - 1)^2(4 - x)\), then&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The derivative of \(f(x)\) is \(f'(x) = (x - 1)^2(4 - x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(f(x)\) is differentiable on \(\mathbb{R}\), and its sign scheme is analyzed over \(\mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A point \(x = c\) is a critical point of a differentiable function \(f\) if \(f'(c) = 0\). A function is increasing on an interval \(I\) if \(f'(x) \ge 0\) on \(I\) (and zero at most at isolated points), and decreasing on \(I\) if \(f'(x) \le 0\) on \(I\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;strong&gt;Value at \(x = 0\):&lt;/strong&gt; Knowing \(f'(x)\) determines \(f(x)\) only up to an arbitrary additive constant \(C\), so \(f(0)\) cannot be uniquely determined as \(0\).&lt;br/&gt;2. &lt;strong&gt;Critical points:&lt;/strong&gt; Setting \(f'(x) = 0\) gives \((x - 1)^2(4 - x) = 0 \implies x = 1\) and \(x = 4\). Hence, \(x = 4\) is a critical point of \(f(x)\).&lt;br/&gt;3. &lt;strong&gt;Sign of \(f'(x)\):&lt;/strong&gt; Since \((x - 1)^2 \ge 0\) for all \(x \in \mathbb{R}\), the sign of \(f'(x)\) is governed by \((4 - x)\):&lt;br/&gt;- On \((-\infty, 4)\), \(4 - x &amp;gt; 0\), so \(f'(x) \ge 0\) (equal to \(0\) only at \(x = 1\)). Thus \(f(x)\) is increasing on \((0, 3) \subset (-\infty, 4)\).&lt;br/&gt;- On \((3, 5)\), \(f'(x) &amp;gt; 0\) on \((3, 4)\) and \(f'(x) &amp;lt; 0\) on \((4, 5)\), so \(f(x)\) is neither purely increasing nor purely decreasing on \((3, 5)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, the true statements are that \(f(x)\) is increasing in \((0, 3)\) and \(x = 4\) is a critical point of \(f(x)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(f(0) = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="50" format="html"><text>&lt;p&gt;\(f(x)\) is increasing in \((0, 3)\)&lt;/p&gt;</text></answer>
+    <answer fraction="50" format="html"><text>&lt;p&gt;\(x = 4\) is a critical point of \(f(x)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(f(x)\) is decreasing in \((3, 5)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-3</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q68 - Points on ellipse with tangent parallel to line</text></name>
+    <questiontext format="html"><text>&lt;p&gt;On the ellipse \(4x^2 + 9y^2 = 1\), the points at which the tangents are parallel to the line \(8x = 9y\) are&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse is \(4x^2 + 9y^2 = 1\), and the tangent at the required point(s) \((x, y)\) is parallel to the line \(8x = 9y\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Parallel lines have equal slopes. The line \(8x = 9y \iff y = \frac{8}{9}x\) has slope \(m = \frac{8}{9}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Implicit differentiation of \(4x^2 + 9y^2 = 1\) gives the slope \(\frac{dy}{dx}\) of the tangent at \((x, y)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiate \(4x^2 + 9y^2 = 1\) with respect to \(x\):&lt;br/&gt;\(8x + 18y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{4x}{9y}\)&lt;br/&gt;Equate this slope to the slope of \(8x = 9y\):&lt;br/&gt;\(-\frac{4x}{9y} = \frac{8}{9} \implies x = -2y\)&lt;br/&gt;Substitute \(x = -2y\) into the ellipse equation \(4x^2 + 9y^2 = 1\):&lt;br/&gt;\(4(-2y)^2 + 9y^2 = 1 \implies 16y^2 + 9y^2 = 1 \implies 25y^2 = 1 \implies y = \pm\frac{1}{5}\)&lt;br/&gt;Find the corresponding \(x\)-coordinates using \(x = -2y\):&lt;br/&gt;- For \(y = \frac{1}{5}\): \(x = -\frac{2}{5}\), giving \(\left(-\frac{2}{5}, \frac{1}{5}\right)\).&lt;br/&gt;- For \(y = -\frac{1}{5}\): \(x = \frac{2}{5}\), giving \(\left(\frac{2}{5}, -\frac{1}{5}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(\left(-\frac{2}{5}, \frac{1}{5}\right)\) and \(\left(\frac{2}{5}, -\frac{1}{5}\right)\) satisfy \(4\left(\frac{4}{25}\right) + 9\left(\frac{1}{25}\right) = \frac{25}{25} = 1\) and give slope \(-\frac{4(-2/5)}{9(1/5)} = \frac{8}{9}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(\left(\frac{2}{5}, \frac{1}{5}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="50" format="html"><text>&lt;p&gt;\(\left(-\frac{2}{5}, \frac{1}{5}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(\left(-\frac{2}{5}, -\frac{1}{5}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="50" format="html"><text>&lt;p&gt;\(\left(\frac{2}{5}, -\frac{1}{5}\right)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-3</text></tag></tags>
+  </question>
+</quiz>

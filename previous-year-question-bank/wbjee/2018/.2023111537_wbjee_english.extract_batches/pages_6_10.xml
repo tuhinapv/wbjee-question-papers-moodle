@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q09 - Properties of relations on real numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On the set \(\mathbb{R}\) of real numbers, the relation \(\rho\) is defined by \(x \rho y\), \((x, y) \in \mathbb{R}\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is reflexive if \(x \rho x\) for all \(x \in \mathbb{R}\), symmetric if \(x \rho y \implies y \rho x\), and transitive if \(x \rho y\) and \(y \rho z \implies x \rho z\).</p><p><strong>Step 2: Evaluation of Each Relation</strong><br/>1. For \(|x - y| < 2\): Since \(|y - x| = |x - y|\), this relation is symmetric.<br/>2. For \(x - y < 2\): Taking \(x = 1\) and \(y = 5\) gives \(1 - 5 = -4 < 2\), whereas \(5 - 1 = 4 \not< 2\), so this relation is not symmetric.<br/>3. For \(|x| \ge y\): Taking \(x = 2, y = -3, z = 3\) gives \(|2| \ge -3\) and \(|-3| \ge 3\), but \(|2| \not\ge 3\), so this relation is not transitive.<br/>4. For \(x > |y|\):<br/>- <em>Reflexivity:</em> Since \(0 \not> |0|\), \(x \rho x\) fails, so it is not reflexive.<br/>- <em>Symmetry:</em> If \(x > |y|\), then \(x > 0\) and \(x > |y| \ge 0\); if \(y > |x|\) also held, then \(y > 0\) and \(y > x > y\), a contradiction. Thus, it is not symmetric.<br/>- <em>Transitivity:</em> Suppose \(x > |y|\) and \(y > |z|\). Since \(|z| \ge 0\), we have \(y > 0\), so \(|y| = y\). Therefore, \(x > |y| = y > |z|\), which gives \(x > |z|\). Thus, it is transitive.</p><p><strong>Step 3: Application</strong><br/>Only the relation defined by \(x > |y|\) is transitive while being neither reflexive nor symmetric.</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, if \(x > |y|\) then \(\rho\) is transitive but neither reflexive nor symmetric.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(|x - y| < 2\) then \(\rho\) is reflexive but neither symmetric nor transitive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(x - y < 2\) then \(\rho\) is reflexive and symmetric but not transitive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(|x| \ge y\) then \(\rho\) is reflexive and transitive but not symmetric</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>if \(x > |y|\) then \(\rho\) is transitive but neither reflexive nor symmetric.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q10 - Injectivity and surjectivity of composite function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f : \mathbb{R} \rightarrow \mathbb{R}\) be defined by \(f(x) = e^x\) and \(g : \mathbb{R} \rightarrow \mathbb{R}\) be defined by \(g(x) = x^2\). The mapping \(g \circ f : \mathbb{R} \rightarrow \mathbb{R}\) be defined by \((g \circ f)(x) = g[f(x)] \, \forall x \in \mathbb{R}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(h : \mathbb{R} \to \mathbb{R}\) is injective (one-one) if \(h(x_1) = h(x_2) \implies x_1 = x_2\), surjective (onto) if its range equals its codomain \(\mathbb{R}\), and bijective if it is both injective and surjective.</p><p><strong>Step 2: Evaluation</strong><br/>First, examine \(f(x) = e^x\): since \(e^x\) is strictly increasing on \(\mathbb{R}\), \(f\) is injective; its range is \((0, \infty) \ne \mathbb{R}\), so \(f\) is not surjective.<br/>Next, examine \(g(x) = x^2\): since \(g(1) = g(-1) = 1\), \(g\) is not injective; its range is \([0, \infty) \ne \mathbb{R}\), so \(g\) is not surjective. Hence, \(g\) is not bijective.</p><p><strong>Step 3: Application</strong><br/>Compute the composite function:<br/>\[(g \circ f)(x) = g(f(x)) = (e^x)^2 = e^{2x}\]<br/>Since \(e^{2x}\) is strictly increasing on \(\mathbb{R}\), \(e^{2x_1} = e^{2x_2} \implies 2x_1 = 2x_2 \implies x_1 = x_2\), so \(g \circ f\) is injective. However, its range is \((0, \infty) \ne \mathbb{R}\), so \(g \circ f\) is not surjective and therefore not bijective.</p><p><strong>Step 4: Final Conclusion</strong><br/>Thus, \(g \circ f\) is injective, but \(g\) is not bijective.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g \circ f\) is bijective but \(f\) is not injective</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g \circ f\) is injective and \(g\) is injective</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g \circ f\) is injective but \(g\) is not bijective</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g \circ f\) is surjective and \(g\) is surjective</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q11 - Minimum coin tosses for head probability</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In order to get a head at least once with probability \(\ge 0.9\), the minimum number of times a unbiased coin needs to be tossed is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An unbiased coin is tossed \(n\) times independently, and the probability of getting at least one head must be at least \(0.9\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For an unbiased coin, the probability of getting a tail in a single toss is \(\frac{1}{2}\), and successive tosses are independent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the complement rule:<br/>\[P(\text{at least one head in } n \text{ tosses}) = 1 - P(\text{no head in } n \text{ tosses}) = 1 - \left(\frac{1}{2}\right)^n\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Set up the inequality:<br/>\[1 - \left(\frac{1}{2}\right)^n \ge 0.9\]<br/>\[\left(\frac{1}{2}\right)^n \le 0.1 = \frac{1}{10}\]<br/>Taking reciprocals (which reverses the inequality):<br/>\[2^n \ge 10\]<br/>Testing integer values of \(n\): for \(n = 3\), \(2^3 = 8 < 10\); for \(n = 4\), \(2^4 = 16 \ge 10\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 4\), \(1 - \left(\frac{1}{2}\right)^4 = 1 - \frac{1}{16} = \frac{15}{16} = 0.9375 \ge 0.9\), whereas for \(n = 3\) it is \(1 - \frac{1}{8} = 0.875 < 0.9\). Therefore, the minimum number of tosses required is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q12 - Probability of student passing independent tests</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A student appears for tests I, II and III. The student is successful if he passes in tests I, II or I, III. The probabilities of the student passing in tests I, II and III are respectively \(p\), \(q\) and \(\frac{1}{2}\). If the probability of the student to be successful is \(\frac{1}{2}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(A, B, C\) be the events that the student passes in tests I, II, and III respectively, with \(P(A) = p\), \(P(B) = q\), and \(P(C) = \frac{1}{2}\). The student is successful if the event \((A \cap B) \cup (A \cap C)\) occurs, and \(P(\text{successful}) = \frac{1}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Passing in tests I, II, and III are mutually independent events.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the distributive law of events and independence:<br/>\[(A \cap B) \cup (A \cap C) = A \cap (B \cup C)\]<br/>\[P(A \cap (B \cup C)) = P(A) \cdot P(B \cup C) = P(A)\left[1 - P(B')P(C')\right]\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(P(B \cup C)\):<br/>\[P(B \cup C) = 1 - (1 - q)\left(1 - \frac{1}{2}\right) = 1 - \frac{1 - q}{2} = \frac{1 + q}{2}\]<br/>Multiply by \(P(A) = p\) and equate to \(\frac{1}{2}\):<br/>\[p \cdot \frac{1 + q}{2} = \frac{1}{2}\]<br/>Multiplying both sides by \(2\) gives:<br/>\[p(1 + q) = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(p = \frac{1}{2}, q = 1\): \(P(\text{success}) = \frac{1}{2}(1) = \frac{1}{2}\), and \(p(1+q) = \frac{1}{2}(2) = 1\). Therefore, \(p(1 + q) = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p(1 + q) = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(q(1 + p) = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(pq = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{p} + \frac{1}{q} = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q13 - General solution of trigonometric sine equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\sin 6\theta + \sin 4\theta + \sin 2\theta = 0\), then general value of \(\theta\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the trigonometric equation \(\sin 6\theta + \sin 4\theta + \sin 2\theta = 0\), where \(n\) is an integer.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We seek all real values of \(\theta\) expressed in terms of an arbitrary integer \(n \in \mathbb{Z}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sum-to-product identity: \(\sin A + \sin B = 2 \sin\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\).<br/>2. General solutions: \(\sin x = 0 \implies x = n\pi\), and \(\cos x = \cos \alpha \implies x = 2n\pi \pm \alpha\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Group \(\sin 6\theta\) and \(\sin 2\theta\) and apply the sum-to-product identity:<br/>\[(\sin 6\theta + \sin 2\theta) + \sin 4\theta = 0\]<br/>\[2 \sin 4\theta \cos 2\theta + \sin 4\theta = 0\]<br/>\[\sin 4\theta (2 \cos 2\theta + 1) = 0\]<br/>This gives two cases:<br/>Case 1: \(\sin 4\theta = 0 \implies 4\theta = n\pi \implies \theta = \frac{n\pi}{4}\).<br/>Case 2: \(2 \cos 2\theta + 1 = 0 \implies \cos 2\theta = -\frac{1}{2} = \cos\frac{2\pi}{3} \implies 2\theta = 2n\pi \pm \frac{2\pi}{3} \implies \theta = n\pi \pm \frac{\pi}{3}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(\theta = \frac{\pi}{4}\) gives \(\sin\frac{3\pi}{2} + \sin\pi + \sin\frac{\pi}{2} = -1 + 0 + 1 = 0\), and substituting \(\theta = \frac{\pi}{3}\) gives \(\sin 2\pi + \sin\frac{4\pi}{3} + \sin\frac{2\pi}{3} = 0 - \frac{\sqrt{3}}{2} + \frac{\sqrt{3}}{2} = 0\). Therefore, the general value of \(\theta\) is \(\frac{n\pi}{4}, \, n\pi \pm \frac{\pi}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}, \, n\pi \pm \frac{\pi}{3}\)<br/>(n is integer)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}, \, n\pi \pm \frac{\pi}{6}\)<br/>(n is integer)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}, \, 2n\pi \pm \frac{\pi}{3}\)<br/>(n is integer)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}, \, 2n\pi \pm \frac{\pi}{6}\)<br/>(n is integer)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q14 - Value of inverse tangent trigonometric sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(0 \le A \le \frac{\pi}{4}\), then \(\tan^{-1}\left(\frac{1}{2}\tan 2A\right) + \tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 \le A \le \frac{\pi}{4}\) and the expression \(E = \tan^{-1}\left(\frac{1}{2}\tan 2A\right) + \tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(0 < A \le \frac{\pi}{4}\), we have \(\cot A \ge 1\), so \(\cot A > 0\), \(\cot^3 A > 0\), and \(\cot A \cdot \cot^3 A = \cot^4 A \ge 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x > 0, y > 0\) with \(xy > 1\): \(\tan^{-1} x + \tan^{-1} y = \pi + \tan^{-1}\left(\frac{x + y}{1 - xy}\right)\).<br/>2. Double-angle formula: \(\tan 2A = \frac{2\tan A}{1 - \tan^2 A}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(0 < A < \frac{\pi}{4}\), combine the last two terms using \(\cot A \cdot \cot^3 A = \cot^4 A > 1\):<br/>\[\tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A) = \pi + \tan^{-1}\left(\frac{\cot A + \cot^3 A}{1 - \cot^4 A}\right)\]<br/>Factor numerator and denominator:<br/>\[= \pi + \tan^{-1}\left(\frac{\cot A(1 + \cot^2 A)}{(1 - \cot^2 A)(1 + \cot^2 A)}\right) = \pi + \tan^{-1}\left(\frac{\cot A}{1 - \cot^2 A}\right)\]<br/>Divide numerator and denominator inside \(\tan^{-1}\) by \(\cot^2 A\) (or rewrite in terms of \(\tan A = \frac{1}{\cot A}\)):<br/>\[\frac{\cot A}{1 - \cot^2 A} = \frac{\frac{1}{\tan A}}{1 - \frac{1}{\tan^2 A}} = -\frac{\tan A}{1 - \tan^2 A} = -\frac{1}{2}\tan 2A\]<br/>Thus:<br/>\[\tan^{-1}(\cot A) + \tan^{-1}(\cot^3 A) = \pi - \tan^{-1}\left(\frac{1}{2}\tan 2A\right)\]<br/>Adding \(\tan^{-1}\left(\frac{1}{2}\tan 2A\right)\) gives \(E = \pi\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(A = \frac{\pi}{4}\), \(\tan 2A \to \infty\) so the first term approaches \(\frac{\pi}{2}\), while \(\tan^{-1}(1) + \tan^{-1}(1) = \frac{\pi}{4} + \frac{\pi}{4} = \frac{\pi}{2}\), giving \(\frac{\pi}{2} + \frac{\pi}{2} = \pi\). As \(A \to 0^+\), the sum is \(0 + \frac{\pi}{2} + \frac{\pi}{2} = \pi\). Therefore, the expression is equal to \(\pi\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q15 - Circle equation under translation of origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Without changing the direction of the axes, the origin is transferred to the point \((2, 3)\). Then the equation \(x^2 + y^2 - 4x - 6y + 9 = 0\) changes to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The origin is shifted to \((h, k) = (2, 3)\) without rotating the coordinate axes, and the original equation is \(x^2 + y^2 - 4x - 6y + 9 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \((X, Y)\) be the coordinates of a point in the new system, which are then written back in terms of \((x, y)\) for the transformed equation.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Under a translation of the origin to \((h, k)\), the old coordinates \((x, y)\) and new coordinates \((X, Y)\) are related by:<br/>\[x = X + h, \quad y = Y + k\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = X + 2\) and \(y = Y + 3\) into the given equation:<br/>\[(X + 2)^2 + (Y + 3)^2 - 4(X + 2) - 6(Y + 3) + 9 = 0\]<br/>Expand each term:<br/>\[(X^2 + 4X + 4) + (Y^2 + 6Y + 9) - 4X - 8 - 6Y - 18 + 9 = 0\]<br/>Combine like terms:<br/>\[X^2 + Y^2 + (4 - 4)X + (6 - 6)Y + (4 + 9 - 8 - 18 + 9) = 0\]<br/>\[X^2 + Y^2 - 4 = 0 \implies X^2 + Y^2 = 4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Completing the square in the original equation gives \((x - 2)^2 + (y - 3)^2 = 4\), a circle centered at \((2, 3)\) with radius \(2\). Shifting the origin to its center \((2, 3)\) naturally yields \(x^2 + y^2 = 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 4 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 = 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 8x - 12y + 48 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 = 9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q16 - Locus of point with given tangent angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The angle between a pair of tangents drawn from a point \(P\) to the circle \(x^2 + y^2 + 4x - 6y + 9\sin^2\alpha + 13\cos^2\alpha = 0\) is \(2\alpha\). The equation of the locus of the point \(P\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given circle is \(x^2 + y^2 + 4x - 6y + 9\sin^2\alpha + 13\cos^2\alpha = 0\), and the angle between the pair of tangents drawn from \(P(h, k)\) to the circle is \(2\alpha\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C\) be the center and \(R\) be the radius of the given circle, with \(0 < \alpha < \frac{\pi}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For a circle \(x^2 + y^2 + 2gx + 2fy + c = 0\), the center is \((-g, -f)\) and the radius is \(R = \sqrt{g^2 + f^2 - c}\).<br/>2. The line segment \(CP\) bisects the angle \(2\alpha\) between the tangents from \(P\), forming a right triangle with \(\sin\alpha = \frac{R}{CP}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(g = 2\), \(f = -3\), and \(c = 9\sin^2\alpha + 13\cos^2\alpha\). Thus, the center is \(C = (-2, 3)\), and the radius is:<br/>\[R = \sqrt{2^2 + (-3)^2 - (9\sin^2\alpha + 13\cos^2\alpha)} = \sqrt{13(1 - \cos^2\alpha) - 9\sin^2\alpha} = \sqrt{13\sin^2\alpha - 9\sin^2\alpha} = \sqrt{4\sin^2\alpha} = 2\sin\alpha\]<br/>From \(\sin\alpha = \frac{R}{CP}\), we obtain:<br/>\[CP = \frac{2\sin\alpha}{\sin\alpha} = 2\]<br/>Squaring \(CP = 2\) for \(P(h, k)\) gives:<br/>\[(h + 2)^2 + (k - 3)^2 = 4\]<br/>\[h^2 + 4h + 4 + k^2 - 6k + 9 = 4 \implies h^2 + k^2 + 4h - 6k + 9 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Replacing \((h, k)\) with \((x, y)\), the locus of \(P\) is \(x^2 + y^2 + 4x - 6y + 9 = 0\), which is a circle of radius \(2\) concentric with the given circle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 4x + 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 4x + 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 4x - 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 4x - 6y + 9 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q17 - Circumcenter of triangle formed by reflections</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The point \(Q\) is the image of the point \(P(1, 5)\) about the line \(y = x\) and \(R\) is the image of the point \(Q\) about the line \(y = -x\). The circumcenter of the \(\triangle PQR\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(P = (1, 5)\). Point \(Q\) is the reflection of \(P\) across \(y = x\), and point \(R\) is the reflection of \(Q\) across \(y = -x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian coordinates are used.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The reflection of \((a, b)\) across \(y = x\) is \((b, a)\).<br/>2. The reflection of \((a, b)\) across \(y = -x\) is \((-b, -a)\).<br/>3. The circumcenter of a triangle is equidistant from all three vertices (and for a right-angled triangle, it is the midpoint of the hypotenuse).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the coordinates of \(Q\) and \(R\):<br/>- Reflecting \(P(1, 5)\) across \(y = x\) gives \(Q = (5, 1)\).<br/>- Reflecting \(Q(5, 1)\) across \(y = -x\) gives \(R = (-1, -5)\).<br/>Notice that \(P(1, 5)\) and \(R(-1, -5)\) are symmetric with respect to the origin \(O(0, 0)\), so the midpoint of \(PR\) is \((0, 0)\).<br/>Also check the distances from \(O(0, 0)\):<br/>\[OP = \sqrt{1^2 + 5^2} = \sqrt{26}, \quad OQ = \sqrt{5^2 + 1^2} = \sqrt{26}, \quad OR = \sqrt{(-1)^2 + (-5)^2} = \sqrt{26}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(OP = OQ = OR = \sqrt{26}\), the point \((0, 0)\) is equidistant from \(P, Q,\) and \(R\). Therefore, the circumcenter of \(\triangle PQR\) is \((0, 0)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((5, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-5, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1, -5)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((0, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q18 - Equation of internal angle bisector of triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The angular points of a triangle are \(A(-1, -7)\), \(B(5, 1)\) and \(C(1, 4)\). The equation of the bisector of the angle \(\angle ABC\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The vertices of \(\triangle ABC\) are \(A(-1, -7)\), \(B(5, 1)\), and \(C(1, 4)\). We need the equation of the internal angle bisector of \(\angle ABC\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The internal angle bisector of \(\angle ABC\) passes through \(B\) and is directed along the sum of the unit vectors along \(\overrightarrow{BA}\) and \(\overrightarrow{BC}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A vector along the internal bisector of the angle between \(\overrightarrow{BA}\) and \(\overrightarrow{BC}\) is \(\hat{u} + \hat{v}\), where \(\hat{u} = \frac{\overrightarrow{BA}}{|\overrightarrow{BA}|}\) and \(\hat{v} = \frac{\overrightarrow{BC}}{|\overrightarrow{BC}|}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\overrightarrow{BA}\) and \(\overrightarrow{BC}\):<br/>\[\overrightarrow{BA} = (-1 - 5, -7 - 1) = (-6, -8), \quad |\overrightarrow{BA}| = \sqrt{(-6)^2 + (-8)^2} = 10\]<br/>\[\overrightarrow{BC} = (1 - 5, 4 - 1) = (-4, 3), \quad |\overrightarrow{BC}| = \sqrt{(-4)^2 + 3^2} = 5\]<br/>Thus, the unit vectors are:<br/>\[\hat{u} = \left(-\frac{3}{5}, -\frac{4}{5}\right), \quad \hat{v} = \left(-\frac{4}{5}, \frac{3}{5}\right)\]<br/>Their sum is:<br/>\[\hat{u} + \hat{v} = \left(-\frac{7}{5}, -\frac{1}{5}\right)\]<br/>Hence, the slope of the bisector is \(m = \frac{-1/5}{-7/5} = \frac{1}{7}\). Using point-slope form at \(B(5, 1)\):<br/>\[y - 1 = \frac{1}{7}(x - 5) \implies 7y - 7 = x - 5 \implies 7y = x + 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(B(5, 1)\) into \(7y = x + 2\) gives \(7(1) = 5 + 2 = 7\), confirming it passes through \(B\). Therefore, the equation of the angle bisector is \(7y = x + 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = 7y + 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7y = x + 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = 7x + 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(7x = y + 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q19 - Radius of circle with diameter as chord</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If one of the diameters of the circle, given by the equation \(x^2 + y^2 + 4x + 6y - 12 = 0\), is a chord of a circle \(S\), whose centre is \((2, -3)\), the radius of \(S\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given circle has equation \(x^2 + y^2 + 4x + 6y - 12 = 0\), and one of its diameters is a chord of circle \(S\), which has center \(C_2 = (2, -3)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C_1\) and \(r_1\) be the center and radius of the given circle, and let \(R\) be the radius of circle \(S\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x^2 + y^2 + 2gx + 2fy + c = 0\), center is \((-g, -f)\) and radius is \(\sqrt{g^2 + f^2 - c}\).<br/>2. The line joining the center of a circle \(S\) to the midpoint of a chord is perpendicular to the chord, so \(R^2 = d^2 + (\text{half-chord})^2\), where \(d\) is the distance from the center of \(S\) to the midpoint of the chord.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the given circle \(x^2 + y^2 + 4x + 6y - 12 = 0\):<br/>\[C_1 = (-2, -3), \quad r_1 = \sqrt{(-2)^2 + (-3)^2 - (-12)} = \sqrt{4 + 9 + 12} = \sqrt{25} = 5\]<br/>The midpoint of any diameter of this circle is its center \(C_1(-2, -3)\), and the half-length of the chord is \(r_1 = 5\).<br/>The distance between the centers \(C_1(-2, -3)\) and \(C_2(2, -3)\) is:<br/>\[d = C_1 C_2 = \sqrt{(2 - (-2))^2 + (-3 - (-3))^2} = \sqrt{4^2 + 0} = 4\]<br/>Applying the Pythagorean theorem:<br/>\[R^2 = r_1^2 + d^2 = 5^2 + 4^2 = 25 + 16 = 41 \implies R = \sqrt{41}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(R = \sqrt{41} > 5\), the radius of \(S\) is indeed greater than the half-chord length. Therefore, the radius of \(S\) is \(\sqrt{41}\text{ unit}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{41}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\sqrt{5}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\sqrt{2}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{5}\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q20 - Locus of extended chord endpoint on circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A chord \(AB\) is drawn from the point \(A(0, 3)\) on the circle \(x^2 + 4x + (y - 3)^2 = 0\), and is extended to \(M\) such that \(AM = 2AB\). The locus of \(M\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(A(0, 3)\) lies on the circle \(x^2 + 4x + (y - 3)^2 = 0\). Chord \(AB\) is extended to \(M\) such that \(AM = 2AB\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the coordinates of \(M\) be \((h, k)\). Since \(M\) lies on the ray from \(A\) through \(B\) with \(AM = 2AB\), point \(B\) is the midpoint of segment \(AM\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The midpoint of the segment joining \((x_1, y_1)\) and \((x_2, y_2)\) is \(\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(B\) is the midpoint of \(A(0, 3)\) and \(M(h, k)\):<br/>\[B = \left(\frac{h + 0}{2}, \frac{k + 3}{2}\right) = \left(\frac{h}{2}, \frac{k + 3}{2}\right)\]<br/>Because \(B\) lies on the circle \(x^2 + 4x + (y - 3)^2 = 0\), substitute the coordinates of \(B\) into the circle's equation:<br/>\[\left(\frac{h}{2}\right)^2 + 4\left(\frac{h}{2}\right) + \left(\frac{k + 3}{2} - 3\right)^2 = 0\]<br/>\[\frac{h^2}{4} + 2h + \left(\frac{k - 3}{2}\right)^2 = 0\]<br/>Multiply through by \(4\):<br/>\[h^2 + 8h + (k - 3)^2 = 0\]<br/>\[h^2 + k^2 + 8h - 6k + 9 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Replacing \((h, k)\) with \((x, y)\) gives \(x^2 + y^2 + 8x - 6y + 9 = 0\). Testing with \(B = (-4, 3)\) on the original circle gives \(M = (-8, 3)\), which satisfies \((-8)^2 + 3^2 + 8(-8) - 6(3) + 9 = 64 + 9 - 64 - 18 + 9 = 0\). Therefore, the locus of \(M\) is \(x^2 + y^2 + 8x - 6y + 9 = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 8x - 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 8x + 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 8x - 6y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 8x + 6y + 9 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q21 - Ratio of axes from reciprocal eccentricities</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the eccentricity of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) be reciprocal to that of the ellipse \(x^2 + 9y^2 = 9\), then the ratio \(a^2 : b^2\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) and the ellipse \(x^2 + 9y^2 = 9\). The eccentricity of the hyperbola is the reciprocal of that of the ellipse.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(e_E\) be the eccentricity of the ellipse and \(e_H\) be the eccentricity of the hyperbola, so \(e_H = \frac{1}{e_E}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For the ellipse \(\frac{x^2}{A^2} + \frac{y^2}{B^2} = 1\) with \(A > B\), \(e_E^2 = 1 - \frac{B^2}{A^2}\).<br/>2. For the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), \(e_H^2 = 1 + \frac{b^2}{a^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the ellipse equation in standard form by dividing by \(9\):<br/>\[\frac{x^2}{9} + \frac{y^2}{1} = 1\]<br/>Here \(A^2 = 9\) and \(B^2 = 1\), so:<br/>\[e_E^2 = 1 - \frac{1}{9} = \frac{8}{9}\]<br/>Since \(e_H = \frac{1}{e_E}\), we have:<br/>\[e_H^2 = \frac{1}{e_E^2} = \frac{9}{8}\]<br/>Substitute into the hyperbola eccentricity formula:<br/>\[1 + \frac{b^2}{a^2} = \frac{9}{8} \implies \frac{b^2}{a^2} = \frac{1}{8}\]<br/>Taking the reciprocal gives:<br/>\[\frac{a^2}{b^2} = \frac{8}{1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(a^2 : b^2 = 8 : 1\), \(e_H = \sqrt{1 + \frac{1}{8}} = \frac{3}{2\sqrt{2}}\), which is the reciprocal of \(e_E = \frac{2\sqrt{2}}{3}\). Therefore, \(a^2 : b^2\) equals \(8 : 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : 9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q22 - Slope of parabola chord with tangent circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A, B\) be two distinct points on the parabola \(y^2 = 4x\). If the axis of the parabola touches a circle of radius \(r\) having \(AB\) as diameter, the slope of the line \(AB\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) and \(B\) are distinct points on the parabola \(y^2 = 4x\). The circle with \(AB\) as diameter has radius \(r\) and touches the axis of the parabola.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Represent the points parametrically as \(A = (t_1^2, 2t_1)\) and \(B = (t_2^2, 2t_2)\) with \(t_1 \ne t_2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The axis of the parabola \(y^2 = 4x\) is the \(x\)-axis (\(y = 0\)).<br/>2. A circle of radius \(r\) with center \((h, k)\) touches the \(x\)-axis if and only if \(|k| = r\).<br/>3. The slope of the chord joining \((t_1^2, 2t_1)\) and \((t_2^2, 2t_2)\) is \(\frac{2t_2 - 2t_1}{t_2^2 - t_1^2} = \frac{2}{t_1 + t_2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The center of the circle with \(AB\) as diameter is the midpoint of \(AB\):<br/>\[M = \left(\frac{t_1^2 + t_2^2}{2}, \frac{2t_1 + 2t_2}{2}\right) = \left(\frac{t_1^2 + t_2^2}{2}, t_1 + t_2\right)\]<br/>Since this circle has radius \(r\) and touches the \(x\)-axis (\(y = 0\)), the \(y\)-coordinate of the center satisfies:<br/>\[|t_1 + t_2| = r \implies t_1 + t_2 = \pm r\]<br/>Therefore, the slope of line \(AB\) is:<br/>\[m_{AB} = \frac{2}{t_1 + t_2} = \pm \frac{2}{r}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(t_1 + t_2 = r\) (both points above or net positive \(y\)-midpoint), the slope is \(\frac{2}{r}\); if \(t_1 + t_2 = -r\) (net negative \(y\)-midpoint), the slope is \(-\frac{2}{r}\). Both \(\frac{2}{r}\) and \(-\frac{2}{r}\) are valid slopes of \(AB\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{r}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{r}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{r}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{2}{r}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q23 - Parameter relation for parallel parabola chords</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(at^2, 2at)\), \(Q\), \(R(ar^2, 2ar)\) be three points on a parabola \(y^2 = 4ax\). If \(PQ\) is the focal chord and \(PK, QR\) are parallel where the co-ordinates of \(K\) is \((2a, 0)\), then the value of \(r\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(P(at^2, 2at)\), \(Q\), and \(R(ar^2, 2ar)\) lie on the parabola \(y^2 = 4ax\). \(PQ\) is a focal chord, and \(PK\) is parallel to \(QR\), where \(K = (2a, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a \ne 0\) and \(t \ne 0\) so that \(PQ\) is a valid focal chord not along the axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. If \(PQ\) is a focal chord of \(y^2 = 4ax\) with \(P\) having parameter \(t\), then the parameter of \(Q\) is \(t_Q = -\frac{1}{t}\).<br/>2. The slope of the chord joining points with parameters \(t_1\) and \(t_2\) on \(y^2 = 4ax\) is \(\frac{2}{t_1 + t_2}\).<br/>3. Parallel lines have equal slopes.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the slope of \(PK\) joining \(P(at^2, 2at)\) and \(K(2a, 0)\):<br/>\[m_{PK} = \frac{2at - 0}{at^2 - 2a} = \frac{2t}{t^2 - 2}\]<br/>Since \(Q\) has parameter \(t_Q = -\frac{1}{t}\) and \(R\) has parameter \(r\), the slope of \(QR\) is:<br/>\[m_{QR} = \frac{2}{-\frac{1}{t} + r} = \frac{2t}{rt - 1}\]<br/>Equating \(m_{PK} = m_{QR}\) since \(PK \parallel QR\):<br/>\[\frac{2t}{t^2 - 2} = \frac{2t}{rt - 1}\]<br/>Dividing by \(2t \ne 0\) and cross-multiplying:<br/>\[rt - 1 = t^2 - 2 \implies rt = t^2 - 1 \implies r = \frac{t^2 - 1}{t}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(t = 2\): \(P = (4a, 4a)\), \(K = (2a, 0)\), \(m_{PK} = \frac{4a}{2a} = 2\); \(t_Q = -\frac{1}{2}\), \(r = \frac{4 - 1}{2} = \frac{3}{2}\), and \(m_{QR} = \frac{2}{-\frac{1}{2} + \frac{3}{2}} = 2 = m_{PK}\). Therefore, the value of \(r\) is \(\frac{t^2 - 1}{t}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{t}{1 - t^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1 - t^2}{t}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{t^2 + 1}{t}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{t^2 - 1}{t}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

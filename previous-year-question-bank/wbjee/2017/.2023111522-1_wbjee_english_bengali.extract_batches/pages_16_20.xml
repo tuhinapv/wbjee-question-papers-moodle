@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_Q31 - Oscillation of unit negative charge between positive charges</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A unit negative charge with mass \(M\) resides at the midpoint of the straight line of length \(2a\) adjoining two fixed charges of magnitude \(+Q\) each. If it is given a very small displacement \(x\) (\(x \ll a\)) in a direction perpendicular to the straight line, it will&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(M\) ভরের একটি একক ঋণাত্মক আধান দুটি \(+Q\) মানের স্থির আধানের সংযোগকারী \(2a\) দৈর্ঘ্যের সরলরেখার মধ্যবিন্দুতে অবস্থান করছে। যদি ঋণাত্মক আধানটিকে সংযোগকারী সরলরেখাটির লম্ব অভিমুখে খুব অল্প সরণ \(x\) (\(x \ll a\)) দেওয়া হয়, তাহলে এটি&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Two fixed positive charges, each of magnitude \(+Q\), are separated by a distance \(2a\).&lt;br/&gt;A unit negative charge (\(q = -1\)) of mass \(M\) is placed at the midpoint and displaced by a small distance \(x\) (\(x \ll a\)) perpendicular to the line joining the two charges.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the line joining the two fixed charges lie along the \(y\)-axis at \(y = +a\) and \(y = -a\), and the perpendicular displacement be along the \(x\)-axis. Positive force is along \(+x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Coulomb's law, the attractive force exerted by each \(+Q\) charge on the unit negative charge at distance \(r = \sqrt{a^2 + x^2}\) is:
+\[F = \frac{1}{4\pi\varepsilon_0} \frac{Q \cdot 1}{a^2 + x^2}\]
+For simple harmonic motion \(M \frac{d^2 x}{dt^2} = -kx\), the angular frequency is \(\omega = \sqrt{\frac{k}{M}}\) and frequency is \(f = \frac{\omega}{2\pi}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The components of the two attractive forces perpendicular to the \(x\)-axis (along the \(y\)-axis) cancel by symmetry. The components along the \(x\)-axis point toward the midpoint and add up:
+\[F_{\text{net}} = -2 F \sin\theta = -2 \cdot \frac{Q}{4\pi\varepsilon_0 (a^2 + x^2)} \cdot \frac{x}{\sqrt{a^2 + x^2}} = -\frac{2Qx}{4\pi\varepsilon_0 (a^2 + x^2)^{3/2}}\]
+For \(x \ll a\), \((a^2 + x^2)^{3/2} \approx a^3\), so:
+\[F_{\text{net}} \approx -\left(\frac{2Q}{4\pi\varepsilon_0 a^3}\right) x\]
+Thus, the charge executes simple harmonic oscillations with angular frequency \(\omega = \sqrt{\frac{2Q}{4\pi\varepsilon_0 M a^3}}\) and frequency \(f = \frac{1}{2\pi}\sqrt{\frac{2Q}{4\pi\varepsilon_0 M a^3}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Dimensionally, \(\sqrt{\frac{Q}{4\pi\varepsilon_0 M a^3}}\) has units of \(\text{s}^{-1}\) (frequency), whereas \(\sqrt{\frac{Q}{4\pi\varepsilon_0 M a^2}}\) has units of \(\text{m}^{1/2}\text{s}^{-1}\). Note that the exact derivation yields an extra factor of \(2\) inside the radical compared to the printed oscillatory frequency choice \(\frac{1}{2\pi}\sqrt{\frac{Q}{4\pi\varepsilon_0 M a^3}}\), which is the only dimensionally consistent oscillatory result.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;\(2a\) দূরত্বে অবস্থিত দুটি স্থির ধনাত্মক আধান, প্রতিটির মান \(+Q\)।&lt;br/&gt;\(M\) ভরের একটি একক ঋণাত্মক আধান (\(q = -1\)) মধ্যবিন্দুতে রয়েছে এবং সেটিকে সংযোগকারী রেখার লম্ব দিকে খুব ক্ষুদ্র সরণ \(x\) (\(x \ll a\)) দেওয়া হল।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;স্থির আধান দুটির সংযোগকারী রেখা \(y\)-অক্ষ বরাবর (\(y = +a\) এবং \(y = -a\)) এবং লম্ব সরণ \(x\)-অক্ষ বরাবর ধরা হয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;কুলম্বের সূত্র অনুসারে, \(r = \sqrt{a^2 + x^2}\) দূরত্বে অবস্থিত প্রতিটি \(+Q\) আধান দ্বারা একক ঋণাত্মক আধানের ওপর প্রযুক্ত আকর্ষণ বল:
+\[F = \frac{1}{4\pi\varepsilon_0} \frac{Q \cdot 1}{a^2 + x^2}\]
+সরল দোলগতির সমীকরণ \(M \frac{d^2 x}{dt^2} = -kx\)-এর জন্য কৌণিক কম্পাঙ্ক \(\omega = \sqrt{\frac{k}{M}}\) এবং কম্পাঙ্ক \(f = \frac{\omega}{2\pi}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(y\)-অক্ষ বরাবর আকর্ষণ বলের উপাংশগুলি প্রতিসাম্যের কারণে পরস্পরকে প্রশমিত করে। \(x\)-অক্ষ বরাবর উপাংশগুলি মধ্যবিন্দুর দিকে যুক্ত হয়:
+\[F_{\text{net}} = -2 F \sin\theta = -2 \cdot \frac{Q}{4\pi\varepsilon_0 (a^2 + x^2)} \cdot \frac{x}{\sqrt{a^2 + x^2}} = -\frac{2Qx}{4\pi\varepsilon_0 (a^2 + x^2)^{3/2}}\]
+\(x \ll a\) হওয়ায় \((a^2 + x^2)^{3/2} \approx a^3\), অর্থাৎ:
+\[F_{\text{net}} \approx -\left(\frac{2Q}{4\pi\varepsilon_0 a^3}\right) x\]
+সুতরাং আধানটি সরল দোলগতিতে আন্দোলিত হয়, যার সঠিক কম্পাঙ্ক \(f = \frac{1}{2\pi}\sqrt{\frac{2Q}{4\pi\varepsilon_0 M a^3}}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;মাত্রীয়ভাবে \(\sqrt{\frac{Q}{4\pi\varepsilon_0 M a^3}}\)-এর একক \(\text{s}^{-1}\) (কম্পাঙ্ক)। যদিও সঠিক গণনায় রুটের ভেতরে \(2\) গুণিতক থাকে, তবুও প্রদত্ত বিকল্পগুলির মধ্যে \(\frac{1}{2\pi}\sqrt{\frac{Q}{4\pi\varepsilon_0 M a^3}}\) কম্পাঙ্কে আন্দোলিত হওয়াই একমাত্র মাত্রীয়ভাবে সঠিক দোলনশীল ফলাফল।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;come back to its original position and stay there&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;execute oscillations with frequency \(\frac{1}{2\pi}\sqrt{\frac{Q}{4\pi\varepsilon_0 M a^3}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;fly to infinity&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;execute oscillations with frequency \(\frac{1}{2\pi}\sqrt{\frac{Q}{4\pi\varepsilon_0 M a^2}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_Q32 - Potential difference in RC bridge circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;img src="@@PLUGINFILE@@/img-9.jpeg" alt="Circuit with 3 V battery, resistors, and capacitors" /&gt;&lt;/p&gt;&lt;p&gt;Consider the circuit given here. The potential difference \(V_{BC}\) between the points \(B\) and \(C\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;চিত্রে দেওয়া বর্তনীটি বিবেচনা করো। \(B\) এবং \(C\) বিন্দুদ্বয়ের মধ্যে বিভব প্রভেদ \(V_{BC}\) হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A \(3\text{ V}\) battery (positive terminal on the left) is connected in series with a \(3\text{ k}\Omega\) resistor and a parallel combination between nodes \(A\) and \(D\).&lt;br/&gt;Top branch \(A\)-\(C\)-\(D\): \(1\ \mu\text{F}\) capacitor between \(A\) and \(C\), and \(2\ \mu\text{F}\) capacitor between \(C\) and \(D\).&lt;br/&gt;Middle branch \(A\)-\(B\)-\(D\): \(1\text{ k}\Omega\) resistor between \(A\) and \(B\), and \(2\text{ k}\Omega\) resistor between \(B\) and \(D\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In steady state, no current flows through the capacitor branch \(A\)-\(C\)-\(D\), and the capacitors are initially uncharged. Let \(V_D = 0\text{ V}\) be the reference potential, and \(V_{BC} = V_B - V_C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Resistive voltage divider: \(V_B - V_D = \frac{R_{BD}}{R_{AB} + R_{BD}}(V_A - V_D)\).&lt;br/&gt;2. Capacitive voltage divider (equal charge \(q\) on series capacitors):
+\[V_{AC} = \frac{q}{C_1}, \quad V_{CD} = \frac{q}{C_2} \implies V_C - V_D = \frac{C_1}{C_1 + C_2}(V_A - V_D)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Total resistance in the resistive loop:
+\[R_{\text{total}} = 3\text{ k}\Omega + 1\text{ k}\Omega + 2\text{ k}\Omega = 6\text{ k}\Omega\]
+Steady-state current flowing from \(A\) to \(D\) through the resistive branch:
+\[I = \frac{3\text{ V}}{6\text{ k}\Omega} = 0.5\text{ mA}\]
+Potential difference across \(AD\):
+\[V_A - V_D = I(1\text{ k}\Omega + 2\text{ k}\Omega) = 0.5\text{ mA} \times 3\text{ k}\Omega = 1.5\text{ V}\]
+Potential at \(B\) relative to \(D\):
+\[V_B = \frac{2\text{ k}\Omega}{1\text{ k}\Omega + 2\text{ k}\Omega} \times 1.5\text{ V} = 1.0\text{ V}\]
+Potential at \(C\) relative to \(D\):
+\[V_C = \frac{1\ \mu\text{F}}{1\ \mu\text{F} + 2\ \mu\text{F}} \times 1.5\text{ V} = 0.5\text{ V}\]
+Potential difference \(V_{BC}\):
+\[V_{BC} = V_B - V_C = 1.0\text{ V} - 0.5\text{ V} = 0.5\text{ V}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(V_B\) and \(V_C\) lie between \(V_D = 0\text{ V}\) and \(V_A = 1.5\text{ V}\), with \(V_B &gt; V_C\), giving a positive value \(0.5\text{ V}\). Thus, \(V_{BC} = 0.5\text{ V}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;\(3\text{ V}\) ব্যাটারি (বাম দিকে ধনাত্মক প্রান্ত) একটি \(3\text{ k}\Omega\) রোধ এবং \(A\) ও \(D\) বিন্দুর মধ্যবর্তী সমান্তরাল সমবায়ের সাথে শ্রেণিতে যুক্ত।&lt;br/&gt;উপরের শাখা \(A\)-\(C\)-\(D\): \(A\) ও \(C\)-এর মাঝে \(1\ \mu\text{F}\) ধারক এবং \(C\) ও \(D\)-এর মাঝে \(2\ \mu\text{F}\) ধারক।&lt;br/&gt;মাঝের শাখা \(A\)-\(B\)-\(D\): \(A\) ও \(B\)-এর মাঝে \(1\text{ k}\Omega\) রোধ এবং \(B\) ও \(D\)-এর মাঝে \(2\text{ k}\Omega\) রোধ।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;স্থির অবস্থায় ধারক শাখা \(A\)-\(C\)-\(D\) দিয়ে কোনো তড়িৎ প্রবাহিত হয় না। \(V_D = 0\text{ V}\) ধরে \(V_{BC} = V_B - V_C\) নির্ণয় করা হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;১. রোধকীয় বিভব বিভাজক: \(V_B - V_D = \frac{R_{BD}}{R_{AB} + R_{BD}}(V_A - V_D)\)।&lt;br/&gt;২. ধারকীয় বিভব বিভাজক (শ্রেণিতে যুক্ত ধারকদ্বয়ে সমান আধান \(q\)):
+\[V_C - V_D = \frac{C_1}{C_1 + C_2}(V_A - V_D)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;বর্তনীর মোট রোধ:
+\[R_{\text{total}} = 3\text{ k}\Omega + 1\text{ k}\Omega + 2\text{ k}\Omega = 6\text{ k}\Omega\]
+স্থির অবস্থায় প্রবাহমাত্রা:
+\[I = \frac{3\text{ V}}{6\text{ k}\Omega} = 0.5\text{ mA}\]
+\(A\) ও \(D\)-এর মধ্যে বিভব পার্থক্য:
+\[V_A - V_D = 0.5\text{ mA} \times 3\text{ k}\Omega = 1.5\text{ V}\]
+\(B\) বিন্দুর বিভব:
+\[V_B = \frac{2\text{ k}\Omega}{1\text{ k}\Omega + 2\text{ k}\Omega} \times 1.5\text{ V} = 1.0\text{ V}\]
+\(C\) বিন্দুর বিভব:
+\[V_C = \frac{1\ \mu\text{F}}{1\ \mu\text{F} + 2\ \mu\text{F}} \times 1.5\text{ V} = 0.5\text{ V}\]
+অতএব, \(B\) ও \(C\)-এর মধ্যে বিভব প্রভেদ:
+\[V_{BC} = V_B - V_C = 1.0\text{ V} - 0.5\text{ V} = 0.5\text{ V}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(V_B\) এবং \(V_C\) উভয়ই \(0\text{ V}\) ও \(1.5\text{ V}\)-এর মধ্যে অবস্থিত এবং \(V_B &gt; V_C\)। সুতরাং, \(V_{BC} = 0.5\text{ V}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(0.5\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(0\text{ V}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(-1\text{ V}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_Q33 - Vertical circular motion of charged particle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A particle with charge \(Q\text{ coulomb}\), tied at the end of an inextensible string of length \(R\text{ meter}\), revolves in a vertical plane. At the centre of the circular trajectory there is a fixed charge of magnitude \(Q\text{ coulomb}\). The mass of the moving charge \(M\) is such that \(Mg = \frac{Q^2}{4\pi\varepsilon_0 R^2}\). If at the highest position of the particle, the tension of the string just vanishes, the horizontal velocity at the lowest point has to be&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(R\text{ মিটার}\) দৈর্ঘ্যের একটি অপ্রসারী দড়ির একপ্রান্তে বাঁধা \(Q\text{ কুলম্ব}\) আধানের একটি কণা উল্লম্ব তলে ঘূর্ণায়মান। বৃত্তাকার পথের কেন্দ্রে \(Q\text{ কুলম্ব}\) মানের একটি স্থির আধান আছে। গতিশীল আধানটির ভর \(M\) এমন যে, \(Mg = \frac{Q^2}{4\pi\varepsilon_0 R^2}\) হয়। কণাটি সর্বোচ্চ অবস্থানে পৌঁছানো মাত্র যদি দড়ির টান শূন্য হয়, তবে সর্বনিম্ন অবস্থানে অনুভূমিক বেগ হতে হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Radius of vertical circle = \(R\), mass of moving charge = \(M\), charge = \(Q\).&lt;br/&gt;Fixed central charge = \(Q\).&lt;br/&gt;Given condition: \(Mg = \frac{Q^2}{4\pi\varepsilon_0 R^2}\).&lt;br/&gt;At the highest position, string tension \(T_{\text{top}} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Radially inward direction (toward the centre) is taken as positive for centripetal force. Since the moving charge stays at constant distance \(R\) from the central charge, electrostatic potential energy remains constant throughout the circular motion.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Radial equation of motion at the highest point:
+\[T_{\text{top}} + Mg - F_e = \frac{M v_{\text{top}}^2}{R}\]
+where \(F_e = \frac{Q^2}{4\pi\varepsilon_0 R^2}\) is the radially outward electrostatic repulsion.&lt;br/&gt;2. Conservation of mechanical energy between the lowest and highest points (vertical separation \(2R\)):
+\[\frac{1}{2}M v_{\text{bottom}}^2 = \frac{1}{2}M v_{\text{top}}^2 + Mg(2R)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;At the highest position, \(T_{\text{top}} = 0\) and \(F_e = Mg\), so:
+\[0 + Mg - Mg = \frac{M v_{\text{top}}^2}{R} \implies v_{\text{top}} = 0\]
+Applying conservation of mechanical energy between the lowest and highest points:
+\[\frac{1}{2}M v_{\text{bottom}}^2 = 0 + 2MgR\]
+\[v_{\text{bottom}}^2 = 4gR \implies v_{\text{bottom}} = 2\sqrt{gR}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that without the central repulsive charge, the minimum speed at the bottom to reach the top with \(T_{\text{top}} = 0\) is \(\sqrt{5gR}\); here, electrostatic repulsion balances gravity at the top, allowing \(v_{\text{top}} = 0\) and reducing the required bottom speed to \(2\sqrt{gR}\). Thus, the horizontal velocity at the lowest point has to be \(2\sqrt{gR}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;উল্লম্ব বৃত্তের ব্যাসার্ধ = \(R\), গতিশীল আধানের ভর = \(M\), আধান = \(Q\)।&lt;br/&gt;কেন্দ্রে স্থির আধান = \(Q\)।&lt;br/&gt;প্রদত্ত শর্ত: \(Mg = \frac{Q^2}{4\pi\varepsilon_0 R^2}\)।&lt;br/&gt;সর্বোচ্চ অবস্থানে দড়ির টান \(T_{\text{top}} = 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;বৃত্তের কেন্দ্রাভিমুখী দিককে ধনাত্মক ধরা হয়েছে। যেহেতু গতিশীল আধানটি সর্বদা কেন্দ্র থেকে \(R\) দূরত্বে থাকে, তাই সম্পূর্ণ বৃত্তাকার পথে স্থিরতড়িৎ স্থিতিশক্তি ধ্রুবক থাকে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;১. সর্বোচ্চ বিন্দুতে অভিকেন্দ্র বলের সমীকরণ:
+\[T_{\text{top}} + Mg - F_e = \frac{M v_{\text{top}}^2}{R}\]
+যেখানে \(F_e = \frac{Q^2}{4\pi\varepsilon_0 R^2}\) হল কেন্দ্র থেকে বাইরের দিকে ক্রিয়াশীল স্থিরতড়িৎ বিকর্ষণ বল।&lt;br/&gt;২. সর্বনিম্ন ও সর্বোচ্চ বিন্দুর মধ্যে (উল্লম্ব দূরত্ব \(2R\)) যান্ত্রিক শক্তির সংরক্ষণ:
+\[\frac{1}{2}M v_{\text{bottom}}^2 = \frac{1}{2}M v_{\text{top}}^2 + Mg(2R)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;সর্বোচ্চ অবস্থানে \(T_{\text{top}} = 0\) এবং \(F_e = Mg\) বসিয়ে পাই:
+\[0 + Mg - Mg = \frac{M v_{\text{top}}^2}{R} \implies v_{\text{top}} = 0\]
+যান্ত্রিক শক্তির সংরক্ষণ সূত্র প্রয়োগ করে পাই:
+\[\frac{1}{2}M v_{\text{bottom}}^2 = 0 + 2MgR\]
+\[v_{\text{bottom}}^2 = 4gR \implies v_{\text{bottom}} = 2\sqrt{gR}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;কেন্দ্রে বিকর্ষী আধান না থাকলে সর্বনিম্ন বিন্দুতে ন্যূনতম বেগ হতো \(\sqrt{5gR}\); এখানে সর্বোচ্চ বিন্দুতে বিকর্ষণ বল ওজনকে প্রশমিত করায় \(v_{\text{top}} = 0\) সম্ভব হয়। সুতরাং, সর্বনিম্ন অবস্থানে অনুভূমিক বেগ হতে হবে \(2\sqrt{gR}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(2\sqrt{gR}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\sqrt{2gR}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\sqrt{5gR}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_Q34 - Heat generated in inelastic bullet-block collision</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A bullet of mass \(4.2 \times 10^{-2}\text{ kg}\), moving at a speed of \(300\text{ ms}^{-1}\), gets stuck into a block with a mass \(9\) times that of the bullet. If the block is free to move without any kind of friction, the heat generated in the process will be&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(300\text{ ms}^{-1}\) বেগে গতিশীল \(4.2 \times 10^{-2}\text{ kg}\) ভরের একটি বুলেট, বুলেটের ভরের \(9\) গুণ ভরবিশিষ্ট একটি ব্লকে গেঁথে গেল। ব্লকটি যদি ঘর্ষণহীন ভাবে অবাধে গতিশীল হতে সক্ষম হয়, প্রক্রিয়াটিতে উৎপন্ন তাপের পরিমাণ হবে প্রায়&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of the bullet: \(m = 4.2 \times 10^{-2}\text{ kg}\).&lt;br/&gt;Initial speed of the bullet: \(v = 300\text{ m s}^{-1}\).&lt;br/&gt;Mass of the block: \(M = 9m\) (initially at rest).&lt;br/&gt;No friction acts on the system.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The collision is completely inelastic (the bullet embeds in the block), and all lost mechanical kinetic energy is converted into heat. Use \(1\text{ cal} = 4.2\text{ J}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Conservation of linear momentum:
+\[mv = (m + M)V\]
+2. Heat generated (loss in kinetic energy):
+\[Q = \Delta K = \frac{1}{2}mv^2 - \frac{1}{2}(m + M)V^2\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Finding the common final speed \(V\):
+\[mv = (m + 9m)V = 10mV \implies V = \frac{v}{10} = \frac{300}{10} = 30\text{ m s}^{-1}\]
+Calculating the kinetic energy lost in Joules:
+\[\Delta K = \frac{1}{2}m v^2 - \frac{1}{2}(10m)\left(\frac{v}{10}\right)^2 = \frac{1}{2}m v^2 \left(1 - \frac{1}{10}\right) = \frac{9}{20} m v^2\]
+Substituting \(m = 4.2 \times 10^{-2}\text{ kg}\) and \(v = 300\text{ m s}^{-1}\):
+\[\Delta K = \frac{9}{20} \times (4.2 \times 10^{-2}) \times (300)^2 = \frac{9}{20} \times 4.2 \times 10^{-2} \times 9 \times 10^4 = 1701\text{ J}\]
+Converting to calories:
+\[Q = \frac{1701\text{ J}}{4.2\text{ J cal}^{-1}} = 405\text{ cal}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(90\%\) of the initial kinetic energy is dissipated as heat, and \(1701\text{ J}\) equals \(405\text{ cal}\). Thus, the heat generated in the process is \(405\text{ cal}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;বুলেটের ভর: \(m = 4.2 \times 10^{-2}\text{ kg}\)।&lt;br/&gt;বুলেটের প্রাথমিক বেগ: \(v = 300\text{ m s}^{-1}\)।&lt;br/&gt;ব্লকের ভর: \(M = 9m\) (প্রাথমিকভাবে স্থির)।&lt;br/&gt;কোনো ঘর্ষণ নেই।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সংঘর্ষটি সম্পূর্ণ অস্থিতিস্থাপক (বুলেটটি ব্লকে গেঁথে যায়) এবং হারানো সমস্ত গতিশক্তি তাপে রূপান্তরিত হয়। \(1\text{ cal} = 4.2\text{ J}\) ধরা হয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;১. রৈখিক ভরবেগের সংরক্ষণ সূত্র:
+\[mv = (m + M)V\]
+২. উৎপন্ন তাপ (গতিশক্তির হ্রাস):
+\[Q = \Delta K = \frac{1}{2}mv^2 - \frac{1}{2}(m + M)V^2\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;সাধারণ অন্তিম বেগ \(V\) নির্ণয়:
+\[mv = (m + 9m)V = 10mV \implies V = \frac{v}{10} = \frac{300}{10} = 30\text{ m s}^{-1}\]
+জুলে হারানো গতিশক্তি নির্ণয়:
+\[\Delta K = \frac{1}{2}m v^2 - \frac{1}{2}(10m)\left(\frac{v}{10}\right)^2 = \frac{1}{2}m v^2 \left(1 - \frac{1}{10}\right) = \frac{9}{20} m v^2\]
+\(m = 4.2 \times 10^{-2}\text{ kg}\) এবং \(v = 300\text{ m s}^{-1}\) বসিয়ে পাই:
+\[\Delta K = \frac{9}{20} \times (4.2 \times 10^{-2}) \times (300)^2 = 1701\text{ J}\]
+ক্যালোরিতে রূপান্তর করে পাই:
+\[Q = \frac{1701\text{ J}}{4.2\text{ J cal}^{-1}} = 405\text{ cal}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;প্রাথমিক গতিশক্তির \(90\%\) তাপে রূপান্তরিত হয় এবং \(1701\text{ J} = 405\text{ cal}\)। সুতরাং, উৎপন্ন তাপের পরিমাণ হবে \(405\text{ cal}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(45\text{ cal}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(405\text{ cal}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(450\text{ cal}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1701\text{ cal}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_Q35 - Focal length of parabolic trajectory in electric field</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A particle with charge \(e\) and mass \(m\), moving along the X-axis with a uniform speed \(u\), enters a region where a uniform electric field \(E\) is acting along the Y-axis. The particle starts to move in a parabola. Its focal length (neglecting any effect of gravity) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(e\) আধানযুক্ত এবং \(m\) ভরের একটি কণা X-অক্ষ বরাবর \(u\) সুষমবেগে গতিশীল হয়ে Y-অক্ষ বরাবর ক্রিয়াশীল একটি সুষম তড়িৎক্ষেত্র \(E\)-তে প্রবেশ করল। কণাটি অধিবৃত্তাকার পথে গতিশীল হলে (অভিকর্ষজনিত প্রভাব উপেক্ষা করে) অধিবৃত্তটির নাভি দৈর্ঘ্য (focal length) হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Charge = \(e\), mass = \(m\), initial velocity along the \(X\)-axis = \(u\), uniform electric field along the \(Y\)-axis = \(E\). Gravity is neglected.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the particle enter the electric field region at the origin \((0, 0)\) at \(t = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Equations of motion under constant acceleration \(a_x = 0\), \(a_y = \frac{eE}{m}\):
+\[x = ut, \quad y = \frac{1}{2}a_y t^2\]
+2. Standard equation of a parabola with vertex at the origin and focal length \(f\):
+\[x^2 = 4fy\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Eliminating time \(t = \frac{x}{u}\) from the \(y\)-coordinate equation:
+\[y = \frac{1}{2}\left(\frac{eE}{m}\right)\left(\frac{x}{u}\right)^2 = \frac{eE}{2mu^2} x^2\]
+Rearranging into standard parabolic form:
+\[x^2 = \left(\frac{2mu^2}{eE}\right) y\]
+Comparing with \(x^2 = 4fy\):
+\[4f = \frac{2mu^2}{eE} \implies f = \frac{mu^2}{2eE}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Dimensional check: \(\left[\frac{mu^2}{eE}\right] = \frac{\text{Energy}}{\text{Force}} = \text{Length}\), which is the correct dimension for focal length. Thus, the focal length of the parabola is \(\frac{mu^2}{2eE}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;আধান = \(e\), ভর = \(m\), \(X\)-অক্ষ বরাবর প্রাথমিক বেগ = \(u\), \(Y\)-অক্ষ বরাবর সুষম তড়িৎক্ষেত্র = \(E\)। অভিকর্ষ উপেক্ষিত।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ধরা যাক \(t = 0\) সময়ে কণাটি মূলবিন্দু \((0, 0)\) দিয়ে তড়িৎক্ষেত্র অঞ্চলে প্রবেশ করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;১. ধ্রুব ত্বরণ \(a_x = 0\), \(a_y = \frac{eE}{m}\)-এর অধীনে গতির সমীকরণ:
+\[x = ut, \quad y = \frac{1}{2}a_y t^2\]
+২. মূলবিন্দুতে শীর্ষবিন্দু ও \(f\) নাভি দৈর্ঘ্যবিশিষ্ট অধিবৃত্তের প্রামাণ্য সমীকরণ:
+\[x^2 = 4fy\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(t = \frac{x}{u}\) বসিয়ে সময় \(t\) অপসারণ করে পাই:
+\[y = \frac{1}{2}\left(\frac{eE}{m}\right)\left(\frac{x}{u}\right)^2 = \frac{eE}{2mu^2} x^2\]
+প্রামাণ্য আকারে সাজিয়ে পাই:
+\[x^2 = \left(\frac{2mu^2}{eE}\right) y\]
+\(x^2 = 4fy\)-এর সাথে তুলনা করে পাই:
+\[4f = \frac{2mu^2}{eE} \implies f = \frac{mu^2}{2eE}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;মাত্রীয় যাচাই: \(\left[\frac{mu^2}{eE}\right] = \frac{\text{শক্তি}}{\text{বল}} = \text{দৈর্ঘ্য}\), যা নাভি দৈর্ঘ্যের সঠিক মাত্রা। সুতরাং, অধিবৃত্তটির নাভি দৈর্ঘ্য হবে \(\frac{mu^2}{2eE}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{2mu^2}{eE}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{eE}{2mu^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{mu}{2eE}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{mu^2}{2eE}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-2</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_Q36 - Scaling relations in Bohr hydrogen atom</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(v_n\) and \(E_n\) be the respective speed and energy of an electron in the \(n^{\text{th}}\) orbit of radius \(r_n\), in a hydrogen atom, as predicted by Bohr's model. Then&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধরা যাক, বোরের মডেল অনুসারে একটি হাইড্রোজেন পরমাণুর \(r_n\) ব্যাসার্ধের \(n\)-তম কক্ষপথে একটি ইলেকট্রনের বেগ এবং শক্তি যথাক্রমে \(v_n\) এবং \(E_n\)। তাহলে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;In Bohr's model of the hydrogen atom, \(r_n\), \(v_n\), and \(E_n\) denote the radius, speed, and total energy of the electron in the \(n^{\text{th}}\) stationary orbit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(r_1\), \(v_1\), and \(E_1\) are the corresponding quantities for the ground state (\(n = 1\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;From Bohr's model for hydrogen (\(Z = 1\)):
+\[r_n = r_1 n^2, \quad v_n = \frac{v_1}{n}, \quad E_n = \frac{E_1}{n^2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Evaluating \(\frac{E_n r_n}{E_1 r_1}\):
+\[\frac{E_n r_n}{E_1 r_1} = \left(\frac{1}{n^2}\right)(n^2) = 1\]
+Since this is a constant independent of \(n\), its plot against \(n\) is a horizontal straight line of slope \(0\).&lt;br/&gt;2. Evaluating \(\frac{r_n v_n}{r_1 v_1}\):
+\[\frac{r_n v_n}{r_1 v_1} = (n^2)\left(\frac{1}{n}\right) = n\]
+Its plot against \(n\) is a straight line passing through the origin with slope \(1\).&lt;br/&gt;3. Evaluating \(\ln\left(\frac{r_n}{r_1}\right)\):
+\[\ln\left(\frac{r_n}{r_1}\right) = \ln(n^2) = 2\ln(n)\]
+Its plot against \(\ln(n)\) is a straight line of slope \(2\).&lt;br/&gt;4. Evaluating \(\ln\left(\frac{r_n E_1}{E_n r_1}\right)\):
+\[\ln\left(\frac{r_n E_1}{E_n r_1}\right) = \ln\left(\frac{n^2}{1/n^2}\right) = \ln(n^4) = 4\ln(n)\]
+Its plot against \(\ln(n)\) is a straight line of slope \(4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All four relations hold identically under Bohr's quantization rules. Therefore, all four statements are correct.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;হাইড্রোজেন পরমাণুর বোর মডেলে \(n\)-তম কক্ষপথে ইলেকট্রনের ব্যাসার্ধ, বেগ এবং মোট শক্তি যথাক্রমে \(r_n\), \(v_n\) এবং \(E_n\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ভূমি স্তরের (\(n = 1\)) জন্য সংশ্লিষ্ট রাশিগুলি হল \(r_1\), \(v_1\) এবং \(E_1\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;হাইড্রোজেনের (\(Z = 1\)) জন্য বোরের মডেল থেকে:
+\[r_n = r_1 n^2, \quad v_n = \frac{v_1}{n}, \quad E_n = \frac{E_1}{n^2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;১. \(\frac{E_n r_n}{E_1 r_1}\) নির্ণয়:
+\[\frac{E_n r_n}{E_1 r_1} = \left(\frac{1}{n^2}\right)(n^2) = 1\]
+এটি \(n\)-এর ওপর নির্ভরশীল নয়, তাই \(n\)-এর বিপরীতে এর লেখচিত্র একটি \(0\) নতিবিশিষ্ট সরলরেখা।&lt;br/&gt;২. \(\frac{r_n v_n}{r_1 v_1}\) নির্ণয়:
+\[\frac{r_n v_n}{r_1 v_1} = (n^2)\left(\frac{1}{n}\right) = n\]
+\(n\)-এর বিপরীতে এর লেখচিত্র একটি \(1\) নতিবিশিষ্ট সরলরেখা।&lt;br/&gt;৩. \(\ln\left(\frac{r_n}{r_1}\right)\) নির্ণয়:
+\[\ln\left(\frac{r_n}{r_1}\right) = \ln(n^2) = 2\ln(n)\]
+\(\ln(n)\)-এর বিপরীতে এর লেখচিত্র একটি \(2\) নতিবিশিষ্ট সরলরেখা।&lt;br/&gt;৪. \(\ln\left(\frac{r_n E_1}{E_n r_1}\right)\) নির্ণয়:
+\[\ln\left(\frac{r_n E_1}{E_n r_1}\right) = \ln\left(\frac{n^2}{1/n^2}\right) = \ln(n^4) = 4\ln(n)\]
+\(\ln(n)\)-এর বিপরীতে এর লেখচিত্র একটি \(4\) নতিবিশিষ্ট সরলরেখা।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;বোরের কোয়ান্টায়ন শর্ত থেকে চারটি সম্পর্কই সম্পূর্ণভাবে সিদ্ধ হয়। সুতরাং, চারটি বিবৃতিই সঠিক।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text>&lt;p&gt;plot of \(E_n r_n / E_1 r_1\) as a function of \(n\) is a straight line of slope \(0\).&lt;/p&gt;</text></answer>
+    <answer fraction="25" format="html"><text>&lt;p&gt;plot of \(r_n v_n / r_1 v_1\) as a function of \(n\) is a straight line of slope \(1\).&lt;/p&gt;</text></answer>
+    <answer fraction="25" format="html"><text>&lt;p&gt;plot of \(\ln\left(\frac{r_n}{r_1}\right)\) as a function of \(\ln(n)\) is a straight line of slope \(2\).&lt;/p&gt;</text></answer>
+    <answer fraction="25" format="html"><text>&lt;p&gt;plot of \(\ln\left(\frac{r_n E_1}{E_n r_1}\right)\) as a function of \(\ln(n)\) is a straight line of slope \(4\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-3</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_Q37 - Coefficient of restitution of bouncing steel ball</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A small steel ball bounces on a steel plate held horizontally. On each bounce the speed of the ball arriving at the plate is reduced by a factor \(e\) (coefficient of restitution) in the rebound, so that
+\[V_{\text{upward}} = e V_{\text{downward}}\]
+If the ball is initially dropped from a height of \(0.4\text{ m}\) above the plate and if \(10\text{ seconds}\) later the bouncing ceases, the value of \(e\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;একটি ছোটো ইস্পাতের বল অনুভূমিকভাবে রাখা একটি ইস্পাতের পাতের উপর লাফাচ্ছে। প্রতিটি লাফে প্লেট স্পর্শ করার পরমুহূর্তে বলটির দ্রুতি \(e\) (স্থিতিস্থাপক গুণাঙ্ক) গুণ হ্রাস পায়, অর্থাৎ
+\[V_{\text{upward}} = e V_{\text{downward}} \quad (\text{upward}: \text{ঊর্ধ্বমুখী}, \text{downward}: \text{নিম্নমুখী})\]
+শুরুতে বলটিকে যদি \(0.4\text{ m}\) উচ্চতা থেকে ফেলা হয় এবং \(10\text{ সেকেন্ড}\) পর যদি বলটির লাফানো থেমে যায়, তাহলে \(e\) এর মান হয়&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Initial drop height: \(h = 0.4\text{ m}\).&lt;br/&gt;Total time until bouncing ceases: \(T = 10\text{ s}\).&lt;br/&gt;Coefficient of restitution: \(e\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Air resistance is neglected and acceleration due to gravity is \(g = 9.8\text{ m s}^{-2}\). Each bounce involves an ascent and descent of equal duration.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Time of initial fall from height \(h\): \(t_0 = \sqrt{\frac{2h}{g}}\).&lt;br/&gt;Total time taken by a bouncing ball to come to rest:
+\[T = t_0 + 2e t_0 + 2e^2 t_0 + \dots = t_0\left(1 + \frac{2e}{1 - e}\right) = t_0\left(\frac{1 + e}{1 - e}\right)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculating \(t_0\) with \(g = 9.8\text{ m s}^{-2}\):
+\[t_0 = \sqrt{\frac{2 \times 0.4}{9.8}} = \sqrt{\frac{0.8}{9.8}} = \sqrt{\frac{4}{49}} = \frac{2}{7}\text{ s}\]
+Substituting \(T = 10\text{ s}\) and \(t_0 = \frac{2}{7}\text{ s}\) into the total time formula:
+\[10 = \frac{2}{7}\left(\frac{1 + e}{1 - e}\right) \implies \frac{1 + e}{1 - e} = \frac{70}{2} = 35\]
+Solving for \(e\):
+\[1 + e = 35(1 - e) = 35 - 35e\]
+\[36e = 34 \implies e = \frac{34}{36} = \frac{17}{18}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0 &lt; \frac{17}{18} &lt; 1\), the coefficient of restitution is physically valid and close to \(1\) as expected for steel on steel. Thus, the value of \(e\) is \(\frac{17}{18}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রাথমিক উচ্চতা: \(h = 0.4\text{ m}\)।&lt;br/&gt;লাফানো থামতে মোট সময়: \(T = 10\text{ s}\)।&lt;br/&gt;স্থিতিস্থাপক গুণাঙ্ক (সংঘর্ষ গুণাঙ্ক): \(e\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;বায়ুর বাধা উপেক্ষা করা হয়েছে এবং অভিকর্ষজ ত্বরণ \(g = 9.8\text{ m s}^{-2}\) ধরা হয়েছে। প্রতিটি লাফে ওঠা ও নামার সময় সমান।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(h\) উচ্চতা থেকে প্রথম পতনের সময়: \(t_0 = \sqrt{\frac{2h}{g}}\)।&lt;br/&gt;লাফানো থামতে মোট সময়:
+\[T = t_0 + 2e t_0 + 2e^2 t_0 + \dots = t_0\left(1 + \frac{2e}{1 - e}\right) = t_0\left(\frac{1 + e}{1 - e}\right)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(g = 9.8\text{ m s}^{-2}\) ধরে \(t_0\) নির্ণয়:
+\[t_0 = \sqrt{\frac{2 \times 0.4}{9.8}} = \sqrt{\frac{0.8}{9.8}} = \sqrt{\frac{4}{49}} = \frac{2}{7}\text{ s}\]
+মোট সময়ের সমীকরণে \(T = 10\text{ s}\) এবং \(t_0 = \frac{2}{7}\text{ s}\) বসিয়ে পাই:
+\[10 = \frac{2}{7}\left(\frac{1 + e}{1 - e}\right) \implies \frac{1 + e}{1 - e} = 35\]
+\(e\)-এর মান নির্ণয় করে পাই:
+\[1 + e = 35 - 35e \implies 36e = 34 \implies e = \frac{34}{36} = \frac{17}{18}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(0 &lt; \frac{17}{18} &lt; 1\), যা ইস্পাত–ইস্পাত সংঘর্ষের জন্য ভৌতভাবে সম্পূর্ণ যুক্তিসঙ্গত। সুতরাং, \(e\)-এর মান হল \(\frac{17}{18}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(\sqrt{\frac{2}{7}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(\frac{3}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(\frac{13}{18}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{17}{18}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-3</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_Q38 - Dependence of velocity of sound in ideal gas</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the pressure, temperature and density of an ideal gas are denoted by \(P\), \(T\) and \(\rho\), respectively, the velocity of sound in the gas is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;যদি একটি আদর্শ গ্যাসের চাপ, উষ্ণতা, এবং ঘনত্ব যথাক্রমে \(P\), \(T\) এবং \(\rho\) হয়, তবে ওই গ্যাসে শব্দের বেগ হয়&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;By Laplace's formula, the speed of sound \(v\) in an ideal gas of adiabatic index \(\gamma\) and molar mass \(M\) is:
+\[v = \sqrt{\frac{\gamma P}{\rho}} = \sqrt{\frac{\gamma R T}{M}}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;- At constant temperature \(T\): since \(\frac{P}{\rho} = \frac{RT}{M}\) is constant, changing \(P\) changes \(\rho\) proportionally, so \(v\) is independent of \(P\) (not proportional to \(\sqrt{P}\)).&lt;br/&gt;- As a function of \(T\): since \(\gamma\), \(R\), and \(M\) are constants for a given ideal gas, \(v \propto \sqrt{T}\) (not proportional to \(T\)).&lt;br/&gt;- At constant density \(\rho\): from \(v = \sqrt{\frac{\gamma P}{\rho}}\), \(v \propto \sqrt{P}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Therefore, the velocity of sound in an ideal gas is proportional to \(\sqrt{T}\) in general, and proportional to \(\sqrt{P}\) when density \(\rho\) is held constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Both "proportional to \(\sqrt{T}\)" and "proportional to \(\sqrt{P}\), when \(\rho\) is constant" are correct.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: ধারণাগত নীতি&lt;/strong&gt;&lt;br/&gt;ল্যাপ্লাসের সূত্র অনুসারে, \(\gamma\) রুদ্ধতাপীয় সূচক ও \(M\) মোলার ভরবিশিষ্ট আদর্শ গ্যাসে শব্দের বেগ \(v\) হল:
+\[v = \sqrt{\frac{\gamma P}{\rho}} = \sqrt{\frac{\gamma R T}{M}}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;- স্থির উষ্ণতা \(T\)-তে: যেহেতু \(\frac{P}{\rho} = \frac{RT}{M}\) ধ্রুবক, তাই চাপ \(P\) পরিবর্তিত হলে ঘনত্ব \(\rho\)-ও সমানুপাতে পরিবর্তিত হয়; ফলে \(v\) চাপের ওপর নির্ভর করে না (\(\sqrt{P}\)-এর সমানুপাতিক নয়)।&lt;br/&gt;- উষ্ণতা \(T\)-এর অপেক্ষক হিসেবে: একটি নির্দিষ্ট আদর্শ গ্যাসের জন্য \(\gamma\), \(R\) এবং \(M\) ধ্রুবক হওয়ায় \(v \propto \sqrt{T}\) (\(T\)-এর সমানুপাতিক নয়)।&lt;br/&gt;- স্থির ঘনত্ব \(\rho\)-তে: \(v = \sqrt{\frac{\gamma P}{\rho}}\) থেকে পাই \(v \propto \sqrt{P}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রয়োগ&lt;/strong&gt;&lt;br/&gt;অতএব, আদর্শ গ্যাসে শব্দের বেগ সর্বদা \(\sqrt{T}\)-এর সমানুপাতিক, এবং ঘনত্ব \(\rho\) স্থির থাকলে \(\sqrt{P}\)-এর সমানুপাতিক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;"\(\sqrt{T}\)-এর সমানুপাতিক" এবং "\(\sqrt{P}\)-এর সমানুপাতিক, যখন \(\rho\) স্থির"—উভয় বিবৃতিই সঠিক।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;proportional to \(\sqrt{P}\), when \(T\) is constant.&lt;/p&gt;</text></answer>
+    <answer fraction="50" format="html"><text>&lt;p&gt;proportional to \(\sqrt{T}\).&lt;/p&gt;</text></answer>
+    <answer fraction="50" format="html"><text>&lt;p&gt;proportional to \(\sqrt{P}\), when \(\rho\) is constant.&lt;/p&gt;</text></answer>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;proportional to \(T\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-3</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q06 - Resonance frequency of series LCR circuit</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An alternating current is flowing through a series LCR-circuit. It is found that the current reaches a value of 1 mA at both 200 Hz and 800 Hz frequency. What is the resonance frequency of the circuit ?</p><hr/><p>একটি শ্রেণি LCR বর্তনীতে একটি প্রত্যাবর্তী ধারা প্রবাহিত হচ্ছে। দেখা গেল যে, প্রত্যাবর্তী ধারার কম্পাঙ্ক যখন 200 Hz ও 800 Hz হয়, তখন ওই ধারার মান হয় 1 mA। বর্তনীটির অনুনাদ কম্পাঙ্ক কত ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In a series LCR circuit, the alternating current has the same value \(I = 1\text{ mA}\) at two different frequencies: \(f_1 = 200\text{ Hz}\) and \(f_2 = 800\text{ Hz}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The applied alternating voltage amplitude \(V\), resistance \(R\), inductance \(L\), and capacitance \(C\) remain constant as the frequency is varied.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The current in a series LCR circuit is \(I = \frac{V}{\sqrt{R^2 + (X_L - X_C)^2}}\), where \(X_L = 2\pi f L\) and \(X_C = \frac{1}{2\pi f C}\). The resonance frequency is \(f_r = \frac{1}{2\pi\sqrt{LC}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since the current is the same at both \(f_1\) and \(f_2\), the impedance must be the same, which requires the magnitude of the net reactance to be equal at both frequencies. Because \(f_1 &lt; f_r &lt; f_2\), the circuit is capacitive at \(f_1\) and inductive at \(f_2\):<br/>\[\frac{1}{2\pi f_1 C} - 2\pi f_1 L = 2\pi f_2 L - \frac{1}{2\pi f_2 C}\]<br/>Rearranging the terms:<br/>\[2\pi L (f_1 + f_2) = \frac{1}{2\pi C}\left(\frac{1}{f_1} + \frac{1}{f_2}\right) = \frac{f_1 + f_2}{2\pi C f_1 f_2}\]<br/>Dividing both sides by \(f_1 + f_2\):<br/>\[4\pi^2 L C = \frac{1}{f_1 f_2} \implies f_r = \frac{1}{2\pi\sqrt{LC}} = \sqrt{f_1 f_2}\]<br/>Substituting \(f_1 = 200\text{ Hz}\) and \(f_2 = 800\text{ Hz}\):<br/>\[f_r = \sqrt{200 \times 800} = \sqrt{160000} = 400\text{ Hz}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The resonance frequency \(400\text{ Hz}\) lies geometrically between \(200\text{ Hz}\) and \(800\text{ Hz}\), as required. Thus, the resonance frequency of the circuit is \(400\text{ Hz}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি শ্রেণি LCR বর্তনীতে দুটি ভিন্ন কম্পাঙ্ক \(f_1 = 200\text{ Hz}\) এবং \(f_2 = 800\text{ Hz}\)-এ প্রত্যাবর্তী প্রবাহের মান সমান, অর্থাৎ \(I = 1\text{ mA}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>কম্পাঙ্ক পরিবর্তনের সাথে প্রযুক্ত প্রত্যাবর্তী বিভবের বিস্তার \(V\), রোধ \(R\), আবেশাঙ্ক \(L\) এবং ধারকত্ব \(C\) অপরিবর্তিত থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>শ্রেণি LCR বর্তনীতে প্রবাহের মান \(I = \frac{V}{\sqrt{R^2 + (X_L - X_C)^2}}\), যেখানে \(X_L = 2\pi f L\) এবং \(X_C = \frac{1}{2\pi f C}\)। অনুনাদ কম্পাঙ্ক \(f_r = \frac{1}{2\pi\sqrt{LC}}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(f_1\) ও \(f_2\) উভয় কম্পাঙ্কে প্রবাহের মান সমান, তাই উভয় ক্ষেত্রে বর্তনীর প্রতিবাধা সমান এবং লব্ধি প্রতিঘাতের পরম মান সমান হবে। যেহেতু \(f_1 &lt; f_r &lt; f_2\), তাই \(f_1\) কম্পাঙ্কে বর্তনীটি ধারকীয় এবং \(f_2\) কম্পাঙ্কে আবেশীয় হয়:<br/>\[\frac{1}{2\pi f_1 C} - 2\pi f_1 L = 2\pi f_2 L - \frac{1}{2\pi f_2 C}\]<br/>পদগুলোকে সাজিয়ে পাই:<br/>\[2\pi L (f_1 + f_2) = \frac{1}{2\pi C}\left(\frac{1}{f_1} + \frac{1}{f_2}\right) = \frac{f_1 + f_2}{2\pi C f_1 f_2}\]<br/>উভয় পক্ষকে \(f_1 + f_2\) দিয়ে ভাগ করে পাই:<br/>\[4\pi^2 L C = \frac{1}{f_1 f_2} \implies f_r = \frac{1}{2\pi\sqrt{LC}} = \sqrt{f_1 f_2}\]<br/>\(f_1 = 200\text{ Hz}\) ও \(f_2 = 800\text{ Hz}\) বসিয়ে পাই:<br/>\[f_r = \sqrt{200 \times 800} = \sqrt{160000} = 400\text{ Hz}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অনুনাদ কম্পাঙ্ক \(400\text{ Hz}\) যথাযথভাবে \(200\text{ Hz}\) ও \(800\text{ Hz}\)-এর গুণোত্তর মধ্যক। সুতরাং, বর্তনীটির অনুনাদ কম্পাঙ্ক \(400\text{ Hz}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>600 Hz</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>300 Hz</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>500 Hz</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>400 Hz</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:alternating-current</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q07 - Intensity variation of bulb in RC circuit</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An electric bulb, a capacitor, a battery and a switch are all in series in a circuit. How does the intensity of light vary when the switch is turned on ?</p><hr/><p>একটি বৈদ্যুতিক বাতি, একটি ধারক, একটি ব্যাটারি ও একটি সুইচ শ্রেণি সমবয়ে যুক্ত আছে। সুইচটি অন করার পরে বাতিের আলোর তীব্রতা কীভাবে পরিবর্তন হতে থাকবে ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>An electric bulb acts as a resistive load \(R\) connected in series with a capacitor \(C\), a DC battery of emf \(V\), and a switch. The luminous intensity of the bulb increases with the instantaneous electrical power \(P(t) = I(t)^2 R\) dissipated in its filament.</p>
+<p><strong>Step 2: Evaluation</strong><br/>At the instant the switch is turned on (\(t = 0\)), the uncharged capacitor has zero potential difference across it and behaves like a short circuit. Consequently, the current in the circuit rises sharply to its maximum initial value \(I_0 = \frac{V}{R}\).</p>
+<p><strong>Step 3: Application</strong><br/>As time progresses (\(t &gt; 0\)), charge accumulates on the capacitor plates, building up a potential difference \(V_C(t) = V(1 - e^{-t/RC})\) that opposes the battery. Therefore, the current decays exponentially according to \(I(t) = \frac{V}{R}e^{-t/RC}\), eventually dropping to zero when the capacitor is fully charged. Hence, the power dissipated and the brightness of the bulb decrease gradually after the initial sharp rise.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>When the switch is turned on, the intensity of light sharply rises initially and then gradually decreases.</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>বৈদ্যুতিক বাতিটি একটি রোধক \(R\)-এর মতো কাজ করে যা একটি ধারক \(C\), \(V\) তড়িচ্চালক বলের একটি ব্যাটারি ও একটি সুইচের সাথে শ্রেণি সমবায়ে যুক্ত। বাতির আলোর তীব্রতা ফিলামেন্টে ব্যয়িত তাৎক্ষণিক ক্ষমতা \(P(t) = I(t)^2 R\)-এর ওপর নির্ভর করে।</p>
+<p><strong>ধাপ ২: বিশ্লেষণ</strong><br/>সুইচ অন করার মুহূর্তে (\(t = 0\)) অনাহিত ধারকটির দুই প্রান্তে বিভব পার্থক্য শূন্য থাকে এবং এটি একটি শর্ট-সার্কিটের মতো আচরণ করে। ফলে বর্তনীর তড়িৎ প্রবাহ হঠাৎ বেড়ে সর্বোচ্চ প্রারম্ভিক মান \(I_0 = \frac{V}{R}\)-এ পৌঁছায়।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>সময় বাড়ার সাথে সাথে (\(t &gt; 0\)) ধারকের পাতে আধান সঞ্চিত হতে থাকে এবং এর বিভব পার্থক্য \(V_C(t) = V(1 - e^{-t/RC})\) বেড়ে ব্যাটারির বিভবের বিরোধিতা করে। ফলে তড়িৎ প্রবাহ \(I(t) = \frac{V}{R}e^{-t/RC}\) সমীকরণ অনুযায়ী সূচকীয়ভাবে কমতে থাকে এবং ধারকটি সম্পূর্ণ আহিত হলে প্রবাহ শূন্য হয়ে যায়। তাই শুরুতে হঠাৎ উজ্জ্বল হওয়ার পর বাতির আলোর তীব্রতা ক্রমশ কমতে থাকে।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুইচ অন করার পর বাতির আলোর তীব্রতা শুরুতে হঠাৎ বেড়ে যাবে ও তারপর ক্রমশ কমতে থাকবে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Continues to increase gradually.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Gradually increases for some time and then becomes steady.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Sharply rises initially and then gradually decreases.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Gradually increases for some time and then gradually decreases.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:current-electricity</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q08 - Maximum equivalent resistance across square diagonal</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Four resistors, \(100\ \Omega\), \(200\ \Omega\), \(300\ \Omega\) and \(400\ \Omega\) are connected to form four sides of a square. The resistors can be connected in any order. What is the maximum possible equivalent resistance across the diagonal of the square ?</p><hr/><p>\(100\ \Omega\), \(200\ \Omega\), \(300\ \Omega\) ও \(400\ \Omega\) মানের চারটি রোধ শ্রেণি সমবয়ে যুক্ত করে একটি বর্গের আকার দেওয়া হ'ল। রোধগুলিকে যে কোনো ক্রমে সাজিয়ে ওই বর্গের দুই কর্ণের দুই প্রান্তের মধ্যে সর্বাধিক কত তুল্য রোধ পাওয়া যেতে পারে ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four resistors of values \(100\ \Omega\), \(200\ \Omega\), \(300\ \Omega\), and \(400\ \Omega\) form the four sides of a square. They can be arranged in any order, and the equivalent resistance is measured across a diagonal.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Across any diagonal of the square, two adjacent resistors are in series on one side of the diagonal (total resistance \(R_1\)), and the remaining two adjacent resistors are in series on the other side (total resistance \(R_2\)). These two branches are in parallel.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equivalent resistance of two parallel branches \(R_1\) and \(R_2\) is \(R_{\text{eq}} = \frac{R_1 R_2}{R_1 + R_2}\). For a fixed sum \(R_1 + R_2 = S\), the product \(R_1 R_2\) is maximum when \(R_1 = R_2 = \frac{S}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The sum of the four resistances is fixed:<br/>\[R_1 + R_2 = 100 + 200 + 300 + 400 = 1000\ \Omega\]<br/>Thus, \(R_{\text{eq}} = \frac{R_1 R_2}{1000}\), which is maximized when \(R_1\) and \(R_2\) are as close as possible, ideally \(R_1 = R_2 = 500\ \Omega\).<br/>By pairing \(100\ \Omega\) with \(400\ \Omega\) on one side of the diagonal and \(200\ \Omega\) with \(300\ \Omega\) on the other side, we obtain:<br/>\[R_1 = 100 + 400 = 500\ \Omega, \quad R_2 = 200 + 300 = 500\ \Omega\]<br/>The maximum equivalent resistance across the diagonal is:<br/>\[R_{\text{eq, max}} = \frac{500 \times 500}{500 + 500} = \frac{250000}{1000} = 250\ \Omega\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Other pairings yield \((400, 600) \implies 240\ \Omega\) and \((300, 700) \implies 210\ \Omega\), both smaller than \(250\ \Omega\). Thus, the maximum possible equivalent resistance across the diagonal is \(250\ \Omega\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(100\ \Omega\), \(200\ \Omega\), \(300\ \Omega\) এবং \(400\ \Omega\) মানের চারটি রোধ একটি বর্গক্ষেত্রের চারটি বাহু বরাবর যুক্ত। রোধগুলোকে যে কোনো ক্রমে সাজিয়ে কর্ণের দুই প্রান্তের মধ্যে তুল্য রোধ নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>কর্ণের দুই প্রান্তের সাপেক্ষে, কর্ণের একপাশের দুটি সন্নিহিত রোধ শ্রেণিতে যুক্ত হয়ে \(R_1\) রোধ গঠন করে এবং অপর পাশের দুটি সন্নিহিত রোধ শ্রেণিতে যুক্ত হয়ে \(R_2\) রোধ গঠন করে। এই দুটি শাখা পরস্পর সমান্তরালে থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দুটি সমান্তরাল শাখা \(R_1\) ও \(R_2\)-এর তুল্য রোধ \(R_{\text{eq}} = \frac{R_1 R_2}{R_1 + R_2}\)। নির্দিষ্ট যোগফল \(R_1 + R_2 = S\)-এর জন্য গুণফল \(R_1 R_2\) সর্বাধিক হয় যখন \(R_1 = R_2 = \frac{S}{2}\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>চারটি রোধের মোট যোগফল ধ্রুবক:<br/>\[R_1 + R_2 = 100 + 200 + 300 + 400 = 1000\ \Omega\]<br/>সুতরাং, \(R_{\text{eq}} = \frac{R_1 R_2}{1000}\), যা সর্বাধিক হবে যখন \(R_1 = R_2 = 500\ \Omega\) হয়।<br/>একপাশে \(100\ \Omega\) ও \(400\ \Omega\) এবং অন্য পাশে \(200\ \Omega\) ও \(300\ \Omega\) যুক্ত করলে পাই:<br/>\[R_1 = 100 + 400 = 500\ \Omega, \quad R_2 = 200 + 300 = 500\ \Omega\]<br/>অতএব, কর্ণের দুই প্রান্তের মধ্যে সর্বাধিক তুল্য রোধ:<br/>\[R_{\text{eq, max}} = \frac{500 \times 500}{500 + 500} = \frac{250000}{1000} = 250\ \Omega\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অন্যান্য বিন্যাসে তুল্য রোধ পাওয়া যায় \(240\ \Omega\) ও \(210\ \Omega\), যা \(250\ \Omega\)-এর চেয়ে কম। সুতরাং, সর্বাধিক সম্ভাব্য তুল্য রোধ \(250\ \Omega\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>210 \(\Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>240 \(\Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>300 \(\Omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>250 \(\Omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q09 - Steady state current through 200 ohm resistor</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What will be current through the 200 \(\Omega\) resistor in the given circuit a long time after the switch 'K' is made on ?</p><p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="RC network with 6 V battery, switch K, resistors 100, 200, 300, 400 ohm and capacitors 1 uF and 2 uF" /></p><hr/><p>চিত্রে বর্ণিত বর্তনীতে 'K' সুইচটিকে অন করার বহুকণ পরে 200 \(\Omega\) রোধের মধ্য দিয়ে প্রবাহের মান কত হবে ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(6\text{ V}\) battery and switch \(K\) are connected across a bridge-like RC network. On the left side, a \(100\ \Omega\) resistor in series with a \(1\ \mu\text{F}\) capacitor is in parallel with a \(200\ \Omega\) resistor. On the right side, a \(400\ \Omega\) resistor is in parallel with a \(300\ \Omega\) resistor in series with a \(2\ \mu\text{F}\) capacitor.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The phrase "a long time after the switch is made on" refers to the DC steady state, in which all capacitors are fully charged and behave as open circuits.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In DC steady state, zero current flows through any branch containing a capacitor. By Ohm's law, the steady-state current in the remaining conducting path is \(I = \frac{V}{R_{\text{eq}}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In steady state, no current flows through the branch containing the \(1\ \mu\text{F}\) capacitor and \(100\ \Omega\) resistor, nor through the branch containing the \(2\ \mu\text{F}\) capacitor and \(300\ \Omega\) resistor. Consequently, the entire steady-state current from the \(6\text{ V}\) battery flows through the \(200\ \Omega\) resistor and then through the \(400\ \Omega\) resistor in series.<br/>The total resistance in the active path is:<br/>\[R_{\text{eq}} = 200\ \Omega + 400\ \Omega = 600\ \Omega\]<br/>The current through the \(200\ \Omega\) resistor is:<br/>\[I = \frac{6\text{ V}}{600\ \Omega} = 0.01\text{ A} = 10\text{ mA}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Units are consistent (\(V / \Omega = \text{A}\), and \(0.01\text{ A} = 10\text{ mA}\)). Thus, the current through the \(200\ \Omega\) resistor in steady state is \(10\text{ mA}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি \(6\text{ V}\) ব্যাটারি এবং সুইচ \(K\) একটি RC নেটওয়ার্কের সাথে যুক্ত। বাম দিকে \(100\ \Omega\) রোধ ও \(1\ \mu\text{F}\) ধারকের শ্রেণি সমবায় একটি \(200\ \Omega\) রোধের সাথে সমান্তরালে আছে। ডান দিকে \(400\ \Omega\) রোধ, \(300\ \Omega\) রোধ ও \(2\ \mu\text{F}\) ধারকের শ্রেণি সমবায়ের সাথে সমান্তরালে আছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সুইচ অন করার বহুক্ষণ পরে বর্তনীটি স্থায়ী অবস্থায় (steady state) পৌঁছায়, যখন ধারকগুলো সম্পূর্ণ আহিত হয়ে যায় এবং মুক্ত বর্তনী হিসেবে আচরণ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ডিসি স্থায়ী অবস্থায় ধারকযুক্ত কোনো শাখা দিয়ে তড়িৎ প্রবাহিত হয় না। ওহমের সূত্রানুসারে কার্যকর পথের প্রবাহ \(I = \frac{V}{R_{\text{eq}}}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>স্থায়ী অবস্থায় \(1\ \mu\text{F}\) ধারকযুক্ত শাখা ও \(2\ \mu\text{F}\) ধারকযুক্ত শাখা দিয়ে কোনো তড়িৎ প্রবাহিত হয় না। ফলে \(6\text{ V}\) ব্যাটারি থেকে সম্পূর্ণ প্রবাহ \(200\ \Omega\) রোধ ও \(400\ \Omega\) রোধের মধ্য দিয়ে শ্রেণিতে প্রবাহিত হয়।<br/>কার্যকর পথের মোট রোধ:<br/>\[R_{\text{eq}} = 200\ \Omega + 400\ \Omega = 600\ \Omega\]<br/>সুতরাং, \(200\ \Omega\) রোধের মধ্য দিয়ে তড়িৎ প্রবাহ:<br/>\[I = \frac{6\text{ V}}{600\ \Omega} = 0.01\text{ A} = 10\text{ mA}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>এককগুলো সামঞ্জস্যপূর্ণ (\(0.01\text{ A} = 10\text{ mA}\))। সুতরাং, স্থায়ী অবস্থায় \(200\ \Omega\) রোধের মধ্য দিয়ে প্রবাহের মান \(10\text{ mA}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Zero</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>100 mA</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>10 mA</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1 mA</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:capacitance</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q10 - Path length of reflected light ray</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A point source is placed at co-ordinates \((0, 1)\) in X-Y plane. A ray of light from the source is reflected on a plane mirror placed along the X-axis and perpendicular to the X-Y plane. The reflected ray passes through the point \((3, 3)\). What is the path length of the ray from \((0, 1)\) to \((3, 3)\) ?</p><hr/><p>X-Y তলের \((0, 1)\) স্থানাঙ্কে একটি আলোক উৎস রাখা হ'ল। ঐ উৎস থেকে নির্গত একটি রশ্মি X-অক্ষ বরাবর ও X-Y তলের উপর লম্বভাবে রাখা একটি আয়নায় প্রতিফলিত হয়ে \((3, 3)\) স্থানাঙ্কের মধ্য দিয়ে যায়। \((0, 1)\) থেকে \((3, 3)\) পর্যন্ত রশ্মিটির পথের দূরত্ব কত ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point light source is located at \(S(0, 1)\) in the X-Y plane. A plane mirror lies along the X-axis (\(y = 0\)), perpendicular to the X-Y plane. The reflected ray passes through \(P(3, 3)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Light travels in straight lines in a homogeneous medium, and reflection at the plane mirror obeys the laws of reflection (angle of incidence equals angle of reflection).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the geometry of plane mirror reflection, the path length from the source \(S\) to the mirror at point \(M\) and then to \(P\) equals the straight-line distance from the virtual image \(S'\) of the source to \(P\):<br/>\[d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The mirror lies along the X-axis (\(y = 0\)). Therefore, the virtual image \(S'\) of the point source \(S(0, 1)\) is formed at \((0, -1)\).<br/>Since the reflected ray travels along the line joining \(S'(0, -1)\) to \(P(3, 3)\), the total path length \(SM + MP = S'M + MP = S'P\) is:<br/>\[L = \sqrt{(3 - 0)^2 + (3 - (-1))^2} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, the reflection point on the X-axis is \(M\left(\frac{3}{4}, 0\right)\), giving \(SM = \frac{5}{4}\) and \(MP = \frac{15}{4}\), whose sum is \(\frac{20}{4} = 5\). Thus, the path length of the ray is \(5\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>X-Y তলে \(S(0, 1)\) বিন্দুতে একটি আলোক উৎস অবস্থিত। X-অক্ষ (\(y = 0\)) বরাবর এবং X-Y তলের ওপর লম্বভাবে একটি সমতল দর্পণ রাখা আছে। প্রতিফলিত রশ্মি \(P(3, 3)\) বিন্দু দিয়ে যায়।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমসত্ত্ব মাধ্যমে আলো সরলরেখায় চলে এবং সমতল দর্পণে প্রতিফলনের সূত্র (আপতন কোণ = প্রতিফলন কোণ) প্রযোজ্য হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমতল দর্পণে প্রতিফলনের জ্যামিতি অনুযায়ী, উৎস \(S\) থেকে দর্পণের \(M\) বিন্দু হয়ে \(P\) বিন্দু পর্যন্ত পথের মোট দৈর্ঘ্য, উৎসের অসদ প্রতিবিম্ব \(S'\) থেকে \(P\) বিন্দু পর্যন্ত সরলরৈখিক দূরত্বের সমান:<br/>\[d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>দর্পণটি X-অক্ষ (\(y = 0\)) বরাবর থাকায় \(S(0, 1)\) বিন্দুর প্রতিবিম্ব \(S'\) গঠিত হবে \((0, -1)\) বিন্দুতে।<br/>যেহেতু প্রতিফলিত রশ্মি \(S'(0, -1)\) এবং \(P(3, 3)\) বিন্দুর সংযোগকারী সরলরেখা বরাবর যায়, তাই মোট পথের দৈর্ঘ্য \(SM + MP = S'P\) হবে:<br/>\[L = \sqrt{(3 - 0)^2 + (3 - (-1))^2} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বিকল্পভাবে, X-অক্ষের ওপর প্রতিফলন বিন্দু \(M\left(\frac{3}{4}, 0\right)\), যেখান থেকে \(SM = \frac{5}{4}\) এবং \(MP = \frac{15}{4}\), যাদের যোগফল \(\frac{20}{4} = 5\)। সুতরাং, রশ্মিটির পথের দূরত্ব \(5\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{13}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 + 2\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q11 - Combined focal length of equiconvex lenses with water</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Two identical equiconvex lenses, each of focal length 'f' are placed side by side in contact with each other with a layer of water in between them as shown in the figure. If refractive index of the material of the lenses is greater than that of water, how the combined focal length 'F' is related to 'f' ?</p><p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Two identical equiconvex lenses in contact with water layer in between" /></p><hr/><p>'f' ফোকাস দৈর্ঘ্যের একই প্রকার দুটি সমোতল লেন্সকে চিত্রানুযায়ী একে অপরের সংস্পর্শে রাখা হ'ল। লেন্সদুটির মধ্যে জলের একটি প্রলেপ ধরা আছে। লেন্সদুটির উপাদানের প্রতিসরাঙ্ক জলের প্রতিসরাঙ্কের থেকে বেশী হলে, 'f'-এর সঙ্গে সমবায় ফোকাস দৈর্ঘ্য 'F'-এর সম্পর্ক কী হবে ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two identical equiconvex lenses, each of focal length \(f\) in air, are placed in contact with a layer of water between them. The refractive index of the lens material \(\mu_g\) is greater than that of water \(\mu_w\) (\(\mu_g &gt; \mu_w &gt; 1\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The lenses are thin, and the water trapped between the two convex surfaces forms a thin equiconcave lens having the same radius of curvature \(R\) as the glass surfaces. Using standard sign convention, for an equiconvex lens, \(R_1 = +R\) and \(R_2 = -R\); for the equiconcave water lens, \(R_1 = -R\) and \(R_2 = +R\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Lens maker's formula: \(\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\).<br/>2. Combined focal length of thin lenses in contact: \(\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2} + \frac{1}{f_3}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For each equiconvex glass lens:<br/>\[\frac{1}{f} = (\mu_g - 1)\left(\frac{1}{R} - \frac{1}{-R}\right) = \frac{2(\mu_g - 1)}{R}\]<br/>For the equiconcave water lens formed between them:<br/>\[\frac{1}{f_w} = (\mu_w - 1)\left(\frac{1}{-R} - \frac{1}{R}\right) = -\frac{2(\mu_w - 1)}{R} = -\left(\frac{\mu_w - 1}{\mu_g - 1}\right)\frac{1}{f}\]<br/>The combined focal length \(F\) of the system is:<br/>\[\frac{1}{F} = \frac{1}{f} + \frac{1}{f_w} + \frac{1}{f} = \frac{1}{f}\left(2 - \frac{\mu_w - 1}{\mu_g - 1}\right)\]<br/>Since \(\mu_g &gt; \mu_w &gt; 1\), we have \(0 &lt; \frac{\mu_w - 1}{\mu_g - 1} &lt; 1\).<br/>Therefore:<br/>\[1 &lt; 2 - \frac{\mu_w - 1}{\mu_g - 1} &lt; 2 \implies \frac{1}{f} &lt; \frac{1}{F} &lt; \frac{2}{f}\]<br/>Taking reciprocals reverses the inequalities:<br/>\[\frac{f}{2} &lt; F &lt; f\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Without water, two lenses in contact have focal length \(\frac{f}{2}\); adding the diverging water lens reduces the converging power slightly, increasing \(F\) above \(\frac{f}{2}\) while keeping it below \(f\). Thus, \(\frac{f}{2} &lt; F &lt; f\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>বায়ুতে \(f\) ফোকাস দৈর্ঘ্যের দুটি অভিন্ন সমোত্তল লেন্সকে পরস্পরের সংস্পর্শে রাখা হয়েছে এবং তাদের মধ্যবর্তী স্থানে জলের একটি স্তর রয়েছে। লেন্সের উপাদানের প্রতিসরাঙ্ক \(\mu_g\) জলের প্রতিসরাঙ্ক \(\mu_w\)-এর চেয়ে বেশি (\(\mu_g &gt; \mu_w &gt; 1\))।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>লেন্সগুলো পাতলা এবং দুটি উত্তল পৃষ্ঠের মাঝে থাকা জলস্তরটি একটি পাতলা সমঅবতল লেন্স গঠন করে যার বক্রতা ব্যাসার্ধ \(R\) কাচের লেন্সের সমান। চিহ্ন প্রথা অনুযায়ী, সমোত্তল লেন্সের জন্য \(R_1 = +R, R_2 = -R\) এবং সমঅবতল জল-লেন্সের জন্য \(R_1 = -R, R_2 = +R\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. লেন্স প্রস্তুতকারকের সূত্র: \(\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\)।<br/>২. সংস্পর্শে থাকা পাতলা লেন্সের সমবায় ফোকাস দৈর্ঘ্য: \(\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2} + \frac{1}{f_3}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রতিটি সমোত্তল কাচের লেন্সের জন্য:<br/>\[\frac{1}{f} = (\mu_g - 1)\left(\frac{1}{R} - \frac{1}{-R}\right) = \frac{2(\mu_g - 1)}{R}\]<br/>মাঝের সমঅবতল জল-লেন্সের জন্য:<br/>\[\frac{1}{f_w} = (\mu_w - 1)\left(\frac{1}{-R} - \frac{1}{R}\right) = -\frac{2(\mu_w - 1)}{R} = -\left(\frac{\mu_w - 1}{\mu_g - 1}\right)\frac{1}{f}\]<br/>সমবায়ের তুল্য ফোকাস দৈর্ঘ্য \(F\):<br/>\[\frac{1}{F} = \frac{1}{f} + \frac{1}{f_w} + \frac{1}{f} = \frac{1}{f}\left(2 - \frac{\mu_w - 1}{\mu_g - 1}\right)\]<br/>যেহেতু \(\mu_g &gt; \mu_w &gt; 1\), তাই \(0 &lt; \frac{\mu_w - 1}{\mu_g - 1} &lt; 1\)।<br/>অতএব:<br/>\[1 &lt; 2 - \frac{\mu_w - 1}{\mu_g - 1} &lt; 2 \implies \frac{1}{f} &lt; \frac{1}{F} &lt; \frac{2}{f}\]<br/>ব্যস্তানুপাত নিয়ে পাই:<br/>\[\frac{f}{2} &lt; F &lt; f\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>জল ছাড়া দুটি লেন্সের তুল্য ফোকাস দৈর্ঘ্য \(\frac{f}{2}\) হতো; অপসারী জল-লেন্সের উপস্থিতিতে ক্ষমতা কিছুটা কমে যাওয়ায় \(F\)-এর মান \(\frac{f}{2}\)-এর চেয়ে বেশি কিন্তু \(f\)-এর চেয়ে কম হয়। সুতরাং, \(\frac{f}{2} &lt; F &lt; f\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(F &gt; f\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{f}{2} &lt; F &lt; f\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(F &lt; \frac{f}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(F = f\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q12 - Apparent position of air bubble in glass sphere</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>There is a small air bubble at the centre of a solid glass sphere of radius 'r' and refractive index '\(\mu\)'. What will be the apparent distance of the bubble from the centre of the sphere, when viewed from outside ?</p><hr/><p>'\(\mu\)' প্রতিসাঙ্কের কাচের এবং 'r' ব্যাসার্ধের একটি নিরেট গোলকের কেন্দ্রে একটি ক্ষুদ্র বায়ুর বুদ্বুদ রয়েছে। বাইরে থেকে দেখলে, গোলকের কেন্দ্র থেকে ওই বুদ্বুদের আপাত দূরত্ব কত দেখাবে ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A small air bubble is located at the centre of a solid glass sphere of radius \(r\) and refractive index \(\mu\), viewed from outside in air (refractive index \(1\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using paraxial refraction at a spherical surface with the pole at the point of observation

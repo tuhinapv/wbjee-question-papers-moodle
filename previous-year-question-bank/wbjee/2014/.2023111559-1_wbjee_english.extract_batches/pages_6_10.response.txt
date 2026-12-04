@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q10 - Output of combined logic gate circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The output \(Y\) of the logic circuit given below is</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Logic circuit diagram" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The logic circuit has two inputs \(A\) and \(B\) and one output \(Y\). Input \(A\) passes through a NOT gate, and its output is connected to both an AND gate (along with input \(B\)) and one input of an OR gate. The output of the AND gate is connected to the other input of the OR gate.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Boolean algebra rules apply, where \(+\) represents logical OR, \(\cdot\) represents logical AND, and an overbar represents logical NOT (inversion).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Boolean identities:<br/>1. Absorption / Distributive law: \(X + X \cdot Z = X \cdot (1 + Z) = X \cdot 1 = X\).<br/>2. Output of NOT gate: \(\bar{A}\).<br/>3. Output of AND gate: \(X \cdot Z\).<br/>4. Output of OR gate: \(X + Z\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. The NOT gate inverts input \(A\) to produce \(\bar{A}\).<br/>2. The AND gate receives \(\bar{A}\) and \(B\), producing \(\bar{A} \cdot B\).<br/>3. The OR gate receives \(\bar{A}\) and \(\bar{A} \cdot B\), giving the output:<br/>\[Y = \bar{A} + (\bar{A} \cdot B)\]<br/>Factoring out \(\bar{A}\):<br/>\[Y = \bar{A} \cdot (1 + B) = \bar{A} \cdot 1 = \bar{A}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Testing all combinations of \((A, B)\):<br/>- When \(A = 0\): \(\bar{A} = 1\), so the OR gate output is \(1\) regardless of \(B\), which equals \(\bar{A}\).<br/>- When \(A = 1\): \(\bar{A} = 0\), so the AND gate output is \(0 \cdot B = 0\), and the OR gate output is \(0 + 0 = 0\), which equals \(\bar{A}\).<br/>Therefore, the output \(Y\) of the logic circuit is \(\bar{A}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\bar{A} + B\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\bar{A}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((\bar{A} + B) \cdot \bar{A}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((\bar{A} + B) \cdot A\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q11 - Change in internal energy of monoatomic gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of an ideal monoatomic gas is heated at a constant pressure from \(0^\circ\text{C}\) to \(100^\circ\text{C}\). Then the change in the internal energy of the gas is (Given \(R = 8.32\text{ Jmol}^{-1}\text{K}^{-1}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles of the ideal monoatomic gas, \(n = 1\text{ mol}\).<br/>Initial temperature, \(T_1 = 0^\circ\text{C} = 273\text{ K}\).<br/>Final temperature, \(T_2 = 100^\circ\text{C} = 373\text{ K}\).<br/>Universal gas constant, \(R = 8.32\text{ J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For an ideal gas, internal energy depends solely on temperature, regardless of whether the process is isobaric (constant pressure) or isochoric.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Molar specific heat at constant volume for a monoatomic ideal gas (3 degrees of freedom):<br/>\[C_V = \frac{3}{2}R\]<br/>Change in internal energy:<br/>\[\Delta U = n C_V \Delta T\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the temperature change:<br/>\[\Delta T = T_2 - T_1 = 373\text{ K} - 273\text{ K} = 100\text{ K}\]<br/>Substitute into the internal energy formula:<br/>\[\Delta U = (1\text{ mol}) \times \left(\frac{3}{2} \times 8.32\text{ J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}\right) \times (100\text{ K})\]<br/>\[\Delta U = 1.5 \times 832\text{ J} = 1248\text{ J} \approx 1.25 \times 10^3\text{ J}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Heating increases the temperature, so \(\Delta U\) is positive, and \(1248\text{ J}\) rounds to \(1.25 \times 10^3\text{ J}\).<br/>Therefore, the change in the internal energy of the gas is \(1.25 \times 10^3\text{ J}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.83 \times 10^3\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4.6 \times 10^3\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2.08 \times 10^3\text{ J}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1.25 \times 10^3\text{ J}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q12 - Length of open air column whistle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A whistle whose air column is open at both ends has a fundamental frequency of \(5100\text{ Hz}\). If the speed of sound in air is \(340\text{ ms}^{-1}\), the length of the whistle, in \(\text{cm}\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Fundamental frequency of the open air column, \(f_1 = 5100\text{ Hz}\).<br/>Speed of sound in air, \(v = 340\text{ m}\cdot\text{s}^{-1}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>End correction is neglected. For an air column open at both ends vibrating in its fundamental mode, antinodes form at both open ends with one node in the middle, so the length \(L\) equals half a wavelength (\(\frac{\lambda}{2}\)).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Fundamental frequency of an open pipe:<br/>\[f_1 = \frac{v}{2L} \implies L = \frac{v}{2f_1}\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given values to find \(L\) in meters:<br/>\[L = \frac{340\text{ m}\cdot\text{s}^{-1}}{2 \times 5100\text{ s}^{-1}} = \frac{340}{10200}\text{ m} = \frac{1}{30}\text{ m}\]<br/>Convert meters to centimeters (\(1\text{ m} = 100\text{ cm}\)):<br/>\[L = \frac{100}{30}\text{ cm} = \frac{10}{3}\text{ cm}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(\frac{v}{2L} = \frac{340}{2 \times (1/30)} = 340 \times 15 = 5100\text{ Hz}\).<br/>Therefore, the length of the whistle is \(\frac{10}{3}\text{ cm}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5/3</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>10/3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>20/3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q13 - Percentage increase in displacement in nth second</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle moves with constant acceleration along a straight line starting from rest. The percentage increase in its displacement during the \(4^{\text{th}}\) second compared to that in the \(3^{\text{rd}}\) second is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Initial velocity of the particle, \(u = 0\).<br/>Acceleration, \(a = \text{constant}\).<br/>Intervals compared: \(3^{\text{rd}}\) second (\(n = 3\)) and \(4^{\text{th}}\) second (\(n = 4\)).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion is along a straight line in the positive direction without reversing.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Displacement during the \(n^{\text{th}}\) second of uniformly accelerated motion:<br/>\[s_n = u + \frac{a}{2}(2n - 1)\]<br/>Percentage increase from \(s_3\) to \(s_4\):<br/>\[\text{Percentage increase} = \frac{s_4 - s_3}{s_3} \times 100\%\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(u = 0\):<br/>\[s_3 = \frac{a}{2}(2(3) - 1) = \frac{5a}{2}\]<br/>\[s_4 = \frac{a}{2}(2(4) - 1) = \frac{7a}{2}\]<br/>Compute the percentage increase:<br/>\[\text{Percentage increase} = \frac{\frac{7a}{2} - \frac{5a}{2}}{\frac{5a}{2}} \times 100\% = \frac{2}{5} \times 100\% = 40\%\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>By Galileo's law of odd numbers, displacements in successive equal intervals starting from rest are in the ratio \(1 : 3 : 5 : 7 : \dots\). From \(5\) to \(7\), the fractional increase is \(\frac{2}{5} = 0.40 = 40\%\).<br/>Therefore, the percentage increase is \(40\%\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>33%</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>40%</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>66%</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>77%</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q14 - Potential energy of satellite in circular orbit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An artificial satellite moves in a circular orbit around the earth. Total energy of the satellite is given by \(E\). The potential energy of the satellite is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>An artificial satellite of mass \(m\) orbits the Earth of mass \(M\) in a circular orbit of radius \(r\).<br/>The total mechanical energy of the satellite is \(E\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Gravitational potential energy is taken as zero at infinite separation from the Earth. For a bound circular orbit, both potential energy \(U\) and total energy \(E\) are negative.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Gravitational potential energy:<br/>\[U = -\frac{GMm}{r}\]<br/>Centripetal force is provided by gravity:<br/>\[\frac{mv^2}{r} = \frac{GMm}{r^2} \implies K = \frac{1}{2}mv^2 = \frac{GMm}{2r}\]<br/>Total mechanical energy:<br/>\[E = K + U\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(K\) and \(U\) into the total energy expression:<br/>\[E = \frac{GMm}{2r} - \frac{GMm}{r} = -\frac{GMm}{2r}\]<br/>Comparing \(U\) and \(E\):<br/>\[U = -\frac{GMm}{r} = 2\left(-\frac{GMm}{2r}\right) = 2E\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(E &lt; 0\) for a bound orbit, \(U = 2E\) is more negative than \(E\) (with \(K = -E &gt; 0\)), which satisfies the virial theorem \(2K + U = 0\).<br/>Therefore, the potential energy of the satellite is \(2E\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-2E\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2E\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2E/3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-2E/3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q15 - Mode of heat transfer at speed of light</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In which of the following phenomena, the heat waves travel along straight lines with the speed of light?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Heat transfer occurs through three primary modes: conduction, convection (natural or forced), and radiation.</p>
+      <p><strong>Step 2: Evaluation of Modes</strong><br/>- Thermal conduction transfers heat through molecular collisions and free-electron motion within a medium; it is relatively slow and does not propagate as electromagnetic waves at the speed of light.<br/>- Natural and forced convection transfer heat via bulk macroscopic movement of fluid particles, which occurs at fluid flow speeds far below the speed of light.<br/>- Thermal radiation transfers energy via electromagnetic waves (primarily infrared at ordinary temperatures). Electromagnetic waves travel through vacuum or transparent media along straight lines at the speed of light (\(c \approx 3 \times 10^8\text{ m}\cdot\text{s}^{-1}\)).</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>Heat waves travel along straight lines with the speed of light in the phenomenon of thermal radiation.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>thermal conduction</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>forced convection</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>natural convection</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>thermal radiation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q16 - Radius of circular path of proton in magnetic field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A proton of mass \(m\) and charge \(q\) is moving in a plane with kinetic energy \(E\). If there exists a uniform magnetic field \(B\), perpendicular to the plane of the motion, the proton will move in a circular path of radius</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the proton = \(m\).<br/>Charge of the proton = \(q\).<br/>Kinetic energy = \(E\).<br/>Uniform magnetic field = \(B\), perpendicular to the plane of motion.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The motion is non-relativistic, and the magnetic Lorentz force acts perpendicular to the velocity at all times, providing the centripetal force for uniform circular motion.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Relation between kinetic energy \(E\) and linear momentum \(p = mv\):<br/>\[E = \frac{p^2}{2m} \implies p = mv = \sqrt{2Em}\]<br/>Radius of the circular path in a perpendicular magnetic field:<br/>\[r = \frac{mv}{qB}\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(mv = \sqrt{2Em}\) into the cyclotron radius formula:<br/>\[r = \frac{\sqrt{2Em}}{qB}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Dimensional check: \(\left[\frac{\sqrt{Em}}{qB}\right] = \frac{\sqrt{([ML^2T^{-2}][M])}}{[AT][MT^{-2}A^{-1}]} = \frac{MLT^{-1}}{MT^{-1}} = [L]\), which is the dimension of radius.<br/>Therefore, the proton will move in a circular path of radius \(\frac{\sqrt{2Em}}{qB}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2Em}{qB}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{2Em}}{qB}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{Em}}{2qB}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2Eq}{mB}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+            <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q17 - Photon energy from hydrogen atom transition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The ionization energy of hydrogen is \(13.6\text{ eV}\). The energy of the photon released when an electron jumps from the first excited state (\(n = 2\)) to the ground state of a hydrogen atom is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Ionization energy of hydrogen atom = \(13.6\text{ eV}\), which means the ground state energy is \(E_1 = -13.6\text{ eV}\).<br/>Initial state: first excited state, \(n_i = 2\).<br/>Final state: ground state, \(n_f = 1\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>According to Bohr's model of the hydrogen atom, bound energy levels are negative, and a transition from a higher energy level to a lower energy level releases a photon with energy equal to the difference in energy between the two levels.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Energy of the \(n^{\text{th}}\) stationary state in a hydrogen atom:<br/>\[E_n = -\frac{13.6}{n^2}\text{ eV}\]<br/>Energy of the emitted photon:<br/>\Delta E = E_2 - E_1</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the energy of the \(n = 2\) state:<br/>\[E_2 = -\frac{13.6}{2^2}\text{ eV} = -\frac{13.6}{4}\text{ eV} = -3.4\text{ eV}\]<br/>Calculate the energy of the emitted photon:<br/>\[\Delta E = E_2 - E_1 = -3.4\text{ eV} - (-13.6\text{ eV}) = 10.2\text{ eV}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The value \(10.2\text{ eV}\) is less than the ionization energy \(13.6\text{ eV}\) and corresponds to the Lyman-alpha transition.<br/>Therefore, the energy of the released photon is \(10.2\text{ eV}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3.4 eV</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>4.53 eV</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>10.2 eV</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>13.6 eV</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q18 - Frequency of kinetic energy in SHM</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When a particle executing SHM oscillates with a frequency \(\nu\), then the kinetic energy of the particle</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) executes simple harmonic motion (SHM) with oscillation frequency \(\nu\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the displacement of the particle from the mean position be \(x(t) = A\sin(2\pi\nu t)\), where \(A\) is the amplitude.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Velocity of the particle:<br/>\[v(t) = \frac{dx}{dt} = 2\pi\nu A \cos(2\pi\nu t)\]<br/>Kinetic energy:<br/>\[K(t) = \frac{1}{2}mv^2\]<br/>Trigonometric identity: \(\cos^2\theta = \frac{1 + \cos(2\theta)}{2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(v(t)\) into the kinetic energy expression:<br/>\[K(t) = \frac{1}{2}m(2\pi\nu A)^2 \cos^2(2\pi\nu t) = 2\pi^2 m \nu^2 A^2 \left[\frac{1 + \cos(4\pi\nu t)}{2}\right]\]<br/>\[K(t) = \pi^2 m \nu^2 A^2 \left[1 + \cos(2\pi (2\nu) t)\right]\]<br/>The time-varying term \(\cos(2\pi(2\nu)t)\) oscillates with a frequency of \(2\nu\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>In one complete oscillation of the particle, it passes through the mean position twice (maximum kinetic energy) and reaches the two extreme positions twice (zero kinetic energy). Hence, the kinetic energy repeats twice per oscillation.<br/>Therefore, the kinetic energy of the particle changes periodically with a frequency of \(2\nu\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>changes periodically with a frequency of \(\nu\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>changes periodically with a frequency of \(2\nu\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>changes periodically with a frequency of \(\nu/2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>remains constant</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q19 - Effect of increasing plate separation of isolated capacitor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A parallel plate capacitor is charged and then disconnected from the charging battery. If the plates are now moved farther apart by pulling at them by means of insulating handles, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>When a parallel plate capacitor is charged and then disconnected from the battery, it becomes electrically isolated, so the charge \(Q\) on the plates remains constant by conservation of charge.</p>
+      <p><strong>Step 2: Evaluation of Quantities</strong><br/>- Capacitance of a parallel plate capacitor is \(C = \frac{\epsilon_0 A}{d}\). Moving the plates farther apart increases the separation \(d\), which causes the capacitance \(C\) to decrease.<br/>- Voltage across the capacitor is \(V = \frac{Q}{C}\). Since \(Q\) is constant and \(C\) decreases, the voltage \(V\) across the capacitor increases.<br/>- Electrostatic energy stored is \(U = \frac{Q^2}{2C}\). Since \(Q\) is constant and \(C\) decreases, the stored energy \(U\) increases (equal to the positive mechanical work done in pulling the oppositely charged plates apart).</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>Moving the plates of an isolated charged capacitor farther apart causes the voltage across the capacitor to increase.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>the energy stored in the capacitor decreases</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>the capacitance of the capacitor increases</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>the charge on the capacitor decreases</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>the voltage across the capacitor increases</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q20 - Classification of material by energy bandgap</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the bandgap between valence band and conduction band in a material is \(5.0\text{ eV}\), then the material is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Solids are classified as conductors, semiconductors, or insulators based on the energy band gap \(E_g\) between the completely filled valence band and the empty conduction band at \(0\text{ K}\).</p>
+      <p><strong>Step 2: Evaluation</strong><br/>- For conductors (metals), the valence and conduction bands overlap or the conduction band is partially filled (\(E_g \approx 0\)).<br/>- For semiconductors, the band gap is small, typically \(E_g &lt; 3\text{ eV}\) (for example, silicon has \(E_g \approx 1.1\text{ eV}\) and germanium has \(E_g \approx 0.7\text{ eV}\)).<br/>- For insulators, the band gap is large, typically \(E_g &gt; 3\text{ eV}\) (for example, diamond has \(E_g \approx 5.5\text{ eV}\)), so thermal excitation at room temperature cannot promote electrons across the gap.</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>Since the band gap is \(5.0\text{ eV}\) (much greater than \(3\text{ eV}\)), the material is an insulator.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>semiconductor</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>good conductor</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>superconductor</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>insulator</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q21 - Maximum and minimum intensities of coherent beams</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two coherent monochromatic beams of intensities \(I\) and \(4I\) respectively are superposed. The maximum and minimum intensities in the resulting pattern are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Intensity of the first coherent beam, \(I_1 = I\).<br/>Intensity of the second coherent beam, \(I_2 = 4I\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The two beams are coherent and monochromatic, so they maintain a constant phase difference and interfere constructively at maxima (\(\cos\phi = +1\)) and destructively at minima (\(\cos\phi = -1\)).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maximum resultant intensity:<br/>\[I_{\max} = \left(\sqrt{I_1} + \sqrt{I_2}\right)^2\]<br/>Minimum resultant intensity:<br/>\[I_{\min} = \left(\sqrt{I_1} - \sqrt{I_2}\right)^2\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(I_{\max}\):<br/>\[I_{\max} = \left(\sqrt{I} + \sqrt{4I}\right)^2 = \left(\sqrt{I} + 2\sqrt{I}\right)^2 = \left(3\sqrt{I}\right)^2 = 9I\]<br/>Compute \(I_{\min}\):<br/>\[I_{\min} = \left(\sqrt{I} - \sqrt{4I}\right)^2 = \left(\sqrt{I} - 2\sqrt{I}\right)^2 = \left(-\sqrt{I}\right)^2 = I\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The average intensity is \(\frac{I_{\max} + I_{\min}}{2} = \frac{9I + I}{2} = 5I\), which equals the sum of the individual intensities \(I + 4I = 5I\), confirming conservation of energy.<br/>Therefore, the maximum and minimum intensities are \(9I\) and \(I\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5I\) and \(3I\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(9I\) and \(3I\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4I\) and \(I\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9I\) and \(I\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q22 - Rolling solid sphere thrown vertically upwards</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform solid spherical ball is rolling down a smooth inclined plane from a height \(h\). The velocity attained by the ball when it reaches the bottom of the inclined plane is \(v\). If the ball is now thrown vertically upwards with the same velocity \(v\), the maximum height to which the ball will rise is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform solid spherical ball of mass \(m\) and radius \(R\) rolls down an inclined plane from vertical height \(h\) starting from rest, attaining speed \(v\) at the bottom. It is then thrown vertically upwards with initial speed \(v\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The ball rolls without slipping down the incline so that its angular speed at the bottom is \(\omega = \frac{v}{R}\), and mechanical energy is conserved. When thrown vertically upwards, there is no rolling friction or air resistance, so only translational kinetic energy converts into gravitational potential energy.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Moment of inertia of a solid sphere about its diameter: \(I = \frac{2}{5}mR^2\).<br/>Conservation of mechanical energy while rolling down:<br/>\[mgh = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2\]<br/>Maximum height \(H\) reached when thrown vertically upwards with speed \(v\):<br\[\frac{1}{2}mv^2 = mgH \implies H = \frac{v^2}{2g}\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(I = \frac{2}{5}mR^2\) and \(\omega = \frac{v}{R}\) into the rolling energy equation:<br/>\[mgh = \frac{1}{2}mv^2 + \frac{1}{2}\left(\frac{2}{5}mR^2\right)\left(\frac{v}{R}\right)^2 = \frac{1}{2}mv^2 + \frac{1}{5}mv^2 = \frac{7}{10}mv^2\]<br/>Solve for \(v^2\):<br/>\[v^2 = \frac{10}{7}gh\]<br/>Substitute \(v^2\) into the expression for maximum height \(H\):<br/>\[H = \frac{v^2}{2g} = \frac{10gh}{7 \times 2g} = \frac{5h}{7}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Because part of the initial potential energy \(mgh\) was converted into rotational kinetic energy, the translational kinetic energy at the bottom is \(\frac{5}{7}mgh &lt; mgh\), so the ball rises to a height less than \(h\).<br/>Therefore, the maximum height to which the ball will rise is \(\frac{5h}{7}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5h/8\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3h/5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5h/7\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(7h/9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q23 - Time of flight of cricket ball</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A cricket ball thrown across a field is at heights \(h_1\) and \(h_2\) from the point of projection at times \(t_1\) and \(t_2\) respectively after the throw. The ball is caught by a fielder at the same height as that of projection. The time of flight of the ball in this journey is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>At time \(t_1\), vertical height = \(h_1\).<br/>At time \(t_2\), vertical height = \(h_2\).<br/>The ball is caught at the same vertical level as the point of projection (\(y = 0\)).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Upward vertical direction is taken as positive, with acceleration due to gravity \(a_y = -g\) and initial vertical velocity \(u_y\). Air resistance is neglected.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Vertical displacement at time \(t\):<br/>\[y(t) = u_y t - \frac{1}{2}gt^2\]<br/>Total time of flight \(T\) for returning to the same height (\(y(T) = 0\)):<br/>\[T = \frac{2u_y}{g}\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Write the height equations at \(t_1\) and \(t_2\):<br/>\[h_1 = u_y t_1 - \frac{1}{2}gt_1^2 \quad \text{--- (1)}\]<br/>\[h_2 = u_y t_2 - \frac{1}{2}gt_2^2 \quad \text{--- (2)}\]<br/>Multiply equation (1) by \(t_2^2\) and equation (2) by \(t_1^2\) to eliminate \(g\):<br/>\[h_1 t_2^2 = u_y t_1 t_2^2 - \frac{1}{2}gt_1^2 t_2^2\]<br/>\[h_2 t_1^2 = u_y t_2 t_1^2 - \frac{1}{2}gt_1^2 t_2^2\]<br/>Subtract the second from the first:<br/>\[h_1 t_2^2 - h_2 t_1^2 = u_y t_1 t_2 (t_2 - t_1) \implies u_y = \frac{h_1 t_2^2 - h_2 t_1^2}{t_1 t_2 (t_2 - t_1)}\]<br/>Now multiply equation (1) by \(t_2\) and equation (2) by \(t_1\) to eliminate \(u_y\):<br/>\[h_1 t_2 - h_2 t_1 = \frac{1}{2}g t_1 t_2 (t_2 - t_1) \implies g = \frac{2(h_1 t_2 - h_2 t_1)}{t_1 t_2 (t_2 - t_1)}\]<br/>Substitute \(u_y\) and \(g\) into \(T = \frac{2u_y}{g}\):<br/>\[T = \frac{2(h_1 t_2^2 - h_2 t_1^2)}{t_1 t_2 (t_2 - t_1)} \cdot \frac{t_1 t_2 (t_2 - t_1)}{2(h_1 t_2 - h_2 t_1)} = \frac{h_1 t_2^2 - h_2 t_1^2}{h_1 t_2 - h_2 t_1}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Check the special case \(h_1 = h_2\): the expression simplifies to \(\frac{h_1(t_2^2 - t_1^2)}{h_1(t_2 - t_1)} = t_1 + t_2\), which is the known time of flight when a projectile is at equal heights at \(t_1\) and \(t_2\).<br/>Therefore, the time of flight of the ball is \(\frac{h_1 t_2^2 - h_2 t_1^2}{h_1 t_2 - h_2 t_1}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{h_1 t_2^2 - h_2 t_1^2}{h_1 t_2 - h_2 t_1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{h_1 t_1^2 + h_2 t_2^2}{h_2 t_1 + h_1 t_2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{h_1 t_2^2 + h_2 t_1^2}{h_1 t_2 + h_2 t_1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{h_1 t_1^2 - h_2 t_2^2}{h_1 t_1 - h_2 t_2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q24 - Viscous drag force on falling sphere</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small metal sphere of radius \(a\) is falling with a velocity \(v\) through a vertical column of a viscous liquid. If the coefficient of viscosity of the liquid is \(\eta\), then the sphere encounters an opposing force of</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>When a small spherical body moves slowly through a viscous fluid in the laminar (streamline) flow regime, it experiences a viscous drag force opposing its motion.</p>
+      <p><strong>Step 2: Application of Stokes' Law</strong><br/>According to Stokes' law, the viscous opposing force \(F\) acting on a sphere of radius \(a\) moving with velocity \(v\) through a fluid of coefficient of viscosity \(\eta\) is directly proportional to \(\eta\), \(a\), and \(v\):<br/>\[F = 6\pi\eta a v\]</p>
+      <p><strong>Step 3: Dimensional Check and Final Conclusion</strong><br/>Checking dimensions: \([\eta][a][v] = [ML^{-1}T^{-1}][L][LT^{-1}] = [MLT^{-2}]\), which is the dimension of force.<br/>Therefore, the sphere encounters an opposing force of \(6\pi\eta a v\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(6\pi\eta a^2 v\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{6\pi v}{\eta a}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(6\pi\eta a v\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\pi\eta v}{6a^3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT1_Q25 - Physical quantity pairs with different dimensions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In which of the following pairs, the two physical quantities have different dimensions?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Two physical quantities have the same dimensions if their fundamental dimensional formulas in terms of mass \([M]\), length \([L]\), and time \([T]\) are identical.</p>
+      <p><strong>Step 2: Evaluation of Each Pair</strong><br/>- Planck's constant (\(h = \frac{E}{\nu}\)) and angular momentum (\(L = mvr\)): both have dimensions \([ML^2T^{-1}]\).<br/>- Impulse (\(J = F \Delta t\)) and linear momentum (\(p = mv\)): both have dimensions \([MLT^{-1}]\).<br/>- Energy (\(W = F \cdot d\)) and torque (\(\tau = r \times F\)): both have dimensions \([ML^2T^{-2}]\).<br/>- Moment of inertia (\(I = mr^2\)) has dimensions \([ML^2]\), whereas moment of a force (torque, \(\tau = r \times F\)) has dimensions \([ML^2T^{-2}]\). Thus, their dimensions are different.</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>The pair of physical quantities that have different dimensions is moment of inertia and moment of a force.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Planck's constant and angular momentum</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Impulse and linear momentum</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Moment of inertia and moment of a force</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Energy and torque</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

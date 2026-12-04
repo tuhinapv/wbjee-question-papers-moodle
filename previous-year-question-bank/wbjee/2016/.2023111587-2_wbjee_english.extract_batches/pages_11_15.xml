@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q31 - Determinant with logarithmic entries</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(x, y\) and \(z\) be greater than \(1\), then the value of \[\begin{vmatrix} 1 &amp;amp; \log_x y &amp;amp; \log_x z \\ \log_y x &amp;amp; 1 &amp;amp; \log_y z \\ \log_z x &amp;amp; \log_z y &amp;amp; 1 \end{vmatrix}\] is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(x, y, z &amp;gt; 1\) and the \(3 \times 3\) determinant:&lt;br/&gt;\(\Delta = \begin{vmatrix} 1 &amp;amp; \log_x y &amp;amp; \log_x z \\ \log_y x &amp;amp; 1 &amp;amp; \log_y z \\ \log_z x &amp;amp; \log_z y &amp;amp; 1 \end{vmatrix}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x, y, z &amp;gt; 1\), \(\ln x, \ln y, \ln z\) are all strictly positive and finite.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Change-of-base formula: \(\log_a b = \frac{\ln b}{\ln a}\). If a constant factor is pulled out of a row of a determinant, the determinant scales by that factor, and a determinant with two (or three) identical rows equals \(0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Convert every entry to natural logarithms:&lt;br/&gt;\(\Delta = \begin{vmatrix} \frac{\ln x}{\ln x} &amp;amp; \frac{\ln y}{\ln x} &amp;amp; \frac{\ln z}{\ln x} \\ \frac{\ln x}{\ln y} &amp;amp; \frac{\ln y}{\ln y} &amp;amp; \frac{\ln z}{\ln y} \\ \frac{\ln x}{\ln z} &amp;amp; \frac{\ln y}{\ln z} &amp;amp; \frac{\ln z}{\ln z} \end{vmatrix}\)&lt;br/&gt;Factor out \(\frac{1}{\ln x}\) from row 1, \(\frac{1}{\ln y}\) from row 2, and \(\frac{1}{\ln z}\) from row 3:&lt;br/&gt;\(\Delta = \frac{1}{\ln x \cdot \ln y \cdot \ln z} \begin{vmatrix} \ln x &amp;amp; \ln y &amp;amp; \ln z \\ \ln x &amp;amp; \ln y &amp;amp; \ln z \\ \ln x &amp;amp; \ln y &amp;amp; \ln z \end{vmatrix}\)&lt;br/&gt;Since all three rows of the resulting determinant are identical, its value is \(0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing with \(x = e, y = e^2, z = e^3\) gives rows \((1, 2, 3)\), \((\frac{1}{2}, 1, \frac{3}{2})\), and \((\frac{1}{3}, \frac{2}{3}, 1)\), which are linearly dependent, so \(\Delta = 0\). Therefore, the value of the determinant is \(0\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\log x \cdot \log y \cdot \log z\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\log x + \log y + \log z\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1 - \{(\log x) \cdot (\log y) \cdot (\log z)\}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q32 - Determinant of matrix from its adjoint</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) matrix and \(B\) be its adjoint matrix. If \(|B| = 64\), then \(|A| =\)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) square matrix (\(n = 3\)), \(B = \operatorname{adj}(A)\), and \(|B| = 64\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(A\) has real or complex entries such that \(|A|\) is real since \(|B| = 64 &amp;gt; 0\) (in standard matrix problems, \(A\) is a real matrix).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) matrix \(A\), the determinant of its adjoint satisfies \(|\operatorname{adj}(A)| = |A|^{n - 1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(n = 3\) and \(B = \operatorname{adj}(A)\) into the identity:&lt;br/&gt;\(|B| = |\operatorname{adj}(A)| = |A|^{3 - 1} = |A|^2\)&lt;br/&gt;Given \(|B| = 64\):&lt;br/&gt;\(|A|^2 = 64\)&lt;br/&gt;Taking the square root on both sides gives:&lt;br/&gt;\(|A| = \pm 8\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(A = 2I_3\), \(|A| = 8\) and \(\operatorname{adj}(A) = 4I_3\) with \(|B| = 64\); for \(A = \operatorname{diag}(-2, -2, -2)\), \(|A| = -8\) and \(\operatorname{adj}(A) = 4I_3\) with \(|B| = 64\). Thus, \(|A| = \pm 8\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\pm 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\pm 4\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\pm 8\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\pm 12\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q33 - Rotation matrix power applied to vector</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(Q = \begin{pmatrix} \cos \frac{\pi}{4} &amp;amp; -\sin \frac{\pi}{4} \\ \sin \frac{\pi}{4} &amp;amp; \cos \frac{\pi}{4} \end{pmatrix}\) and \(x = \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix}\), then \(Q^3 x\) is equal to&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(Q = \begin{pmatrix} \cos \frac{\pi}{4} &amp;amp; -\sin \frac{\pi}{4} \\ \sin \frac{\pi}{4} &amp;amp; \cos \frac{\pi}{4} \end{pmatrix}\) and \(x = \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(R(\theta) = \begin{pmatrix} \cos\theta &amp;amp; -\sin\theta \\ \sin\theta &amp;amp; \cos\theta \end{pmatrix}\) represents a counterclockwise rotation by angle \(\theta\) about the origin.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Rotation matrices satisfy \(R(\theta)^n = R(n\theta)\). Furthermore, \(R(\alpha) \begin{pmatrix} \cos\beta \\ \sin\beta \end{pmatrix} = \begin{pmatrix} \cos(\alpha + \beta) \\ \sin(\alpha + \beta) \end{pmatrix}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(Q = R\left(\frac{\pi}{4}\right)\), so:&lt;br/&gt;\(Q^3 = R\left(\frac{3\pi}{4}\right) = \begin{pmatrix} \cos\frac{3\pi}{4} &amp;amp; -\sin\frac{3\pi}{4} \\ \sin\frac{3\pi}{4} &amp;amp; \cos\frac{3\pi}{4} \end{pmatrix} = \begin{pmatrix} -\frac{1}{\sqrt{2}} &amp;amp; -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} &amp;amp; -\frac{1}{\sqrt{2}} \end{pmatrix}\)&lt;br/&gt;Multiplying \(Q^3\) by \(x\):&lt;br/&gt;\(Q^3 x = \begin{pmatrix} -\frac{1}{\sqrt{2}} &amp;amp; -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} &amp;amp; -\frac{1}{\sqrt{2}} \end{pmatrix} \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix} = \begin{pmatrix} -\frac{1}{2} - \frac{1}{2} \\ \frac{1}{2} - \frac{1}{2} \end{pmatrix} = \begin{pmatrix} -1 \\ 0 \end{pmatrix}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(x = \begin{pmatrix} \cos\frac{\pi}{4} \\ \sin\frac{\pi}{4} \end{pmatrix}\), rotating it counterclockwise by \(\frac{3\pi}{4}\) gives angle \(\frac{\pi}{4} + \frac{3\pi}{4} = \pi\), corresponding to \(\begin{pmatrix} \cos\pi \\ \sin\pi \end{pmatrix} = \begin{pmatrix} -1 \\ 0 \end{pmatrix}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\begin{pmatrix} 0 \\ 1 \end{pmatrix}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\begin{pmatrix} -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\begin{pmatrix} -1 \\ 0 \end{pmatrix}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\begin{pmatrix} -\frac{1}{\sqrt{2}} \\ -\frac{1}{\sqrt{2}} \end{pmatrix}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q34 - Equivalence relation on set of integers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(R\) be a relation defined on the set \(\mathbb{Z}\) of all integers and \(xRy\) when \(x + 2y\) is divisible by \(3\). Then&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(R\) is a relation on the set of all integers \(\mathbb{Z}\) defined by \(xRy \iff 3 \mid (x + 2y)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;An integer \(m\) is divisible by \(3\) if \(m = 3k\) for some \(k \in \mathbb{Z}\) (written \(m \equiv 0 \pmod 3\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a set \(S\) is an equivalence relation if it is reflexive (\(xRx\) for all \(x \in S\)), symmetric (\(xRy \implies yRx\)), and transitive (\(xRy \text{ and } yRz \implies xRz\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;strong&gt;Reflexivity:&lt;/strong&gt; For any \(x \in \mathbb{Z}\), \(x + 2x = 3x\), which is divisible by \(3\). Hence \(xRx\).&lt;br/&gt;2. &lt;strong&gt;Symmetry:&lt;/strong&gt; Suppose \(xRy\), so \(x + 2y = 3k\) for some \(k \in \mathbb{Z}\). Then \(y + 2x = 3(x + y) - (x + 2y) = 3(x + y - k)\), which is divisible by \(3\). Hence \(yRx\).&lt;br/&gt;3. &lt;strong&gt;Transitivity:&lt;/strong&gt; Suppose \(xRy\) and \(yRz\), so \(x + 2y = 3k\) and \(y + 2z = 3m\) for \(k, m \in \mathbb{Z}\). Adding these gives \(x + 3y + 2z = 3(k + m) \implies x + 2z = 3(k + m - y)\), which is divisible by \(3\). Hence \(xRz\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(x + 2y \equiv x - y \pmod 3\), so \(xRy \iff x \equiv y \pmod 3\), which is congruence modulo \(3\). Therefore, \(R\) is an equivalence relation.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(R\) is not transitive&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(R\) is symmetric only&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(R\) is not an equivalence relation&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q35 - Subset relation between two integer sets</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(A = \{5^n - 4n - 1 : n \in \mathbb{N}\}\) and \(B = \{16(n - 1) : n \in \mathbb{N}\}\), then&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A = \{5^n - 4n - 1 : n \in \mathbb{N}\}\) and \(B = \{16(n - 1) : n \in \mathbb{N}\}\), where \(\mathbb{N} = \{1, 2, 3, \dots\}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The set of natural numbers \(\mathbb{N}\) starts at \(1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the binomial theorem, \((1 + x)^n = 1 + nx + \binom{n}{2}x^2 + \binom{n}{3}x^3 + \dots + \binom{n}{n}x^n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(n = 1\): \(5^1 - 4(1) - 1 = 0\).&lt;br/&gt;For \(n \ge 2\), expand \(5^n = (1 + 4)^n\):&lt;br/&gt;\(5^n = 1 + 4n + \binom{n}{2}4^2 + \binom{n}{3}4^3 + \dots + \binom{n}{n}4^n\)&lt;br/&gt;Subtracting \(4n + 1\) from both sides:&lt;br/&gt;\(5^n - 4n - 1 = 16\left(\binom{n}{2} + \binom{n}{3}4 + \dots + \binom{n}{n}4^{n-2}\right)\)&lt;br/&gt;Since the expression in parentheses is a positive integer, every element of \(A\) is a non-negative integer multiple of \(16\).&lt;br/&gt;On the other hand, \(B = \{0, 16, 32, 48, 64, \dots\}\) is the set of all non-negative integer multiples of \(16\).&lt;br/&gt;Hence, every element of \(A\) belongs to \(B\), i.e., \(A \subseteq B\).&lt;br/&gt;Moreover, for \(n = 1, 2, 3\), \(A = \{0, 16, 112, \dots\}\), so \(32 \in B\) but \(32 \notin A\), meaning \(A \neq B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(A \subseteq B\) and \(A \neq B\), the correct relation is \(A \subseteq B\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(A = B\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(A \cap B = \phi\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(A \subseteq B\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(B \subseteq A\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q36 - Injectivity and surjectivity of polynomial function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the function \(f : \mathbb{R} \rightarrow \mathbb{R}\) is defined by \(f(x) = (x^2 + 1)^{35} \; \forall \; x \in \mathbb{R}\), then \(f\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(f : \mathbb{R} \to \mathbb{R}\) is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if its range equals the codomain \(\mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Injectivity&lt;/strong&gt;&lt;br/&gt;Notice that \(f(-x) = ((-x)^2 + 1)^{35} = (x^2 + 1)^{35} = f(x)\) for all \(x \in \mathbb{R}\). For instance, \(f(1) = 2^{35} = f(-1)\) while \(1 \neq -1\). Therefore, \(f\) is not one-one.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Surjectivity&lt;/strong&gt;&lt;br/&gt;For all \(x \in \mathbb{R}\), \(x^2 \ge 0 \implies x^2 + 1 \ge 1 \implies (x^2 + 1)^{35} \ge 1\). Thus the range of \(f\) is \([1, \infty)\), which is a proper subset of the codomain \(\mathbb{R}\) (for example, \(0\) has no preimage). Therefore, \(f\) is not onto.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Since \(f\) fails both injectivity and surjectivity, \(f\) is neither one-one nor onto.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;one-one but not onto&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;onto but not one-one&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;neither one-one nor onto&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;both one-one and onto&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q37 - Standard deviation under scalar multiplication</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Standard Deviation of \(n\) observations \(a_1, a_2, a_3, \dots, a_n\) is \(\sigma\). Then the standard deviation of the observations \(\lambda a_1, \lambda a_2, \dots, \lambda a_n\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The standard deviation of \(a_1, a_2, \dots, a_n\) is \(\sigma \ge 0\). Each observation is multiplied by a real scalar \(\lambda\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard deviation is always non-negative (\(\sqrt{\cdot} \ge 0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(\bar{a} = \frac{1}{n}\sum_{i=1}^n a_i\) is the mean, then \(\sigma = \sqrt{\frac{1}{n}\sum_{i=1}^n (a_i - \bar{a})^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The new mean of \(\lambda a_1, \lambda a_2, \dots, \lambda a_n\) is \(\frac{1}{n}\sum_{i=1}^n \lambda a_i = \lambda\bar{a}\).&lt;br/&gt;The new standard deviation \(\sigma'\) is:&lt;br/&gt;\(\sigma' = \sqrt{\frac{1}{n}\sum_{i=1}^n (\lambda a_i - \lambda\bar{a})^2} = \sqrt{\lambda^2 \cdot \frac{1}{n}\sum_{i=1}^n (a_i - \bar{a})^2} = \sqrt{\lambda^2}\,\sigma = |\lambda|\sigma\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;If \(\lambda &amp;lt; 0\), \(\lambda\sigma\) would be negative, which cannot be a standard deviation; using \(|\lambda|\sigma\) ensures non-negativity. Thus, the new standard deviation is \(|\lambda|\sigma\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\lambda\sigma\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(-\lambda\sigma\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(|\lambda|\sigma\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\lambda^n\sigma\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q38 - Independence of two events from probabilities</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) and \(B\) be two events such that \(P(A \cap B) = \frac{1}{6}\), \(P(A \cup B) = \frac{31}{45}\) and \(P(\bar{B}) = \frac{7}{10}\), then&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P(A \cap B) = \frac{1}{6}\), \(P(A \cup B) = \frac{31}{45}\), and \(P(\bar{B}) = \frac{7}{10}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard axioms of probability apply.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Complement rule: \(P(B) = 1 - P(\bar{B})\).&lt;br/&gt;2. Addition theorem: \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\).&lt;br/&gt;3. Independence condition: \(A\) and \(B\) are independent if \(P(A \cap B) = P(A)P(B)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find \(P(B)\):&lt;br/&gt;\(P(B) = 1 - \frac{7}{10} = \frac{3}{10}\)&lt;br/&gt;Use the addition theorem to find \(P(A)\):&lt;br/&gt;\(\frac{31}{45} = P(A) + \frac{3}{10} - \frac{1}{6}\)&lt;br/&gt;\(P(A) = \frac{31}{45} - \frac{3}{10} + \frac{1}{6} = \frac{62 - 27 + 15}{90} = \frac{50}{90} = \frac{5}{9}\)&lt;br/&gt;Check independence:&lt;br/&gt;\(P(A) \cdot P(B) = \frac{5}{9} \times \frac{3}{10} = \frac{15}{90} = \frac{1}{6} = P(A \cap B)\)&lt;br/&gt;Thus, \(A\) and \(B\) are independent.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Also note \(P(A|B) = P(A) = \frac{5}{9} &amp;gt; \frac{1}{6}\), \(P(B|A) = P(B) = \frac{3}{10} &amp;gt; \frac{1}{6}\), and \(P(A \cap B) \neq 0\) so they are not mutually exclusive. Therefore, \(A\) and \(B\) are independent.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(A\) and \(B\) are independent&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(A\) and \(B\) are mutually exclusive&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(P\left(\frac{A}{B}\right) &amp;lt; \frac{1}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(P\left(\frac{B}{A}\right) &amp;lt; \frac{1}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q39 - Product of trigonometric functions of half angles</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The value of \(\cos 15^\circ \cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(E = \cos 15^\circ \cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Angles are measured in degrees.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The double-angle identity for sine is \(\sin(2\theta) = 2\sin\theta\cos\theta\), or \(\sin\theta\cos\theta = \frac{1}{2}\sin(2\theta)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Apply the double-angle formula to \(\cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\):&lt;br/&gt;\(\cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ = \frac{1}{2}\sin\left(2 \times 7\frac{1}{2}^\circ\right) = \frac{1}{2}\sin 15^\circ\)&lt;br/&gt;Substitute this back into \(E\):&lt;br/&gt;\(E = \cos 15^\circ \cdot \frac{1}{2}\sin 15^\circ = \frac{1}{2}\left(\sin 15^\circ \cos 15^\circ\right)\)&lt;br/&gt;Apply the double-angle formula again:&lt;br/&gt;\(E = \frac{1}{2} \cdot \frac{1}{2}\sin(2 \times 15^\circ) = \frac{1}{4}\sin 30^\circ\)&lt;br/&gt;Since \(\sin 30^\circ = \frac{1}{2}\):&lt;br/&gt;\(E = \frac{1}{4} \times \frac{1}{2} = \frac{1}{8}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All factors are positive and less than \(1\), and \(\frac{1}{8}\) is a reasonable product. Thus, the value is \(\frac{1}{8}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{1}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{16}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q40 - Smallest positive root of tan x equals x</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The smallest positive root of the equation \(\tan x - x = 0\) lies in&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We seek the interval containing the smallest positive root of \(\tan x - x = 0\), i.e., \(\tan x = x\) for \(x &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(x\) is measured in radians.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;On \((0, \frac{\pi}{2})\), \(\tan x &amp;gt; x\). By the Intermediate Value Theorem, if a continuous function \(g(x) = \tan x - x\) changes sign on \([a, b]\), it has a root in \((a, b)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Examine each interval for \(x &amp;gt; 0\):&lt;br/&gt;1. On \((0, \frac{\pi}{2})\): \(\tan x &amp;gt; x\) for all \(x \in (0, \frac{\pi}{2})\), so \(\tan x - x &amp;gt; 0\) and there is no root.&lt;br/&gt;2. At \(x = \frac{\pi}{2}\): \(\tan x\) is undefined.&lt;br/&gt;3. On \((\frac{\pi}{2}, \pi)\): \(\tan x &amp;lt; 0\) while \(x &amp;gt; 0\), so \(\tan x - x &amp;lt; 0\) and there is no root.&lt;br/&gt;4. At \(x = \pi\): \(\tan \pi - \pi = -\pi &amp;lt; 0\).&lt;br/&gt;5. On \((\pi, \frac{3\pi}{2})\): \(g(x) = \tan x - x\) is continuous and strictly increasing (since \(g'(x) = \sec^2 x - 1 = \tan^2 x &amp;gt; 0\)), going from \(-\pi &amp;lt; 0\) at \(x = \pi\) to \(+\infty\) as \(x \to \frac{3\pi}{2}^-\).&lt;br/&gt;By the Intermediate Value Theorem, \(g(x) = 0\) has a unique root in \(\left(\pi, \frac{3\pi}{2}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Numerically, the smallest positive root is \(x \approx 4.4934\), which satisfies \(\pi \approx 3.1416 &amp;lt; 4.4934 &amp;lt; 4.7124 \approx \frac{3\pi}{2}\). Therefore, the smallest positive root lies in \(\left(\pi, \frac{3\pi}{2}\right)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(0, \frac{\pi}{2}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(\frac{\pi}{2}, \pi\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\left(\pi, \frac{3\pi}{2}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(\frac{3\pi}{2}, 2\pi\right)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q41 - Circumradius of pedal triangle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If in a triangle \(ABC\), \(AD\), \(BE\) and \(CF\) are the altitudes and \(R\) is the circumradius, then the radius of the circumcircle of \(\triangle DEF\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;In \(\triangle ABC\), \(AD, BE, CF\) are the altitudes (so \(\triangle DEF\) is the pedal triangle of \(\triangle ABC\)), and \(R\) is the circumradius of \(\triangle ABC\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(\triangle ABC\) is a non-right acute-angled triangle (so \(D, E, F\) are distinct and form a non-degenerate triangle with sides \(EF = a\cos A\), etc., and \(\angle FDE = 180^\circ - 2A\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the sine rule in \(\triangle ABC\), \(a = 2R\sin A\). In the pedal triangle \(\triangle DEF\), the side \(EF = a\cos A = R\sin 2A\) and the opposite angle is \(\angle FDE = 180^\circ - 2A\). By the sine rule in \(\triangle DEF\), \(2R' = \frac{EF}{\sin\angle FDE}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(R'\) be the circumradius of \(\triangle DEF\). Applying the sine rule to \(\triangle DEF\):&lt;br/&gt;\(2R' = \frac{EF}{\sin\angle FDE} = \frac{R\sin 2A}{\sin(180^\circ - 2A)} = \frac{R\sin 2A}{\sin 2A} = R\)&lt;br/&gt;Dividing by \(2\) gives:&lt;br/&gt;\(R' = \frac{R}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;This is the standard nine-point circle property: the circumcircle of the pedal triangle is the nine-point circle of \(\triangle ABC\), whose radius is always \(\frac{R}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{R}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{2R}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{3}R\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;None of these&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q42 - Collinearity of four algebraic points</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The points \((-a, -b)\), \((a, b)\), \((0, 0)\) and \((a^2, ab)\), \(a \neq 0\), \(b \neq 0\) are always&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given four points: \(P_1(-a, -b)\), \(P_2(a, b)\), \(P_3(0, 0)\), and \(P_4(a^2, ab)\), where \(a \neq 0\) and \(b \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(a\) and \(b\) are non-zero real numbers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Points \((x_i, y_i)\) are collinear if they all satisfy a single linear equation \(Ax + By + C = 0\) (equivalently, the slopes of segments joining them to the origin are equal).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Consider the line passing through \(P_3(0, 0)\) and \(P_2(a, b)\), which has equation:&lt;br/&gt;\(bx - ay = 0\)&lt;br/&gt;Check each of the other two points in this equation:&lt;br/&gt;- For \(P_1(-a, -b)\): \(b(-a) - a(-b) = -ab + ab = 0\).&lt;br/&gt;- For \(P_4(a^2, ab)\): \(b(a^2) - a(ab) = a^2 b - a^2 b = 0\).&lt;br/&gt;Since all four points satisfy \(bx - ay = 0\), they all lie on the same straight line.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Equivalently, the slope of \(P_3 P_1\) is \(\frac{-b}{-a} = \frac{b}{a}\), the slope of \(P_3 P_2\) is \(\frac{b}{a}\), and the slope of \(P_3 P_4\) is \(\frac{ab}{a^2} = \frac{b}{a}\). Therefore, the four points are always collinear.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;collinear&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;vertices of a parallelogram&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;vertices of a rectangle&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;lie on a circle&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q43 - Locus of midpoint of perpendicular feet</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The line \(AB\) cuts off equal intercepts \(2a\) from the axes. From any point \(P\) on the line \(AB\) perpendiculars \(PR\) and \(PS\) are drawn on the axes. Locus of mid-point of \(RS\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(AB\) has equal intercepts \(2a\) on the \(x\)-axis and \(y\)-axis. \(P\) is any point on \(AB\), and \(PR, PS\) are perpendiculars from \(P\) to the \(x\)-axis and \(y\)-axis respectively.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(P = (x_0, y_0)\) and let the midpoint of \(RS\) be \((h, k)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The intercept form of a line with intercepts \(p\) and \(q\) is \(\frac{x}{p} + \frac{y}{q} = 1\). The midpoint of \((x_1, y_1)\) and \((x_2, y_2)\) is \(\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The equation of line \(AB\) is:&lt;br/&gt;\(\frac{x}{2a} + \frac{y}{2a} = 1 \implies x + y = 2a\)&lt;br/&gt;Since \(P(x_0, y_0)\) lies on \(AB\), we have \(x_0 + y_0 = 2a\).&lt;br/&gt;The feet of the perpendiculars from \(P\) on the coordinate axes are \(R(x_0, 0)\) and \(S(0, y_0)\).&lt;br/&gt;The midpoint \((h, k)\) of \(RS\) is:&lt;br/&gt;\(h = \frac{x_0 + 0}{2} = \frac{x_0}{2} \implies x_0 = 2h\)&lt;br/&gt;\(k = \frac{0 + y_0}{2} = \frac{y_0}{2} \implies y_0 = 2k\)&lt;br/&gt;Substituting \(x_0 = 2h\) and \(y_0 = 2k\) into \(x_0 + y_0 = 2a\):&lt;br/&gt;\(2h + 2k = 2a \implies h + k = a\)&lt;br/&gt;Replacing \((h, k)\) by \((x, y)\), the locus is \(x + y = a\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;When \(P\) is at \((2a, 0)\), \(R = (2a, 0)\) and \(S = (0, 0)\), so the midpoint is \((a, 0)\), which satisfies \(x + y = a\). Therefore, the locus is \(x + y = a\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x - y = \frac{a}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(x + y = a\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x^2 + y^2 = 4a^2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x^2 - y^2 = 2a^2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q44 - Area of triangle formed by three lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\(x + 8y - 22 = 0\), \(5x + 2y - 34 = 0\), \(2x - 3y + 13 = 0\) are the three sides of a triangle. The area of the triangle is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The three sides of the triangle are:&lt;br/&gt;\(L_1: x + 8y = 22\)&lt;br/&gt;\(L_2: 5x + 2y = 34\)&lt;br/&gt;\(L_3: 2x - 3y = -13\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is a positive quantity measured in square units.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area of a triangle with vertices \((x_1, y_1), (x_2, y_2), (x_3, y_3)\) is:&lt;br/&gt;\(\Delta = \frac{1}{2}\left|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\right|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the three vertices by solving pairs of equations:&lt;br/&gt;1. \(L_1 \cap L_2\): From \(L_1\), \(x = 22 - 8y\). Substituting into \(L_2\):&lt;br/&gt;\(5(22 - 8y) + 2y = 34 \implies 110 - 38y = 34 \implies 38y = 76 \implies y = 2, \; x = 6\). So \(A = (6, 2)\).&lt;br/&gt;2. \(L_1 \cap L_3\): Substituting \(x = 22 - 8y\) into \(L_3\):&lt;br/&gt;\(2(22 - 8y) - 3y = -13 \implies 44 - 19y = -13 \implies 19y = 57 \implies y = 3, \; x = -2\). So \(B = (-2, 3)\).&lt;br/&gt;3. \(L_2 \cap L_3\): Multiply \(L_2\) by \(3\) and \(L_3\) by \(2\), then add:&lt;br/&gt;\(15x + 6y + 4x - 6y = 102 - 26 \implies 19x = 76 \implies x = 4\). Substituting into \(L_2\) gives \(20 + 2y = 34 \implies y = 7\). So \(C = (4, 7)\).&lt;br/&gt;Compute the area of \(\triangle ABC\):&lt;br/&gt;\(\Delta = \frac{1}{2}|6(3 - 7) + (-2)(7 - 2) + 4(2 - 3)| = \frac{1}{2}|-24 - 10 - 4| = \frac{38}{2} = 19\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the side lengths or shoelace formula: \((6\cdot 3 - 2(-2)) + (-2\cdot 7 - 3\cdot 4) + (4\cdot 2 - 7\cdot 6) = 22 - 26 - 34 = -38\), and \(\frac{1}{2}|-38| = 19\). Therefore, the area of the triangle is \(19\) square units.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(36\) square unit&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(19\) square unit&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(42\) square unit&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(72\) square unit&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q45 - Point on line through symmetric points</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The line through the points \((a, b)\) and \((-a, -b)\) passes through the point&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;The line satisfies \(ay=bx\). Option C, \((a^2,ab)\), lies on the line. However, D, \((a,b)\), is also a defining point on the line; the printed single-choice question therefore has an additional mathematically valid option. This quiz currently scores only C as correct.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((1, 1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((3a, -2b)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\((a^2, ab)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((a, b)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q46 - Locus of intersection of two parametric lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The locus of the point of intersection of the straight lines \(\frac{x}{a} + \frac{y}{b} = K\) and \(\frac{x}{a} - \frac{y}{b} = \frac{1}{K}\), where \(K\) is a non-zero real variable, is given by&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The two straight lines are \(\frac{x}{a} + \frac{y}{b} = K\) and \(\frac{x}{a} - \frac{y}{b} = \frac{1}{K}\), where \(K \in \mathbb{R} \setminus \{0\}\) is a variable parameter and \(a, b \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \((h, k)\) be the coordinates of the point of intersection for a given \(K \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Eliminating the parameter \(K\) between the two equations yields the Cartesian equation of the locus. The standard equation \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) represents a hyperbola.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \((h, k)\) lies on both lines:&lt;br/&gt;\(\frac{h}{a} + \frac{k}{b} = K\) and \(\frac{h}{a} - \frac{k}{b} = \frac{1}{K}\)&lt;br/&gt;Multiplying these two equations eliminates \(K\):&lt;br/&gt;\((K)\left(\frac{1}{K}\right) = \left(\frac{h}{a} + \frac{k}{b}\right)\left(\frac{h}{a} - \frac{k}{b}\right)\)&lt;br/&gt;\(1 = \frac{h^2}{a^2} - \frac{k^2}{b^2}\)&lt;br/&gt;Replacing \((h, k)\) by \((x, y)\), the equation of the locus is:&lt;br/&gt;\(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For every point on \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), \(\frac{x}{a} + \frac{y}{b} \neq 0\), so a valid \(K \neq 0\) exists. Thus, the locus is a hyperbola.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;a straight line&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;an ellipse&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;a parabola&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;a hyperbola&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q47 - Tangent to circle parallel to given line</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The equation of a line parallel to the line \(3x + 4y = 0\) and touching the circle \(x^2 + y^2 = 9\) in the first quadrant is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The required line is parallel to \(3x + 4y = 0\) and touches (is tangent to) the circle \(x^2 + y^2 = 9\) in the first quadrant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The circle \(x^2 + y^2 = 9\) has center \((0, 0)\) and radius \(r = 3\). A tangent touching the circle in the first quadrant has positive \(x\)- and \(y\)-intercepts.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Any line parallel to \(ax + by = 0\) has the form \(ax + by = k\). It is tangent to \(x^2 + y^2 = r^2\) if and only if its perpendicular distance from the origin equals \(r\): \(\frac{|k|}{\sqrt{a^2 + b^2}} = r\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let the equation of the parallel line be \(3x + 4y = k\).&lt;br/&gt;Applying the tangency condition with center \((0, 0)\) and radius \(r = 3\):&lt;br/&gt;\(\frac{|3(0) + 4(0) - k|}{\sqrt{3^2 + 4^2}} = 3 \implies \frac{|k|}{5} = 3 \implies |k| = 15 \implies k = \pm 15\)&lt;br/&gt;Since the point of tangency lies in the first quadrant (\(x &amp;gt; 0, y &amp;gt; 0\)), we must have \(3x + 4y = k &amp;gt; 0\), so \(k = 15\).&lt;br/&gt;Hence, the equation of the tangent is \(3x + 4y = 15\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The point of tangency is \(\left(\frac{9}{5}, \frac{12}{5}\right)\), which indeed lies in the first quadrant and satisfies both \(x^2 + y^2 = 9\) and \(3x + 4y = 15\). Therefore, the equation is \(3x + 4y = 15\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(3x + 4y = 15\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(3x + 4y = 45\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(3x + 4y = 9\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(3x + 4y = 27\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q48 - Difference of x-coordinates of line-parabola intersections</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A line passing through the point of intersection of \(x + y = 4\) and \(x - y = 2\) makes an angle \(\tan^{-1}\left(\frac{3}{4}\right)\) with the \(x\)-axis. It intersects the parabola \(y^2 = 4(x - 3)\) at points \((x_1, y_1)\) and \((x_2, y_2)\) respectively. Then \(|x_1 - x_2|\) is equal to&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The line passes through the intersection of \(x + y = 4\) and \(x - y = 2\), has inclination \(\tan^{-1}\left(\frac{3}{4}\right)\) with the \(x\)-axis, and intersects the parabola \(y^2 = 4(x - 3)\) at \((x_1, y_1)\) and \((x_2, y_2)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The slope of the line is \(m = \tan\left(\tan^{-1}\frac{3}{4}\right) = \frac{3}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Point-slope form of a line: \(y - y_0 = m(x - x_0)\). For a quadratic equation \(ax^2 + bx + c = 0\) with roots \(x_1, x_2\), the absolute difference of roots is \(|x_1 - x_2| = \frac{\sqrt{b^2 - 4ac}}{|a|}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the intersection of \(x + y = 4\) and \(x - y = 2\):&lt;br/&gt;Adding the two equations gives \(2x = 6 \implies x = 3\), and \(y = 4 - 3 = 1\). So the point is \((3, 1)\).&lt;br/&gt;Write the equation of the line through \((3, 1)\) with slope \(m = \frac{3}{4}\):&lt;br/&gt;\(y - 1 = \frac{3}{4}(x - 3) \implies y = \frac{3x - 5}{4}\)&lt;br/&gt;Substitute \(y = \frac{3x - 5}{4}\) into \(y^2 = 4(x - 3)\):&lt;br/&gt;\((3x - 5)^2 = 64(x - 3)\)&lt;br/&gt;\(9x^2 - 30x + 25 = 64x - 192\)&lt;br/&gt;\(9x^2 - 94x + 217 = 0\)&lt;br/&gt;Here \(x_1\) and \(x_2\) are the roots of this quadratic, so:&lt;br/&gt;\(|x_1 - x_2| = \frac{\sqrt{(-94)^2 - 4(9)(217)}}{9} = \frac{\sqrt{8836 - 7812}}{9} = \frac{\sqrt{1024}}{9} = \frac{32}{9}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Factoring \(9x^2 - 94x + 217 = (9x - 31)(x - 7) = 0\) gives \(x_1 = 7\) and \(x_2 = \frac{31}{9}\), so \(|x_1 - x_2| = 7 - \frac{31}{9} = \frac{32}{9}\). Therefore, \(|x_1 - x_2| = \frac{32}{9}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{16}{9}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{32}{9}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{40}{9}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{80}{9}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q49 - Equation of auxiliary circle of an ellipse</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The equation of auxiliary circle of the ellipse \(16x^2 + 25y^2 + 32x - 100y = 284\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The equation of the ellipse is \(16x^2 + 25y^2 + 32x - 100y = 284\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The auxiliary circle of an ellipse is the circle having the major axis of the ellipse as its diameter.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a shifted ellipse \(\frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1\) with \(a &amp;gt; b\), the auxiliary circle is \((x - h)^2 + (y - k)^2 = a^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Complete the square in \(x\) and \(y\):&lt;br/&gt;\(16(x^2 + 2x) + 25(y^2 - 4y) = 284\)&lt;br/&gt;\(16(x^2 + 2x + 1) + 25(y^2 - 4y + 4) = 284 + 16 + 100\)&lt;br/&gt;\(16(x + 1)^2 + 25(y - 2)^2 = 400\)&lt;br/&gt;Dividing by \(400\):&lt;br/&gt;\(\frac{(x + 1)^2}{25} + \frac{(y - 2)^2}{16} = 1\)&lt;br/&gt;Here the center is \((-1, 2)\) and \(a^2 = 25 &amp;gt; 16 = b^2\).&lt;br/&gt;Therefore, the auxiliary circle is:&lt;br/&gt;\((x + 1)^2 + (y - 2)^2 = 25\)&lt;br/&gt;Expanding this equation:&lt;br/&gt;\(x^2 + 2x + 1 + y^2 - 4y + 4 = 25 \implies x^2 + y^2 + 2x - 4y - 20 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The circle \(x^2 + y^2 + 2x - 4y - 20 = 0\) has center \((-1, 2)\) and radius \(\sqrt{1 + 4 + 20} = 5 = a\), matching the semi-major axis of the ellipse.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(x^2 + y^2 + 2x - 4y - 20 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x^2 + y^2 + 2x - 4y = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((x + 1)^2 + (y - 2)^2 = 400\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((x + 1)^2 + (y - 2)^2 = 225\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q50 - Eccentricity of hyperbola with equilateral triangle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(PQ\) is a double ordinate of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) such that \(\triangle OPQ\) is equilateral, \(O\) being the centre. Then the eccentricity \(e\) satisfies&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(PQ\) is a double ordinate of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), \(O\) is the center \((0, 0)\), and \(\triangle OPQ\) is equilateral.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Without loss of generality, let \(P = (a\sec\theta, b\tan\theta)\) and \(Q = (a\sec\theta, -b\tan\theta)\) with \(\theta \in (0, \frac{\pi}{2})\). Here \(a, b &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since \(PQ\) is perpendicular to the \(x\)-axis and bisected by it, \(\triangle OPQ\) is equilateral if and only if \(OP\) makes an angle of \(30^\circ\) with the \(x\)-axis (so \(\angle POQ = 60^\circ\)). The eccentricity of the hyperbola satisfies \(e^2 = 1 + \frac{b^2}{a^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;In the right triangle formed by \(O\), \(P(a\sec\theta, b\tan\theta)\), and the midpoint \(M(a\sec\theta, 0)\) of \(PQ\):&lt;br/&gt;\(\tan 30^\circ = \frac{PM}{OM} = \frac{b\tan\theta}{a\sec\theta} = \frac{b}{a}\sin\theta\)&lt;br/&gt;Since \(\tan 30^\circ = \frac{1}{\sqrt{3}}\):&lt;br/&gt;\(\sin\theta = \frac{a}{\sqrt{3}\,b}\)&lt;br/&gt;For a non-degenerate triangle with \(\theta \in (0, \frac{\pi}{2})\), we must have \(0 &amp;lt; \sin\theta &amp;lt; 1\), so:&lt;br/&gt;\(\frac{a}{\sqrt{3}\,b} &amp;lt; 1 \implies \frac{a^2}{3b^2} &amp;lt; 1 \implies \frac{b^2}{a^2} &amp;gt; \frac{1}{3}\)&lt;br/&gt;Adding \(1\) to both sides:&lt;br/&gt;\(e^2 = 1 + \frac{b^2}{a^2} &amp;gt; 1 + \frac{1}{3} = \frac{4}{3}\)&lt;br/&gt;Taking the positive square root:&lt;br/&gt;\(e &amp;gt; \frac{2}{\sqrt{3}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that the asymptotes make an angle \(\alpha\) with the \(x\)-axis where \(\tan\alpha = \frac{b}{a}\); for \(OP\) to make \(30^\circ\) with the \(x\)-axis and intersect the hyperbola, we need \(\alpha &amp;gt; 30^\circ \implies \frac{b}{a} &amp;gt; \frac{1}{\sqrt{3}} \implies e &amp;gt; \frac{2}{\sqrt{3}}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1 &amp;lt; e &amp;lt; \frac{2}{\sqrt{3}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(e = \frac{2}{\sqrt{2}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(e = \frac{\sqrt{3}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(e &amp;gt; \frac{2}{\sqrt{3}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,938 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q36 - Adjoint of matrix product with unit determinants</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\operatorname{adj} B = A\), \(|P| = |Q| = 1\), then \(\operatorname{adj}(Q^{-1} B P^{-1}) =\)</p><hr/><p>যদি \(\operatorname{adj} B = A\), \(|P| = |Q| = 1\) হয়, তাহলে \(\operatorname{adj}(Q^{-1} B P^{-1})\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\operatorname{adj} B = A\) and \(|P| = |Q| = 1\), where \(P, Q, B\) are invertible square matrices of the same order.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(|P| = |Q| = 1 \neq 0\), both \(P\) and \(Q\) are invertible, and \(|P^{-1}| = \frac{1}{|P|} = 1\), \(|Q^{-1}| = \frac{1}{|Q|} = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For invertible matrices \(X, Y, Z\) of the same order, the adjoint reverses the order of multiplication:
+\[\operatorname{adj}(XYZ) = \operatorname{adj}(Z)\operatorname{adj}(Y)\operatorname{adj}(X).\]
+Also, for any invertible matrix \(M\), \(\operatorname{adj}(M) = |M| M^{-1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the reversal property to \(\operatorname{adj}(Q^{-1} B P^{-1})\):
+\[\operatorname{adj}(Q^{-1} B P^{-1}) = \operatorname{adj}(P^{-1}) \operatorname{adj}(B) \operatorname{adj}(Q^{-1}).\]
+Now compute \(\operatorname{adj}(P^{-1})\) and \(\operatorname{adj}(Q^{-1})\):
+\[\operatorname{adj}(P^{-1}) = |P^{-1}| (P^{-1})^{-1} = 1 \cdot P = P,\]
+\[\operatorname{adj}(Q^{-1}) = |Q^{-1}| (Q^{-1})^{-1} = 1 \cdot Q = Q.\]
+Substituting these and \(\operatorname{adj} B = A\):
+\[\operatorname{adj}(Q^{-1} B P^{-1}) = P A Q.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Taking \(P = Q = I\) gives \(\operatorname{adj}(B) = I A I = A\), which is consistent. Thus, \(\operatorname{adj}(Q^{-1} B P^{-1}) = PAQ\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত আছে \(\operatorname{adj} B = A\) এবং \(|P| = |Q| = 1\), যেখানে \(P, Q, B\) একই ক্রমের বিপরীতযোগ্য বর্গ ম্যাট্রিক্স।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(|P| = |Q| = 1 \neq 0\), তাই \(P\) ও \(Q\) উভয়ই বিপরীতযোগ্য এবং \(|P^{-1}| = \frac{1}{|P|} = 1\), \(|Q^{-1}| = \frac{1}{|Q|} = 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>একই ক্রমের বিপরীতযোগ্য ম্যাট্রিক্স \(X, Y, Z\)-এর জন্য:
+\[\operatorname{adj}(XYZ) = \operatorname{adj}(Z)\operatorname{adj}(Y)\operatorname{adj}(X)।\]
+এছাড়া, যেকোনো বিপরীতযোগ্য ম্যাট্রিক্স \(M\)-এর জন্য \(\operatorname{adj}(M) = |M| M^{-1}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>গুণফলের অ্যাডজয়েন্টের ধর্ম প্রয়োগ করে পাই:
+\[\operatorname{adj}(Q^{-1} B P^{-1}) = \operatorname{adj}(P^{-1}) \operatorname{adj}(B) \operatorname{adj}(Q^{-1})।\]
+এখন \(\operatorname{adj}(P^{-1})\) ও \(\operatorname{adj}(Q^{-1})\) নির্ণয় করে পাই:
+\[\operatorname{adj}(P^{-1}) = |P^{-1}| (P^{-1})^{-1} = 1 \cdot P = P,\]
+\[\operatorname{adj}(Q^{-1}) = |Q^{-1}| (Q^{-1})^{-1} = 1 \cdot Q = Q।\]
+এই মানগুলি এবং \(\operatorname{adj} B = A\) বসিয়ে পাই:
+\[\operatorname{adj}(Q^{-1} B P^{-1}) = P A Q।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(P = Q = I\) নিলে \(\operatorname{adj}(B) = A\) পাওয়া যায়, যা সঙ্গতিপূর্ণ। অতএব, \(\operatorname{adj}(Q^{-1} B P^{-1}) = PAQ\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PQ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(QAP\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(PAQ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PA^{-1}Q\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q37 - Continuity and differentiability of absolute value function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = |1 - 2x|\), then</p><hr/><p>যদি \(f(x) = |1 - 2x|\) হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f(x)\) is continuous at \(x = c\) if \(\lim_{x \to c} f(x) = f(c)\), and differentiable at \(x = c\) if the left-hand derivative \(f'(c^-)\) equals the right-hand derivative \(f'(c^+)\).</p>
+<p><strong>Step 2: Evaluation of Continuity</strong><br/>At \(x = \frac{1}{2}\), \(f\left(\frac{1}{2}\right) = \left|1 - 2\left(\frac{1}{2}\right)\right| = 0\), and \(\lim_{x \to 1/2} |1 - 2x| = 0 = f\left(\frac{1}{2}\right)\). Hence \(f(x)\) is continuous at \(x = \frac{1}{2}\).</p>
+<p><strong>Step 3: Evaluation of Differentiability</strong><br/>Writing \(f(x)\) in piecewise form:
+\[f(x) = \begin{cases} 1 - 2x, &amp; x &lt; \frac{1}{2} \\ 2x - 1, &amp; x \ge \frac{1}{2} \end{cases}.\]
+The left-hand derivative at \(x = \frac{1}{2}\) is \(f'\left(\frac{1}{2}^-\right) = -2\), whereas the right-hand derivative at \(x = \frac{1}{2}\) is \(f'\left(\frac{1}{2}^+\right) = 2\). Since \(-2 \neq 2\), the derivative does not exist at \(x = \frac{1}{2}\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f(x)\) is continuous but not differentiable at \(x = \frac{1}{2}\).</p><hr/><p><strong>ধাপ ১: মূল নীতি</strong><br/>একটি অপেক্ষক \(f(x)\) কোনো বিন্দু \(x = c\)-তে সন্তত হবে যদি \(\lim_{x \to c} f(x) = f(c)\) হয়, এবং অবকলনযোগ্য হবে যদি বাম-অবকলজ \(f'(c^-)\) ও ডান-অবকলজ \(f'(c^+)\) সমান হয়।</p>
+<p><strong>ধাপ ২: সন্ততা পরীক্ষা</strong><br/>\(x = \frac{1}{2}\) বিন্দুতে \(f\left(\frac{1}{2}\right) = \left|1 - 2\left(\frac{1}{2}\right)\right| = 0\) এবং \(\lim_{x \to 1/2} |1 - 2x| = 0 = f\left(\frac{1}{2}\right)\)। সুতরাং \(x = \frac{1}{2}\) বিন্দুতে \(f(x)\) সন্তত।</p>
+<p><strong>ধাপ ৩: অবকলনযোগ্যতা পরীক্ষা</strong><br/>\(f(x)\)-কে খণ্ডিত আকারে লিখে পাই:
+\[f(x) = \begin{cases} 1 - 2x, &amp; x &lt; \frac{1}{2} \\ 2x - 1, &amp; x \ge \frac{1}{2} \end{cases}।\]
+\(x = \frac{1}{2}\) বিন্দুতে বাম-অবকলজ হল \(f'\left(\frac{1}{2}^-\right) = -2\) এবং ডান-অবকলজ হল \(f'\left(\frac{1}{2}^+\right) = 2\)। যেহেতু \(-2 \neq 2\), তাই \(x = \frac{1}{2}\) বিন্দুতে \(f(x)\) অবকলনযোগ্য নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(f(x)\) অপেক্ষকটি \(x = \frac{1}{2}\) বিন্দুতে সন্তত কিন্তু অবকলনযোগ্য নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x)\) is continuous but not differentiable at \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is differentiable but not continuous at \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is both continuous and differentiable at \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is neither differentiable nor continuous at \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q38 - Sum of even-indexed coefficients in polynomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((1 + x - 2x^2)^6 = 1 + a_1x + a_2x^2 + \dots + a_{12}x^{12}\), then the value of \(a_2 + a_4 + a_6 + \dots + a_{12}\) is</p><hr/><p>যদি \((1 + x - 2x^2)^6 = 1 + a_1x + a_2x^2 + \dots + a_{12}x^{12}\) হয়, তবে \(a_2 + a_4 + a_6 + \dots + a_{12}\) এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial identity:
+\[(1 + x - 2x^2)^6 = 1 + a_1x + a_2x^2 + \dots + a_{12}x^{12}.\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The identity holds for all real \(x\), so we may substitute \(x = 1\) and \(x = -1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any polynomial \(P(x) = a_0 + a_1 x + a_2 x^2 + \dots + a_n x^n\), the sum of even-indexed coefficients is \(\frac{P(1) + P(-1)}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(P(x) = (1 + x - 2x^2)^6\).
+Substituting \(x = 1\):
+\[P(1) = (1 + 1 - 2)^6 = 0^6 = 0 = 1 + a_1 + a_2 + a_3 + \dots + a_{12}.\]
+Substituting \(x = -1\):
+\[P(-1) = (1 - 1 - 2)^6 = (-2)^6 = 64 = 1 - a_1 + a_2 - a_3 + \dots + a_{12}.\]
+Adding the two equations eliminates all odd-indexed coefficients:
+\[0 + 64 = 2(1 + a_2 + a_4 + a_6 + \dots + a_{12}) \implies 1 + a_2 + a_4 + a_6 + \dots + a_{12} = 32.\]
+Subtracting \(1\) from both sides:
+\[a_2 + a_4 + a_6 + \dots + a_{12} = 32 - 1 = 31.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that the constant term \(1\) is not included in \(a_2 + a_4 + \dots + a_{12}\), so subtracting \(1\) from \(32\) is essential. Thus, the required sum is \(31\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত বহুপদী অভেদটি হল:
+\[(1 + x - 2x^2)^6 = 1 + a_1x + a_2x^2 + \dots + a_{12}x^{12}।\]</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>অভেদটি সমস্ত বাস্তব \(x\)-এর জন্য সত্য হওয়ায় এতে \(x = 1\) এবং \(x = -1\) বসানো যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>যেকোনো বহুপদী \(P(x) = a_0 + a_1 x + a_2 x^2 + \dots + a_n x^n\)-এর জন্য যুগ্ম সূচকের সহগগুলির যোগফল হল \(\frac{P(1) + P(-1)}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(P(x) = (1 + x - 2x^2)^6\)।
+\(x = 1\) বসিয়ে পাই:
+\[P(1) = (1 + 1 - 2)^6 = 0^6 = 0 = 1 + a_1 + a_2 + a_3 + \dots + a_{12}।\]
+\(x = -1\) বসিয়ে পাই:
+\[P(-1) = (1 - 1 - 2)^6 = (-2)^6 = 64 = 1 - a_1 + a_2 - a_3 + \dots + a_{12}।\]
+সমীকরণ দুটি যোগ করে পাই:
+\[0 + 64 = 2(1 + a_2 + a_4 + a_6 + \dots + a_{12}) \implies 1 + a_2 + a_4 + a_6 + \dots + a_{12} = 32।\]
+উভয়পক্ষ থেকে \(1\) বিয়োগ করে পাই:
+\[a_2 + a_4 + a_6 + \dots + a_{12} = 32 - 1 = 31।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>নির্ণেয় যোগফলে ধ্রুবক পদ \(1\) অন্তর্ভুক্ত না থাকায় \(32\) থেকে \(1\) বিয়োগ করা হয়েছে। অতএব, নির্ণেয় মান হল \(31\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>21</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>31</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>32</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>64</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q39 - Minimum modulus squared with cube roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\omega(\neq 1)\) be a cubic root of unity. Then the minimum value of the set \(\{|a + b\omega + c\omega^2|^2; a, b, c \text{ are distinct non-zero integers}\}\) equals</p><hr/><p>ধরা যাক \(\omega(\neq 1)\) এককের ঘনমূল। তাহলে \(\{|a + b\omega + c\omega^2|^2; a, b, c \text{ স্বতন্ত্র অ-শূন্য পূর্ণসংখ্যা}\}\)-এর সর্বনিম্ন মানটি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\omega \neq 1\) is a cube root of unity, and \(a, b, c\) are distinct non-zero integers. We need the minimum value of \(|a + b\omega + c\omega^2|^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Without loss of generality, because the expression is symmetric in \(a, b, c\), we may order the three distinct integers as \(x &lt; y &lt; z\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a non-real cube root of unity \(\omega\), \(\omega^3 = 1\), \(\bar{\omega} = \omega^2\), and \(\omega + \omega^2 = -1\). Hence:
+\[|a + b\omega + c\omega^2|^2 = (a + b\omega + c\omega^2)(a + b\omega^2 + c\omega) = a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}\big((a - b)^2 + (b - c)^2 + (c - a)^2\big).\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(x, y, z\) are distinct integers with \(x &lt; y &lt; z\), we have:
+\[y - x \ge 1, \quad z - y \ge 1, \quad z - x = (z - y) + (y - x) \ge 2.\]
+Therefore:
+\[|a + b\omega + c\omega^2|^2 = \frac{1}{2}\big((x - y)^2 + (y - z)^2 + (z - x)^2\big) \ge \frac{1}{2}(1^2 + 1^2 + 2^2) = \frac{6}{2} = 3.\]
+The lower bound \(3\) is attained by taking three consecutive non-zero integers, for example \(a = 1, b = 2, c = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 1, b = 2, c = 3\): \(1^2 + 2^2 + 3^2 - 1(2) - 2(3) - 3(1) = 14 - 11 = 3\). Thus, the minimum value is \(3\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(\omega \neq 1\) এককের একটি কাল্পনিক ঘনমূল এবং \(a, b, c\) তিনটি স্বতন্ত্র অ-শূন্য পূর্ণসংখ্যা। আমাদের \(|a + b\omega + c\omega^2|^2\)-এর সর্বনিম্ন মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>রাশিমালাটি \(a, b, c\)-তে প্রতিসম হওয়ায় ধরে নিতে পারি \(x &lt; y &lt; z\) ক্রমে তিনটি স্বতন্ত্র পূর্ণসংখ্যা অবস্থিত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>এককের কাল্পনিক ঘনমূল \(\omega\)-এর জন্য \(\omega^3 = 1\), \(\bar{\omega} = \omega^2\) এবং \(\omega + \omega^2 = -1\)। ফলে:
+\[|a + b\omega + c\omega^2|^2 = a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}\big((a - b)^2 + (b - c)^2 + (c - a)^2\big)।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(x &lt; y &lt; z\) তিনটি স্বতন্ত্র পূর্ণসংখ্যা, তাই:
+\[y - x \ge 1, \quad z - y \ge 1, \quad z - x = (z - y) + (y - x) \ge 2।\]
+সুতরাং:
+\[|a + b\omega + c\omega^2|^2 = \frac{1}{2}\big((x - y)^2 + (y - z)^2 + (z - x)^2\big) \ge \frac{1}{2}(1^2 + 1^2 + 2^2) = \frac{6}{2} = 3।\]
+যেমন \(a = 1, b = 2, c = 3\) নিলে এই সর্বনিম্ন মান \(3\) পাওয়া যায়।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 1, b = 2, c = 3\)-এর জন্য \(1^2 + 2^2 + 3^2 - 2 - 6 - 3 = 3\)। অতএব, সর্বনিম্ন মানটি হল \(3\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>15</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q40 - Divisibility of exponential expression using binomial theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The expression \(2^{4n} - 15n - 1\), where \(n \in \mathbb{N}\) (the set of natural numbers) is divisible by</p><hr/><p>\(2^{4n} - 15n - 1\) রাশিটি বিভাজ্য হবে (\(n \in \mathbb{N}\), স্বাভাবিক সংখ্যার সেট)—</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the expression \(E(n) = 2^{4n} - 15n - 1\) for all \(n \in \mathbb{N}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\mathbb{N} = \{1, 2, 3, \dots\}\), and we want the largest divisor among the choices that divides \(E(n)\) for every \(n \in \mathbb{N}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the binomial theorem, for any integer \(n \ge 1\):
+\[(1 + x)^n = 1 + nx + \binom{n}{2}x^2 + \binom{n}{3}x^3 + \dots + \binom{n}{n}x^n.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(2^{4n} = (2^4)^n = 16^n = (1 + 15)^n\).
+For \(n = 1\): \(E(1) = 16 - 15 - 1 = 0\), which is divisible by every non-zero integer.
+For \(n \ge 2\), expanding \((1 + 15)^n\):
+\[16^n = (1 + 15)^n = 1 + 15n + \binom{n}{2}15^2 + \binom{n}{3}15^3 + \dots + 15^n.\]
+Subtracting \(15n + 1\) from both sides:
+\[2^{4n} - 15n - 1 = 15^2\left[\binom{n}{2} + \binom{n}{3}15 + \dots + 15^{n-2}\right] = 225k,\]
+where \(k\) is a positive integer.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\): \(2^8 - 15(2) - 1 = 256 - 30 - 1 = 225\), which is divisible by \(225\) (and not by \(125, 325,\) or \(425\)). Thus, the expression is divisible by \(225\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>সমস্ত \(n \in \mathbb{N}\)-এর জন্য প্রদত্ত রাশিমালাটি হল \(E(n) = 2^{4n} - 15n - 1\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>এখানে \(\mathbb{N} = \{1, 2, 3, \dots\}\) এবং প্রতিটি \(n \in \mathbb{N}\)-এর জন্য \(E(n)\) কোন সংখ্যা দ্বারা বিভাজ্য তা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>দ্বিপদ উপপাদ্য অনুযায়ী যেকোনো ধনাত্মক পূর্ণসংখ্যা \(n\)-এর জন্য:
+\[(1 + x)^n = 1 + nx + \binom{n}{2}x^2 + \binom{n}{3}x^3 + \dots + \binom{n}{n}x^n।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2^{4n} = (2^4)^n = 16^n = (1 + 15)^n\) লিখে পাই:
+\(n = 1\)-এর জন্য: \(E(1) = 16 - 15 - 1 = 0\), যা যেকোনো অশূন্য পূর্ণসংখ্যা দ্বারা বিভাজ্য।
+\(n \ge 2\)-এর জন্য \((1 + 15)^n\) বিস্তৃত করে পাই:
+\[16^n = 1 + 15n + \binom{n}{2}15^2 + \binom{n}{3}15^3 + \dots + 15^n।\]
+উভয়পক্ষ থেকে \(15n + 1\) বিয়োগ করে পাই:
+\[2^{4n} - 15n - 1 = 15^2\left[\binom{n}{2} + \binom{n}{3}15 + \dots + 15^{n-2}\right] = 225k,\]
+যেখানে \(k\) একটি ধনাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 2\)-এর জন্য \(2^8 - 30 - 1 = 225\), যা \(225\) দ্বারা বিভাজ্য। অতএব, রাশিটি \(225\) দ্বারা বিভাজ্য।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>125</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>225</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>325</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>425</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q41 - Unit vector perpendicular to two unit vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a}, \vec{b}, \vec{c}\) be unit vectors. Suppose \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 0\) and the angle between \(\vec{b}\) and \(\vec{c}\) is \(\frac{\pi}{6}\). Then \(\vec{a}\) is</p><hr/><p>ধরা যাক, \(\vec{a}, \vec{b}, \vec{c}\) তিনটি একক ভেক্টর। যদি \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 0\) হয় এবং \(\vec{b}\) ও \(\vec{c}\)-এর মধ্যবর্তী কোণের পরিমাণ \(\frac{\pi}{6}\) হয়, তাহলে \(\vec{a}\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{a}, \vec{b}, \vec{c}\) are unit vectors (\(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\)), \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 0\), and the angle between \(\vec{b}\) and \(\vec{c}\) is \(\theta = \frac{\pi}{6}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\theta = \frac{\pi}{6}\), \(\vec{b}\) and \(\vec{c}\) are non-collinear, so their cross product \(\vec{b} \times \vec{c}\) is non-zero and perpendicular to both \(\vec{b}\) and \(\vec{c}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Any vector perpendicular to two non-collinear vectors \(\vec{b}\) and \(\vec{c}\) is parallel to \(\vec{b} \times \vec{c}\), so \(\vec{a} = \lambda(\vec{b} \times \vec{c})\) for some scalar \(\lambda \in \mathbb{R}\). Also, \(|\vec{b} \times \vec{c}| = |\vec{b}||\vec{c}|\sin\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the magnitude of \(\vec{a} = \lambda(\vec{b} \times \vec{c})\):
+\[|\vec{a}| = |\lambda| |\vec{b} \times \vec{c}| = |\lambda| \cdot 1 \cdot 1 \cdot \sin\left(\frac{\pi}{6}\right) = |\lambda| \cdot \frac{1}{2}.\]
+Since \(|\vec{a}| = 1\):
+\[\frac{|\lambda|}{2} = 1 \implies |\lambda| = 2 \implies \lambda = \pm 2.\]
+Hence, \(\vec{a} = \pm 2(\vec{b} \times \vec{c})\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\vec{a} = \pm 2(\vec{b} \times \vec{c})\), \(|\vec{a}| = 2\sin(\pi/6) = 1\) and \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 0\). Thus, \(\vec{a} = \pm 2(\vec{b} \times \vec{c})\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(\vec{a}, \vec{b}, \vec{c}\) তিনটি একক ভেক্টর (\(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\)), যেখানে \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 0\) এবং \(\vec{b}\) ও \(\vec{c}\)-এর মধ্যবর্তী কোণ \(\theta = \frac{\pi}{6}\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(\theta = \frac{\pi}{6}\), তাই \(\vec{b}\) ও \(\vec{c}\) অসমরেখ এবং এদের ভেক্টর গুণফল \(\vec{b} \times \vec{c}\) অশূন্য ও উভয় ভেক্টরের সাথে লম্ব।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>দুটি অসমরেখ ভেক্টর \(\vec{b}\) ও \(\vec{c}\)-এর সাথে লম্ব যেকোনো ভেক্টর \(\vec{b} \times \vec{c}\)-এর সমান্তরাল হয়, অর্থাৎ কোনো স্কেলার \(\lambda \in \mathbb{R}\)-এর জন্য \(\vec{a} = \lambda(\vec{b} \times \vec{c})\)। এছাড়া, \(|\vec{b} \times \vec{c}| = |\vec{b}||\vec{c}|\sin\theta\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\vec{a} = \lambda(\vec{b} \times \vec{c})\)-এর পরম মান নিয়ে পাই:
+\[|\vec{a}| = |\lambda| |\vec{b} \times \vec{c}| = |\lambda| \cdot 1 \cdot 1 \cdot \sin\left(\frac{\pi}{6}\right) = \frac{|\lambda|}{2}।\]
+যেহেতু \(|\vec{a}| = 1\), তাই:
+\[\frac{|\lambda|}{2} = 1 \implies |\lambda| = 2 \implies \lambda = \pm 2।\]
+সুতরাং, \(\vec{a} = \pm 2(\vec{b} \times \vec{c})\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\vec{a} = \pm 2(\vec{b} \times \vec{c})\) হলে \(|\vec{a}| = 2\sin(\pi/6) = 1\) এবং \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 0\) সিদ্ধ হয়। অতএব, \(\vec{a} = \pm 2(\vec{b} \times \vec{c})\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{b} \times \vec{c}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{c} \times \vec{b}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{b} + \vec{c}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm 2(\vec{b} \times \vec{c})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q42 - Area of parallelogram from adjacent vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\vec{\alpha} = 3\vec{i} - \vec{k}\), \(|\vec{\beta}| = \sqrt{5}\) and \(\vec{\alpha} \cdot \vec{\beta} = 3\), then the area of the parallelogram for which \(\vec{\alpha}\) and \(\vec{\beta}\) are adjacent sides is</p><hr/><p>যদি \(\vec{\alpha} = 3\vec{i} - \vec{k}\), \(|\vec{\beta}| = \sqrt{5}\) এবং \(\vec{\alpha} \cdot \vec{\beta} = 3\) হয়, তাহলে যে সামান্তরিকের পার্শ্ববাহুদ্বয় \(\vec{\alpha}\) এবং \(\vec{\beta}\), তার ক্ষেত্রফল হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\vec{\alpha} = 3\vec{i} - \vec{k}\), \(|\vec{\beta}| = \sqrt{5}\), and \(\vec{\alpha} \cdot \vec{\beta} = 3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The vectors \(\vec{\alpha}\) and \(\vec{\beta}\) form adjacent sides of a parallelogram.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area of the parallelogram with adjacent sides \(\vec{\alpha}\) and \(\vec{\beta}\) is \(|\vec{\alpha} \times \vec{\beta}|\). By Lagrange's identity:
+\[|\vec{\alpha} \times \vec{\beta}|^2 + (\vec{\alpha} \cdot \vec{\beta})^2 = |\vec{\alpha}|^2 |\vec{\beta}|^2.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(|\vec{\alpha}|^2\):
+\[|\vec{\alpha}|^2 = 3^2 + 0^2 + (-1)^2 = 9 + 1 = 10.\]
+Substituting \(|\vec{\alpha}|^2 = 10\), \(|\vec{\beta}|^2 = 5\), and \(\vec{\alpha} \cdot \vec{\beta} = 3\) into Lagrange's identity:
+\[|\vec{\alpha} \times \vec{\beta}|^2 = 10 \cdot 5 - 3^2 = 50 - 9 = 41.\]
+Taking the positive square root gives the area:
+\[\text{Area} = |\vec{\alpha} \times \vec{\beta}| = \sqrt{41}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \((\vec{\alpha} \cdot \vec{\beta})^2 = 9 &lt; 50 = |\vec{\alpha}|^2|\vec{\beta}|^2\), such a vector \(\vec{\beta}\) exists (by Cauchy–Schwarz), and the area is \(\sqrt{41}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত আছে \(\vec{\alpha} = 3\vec{i} - \vec{k}\), \(|\vec{\beta}| = \sqrt{5}\) এবং \(\vec{\alpha} \cdot \vec{\beta} = 3\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(\vec{\alpha}\) ও \(\vec{\beta}\) একটি সামান্তরিকের দুটি সন্নিহিত বাহু নির্দেশ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\(\vec{\alpha}\) ও \(\vec{\beta}\) সন্নিহিত বাহুবিশিষ্ট সামান্তরিকের ক্ষেত্রফল হল \(|\vec{\alpha} \times \vec{\beta}|\)। ল্যাগ্রাঞ্জের অভেদ অনুযায়ী:
+\[|\vec{\alpha} \times \vec{\beta}|^2 + (\vec{\alpha} \cdot \vec{\beta})^2 = |\vec{\alpha}|^2 |\vec{\beta}|^2।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(|\vec{\alpha}|^2\) নির্ণয় করে পাই:
+\[|\vec{\alpha}|^2 = 3^2 + 0^2 + (-1)^2 = 9 + 1 = 10।\]
+ল্যাগ্রাঞ্জের অভেদে \(|\vec{\alpha}|^2 = 10\), \(|\vec{\beta}|^2 = 5\) এবং \(\vec{\alpha} \cdot \vec{\beta} = 3\) বসিয়ে পাই:
+\[|\vec{\alpha} \times \vec{\beta}|^2 = 10 \cdot 5 - 3^2 = 50 - 9 = 41।\]
+ধনাত্মক বর্গমূল নিয়ে সামান্তরিকটির ক্ষেত্রফল পাই:
+\[\text{ক্ষেত্রফল} = |\vec{\alpha} \times \vec{\beta}| = \sqrt{41}।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(9 &lt; 50\), তাই এরূপ \(\vec{\beta}\) ভেক্টরের অস্তিত্ব রয়েছে এবং সামান্তরিকের ক্ষেত্রফল হল \(\sqrt{41}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{17}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{14}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{7}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{41}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q43 - Vector identity for k and arbitrary angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If '\(\theta\)' is the angle between two vectors \(\vec{a}\) and \(\vec{b}\) such that \(|\vec{a}| = 7\), \(|\vec{b}| = 1\) and \(|\vec{a} \times \vec{b}|^2 = k^2 - (\vec{a} \cdot \vec{b})^2\), then the values of \(k\) and \(\theta\) are</p><hr/><p>যদি দুটি ভেক্টর \(\vec{a}\) এবং \(\vec{b}\)-এর মধ্যবর্তী কোণ \(\theta\) হয় এবং \(|\vec{a}| = 7\), \(|\vec{b}| = 1\), \(|\vec{a} \times \vec{b}|^2 = k^2 - (\vec{a} \cdot \vec{b})^2\) হয়, তবে \(k\) ও \(\theta\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(|\vec{a}| = 7\), \(|\vec{b}| = 1\), and \(|\vec{a} \times \vec{b}|^2 = k^2 - (\vec{a} \cdot \vec{b})^2\), where \(\theta\) is the angle between \(\vec{a}\) and \(\vec{b}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The angle \(\theta\) between two non-zero vectors satisfies \(0 \le \theta \le \pi\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Lagrange's identity for any two vectors \(\vec{a}, \vec{b}\):
+\[|\vec{a} \times \vec{b}|^2 + (\vec{a} \cdot \vec{b})^2 = |\vec{a}|^2 |\vec{b}|^2(\sin^2\theta + \cos^2\theta) = |\vec{a}|^2 |\vec{b}|^2.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rearranging the given equation:
+\[|\vec{a} \times \vec{b}|^2 + (\vec{a} \cdot \vec{b})^2 = k^2.\]
+Substituting Lagrange's identity on the left-hand side:
+\[|\vec{a}|^2 |\vec{b}|^2 = k^2 \implies (7)^2 (1)^2 = k^2 \implies k^2 = 49 \implies k = \pm 7.\]
+Notice that \(\sin^2\theta + \cos^2\theta = 1\) holds identically for every angle \(\theta\), so \(\theta\) is completely arbitrary.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(k = 7\) and any \(\theta \in [0, \pi]\), \(49\sin^2\theta = 49 - 49\cos^2\theta\) holds identically. Thus, \(k = 7\) and \(\theta\) is arbitrary.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত আছে \(|\vec{a}| = 7\), \(|\vec{b}| = 1\) এবং \(|\vec{a} \times \vec{b}|^2 = k^2 - (\vec{a} \cdot \vec{b})^2\), যেখানে \(\theta\) হল \(\vec{a}\) ও \(\vec{b}\)-এর মধ্যবর্তী কোণ।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>দুটি অশূন্য ভেক্টরের মধ্যবর্তী কোণ \(\theta\) সর্বদা \(0 \le \theta \le \pi\) সীমার মধ্যে থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>ল্যাগ্রাঞ্জের অভেদ অনুযায়ী যেকোনো দুটি ভেক্টর \(\vec{a}, \vec{b}\)-এর জন্য:
+\[|\vec{a} \times \vec{b}|^2 + (\vec{a} \cdot \vec{b})^2 = |\vec{a}|^2 |\vec{b}|^2(\sin^2\theta + \cos^2\theta) = |\vec{a}|^2 |\vec{b}|^2।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণটি সাজিয়ে পাই:
+\[|\vec{a} \times \vec{b}|^2 + (\vec{a} \cdot \vec{b})^2 = k^2।\]
+বামপক্ষে ল্যাগ্রাঞ্জের অভেদ ব্যবহার করে পাই:
+\[|\vec{a}|^2 |\vec{b}|^2 = k^2 \implies 7^2 \cdot 1^2 = k^2 \implies k^2 = 49 \implies k = \pm 7।\]
+যেহেতু \(\sin^2\theta + \cos^2\theta = 1\) সমস্ত \(\theta\)-এর জন্য অভিন্নভাবে সত্য, তাই \(\theta\)-এর যেকোনো মান গ্রহণযোগ্য।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(k = 7\) এবং যেকোনো \(\theta\)-এর জন্য \(49\sin^2\theta = 49 - 49\cos^2\theta\) সত্য। অতএব, \(k = 7\) এবং \(\theta\) ইচ্ছাধীন।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 1\), \(\theta = 45^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 7\), \(\theta = 60^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 49\), \(\theta = 90^\circ\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(k = 7\) and \(\theta\) is arbitrary</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q44 - Derivative of inverse function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If '\(f\)' is the inverse function of '\(g\)' and \(g'(x) = \frac{1}{1+x^n}\), then the value of \(f'(x)\) is</p><hr/><p>যদি '\(g\)' অপেক্ষকের বিপরীত অপেক্ষক '\(f\)' হয় এবং \(g'(x) = \frac{1}{1+x^n}\) হয়, তাহলে \(f'(x)\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is the inverse function of \(g\), and \(g'(x) = \frac{1}{1 + x^n}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f = g^{-1}\), we have the identity \(g(f(x)) = x\) for all \(x\) in the domain of \(f\), and \(g'(f(x)) \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating \(g(f(x)) = x\) with respect to \(x\) using the chain rule gives the inverse function derivative rule:
+\[g'(f(x)) \cdot f'(x) = 1 \implies f'(x) = \frac{1}{g'(f(x))}.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(g'\) at \(f(x)\):
+\[g'(f(x)) = \frac{1}{1 + \{f(x)\}^n}.\]
+Taking the reciprocal to obtain \(f'(x)\):
+\[f'(x) = \frac{1}{g'(f(x))} = 1 + \{f(x)\}^n.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(g(x) = \ln(1+x)\), \(f(x) = e^x - 1\), and \(f'(x) = e^x = 1 + f(x)\), which matches \(1 + \{f(x)\}^1\). Thus, \(f'(x) = 1 + \{f(x)\}^n\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(f\) হল \(g\) অপেক্ষকের বিপরীত অপেক্ষক এবং \(g'(x) = \frac{1}{1 + x^n}\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(f = g^{-1}\), তাই \(f\)-এর সংজ্ঞার ক্ষেত্রে সমস্ত \(x\)-এর জন্য \(g(f(x)) = x\) এবং \(g'(f(x)) \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>শৃঙ্খল নিয়ম প্রয়োগ করে \(g(f(x)) = x\)-এর অবকলন করে পাই:
+\[g'(f(x)) \cdot f'(x) = 1 \implies f'(x) = \frac{1}{g'(f(x))}।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(f(x)\) বিন্দুতে \(g'\)-এর মান নির্ণয় করে পাই:
+\[g'(f(x)) = \frac{1}{1 + \{f(x)\}^n}।\]
+অনোন্যক নিয়ে \(f'(x)\) নির্ণয় করে পাই:
+\[f'(x) = \frac{1}{g'(f(x))} = 1 + \{f(x)\}^n।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\)-এর জন্য \(g(x) = \ln(1+x)\) ও \(f(x) = e^x - 1\) হলে \(f'(x) = e^x = 1 + f(x)\) হয়, যা সূত্রটিকে সমর্থন করে। অতএব, \(f'(x) = 1 + \{f(x)\}^n\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 + \{f(x)\}^n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 - \{f(x)\}^n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\{1 + f(x)\}^n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\{f(x)\}^n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q45 - Telescoping product of trigonometric secant factors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f_n(x) = \tan \frac{x}{2}(1 + \sec x)(1 + \sec 2x) \dots (1 + \sec 2^n x)\), then</p><hr/><p>যদি \(f_n(x) = \tan \frac{x}{2}(1 + \sec x)(1 + \sec 2x) \dots (1 + \sec 2^n x)\) হয়, তাহলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f_n(x) = \tan \frac{x}{2}(1 + \sec x)(1 + \sec 2x) \cdots (1 + \sec 2^n x)\), and we need to determine which \(n\) gives \(f_n\left(\frac{\pi}{16}\right) = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(x\) is such that all tangent and secant terms are defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the half-angle identities \(1 + \cos 2\theta = 2\cos^2\theta\) and \(\sin 2\theta = 2\sin\theta\cos\theta\), we simplify \(\tan\theta(1 + \sec 2\theta)\):
+\[\tan\theta(1 + \sec 2\theta) = \frac{\sin\theta}{\cos\theta} \cdot \frac{1 + \cos 2\theta}{\cos 2\theta} = \frac{\sin\theta}{\cos\theta} \cdot \frac{2\cos^2\theta}{\cos 2\theta} = \frac{2\sin\theta\cos\theta}{\cos 2\theta} = \frac{\sin 2\theta}{\cos 2\theta} = \tan 2\theta.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying this identity step by step from left to right:
+\[\tan\frac{x}{2}(1 + \sec x) = \tan x,\]
+\[\tan x (1 + \sec 2x) = \tan 2x,\]
+and continuing through all factors up to \((1 + \sec 2^n x)\) yields:
+\[f_n(x) = \tan(2^n x).\]
+Evaluating at \(x = \frac{\pi}{16}\):
+\[f_n\left(\frac{\pi}{16}\right) = \tan\left(2^n \cdot \frac{\pi}{16}\right) = 1 \implies 2^n \cdot \frac{\pi}{16} = \frac{\pi}{4} \implies 2^n = 4 \implies n = 2.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\), \(f_2\left(\frac{\pi}{16}\right) = \tan\left(\frac{4\pi}{16}\right) = \tan\left(\frac{\pi}{4}\right) = 1\). Thus, \(f_2\left(\frac{\pi}{16}\right) = 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত আছে \(f_n(x) = \tan \frac{x}{2}(1 + \sec x)(1 + \sec 2x) \cdots (1 + \sec 2^n x)\), এবং কোন \(n\)-এর জন্য \(f_n\left(\frac{\pi}{16}\right) = 1\) হবে তা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(x\)-এর প্রদত্ত মানের জন্য সমস্ত ট্যানজেন্ট ও সেক্যান্ট পদ সুসংজ্ঞাত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\(1 + \cos 2\theta = 2\cos^2\theta\) এবং \(\sin 2\theta = 2\sin\theta\cos\theta\) অভেদ ব্যবহার করে পাই:
+\[\tan\theta(1 + \sec 2\theta) = \frac{\sin\theta}{\cos\theta} \cdot \frac{1 + \cos 2\theta}{\cos 2\theta} = \frac{\sin\theta}{\cos\theta} \cdot \frac{2\cos^2\theta}{\cos 2\theta} = \frac{2\sin\theta\cos\theta}{\cos 2\theta} = \tan 2\theta।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বাম দিক থেকে ডান দিকে পরপর এই অভেদ প্রয়োগ করে পাই:
+\[\tan\frac{x}{2}(1 + \sec x) = \tan x,\]
+\[\tan x (1 + \sec 2x) = \tan 2x,\]
+এবং \((1 + \sec 2^n x)\) পর্যন্ত প্রয়োগ করে পাই:
+\[f_n(x) = \tan(2^n x)।\]
+\(x = \frac{\pi}{16}\) বসিয়ে পাই:
+\[f_n\left(\frac{\pi}{16}\right) = \tan\left(2^n \cdot \frac{\pi}{16}\right) = 1 \implies 2^n \cdot \frac{\pi}{16} = \frac{\pi}{4} \implies 2^n = 4 \implies n = 2।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 2\)-এর জন্য \(f_2\left(\frac{\pi}{16}\right) = \tan\left(\frac{\pi}{4}\right) = 1\)। অতএব, \(f_2\left(\frac{\pi}{16}\right) = 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_5\left(\frac{\pi}{16}\right) = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_4\left(\frac{\pi}{16}\right) = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_3\left(\frac{\pi}{16}\right) = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f_2\left(\frac{\pi}{16}\right) = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q46 - Limit involving greatest integer of negative pi squared</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{x \rightarrow 0} \frac{\tan\left([-\pi^2]x^2\right) - x^2 \tan\left([-\pi^2]\right)}{\sin^2 x}\) equals</p><hr/><p>\(\lim_{x \rightarrow 0} \frac{\tan\left([-\pi^2]x^2\right) - x^2 \tan\left([-\pi^2]\right)}{\sin^2 x}\) এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit:
+\[L = \lim_{x \to 0} \frac{\tan\left([-\pi^2]x^2\right) - x^2 \tan\left([-\pi^2]\right)}{\sin^2 x},\]
+where \([\cdot]\) denotes the greatest integer function.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\pi \approx 3.1416\), \(\pi^2 \approx 9.8696\), so \(-\pi^2 \approx -9.8696\). The greatest integer less than or equal to \(-9.8696\) is \(-10\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the standard trigonometric limits \(\lim_{u \to 0} \frac{\tan u}{u} = 1\) and \(\lim_{x \to 0} \frac{x}{\sin x} = 1\), along with \(\tan(-a) = -\tan a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \([-\pi^2] = -10\):
+\[L = \lim_{x \to 0} \frac{\tan(-10x^2) - x^2\tan(-10)}{\sin^2 x} = \lim_{x \to 0} \frac{-\tan(10x^2) + x^2\tan 10}{\sin^2 x}.\]
+Dividing numerator and denominator by \(x^2\):
+\[L = \lim_{x \to 0} \frac{-10\left(\frac{\tan(10x^2)}{10x^2}\right) + \tan 10}{\left(\frac{\sin x}{x}\right)^2} = \frac{-10(1) + \tan 10}{1^2} = \tan 10 - 10.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Be careful that \([-\pi^2] = -10\) (not \(-9\)), because \(-10 &lt; -\pi^2 &lt; -9\). Thus, the limit equals \(\tan 10 - 10\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত সীমাটির মান নির্ণয় করতে হবে:
+\[L = \lim_{x \to 0} \frac{\tan\left([-\pi^2]x^2\right) - x^2 \tan\left([-\pi^2]\right)}{\sin^2 x},\]
+যেখানে \([\cdot]\) হল বৃহত্তম পূর্ণসংখ্যা অপেক্ষক।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(\pi \approx 3.1416\), তাই \(\pi^2 \approx 9.8696\), অর্থাৎ \(-\pi^2 \approx -9.8696\)। \(-9.8696\)-এর অনধিক বৃহত্তম পূর্ণসংখ্যা হল \(-10\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>প্রমাণ ত্রিকোণমিতিক সীমা \(\lim_{u \to 0} \frac{\tan u}{u} = 1\) এবং \(\lim_{x \to 0} \frac{x}{\sin x} = 1\), এবং \(\tan(-a) = -\tan a\) ব্যবহার করা হয়েছে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\([-\pi^2] = -10\) বসিয়ে পাই:
+\[L = \lim_{x \to 0} \frac{\tan(-10x^2) - x^2\tan(-10)}{\sin^2 x} = \lim_{x \to 0} \frac{-\tan(10x^2) + x^2\tan 10}{\sin^2 x}।\]
+লব ও হরকে \(x^2\) দিয়ে ভাগ করে পাই:
+\[L = \lim_{x \to 0} \frac{-10\left(\frac{\tan(10x^2)}{10x^2}\right) + \tan 10}{\left(\frac{\sin x}{x}\right)^2} = \frac{-10(1) + \tan 10}{1^2} = \tan 10 - 10।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(-10 &lt; -\pi^2 &lt; -9\) হওয়ায় \([-\pi^2] = -10\)। অতএব, সীমাটির মান হল \(\tan 10 - 10\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\tan 10 - 10\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\tan 9 - 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q47 - Parameters from extreme points of logarithmic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x = -1\) and \(x = 2\) are extreme points of \(f(x) = \alpha \log |x| + \beta x^2 + x\), \((x \neq 0)\), then</p><hr/><p>যদি \(x = -1\) এবং \(x = 2\), \(f(x) = \alpha \log |x| + \beta x^2 + x\) এর \((x \neq 0)\) চরমবিন্দু হয়, তাহলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(x = -1\) and \(x = 2\) are extreme points of \(f(x) = \alpha \log |x| + \beta x^2 + x\) (\(x \neq 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \neq 0\), \(\frac{d}{dx}(\log |x|) = \frac{1}{x}\). At any interior extreme point of a differentiable function, the first derivative must vanish.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating \(f(x)\) gives:
+\[f'(x) = \frac{\alpha}{x} + 2\beta x + 1.\]
+Since \(x = -1\) and \(x = 2\) are extreme points, \(f'(-1) = 0\) and \(f'(2) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = -1\):
+\[f'(-1) = \frac{\alpha}{-1} + 2\beta(-1) + 1 = 0 \implies -\alpha - 2\beta + 1 = 0 \implies \alpha + 2\beta = 1.\]
+Substituting \(x = 2\):
+\[f'(2) = \frac{\alpha}{2} + 2\beta(2) + 1 = 0 \implies \frac{\alpha}{2} + 4\beta + 1 = 0 \implies \alpha + 8\beta = -2.\]
+Subtracting the first equation from the second:
+\[(\alpha + 8\beta) - (\alpha + 2\beta) = -2 - 1 \implies 6\beta = -3 \implies \beta = -\frac{1}{2}.\]
+Substituting \(\beta = -\frac{1}{2}\) into \(\alpha + 2\beta = 1\):
+\[\alpha + 2\left(-\frac{1}{2}\right) = 1 \implies \alpha - 1 = 1 \implies \alpha = 2.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(\alpha = 2, \beta = -\frac{1}{2}\), \(f'(x) = \frac{2}{x} - x + 1 = \frac{-x^2 + x + 2}{x} = \frac{-(x-2)(x+1)}{x}\), which changes sign at both \(x = -1\) and \(x = 2\). Thus, \(\alpha = 2, \beta = -\frac{1}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(x = -1\) এবং \(x = 2\) হল \(f(x) = \alpha \log |x| + \beta x^2 + x\) (\(x \neq 0\)) অপেক্ষকটির চরমবিন্দু।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(x \neq 0\)-এর জন্য \(\frac{d}{dx}(\log |x|) = \frac{1}{x}\)। কোনো অবকলনযোগ্য অপেক্ষকের চরমবিন্দুতে প্রথম অবকলজের মান শূন্য হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\(f(x)\)-এর অবকলন করে পাই:
+\[f'(x) = \frac{\alpha}{x} + 2\beta x + 1।\]
+\(x = -1\) এবং \(x = 2\) চরমবিন্দু হওয়ায় \(f'(-1) = 0\) এবং \(f'(2) = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = -1\) বসিয়ে পাই:
+\[f'(-1) = -\alpha - 2\beta + 1 = 0 \implies \alpha + 2\beta = 1।\]
+\(x = 2\) বসিয়ে পাই:
+\[f'(2) = \frac{\alpha}{2} + 4\beta + 1 = 0 \implies \alpha + 8\beta = -2।\]
+দ্বিতীয় সমীকরণ থেকে প্রথম সমীকরণ বিয়োগ করে পাই:
+\[6\beta = -3 \implies \beta = -\frac{1}{2}।\]
+\(\alpha + 2\beta = 1\)-এ \(\beta = -\frac{1}{2}\) বসিয়ে পাই:
+\[\alpha - 1 = 1 \implies \alpha = 2।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\alpha = 2, \beta = -\frac{1}{2}\) হলে \(f'(x) = \frac{-(x-2)(x+1)}{x}\) হয়, যা \(x = -1\) ও \(x = 2\) বিন্দুতে চিহ্ন পরিবর্তন করে। অতএব, \(\alpha = 2, \beta = -\frac{1}{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = -6, \beta = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = -6, \beta = -\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\alpha = 2, \beta = -\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = 2, \beta = \frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q48 - Product of chord segments to parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The line \(y - \sqrt{3}x + 3 = 0\) cuts the parabola \(y^2 = x + 2\) at the points \(P\) and \(Q\). If the co-ordinates of the point \(X\) are \((\sqrt{3}, 0)\), then the value of \(XP \cdot XQ\) is</p><hr/><p>\(y - \sqrt{3}x + 3 = 0\) সরলরেখাটি \(y^2 = x + 2\) অধিবৃত্তকে \(P\) ও \(Q\) বিন্দুতে ছেদ করে। যদি \(X\) বিন্দুর স্থানাঙ্কগুলি \((\sqrt{3}, 0)\) হয়, তাহলে \(XP \cdot XQ\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line \(y - \sqrt{3}x + 3 = 0\) intersects the parabola \(y^2 = x + 2\) at \(P\) and \(Q\), and \(X = (\sqrt{3}, 0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Check if \(X(\sqrt{3}, 0)\) lies on the line: \(0 - \sqrt{3}(\sqrt{3}) + 3 = -3 + 3 = 0\), so \(X\) lies on the line \(PQ\). The slope of the line is \(\tan\theta = \sqrt{3}\), so \(\theta = 60^\circ\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The symmetric (parametric) equation of a line passing through \((x_0, y_0)\) at angle \(\theta\) is \(x = x_0 + r\cos\theta\), \(y = y_0 + r\sin\theta\), where \(|r|\) is the distance from \((x_0, y_0)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Parameterizing the line through \(X(\sqrt{3}, 0)\) with \(\cos 60^\circ = \frac{1}{2}\) and \(\sin 60^\circ = \frac{\sqrt{3}}{2}\):
+\[x = \sqrt{3} + \frac{r}{2}, \quad y = \frac{\sqrt{3}}{2}r.\]
+Substituting into the parabola \(y^2 = x + 2\):
+\[\left(\frac{\sqrt{3}}{2}r\right)^2 = \left(\sqrt{3} + \frac{r}{2}\right) + 2 \implies \frac{3}{4}r^2 - \frac{r}{2} - (2 + \sqrt{3}) = 0.\]
+Multiplying through by \(4\):
+\[3r^2 - 2r - 4(2 + \sqrt{3}) = 0.\]
+If \(r_1, r_2\) are the roots corresponding to \(P\) and \(Q\), then by Vieta's formulas:
+\[XP \cdot XQ = |r_1 r_2| = \left|-\frac{4(2 + \sqrt{3})}{3}\right| = \frac{4(2 + \sqrt{3})}{3}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The discriminant is \(4 + 48(2 + \sqrt{3}) &gt; 0\), so \(P\) and \(Q\) are real distinct points. Thus, \(XP \cdot XQ = \frac{4(2 + \sqrt{3})}{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(y - \sqrt{3}x + 3 = 0\) সরলরেখাটি \(y^2 = x + 2\) অধিবৃত্তকে \(P\) ও \(Q\) বিন্দুতে ছেদ করে এবং \(X = (\sqrt{3}, 0)\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(X(\sqrt{3}, 0)\) বিন্দুটি প্রদত্ত সরলরেখার ওপর অবস্থিত কারণ \(0 - \sqrt{3}(\sqrt{3}) + 3 = 0\)। সরলরেখাটির নতি \(\tan\theta = \sqrt{3}\), অর্থাৎ \(\theta = 60^\circ\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\((x_0, y_0)\) বিন্দুগামী ও \(\theta\) কোণে নত সরলরেখার প্যারামেট্রিক সমীকরণ হল \(x = x_0 + r\cos\theta\), \(y = y_0 + r\sin\theta\), যেখানে \(|r|\) হল \((x_0, y_0)\) বিন্দু থেকে দূরত্ব।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(X(\sqrt{3}, 0)\) বিন্দুগামী সরলরেখার সমীকরণে \(\cos 60^\circ = \frac{1}{2}\) ও \(\sin 60^\circ = \frac{\sqrt{3}}{2}\) বসিয়ে পাই:
+\[x = \sqrt{3} + \frac{r}{2}, \quad y = \frac{\sqrt{3}}{2}r।\]
+\(y^2 = x + 2\) অধিবৃত্তে বসিয়ে পাই:
+\[\frac{3}{4}r^2 = \sqrt{3} + \frac{r}{2} + 2 \implies 3r^2 - 2r - 4(2 + \sqrt{3}) = 0।\]
+\(P\) ও \(Q\) বিন্দুর অনুরূপ বীজ দুটি \(r_1, r_2\) হলে:
+\[XP \cdot XQ = |r_1 r_2| = \left|-\frac{4(2 + \sqrt{3})}{3}\right| = \frac{4(2 + \sqrt{3})}{3}।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>নিরূপক \(4 + 48(2 + \sqrt{3}) &gt; 0\) হওয়ায় ছেদবিন্দু দুটি বাস্তব ও পৃথক। অতএব, \(XP \cdot XQ = \frac{4(2 + \sqrt{3})}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4(2+\sqrt{3})}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4(2-\sqrt{3})}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5(2+\sqrt{3})}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5(2-\sqrt{3})}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q49 - Bound on function using Mean Value Theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) be continuous on \([0, 5]\) and differentiable in \((0, 5)\). If \(f(0) = 0\) and \(|f'(x)| \leq \frac{1}{5}\) for all \(x\) in \((0, 5)\), then \(\forall x\) in \([0, 5]\)</p><hr/><p>ধরা যাক, \(f(x)\) অপেক্ষকটি \([0, 5]\) অন্তরে সন্তত এবং \((0, 5)\) অন্তরে অবকলনযোগ্য। যদি \(f(0) = 0\) এবং \(|f'(x)| \leq \frac{1}{5}\), \((0, 5)\) অন্তরে সমস্ত \(x\)-এর মানের জন্য, তাহলে \([0, 5]\) অন্তরালে সমস্ত \(x\)-এর জন্য</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) is continuous on \([0, 5]\), differentiable on \((0, 5)\), \(f(0) = 0\), and \(|f'(x)| \le \frac{1}{5}\) for all \(x \in (0, 5)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x = 0\), \(|f(0)| = 0 \le 1\). For any \(x \in (0, 5]\), \(f\) satisfies the hypotheses of Lagrange's Mean Value Theorem on \([0, x]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Mean Value Theorem on \([0, x]\), there exists \(c \in (0, x)\) such that:
+\[\frac{f(x) - f(0)}{x - 0} = f'(c).\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(f(0) = 0\), we have \(f(x) = x f'(c)\).
+Taking absolute values and using \(|x| \le 5\) and \(|f'(c)| \le \frac{1}{5}\):
+\[|f(x)| = |x| \cdot |f'(c)| \le 5 \cdot \frac{1}{5} = 1.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The bound \(|f(x)| \le 1\) holds for \(x = 0\) as well as all \(x \in (0, 5]\). Note that \(f(x)\) need not equal \(\frac{x}{5}\) (for instance, \(f(x) = 0\) also satisfies the conditions). Thus, \(|f(x)| \le 1\) for all \(x \in [0, 5]\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(f(x)\) অপেক্ষকটি \([0, 5]\) অন্তরে সন্তত, \((0, 5)\) অন্তরে অবকলনযোগ্য, \(f(0) = 0\) এবং সমস্ত \(x \in (0, 5)\)-এর জন্য \(|f'(x)| \le \frac{1}{5}\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(x = 0\)-এর জন্য \(|f(0)| = 0 \le 1\)। যেকোনো \(x \in (0, 5]\)-এর জন্য \([0, x]\) অন্তরালে ল্যাগ্রাঞ্জের মধ্যমান উপপাদ্য প্রযোজ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\([0, x]\) অন্তরালে মধ্যমান উপপাদ্য অনুযায়ী এমন একটি \(c \in (0, x)\) পাওয়া যাবে যাতে:
+\[\frac{f(x) - f(0)}{x - 0} = f'(c)।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(f(0) = 0\), তাই \(f(x) = x f'(c)\)।
+উভয়পক্ষে পরম মান নিয়ে এবং \(|x| \le 5\) ও \(|f'(c)| \le \frac{1}{5}\) ব্যবহার করে পাই:
+\[|f(x)| = |x| \cdot |f'(c)| \le 5 \cdot \frac{1}{5} = 1।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 0\) সহ সমগ্র \([0, 5]\) অন্তরালে \(|f(x)| \le 1\) সত্য। অতএব, \([0, 5]\) অন্তরালে সমস্ত \(x\)-এর জন্য \(|f(x)| \le 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(|f(x)| \leq 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|f(x)| \leq \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \frac{x}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|f(x)| \geq 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q50 - Lower bound on f(4) via Mean Value Theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a function which is differentiable for all real \(x\). If \(f(2) = -4\) and \(f'(x) \geq 6\) for all \(x \in [2, 4]\), then</p><hr/><p>ধরা যাক, \(x\)-এর সমস্ত বাস্তব মানের জন্য \(f\) অপেক্ষকটি অন্তরকলনযোগ্য। যদি \(f(2) = -4\) এবং \([2, 4]\) অন্তরালে \(x\)-এর সমস্ত মানের জন্য \(f'(x) \geq 6\) হয়, তাহলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is differentiable on \(\mathbb{R}\), \(f(2) = -4\), and \(f'(x) \ge 6\) for all \(x \in [2, 4]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is differentiable on \(\mathbb{R}\), it is continuous on \([2, 4]\) and differentiable on \((2, 4)\), so the Mean Value Theorem applies on \([2, 4]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Lagrange's Mean Value Theorem on \([2, 4]\), there exists \(c \in (2, 4)\) such that:
+\[\frac{f(4) - f(2)}{4 - 2} = f'(c).\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(f'(c) \ge 6\) and \(f(2) = -4\):
+\[\frac{f(4) - (-4)}{2} \ge 6 \implies \frac{f(4) + 4}{2} \ge 6 \implies f(4) + 4 \ge 12 \implies f(4) \ge 8.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Taking \(f(x) = 6x - 16\) gives \(f(2) = -4\), \(f'(x) = 6\), and \(f(4) = 8\), showing equality is achievable. Thus, \(f(4) \ge 8\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(f\) সমস্ত বাস্তব \(x\)-এর জন্য অন্তরকলনযোগ্য, \(f(2) = -4\) এবং সমস্ত \(x \in [2, 4]\)-এর জন্য \(f'(x) \ge 6\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(f\) সর্বত্র অন্তরকলনযোগ্য হওয়ায় \([2, 4]\) অন্তরালে সন্তত ও \((2, 4)\) অন্তরালে অবকলনযোগ্য, ফলে \([2, 4]\)-এ মধ্যমান উপপাদ্য প্রযোজ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\([2, 4]\) অন্তরালে ল্যাগ্রাঞ্জের মধ্যমান উপপাদ্য অনুযায়ী এমন একটি \(c \in (2, 4)\) আছে যাতে:
+\[\frac{f(4) - f(2)}{4 - 2} = f'(c)।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(f'(c) \ge 6\) এবং \(f(2) = -4\), তাই:
+\[\frac{f(4) - (-4)}{2} \ge 6 \implies \frac{f(4) + 4}{2} \ge 6 \implies f(4) + 4 \ge 12 \implies f(4) \ge 8।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(f(x) = 6x - 16\) নিলে \(f(2) = -4\), \(f'(x) = 6\) এবং \(f(4) = 8\) হয়। অতএব, \(f(4) \ge 8\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(4) &lt; 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(4) \geq 12\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(4) \geq 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(4) &lt; 12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q51 - Limit involving constant term of binomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a_n\) denote the term independent of \(x\) in the expansion of \(\left[x + \frac{\sin(1/n)}{x^2}\right]^{3n}\), then \(\lim_{n\rightarrow\infty} \frac{(a_n)n!}{{}^{3n}P_n}\) equals</p><hr/><p>মনে করো, \(a_n\) হল \(\left[x + \frac{\sin(1/n)}{x^2}\right]^{3n}\) এর বিস্তৃতিতে \(x\) বর্জিত পদ। তাহলে \(\lim_{n\rightarrow\infty} \frac{(a_n)n!}{{}^{3n}P_n}\) এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_n\) is the term independent of \(x\) in the binomial expansion of \(\left[x + \frac{\sin(1/n)}{x^2}\right]^{3n}\), and we need \(\lim_{n \to \infty} \frac{a_n \cdot n!}{{}^{3n}P_n}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n \in \mathbb{N}\) and \(n \to \infty\), so \(\frac{1}{n} \to 0^+\) and \(0 &lt; \sin(1/n) &lt; \frac{1}{n}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \((r+1)\)-th term in \((A + B)^{3n}\) is \(T_{r+1} = \binom{3n}{r} A^{3n-r} B^r\). Also, \({}^{3n}P_n = \frac{(3n)!}{(2n)!} = \binom{3n}{n} n!\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The general term in the expansion is:
+\[T_{r+1} = \binom{3n}{r} x^{3n-r} \left(\frac{\sin(1/n)}{x^2}\right)^r = \binom{3n}{r} \left(\sin\frac{1}{n}\right)^r x^{3n - 3r}.\]
+For the term independent of \(x\), set \(3n - 3r = 0 \implies r = n\). Thus:
+\[a_n = \binom{3n}{n} \left(\sin\frac{1}{n}\right)^n.\]
+Substituting \(a_n\) and \({}^{3n}P_n = \binom{3n}{n} n!\) into the limit expression:
+\[\frac{a_n \cdot n!}{{}^{3n}P_n} = \frac{\binom{3n}{n} \left(\sin\frac{1}{n}\right)^n \cdot n!}{\binom{3n}{n} n!} = \left(\sin\frac{1}{n}\right)^n.\]
+Taking the limit as \(n \to \infty\), since \(\sin\left(\frac{1}{n}\right) \to 0\) and the exponent \(n \to \infty\):
+\[\lim_{n \to \infty} \left(\sin\frac{1}{n}\right)^n = 0.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; \sin(1/n) &lt; \frac{1}{n} \le \frac{1}{2}\) for \(n \ge 2\), we have \(0 &lt; (\sin(1/n))^n &lt; \left(\frac{1}{2}\right)^n \to 0\). Thus, the limit is \(0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(\left[x + \frac{\sin(1/n)}{x^2}\right]^{3n}\)-এর বিস্তৃতিতে \(x\)-বর্জিত পদ হল \(a_n\), এবং \(\lim_{n \to \infty} \frac{a_n \cdot n!}{{}^{3n}P_n}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>এখানে \(n \in \mathbb{N}\) এবং \(n \to \infty\), ফলে \(\frac{1}{n} \to 0^+\) এবং \(0 &lt; \sin(1/n) &lt; \frac{1}{n}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\((A + B)^{3n}\)-এর বিস্তৃতিতে \((r+1)\)-তম পদ হল \(T_{r+1} = \binom{3n}{r} A^{3n-r} B^r\)। এছাড়া, \({}^{3n}P_n = \frac{(3n)!}{(2n)!} = \binom{3n}{n} n!\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বিস্তৃতির সাধারণ পদ হল:
+\[T_{r+1} = \binom{3n}{r} x^{3n-r} \left(\frac{\sin(1/n)}{x^2}\right)^r = \binom{3n}{r} \left(\sin\frac{1}{n}\right)^r x^{3n - 3r}।\]
+\(x\)-বর্জিত পদের জন্য \(3n - 3r = 0 \implies r = n\)। সুতরাং:
+\[a_n = \binom{3n}{n} \left(\sin\frac{1}{n}\right)^n।\]
+\(a_n\) এবং \({}^{3n}P_n = \binom{3n}{n} n!\) বসিয়ে পাই:
+\[\frac{a_n \cdot n!}{{}^{3n}P_n} = \frac{\binom{3n}{n} \left(\sin\frac{1}{n}\right)^n \cdot n!}{\binom{3n}{n} n!} = \left(\sin\frac{1}{n}\right)^n।\]
+\(n \to \infty\) সীমায় \(\sin\left(\frac{1}{n}\right) \to 0\) এবং সূচক \(n \to \infty\) হওয়ায়:
+\[\lim_{n \to \infty} \left(\sin\frac{1}{n}\right)^n = 0।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n \ge 2\)-এর জন্য \(0 &lt; (\sin(1/n))^n &lt; \left(\frac{1}{2}\right)^n \to 0\)। অতএব, সীমাটির মান হল \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>e</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e/\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q52 - Maximum number of common normals of two parabolas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The maximum number of common normals of \(y^2 = 4ax\) and \(x^2 = 4by\) is equal to</p><hr/><p>\(y^2 = 4ax\) এবং \(x^2 = 4by\) এর সাধারণ লম্বের সর্বাধিক সংখ্যা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two parabolas: \(y^2 = 4ax\) and \(x^2 = 4by\) (with \(a, b \neq 0\)), and we need the maximum number of common normals.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(m\) be the slope of a common normal to both parabolas (\(m \neq 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of a normal of slope \(m\) to \(y^2 = 4ax\) is:
+\[y = mx - 2am - am^3.\]
+For \(x^2 = 4by\) (obtained by swapping \(x \leftrightarrow y\) and \(a \leftrightarrow b\)), a normal with slope \(m\) has parameter \(t = -\frac{1}{m}\) at \((2bt, bt^2)\), giving the normal equation:
+\[y = mx + 2b + \frac{b}{m^2}.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the two normals to represent the same straight line, their \(y\)-intercepts must be equal:
+\[-2am - am^3 = 2b + \frac{b}{m^2}.\]
+Multiplying both sides by \(m^2\) and rearranging:
+\[am^5 + 2am^3 + 2bm^2 + b = 0.\]
+This is a polynomial equation of degree \(5\) in \(m\), which can have at most \(5\) real roots (with \(m \neq 0\) since \(b \neq 0\)). Each distinct real root \(m\) yields one distinct common normal.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that vertical or horizontal lines cannot be common normals when \(a, b \neq 0\) (the only vertical normal to \(x^2 = 4by\) is the \(y\)-axis \(x = 0\), which is tangent to \(y^2 = 4ax\)). Therefore, the maximum number of common normals is \(5\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>দুটি অধিবৃত্ত \(y^2 = 4ax\) এবং \(x^2 = 4by\) (\(a, b \neq 0\)) প্রদত্ত আছে এবং এদের সর্বাধিক সাধারণ অভিলম্বের সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি উভয় অধিবৃত্তের একটি সাধারণ অভিলম্বের নতি \(m\) (\(m \neq 0\))।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\(y^2 = 4ax\) অধিবৃত্তের \(m\) নতিবিশিষ্ট অভিলম্বের সমীকরণ হল:
+\[y = mx - 2am - am^3।\]
+অনুরূপভাবে, \(x^2 = 4by\) অধিবৃত্তের \(m\) নতিবিশিষ্ট অভিলম্বের সমীকরণ হল:
+\[y = mx + 2b + \frac{b}{m^2}।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অভিলম্ব দুটি অভিন্ন সরলরেখা নির্দেশ করলে এদের \(y\)-ছেদিতাংশ সমান হবে:
+\[-2am - am^3 = 2b + \frac{b}{m^2}।\]
+উভয়পক্ষকে \(m^2\) দিয়ে গুণ করে সাজিয়ে পাই:
+\[am^5 + 2am^3 + 2bm^2 + b = 0।\]
+এটি \(m\)-এর একটি \(5\) ঘাতের বহুপদী সমীকরণ, যার সর্বাধিক \(5\)টি বাস্তব বীজ থাকতে পারে এবং প্রতিটি পৃথক বাস্তব বীজ একটি করে সাধারণ অভিলম্ব নির্দেশ করে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, সাধারণ অভিলম্বের সর্বাধিক সংখ্যা হল \(5\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q53 - Area of triangle with unit modulus vertices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(|Z_1| = |Z_2| = |Z_3| = 1\) and \(Z_1 + Z_2 + Z_3 = 0\), then the area of the triangle whose vertices are \(Z_1, Z_2, Z_3\) is</p><hr/><p>যদি \(|Z_1| = |Z_2| = |Z_3| = 1\) এবং \(Z_1 + Z_2 + Z_3 = 0\) হয়, তবে \(Z_1, Z_2, Z_3\) শীর্ষবিন্দুবিশিষ্ট ত্রিভুজটির ক্ষেত্রফল হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three complex numbers \(Z_1, Z_2, Z_3\) satisfy \(|Z_1| = |Z_2| = |Z_3| = 1\) and \(Z_1 + Z_2 + Z_3 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Geometrically, \(Z_1, Z_2, Z_3\) lie on the unit circle centered at the origin \(O(0, 0)\) of radius \(R = 1\), so the origin is the circumcenter of the triangle.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The centroid of the triangle with vertices \(Z_1, Z_2, Z_3\) is \(G = \frac{Z_1 + Z_2 + Z_3}{3}\). A triangle whose circumcenter and centroid coincide is equilateral. The side length of an equilateral triangle inscribed in a circle of radius \(R\) is \(s = \sqrt{3}R\), and its area is \(\frac{\sqrt{3}}{4}s^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(Z_1 + Z_2 + Z_3 = 0\), the centroid is \(G = \frac{0}{3} = 0\), which coincides with the circumcenter \(O\). Therefore, the triangle formed by \(Z_1, Z_2, Z_3\) is equilateral with circumradius \(R = 1\).
+The side length is:
+\[s = \sqrt{3}R = \sqrt{3}(1) = \sqrt{3}.\]
+The area of the triangle is:
+\[\text{Area} = \frac{\sqrt{3}}{4} s^2 = \frac{\sqrt{3}}{4} (\sqrt{3})^2 = \frac{3\sqrt{3}}{4}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Taking \(Z_1 = 1, Z_2 = \omega, Z_3 = \omega^2\) gives an equilateral triangle of side \(\sqrt{3}\) and area \(\frac{3\sqrt{3}}{4}\). Thus, the area of the triangle is \(\frac{3\sqrt{3}}{4}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>তিনটি জটিল সংখ্যা \(Z_1, Z_2, Z_3\) প্রদত্ত আছে যেখানে \(|Z_1| = |Z_2| = |Z_3| = 1\) এবং \(Z_1 + Z_2 + Z_3 = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>জ্যামিতিকভাবে \(Z_1, Z_2, Z_3\) মূলবিন্দু \(O(0, 0)\)-কে কেন্দ্র করে \(R = 1\) ব্যাসার্ধের একক বৃত্তের ওপর অবস্থিত, অর্থাৎ মূলবিন্দু হল ত্রিভুজটির পরিকেন্দ্র।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>ত্রিভুজটির ভরকেন্দ্র হল \(G = \frac{Z_1 + Z_2 + Z_3}{3}\)। যে ত্রিভুজের পরিকেন্দ্র ও ভরকেন্দ্র অভিন্ন হয় সেটি একটি সমবাহু ত্রিভুজ। \(R\) পরিব্যাসার্ধবিশিষ্ট বৃত্তে অন্তর্লিখিত সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য \(s = \sqrt{3}R\) এবং ক্ষেত্রফল \(\frac{\sqrt{3}}{4}s^2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(Z_1 + Z_2 + Z_3 = 0\), তাই ভরকেন্দ্র \(G = 0\), যা পরিকেন্দ্র \(O\)-এর সাথে অভিন্ন। সুতরাং, \(Z_1, Z_2, Z_3\) শীর্ষবিন্দুবিশিষ্ট ত্রিভুজটি \(R = 1\) পরিব্যাসার্ধের একটি সমবাহু ত্রিভুজ।
+বাহুর দৈর্ঘ্য:
+\[s = \sqrt{3}R = \sqrt{3}(1) = \sqrt{3}।\]
+ত্রিভুজটির ক্ষেত্রফল:
+\[\text{ক্ষেত্রফল} = \frac{\sqrt{3}}{4} s^2 = \frac{\sqrt{3}}{4} (\sqrt{3})^2 = \frac{3\sqrt{3}}{4}।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(Z_1 = 1, Z_2 = \omega, Z_3 = \omega^2\) নিলে \(\sqrt{3}\) বাহুবিশিষ্ট সমবাহু ত্রিভুজ পাওয়া যায় যার ক্ষেত্রফল \(\frac{3\sqrt{3}}{4}\)। অতএব, ত্রিভুজটির ক্ষেত্রফল হল \(\frac{3\sqrt{3}}{4}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3\sqrt{3}}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q54 - Number of solutions of inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of solutions of \(\sin^{-1} x + \sin^{-1}(1 - x) = \cos^{-1} x\) is</p><hr/><p>\(\sin^{-1} x + \sin^{-1}(1 - x) = \cos^{-1} x\) এর সমাধানের সংখ্যা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of real solutions to \(\sin^{-1} x + \sin^{-1}(1 - x) = \cos^{-1} x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all inverse trigonometric terms to be defined, we need \(-1 \le x \le 1\) and \(-1 \le 1 - x \le 1\), which restricts \(x\) to \([0, 1]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x \in [-1, 1]\), \(\sin^{-1} x + \cos^{-1} x = \frac{\pi}{2}\). Also, \(\sin\left(\frac{\pi}{2} - 2\theta\right) = \cos 2\theta = 1 - 2\sin^2\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting \(\cos^{-1} x = \frac{\pi}{2} - \sin^{-1} x\) in the given equation:
+\[\sin^{-1}(1 - x) = \frac{\pi}{2} - 2\sin^{-1} x.\]
+Taking the sine of both sides:
+\[1 - x = \sin\left(\frac{\pi}{2} - 2\sin^{-1} x\right) = \cos(2\sin^{-1} x) = 1 - 2\sin^2(\sin^{-1} x) = 1 - 2x^2.\]
+Simplifying gives:
+\[1 - x = 1 - 2x^2 \implies 2x^2 - x = 0 \implies x(2x - 1) = 0 \implies x = 0 \text{ or } x = \frac{1}{2}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verifying both candidates in the original equation:
+For \(x = 0\): \(\sin^{-1}(0) + \sin^{-1}(1) = 0 + \frac{\pi}{2} = \frac{\pi}{2} = \cos^{-1}(0)\) (valid).
+For \(x = \frac{1}{2}\): \(\sin^{-1}\left(\frac{1}{2}\right) + \sin^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{6} + \frac{\pi}{6} = \frac{\pi}{3} = \cos^{-1}\left(\frac{1}{2}\right)\) (valid).
+Thus, there are \(2\) solutions.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(\sin^{-1} x + \sin^{-1}(1 - x) = \cos^{-1} x\) সমীকরণটির বাস্তব সমাধানের সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>সমস্ত বিপরীত ত্রিকোণমিতিক পদ সুসংজ্ঞাত হওয়ার জন্য \(-1 \le x \le 1\) এবং \(-1 \le 1 - x \le 1\), অর্থাৎ \(x \in [0, 1]\) হতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\(x \in [-1, 1]\)-এর জন্য \(\sin^{-1} x + \cos^{-1} x = \frac{\pi}{2}\)। এছাড়া, \(\sin\left(\frac{\pi}{2} - 2\theta\right) = \cos 2\theta = 1 - 2\sin^2\theta\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণে \(\cos^{-1} x = \frac{\pi}{2} - \sin^{-1} x\) বসিয়ে পাই:
+\[\sin^{-1}(1 - x) = \frac{\pi}{2} - 2\sin^{-1} x।\]
+উভয়পক্ষে সাইন নিয়ে পাই:
+\[1 - x = \sin\left(\frac{\pi}{2} - 2\sin^{-1} x\right) = \cos(2\sin^{-1} x) = 1 - 2\sin^2(\sin^{-1} x) = 1 - 2x^2।\]
+সরলীকরণ করে পাই:
+\[2x^2 - x = 0 \implies x(2x - 1) = 0 \implies x = 0 \text{ অথবা } x = \frac{1}{2}।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>মূল সমীকরণে মান দুটি যাচাই করে পাই:
+\(x = 0\)-এর জন্য: \(\sin^{-1}(0) + \sin^{-1}(1) = \frac{\pi}{2} = \cos^{-1}(0)\) (সিদ্ধ)।
+\(x = \frac{1}{2}\)-এর জন্য: \(\sin^{-1}\left(\frac{1}{2}\right) + \sin^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{3} = \cos^{-1}\left(\frac{1}{2}\right)\) (সিদ্ধ)।
+অতএব, সমাধানের সংখ্যা হল \(2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

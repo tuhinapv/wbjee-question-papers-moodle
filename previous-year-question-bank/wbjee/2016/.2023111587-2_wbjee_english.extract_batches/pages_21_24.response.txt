@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q69 - Definite integral of sum of indicator functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\phi(t) = \begin{cases} 1, &amp; \text{for } 0 \leq t &lt; 1 \\ 0 &amp; \text{otherwise} \end{cases}\), then \[\int_{-3000}^{3000} \left( \sum_{r'=2014}^{2016} \phi(t - r')\phi(t - 2016) \right) dt =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\phi(t) = 1\) for \(0 \le t &lt; 1\) and \(0\) otherwise. We need to evaluate:<br/>\(I = \int_{-3000}^{3000} \left(\sum_{r'=2014}^{2016} \phi(t - r')\phi(t - 2016)\right) dt\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\phi(t - k)\) is the indicator function of the half-open interval \([k, k + 1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The product of two indicator functions of disjoint intervals is identically \(0\). For an indicator function of \([a, b) \subseteq [-3000, 3000]\), \(\int_{-3000}^{3000} \mathbf{1}_{[a, b)}(t)\,dt = b - a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expand the sum over \(r' \in \{2014, 2015, 2016\}\):<br/>\(\sum_{r'=2014}^{2016} \phi(t - r')\phi(t - 2016) = \phi(t - 2014)\phi(t - 2016) + \phi(t - 2015)\phi(t - 2016) + [\phi(t - 2016)]^2\)<br/>Note that \(\phi(t - 2016)\) is non-zero only on \([2016, 2017)\), whereas \(\phi(t - 2014)\) is non-zero only on \([2014, 2015)\) and \(\phi(t - 2015)\) is non-zero only on \([2015, 2016)\).<br/>Since these intervals are pairwise disjoint:<br/>\(\phi(t - 2014)\phi(t - 2016) = 0\) and \(\phi(t - 2015)\phi(t - 2016) = 0\) for all \(t \in \mathbb{R}\).<br/>For the remaining term, \([\phi(t - 2016)]^2 = \phi(t - 2016)\), which equals \(1\) on \([2016, 2017) \subset [-3000, 3000]\) and \(0\) elsewhere.<br/>Therefore:<br/>\(I = \int_{2016}^{2017} 1 \, dt = 2017 - 2016 = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The integral evaluates to \(1\), which is both \(1\) and a real number.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>a real number</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q70 - Bounds on x and y from circle equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the equation \(x^2 + y^2 - 10x + 21 = 0\) has real roots \(x = \alpha\) and \(y = \beta\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation is \(x^2 + y^2 - 10x + 21 = 0\), and \((x, y)\) takes real values.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x\) and \(y\) are real numbers, so \(x^2 \ge 0\) and \(y^2 \ge 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a quadratic \(At^2 + Bt + C = 0\) with real coefficients to have real roots, its discriminant must satisfy \(\Delta = B^2 - 4AC \ge 0\). Equivalently, completing the square gives a circle \((x - h)^2 + (y - k)^2 = r^2\), where \(h - r \le x \le h + r\) and \(k - r \le y \le k + r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the square in \(x\):<br/>\((x^2 - 10x + 25) + y^2 = 25 - 21\)<br/>\((x - 5)^2 + y^2 = 4 = 2^2\)<br/>This represents a circle with center \((5, 0)\) and radius \(2\).<br/>Since \((x - 5)^2 \ge 0\) and \(y^2 \ge 0\):<br/>- For \(x\): \((x - 5)^2 = 4 - y^2 \le 4 \implies |x - 5| \le 2 \implies -2 \le x - 5 \le 2 \implies 3 \le x \le 7\).<br/>- For \(y\): \(y^2 = 4 - (x - 5)^2 \le 4 \implies |y| \le 2 \implies -2 \le y \le 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the extreme points \((3, 0)\), \((7, 0)\), \((5, 2)\), and \((5, -2)\): all satisfy \(x^2 + y^2 - 10x + 21 = 0\). Thus, \(3 \le x \le 7\) and \(-2 \le y \le 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(3 \leq x \leq 7\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(3 \leq y \leq 7\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-2 \leq y \leq 2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(-2 \leq x \leq 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q71 - De Moivre identities for complex number</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(z = \sin\theta - i\cos\theta\), then for any integer \(n\),</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z = \sin\theta - i\cos\theta\), and \(n \in \mathbb{Z}\) is any integer.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\theta \in \mathbb{R}\), and \(i = \sqrt{-1}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By De Moivre's theorem, if \(z = \cos\phi + i\sin\phi\), then \(z^n = \cos(n\phi) + i\sin(n\phi)\) and \(z^{-n} = \cos(n\phi) - i\sin(n\phi)\). Thus, \(z^n + z^{-n} = 2\cos(n\phi)\) and \(z^n - z^{-n} = 2i\sin(n\phi)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(z\) in polar form \(\cos\phi + i\sin\phi\):<br/>\(z = \sin\theta - i\cos\theta = \cos\left(\theta - \frac{\pi}{2}\right) + i\sin\left(\theta - \frac{\pi}{2}\right)\)<br/>Here \(\phi = \theta - \frac{\pi}{2}\), so \(n\phi = n\theta - \frac{n\pi}{2}\).<br/>Applying De Moivre's theorem:<br/>1. \(z^n + \frac{1}{z^n} = 2\cos\left(n\theta - \frac{n\pi}{2}\right) = 2\cos\left(\frac{n\pi}{2} - n\theta\right)\) (since cosine is an even function).<br/>2. \(z^n - \frac{1}{z^n} = 2i\sin\left(n\theta - \frac{n\pi}{2}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\) and \(\theta = 0\): \(z = -i\), so \(z + \frac{1}{z} = -i + i = 0 = 2\cos\frac{\pi}{2}\), and \(z - \frac{1}{z} = -2i = 2i\sin\left(-\frac{\pi}{2}\right)\). Therefore, both \(z^n + \frac{1}{z^n} = 2\cos\left(\frac{n\pi}{2} - n\theta\right)\) and \(z^n - \frac{1}{z^n} = 2i\sin\left(n\theta - \frac{n\pi}{2}\right)\) hold for all integers \(n\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(z^n + \frac{1}{z^n} = 2\cos\left(\frac{n\pi}{2} - n\theta\right)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(z^n + \frac{1}{z^n} = 2\sin\left(\frac{n\pi}{2} - n\theta\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(z^n - \frac{1}{z^n} = 2i\sin\left(n\theta - \frac{n\pi}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(z^n - \frac{1}{z^n} = 2i\cos\left(\frac{n\pi}{2} - n\theta\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q72 - Bijectivity of self-inverse function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : X \rightarrow X\) be such that \(f(f(x)) = x\) for all \(x \in X\) and \(X \subseteq \mathbb{R}\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : X \to X\) is one-to-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if for every \(y \in X\) there exists \(x \in X\) such that \(f(x) = y\).</p>
+<p><strong>Step 2: Evaluation of Injectivity</strong><br/>Suppose \(f(x_1) = f(x_2)\) for some \(x_1, x_2 \in X\). Applying \(f\) to both sides gives:<br/>\(f(f(x_1)) = f(f(x_2))\)<br/>Using the given identity \(f(f(x)) = x\), this simplifies to \(x_1 = x_2\). Thus, \(f\) is one-to-one.</p>
+<p><strong>Step 3: Evaluation of Surjectivity</strong><br/>Let \(y \in X\) be any element in the codomain. Define \(x = f(y)\); since \(f\) maps \(X\) into \(X\), \(x \in X\). Evaluating \(f(x)\) gives:<br/>\(f(x) = f(f(y)) = y\)<br/>Thus every element in \(X\) has a preimage in \(X\), so \(f\) is onto.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>A function satisfying \(f(f(x)) = x\) on \(X\) is its own inverse and is therefore both one-to-one and onto.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is one-to-one</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is onto</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f\) is one-to-one but not onto</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f\) is onto but not one-to-one</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q73 - Bounds on sum of event probabilities</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(A, B\) are two events such that \(P(A \cup B) \geq \frac{3}{4}\) and \(\frac{1}{8} \leq P(A \cap B) \leq \frac{3}{8}\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For two events \(A\) and \(B\), \(P(A \cup B) \ge \frac{3}{4}\) and \(\frac{1}{8} \le P(A \cap B) \le \frac{3}{8}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the axioms of probability, \(P(A \cup B) \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the addition theorem of probability:<br/>\(P(A) + P(B) = P(A \cup B) + P(A \cap B)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the lower bound for \(P(A) + P(B)\):<br/>Since \(P(A \cup B) \ge \frac{3}{4}\) and \(P(A \cap B) \ge \frac{1}{8}\):<br/>\(P(A) + P(B) = P(A \cup B) + P(A \cap B) \ge \frac{3}{4} + \frac{1}{8} = \frac{7}{8}\)<br/>Find the upper bound for \(P(A) + P(B)\):<br/>Since \(P(A \cup B) \le 1\) and \(P(A \cap B) \le \frac{3}{8}\):<br/>\(P(A) + P(B) = P(A \cup B) + P(A \cap B) \le 1 + \frac{3}{8} = \frac{11}{8}\)<br/>To check whether \(P(A) \cdot P(B) \le \frac{3}{8}\) always holds, consider \(P(A) = P(B) = \frac{11}{16}\) with \(P(A \cap B) = \frac{3}{8}\) and \(P(A \cup B) = 1\); then \(P(A) \cdot P(B) = \frac{121}{256} &gt; \frac{96}{256} = \frac{3}{8}\), so \(P(A) \cdot P(B) \le \frac{3}{8}\) is not always true.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the inequalities that always hold are \(P(A) + P(B) \le \frac{11}{8}\) and \(P(A) + P(B) \ge \frac{7}{8}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(A) + P(B) \leq \frac{11}{8}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(P(A) \cdot P(B) \leq \frac{3}{8}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(A) + P(B) \geq \frac{7}{8}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>None of these</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q74 - Inequality between nth terms of AP GP HP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the first and the \((2n+1)^{\text{th}}\) terms of an AP, GP and HP are equal and their \(n^{\text{th}}\) terms are respectively \(a, b, c\), then always</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An AP, GP, and HP have the same first term \(A\) and the same \((2n + 1)\)-th term \(B\) (where \(n \ge 1\)). Their \(n\)-th terms are \(a, b, c\) respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(A, B &gt; 0\) so that all terms of the GP and HP are positive and well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For positive numbers \(A, B\) and non-negative weights \(w_1, w_2\) with \(w_1 + w_2 = 1\), the weighted AM–GM–HM inequality states:<br/>\(w_1 A + w_2 B \ge A^{w_1} B^{w_2} \ge \frac{1}{\frac{w_1}{A} + \frac{w_2}{B}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In each progression, the \((2n + 1)\)-th term is \(2n\) steps after the first term, and the \(n\)-th term is \(n - 1\) steps after the first term:<br/>- In the AP: \(a = A + \frac{n - 1}{2n}(B - A) = \frac{n + 1}{2n}A + \frac{n - 1}{2n}B\).<br/>- In the GP: \(b = A \left(\frac{B}{A}\right)^{\frac{n-1}{2n}} = A^{\frac{n+1}{2n}} B^{\frac{n-1}{2n}}\).<br/>- In the HP: \(\frac{1}{c} = \frac{n + 1}{2n}\left(\frac{1}{A}\right) + \frac{n - 1}{2n}\left(\frac{1}{B}\right)\).<br/>Setting \(w_1 = \frac{n + 1}{2n}\) and \(w_2 = \frac{n - 1}{2n}\) (note \(w_1 + w_2 = 1\) and \(w_1, w_2 \ge 0\)), \(a, b, c\) are precisely the weighted arithmetic, geometric, and harmonic means of \(A\) and \(B\).<br/>Therefore, \(a \ge b \ge c\) always holds.<br/>Note that \(b^2 = ac\) only holds in general when \(w_1 = w_2 = \frac{1}{2}\) (the middle \((n + 1)\)-th term), not for the \(n\)-th term when \(A \neq B\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For example, with \(n = 2\), \(A = 1\), and \(B = 16\): \(a = \frac{19}{4} = 4.75\), \(b = 2\), and \(c = \frac{64}{49} \approx 1.306\), so \(a \ge b \ge c\) holds while \(ac = \frac{304}{49} \neq 4 = b^2\). Thus, \(a \ge b \ge c\) is always true.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a = b = c\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a \geq b \geq c\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a + c = b\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(ac - b^2 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT3_Q75 - Points on line at given distance from another line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The coordinates of a point on the line \(x + y + 1 = 0\) which is at a distance \(\frac{1}{5}\) unit from the line \(3x + 4y + 2 = 0\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The point \(P(x, y)\) lies on the line \(x + y + 1 = 0\), and its perpendicular distance from the line \(3x + 4y + 2 = 0\) is \(\frac{1}{5}\) unit.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any point on \(x + y + 1 = 0\) can be parametrized as \((t, -1 - t)\) for \(t \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance from a point \((x_0, y_0)\) to the line \(Ax + By + C = 0\) is \(d = \frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x_0 = t\) and \(y_0 = -1 - t\) into the distance formula for \(3x + 4y + 2 = 0\):<br/>\(\frac{|3t + 4(-1 - t) + 2|}{\sqrt{3^2 + 4^2}} = \frac{1}{5}\)<br/>\(\frac{|3t - 4 - 4t + 2|}{5} = \frac{1}{5}\)<br/>\(|-t - 2| = 1 \implies |t + 2| = 1\)<br/>Thus \(t + 2 = 1\) or \(t + 2 = -1\), giving \(t = -1\) or \(t = -3\).<br/>Find the corresponding points \((t, -1 - t)\):<br/>- For \(t = -1\): \((-1, -1 - (-1)) = (-1, 0)\).<br/>- For \(t = -3\): \((-3, -1 - (-3)) = (-3, 2)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \((-3, 2)\) and \((-1, 0)\) satisfy \(x + y + 1 = 0\), and their distances to \(3x + 4y + 2 = 0\) are \(\frac{|-9 + 8 + 2|}{5} = \frac{1}{5}\) and \(\frac{|-3 + 0 + 2|}{5} = \frac{1}{5}\) respectively. Therefore, the coordinates are \((-3, 2)\) and \((-1, 0)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((2, -3)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((-3, 2)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((0, -1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((-1, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

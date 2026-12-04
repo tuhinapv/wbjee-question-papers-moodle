@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q12 - Length of chord intercepted by line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A line passes through the point \((-1, 1)\) and makes an angle \(\sin^{-1}\left(\frac{3}{5}\right)\) in the positive direction of \(x\)-axis. If this line meets the curve \(x^2 = 4y - 9\) at \(A\) and \(B\), then \(|AB|\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A straight line passes through the point \(P(-1, 1)\) and is inclined at an angle \(\theta = \sin^{-1}\left(\frac{3}{5}\right)\) with the positive direction of the \(x\)-axis. It intersects the parabola \(x^2 = 4y - 9\) at points \(A\) and \(B\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\theta = \sin^{-1}\left(\frac{3}{5}\right)\), \(\theta \in \left(0, \frac{\pi}{2}\right)\), so both \(\sin\theta\) and \(\cos\theta\) are positive. We use the parametric (symmetric) form of a straight line, where the parameter \(r\) represents the signed distance of any point on the line from \((-1, 1)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The parametric coordinates of a point at signed distance \(r\) from \((x_0, y_0)\) along a line making angle \(\theta\) with the positive \(x\)-axis are \(x = x_0 + r\cos\theta\) and \(y = y_0 + r\sin\theta\). The distance between two points corresponding to roots \(r_1\) and \(r_2\) is \(|r_1 - r_2| = \frac{\sqrt{B^2 - 4AC}}{|A|}\) for a quadratic equation \(Ar^2 + Br + C = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\sin\theta = \frac{3}{5}\) and \(\theta \in \left(0, \frac{\pi}{2}\right)\), we obtain \(\cos\theta = \sqrt{1 - \left(\frac{3}{5}\right)^2} = \frac{4}{5}\).<br/>Any point on the line is given by \(x = -1 + \frac{4}{5}r\) and \(y = 1 + \frac{3}{5}r\).<br/>Substituting these into the curve \(x^2 = 4y - 9\):<br/>\(\left(-1 + \frac{4}{5}r\right)^2 = 4\left(1 + \frac{3}{5}r\right) - 9\)<br/>\(1 - \frac{8}{5}r + \frac{16}{25}r^2 = \frac{12}{5}r - 5\)<br/>Multiplying throughout by \(25\):<br/>\(25 - 40r + 16r^2 = 60r - 125\)<br/>\(16r^2 - 100r + 150 = 0\)<br/>Dividing by \(2\):<br/>\(8r^2 - 50r + 75 = 0\)<br/>If \(r_1\) and \(r_2\) are the roots of this quadratic equation, then:<br/>\(|AB| = |r_1 - r_2| = \frac{\sqrt{(-50)^2 - 4(8)(75)}}{8} = \frac{\sqrt{2500 - 2400}}{8} = \frac{\sqrt{100}}{8} = \frac{10}{8} = \frac{5}{4}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The discriminant \(2500 - 2400 = 100 &gt; 0\), confirming two distinct real intersection points. The length \(|AB|\) is \(\frac{5}{4}\text{ unit}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4}{5}\) unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{4}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{5}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{3}\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q13 - Equation of common chord of circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two circles \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) and \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\) have a common chord \(PQ\). The equation of \(PQ\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two circles are given by \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) and \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\), and they intersect to form a common chord \(PQ\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(S_1 = 0\) represents a circle, \(p \neq 0\). Any point \((x, y)\) lying on both circles satisfies both \(S_1 = 0\) and \(S_2 = 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of the common chord of two intersecting circles is obtained by eliminating the \(x^2\) and \(y^2\) terms between their equations, which requires the coefficients of \(x^2\) and \(y^2\) in both equations to be equal before subtraction.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>In \(S_1\), the coefficients of \(x^2\) and \(y^2\) are \(p\). In \(S_2\), the coefficients of \(x^2\) and \(y^2\) are \(1\).<br/>Multiplying \(S_2\) by \(p\) gives:<br/>\(pS_2 = px^2 + py^2 + 2pgx + 2pfy + pd' = 0\).<br/>Subtracting \(pS_2\) from \(S_1\) eliminates the second-degree terms:<br/>\(S_1 - pS_2 = 2(g' - pg)x + 2(f' - pf)y + (d - pd') = 0\).<br/>This is a linear equation in \(x\) and \(y\) satisfied by both intersection points \(P\) and \(Q\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Because \(S_1 - pS_2 = 0\) is a first-degree equation passing through the common points \(P\) and \(Q\), it represents the common chord \(PQ\). Therefore, the equation of \(PQ\) is \(S_1 - pS_2 = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 - S_2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 + S_2 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(S_1 - pS_2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 + pS_2 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q14 - Locus of point with constant distance sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the sum of the distances of a point from two perpendicular lines in a plane is \(1\) unit, then its locus is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A variable point moves in a plane such that the sum of its perpendicular distances from two fixed perpendicular lines in that plane is equal to \(1\) unit.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Without loss of generality, choose the two perpendicular lines as the \(x\)-axis and \(y\)-axis of a Cartesian coordinate system, and let the moving point be \(P(x, y)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance of \(P(x, y)\) from the \(y\)-axis is \(|x|\) and from the \(x\)-axis is \(|y|\). The given condition translates to \(|x| + |y| = 1\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(|x| + |y| = 1\) in the four quadrants:<br/>In Quadrant I (\(x \ge 0, y \ge 0\)): \(x + y = 1\).<br/>In Quadrant II (\(x \le 0, y \ge 0\)): \(-x + y = 1\).<br/>In Quadrant III (\(x \le 0, y \le 0\)): \(-x - y = 1\).<br/>In Quadrant IV (\(x \ge 0, y \le 0\)): \(x - y = 1\).<br/>These four line segments connect the vertices \((1, 0)\), \((0, 1)\), \((-1, 0)\), and \((0, -1)\) in order.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Each side has length \(\sqrt{1^2 + 1^2} = \sqrt{2}\), and adjacent sides have slopes \(1\) and \(-1\), making every interior angle \(90^\circ\). Thus, the locus is a square.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a square</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two intersecting lines</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q15 - Locus of midpoint of chord to parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be a point on \((2, 0)\) and \(Q\) be a variable point on \((y - 6)^2 = 2(x - 4)\). Then the locus of mid-point of \(PQ\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P\) is fixed at \((2, 0)\), and \(Q\) is a variable point lying on the parabola \((y - 6)^2 = 2(x - 4)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the variable point be \(Q(x_1, y_1)\) and let the midpoint of segment \(PQ\) be \(M(h, k)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the midpoint formula, \(h = \frac{2 + x_1}{2}\) and \(k = \frac{0 + y_1}{2}\). Since \(Q(x_1, y_1)\) lies on the parabola, it satisfies \((y_1 - 6)^2 = 2(x_1 - 4)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Expressing \(x_1\) and \(y_1\) in terms of \(h\) and \(k\):<br/>\(x_1 = 2h - 2\) and \(y_1 = 2k\).<br/>Substituting these into the equation of the parabola:<br/>\((2k - 6)^2 = 2((2h - 2) - 4)\)<br/>\(4(k - 3)^2 = 2(2h - 6) = 4(h - 3)\)<br/>Dividing both sides by \(4\):<br/>\((k - 3)^2 = h - 3\)<br/>\(k^2 - 6k + 9 = h - 3\)<br/>\(k^2 - h - 6k + 12 = 0\).<br/>Replacing \((h, k)\) with \((x, y)\) gives the locus: \(y^2 - x - 6y + 12 = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(Q = (4, 6)\) on the parabola: the midpoint with \(P(2, 0)\) is \((3, 3)\). Substituting \((3, 3)\) into \(y^2 - x - 6y + 12 = 9 - 3 - 18 + 12 = 0\) confirms the equation. Thus, the locus is \(y^2 - x - 6y + 12 = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 + x + 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 - x + 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 + x - 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y^2 - x - 6y + 12 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q16 - Projection of perpendicular on parabola axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(AB\) is a chord of a parabola \(y^2 = 4ax\), \((a &gt; 0)\) with vertex \(A\). \(BC\) is drawn perpendicular to \(AB\) meeting the axis at \(C\). The projection of \(BC\) on the axis of the parabola is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(AB\) is a chord of the parabola \(y^2 = 4ax\) (\(a &gt; 0\)) where \(A\) is the vertex \((0, 0)\). Line \(BC\) is perpendicular to \(AB\) and meets the axis of the parabola (\(y = 0\)) at \(C\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the standard parametric representation of \(y^2 = 4ax\), let \(B = (at^2, 2at)\) where \(t \neq 0\) since \(B\) is distinct from vertex \(A\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the line joining \((x_1, y_1)\) and \((x_2, y_2)\) is \(\frac{y_2 - y_1}{x_2 - x_1}\). Two non-vertical lines with slopes \(m_1\) and \(m_2\) are perpendicular if \(m_1 m_2 = -1\). The projection of segment \(BC\) on the \(x\)-axis is \(|x_C - x_B|\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>The slope of chord \(AB\) is:<br/>\(m_{AB} = \frac{2at - 0}{at^2 - 0} = \frac{2}{t}\).<br/>Since \(BC \perp AB\), the slope of \(BC\) is:<br/>\(m_{BC} = -\frac{t}{2}\).<br/>The equation of line \(BC\) passing through \(B(at^2, 2at)\) is:<br/>\(y - 2at = -\frac{t}{2}(x - at^2)\).<br/>Point \(C\) lies on the axis \(y = 0\), so substituting \(y = 0\):<br/>\(-2at = -\frac{t}{2}(x_C - at^2)\)<br/>Since \(t \neq 0\), dividing by \(-\frac{t}{2}\) gives:<br/>\(4a = x_C - at^2 \implies x_C = at^2 + 4a\).<br/>The projection of \(BC\) on the axis of the parabola is:<br/>\(|x_C - x_B| = |(at^2 + 4a) - at^2| = 4a\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(4a\) is independent of \(t\) (the position of \(B\)) and is equal to the length of the latus rectum. Therefore, the projection of \(BC\) on the axis of the parabola is \(4a\text{ unit}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2a\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8a\) unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4a\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q17 - Intersection of normals to hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(3\sec\theta, 2\tan\theta)\) and \(Q(3\sec\phi, 2\tan\phi)\) be two points on \(\frac{x^2}{9} - \frac{y^2}{4} = 1\) such that \(\theta + \phi = \frac{\pi}{2}\), \(0 &lt; \theta, \phi &lt; \frac{\pi}{2}\). Then the ordinate of the point of intersection of the normals at \(P\) and \(Q\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(P(3\sec\theta, 2\tan\theta)\) and \(Q(3\sec\phi, 2\tan\phi)\) lie on the hyperbola \(\frac{x^2}{9} - \frac{y^2}{4} = 1\), with \(\theta + \phi = \frac{\pi}{2}\) and \(0 &lt; \theta, \phi &lt; \frac{\pi}{2}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing with \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), we have \(a = 3\) and \(b = 2\). For distinct points \(P\) and \(Q\), \(\theta \neq \phi\), so \(\cos\theta \neq \sin\theta\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of the normal to the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) at \((a\sec\alpha, b\tan\alpha)\) is:<br/>\(ax\cos\alpha + by\cot\alpha = a^2 + b^2\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(a^2 + b^2 = 9 + 4 = 13\).<br/>The normal at \(P\) is:<br/>\(3x\cos\theta + 2y\cot\theta = 13\) ... (1)<br/>The normal at \(Q\) is:<br/>\(3x\cos\phi + 2y\cot\phi = 13\).<br/>Using \(\phi = \frac{\pi}{2} - \theta\), we have \(\cos\phi = \sin\theta\) and \(\cot\phi = \tan\theta\), so the normal at \(Q\) becomes:<br/>\(3x\sin\theta + 2y\tan\theta = 13\) ... (2)<br/>To find the ordinate \(y\) of the intersection point, eliminate \(x\) by multiplying equation (1) by \(\sin\theta\) and equation (2) by \(\cos\theta\):<br/>\(3x\sin\theta\cos\theta + 2y\cos\theta = 13\sin\theta\)<br/>\(3x\sin\theta\cos\theta + 2y\sin\theta = 13\cos\theta\)<br/>Subtracting the second equation from the first:<br/>\(2y(\cos\theta - \sin\theta) = 13(\sin\theta - \cos\theta) = -13(\cos\theta - \sin\theta)\).<br/>Since \(\cos\theta - \sin\theta \neq 0\), dividing both sides by \(\cos\theta - \sin\theta\) gives:<br/>\(2y = -13 \implies y = -\frac{13}{2}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Taking the limit as \(\theta \to \frac{\pi}{4}\) also yields \(y = -\frac{13}{2}\) by symmetry. Thus, the ordinate of the point of intersection is \(-\frac{13}{2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{13}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{13}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{5}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q18 - Plane through intersection parallel to x-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation of the plane through the intersection of the planes \(x + y + z = 1\) and \(2x + 3y - z + 4 = 0\) and parallel to the \(x\)-axis is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two planes are given by \(P_1: x + y + z - 1 = 0\) and \(P_2: 2x + 3y - z + 4 = 0\). The required plane passes through their line of intersection and is parallel to the \(x\)-axis.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the equation of the required plane be \(P_1 + \lambda P_2 = 0\), where \(\lambda\) is a real scalar parameter.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The family of planes passing through the intersection of \(P_1 = 0\) and \(P_2 = 0\) is \(P_1 + \lambda P_2 = 0\). A plane \(Ax + By + Cz + D = 0\) is parallel to the \(x\)-axis (whose direction cosines are \((1, 0, 0)\)) if and only if its normal vector \((A, B, C)\) is perpendicular to \((1, 0, 0)\), meaning \(A = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Writing the family of planes:<br/>\((x + y + z - 1) + \lambda(2x + 3y - z + 4) = 0\)<br/>\((1 + 2\lambda)x + (1 + 3\lambda)y + (1 - \lambda)z + (-1 + 4\lambda) = 0\).<br/>Setting the coefficient of \(x\) to zero:<br/>\(1 + 2\lambda = 0 \implies \lambda = -\frac{1}{2}\).<br/>Substituting \(\lambda = -\frac{1}{2}\) back into the plane equation:<br/>\((1 - \frac{3}{2})y + (1 + \frac{1}{2})z + (-1 - 2) = 0\)<br/>\(-\frac{1}{2}y + \frac{3}{2}z - 3 = 0\).<br/>Multiplying both sides by \(-2\):<br/>\(y - 3z + 6 = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The equation \(y - 3z + 6 = 0\) has no \(x\) term, so it is parallel to the \(x\)-axis, and it equals \(-2P_1 + P_2 = 0\), confirming it passes through the intersection of \(P_1\) and \(P_2\). Thus, the required plane is \(y - 3z + 6 = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + 3z + 6 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + 3z - 6 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y - 3z + 6 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y - 3z - 6 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q19 - Intersection point of line and plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The line \(x - 2y + 4z + 4 = 0\), \(x + y + z - 8 = 0\) intersect the plane \(x - y + 2z + 1 = 0\) at the point</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The line is defined as the intersection of two planes \(x - 2y + 4z + 4 = 0\) and \(x + y + z - 8 = 0\). It intersects a third plane \(x - y + 2z + 1 = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The point of intersection \((x, y, z)\) must satisfy all three linear equations simultaneously.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We solve the system of three linear equations in three variables using elimination.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>The three equations are:<br/>(1) \(x - 2y + 4z = -4\)<br/>(2) \(x + y + z = 8\)<br/>(3) \(x - y + 2z = -1\)<br/>Adding equations (2) and (3) to eliminate \(y\):<br/>\(2x + 3z = 7\) ... (4)<br/>Multiplying equation (2) by \(2\) and adding to equation (1):<br/>\((2x + 2y + 2z) + (x - 2y + 4z) = 16 - 4\)<br/>\(3x + 6z = 12 \implies x + 2z = 4 \implies x = 4 - 2z\) ... (5)<br/>Substituting \(x = 4 - 2z\) into equation (4):<br/>\(2(4 - 2z) + 3z = 7 \implies 8 - z = 7 \implies z = 1\).<br/>Then from equation (5):<br/>\(x = 4 - 2(1) = 2\).<br/>Substituting \(x = 2\) and \(z = 1\) into equation (2):<br/>\(2 + y + 1 = 8 \implies y = 5\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Verifying \((2, 5, 1)\) in all three equations:<br/>\(2 - 2(5) + 4(1) + 4 = 2 - 10 + 4 + 4 = 0\);<br/>\(2 + 5 + 1 - 8 = 0\);<br/>\(2 - 5 + 2(1) + 1 = 0\).<br/>Thus, the point of intersection is \((2, 5, 1)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-2, 5, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2, -5, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2, 5, -1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2, 5, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q20 - Chord of ellipse subtending right angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(AB\) is a variable chord of the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\). If \(AB\) subtends a right angle at the origin \(O\), then \(\frac{1}{OA^2} + \frac{1}{OB^2}\) equals to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(AB\) is a variable chord of the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) such that \(\angle AOB = 90^\circ\), where \(O(0, 0)\) is the origin.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use polar coordinates centered at the origin \(O\). Let \(OA = r_1\) and \(OB = r_2\), and let \(OA\) make an angle \(\theta\) with the positive \(x\)-axis. Since \(OB \perp OA\), \(OB\) makes an angle \(\theta + \frac{\pi}{2}\) with the positive \(x\)-axis.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In polar form, \(x = r\cos\alpha\) and \(y = r\sin\alpha\). Since both \(A\) and \(B\) lie on the ellipse, their coordinates satisfy \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>The coordinates of \(A\) are \((r_1\cos\theta, r_1\sin\theta)\). Substituting into the ellipse equation:<br/>\(\frac{r_1^2\cos^2\theta}{a^2} + \frac{r_1^2\sin^2\theta}{b^2} = 1 \implies \frac{1}{r_1^2} = \frac{\cos^2\theta}{a^2} + \frac{\sin^2\theta}{b^2}\).<br/>The coordinates of \(B\) are \(\left(r_2\cos\left(\theta + \frac{\pi}{2}\right), r_2\sin\left(\theta + \frac{\pi}{2}\right)\right) = (-r_2\sin\theta, r_2\cos\theta)\). Substituting into the ellipse equation:<br/>\(\frac{r_2^2\sin^2\theta}{a^2} + \frac{r_2^2\cos^2\theta}{b^2} = 1 \implies \frac{1}{r_2^2} = \frac{\sin^2\theta}{a^2} + \frac{\cos^2\theta}{b^2}\).<br/>Adding the two expressions:<br/>\(\frac{1}{OA^2} + \frac{1}{OB^2} = \frac{1}{r_1^2} + \frac{1}{r_2^2} = \frac{\cos^2\theta + \sin^2\theta}{a^2} + \frac{\sin^2\theta + \cos^2\theta}{b^2} = \frac{1}{a^2} + \frac{1}{b^2}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking the special case where \(OA\) is along the \(x\)-axis and \(OB\) is along the \(y\)-axis gives \(OA = a\) and \(OB = b\), so \(\frac{1}{OA^2} + \frac{1}{OB^2} = \frac{1}{a^2} + \frac{1}{b^2}\). Thus, the value is \(\frac{1}{a^2} + \frac{1}{b^2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{a^2} + \frac{1}{b^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{a^2} - \frac{1}{b^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a^2 + b^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a^2 - b^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q21 - Continuity of piecewise function at zero</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The values of \(a, b, c\) for which the function \(f(x) = \begin{cases} \frac{\sin(a+1)x + \sin x}{x}, &amp; x &lt; 0 \\ c, &amp; x = 0 \\ \frac{(x+bx^2)^{1/2} - x^{1/2}}{bx^{1/2}}, &amp; x &gt; 0 \end{cases}\) is continuous at \(x = 0\), are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The piecewise function \(f(x)\) is defined for \(x &lt; 0\), \(x = 0\), and \(x &gt; 0\), and is given to be continuous at \(x = 0\). Notice that for \(x &gt; 0\) to be well-defined in the denominator, \(b \neq 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x &gt; 0\), \(x^{1/2} = \sqrt{x} &gt; 0\), and \(b \in \mathbb{R} - \{0\}\) so that division by \(b\) is valid.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f(x)\) is continuous at \(x = 0\) if and only if \(\lim_{x \to 0^-} f(x) = \lim_{x \to 0^+} f(x) = f(0)\). Also, \(\lim_{x \to 0} \frac{\sin(kx)}{x} = k\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the left-hand limit:<br/>\(\lim_{x \to 0^-} f(x) = \lim_{x \to 0^-} \left(\frac{\sin(a+1)x}{x} + \frac{\sin x}{x}\right) = (a + 1) + 1 = a + 2\).<br/>Evaluating the right-hand limit:<br/>\(\lim_{x \to 0^+} f(x) = \lim_{x \to 0^+} \frac{(x + bx^2)^{1/2} - x^{1/2}}{bx^{1/2}} = \lim_{x \to 0^+} \frac{x^{1/2}(1 + bx)^{1/2} - x^{1/2}}{bx^{1/2}} = \lim_{x \to 0^+} \frac{\sqrt{1 + bx} - 1}{b} = \frac{\sqrt{1 + 0} - 1}{b} = 0\) (for any \(b \neq 0\)).<br/>The value of the function at \(x = 0\) is \(f(0) = c\).<br/>Equating the left-hand limit, right-hand limit, and \(f(0)\):<br/>\(a + 2 = 0 = c \implies a = -2, c = 0\), with \(b \in \mathbb{R} - \{0\}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = -2\), \(c = 0\), and any non-zero real \(b\), both one-sided limits equal \(0 = f(0)\). Thus, \(a = -2, b \in \mathbb{R} - \{0\}, c = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = \frac{3}{2}, b = -\frac{3}{2}, c = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = -\frac{3}{2}, c = \frac{3}{2}, b\) is arbitrary non-zero real number.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = -\frac{5}{2}, b = -\frac{3}{2}, c = \frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a = -2, b \in \mathbb{R} - \{0\}, c = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q22 - Differentiability of polynomial in modulus</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = a_0 + a_1 |x| + a_2 |x|^2 + a_3 |x|^3\), where \(a_0, a_1, a_2, a_3\) are real constants. Then \(f(x)\) is differentiable at \(x = 0\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = a_0 + a_1 |x| + a_2 |x|^2 + a_3 |x|^3\), where \(a_0, a_1, a_2, a_3 \in \mathbb{R}\). We need the condition under which \(f(x)\) is differentiable at \(x = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x &gt; 0\), \(|x| = x\), and for \(x &lt; 0\), \(|x| = -x\). Note that \(f(0) = a_0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f(x)\) is differentiable at \(x = 0\) if and only if the right-hand derivative \(f'(0^+) = \lim_{h \to 0^+} \frac{f(h) - f(0)}{h}\) and the left-hand derivative \(f'(0^-) = \lim_{h \to 0^-} \frac{f(h) - f(0)}{h}\) both exist finitely and are equal.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the right-hand derivative at \(x = 0\):<br/>\(f'(0^+) = \lim_{h \to 0^+} \frac{(a_0 + a_1 h + a_2 h^2 + a_3 h^3) - a_0}{h} = \lim_{h \to 0^+} (a_1 + a_2 h + a_3 h^2) = a_1\).<br/>Computing the left-hand derivative at \(x = 0\):<br/>\(f'(0^-) = \lim_{h \to 0^-} \frac{(a_0 - a_1 h + a_2 h^2 - a_3 h^3) - a_0}{h} = \lim_{h \to 0^-} (-a_1 + a_2 h - a_3 h^2) = -a_1\).<br/>For differentiability at \(x = 0\), we require \(f'(0^+) = f'(0^-)\):<br/>\(a_1 = -a_1 \implies 2a_1 = 0 \implies a_1 = 0\).<br/>There is no restriction on \(a_0, a_2,\) or \(a_3\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(|x|^2 = x^2\) and \(|x|^3\) are both differentiable at \(x = 0\) with derivative \(0\), only the \(|x|\) term can cause a sharp corner at \(x = 0\). Hence, \(f(x)\) is differentiable at \(x = 0\) only if \(a_1 = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>whatever be \(a_0, a_1, a_2, a_3\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>for no values of \(a_0, a_1, a_2, a_3\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>only if \(a_1 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>only if \(a_1 = 0, a_3 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q23 - Second order derivative differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = e^{\tan^{-1} x}\) then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the function \(y = e^{\tan^{-1} x}\), where \(y_1 = \frac{dy}{dx}\) and \(y_2 = \frac{d^2y}{dx^2}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(y\) is twice differentiable for all \(x \in \mathbb{R}\) since \(\tan^{-1} x\) and the exponential function are smooth everywhere.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the chain rule, \(\frac{d}{dx}\left(e^{u(x)}\right) = e^{u(x)} u'(x)\), and \(\frac{d}{dx}(\tan^{-1} x) = \frac{1}{1 + x^2}\). Also apply the product rule for the second differentiation.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y = e^{\tan^{-1} x}\) with respect to \(x\):<br/>\(y_1 = e^{\tan^{-1} x} \cdot \frac{1}{1 + x^2} = \frac{y}{1 + x^2}\).<br/>Multiplying both sides by \((1 + x^2)\):<br/>\((1 + x^2)y_1 = y\).<br/>Differentiating both sides again with respect to \(x\):<br/>\((1 + x^2)y_2 + (2x)y_1 = y_1\)<br/>\((1 + x^2)y_2 + (2x - 1)y_1 = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(y(0) = 1\), \(y_1(0) = 1\), and \(y_2(0) = 1\), which gives \((1 + 0)(1) + (0 - 1)(1) = 0\). Thus, \((1 + x^2)y_2 + (2x - 1)y_1 = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((1 + x^2)y_2 + (2x - 1)y_1 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1 + x^2)y_2 + 2xy = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1 - x^2)y_2 - y_1 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1 + x^2)y_2 + 3xy_1 + 4y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q24 - Domain of logarithmic square root function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Domain of \(y = \sqrt{\log_{10} \frac{3x - x^2}{2}}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the real domain of the function \(y = \sqrt{\log_{10} \frac{3x - x^2}{2}}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(y\) to be a real-valued function, the expression inside the square root must be non-negative, and the argument of the logarithm must be strictly positive.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since the base of the logarithm is \(10 &gt; 1\), \(\log_{10} u \ge 0 \iff u \ge 10^0 = 1\). Note that \(u \ge 1\) automatically ensures \(u &gt; 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the square root condition:<br/>\(\log_{10} \left(\frac{3x - x^2}{2}\right) \ge 0\)<br/>\(\frac{3x - x^2}{2} \ge 10^0 = 1\)<br/>\(3x - x^2 \ge 2\)<br/>\(x^2 - 3x + 2 \le 0\)<br/>\((x - 1)(x - 2) \le 0\)<br/>Solving this quadratic inequality gives \(1 \le x \le 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For \(x \in [1, 2]\), \(\frac{3x - x^2}{2} \ge 1 &gt; 0\), so the logarithm is well-defined and non-negative. At \(x = 1\) and \(x = 2\), \(\log_{10}(1) = 0\), so \(y = 0\). Thus, the domain is \(1 \leq x \leq 2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x &lt; 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 &lt; x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 \leq x \leq 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 &lt; x &lt; 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

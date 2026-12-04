@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q69 - Equivalence properties of trigonometric relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any two real numbers \(\theta\) and \(\varphi\), we define \(\theta R\varphi\) if and only if \(\sec^2\theta - \tan^2\varphi = 1\). The relation \(R\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a binary relation \(R\) defined on real numbers (where \(\sec\theta\) and \(\tan\varphi\) are defined) by \(\theta R \varphi \iff \sec^2\theta - \tan^2\varphi = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We test the three properties of an equivalence relation: reflexivity, symmetry, and transitivity.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the fundamental Pythagorean trigonometric identity \(\sec^2 x - \tan^2 x = 1\), or equivalently \(\sec^2 x = 1 + \tan^2 x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Reflexivity:</strong> For any \(\theta\), \(\sec^2\theta - \tan^2\theta = 1\) holds identically, so \(\theta R \theta\). Thus, \(R\) is reflexive.<br/>2. <strong>Symmetry:</strong> Suppose \(\theta R \varphi\), so \(\sec^2\theta - \tan^2\varphi = 1\). Substituting \(\sec^2\theta = 1 + \tan^2\theta\) and \(\tan^2\varphi = \sec^2\varphi - 1\):<br/>\[(1 + \tan^2\theta) - (\sec^2\varphi - 1) = 1 \implies \sec^2\varphi - \tan^2\theta = 1\]<br/>Hence \(\varphi R \theta\), so \(R\) is symmetric.<br/>3. <strong>Transitivity:</strong> Suppose \(\theta R \varphi\) and \(\varphi R \psi\). Then:<br/>\[\sec^2\theta - \tan^2\varphi = 1 \implies \tan^2\theta = \tan^2\varphi\]<br/>\[\sec^2\varphi - \tan^2\psi = 1 \implies \tan^2\varphi = \tan^2\psi\]<br/>Therefore \(\tan^2\theta = \tan^2\psi\), which gives \(\sec^2\theta - \tan^2\psi = 1 + \tan^2\theta - \tan^2\psi = 1\), so \(\theta R \psi\). Thus, \(R\) is transitive.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(R\) is reflexive, symmetric, and transitive, \(R\) is an equivalence relation.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>reflexive but not transitive</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>symmetric but not reflexive</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>both reflexive and symmetric but not transitive</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:sets-and-relations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q70 - Minimum value of exponential trigonometric sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The minimum value of \(2^{\sin x} + 2^{\cos x}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the global minimum value of \(f(x) = 2^{\sin x} + 2^{\cos x}\) for \(x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(2^u &gt; 0\) for all real \(u\), both terms \(2^{\sin x}\) and \(2^{\cos x}\) are strictly positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the AM-GM inequality for two positive numbers \(a\) and \(b\), \(\frac{a + b}{2} \ge \sqrt{ab}\), with equality when \(a = b\). Also, for any \(x \in \mathbb{R}\), \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right) \ge -\sqrt{2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the AM-GM inequality to \(2^{\sin x}\) and \(2^{\cos x}\):<br/>\[\frac{2^{\sin x} + 2^{\cos x}}{2} \ge \sqrt{2^{\sin x} \cdot 2^{\cos x}} = 2^{\frac{\sin x + \cos x}{2}}\]<br/>Multiplying by \(2\):<br/>\[2^{\sin x} + 2^{\cos x} \ge 2 \cdot 2^{\frac{\sin x + \cos x}{2}} = 2^{1 + \frac{\sin x + \cos x}{2}}\]<br/>Since the minimum value of \(\sin x + \cos x\) is \(-\sqrt{2}\), we obtain:<br/>\[2^{\sin x} + 2^{\cos x} \ge 2^{1 - \frac{\sqrt{2}}{2}} = 2^{1 - 1/\sqrt{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(x = \frac{5\pi}{4}\), \(\sin x = \cos x = -\frac{1}{\sqrt{2}}\), so both the AM-GM equality condition and the minimum of \(\sin x + \cos x\) are achieved simultaneously. Therefore, the minimum value is \(2^{1-1/\sqrt{2}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2^{1-1/\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2^{1+1/\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2^{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q71 - Equivalence relation on 3x3 real matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>We define a binary relation \(\sim\) on the set of all \(3 \times 3\) real matrices as \(A \sim B\) if and only if there exist invertible matrices \(P\) and \(Q\) such that \(B = PAQ^{-1}\). The binary relation \(\sim\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>On the set of all \(3 \times 3\) real matrices, \(A \sim B\) is defined by the existence of invertible \(3 \times 3\) matrices \(P\) and \(Q\) such that \(B = PAQ^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The identity matrix \(I\) is invertible, the inverse of an invertible matrix is invertible, and the product of two invertible matrices is invertible.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A binary relation is an equivalence relation if it is reflexive, symmetric, and transitive.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Reflexivity:</strong> Choosing \(P = I\) and \(Q = I\), we have \(A = IAI^{-1}\), so \(A \sim A\).<br/>2. <strong>Symmetry:</strong> If \(A \sim B\), then \(B = PAQ^{-1}\) for some invertible \(P, Q\). Multiplying on the left by \(P^{-1}\) and on the right by \(Q\) gives \(A = P^{-1}BQ = P^{-1}B(Q^{-1})^{-1}\). Since \(P^{-1}\) and \(Q^{-1}\) are invertible, \(B \sim A\).<br/>3. <strong>Transitivity:</strong> If \(A \sim B\) and \(B \sim C\), then \(B = P_1AQ_1^{-1}\) and \(C = P_2BQ_2^{-1}\) for invertible \(P_1, Q_1, P_2, Q_2\). Substituting gives:<br/>\[C = P_2(P_1AQ_1^{-1})Q_2^{-1} = (P_2P_1)A(Q_2Q_1)^{-1}\]<br/>Since \(P_2P_1\) and \(Q_2Q_1\) are invertible, \(A \sim C\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(\sim\) satisfies reflexivity, symmetry, and transitivity, it is an equivalence relation.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>neither reflexive nor symmetric</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>reflexive and symmetric but not transitive</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>symmetric and transitive but not reflexive</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q72 - Geometric sum involving non-real cube roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta\) denote the cube roots of unity other than \(1\) and \(\alpha \neq \beta\). Let</p><p>\[s = \sum_{n=0}^{302} (-1)^n \left(\frac{\alpha}{\beta}\right)^n.\]</p><p>Then the value of \(s\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are the two distinct non-real cube roots of unity (\(\omega\) and \(\omega^2\) in either order), and \(s = \sum_{n=0}^{302} (-1)^n \left(\frac{\alpha}{\beta}\right)^n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\omega\) satisfies \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of a finite geometric series with first term \(1\) and common ratio \(r \neq 1\) is \(\sum_{n=0}^{N} r^n = \frac{1 - r^{N+1}}{1 - r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\{\alpha, \beta\} = \{\omega, \omega^2\}\), the ratio \(\frac{\alpha}{\beta}\) is either \(\frac{\omega}{\omega^2} = \omega^2\) or \(\frac{\omega^2}{\omega} = \omega\).<br/>Let \(r = -\frac{\alpha}{\beta}\), so \(r = -\omega\) or \(r = -\omega^2\). The sum has \(303\) terms (\(n = 0\) to \(302\)):<br/>\[s = \frac{1 - r^{303}}{1 - r}\]<br/>Since \(303 = 3 \times 101\) is odd and a multiple of \(3\), we have \((-\omega)^{303} = -(\omega^3)^{101} = -1\) and \((-\omega^2)^{303} = -(\omega^6)^{101} = -1\).<br/>Thus \(1 - r^{303} = 1 - (-1) = 2\), and:<br/>- Case 1 (\(r = -\omega\)): \(s = \frac{2}{1 + \omega} = \frac{2}{-\omega^2} = -2\omega\).<br/>- Case 2 (\(r = -\omega^2\)): \(s = \frac{2}{1 + \omega^2} = \frac{2}{-\omega} = -2\omega^2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>In both cases, \(s\) equals either \(-2\omega\) or \(-2\omega^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>either \(-2\omega\) or \(-2\omega^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>either \(-2\omega\) or \(2\omega^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>either \(2\omega\) or \(-2\omega^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>either \(2\omega\) or \(2\omega^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q73 - Limit of nth term of factorial series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(t_n\) denote the \(n\)th term of the infinite series \(\frac{1}{1!} + \frac{10}{2!} + \frac{21}{3!} + \frac{34}{4!} + \frac{49}{5!} + \cdots\).</p><p>Then \(\lim_{n \to \infty} t_n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the infinite series \(\frac{1}{1!} + \frac{10}{2!} + \frac{21}{3!} + \frac{34}{4!} + \frac{49}{5!} + \cdots\) with \(n\)-th term \(t_n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n \ge 1\) is a positive integer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The numerators \(a_n\) have constant second differences (\(10-1=9, 21-10=11, 34-21=13, 49-34=15\), difference \(2\)), so \(a_n\) is a quadratic polynomial in \(n\). Also, for any polynomial \(P(n)\), \(\lim_{n \to \infty} \frac{P(n)}{n!} = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Writing \(a_n = n^2 + bn + c\):<br/>From \(a_1 = 1 \implies 1 + b + c = 1 \implies b + c = 0\), and \(a_2 = 10 \implies 4 + 2b + c = 10 \implies 2b + c = 6\).<br/>Subtracting gives \(b = 6\) and \(c = -6\), so \(a_n = n^2 + 6n - 6\).<br/>Thus:<br/>\[t_n = \frac{n^2 + 6n - 6}{n!}\]<br/>For \(n \ge 3\):<br/>\[0 &lt; t_n = \frac{n^2 + 6n - 6}{n(n-1)(n-2)!} \le \frac{n^2 + 6n}{n(n-1)(n-2)!}\]<br/>As \(n \to \infty\), \(\frac{n^2 + 6n}{n(n-1)} \to 1\) and \(\frac{1}{(n-2)!} \to 0\), so \(\lim_{n \to \infty} t_n = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(n!\) grows faster than any polynomial in \(n\), the \(n\)-th term approaches \(0\). Therefore, \(\lim_{n \to \infty} t_n = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(e\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(e^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q74 - Comparing velocities at midpoint and half time</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle starting from a point \(A\) and moving with a positive constant acceleration along a straight line reaches another point \(B\) in time \(T\). Suppose that the initial velocity of the particle is \(u &gt; 0\) and \(P\) is the midpoint of the line \(AB\). If the velocity of the particle at point \(P\) is \(v_1\) and if the velocity at time \(\frac{T}{2}\) is \(v_2\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle moves along a straight line from \(A\) to \(B\) in time \(T\) with initial velocity \(u &gt; 0\) and constant acceleration \(a &gt; 0\). \(P\) is the spatial midpoint of \(AB\), \(v_1\) is the velocity at \(P\), and \(v_2\) is the velocity at time \(t = \frac{T}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion is along the positive direction, so \(u &gt; 0\), \(a &gt; 0\), \(v_1 &gt; 0\), and \(v_2 &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The kinematic equations for constant acceleration \(a\) are:<br/>\[s = ut + \frac{1}{2}at^2, \quad v = u + at, \quad v^2 = u^2 + 2as\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The total distance \(AB\) is \(S = uT + \frac{1}{2}aT^2\).<br/>At the midpoint \(P\) (distance \(\frac{S}{2}\)):<br/>\[v_1^2 = u^2 + 2a\left(\frac{S}{2}\right) = u^2 + aS = u^2 + auT + \frac{1}{2}a^2T^2\]<br/>At time \(t = \frac{T}{2}\):<br/>\[v_2 = u + a\left(\frac{T}{2}\right) \implies v_2^2 = u^2 + auT + \frac{1}{4}a^2T^2\]<br/>Subtracting \(v_2^2\) from \(v_1^2\):<br/>\[v_1^2 - v_2^2 = \frac{1}{4}a^2T^2 &gt; 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(v_1^2 &gt; v_2^2\) and both velocities are positive, we conclude \(v_1 &gt; v_2\) (physically, since the particle speeds up, it covers less than half the distance in the first half of the time, so it reaches \(P\) after \(\frac{T}{2}\)).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_1 = v_2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(v_1 &gt; v_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_1 &lt; v_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_1 = \frac{1}{2} v_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:kinematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q75 - Probability of a full house in poker</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A poker hand consists of \(5\) cards drawn at random from a well-shuffled pack of \(52\) cards. Then the probability that a poker hand consists of a pair and a triple of equal face values (for example, \(2\) sevens and \(3\) kings or \(2\) aces and \(3\) queens, etc.) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(5\) cards are drawn at random from a standard \(52\)-card deck. We need the probability of getting \(3\) cards of one rank and \(2\) cards of another rank.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(\binom{52}{5}\) possible \(5\)-card hands are equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The deck has \(13\) ranks, each with \(4\) suits. Probability is the ratio of favourable combinations to total combinations \(\binom{52}{5}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Counting the number of favourable hands:<br/>1. Choose the rank for the triple: \(\binom{13}{1} = 13\) ways.<br/>2. Choose \(3\) cards from the \(4\) cards of that rank: \(\binom{4}{3} = 4\) ways.<br/>3. Choose the rank for the pair from the remaining \(12\) ranks: \(\binom{12}{1} = 12\) ways.<br/>4. Choose \(2\) cards from the \(4\) cards of that rank: \(\binom{4}{2} = 6\) ways.<br/>Total favourable hands \(= 13 \times 4 \times 12 \times 6 = 3744\).<br/>Total \(5\)-card hands:<br/>\[\binom{52}{5} = \frac{52 \times 51 \times 50 \times 49 \times 48}{120} = 52 \times 51 \times 5 \times 49 \times 4\]<br/>Computing the probability:<br/>\[P = \frac{13 \times 4 \times 12 \times 6}{52 \times 51 \times 5 \times 49 \times 4} = \frac{12 \times 6}{51 \times 5 \times 49 \times 4} = \frac{18}{51 \times 5 \times 49} = \frac{6}{17 \times 5 \times 49} = \frac{6}{4165}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(17 \times 5 \times 49 = 85 \times 49 = 4165\). Therefore, the required probability is \(\frac{6}{4165}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{6}{4165}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{23}{4165}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1797}{4165}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{4165}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q76 - Superposition of solutions of linear homogeneous ODE</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(u(x)\) and \(v(x)\) are two independent solutions of the differential equation</p><p>\[\frac{d^2y}{dx^2} + b \frac{dy}{dx} + cy = 0,\]</p><p>then additional solution(s) of the given differential equation is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(u(x)\) and \(v(x)\) are two linearly independent solutions of the second-order linear homogeneous differential equation \(\frac{d^2y}{dx^2} + b\frac{dy}{dx} + cy = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(L[y] = y'' + by' + cy\) denote the linear differential operator, so \(L[u] = 0\) and \(L[v] = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Superposition Principle for linear homogeneous differential equations, any linear combination \(y = A u(x) + B v(x)\) (for constants \(A, B\)) is also a solution, because \(L[Au + Bv] = A\,L[u] + B\,L[v] = 0\). Conversely, products \(u(x)v(x)\) and quotients \(u(x)/v(x)\) are not solutions in general.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. \(y = 5u(x) + 8v(x)\) is a linear combination with \(A = 5, B = 8\), so it is a solution.<br/>2. \(y = c_1\{u(x) - v(x)\} + c_2 v(x) = c_1 u(x) + (c_2 - c_1) v(x)\) is also a linear combination with \(A = c_1, B = c_2 - c_1\), so it is a solution.<br/>3. \(y = c_1 u(x)v(x) + c_2 u(x)/v(x)\) and \(y = u(x)v(x)\) involve nonlinear products/quotients of \(u(x)\) and \(v(x)\), which do not satisfy \(L[y] = 0\) in general (for example, for \(y'' + y = 0\) with \(u = \cos x, v = \sin x\), \(uv = \frac{1}{2}\sin 2x\) satisfies \(y'' + 4y = 0 \neq y'' + y = 0\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the additional solutions are \(y = 5u(x) + 8v(x)\) and \(y = c_1\{u(x) - v(x)\} + c_2 v(x)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y = 5u(x) + 8v(x)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y = c_1 \{u(x) - v(x)\} + c_2 v(x)\), \(c_1\) and \(c_2\) are arbitrary constants</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(y = c_1 u(x) v(x) + c_2 u(x) / v(x)\), \(c_1\) and \(c_2\) are arbitrary constants</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(y = u(x) v(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q77 - Angle of intersection between floor curve and circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The angle of intersection between the curves \(y = [|\sin x| + |\cos x|]\) and \(x^2 + y^2 = 10\), where \([x]\) denotes the greatest integer \(\leq x\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two curves: \(y = [|\sin x| + |\cos x|]\) and \(x^2 + y^2 = 10\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \([u]\) denotes the greatest integer \(\le u\). The angle of intersection between two curves at a common point is the angle between their tangents at that point.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Squaring \(|\sin x| + |\cos x|\) gives \(1 + |\sin 2x| \in [1, 2]\), so \(1 \le |\sin x| + |\cos x| \le \sqrt{2} &lt; 2\).<br/>The tangent of the angle \(\theta\) between two lines with slopes \(m_1\) and \(m_2\) is \(\tan\theta = \frac{m_2 - m_1}{1 + m_1 m_2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(1 \le |\sin x| + |\cos x| \le \sqrt{2} &lt; 2\) for all \(x \in \mathbb{R}\), its greatest integer is identically \(1\):<br/>\[y = [|\sin x| + |\cos x|] = 1\]<br/>Finding the points of intersection with \(x^2 + y^2 = 10\):<br/>\[x^2 + 1^2 = 10 \implies x^2 = 9 \implies x = \pm 3\]<br/>So the intersection points are \((3, 1)\) and \((-3, 1)\).<br/>The slope of the line \(y = 1\) is \(m_1 = 0\).<br/>Differentiating \(x^2 + y^2 = 10\) implicitly: \(2x + 2y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{y}\).<br/>- At \((-3, 1)\): \(m_2 = 3\), giving \(\tan\theta = 3 \implies \theta = \tan^{-1} 3\).<br/>- At \((3, 1)\): \(m_2 = -3\), giving \(\tan\theta = -3 \implies \theta = \tan^{-1}(-3)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\tan^{-1} 3\) (acute angle) and \(\tan^{-1}(-3)\) (directed/obtuse representation) represent the angle of intersection at the two symmetric intersection points. Therefore, both \(\tan^{-1} 3\) and \(\tan^{-1}(-3)\) are correct.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\tan^{-1} 3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\tan^{-1}(-3)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\tan^{-1}\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\tan^{-1}(1/\sqrt{3})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q78 - Continuity and differentiability of piecewise integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \begin{cases} \int_0^x |1-t|\,dt, &amp; x &gt; 1 \\ x - \frac{1}{2}, &amp; x \leq 1 \end{cases}\).</p><p>Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the piecewise function \(f(x) = \int_0^x |1 - t|\,dt\) for \(x &gt; 1\), and \(f(x) = x - \frac{1}{2}\) for \(x \le 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(t \in [0, 1]\), \(|1 - t| = 1 - t\); for \(t &gt; 1\), \(|1 - t| = t - 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f(x)\) is continuous at \(x = 1\) if \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)\), and differentiable at \(x = 1\) if it is continuous at \(x = 1\) and \(f'(1^-) = f'(1^+)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(f(x)\) explicitly for \(x &gt; 1\):<br/>\[f(x) = \int_0^1 (1 - t)\,dt + \int_1^x (t - 1)\,dt = \left[t - \frac{t^2}{2}\right]_0^1 + \left[\frac{t^2}{2} - t\right]_1^x = \frac{1}{2} + \left(\frac{x^2}{2} - x\right) - \left(-\frac{1}{2}\right) = \frac{x^2}{2} - x + 1\]<br/>Checking continuity at \(x = 1\):<br/>\[f(1^-) = f(1) = 1 - \frac{1}{2} = \frac{1}{2}\]<br/>\[f(1^+) = \lim_{x \to 1^+} \left(\frac{x^2}{2} - x + 1\right) = \frac{1}{2} - 1 + 1 = \frac{1}{2}\]<br/>Since \(f(1^-) = f(1^+) = f(1)\), \(f(x)\) is continuous at \(x = 1\).<br/>Checking differentiability at \(x = 1\):<br/>- For \(x &lt; 1\), \(f'(x) = 1 \implies f'(1^-) = 1\).<br/>- For \(x &gt; 1\), \(f'(x) = x - 1 \implies f'(1^+) = 0\).<br/>Since \(f'(1^-) \neq f'(1^+)\), \(f(x)\) is not differentiable at \(x = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(f(x)\) is continuous at \(x = 1\) and \(f(x)\) is not differentiable at \(x = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) is continuous at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x)\) is not continuous at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x)\) is differentiable at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) is not differentiable at \(x = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q79 - Circle bisecting three given circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the circle \(x^2 + y^2 + 2gx + 2fy + c = 0\) cuts the three circles \(x^2 + y^2 - 5 = 0\), \(x^2 + y^2 - 8x - 6y + 10 = 0\) and \(x^2 + y^2 - 4x + 2y - 2 = 0\) at the extremities of their diameters, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circle \(S: x^2 + y^2 + 2gx + 2fy + c = 0\) bisects the circumferences of three circles:<br/>\(S_1: x^2 + y^2 - 5 = 0\), \(S_2: x^2 + y^2 - 8x - 6y + 10 = 0\), and \(S_3: x^2 + y^2 - 4x + 2y - 2 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A circle \(S\) cuts a circle \(S_i\) at the extremities of a diameter of \(S_i\) if and only if their common chord \(S - S_i = 0\) passes through the centre of \(S_i\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(S_i: x^2 + y^2 + 2g_i x + 2f_i y + c_i = 0\) with centre \((-g_i, -f_i)\), the common chord \(2(g - g_i)x + 2(f - f_i)y + (c - c_i) = 0\) passes through \((-g_i, -f_i)\) when:<br/>\[2(g - g_i)(-g_i) + 2(f - f_i)(-f_i) + (c - c_i) = 0\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(S_1\), centre is \((0, 0)\) and \(c_1 = -5\):<br/>\[0 + 0 + c - (-5) = 0 \implies c = -5\]<br/>2. For \(S_2\), centre is \((4, 3)\) and \(c_2 = 10\):<br/>\[2(g + 4)(4) + 2(f + 3)(3) + (-5 - 10) = 0 \implies 8g + 6f + 35 = 0\]<br/>3. For \(S_3\), centre is \((2, -1)\) and \(c_3 = -2\):<br/>\[2(g + 2)(2) + 2(f - 1)(-1) + (-5 + 2) = 0 \implies 4g - 2f + 7 = 0\]<br/>From the third equation, \(2f = 4g + 7\), so \(6f = 12g + 21\). Substituting into the second equation:<br/>\[8g + (12g + 21) + 35 = 0 \implies 20g = -56 \implies g = -\frac{14}{5}\]<br/>Then \(2f = 4\left(-\frac{14}{5}\right) + 7 = -\frac{21}{5} \implies f = -\frac{21}{10}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the relations:<br/>- \(c = -5\) holds.<br/>- \(fg = \left(-\frac{21}{10}\right)\left(-\frac{14}{5}\right) = \frac{147}{25}\) holds.<br/>- \(g + 2f = -\frac{14}{5} - \frac{21}{5} = -7 \neq -3 = c + 2\).<br/>- \(4f = -\frac{42}{5}\) and \(3g = -\frac{42}{5}\), so \(4f = 3g\) holds.<br/>Therefore, \(c = -5\), \(fg = 147/25\), and \(4f = 3g\) are all correct.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(c = -5\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(fg = 147/25\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(g + 2f = c + 2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(4f = 3g\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q80 - Bounds on intersection probability of two events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For two events \(A\) and \(B\), let \(P(A) = 0.7\) and \(P(B) = 0.6\). The necessarily false statement(s) is/are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two events \(A\) and \(B\) with \(P(A) = 0.7\) and \(P(B) = 0.6\), and we need to identify which values of \(P(A \cap B)\) are impossible (necessarily false).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any event \(E\) in a probability space, \(0 \le P(E) \le 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Since \(A \cap B \subseteq A\) and \(A \cap B \subseteq B\), we have \(P(A \cap B) \le \min\{P(A), P(B)\}\).<br/>2. By the addition rule, \(P(A \cup B) = P(A) + P(B) - P(A \cap B) \le 1\), which gives \(P(A \cap B) \ge P(A) + P(B) - 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the upper bound:<br/>\[P(A \cap B) \le \min\{0.7, 0.6\} = 0.6\]<br/>Computing the lower bound:<br/>\[P(A \cap B) \ge 0.7 + 0.6 - 1 = 0.3\]<br/>Thus, any valid probability \(P(A \cap B)\) must lie in the closed interval \([0.3, 0.6]\).<br/>Checking the given values:<br/>- \(0.35 \in [0.3, 0.6]\) (possible)<br/>- \(0.45 \in [0.3, 0.6]\) (possible)<br/>- \(0.65 &gt; 0.6\) (impossible)<br/>- \(0.28 &lt; 0.3\) (impossible)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(P(A \cap B)\) cannot exceed \(0.6\) or be less than \(0.3\), the necessarily false statements are \(P(A \cap B) = 0.65\) and \(P(A \cap B) = 0.28\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(P(A \cap B) = 0.35\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(P(A \cap B) = 0.45\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(A \cap B) = 0.65\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(A \cap B) = 0.28\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

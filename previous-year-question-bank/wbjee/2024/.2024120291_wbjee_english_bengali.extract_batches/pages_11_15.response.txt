@@ -1,0 +1,819 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q27 - Real solutions of exponential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(2^x + 5^x = 3^x + 4^x\) has</p><hr/><p>\(2^x + 5^x = 3^x + 4^x\) সমীকরণটির</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the exponential equation \(2^x + 5^x = 3^x + 4^x\) for real \(x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rearrange the equation as \(5^x - 4^x = 3^x - 2^x\). For any fixed real \(x\), define the function \(\phi(t) = (t + 1)^x - t^x\) for \(t &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. By direct substitution, \(x = 0\) gives \(1 + 1 = 1 + 1\) and \(x = 1\) gives \(2 + 5 = 3 + 4\), so both are solutions.<br/>2. Mean Value Theorem / monotonicity of \(\phi(t)\): \(\phi'(t) = x\left[(t + 1)^{x - 1} - t^{x - 1}\right]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The given equation is equivalent to \(\phi(4) = \phi(2)\).<br/>Consider the three cases for \(x \notin \{0, 1\}\):<br/>- If \(x &gt; 1\): since \(x - 1 &gt; 0\), \((t + 1)^{x - 1} &gt; t^{x - 1}\) for all \(t &gt; 0\). Multiplying by \(x &gt; 0\) gives \(\phi'(t) &gt; 0\), so \(\phi(t)\) is strictly increasing and \(\phi(4) &gt; \phi(2)\).<br/>- If \(0 &lt; x &lt; 1\): since \(x - 1 &lt; 0\), \((t + 1)^{x - 1} &lt; t^{x - 1}\) for all \(t &gt; 0\). Multiplying by \(x &gt; 0\) gives \(\phi'(t) &lt; 0\), so \(\phi(t)\) is strictly decreasing and \(\phi(4) &lt; \phi(2)\).<br/>- If \(x &lt; 0\): since \(x - 1 &lt; 0\), \((t + 1)^{x - 1} &lt; t^{x - 1}\) for all \(t &gt; 0\). Multiplying by \(x &lt; 0\) gives \(\phi'(t) &gt; 0\), so \(\phi(t)\) is strictly increasing and \(\phi(4) &gt; \phi(2)\).<br/>Thus, no \(x \notin \{0, 1\}\) satisfies \(\phi(4) = \phi(2)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The only real solutions are \(x = 0\) and \(x = 1\). Therefore, the equation has only one non-zero real solution.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>বাস্তব সংখ্যা \(x\)-এর জন্য প্রদত্ত সূচকীয় সমীকরণটি হল \(2^x + 5^x = 3^x + 4^x\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমীকরণটিকে \(5^x - 4^x = 3^x - 2^x\) আকারে সাজানো হল। যেকোনো নির্দিষ্ট বাস্তব \(x\)-এর জন্য \(t &gt; 0\)-তে \(\phi(t) = (t + 1)^x - t^x\) অপেক্ষকটি সংজ্ঞাত করা হল।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. সরাসরি মান বসিয়ে দেখা যায় \(x = 0\) (\(1 + 1 = 1 + 1\)) এবং \(x = 1\) (\(2 + 5 = 3 + 4\)) সমীকরণটিকে সিদ্ধ করে।<br/>২. \(\phi(t)\)-এর একদিষ্টতা: \(\phi'(t) = x\left[(t + 1)^{x - 1} - t^{x - 1}\right]\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণটি \(\phi(4) = \phi(2)\)-এর সমতুল্য।<br/>\(x \notin \{0, 1\}\)-এর জন্য তিনটি ক্ষেত্র বিবেচনা করি:<br/>- \(x &gt; 1\) হলে: \(x - 1 &gt; 0\), তাই সকল \(t &gt; 0\)-এর জন্য \((t + 1)^{x - 1} &gt; t^{x - 1}\)। \(x &gt; 0\) দ্বারা গুণ করলে \(\phi'(t) &gt; 0\), অর্থাৎ \(\phi(t)\) যথার্থ ক্রমবর্ধমান এবং \(\phi(4) &gt; \phi(2)\)।<br/>- \(0 &lt; x &lt; 1\) হলে: \(x - 1 &lt; 0\), তাই সকল \(t &gt; 0\)-এর জন্য \((t + 1)^{x - 1} &lt; t^{x - 1}\)। \(x &gt; 0\) দ্বারা গুণ করলে \(\phi'(t) &lt; 0\), অর্থাৎ \(\phi(t)\) যথার্থ ক্রমহ্রাসমান এবং \(\phi(4) &lt; \phi(2)\)।<br/>- \(x &lt; 0\) হলে: \(x - 1 &lt; 0\), তাই সকল \(t &gt; 0\)-এর জন্য \((t + 1)^{x - 1} &lt; t^{x - 1}\)। \(x &lt; 0\) দ্বারা গুণ করলে \(\phi'(t) &gt; 0\), অর্থাৎ \(\phi(t)\) যথার্থ ক্রমবর্ধমান এবং \(\phi(4) &gt; \phi(2)\)।<br/>সুতরাং \(x \notin \{0, 1\}\)-এর কোনো মান \(\phi(4) = \phi(2)\)-কে সিদ্ধ করে না।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>একমাত্র বাস্তব সমাধান দুটি হল \(x = 0\) এবং \(x = 1\)। অতএব, সমীকরণটির একটিমাত্র অশূন্য বাস্তব সমাধান আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no real solution</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>only one non-zero real solution</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinitely many solutions</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>only three non-negative real solutions</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:monotonicity</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q28 - Existence of root using Rolles theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f(x) = (x - 2) \log_e x\). Then the equation \(x \log_e x = 2 - x\)</p><hr/><p>\(f(x) = (x - 2) \log_e x\) অপেক্ষকটি বিবেচনা কর। সেক্ষেত্রে \(x \log_e x = 2 - x\) সমীকরণটির</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = (x - 2) \log_e x\) and the equation \(x \log_e x = 2 - x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Consider the closed interval \([1, 2]\), on which \(\log_e x\) is well-defined, continuous, and differentiable.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rolle's Theorem: If a function \(f\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(f(a) = f(b)\), then there exists at least one \(c \in (a, b)\) such that \(f'(c) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate \(f(x)\) at the endpoints \(x = 1\) and \(x = 2\):
+\[f(1) = (1 - 2)\log_e 1 = (-1)(0) = 0\]
+\[f(2) = (2 - 2)\log_e 2 = 0\]
+Since \(f(x) = (x - 2)\log_e x\) is continuous on \([1, 2]\), differentiable on \((1, 2)\), and \(f(1) = f(2) = 0\), by Rolle's Theorem there exists at least one \(c \in (1, 2)\) such that \(f'(c) = 0\).<br/>Differentiating \(f(x)\):
+\[f'(x) = (1)\log_e x + (x - 2)\frac{1}{x} = \frac{x\log_e x + x - 2}{x}\]
+Setting \(f'(c) = 0\) (with \(c \in (1, 2)\), so \(c \neq 0\)):
+\[c\log_e c + c - 2 = 0 \implies c\log_e c = 2 - c\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, \(g(x) = x\log_e x + x - 2\) has \(g(1) = -1 &lt; 0\) and \(g(2) = 2\log_e 2 &gt; 0\), confirming a root in \((1, 2)\). Thus, the equation has at least one root in \((1, 2)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(f(x) = (x - 2) \log_e x\) অপেক্ষক এবং \(x \log_e x = 2 - x\) সমীকরণটি দেওয়া আছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\([1, 2]\) বদ্ধ ব্যবধিটি বিবেচনা করি, যেখানে \(\log_e x\) সুসংজ্ঞাত, সন্তত এবং অবকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>রোলের উপপাদ্য (Rolle's Theorem): যদি কোনো অপেক্ষক \(f\), \([a, b]\)-তে সন্তত, \((a, b)\)-তে অবকলনযোগ্য এবং \(f(a) = f(b)\) হয়, তবে \((a, b)\)-তে অন্তত একটি বিন্দু \(c\) থাকবে যেখানে \(f'(c) = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 1\) এবং \(x = 2\) প্রান্তবিন্দুতে \(f(x)\)-এর মান নির্ণয় করি:
+\[f(1) = (1 - 2)\log_e 1 = (-1)(0) = 0\]
+\[f(2) = (2 - 2)\log_e 2 = 0\]
+যেহেতু \(f(x)\), \([1, 2]\)-তে সন্তত, \((1, 2)\)-তে অবকলনযোগ্য এবং \(f(1) = f(2) = 0\), তাই রোলের উপপাদ্য অনুসারে \((1, 2)\)-তে অন্তত একটি \(c\) আছে যার জন্য \(f'(c) = 0\)।<br/>\(f(x)\)-কে অবকলন করে পাই:
+\[f'(x) = \log_e x + \frac{x - 2}{x} = \frac{x\log_e x + x - 2}{x}\]
+\(f'(c) = 0\) বসালে (\(c \neq 0\)):
+\[c\log_e c + c - 2 = 0 \implies c\log_e c = 2 - c\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বিকল্পভাবে, \(g(x) = x\log_e x + x - 2\)-এর ক্ষেত্রে \(g(1) = -1 &lt; 0\) এবং \(g(2) = 2\log_e 2 &gt; 0\), যা \((1, 2)\)-তে একটি বীজের অস্তিত্ব নিশ্চিত করে। সুতরাং, সমীকরণটির \((1, 2)\)-তে কমপক্ষে একটি বাস্তব বীজ আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>has at least one root in \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>has no root in \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is not at all solvable</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>has infinitely many roots in \((-2, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:rolles-theorem</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q29 - Trigonometric limit involving quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\alpha, \beta\) are the roots of the equation \(ax^2 + bx + c = 0\) then
+\[\lim_{x \to \beta} \frac{1 - \cos(ax^2 + bx + c)}{(x - \beta)^2} \text{ is}\]</p><hr/><p>\(ax^2 + bx + c = 0\) সমীকরণের বীজদ্বয় \(\alpha\) ও \(\beta\) হলে \(\lim_{x \to \beta} \frac{1 - \cos(ax^2 + bx + c)}{(x - \beta)^2}\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are the roots of \(ax^2 + bx + c = 0\) (\(a \neq 0\)). We need to evaluate \(\lim_{x \to \beta} \frac{1 - \cos(ax^2 + bx + c)}{(x - \beta)^2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to \beta\), \(ax^2 + bx + c \to 0\), so the limit is of the indeterminate form \(\frac{0}{0}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Factorization of quadratic: \(ax^2 + bx + c = a(x - \alpha)(x - \beta)\).<br/>2. Half-angle identity: \(1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)\).<br/>3. Standard limit: \(\lim_{u \to 0} \frac{\sin u}{u} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(ax^2 + bx + c = a(x - \alpha)(x - \beta)\) and apply \(1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)\):
+\[\lim_{x \to \beta} \frac{1 - \cos(a(x - \alpha)(x - \beta))}{(x - \beta)^2} = \lim_{x \to \beta} \frac{2\sin^2\left(\frac{a(x - \alpha)(x - \beta)}{2}\right)}{(x - \beta)^2}\]
+Multiply and divide by \(\frac{a^2(x - \alpha)^2}{4}\):
+\[= \lim_{x \to \beta} 2 \left[\frac{\sin\left(\frac{a(x - \alpha)(x - \beta)}{2}\right)}{\frac{a(x - \alpha)(x - \beta)}{2}}\right]^2 \cdot \frac{a^2(x - \alpha)^2}{4}\]
+Taking the limit as \(x \to \beta\):
+\[= 2 \cdot (1)^2 \cdot \frac{a^2(\beta - \alpha)^2}{4} = \frac{a^2}{2}(\alpha - \beta)^2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(\alpha = \beta\), the numerator behaves as \(1 - \cos(a(x-\beta)^2) \approx \frac{a^2}{2}(x-\beta)^4\), so the limit is \(0\), matching \(\frac{a^2}{2}(\alpha - \beta)^2 = 0\). Thus, the value of the limit is \(\frac{a^2}{2}(\alpha - \beta)^2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(ax^2 + bx + c = 0\) (\(a \neq 0\)) সমীকরণের বীজদ্বয় \(\alpha\) এবং \(\beta\)। আমাদের \(\lim_{x \to \beta} \frac{1 - \cos(ax^2 + bx + c)}{(x - \beta)^2}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x \to \beta\) হলে \(ax^2 + bx + c \to 0\), তাই সীমাটি \(\frac{0}{0}\) অনির্ণেয় আকারের।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. দ্বিঘাত রাশির উৎপাদক বিশ্লেষণ: \(ax^2 + bx + c = a(x - \alpha)(x - \beta)\)।<br/>২. অর্ধকোণের সূত্র: \(1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)\)।<br/>৩. আদর্শ সীমা: \(\lim_{u \to 0} \frac{\sin u}{u} = 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(ax^2 + bx + c = a(x - \alpha)(x - \beta)\) এবং \(1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)\) ব্যবহার করে পাই:
+\[\lim_{x \to \beta} \frac{1 - \cos(a(x - \alpha)(x - \beta))}{(x - \beta)^2} = \lim_{x \to \beta} \frac{2\sin^2\left(\frac{a(x - \alpha)(x - \beta)}{2}\right)}{(x - \beta)^2}\]
+লব ও হরকে \(\frac{a^2(x - \alpha)^2}{4}\) দ্বারা সাজিয়ে পাই:
+\[= \lim_{x \to \beta} 2 \left[\frac{\sin\left(\frac{a(x - \alpha)(x - \beta)}{2}\right)}{\frac{a(x - \alpha)(x - \beta)}{2}}\right]^2 \cdot \frac{a^2(x - \alpha)^2}{4}\]
+\(x \to \beta\) বসিয়ে পাই:
+\[= 2 \cdot (1)^2 \cdot \frac{a^2(\beta - \alpha)^2}{4} = \frac{a^2}{2}(\alpha - \beta)^2\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\alpha = \beta\) হলে সীমাটির মান \(0\) হয়, যা \(\frac{a^2}{2}(\alpha - \beta)^2 = 0\)-এর সাথে মিলে যায়। সুতরাং, সীমাটির মান \(\frac{a^2}{2}(\alpha - \beta)^2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((\alpha - \beta)^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}(\alpha - \beta)^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{a^2}{4}(\alpha - \beta)^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{a^2}{2}(\alpha - \beta)^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometric-limits</text></tag>
+      <tag><text>chapter:limits-and-continuity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q30 - Ratio of definite integrals using King property</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = \frac{e^x}{1 + e^x}\), \(I_1 = \int_{f(-a)}^{f(a)} x g(x(1 - x)) \, dx\) and \(I_2 = \int_{f(-a)}^{f(a)} g(x(1 - x)) \, dx\), then the value of \(\frac{I_2}{I_1}\) is</p><hr/><p>যদি \(f(x) = \frac{e^x}{1 + e^x}\), \(I_1 = \int_{f(-a)}^{f(a)} x g(x(1 - x)) \, dx\) এবং \(I_2 = \int_{f(-a)}^{f(a)} g(x(1 - x)) \, dx\) সেক্ষেত্রে \(\frac{I_2}{I_1}\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{e^x}{1 + e^x}\), \(I_1 = \int_{f(-a)}^{f(a)} x g(x(1 - x)) \, dx\), and \(I_2 = \int_{f(-a)}^{f(a)} g(x(1 - x)) \, dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(g\) is integrable on the interval and \(I_1 \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>King's property of definite integrals:
+\[\int_{A}^{B} h(x) \, dx = \int_{A}^{B} h(A + B - x) \, dx\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the sum of the limits of integration:
+\[A + B = f(-a) + f(a) = \frac{e^{-a}}{1 + e^{-a}} + \frac{e^a}{1 + e^a} = \frac{1}{e^a + 1} + \frac{e^a}{1 + e^a} = 1\]
+Apply King's property to \(I_1\) by replacing \(x\) with \(1 - x\):
+\[I_1 = \int_{f(-a)}^{f(a)} (1 - x) g((1 - x)(1 - (1 - x))) \, dx\]
+\[I_1 = \int_{f(-a)}^{f(a)} (1 - x) g(x(1 - x)) \, dx\]
+\[I_1 = \int_{f(-a)}^{f(a)} g(x(1 - x)) \, dx - \int_{f(-a)}^{f(a)} x g(x(1 - x)) \, dx = I_2 - I_1\]
+Therefore:
+\[2I_1 = I_2 \implies \frac{I_2}{I_1} = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(g(t) = 1\), \(I_1 = \int_{f(-a)}^{f(a)} x \, dx = \frac{f(a)^2 - f(-a)^2}{2} = \frac{f(a) - f(-a)}{2}\) (since \(f(a) + f(-a) = 1\)), and \(I_2 = f(a) - f(-a)\), giving \(\frac{I_2}{I_1} = 2\). Thus, \(\frac{I_2}{I_1} = 2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(f(x) = \frac{e^x}{1 + e^x}\), \(I_1 = \int_{f(-a)}^{f(a)} x g(x(1 - x)) \, dx\) এবং \(I_2 = \int_{f(-a)}^{f(a)} g(x(1 - x)) \, dx\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(g\) প্রদত্ত ব্যবধিতে সমাকলনযোগ্য এবং \(I_1 \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নির্দিষ্ট সমাকলের ধর্ম:
+\[\int_{A}^{B} h(x) \, dx = \int_{A}^{B} h(A + B - x) \, dx\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে সমাকলের সীমাদ্বয়ের যোগফল নির্ণয় করি:
+\[A + B = f(-a) + f(a) = \frac{e^{-a}}{1 + e^{-a}} + \frac{e^a}{1 + e^a} = \frac{1}{e^a + 1} + \frac{e^a}{1 + e^a} = 1\]
+\(I_1\)-এ \(x\)-এর পরিবর্তে \(1 - x\) বসিয়ে পাই:
+\[I_1 = \int_{f(-a)}^{f(a)} (1 - x) g((1 - x)(1 - (1 - x))) \, dx\]
+\[I_1 = \int_{f(-a)}^{f(a)} (1 - x) g(x(1 - x)) \, dx\]
+\[I_1 = \int_{f(-a)}^{f(a)} g(x(1 - x)) \, dx - \int_{f(-a)}^{f(a)} x g(x(1 - x)) \, dx = I_2 - I_1\]
+অতএব:
+\[2I_1 = I_2 \implies \frac{I_2}{I_1} = 2\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(g(t) = 1\) বসালে \(I_1 = \frac{f(a) - f(-a)}{2}\) এবং \(I_2 = f(a) - f(-a)\), অর্থাৎ \(\frac{I_2}{I_1} = 2\)। সুতরাং, \(\frac{I_2}{I_1} = 2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-3</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:properties-of-definite-integrals</text></tag>
+      <tag><text>chapter:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q31 - Limit of definite integral using LHopital rule</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \to \mathbb{R}\) be a differentiable function and \(f(1) = 4\). Then the value of \(\lim_{x \to 1} \int_4^{f(x)} \frac{2t}{x - 1} \, dt\), if \(f'(1) = 2\) is</p><hr/><p>\(f : \mathbb{R} \to \mathbb{R}\) অবকলনযোগ্য অপেক্ষক দেওয়া আছে এবং \(f(1) = 4\)। যদি \(f'(1) = 2\) হয়, তবে \(\lim_{x \to 1} \int_4^{f(x)} \frac{2t}{x - 1} \, dt\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) is differentiable with \(f(1) = 4\) and \(f'(1) = 2\). We need to evaluate \(\lim_{x \to 1} \int_4^{f(x)} \frac{2t}{x - 1} \, dt\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the integration variable is \(t\), the factor \(\frac{1}{x - 1}\) is constant with respect to \(t\) and can be factored out of the integral.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Fundamental Theorem of Calculus: \(\int_4^{f(x)} 2t \, dt = \left[t^2\right]_4^{f(x)} = (f(x))^2 - 16\).<br/>2. Definition of derivative / L'Hôpital's rule.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the limit as:
+\[L = \lim_{x \to 1} \frac{\int_4^{f(x)} 2t \, dt}{x - 1} = \lim_{x \to 1} \frac{(f(x))^2 - 16}{x - 1}\]
+Since \(f(1) = 4\), the numerator approaches \(4^2 - 16 = 0\) and the denominator approaches \(0\) as \(x \to 1\), giving a \(\frac{0}{0}\) indeterminate form.<br/>Applying L'Hôpital's rule (differentiating numerator and denominator with respect to \(x\)):
+\[L = \lim_{x \to 1} \frac{2f(x)f'(x)}{1} = 2f(1)f'(1)\]
+Substitute \(f(1) = 4\) and \(f'(1) = 2\):
+\[L = 2(4)(2) = 16\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using Leibniz's rule directly on \(\int_4^{f(x)} 2t \, dt\) gives derivative \(2f(x)f'(x)\), which at \(x = 1\) is \(2(4)(2) = 16\). Thus, the value of the limit is \(16\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) একটি অবকলনযোগ্য অপেক্ষক যেখানে \(f(1) = 4\) এবং \(f'(1) = 2\)। \(\lim_{x \to 1} \int_4^{f(x)} \frac{2t}{x - 1} \, dt\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু সমাকলের চলরাশি \(t\), তাই \(\frac{1}{x - 1}\) অংশটিকে সমাকলের বাইরে আনা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. ক্যালকুলাসের মৌলিক উপপাদ্য: \(\int_4^{f(x)} 2t \, dt = \left[t^2\right]_4^{f(x)} = (f(x))^2 - 16\)।<br/>২. ল'হপিটাল (L'Hôpital) নিয়ম।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সীমাটিকে নিম্নলিখিতভাবে লেখা যায়:
+\[L = \lim_{x \to 1} \frac{\int_4^{f(x)} 2t \, dt}{x - 1} = \lim_{x \to 1} \frac{(f(x))^2 - 16}{x - 1}\]
+যেহেতু \(f(1) = 4\), \(x \to 1\) হলে এটি \(\frac{0}{0}\) অনির্ণেয় আকার ধারণ করে।<br/>ল'হপিটাল নিয়ম প্রয়োগ করে পাই:
+\[L = \lim_{x \to 1} \frac{2f(x)f'(x)}{1} = 2f(1)f'(1)\]
+\(f(1) = 4\) এবং \(f'(1) = 2\) বসিয়ে পাই:
+\[L = 2(4)(2) = 16\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>লাইবনিৎস নিয়মের সাহায্যেও \(2f(1)f'(1) = 16\) পাওয়া যায়। সুতরাং, সীমাটির মান \(16\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>16</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>8</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:leibniz-rule</text></tag>
+      <tag><text>chapter:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q32 - Indefinite integral by substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\int \frac{\log_e (x + \sqrt{1 + x^2})}{\sqrt{1 + x^2}} \, dx = f(g(x)) + c\) then</p><hr/><p>যদি \(\int \frac{\log_e (x + \sqrt{1 + x^2})}{\sqrt{1 + x^2}} \, dx = f(g(x)) + c\) হয় তাহলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the indefinite integral \(I = \int \frac{\log_e (x + \sqrt{1 + x^2})}{\sqrt{1 + x^2}} \, dx\) and express it in the form \(f(g(x)) + c\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x \in \mathbb{R}\), so \(x + \sqrt{1 + x^2} &gt; 0\) and the logarithm is well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Derivative of \(\log_e(x + \sqrt{1 + x^2})\):
+\[\frac{d}{dx}\left[\log_e\left(x + \sqrt{1 + x^2}\right)\right] = \frac{1}{\sqrt{1 + x^2}}\]
+2. Power rule of integration: \(\int u \, du = \frac{u^2}{2} + c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = \log_e\left(x + \sqrt{1 + x^2}\right)\).<br/>Differentiating with respect to \(x\):
+\[\frac{du}{dx} = \frac{1}{x + \sqrt{1 + x^2}} \left(1 + \frac{2x}{2\sqrt{1 + x^2}}\right) = \frac{1}{x + \sqrt{1 + x^2}} \left(\frac{\sqrt{1 + x^2} + x}{\sqrt{1 + x^2}}\right) = \frac{1}{\sqrt{1 + x^2}}\]
+Thus, \(du = \frac{dx}{\sqrt{1 + x^2}}\).<br/>Substituting into the integral:
+\[I = \int u \, du = \frac{u^2}{2} + c = \frac{1}{2}\left[\log_e\left(x + \sqrt{1 + x^2}\right)\right]^2 + c\]
+Comparing with \(f(g(x)) + c\), we obtain:
+\[f(x) = \frac{x^2}{2}, \quad g(x) = \log_e\left(x + \sqrt{1 + x^2}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{1}{2}[\log_e(x + \sqrt{1 + x^2})]^2\) yields \(\frac{\log_e(x + \sqrt{1 + x^2})}{\sqrt{1 + x^2}}\). Thus, \(f(x) = \frac{x^2}{2}\) and \(g(x) = \log_e(x + \sqrt{1 + x^2})\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(I = \int \frac{\log_e (x + \sqrt{1 + x^2})}{\sqrt{1 + x^2}} \, dx\) সমাকলটি নির্ণয় করে \(f(g(x)) + c\) আকারে প্রকাশ করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেকোনো বাস্তব \(x\)-এর জন্য \(x + \sqrt{1 + x^2} &gt; 0\), তাই লগারিদম সুসংজ্ঞাত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{d}{dx}\left[\log_e\left(x + \sqrt{1 + x^2}\right)\right] = \frac{1}{\sqrt{1 + x^2}}\)<br/>২. সমাকলের ঘাত সূত্র: \(\int u \, du = \frac{u^2}{2} + c\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(u = \log_e\left(x + \sqrt{1 + x^2}\right)\)।<br/>\(x\)-এর সাপেক্ষে অবকলন করে পাই:
+\[\frac{du}{dx} = \frac{1}{x + \sqrt{1 + x^2}} \left(1 + \frac{x}{\sqrt{1 + x^2}}\right) = \frac{1}{\sqrt{1 + x^2}}\]
+অতএব, \(du = \frac{dx}{\sqrt{1 + x^2}}\)।<br/>সমাকলে বসিয়ে পাই:
+\[I = \int u \, du = \frac{u^2}{2} + c = \frac{1}{2}\left[\log_e\left(x + \sqrt{1 + x^2}\right)\right]^2 + c\]
+\(f(g(x)) + c\)-এর সাথে তুলনা করে পাই:
+\[f(x) = \frac{x^2}{2}, \quad g(x) = \log_e\left(x + \sqrt{1 + x^2}\right)\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{1}{2}[\log_e(x + \sqrt{1 + x^2})]^2\)-কে অবকলন করলে প্রদত্ত সমাকল্য ফিরে পাওয়া যায়। সুতরাং, \(f(x) = \frac{x^2}{2}\) এবং \(g(x) = \log_e(x + \sqrt{1 + x^2})\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x) = \frac{x^2}{2}\), \(g(x) = \log_e (x + \sqrt{1 + x^2})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \log_e (x + \sqrt{1 + x^2})\), \(g(x) = \frac{x^2}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = x^2\), \(g(x) = \log_e (x + \sqrt{1 + x^2})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \log_e (x - \sqrt{1 + x^2})\), \(g(x) = x^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integration-by-substitution</text></tag>
+      <tag><text>chapter:indefinite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q33 - Definite integral using symmetry about pi by 2</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any integer \(n\), \(\int_0^\pi e^{\cos^2 x} \cdot \cos^3 (2n + 1) x \, dx\) has the value</p><hr/><p>যে কোন পূর্ণসংখ্যা \(n\)-এর জন্য \(\int_0^\pi e^{\cos^2 x} \cdot \cos^3 (2n + 1) x \, dx\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(I = \int_0^\pi e^{\cos^2 x} \cos^3((2n + 1)x) \, dx\), where \(n\) is any integer.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(n\) is an integer, \(2n + 1\) is an odd integer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Definite integral property: \(\int_0^a h(x) \, dx = \int_0^a h(a - x) \, dx\).<br/>2. For any odd integer \(m = 2n + 1\), \(\cos(m\pi - m x) = \cos(m\pi)\cos(mx) = -\cos(mx)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Replacing \(x\) by \(\pi - x\) in the integral \(I\):
+\[I = \int_0^\pi e^{\cos^2(\pi - x)} \cos^3\left((2n + 1)(\pi - x)\right) dx\]
+Since \(\cos(\pi - x) = -\cos x\), we have \(\cos^2(\pi - x) = \cos^2 x\).<br/>Also, since \(2n + 1\) is odd:
+\[\cos\left((2n + 1)\pi - (2n + 1)x\right) = -\cos\left((2n + 1)x\right)\]
+Cubing both sides:
+\[\cos^3\left((2n + 1)(\pi - x)\right) = -\cos^3\left((2n + 1)x\right)\]
+Therefore:
+\[I = -\int_0^\pi e^{\cos^2 x} \cos^3\left((2n + 1)x\right) dx = -I\]
+\[2I = 0 \implies I = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The integrand is odd with respect to \(x = \frac{\pi}{2}\), so the integral over \([0, \pi]\) vanishes. Thus, the value of the integral is \(0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>যেকোনো পূর্ণসংখ্যা \(n\)-এর জন্য \(I = \int_0^\pi e^{\cos^2 x} \cos^3((2n + 1)x) \, dx\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(n\) একটি পূর্ণসংখ্যা, তাই \(2n + 1\) একটি বিজোড় পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. নির্দিষ্ট সমাকলের ধর্ম: \(\int_0^a h(x) \, dx = \int_0^a h(a - x) \, dx\)।<br/>২. যেকোনো বিজোড় পূর্ণসংখ্যা \(m = 2n + 1\)-এর জন্য \(\cos(m\pi - mx) = -\cos(mx)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(I\)-তে \(x\)-এর পরিবর্তে \(\pi - x\) বসিয়ে পাই:
+\[I = \int_0^\pi e^{\cos^2(\pi - x)} \cos^3\left((2n + 1)(\pi - x)\right) dx\]
+যেহেতু \(\cos(\pi - x) = -\cos x\), তাই \(\cos^2(\pi - x) = \cos^2 x\)।<br/>আবার, \(2n + 1\) বিজোড় হওয়ায়:
+\[\cos\left((2n + 1)\pi - (2n + 1)x\right) = -\cos\left((2n + 1)x\right)\]
+উভয় পক্ষের ঘন করে পাই:
+\[\cos^3\left((2n + 1)(\pi - x)\right) = -\cos^3\left((2n + 1)x\right)\]
+অতএব:
+\[I = -\int_0^\pi e^{\cos^2 x} \cos^3\left((2n + 1)x\right) dx = -I\]
+\[2I = 0 \implies I = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমাকল্যটি \(x = \frac{\pi}{2}\)-এর সাপেক্ষে অযুগ্ম হওয়ায় \([0, \pi]\) ব্যবধিতে সমাকলের মান শূন্য। সুতরাং, সমাকলটির মান \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3\pi}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:properties-of-definite-integrals</text></tag>
+      <tag><text>chapter:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q34 - Linear first-order differential equation with limit condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a differentiable function with \(\lim_{x \to \infty} f(x) = 0\). If \(y' + yf'(x) - f(x)f'(x) = 0\), \(\lim_{x \to \infty} y(x) = 0\) then</p><hr/><p>মনে কর \(f\) একটি অবকলনযোগ্য অপেক্ষক, \(\lim_{x \to \infty} f(x) = 0\)। যদি \(y' + yf'(x) - f(x)f'(x) = 0\), \(\lim_{x \to \infty} y(x) = 0\) হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the first-order differential equation \(y' + f'(x)y = f(x)f'(x)\) along with the asymptotic conditions \(\lim_{x \to \infty} f(x) = 0\) and \(\lim_{x \to \infty} y(x) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The equation is a first-order linear differential equation in \(y\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution is \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF}) \, dx + C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(P(x) = f'(x)\), so the integrating factor is:
+\[\text{IF} = e^{\int f'(x)\,dx} = e^{f(x)}\]
+Multiplying the differential equation by \(e^{f(x)}\):
+\[\frac{d}{dx}\left(y e^{f(x)}\right) = f(x) f'(x) e^{f(x)}\]
+Integrating both sides with respect to \(x\) (let \(u = f(x)\), so \(du = f'(x)\,dx\)):
+\[y e^{f(x)} = \int u e^u \, du = (u - 1)e^u + C = (f(x) - 1)e^{f(x)} + C\]
+Dividing by \(e^{f(x)}\):
+\[y = f(x) - 1 + C e^{-f(x)}\]
+Taking the limit as \(x \to \infty\) using \(\lim_{x \to \infty} y(x) = 0\) and \(\lim_{x \to \infty} f(x) = 0\):
+\[0 = 0 - 1 + C e^0 \implies C = 1\]
+Substituting \(C = 1\):
+\[y = f(x) - 1 + e^{-f(x)} \implies y + 1 = e^{-f(x)} + f(x)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(y = f(x) - 1 + e^{-f(x)}\) gives \(y' = f'(x) - f'(x)e^{-f(x)} = f'(x)(1 - e^{-f(x)}) = f'(x)(f(x) - y)\), which rearranges to \(y' + yf'(x) - f(x)f'(x) = 0\). Thus, \(y + 1 = e^{-f(x)} + f(x)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত প্রথম ক্রমের অবকল সমীকরণটি হল \(y' + f'(x)y = f(x)f'(x)\) এবং শর্ত দুটি হল \(\lim_{x \to \infty} f(x) = 0\) ও \(\lim_{x \to \infty} y(x) = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমীকরণটি \(y\)-এর সাপেক্ষে একটি প্রথম ক্রমের রৈখিক অবকল সমীকরণ।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\frac{dy}{dx} + P(x)y = Q(x)\) সমীকরণের সমাকল গুণক \(\text{IF} = e^{\int P(x)\,dx}\) এবং সাধারণ সমাধান \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF}) \, dx + C\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>এখানে \(P(x) = f'(x)\), তাই সমাকল গুণক হল:
+\[\text{IF} = e^{\int f'(x)\,dx} = e^{f(x)}\]
+সমীকরণটিকে \(e^{f(x)}\) দিয়ে গুণ করে পাই:
+\[\frac{d}{dx}\left(y e^{f(x)}\right) = f(x) f'(x) e^{f(x)}\]
+উভয় পক্ষকে \(x\)-এর সাপেক্ষে সমাকলন করে পাই (\(u = f(x)\) এবং \(du = f'(x)\,dx\) ধরে):
+\[y e^{f(x)} = \int u e^u \, du = (u - 1)e^u + C = (f(x) - 1)e^{f(x)} + C\]
+\(e^{f(x)}\) দিয়ে ভাগ করে পাই:
+\[y = f(x) - 1 + C e^{-f(x)}\]
+\(x \to \infty\) সীমা নিয়ে পাই:
+\[0 = 0 - 1 + C e^0 \implies C = 1\]
+\(C = 1\) বসিয়ে পাই:
+\[y = f(x) - 1 + e^{-f(x)} \implies y + 1 = e^{-f(x)} + f(x)\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y = f(x) - 1 + e^{-f(x)}\)-কে অবকলন করলে \(y' + yf'(x) - f(x)f'(x) = 0\) ফিরে পাওয়া যায়। সুতরাং, \(y + 1 = e^{-f(x)} + f(x)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + 1 = e^{f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y + 1 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + 2 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y - 1 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:linear-differential-equations</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q35 - Exact differential equation initial value problem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(xy' + y - e^x = 0\), \(y(a) = b\), then \(\lim_{x \to 1} y(x)\) is \(\left(y' = \frac{dy}{dx}\right)\)</p><hr/><p>যদি \(xy' + y - e^x = 0\), \(y(a) = b\) হয়, তবে \(\lim_{x \to 1} y(x)\) হবে \(\left(y' = \frac{dy}{dx}\right)\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \(xy' + y - e^x = 0\) with the condition \(y(a) = b\), and need to find \(\lim_{x \to 1} y(x)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x \neq 0\) and \(a \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the product rule of differentiation, \(x\frac{dy}{dx} + y = \frac{d}{dx}(xy)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the differential equation as:
+\[\frac{d}{dx}(xy) = e^x\]
+Integrate both sides with respect to \(x\):
+\[xy = e^x + C\]
+Apply the condition \(y(a) = b\) (i.e., when \(x = a\), \(y = b\)):
+\[ab = e^a + C \implies C = ab - e^a\]
+Thus, the solution is:
+\[xy = e^x + ab - e^a \implies y(x) = \frac{e^x + ab - e^a}{x}\]
+Taking the limit as \(x \to 1\):
+\[\lim_{x \to 1} y(x) = \frac{e^1 + ab - e^a}{1} = e + ab - e^a\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = a\), \(y(a) = \frac{e^a + ab - e^a}{a} = b\), satisfying the initial condition. Thus, \(\lim_{x \to 1} y(x) = e + ab - e^a\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত অবকল সমীকরণটি হল \(xy' + y - e^x = 0\) এবং শর্ত হল \(y(a) = b\)। \(\lim_{x \to 1} y(x)\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x \neq 0\) এবং \(a \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অবকলনের গুণের সূত্র অনুসারে, \(x\frac{dy}{dx} + y = \frac{d}{dx}(xy)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমীকরণটিকে নিম্নলিখিতভাবে লেখা যায়:
+\[\frac{d}{dx}(xy) = e^x\]
+উভয় পক্ষকে \(x\)-এর সাপেক্ষে সমাকলন করে পাই:
+\[xy = e^x + C\]
+\(y(a) = b\) শর্ত প্রয়োগ করে পাই:
+\[ab = e^a + C \implies C = ab - e^a\]
+অতএব, সমাধানটি হল:
+\[xy = e^x + ab - e^a \implies y(x) = \frac{e^x + ab - e^a}{x}\]
+\(x \to 1\) সীমা নিয়ে পাই:
+\[\lim_{x \to 1} y(x) = \frac{e^1 + ab - e^a}{1} = e + ab - e^a\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = a\) বসালে \(y(a) = \frac{e^a + ab - e^a}{a} = b\) হয়। সুতরাং, \(\lim_{x \to 1} y(x) = e + ab - e^a\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e + 2ab - e^a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^2 + ab - e^{-a}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e - ab + e^a\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e + ab - e^a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:linear-differential-equations</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q36 - Interval satisfying definite integral inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>All values of \(a\) for which the inequality \(\frac{1}{\sqrt{a}} \int_1^a \left(\frac{3}{2}\sqrt{x} + 1 - \frac{1}{\sqrt{x}}\right) dx &lt; 4\) is satisfied, lie in the interval</p><hr/><p>\(a\)-এর যেসব মানের জন্য \(\frac{1}{\sqrt{a}} \int_1^a \left(\frac{3}{2}\sqrt{x} + 1 - \frac{1}{\sqrt{x}}\right) dx &lt; 4\) অসমতাটি সিদ্ধ হয়, সেই মানগুলি যে অন্তরালে আছে, সেটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need all real values of \(a\) satisfying \(\frac{1}{\sqrt{a}} \int_1^a \left(\frac{3}{2}\sqrt{x} + 1 - \frac{1}{\sqrt{x}}\right) dx &lt; 4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\sqrt{a}\) in the denominator to be real and non-zero, we must have \(a &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Power rule of integration: \(\int x^n \, dx = \frac{x^{n+1}}{n+1}\) for \(n \neq -1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the definite integral:
+\[\int_1^a \left(\frac{3}{2} x^{1/2} + 1 - x^{-1/2}\right) dx = \left[x^{3/2} + x - 2x^{1/2}\right]_1^a\]
+\[= \left(a^{3/2} + a - 2a^{1/2}\right) - (1 + 1 - 2) = a^{3/2} + a - 2a^{1/2}\]
+Divide by \(\sqrt{a} = a^{1/2}\):
+\[\frac{1}{\sqrt{a}}\left(a^{3/2} + a - 2a^{1/2}\right) = a + \sqrt{a} - 2\]
+Substitute into the inequality:
+\[a + \sqrt{a} - 2 &lt; 4 \implies a + \sqrt{a} - 6 &lt; 0\]
+Let \(t = \sqrt{a} &gt; 0\). Then:
+\[t^2 + t - 6 &lt; 0 \implies (t + 3)(t - 2) &lt; 0\]
+Since \(t &gt; 0\), \(t + 3 &gt; 0\), so we require:
+\[t - 2 &lt; 0 \implies 0 &lt; t &lt; 2 \implies 0 &lt; \sqrt{a} &lt; 2 \implies 0 &lt; a &lt; 4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 1\), the left-hand side is \(0 &lt; 4\); for \(a = 4\), it is \(4 + 2 - 2 = 4\), which is not strictly less than \(4\). Thus, all values of \(a\) lie in the interval \((0, 4)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(\frac{1}{\sqrt{a}} \int_1^a \left(\frac{3}{2}\sqrt{x} + 1 - \frac{1}{\sqrt{x}}\right) dx &lt; 4\) অসমতাটি সিদ্ধ করে এমন \(a\)-এর সমস্ত মান যে অন্তরালে অবস্থিত তা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>হরে থাকা \(\sqrt{a}\) বাস্তব ও অশূন্য হওয়ার জন্য \(a &gt; 0\) হতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমাকলের ঘাত সূত্র: \(\int x^n \, dx = \frac{x^{n+1}}{n+1}\) (\(n \neq -1\))।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>নির্দিষ্ট সমাকলটির মান নির্ণয় করি:
+\[\int_1^a \left(\frac{3}{2} x^{1/2} + 1 - x^{-1/2}\right) dx = \left[x^{3/2} + x - 2x^{1/2}\right]_1^a\]
+\[= \left(a^{3/2} + a - 2a^{1/2}\right) - (1 + 1 - 2) = a^{3/2} + a - 2a^{1/2}\]
+\(\sqrt{a} = a^{1/2}\) দিয়ে ভাগ করে পাই:
+\[\frac{1}{\sqrt{a}}\left(a^{3/2} + a - 2a^{1/2}\right) = a + \sqrt{a} - 2\]
+অসমতাটিতে বসিয়ে পাই:
+\[a + \sqrt{a} - 2 &lt; 4 \implies a + \sqrt{a} - 6 &lt; 0\]
+\(t = \sqrt{a} &gt; 0\) ধরে পাই:
+\[t^2 + t - 6 &lt; 0 \implies (t + 3)(t - 2) &lt; 0\]
+যেহেতু \(t &gt; 0\), তাই \(t + 3 &gt; 0\), অতএব:
+\[t - 2 &lt; 0 \implies 0 &lt; t &lt; 2 \implies 0 &lt; \sqrt{a} &lt; 2 \implies 0 &lt; a &lt; 4\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 1\)-এর জন্য বামপক্ষ \(0 &lt; 4\) এবং \(a = 4\)-এর জন্য বামপক্ষ \(4\) হয়। সুতরাং, \(a\)-এর মানগুলি \((0, 4)\) অন্তরালে অবস্থিত।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((0, 3)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((0, 4)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1, 4)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q37 - Area bounded by parabola and Y-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area bounded by the curves \(x = 4 - y^2\) and the \(Y\)-axis is</p><hr/><p>\(x = 4 - y^2\) ও \(Y\)-অক্ষ দ্বারা সীমাবদ্ধ অঞ্চলের ক্ষেত্রফল হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the area bounded by the parabola \(x = 4 - y^2\) and the \(Y\)-axis (\(x = 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the \(Y\)-axis, \(x = 0\). For \(y\) between the intersection points, \(x = 4 - y^2 \ge 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area bounded by \(x = f(y) \ge 0\) and \(x = 0\) from \(y = c\) to \(y = d\) is \(A = \int_c^d f(y) \, dy\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection with the \(Y\)-axis (\(x = 0\)):
+\[4 - y^2 = 0 \implies y = \pm 2\]
+Since the integrand \(4 - y^2\) is an even function of \(y\):
+\[A = \int_{-2}^{2} (4 - y^2) \, dy = 2 \int_0^2 (4 - y^2) \, dy\]
+\[A = 2 \left[4y - \frac{y^3}{3}\right]_0^2 = 2 \left(8 - \frac{8}{3}\right) = 2 \left(\frac{16}{3}\right) = \frac{32}{3}\text{ sq. units}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using Archimedes' area formula for a parabolic segment: \(\frac{2}{3} \times \text{base} \times \text{height} = \frac{2}{3} \times 4 \times 4 = \frac{32}{3}\) sq. units. Thus, the bounded area is \(\frac{32}{3}\) sq. unit.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(x = 4 - y^2\) অধিবৃত্ত এবং \(Y\)-অক্ষ (\(x = 0\)) দ্বারা সীমাবদ্ধ অঞ্চলের ক্ষেত্রফল নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(Y\)-অক্ষের ওপর \(x = 0\)। ছেদবিন্দু দুটির মধ্যে \(x = 4 - y^2 \ge 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y = c\) থেকে \(y = d\)-এর মধ্যে \(x = f(y) \ge 0\) এবং \(x = 0\) দ্বারা সীমাবদ্ধ ক্ষেত্রফল \(A = \int_c^d f(y) \, dy\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(Y\)-অক্ষের (\(x = 0\)) সাথে ছেদবিন্দুগুলি হল:
+\[4 - y^2 = 0 \implies y = \pm 2\]
+যেহেতু \(4 - y^2\) একটি যুগ্ম অপেক্ষক:
+\[A = \int_{-2}^{2} (4 - y^2) \, dy = 2 \int_0^2 (4 - y^2) \, dy\]
+\[A = 2 \left[4y - \frac{y^3}{3}\right]_0^2 = 2 \left(8 - \frac{8}{3}\right) = 2 \left(\frac{16}{3}\right) = \frac{32}{3}\text{ বর্গ একক}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অধিবৃত্তের ক্ষেত্রফলের সূত্র \(\frac{2}{3} \times \text{ভূমি} \times \text{উচ্চতা} = \frac{2}{3} \times 4 \times 4 = \frac{32}{3}\) বর্গ একক দ্বারা উত্তরটি যাচাই করা যায়। সুতরাং, নির্ণেয় ক্ষেত্রফল \(\frac{32}{3}\) বর্গ একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>16 sq. unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{32}{3}\) sq. unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{16}{3}\) sq. unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>32 sq. unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>chapter:applications-of-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q38 - Monotonicity of cosine polynomial function on R</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(f(x) = \cos x - 1 + \frac{x^2}{2!}\), \(x \in \mathbb{R}\). Then \(f(x)\) is</p><hr/><p>\(f(x) = \cos x - 1 + \frac{x^2}{2!}\), \(x \in \mathbb{R}\)। সেক্ষেত্রে \(f(x)\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function is \(f(x) = \cos x - 1 + \frac{x^2}{2!}\) defined for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(f(x)\) is differentiable everywhere on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A function is increasing on \(\mathbb{R}\) if \(f'(x) \ge 0\) for all \(x \in \mathbb{R}\), and decreasing if \(f'(x) \le 0\) for all \(x \in \mathbb{R}\).<br/>2. For \(x &gt; 0\), \(\sin x &lt; x\); for \(x &lt; 0\), \(\sin x &gt; x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\) with respect to \(x\):
+\[f'(x) = -\sin x + x = x - \sin x\]
+Analyze the sign of \(f'(x)\) on \(\mathbb{R}\):<br/>- For \(x &gt; 0\): \(x &gt; \sin x \implies f'(x) &gt; 0\), so \(f(x)\) is increasing on \((0, \infty)\).<br/>- For \(x &lt; 0\): \(x &lt; \sin x \implies f'(x) &lt; 0\), so \(f(x)\) is decreasing on \((-\infty, 0)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x)\) decreases on \((-\infty, 0)\) and increases on \((0, \infty)\), it is neither increasing nor decreasing on \(\mathbb{R}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>সকল \(x \in \mathbb{R}\)-এর জন্য \(f(x) = \cos x - 1 + \frac{x^2}{2!}\) অপেক্ষকটি সংজ্ঞাত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(f(x)\) সর্বত্র অবকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. কোনো অপেক্ষক \(\mathbb{R}\)-তে ক্রমবর্ধমান হবে যদি সর্বত্র \(f'(x) \ge 0\) হয় এবং ক্রমহ্রাসমান হবে যদি সর্বত্র \(f'(x) \le 0\) হয়।<br/>২. \(x &gt; 0\)-এর জন্য \(\sin x &lt; x\) এবং \(x &lt; 0\)-এর জন্য \(\sin x &gt; x\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(f(x)\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই:
+\[f'(x) = -\sin x + x = x - \sin x\]
+\(\mathbb{R}\)-তে \(f'(x)\)-এর চিহ্ন পরীক্ষা করি:<br/>- \(x &gt; 0\) হলে: \(x &gt; \sin x \implies f'(x) &gt; 0\), অর্থাৎ \((0, \infty)\)-এ \(f(x)\) ক্রমবর্ধমান।<br/>- \(x &lt; 0\) হলে: \(x &lt; \sin x \implies f'(x) &lt; 0\), অর্থাৎ \((-\infty, 0)\)-এ \(f(x)\) ক্রমহ্রাসমান।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(f(x)\), \((-\infty, 0)\)-এ ক্রমহ্রাসমান এবং \((0, \infty)\)-এ ক্রমবর্ধমান, তাই সমগ্র \(\mathbb{R}\)-তে \(f(x)\) ক্রমহ্রাসমান ও ক্রমবর্ধমান কোনটিই নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>decreasing function</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>increasing function</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>neither increasing nor decreasing</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>constant \(\forall x &gt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:monotonicity</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q39 - Extremum distance from fixed point to curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y = f(x)\) be any curve on the \(X\)-\(Y\) plane &amp; \(P\) be a point on the curve. Let \(C\) be a fixed point not on the curve. The length \(PC\) is either a maximum or a minimum, then</p><hr/><p>মনে কর, \(y = f(x)\), \(X\)-\(Y\) তলে প্রদত্ত বক্ররেখা ও \(P\) ঐ বক্ররেখার উপরিস্থ একটি বিন্দু। \(C\) একটি স্থির বিন্দু যা বক্ররেখার উপরিস্থ নয়। দৈর্ঘ্য \(PC\) সর্বোচ্চ বা সর্বনিম্ন হবে যদি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(x, f(x))\) lies on the curve \(y = f(x)\) and \(C(h, k)\) is a fixed point not on the curve. The distance \(PC\) attains a local maximum or minimum at \(P\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(f\) is differentiable at \(P\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(PC\) is extremized at the same point \(P\) where \(D(x) = PC^2 = (x - h)^2 + (f(x) - k)^2\) is extremized, so \(D'(x) = 0\) at \(P\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(D(x) = (x - h)^2 + (f(x) - k)^2\) with respect to \(x\) and set to zero:
+\[D'(x) = 2(x - h) + 2(f(x) - k) f'(x) = 0\]
+\[(x - h) + (f(x) - k) f'(x) = 0\]
+If \(x \neq h\) and \(f(x) \neq k\):
+\[\left(\frac{f(x) - k}{x - h}\right) \cdot f'(x) = -1\]
+Here, \(\frac{f(x) - k}{x - h}\) is the slope of the line segment \(PC\), and \(f'(x)\) is the slope of the tangent to the curve at \(P\). Since the product of their slopes is \(-1\), \(PC\) is perpendicular to the tangent at \(P\). (If \(x = h\), then \(f'(x) = 0\), so \(PC\) is vertical and the tangent is horizontal, which are also perpendicular.)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, the shortest or longest distance from a fixed point to a smooth curve always lies along the normal at that point. Thus, \(PC\) is perpendicular to the tangent at \(P\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(P(x, f(x))\) বিন্দুটি \(y = f(x)\) বক্ররেখার ওপর অবস্থিত এবং \(C(h, k)\) বক্ররেখার বাইরে অবস্থিত একটি স্থির বিন্দু। \(P\) বিন্দুতে \(PC\) দৈর্ঘ্য সর্বোচ্চ বা সর্বনিম্ন।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(f\) বক্ররেখাটি \(P\) বিন্দুতে অবকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(PC\)-এর মান চরম (সর্বোচ্চ বা সর্বনিম্ন) হলে \(D(x) = PC^2 = (x - h)^2 + (f(x) - k)^2\)-এর মানও চরম হবে, অর্থাৎ \(P\) বিন্দুতে \(D'(x) = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(D(x) = (x - h)^2 + (f(x) - k)^2\)-কে \(x\)-এর সাপেক্ষে অবকলন করে শূন্য বসিয়ে পাই:
+\[D'(x) = 2(x - h) + 2(f(x) - k) f'(x) = 0\]
+\[(x - h) + (f(x) - k) f'(x) = 0\]
+\(x \neq h\) এবং \(f(x) \neq k\) হলে:
+\[\left(\frac{f(x) - k}{x - h}\right) \cdot f'(x) = -1\]
+এখানে \(\frac{f(x) - k}{x - h}\) হল \(PC\) রেখাংশের নতি এবং \(f'(x)\) হল \(P\) বিন্দুতে স্পর্শকের নতি। নতিদ্বয়ের গুণফল \(-1\) হওয়ায় \(PC\), \(P\) বিন্দুতে অঙ্কিত স্পর্শকের ওপর লম্ব।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>জ্যামিতিকভাবে, কোনো স্থির বিন্দু থেকে মসৃণ বক্ররেখার চরম দূরত্ব সর্বদা অভিলম্ব বরাবর হয়। সুতরাং, \(PC\), \(P\) বিন্দুতে অঙ্কিত স্পর্শকের উপর লম্ব হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(PC\) is perpendicular to the tangent at \(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PC\) is parallel to the tangent at \(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PC\) meets the tangent at an angle of \(45^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PC\) meets the tangent at an angle of \(60^\circ\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q40 - Distance between turning points of SHM particle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If a particle moves in a straight line according to the law \(x = a \sin (\sqrt{\lambda} t + b)\), then the particle will come to rest at two points whose distance is [symbols have their usual meaning]</p><hr/><p>\(x = a \sin (\sqrt{\lambda} t + b)\) সূত্রানুসারে একটি বস্তুকণা সরলরেখা বরাবর গতিশীল আছে। বস্তুকণাটি দুটি বিন্দুতে স্থিতাবস্থায় আসবে যাদের দূরত্ব হবে [প্রতীক প্রচলিত অর্থবহ]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The position of a particle moving in a straight line at time \(t\) is \(x = a \sin(\sqrt{\lambda} t + b)\), where \(a &gt; 0\) is the amplitude and \(\lambda &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The particle comes to rest when its instantaneous velocity \(v = \frac{dx}{dt} = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Velocity \(v = \frac{dx}{dt}\), and \(\sin^2\theta + \cos^2\theta = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(x\) with respect to \(t\) to find velocity:
+\[v = \frac{dx}{dt} = a\sqrt{\lambda} \cos(\sqrt{\lambda} t + b)\]
+Setting \(v = 0\):
+\[\cos(\sqrt{\lambda} t + b) = 0\]
+At these instants, \(\sin(\sqrt{\lambda} t + b) = \pm\sqrt{1 - 0} = \pm 1\).<br/>Therefore, the two positions where the particle comes to rest are:
+\[x_1 = a \quad \text{and} \quad x_2 = -a\]
+The distance between these two points is:
+\[|x_1 - x_2| = |a - (-a)| = 2a\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>In simple harmonic motion of amplitude \(a\), the extreme turning points are at \(x = \pm a\), separated by \(2a\). Thus, the distance is \(2a\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(t\) সময়ে সরলরেখা বরাবর গতিশীল বস্তুকণার সরণ \(x = a \sin(\sqrt{\lambda} t + b)\), যেখানে \(a &gt; 0\) হল বিস্তার এবং \(\lambda &gt; 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>তাৎক্ষণিক বেগ \(v = \frac{dx}{dt} = 0\) হলে বস্তুকণাটি স্থিতাবস্থায় আসে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>বেগ \(v = \frac{dx}{dt}\) এবং \(\sin^2\theta + \cos^2\theta = 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x\)-কে \(t\)-এর সাপেক্ষে অবকলন করে বেগ নির্ণয় করি:
+\[v = \frac{dx}{dt} = a\sqrt{\lambda} \cos(\sqrt{\lambda} t + b)\]
+\(v = 0\) বসালে পাই:
+\[\cos(\sqrt{\lambda} t + b) = 0\]
+এই মুহূর্তে \(\sin(\sqrt{\lambda} t + b) = \pm 1\)।<br/>সুতরাং, বস্তুকণাটি যে দুটি বিন্দুতে স্থিতাবস্থায় আসে তাদের অবস্থান হল:
+\[x_1 = a \quad \text{এবং} \quad x_2 = -a\]
+বিন্দু দুটির মধ্যবর্তী দূরত্ব:
+\[|x_1 - x_2| = |a - (-a)| = 2a\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a\) বিস্তার বিশিষ্ট সরল দোলগতিতে প্রান্তবিন্দু দুটি \(x = \pm a\) অবস্থানে থাকে, যাদের দূরত্ব \(2a\)। সুতরাং, নির্ণেয় দূরত্ব \(2a\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{a}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:rate-of-change</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q41 - Vector in XY plane at given angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A unit vector in \(XY\)-plane making an angle \(45^\circ\) with \(\hat{i} + \hat{j}\) and an angle \(60^\circ\) with \(3\hat{i} - 4\hat{j}\) is</p><hr/><p>\(XY\)-সমতলে \(\hat{i} + \hat{j}\)-এর সঙ্গে \(45^\circ\) কোণে নত ও \(3\hat{i} - 4\hat{j}\)-এর সঙ্গে \(60^\circ\) কোণে নত একক ভেক্টর হয়</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(\vec{u} = x\hat{i} + y\hat{j}\) be a vector in the \(XY\)-plane with \(|\vec{u}| = 1\), making an angle of \(45^\circ\) with \(\vec{a} = \hat{i} + \hat{j}\) and an angle of \(60^\circ\) with \(\vec{b} = 3\hat{i} - 4\hat{j}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the dot product relation \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(|\vec{a}| = \sqrt{1^2 + 1^2} = \sqrt{2}\) and \(|\vec{b}| = \sqrt{3^2 + (-4)^2} = 5\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the angle condition with \(\vec{a} = \hat{i} + \hat{j}\):
+\[\frac{x + y}{1 \cdot \sqrt{2}} = \cos 45^\circ = \frac{1}{\sqrt{2}} \implies x + y = 1\]
+Using the angle condition with \(\vec{b} = 3\hat{i} - 4\hat{j}\):
+\[\frac{3x - 4y}{1 \cdot 5} = \cos 60^\circ = \frac{1}{2} \implies 3x - 4y = \frac{5}{2}\]
+From \(x + y = 1\), substitute \(y = 1 - x\) into the second equation:
+\[3x - 4(1 - x) = \frac{5}{2}\]
+\[7x - 4 = \frac{5}{2} \implies 7x = \frac{13}{2} \implies x = \frac{13}{14}\]
+Then:
+\[y = 1 - \frac{13}{14} = \frac{1}{14}\]
+Thus, solving the two linear dot-product equations gives \(\vec{u} = \frac{13}{14}\hat{i} + \frac{1}{14}\hat{j}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(\left(\frac{13}{14}\right)^2 + \left(\frac{1}{14}\right)^2 = \frac{170}{196} \neq 1\), so strictly speaking no vector of unit magnitude satisfies both angle conditions simultaneously; however, solving the two dot-product equations directly yields \(\frac{13}{14}\hat{i} + \frac{1}{14}\hat{j}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>ধরি \(XY\)-সমতলে \(\vec{u} = x\hat{i} + y\hat{j}\) একটি ভেক্টর যার মান \(|\vec{u}| = 1\), এবং এটি \(\vec{a} = \hat{i} + \hat{j}\)-এর সাথে \(45^\circ\) ও \(\vec{b} = 3\hat{i} - 4\hat{j}\)-এর সাথে \(60^\circ\) কোণে নত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>স্কেলার গুণফলের সূত্র \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\) ব্যবহার করা হল।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(|\vec{a}| = \sqrt{1^2 + 1^2} = \sqrt{2}\) এবং \(|\vec{b}| = \sqrt{3^2 + (-4)^2} = 5\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\vec{a} = \hat{i} + \hat{j}\)-এর সাথে কোণের শর্ত থেকে পাই:
+\[\frac{x + y}{1 \cdot \sqrt{2}} = \cos 45^\circ = \frac{1}{\sqrt{2}} \implies x + y = 1\]
+\(\vec{b} = 3\hat{i} - 4\hat{j}\)-এর সাথে কোণের শর্ত থেকে পাই:
+\[\frac{3x - 4y}{1 \cdot 5} = \cos 60^\circ = \frac{1}{2} \implies 3x - 4y = \frac{5}{2}\]
+\(y = 1 - x\) দ্বিতীয় সমীকরণে বসিয়ে পাই:
+\[3x - 4(1 - x) = \frac{5}{2}\]
+\[7x - 4 = \frac{5}{2} \implies 7x = \frac{13}{2} \implies x = \frac{13}{14}\]
+তাহলে:
+\[y = 1 - \frac{13}{14} = \frac{1}{14}\]
+সুতরাং, রৈখিক সমীকরণ দুটি সমাধান করে পাওয়া যায় \(\vec{u} = \frac{13}{14}\hat{i} + \frac{1}{14}\hat{j}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>লক্ষণীয় যে \(\left(\frac{13}{14}\right)^2 + \left(\frac{1}{14}\right)^2 = \frac{170}{196} \neq 1\), অর্থাৎ প্রকৃতপক্ষে কোনো একক ভেক্টর উভয় শর্ত একইসাথে সিদ্ধ করে না; তবে প্রদত্ত ডট-গুণফল সমীকরণ দুটি সমাধান করে প্রাপ্ত ভেক্টরটি হল \(\frac{13}{14}\hat{i} + \frac{1}{14}\hat{j}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{13}{14}\hat{i} + \frac{1}{14}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{14}\hat{i} + \frac{13}{14}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{13}{14}\hat{i} - \frac{1}{14}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{14}\hat{i} - \frac{13}{14}\hat{j}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:dot-product-of-vectors</text></tag>
+      <tag><text>chapter:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q42 - Local extrema of absolute value quadratic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \to \mathbb{R}\) be given by \(f(x) = |x^2 - 1|\), then</p><hr/><p>\(f : \mathbb{R} \to \mathbb{R}\) সংজ্ঞাত আছে যে \(f(x) = |x^2 - 1|\) তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) is defined by \(f(x) = |x^2 - 1|\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Express \(f(x)\) piecewise by removing the absolute value:
+\[f(x) = \begin{cases} x^2 - 1, &amp; x \le -1 \text{ or } x \ge 1 \\ 1 - x^2, &amp; -1 &lt; x &lt; 1 \end{cases}\]</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f\) has a local minimum at \(c\) if \(f(c) \le f(x)\) for all \(x\) in a neighbourhood of \(c\), and a local maximum at \(c\) if \(f(c) \ge f(x)\) for all \(x\) in a neighbourhood of \(c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \(f(x) = |x^2 - 1| \ge 0\) for all \(x \in \mathbb{R}\) and \(f(\pm 1) = 0\), \(f(x)\) attains its minimum value \(0\) at \(x = 1\) and \(x = -1\). Therefore, \(f\) has local minima at \(x = \pm 1\).<br/>2. On the interval \((-1, 1)\), \(f(x) = 1 - x^2\), so \(f'(x) = -2x\) and \(f''(x) = -2 &lt; 0\). Setting \(f'(x) = 0\) gives \(x = 0\), where \(f(0) = 1 \ge 1 - x^2 = f(x)\) for all \(x \in (-1, 1)\). Therefore, \(f\) has a local maximum at \(x = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(x &gt; 1\) or \(x &lt; -1\), \(f(x) = x^2 - 1\) increases without bound, so there are no other extrema. Thus, \(f\) has local minima at \(x = \pm 1\) and a local maximum at \(x = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) অপেক্ষকটি \(f(x) = |x^2 - 1|\) দ্বারা সংজ্ঞাত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরম মান চিহ্ন সরিয়ে \(f(x)\)-কে খণ্ডিত আকারে লেখা যায়:
+\[f(x) = \begin{cases} x^2 - 1, &amp; x \le -1 \text{ বা } x \ge 1 \\ 1 - x^2, &amp; -1 &lt; x &lt; 1 \end{cases}\]</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(c\)-এর কোনো প্রতিবেশে সকল \(x\)-এর জন্য \(f(c) \le f(x)\) হলে \(c\)-তে স্থানীয় সর্বনিম্ন মান থাকে এবং \(f(c) \ge f(x)\) হলে \(c\)-তে স্থানীয় সর্বোচ্চ মান থাকে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. সকল \(x \in \mathbb{R}\)-এর জন্য \(f(x) = |x^2 - 1| \ge 0\) এবং \(f(\pm 1) = 0\)। সুতরাং, \(x = \pm 1\) বিন্দুতে \(f\)-এর স্থানীয় সর্বনিম্ন মান আছে।<br/>২. \((-1, 1)\) ব্যবধিতে \(f(x) = 1 - x^2\), তাই \(f'(x) = -2x\) এবং \(f''(x) = -2 &lt; 0\)। \(f'(x) = 0\) বসিয়ে পাই \(x = 0\), যেখানে \(f(0) = 1 \ge 1 - x^2\)। সুতরাং, \(x = 0\) বিন্দুতে \(f\)-এর স্থানীয় সর্বোচ্চ মান আছে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(|x| &gt; 1\)-এর জন্য \(f(x)\) অসীমের দিকে বৃদ্ধি পায়, তাই আর কোনো চরম মান নেই। সুতরাং, \(x = \pm 1\) বিন্দুতে \(f\)-এর স্থানীয় সর্বনিম্ন মান আছে ও \(x = 0\) বিন্দুতে স্থানীয় সর্বোচ্চ মান আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has a local minima at \(x = \pm 1\) but no local maxima</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has a local maxima at \(x = 0\); but no local minima</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) has a local minima at \(x = \pm 1\) and a local maxima at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has neither any local maxima nor any local minima</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

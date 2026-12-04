@@ -1,0 +1,736 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q01 - Number of reflexive relations on a set</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of reflexive relations on a set \(A\) of \(n\) elements is equal to</p><hr/><p>\(n\) সংখ্যক পদসংখ্যাবিশিষ্ট সেটের স্বসম সম্বন্ধ-এর সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a finite set \(A\) containing \(n\) elements, and we need to find the total number of reflexive relations defined on \(A\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A relation \(R\) on set \(A\) is a subset of the Cartesian product \(A \times A\). For \(R\) to be reflexive, every ordered pair \((a, a)\) must belong to \(R\) for all \(a \in A\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total number of elements in \(A \times A\) is \(n^2\). Out of these, \(n\) elements are diagonal pairs of the form \((a, a)\), and the remaining \(n^2 - n = n(n-1)\) elements are off-diagonal pairs \((a, b)\) with \(a \neq b\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In any reflexive relation on \(A\), all \(n\) diagonal pairs must be included, giving \(1\) choice for each diagonal pair. Each of the remaining \(n(n-1)\) off-diagonal pairs may either be included in \(R\) or excluded from \(R\), giving \(2\) independent choices per pair. By the fundamental principle of counting, the total number of reflexive relations is \(1^n \times 2^{n(n-1)} = 2^{n(n-1)}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), the formula gives \(2^{1(0)} = 1\), which is correct since only \(\{(a, a)\}\) is reflexive. Thus, the number of reflexive relations on a set of \(n\) elements is \(2^{n(n-1)}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(n\) সংখ্যক পদসংখ্যাবিশিষ্ট একটি সসীম সেট \(A\) দেওয়া আছে এবং \(A\) সেটের ওপর সংজ্ঞাত মোট স্বসম সম্বন্ধের সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(A\) সেটের ওপর একটি সম্বন্ধ \(R\) হল \(A \times A\) কার্তেজীয় গুণফলের একটি উপসেট। \(R\) স্বসম হওয়ার জন্য সমস্ত \(a \in A\)-এর জন্য \((a, a)\) ক্রমজোড়টি অবশ্যই \(R\)-এ থাকতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\(A \times A\)-তে মোট পদের সংখ্যা \(n^2\)। এর মধ্যে \(n\) সংখ্যক পদ হল \((a, a)\) আকারের কর্ণজোড় এবং অবশিষ্ট \(n^2 - n = n(n-1)\) সংখ্যক পদ হল \(a \neq b\) বিশিষ্ট অ-কর্ণজোড় \((a, b)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেকোনো স্বসম সম্বন্ধে সমস্ত \(n\) সংখ্যক কর্ণজোড়কে অবশ্যই নিতে হবে, অর্থাৎ প্রতিটি কর্ণজোড়ের জন্য \(1\)টি করে বিকল্প আছে। অবশিষ্ট \(n(n-1)\) সংখ্যক অ-কর্ণজোড়ের প্রতিটি সম্বন্ধ \(R\)-এ থাকতেও পারে অথবা নাও থাকতে পারে, অর্থাৎ প্রতিটির জন্য \(2\)টি করে স্বাধীন বিকল্প আছে। গণনার মৌলিক নীতি অনুযায়ী, মোট স্বসম সম্বন্ধের সংখ্যা হল \(1^n \times 2^{n(n-1)} = 2^{n(n-1)}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\)-এর জন্য সূত্রটি \(2^{1(0)} = 1\) দেয়, যা সঠিক কারণ কেবল \(\{(a, a)\}\) সম্বন্ধটিই স্বসম। সুতরাং, \(n\) সংখ্যক পদবিশিষ্ট সেটের ওপর স্বসম সম্বন্ধের সংখ্যা হল \(2^{n(n-1)}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^{n^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2^{n(n-1)}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n^2 - n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q02 - Sum of inverse cosines equals three pi</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\cos^{-1}\alpha + \cos^{-1}\beta + \cos^{-1}\gamma = 3\pi\), then \(\alpha(\beta + \gamma) + \beta(\gamma + \alpha) + \gamma(\alpha + \beta)\) is equal to</p><hr/><p>যদি \(\cos^{-1}\alpha + \cos^{-1}\beta + \cos^{-1}\gamma = 3\pi\) হয়, তাহলে \(\alpha(\beta + \gamma) + \beta(\gamma + \alpha) + \gamma(\alpha + \beta)\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\cos^{-1}\alpha + \cos^{-1}\beta + \cos^{-1}\gamma = 3\pi\), and we need to evaluate \(\alpha(\beta + \gamma) + \beta(\gamma + \alpha) + \gamma(\alpha + \beta)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal value branch of \(\cos^{-1}x\) is \([0, \pi]\) for \(x \in [-1, 1]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since the maximum possible value of \(\cos^{-1}x\) is \(\pi\), the sum of three inverse cosine terms can equal \(3\pi\) if and only if each individual term attains its maximum value \(\pi\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the given equation, we have \(\cos^{-1}\alpha = \pi\), \(\cos^{-1}\beta = \pi\), and \(\cos^{-1}\gamma = \pi\). Taking cosine on each gives \(\alpha = \cos\pi = -1\), \(\beta = \cos\pi = -1\), and \(\gamma = \cos\pi = -1\). Substituting these values into the required expression:
+\[\alpha(\beta + \gamma) + \beta(\gamma + \alpha) + \gamma(\alpha + \beta) = (-1)(-1 - 1) + (-1)(-1 - 1) + (-1)(-1 - 1) = (-1)(-2) + (-1)(-2) + (-1)(-2) = 2 + 2 + 2 = 6.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All values \(\alpha = \beta = \gamma = -1\) lie in the domain \([-1, 1]\) of \(\cos^{-1}x\) and satisfy the equation. Hence, the value of the expression is \(6\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত আছে \(\cos^{-1}\alpha + \cos^{-1}\beta + \cos^{-1}\gamma = 3\pi\), এবং আমাদের \(\alpha(\beta + \gamma) + \beta(\gamma + \alpha) + \gamma(\alpha + \beta)\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(x \in [-1, 1]\)-এর জন্য \(\cos^{-1}x\)-এর মুখ্য মানের প্রসার হল \([0, \pi]\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>যেহেতু \(\cos^{-1}x\)-এর সর্বোচ্চ সম্ভাব্য মান \(\pi\), তাই তিনটি বিপরীত কোসাইন পদের যোগফল \(3\pi\) হবে কেবলমাত্র যদি প্রতিটি পদ তার সর্বোচ্চ মান \(\pi\) লাভ করে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণ থেকে পাই \(\cos^{-1}\alpha = \pi\), \(\cos^{-1}\beta = \pi\) এবং \(\cos^{-1}\gamma = \pi\)। প্রতিটি থেকে পাই \(\alpha = \cos\pi = -1\), \(\beta = \cos\pi = -1\) এবং \(\gamma = \cos\pi = -1\)। নির্ণেয় রাশিমালায় এই মানগুলি বসিয়ে পাই:
+\[\alpha(\beta + \gamma) + \beta(\gamma + \alpha) + \gamma(\alpha + \beta) = (-1)(-1 - 1) + (-1)(-1 - 1) + (-1)(-1 - 1) = (-1)(-2) + (-1)(-2) + (-1)(-2) = 2 + 2 + 2 = 6।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\alpha = \beta = \gamma = -1\) মানগুলি \(\cos^{-1}x\)-এর ক্ষেত্র \([-1, 1]\)-এর মধ্যে অবস্থিত এবং প্রদত্ত সমীকরণকে সিদ্ধ করে। অতএব, রাশিমালাটির মান হল \(6\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>12</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q03 - Number of skew symmetric matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An \(n \times n\) matrix is formed using \(0, 1\) and \(-1\) as its elements. The number of such matrices which are skew symmetric is</p><hr/><p>\(0, 1\) এবং \(-1\) সংখ্যা ব্যবহার করে একটি \(n \times n\) ম্যাট্রিক্স তৈরি করা হল। এরূপ অপ্রতিসম ম্যাট্রিক্স-এর সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to form \(n \times n\) skew-symmetric matrices whose entries are chosen from the set \(\{0, 1, -1\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(A = [a_{ij}]_{n \times n}\). For \(A\) to be skew-symmetric, \(A^T = -A\), which means \(a_{ij} = -a_{ji}\) for all \(1 \le i, j \le n\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For diagonal elements (\(i = j\)), \(a_{ii} = -a_{ii} \implies 2a_{ii} = 0 \implies a_{ii} = 0\). The number of entries strictly above the main diagonal is \(\frac{n(n-1)}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>All \(n\) diagonal entries must be \(0\), giving \(1\) choice for each. Each of the \(\frac{n(n-1)}{2}\) entries above the main diagonal can be chosen independently from \(\{0, 1, -1\}\), giving \(3\) choices per entry. Once an entry \(a_{ij}\) (\(i &lt; j\)) is chosen, the corresponding entry \(a_{ji} = -a_{ij}\) below the diagonal is uniquely fixed (and also belongs to \(\{0, 1, -1\}\)). Thus, the total number of skew-symmetric matrices is \(3^{n(n-1)/2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\), there is \(1\) entry above the diagonal, giving \(3^1 = 3\) skew-symmetric matrices. Therefore, the total number of such matrices is \(3^{n(n-1)/2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(\{0, 1, -1\}\) সেট থেকে পদ নিয়ে \(n \times n\) ক্রমের অপ্রতিসম ম্যাট্রিক্স গঠন করতে হবে এবং এরূপ মোট ম্যাট্রিক্সের সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(A = [a_{ij}]_{n \times n}\)। ম্যাট্রিক্স \(A\) অপ্রতিসম হওয়ার শর্ত হল \(A^T = -A\), অর্থাৎ সমস্ত \(1 \le i, j \le n\)-এর জন্য \(a_{ij} = -a_{ji}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>কর্ণস্থ পদগুলির (\(i = j\)) জন্য \(a_{ii} = -a_{ii} \implies 2a_{ii} = 0 \implies a_{ii} = 0\)। মুখ্য কর্ণের ওপরে অবস্থিত পদের সংখ্যা হল \(\frac{n(n-1)}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমস্ত \(n\)টি কর্ণস্থ পদ অবশ্যই \(0\) হবে, অর্থাৎ প্রতিটির জন্য \(1\)টি করে বিকল্প রয়েছে। মুখ্য কর্ণের ওপরের \(\frac{n(n-1)}{2}\) সংখ্যক পদের প্রতিটি স্বাধীনভাবে \(\{0, 1, -1\}\) থেকে নেওয়া যায়, অর্থাৎ প্রতিটির জন্য \(3\)টি করে বিকল্প আছে। ওপরের একটি পদ \(a_{ij}\) (\(i &lt; j\)) নির্বাচন করলে নিচের অনুরূপ পদ \(a_{ji} = -a_{ij}\) এককভাবে নির্ধারিত হয় (যা \(\{0, 1, -1\}\)-এরই অন্তর্গত)। সুতরাং, মোট অপ্রতিসম ম্যাট্রিক্সের সংখ্যা হল \(3^{n(n-1)/2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 2\)-এর জন্য কর্ণের ওপরে \(1\)টি পদ থাকে, যার ফলে \(3^1 = 3\)টি অপ্রতিসম ম্যাট্রিক্স পাওয়া যায়। অতএব, নির্ণেয় সংখ্যা হল \(3^{n(n-1)/2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n(n-1)}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((n-1)^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^{n(n-1)/2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3^{n(n-1)/2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q04 - Determinant involving logarithms of positive reals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a, b, c\) are positive real numbers each distinct from unity, then the value of the determinant \[\begin{vmatrix} 1 &amp; \log_a b &amp; \log_a c \\ \log_b a &amp; 1 &amp; \log_b c \\ \log_c a &amp; \log_c b &amp; 1 \end{vmatrix}\] is</p><hr/><p>যদি \(a, b, c\) \(1\) হতে ভিন্ন ধনাত্মক বাস্তব সংখ্যা হয়, তবে \[\begin{vmatrix} 1 &amp; \log_a b &amp; \log_a c \\ \log_b a &amp; 1 &amp; \log_b c \\ \log_c a &amp; \log_c b &amp; 1 \end{vmatrix}\] ডিটারমিন্যান্ট-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(a, b, c &gt; 0\) and \(a, b, c \neq 1\). We must find the value of the \(3 \times 3\) determinant:
+\[\Delta = \begin{vmatrix} 1 &amp; \log_a b &amp; \log_a c \\ \log_b a &amp; 1 &amp; \log_b c \\ \log_c a &amp; \log_c b &amp; 1 \end{vmatrix}.\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a, b, c\) are positive and not equal to \(1\), their natural logarithms \(\ln a, \ln b, \ln c\) are all well-defined and non-zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the change-of-base formula for logarithms, \(\log_x y = \frac{\ln y}{\ln x}\). Also, if all rows of a determinant are proportional (or identical after factoring out scalars), the determinant equals zero.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting every entry using the natural logarithm:
+\[\Delta = \begin{vmatrix} \frac{\ln a}{\ln a} &amp; \frac{\ln b}{\ln a} &amp; \frac{\ln c}{\ln a} \\ \frac{\ln a}{\ln b} &amp; \frac{\ln b}{\ln b} &amp; \frac{\ln c}{\ln b} \\ \frac{\ln a}{\ln c} &amp; \frac{\ln b}{\ln c} &amp; \frac{\ln c}{\ln c} \end{vmatrix}.\]
+Factoring out \(\frac{1}{\ln a}\) from the first row, \(\frac{1}{\ln b}\) from the second row, and \(\frac{1}{\ln c}\) from the third row:
+\[\Delta = \frac{1}{\ln a \ln b \ln c} \begin{vmatrix} \ln a &amp; \ln b &amp; \ln c \\ \ln a &amp; \ln b &amp; \ln c \\ \ln a &amp; \ln b &amp; \ln c \end{vmatrix}.\]
+Since all three rows are identical, the determinant is \(0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\ln a \ln b \ln c \neq 0\), the factor \(\frac{1}{\ln a \ln b \ln c}\) is finite, so \(\Delta = 0\). Thus, the value of the determinant is \(0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত আছে \(a, b, c &gt; 0\) এবং \(a, b, c \neq 1\)। আমাদের প্রদত্ত \(3 \times 3\) ডিটারমিন্যান্টটির মান নির্ণয় করতে হবে:
+\[\Delta = \begin{vmatrix} 1 &amp; \log_a b &amp; \log_a c \\ \log_b a &amp; 1 &amp; \log_b c \\ \log_c a &amp; \log_c b &amp; 1 \end{vmatrix}।\]</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(a, b, c\) ধনাত্মক এবং \(1\) থেকে ভিন্ন, তাই এদের স্বাভাবিক লগারিদম \(\ln a, \ln b, \ln c\) সুসংজ্ঞাত এবং অশূন্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>লগারিদমের নিধান পরিবর্তনের সূত্র অনুযায়ী \(\log_x y = \frac{\ln y}{\ln x}\)। এছাড়া, কোনো ডিটারমিন্যান্টের সারিগুলি অভিন্ন হলে তার মান শূন্য হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রতিটি পদকে স্বাভাবিক লগারিদমের মাধ্যমে প্রকাশ করে পাই:
+\[\Delta = \begin{vmatrix} \frac{\ln a}{\ln a} &amp; \frac{\ln b}{\ln a} &amp; \frac{\ln c}{\ln a} \\ \frac{\ln a}{\ln b} &amp; \frac{\ln b}{\ln b} &amp; \frac{\ln c}{\ln b} \\ \frac{\ln a}{\ln c} &amp; \frac{\ln b}{\ln c} &amp; \frac{\ln c}{\ln c} \end{vmatrix}।\]
+প্রথম, দ্বিতীয় ও তৃতীয় সারি থেকে যথাক্রমে \(\frac{1}{\ln a}\), \(\frac{1}{\ln b}\) এবং \(\frac{1}{\ln c}\) সাধারণ উৎপাদক হিসেবে বাইরে নিয়ে পাই:
+\[\Delta = \frac{1}{\ln a \ln b \ln c} \begin{vmatrix} \ln a &amp; \ln b &amp; \ln c \\ \ln a &amp; \ln b &amp; \ln c \\ \ln a &amp; \ln b &amp; \ln c \end{vmatrix}।\]
+যেহেতু তিনটি সারিই অভিন্ন, তাই ডিটারমিন্যান্টটির মান \(0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\ln a \ln b \ln c \neq 0\) হওয়ায় \(\frac{1}{\ln a \ln b \ln c}\) একটি সসীম সংখ্যা, সুতরাং \(\Delta = 0\)। অতএব, ডিটারমিন্যান্টটির মান হল \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log_e(abc)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log_e a \log_e b \log_e c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q05 - Determinant of upper triangular matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{bmatrix} 5 &amp; 5\alpha &amp; \alpha \\ 0 &amp; \alpha &amp; 5\alpha \\ 0 &amp; 0 &amp; 5 \end{bmatrix}\). If \(|A|^2 = 25\), then \(|\alpha|\) equals to</p><hr/><p>মনে করো \(A = \begin{bmatrix} 5 &amp; 5\alpha &amp; \alpha \\ 0 &amp; \alpha &amp; 5\alpha \\ 0 &amp; 0 &amp; 5 \end{bmatrix}\)। যদি \(|A|^2 = 25\) হয়, তবে \(|\alpha|\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the matrix \(A = \begin{bmatrix} 5 &amp; 5\alpha &amp; \alpha \\ 0 &amp; \alpha &amp; 5\alpha \\ 0 &amp; 0 &amp; 5 \end{bmatrix}\) and the condition \(|A|^2 = 25\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(|A|\) denotes the determinant of \(A\), and \(|\alpha|\) denotes the absolute value of \(\alpha\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The determinant of an upper triangular matrix is the product of its main diagonal elements.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(A\) is an upper triangular matrix, its determinant is:
+\[|A| = 5 \cdot \alpha \cdot 5 = 25\alpha.\]
+Given \(|A|^2 = 25\):
+\[(25\alpha)^2 = 25 \implies 625\alpha^2 = 25 \implies \alpha^2 = \frac{25}{625} = \frac{1}{25}.\]
+Taking the square root on both sides gives \(|\alpha| = \frac{1}{5}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(|\alpha| = \frac{1}{5}\), then \(|A| = 25\alpha = \pm 5\), so \(|A|^2 = 25\). Thus, \(|\alpha| = \frac{1}{5}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত ম্যাট্রিক্সটি হল \(A = \begin{bmatrix} 5 &amp; 5\alpha &amp; \alpha \\ 0 &amp; \alpha &amp; 5\alpha \\ 0 &amp; 0 &amp; 5 \end{bmatrix}\) এবং শর্তটি হল \(|A|^2 = 25\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>এখানে \(|A|\) বলতে \(A\) ম্যাট্রিক্সের ডিটারমিন্যান্ট এবং \(|\alpha|\) বলতে \(\alpha\)-এর পরম মান বোঝানো হয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>একটি ঊর্ধ্ব-ত্রিভুজাকার ম্যাট্রিক্সের ডিটারমিন্যান্ট তার মুখ্য কর্ণের পদগুলির গুণফলের সমান হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(A\) একটি ঊর্ধ্ব-ত্রিভুজাকার ম্যাট্রিক্স, তাই এর ডিটারমিন্যান্ট হল:
+\[|A| = 5 \cdot \alpha \cdot 5 = 25\alpha।\]
+প্রদত্ত \(|A|^2 = 25\) অনুসারে:
+\[(25\alpha)^2 = 25 \implies 625\alpha^2 = 25 \implies \alpha^2 = \frac{25}{625} = \frac{1}{25}।\]
+উভয়পক্ষে বর্গমূল করে পাই \(|\alpha| = \frac{1}{5}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(|\alpha| = \frac{1}{5}\) হলে \(|A| = 25\alpha = \pm 5\), ফলে \(|A|^2 = 25\) হয়। সুতরাং, \(|\alpha| = \frac{1}{5}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q06 - Points of discontinuity of fractional part function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The set of points of discontinuity of the function \(f(x) = x - [x]\), \(x \in \mathbb{R}\) is</p><hr/><p>\(f(x) = x - [x]\), \(x \in \mathbb{R}\) অপেক্ষকটির অসন্তত বিন্দুগুলির সেটটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f(x)\) is continuous at a point \(c \in \mathbb{R}\) if and only if \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\). Here \([x]\) denotes the greatest integer less than or equal to \(x\), so \(f(x) = x - [x]\) is the fractional part function.</p>
+<p><strong>Step 2: Evaluation at Non-Integer Points</strong><br/>For any non-integer \(c \in \mathbb{R} \setminus \mathbb{Z}\), there exists an open interval \((n, n+1)\) containing \(c\) on which \([x] = n\) is constant. Thus \(f(x) = x - n\) on \((n, n+1)\), which is a polynomial and hence continuous at \(c\).</p>
+<p><strong>Step 3: Evaluation at Integer Points</strong><br/>For any integer \(n \in \mathbb{Z}\), the left-hand limit is \(\lim_{x \to n^-} (x - [x]) = n - (n - 1) = 1\), whereas the right-hand limit is \(\lim_{x \to n^+} (x - [x]) = n - n = 0 = f(n)\). Since the left-hand limit and right-hand limit are not equal, \(f(x)\) is discontinuous at every integer.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the set of all points of discontinuity of \(f(x) = x - [x]\) on \(\mathbb{R}\) is the set of all integers, \(\mathbb{Z}\).</p><hr/><p><strong>ধাপ ১: মূল নীতি</strong><br/>একটি অপেক্ষক \(f(x)\) কোনো বিন্দু \(c \in \mathbb{R}\)-তে সন্তত হবে যদি এবং কেবল যদি \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\) হয়। এখানে \([x]\) হল \(x\)-এর অনধিক বৃহত্তম পূর্ণসংখ্যা অপেক্ষক, অর্থাৎ \(f(x) = x - [x]\) হল ভগ্নাংশ অপেক্ষক।</p>
+<p><strong>ধাপ ২: অ-পূর্ণসংখ্যা বিন্দুতে মূল্যায়ন</strong><br/>যেকোনো অ-পূর্ণসংখ্যা \(c \in \mathbb{R} \setminus \mathbb{Z}\)-এর জন্য এমন একটি মুক্ত অন্তরাল \((n, n+1)\) পাওয়া যায় যেখানে \(c\) অবস্থিত এবং এই অন্তরালে \([x] = n\) ধ্রুবক। ফলে \((n, n+1)\) অন্তরালে \(f(x) = x - n\) একটি বহুপদী অপেক্ষক, যা \(c\) বিন্দুতে সন্তত।</p>
+<p><strong>ধাপ ৩: পূর্ণসংখ্যা বিন্দুতে মূল্যায়ন</strong><br/>যেকোনো পূর্ণসংখ্যা \(n \in \mathbb{Z}\)-এর জন্য বামপক্ষের সীমা হল \(\lim_{x \to n^-} (x - [x]) = n - (n - 1) = 1\), যেখানে ডানপক্ষের সীমা হল \(\lim_{x \to n^+} (x - [x]) = n - n = 0 = f(n)\)। যেহেতু বামপক্ষের সীমা ও ডানপক্ষের সীমা সমান নয়, তাই প্রতিটি পূর্ণসংখ্যা বিন্দুতে \(f(x)\) অসন্তত।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(\mathbb{R}\)-এর ওপর \(f(x) = x - [x]\) অপেক্ষকটির অসন্তত বিন্দুগুলির সেট হল সমস্ত পূর্ণসংখ্যার সেট \(\mathbb{Z}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\mathbb{Q}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\mathbb{N}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mathbb{Z}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q07 - Differentiability of piecewise polynomial function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = \begin{cases} x^2 + 3x + a, &amp; x \leq 1 \\ bx + 2, &amp; x &gt; 1 \end{cases}\), \(x \in \mathbb{R}\), is everywhere differentiable, then</p><hr/><p>যদি \(f(x) = \begin{cases} x^2 + 3x + a, &amp; x \leq 1 \\ bx + 2, &amp; x &gt; 1 \end{cases}\), \(x \in \mathbb{R}\) অপেক্ষকটি সর্বত্র অবকলনযোগ্য হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a piecewise function \(f(x) = x^2 + 3x + a\) for \(x \le 1\) and \(f(x) = bx + 2\) for \(x &gt; 1\), which is differentiable everywhere on \(\mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Differentiability at \(x = 1\) requires both continuity at \(x = 1\) and equality of the left-hand derivative (LHD) and right-hand derivative (RHD) at \(x = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For continuity at \(x = 1\): \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)\). For differentiability at \(x = 1\): \(f'(1^-) = f'(1^+)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying continuity at \(x = 1\):
+\[\lim_{x \to 1^-} (x^2 + 3x + a) = \lim_{x \to 1^+} (bx + 2) \implies 1 + 3 + a = b + 2 \implies b - a = 2.\]
+Applying differentiability at \(x = 1\), we differentiate each branch:
+\[f'(x) = \begin{cases} 2x + 3, &amp; x &lt; 1 \\ b, &amp; x &gt; 1 \end{cases}.\]
+Equating the left-hand derivative and right-hand derivative at \(x = 1\):
+\[2(1) + 3 = b \implies b = 5.\]
+Substituting \(b = 5\) into \(b - a = 2\) gives \(5 - a = 2 \implies a = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = 3\) and \(b = 5\), \(f(1^-) = 1 + 3 + 3 = 7\) and \(f(1^+) = 5(1) + 2 = 7\), and both derivatives equal \(5\) at \(x = 1\). Hence, \(a = 3, b = 5\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত খণ্ডিত অপেক্ষকটি হল \(x \le 1\)-এর জন্য \(f(x) = x^2 + 3x + a\) এবং \(x &gt; 1\)-এর জন্য \(f(x) = bx + 2\), যা \(\mathbb{R}\)-এর ওপর সর্বত্র অবকলনযোগ্য।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(x = 1\) বিন্দুতে অবকলনযোগ্য হওয়ার জন্য অপেক্ষকটিকে \(x = 1\) বিন্দুতে সন্তত হতে হবে এবং ওই বিন্দুতে বাম-অবকলজ ও ডান-অবকলজ সমান হতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\(x = 1\) বিন্দুতে সন্ততার শর্ত: \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)\)। অবকলনযোগ্যতার শর্ত: \(f'(1^-) = f'(1^+)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 1\) বিন্দুতে সন্ততার শর্ত প্রয়োগ করে পাই:
+\[\lim_{x \to 1^-} (x^2 + 3x + a) = \lim_{x \to 1^+} (bx + 2) \implies 1 + 3 + a = b + 2 \implies b - a = 2।\]
+অবকলনযোগ্যতার শর্ত প্রয়োগের জন্য প্রতিটি অংশের অবকলন করে পাই:
+\[f'(x) = \begin{cases} 2x + 3, &amp; x &lt; 1 \\ b, &amp; x &gt; 1 \end{cases}।\]
+\(x = 1\) বিন্দুতে বাম-অবকলজ ও ডান-অবকলজ সমান করে পাই:
+\[2(1) + 3 = b \implies b = 5।\]
+\(b = 5\) মানটি \(b - a = 2\) সমীকরণে বসিয়ে পাই \(5 - a = 2 \implies a = 3\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 3\) এবং \(b = 5\) হলে \(f(1^-) = 7 = f(1^+)\) এবং \(x = 1\) বিন্দুতে উভয় অবকলজের মান \(5\) হয়। অতএব, \(a = 3, b = 5\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a = 3, b = 5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 0, b = 5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 0, b = 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = b = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q08 - Functional equation differentiable at zero</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A function \(f : \mathbb{R} \rightarrow \mathbb{R}\), satisfies \(f\left(\frac{x+y}{3}\right) = \frac{f(x) + f(y) + f(0)}{3}\) for all \(x, y \in \mathbb{R}\). If the function \(f\) is differentiable at \(x = 0\), then \(f\) is</p><hr/><p>\(f : \mathbb{R} \rightarrow \mathbb{R}\) একটি অপেক্ষক, যেখানে \(f\left(\frac{x+y}{3}\right) = \frac{f(x) + f(y) + f(0)}{3}\), \(x, y \in \mathbb{R}\)। যদি \(f\) অপেক্ষকটি \(x = 0\) বিন্দুতে অন্তরকলনযোগ্য হয়, তাহলে \(f\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have a function \(f: \mathbb{R} \to \mathbb{R}\) satisfying \(f\left(\frac{x+y}{3}\right) = \frac{f(x) + f(y) + f(0)}{3}\) for all \(x, y \in \mathbb{R}\), and \(f\) is differentiable at \(x = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define an auxiliary function \(g(x) = f(x) - f(0)\) so that \(g(0) = 0\) and \(g\) is also differentiable at \(x = 0\) with \(g'(0) = f'(0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The derivative of \(g\) at any \(x \in \mathbb{R}\) is given by \(g'(x) = \lim_{h \to 0} \frac{g(x+h) - g(x)}{h}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Subtracting \(f(0)\) from both sides of the given functional equation gives:
+\[f\left(\frac{x+y}{3}\right) - f(0) = \frac{(f(x) - f(0)) + (f(y) - f(0))}{3} \implies g\left(\frac{x+y}{3}\right) = \frac{g(x) + g(y)}{3}.\]
+Setting \(y = 0\) yields \(g\left(\frac{x}{3}\right) = \frac{g(x)}{3}\), or equivalently \(g(3u) = 3g(u)\) for all \(u \in \mathbb{R}\). Therefore,
+\[g(x+y) = 3g\left(\frac{x+y}{3}\right) = g(x) + g(y).\]
+Now, for any \(x \in \mathbb{R}\):
+\[g'(x) = \lim_{h \to 0} \frac{g(x+h) - g(x)}{h} = \lim_{h \to 0} \frac{g(x) + g(h) - g(x)}{h} = \lim_{h \to 0} \frac{g(h) - g(0)}{h} = g'(0) = f'(0).\]
+Since \(f'(0)\) is a constant (say \(c\)), \(g'(x) = c\) for all \(x \in \mathbb{R}\). Integrating gives \(g(x) = cx + k\). Since \(g(0) = 0\), we get \(k = 0\), so \(g(x) = cx\). Thus \(f(x) = cx + f(0)\), which is a linear function.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(f(x) = cx + d\) into the functional equation gives \(c\left(\frac{x+y}{3}\right) + d = \frac{cx + d + cy + d + d}{3} = c\left(\frac{x+y}{3}\right) + d\), which holds identically. Hence, \(f\) is linear.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) অপেক্ষকটি সমস্ত \(x, y \in \mathbb{R}\)-এর জন্য \(f\left(\frac{x+y}{3}\right) = \frac{f(x) + f(y) + f(0)}{3}\) সমীকরণটি সিদ্ধ করে এবং \(f\) অপেক্ষকটি \(x = 0\) বিন্দুতে অন্তরকলনযোগ্য।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(g(x) = f(x) - f(0)\), ফলে \(g(0) = 0\) এবং \(g\) অপেক্ষকটিও \(x = 0\) বিন্দুতে অন্তরকলনযোগ্য যেখানে \(g'(0) = f'(0)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>যেকোনো \(x \in \mathbb{R}\)-এর জন্য \(g\)-এর অন্তরকলজ হল \(g'(x) = \lim_{h \to 0} \frac{g(x+h) - g(x)}{h}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণের উভয়পক্ষ থেকে \(f(0)\) বিয়োগ করে পাই:
+\[f\left(\frac{x+y}{3}\right) - f(0) = \frac{(f(x) - f(0)) + (f(y) - f(0))}{3} \implies g\left(\frac{x+y}{3}\right) = \frac{g(x) + g(y)}{3}।\]
+\(y = 0\) বসিয়ে পাই \(g\left(\frac{x}{3}\right) = \frac{g(x)}{3}\), অর্থাৎ সমস্ত \(u \in \mathbb{R}\)-এর জন্য \(g(3u) = 3g(u)\)। সুতরাং,
+\[g(x+y) = 3g\left(\frac{x+y}{3}\right) = g(x) + g(y)।\]
+এখন, যেকোনো \(x \in \mathbb{R}\)-এর জন্য:
+\[g'(x) = \lim_{h \to 0} \frac{g(x+h) - g(x)}{h} = \lim_{h \to 0} \frac{g(x) + g(h) - g(x)}{h} = \lim_{h \to 0} \frac{g(h) - g(0)}{h} = g'(0) = f'(0)।\]
+যেহেতু \(f'(0)\) একটি ধ্রুবক (ধরি \(c\)), তাই সমস্ত \(x \in \mathbb{R}\)-এর জন্য \(g'(x) = c\)। সমাকলন করে পাই \(g(x) = cx + k\)। \(g(0) = 0\) হওয়ায় \(k = 0\), অর্থাৎ \(g(x) = cx\)। সুতরাং \(f(x) = cx + f(0)\), যা একটি রৈখিক অপেক্ষক।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(f(x) = cx + d\) প্রদত্ত সমীকরণে বসালে উভয়পক্ষ অভিন্নভাবে সমান হয়। অতএব, \(f\) একটি রৈখিক অপেক্ষক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>linear</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>quadratic</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>cubic</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>biquadratic</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q09 - Definite integral using King property</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the integral \(\int_3^6 \frac{\sqrt{x}}{\sqrt{9-x}+\sqrt{x}}\,dx\) is</p><hr/><p>\(\int_3^6 \frac{\sqrt{x}}{\sqrt{9-x}+\sqrt{x}}\,dx\) সমাকলনটির মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral:
+\[I = \int_3^6 \frac{\sqrt{x}}{\sqrt{9-x}+\sqrt{x}}\,dx.\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \([3, 6]\), both \(x \ge 0\) and \(9 - x \ge 0\), and the denominator \(\sqrt{9-x} + \sqrt{x} &gt; 0\), so the integrand is continuous and well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the definite integral reflection property (King's property):
+\[\int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(a = 3\) and \(b = 6\), so \(a + b = 9\). Replacing \(x\) by \(9 - x\) gives:
+\[I = \int_3^6 \frac{\sqrt{9-x}}{\sqrt{9-(9-x)}+\sqrt{9-x}}\,dx = \int_3^6 \frac{\sqrt{9-x}}{\sqrt{x}+\sqrt{9-x}}\,dx.\]
+Adding the original integral and the transformed integral:
+\[2I = \int_3^6 \frac{\sqrt{x} + \sqrt{9-x}}{\sqrt{9-x}+\sqrt{x}}\,dx = \int_3^6 1\,dx = [x]_3^6 = 6 - 3 = 3.\]
+Dividing by \(2\) gives \(I = \frac{3}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand lies between \(0\) and \(1\) on \([3, 6]\), the integral must lie between \(0\) and \(3\), and \(\frac{3}{2} = 1.5\) is consistent. Thus, the value of the integral is \(\frac{3}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত নির্দিষ্ট সমাকলটির মান নির্ণয় করতে হবে:
+\[I = \int_3^6 \frac{\sqrt{x}}{\sqrt{9-x}+\sqrt{x}}\,dx।\]</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\([3, 6]\) অন্তরালে \(x \ge 0\) এবং \(9 - x \ge 0\), এবং হর \(\sqrt{9-x} + \sqrt{x} &gt; 0\), ফলে সমাকল্যটি সন্তত ও সুসংজ্ঞাত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>নির্দিষ্ট সমাকলের ধর্ম অনুযায়ী:
+\[\int_a^b f(x)\,dx = \int_a^b f(a+b-x)\,dx।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>এখানে \(a = 3\) এবং \(b = 6\), সুতরাং \(a + b = 9\)। \(x\)-এর পরিবর্তে \(9 - x\) বসিয়ে পাই:
+\[I = \int_3^6 \frac{\sqrt{9-x}}{\sqrt{9-(9-x)}+\sqrt{9-x}}\,dx = \int_3^6 \frac{\sqrt{9-x}}{\sqrt{x}+\sqrt{9-x}}\,dx।\]
+মূল সমাকল ও রূপান্তরিত সমাকলটি যোগ করে পাই:
+\[2I = \int_3^6 \frac{\sqrt{x} + \sqrt{9-x}}{\sqrt{9-x}+\sqrt{x}}\,dx = \int_3^6 1\,dx = [x]_3^6 = 6 - 3 = 3।\]
+\(2\) দিয়ে ভাগ করে পাই \(I = \frac{3}{2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\([3, 6]\) অন্তরালে সমাকল্যটির মান \(0\) ও \(1\)-এর মধ্যে থাকায় সমাকলটির মান \(0\) ও \(3\)-এর মধ্যে হওয়া উচিত, এবং \(\frac{3}{2} = 1.5\) যুক্তিযুক্ত। অতএব, সমাকলনটির মান হল \(\frac{3}{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q10 - Definite integral of greatest integer function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\int_0^{1.5} [x^2]\,dx\) is equal to</p><hr/><p>\(\int_0^{1.5} [x^2]\,dx\) এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\int_0^{1.5} [x^2]\,dx\), where \([t]\) denotes the greatest integer less than or equal to \(t\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand \([x^2]\) is a step function whose value changes whenever \(x^2\) crosses an integer on the interval \([0, 1.5]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>On \([0, 1.5]\), \(0 \le x^2 \le 2.25\). The integer values attained by \(x^2\) are \(0\), \(1\), and \(2\), so we split the integral at \(x = 1\) and \(x = \sqrt{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(0 \le x &lt; 1\), we have \(0 \le x^2 &lt; 1\), so \([x^2] = 0\).
+For \(1 \le x &lt; \sqrt{2}\), we have \(1 \le x^2 &lt; 2\), so \([x^2] = 1\).
+For \(\sqrt{2} \le x \le 1.5\), we have \(2 \le x^2 \le 2.25 &lt; 3\), so \([x^2] = 2\).
+Splitting the integral accordingly:
+\[\int_0^{1.5} [x^2]\,dx = \int_0^1 0\,dx + \int_1^{\sqrt{2}} 1\,dx + \int_{\sqrt{2}}^{1.5} 2\,dx = 0 + (\sqrt{2} - 1) + 2(1.5 - \sqrt{2}) = \sqrt{2} - 1 + 3 - 2\sqrt{2} = 2 - \sqrt{2}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sqrt{2} \approx 1.414\), \(2 - \sqrt{2} \approx 0.586 &gt; 0\), which is consistent with a non-negative integrand over \([0, 1.5]\). Thus, the value of the integral is \(2 - \sqrt{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(\int_0^{1.5} [x^2]\,dx\) সমাকলটির মান নির্ণয় করতে হবে, যেখানে \([t]\) হল \(t\)-এর অনধিক বৃহত্তম পূর্ণসংখ্যা অপেক্ষক।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\([x^2]\) একটি সোপান অপেক্ষক, যার মান \([0, 1.5]\) অন্তরালে \(x^2\) কোনো পূর্ণসংখ্যা অতিক্রম করার সাথে সাথে পরিবর্তিত হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\([0, 1.5]\) অন্তরালে \(0 \le x^2 \le 2.25\)। এখানে \(x^2\) যে পূর্ণসংখ্যা মানগুলি অতিক্রম করে সেগুলি হল \(0\), \(1\) এবং \(2\); তাই \(x = 1\) এবং \(x = \sqrt{2}\) বিন্দুতে সমাকলটিকে ভেঙে নিতে হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(0 \le x &lt; 1\)-এর জন্য \(0 \le x^2 &lt; 1\), ফলে \([x^2] = 0\)।
+\(1 \le x &lt; \sqrt{2}\)-এর জন্য \(1 \le x^2 &lt; 2\), ফলে \([x^2] = 1\)।
+\(\sqrt{2} \le x \le 1.5\)-এর জন্য \(2 \le x^2 \le 2.25 &lt; 3\), ফলে \([x^2] = 2\)।
+সমাকলটিকে অংশে বিভক্ত করে পাই:
+\[\int_0^{1.5} [x^2]\,dx = \int_0^1 0\,dx + \int_1^{\sqrt{2}} 1\,dx + \int_{\sqrt{2}}^{1.5} 2\,dx = 0 + (\sqrt{2} - 1) + 2(1.5 - \sqrt{2}) = \sqrt{2} - 1 + 3 - 2\sqrt{2} = 2 - \sqrt{2}।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\sqrt{2} \approx 1.414\), তাই \(2 - \sqrt{2} \approx 0.586 &gt; 0\), যা অ-ঋণাত্মক সমাকল্যের জন্য সঙ্গতিপূর্ণ। অতএব, সমাকলটির মান হল \(2 - \sqrt{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2-\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2+\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q11 - Local extrema of cubic polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f(x) = 2x^3 - 3x^2 - 12x + 4\), \(x \in \mathbb{R}\) has</p><hr/><p>\(f(x) = 2x^3 - 3x^2 - 12x + 4\), \(x \in \mathbb{R}\), অপেক্ষকটির</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the cubic polynomial \(f(x) = 2x^3 - 3x^2 - 12x + 4\) for \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)\) is a polynomial, it is twice differentiable everywhere on \(\mathbb{R}\), and local extrema occur at critical points where \(f'(x) = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the second derivative test, if \(f'(c) = 0\) and \(f''(c) &lt; 0\), then \(x = c\) is a point of local maximum; if \(f''(c) &gt; 0\), then \(x = c\) is a point of local minimum.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\) with respect to \(x\):
+\[f'(x) = 6x^2 - 6x - 12 = 6(x^2 - x - 2) = 6(x - 2)(x + 1).\]
+Setting \(f'(x) = 0\) yields two critical points: \(x = -1\) and \(x = 2\).
+Differentiating again gives \(f''(x) = 12x - 6\).
+At \(x = -1\): \(f''(-1) = 12(-1) - 6 = -18 &lt; 0\), so \(x = -1\) is a point of local maximum.
+At \(x = 2\): \(f''(2) = 12(2) - 6 = 18 &gt; 0\), so \(x = 2\) is a point of local minimum.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>There are exactly two distinct critical points with opposite signs of \(f''(x)\). Therefore, \(f(x)\) has one local maximum and one local minimum.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(x \in \mathbb{R}\)-এর জন্য প্রদত্ত ত্রিঘাত বহুপদী অপেক্ষকটি হল \(f(x) = 2x^3 - 3x^2 - 12x + 4\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(f(x)\) একটি বহুপদী অপেক্ষক, তাই এটি \(\mathbb{R}\)-এর ওপর সর্বত্র দুইবার অবকলনযোগ্য এবং \(f'(x) = 0\) বিন্দুগুলিতে স্থানীয় চরম বা অবম মান থাকতে পারে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>দ্বিতীয় অবকলজ পরীক্ষা অনুযায়ী, যদি \(f'(c) = 0\) এবং \(f''(c) &lt; 0\) হয়, তবে \(x = c\) একটি স্থানীয় চরম বিন্দু; এবং যদি \(f''(c) &gt; 0\) হয়, তবে \(x = c\) একটি স্থানীয় অবম বিন্দু।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x\)-এর সাপেক্ষে \(f(x)\)-এর অবকলন করে পাই:
+\[f'(x) = 6x^2 - 6x - 12 = 6(x^2 - x - 2) = 6(x - 2)(x + 1)।\]
+\(f'(x) = 0\) বসিয়ে দুটি সন্ধিক্ষণ বিন্দু পাওয়া যায়: \(x = -1\) এবং \(x = 2\)।
+পুনরায় অবকলন করে পাই \(f''(x) = 12x - 6\)।
+\(x = -1\) বিন্দুতে: \(f''(-1) = 12(-1) - 6 = -18 &lt; 0\), অর্থাৎ \(x = -1\) বিন্দুতে স্থানীয় চরম মান আছে।
+\(x = 2\) বিন্দুতে: \(f''(2) = 12(2) - 6 = 18 &gt; 0\), অর্থাৎ \(x = 2\) বিন্দুতে স্থানীয় অবম মান আছে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>দুটি পৃথক সন্ধিক্ষণ বিন্দুতে \(f''(x)\)-এর চিহ্ন বিপরীত। অতএব, অপেক্ষকটির একটি বিন্দুতে স্থানীয় চরম মান ও একটি বিন্দুতে স্থানীয় অবম মান আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two points of local maximum.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two points of local minimum.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>one local maximum and one local minimum.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>neither maximum nor minimum.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q12 - Minimum sum of squares of quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For what value of '\(a\)', the sum of the squares of the roots of the equation \(x^2 - (a - 2)x - a + 1 = 0\) will have the least value?</p><hr/><p>'\(a\)'-এর কোন মানের জন্য, \(x^2 - (a - 2)x - a + 1 = 0\) সমীকরণটির বীজগুলির বর্গের সমষ্টি সর্বনিম্ন হবে?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the quadratic equation \(x^2 - (a - 2)x - a + 1 = 0\), and we need to find the value of \(a\) that minimizes the sum of the squares of its roots.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\alpha\) and \(\beta\) be the roots of the quadratic equation.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Vieta's formulas for \(x^2 + px + q = 0\), we have \(\alpha + \beta = -p\) and \(\alpha\beta = q\). The sum of squares of the roots is \(\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the given equation \(x^2 - (a - 2)x + (1 - a) = 0\):
+\[\alpha + \beta = a - 2, \quad \alpha\beta = 1 - a.\]
+Computing the sum of the squares of the roots:
+\[S(a) = \alpha^2 + \beta^2 = (a - 2)^2 - 2(1 - a) = a^2 - 4a + 4 - 2 + 2a = a^2 - 2a + 2.\]
+Completing the square:
+\[S(a) = (a - 1)^2 + 1.\]
+Since \((a - 1)^2 \ge 0\) for all real \(a\), \(S(a)\) attains its minimum value of \(1\) when \(a - 1 = 0\), i.e., \(a = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(a = 1\), the equation becomes \(x^2 + x = 0\), whose roots are \(0\) and \(-1\) (both real), giving \(0^2 + (-1)^2 = 1\). Thus, the required value is \(a = 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত দ্বিঘাত সমীকরণটি হল \(x^2 - (a - 2)x - a + 1 = 0\), এবং '\(a\)'-এর যে মানের জন্য সমীকরণটির বীজগুলির বর্গের সমষ্টি সর্বনিম্ন হবে তা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি প্রদত্ত দ্বিঘাত সমীকরণটির দুটি বীজ হল \(\alpha\) এবং \(\beta\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>\(x^2 + px + q = 0\) সমীকরণের জন্য ভিয়েতার সূত্র অনুযায়ী \(\alpha + \beta = -p\) এবং \(\alpha\beta = q\)। বীজগুলির বর্গের সমষ্টি হল \(\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণ \(x^2 - (a - 2)x + (1 - a) = 0\) থেকে পাই:
+\[\alpha + \beta = a - 2, \quad \alpha\beta = 1 - a।\]
+বীজগুলির বর্গের সমষ্টি নির্ণয় করে পাই:
+\[S(a) = \alpha^2 + \beta^2 = (a - 2)^2 - 2(1 - a) = a^2 - 4a + 4 - 2 + 2a = a^2 - 2a + 2।\]
+পূর্ণবর্গ আকারে সাজিয়ে পাই:
+\[S(a) = (a - 1)^2 + 1।\]
+যেহেতু সমস্ত বাস্তব \(a\)-এর জন্য \((a - 1)^2 \ge 0\), তাই \(S(a)\)-এর মান সর্বনিম্ন (\(1\)) হবে যখন \(a - 1 = 0\), অর্থাৎ \(a = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 1\) হলে সমীকরণটি দাঁড়ায় \(x^2 + x = 0\), যার বীজগুলি \(0\) ও \(-1\) (উভয়ই বাস্তব), এবং এদের বর্গের সমষ্টি \(0^2 + (-1)^2 = 1\)। অতএব, নির্ণেয় মান হল \(a = 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q13 - Derivative at zero for least degree polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(p(x)\) be a real polynomial of least degree which has a local maximum at \(x = 1\) and a local minimum at \(x = 3\). If \(p(1) = 6\) and \(p(3) = 2\), then \(p'(0)\) is equal to</p><hr/><p>মনে করো \(p(x)\) একটি বাস্তব ও ক্ষুদ্রতম ডিগ্রির পলিনোমিয়াল যার একটি স্থানীয় চরম মান \(x = 1\)-তে এবং একটি স্থানীয় অবম মান \(x = 3\)-তে আছে। যদি \(p(1) = 6\) এবং \(p(3) = 2\) হয়, তবে \(p'(0)\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(p(x)\) is a real polynomial of least degree with a local maximum at \(x = 1\), a local minimum at \(x = 3\), \(p(1) = 6\), and \(p(3) = 2\). We need to find \(p'(0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(p(x)\) has two distinct local extrema at \(x = 1\) and \(x = 3\), \(p'(x)\) must vanish at both \(1\) and \(3\) and change sign there. Thus \(p'(x)\) has degree at least \(2\), so \(p(x)\) has least degree \(3\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We can write \(p'(x) = k(x - 1)(x - 3)\) for some non-zero real constant \(k\), and recover \(p(x)\) by integration.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(p'(x)\):
+\[p'(x) = k(x^2 - 4x + 3).\]
+Integrating with respect to \(x\):
+\[p(x) = k\left(\frac{x^3}{3} - 2x^2 + 3x\right) + C.\]
+Using \(p(3) = 2\):
+\[p(3) = k\left(\frac{27}{3} - 2(9) + 3(3)\right) + C = k(9 - 18 + 9) + C = C = 2.\]
+Using \(p(1) = 6\) and \(C = 2\):
+\[p(1) = k\left(\frac{1}{3} - 2 + 3\right) + 2 = \frac{4}{3}k + 2 = 6 \implies \frac{4}{3}k = 4 \implies k = 3.\]
+Therefore, \(p'(x) = 3(x - 1)(x - 3)\), and evaluating at \(x = 0\) gives:
+\[p'(0) = 3(-1)(-3) = 9.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(k = 3 &gt; 0\), \(p''(1) = 3(2(1) - 4) = -6 &lt; 0\) (local maximum at \(x = 1\)) and \(p''(3) = 3(2(3) - 4) = 6 &gt; 0\) (local minimum at \(x = 3\)). Thus, \(p'(0) = 9\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(p(x)\) একটি ক্ষুদ্রতম ঘাতের বাস্তব বহুপদী যার \(x = 1\)-এ একটি স্থানীয় চরম মান এবং \(x = 3\)-এ একটি স্থানীয় অবম মান আছে, এবং \(p(1) = 6\), \(p(3) = 2\)। আমাদের \(p'(0)\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(p(x)\)-এর \(x = 1\) এবং \(x = 3\) বিন্দুতে দুটি পৃথক স্থানীয় চরম/অবম মান আছে, তাই ওই দুটি বিন্দুতে \(p'(x) = 0\) হবে এবং চিহ্ন পরিবর্তন করবে। সুতরাং \(p'(x)\)-এর ঘাত অন্তত \(2\), অর্থাৎ \(p(x)\)-এর ক্ষুদ্রতম ঘাত \(3\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>কোনো অশূন্য বাস্তব ধ্রুবক \(k\)-এর জন্য \(p'(x) = k(x - 1)(x - 3)\) লেখা যায় এবং সমাকলনের মাধ্যমে \(p(x)\) নির্ণয় করা যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(p'(x)\) বিস্তৃত করে পাই:
+\[p'(x) = k(x^2 - 4x + 3)।\]
+\(x\)-এর সাপেক্ষে সমাকলন করে পাই:
+\[p(x) = k\left(\frac{x^3}{3} - 2x^2 + 3x\right) + C।\]
+\(p(3) = 2\) ব্যবহার করে পাই:
+\[p(3) = k\left(\frac{27}{3} - 2(9) + 3(3)\right) + C = k(9 - 18 + 9) + C = C = 2।\]
+\(p(1) = 6\) এবং \(C = 2\) বসিয়ে পাই:
+\[p(1) = k\left(\frac{1}{3} - 2 + 3\right) + 2 = \frac{4}{3}k + 2 = 6 \implies \frac{4}{3}k = 4 \implies k = 3।\]
+অতএব, \(p'(x) = 3(x - 1)(x - 3)\), এবং \(x = 0\) বসিয়ে পাই:
+\[p'(0) = 3(-1)(-3) = 9।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(k = 3 &gt; 0\) হওয়ায় \(p''(1) = -6 &lt; 0\) (\(x = 1\)-এ স্থানীয় চরম মান) এবং \(p''(3) = 6 &gt; 0\) (\(x = 3\)-এ স্থানীয় অবম মান)। সুতরাং, \(p'(0) = 9\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>8</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>9</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q14 - Second derivative from integral relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x = \int_0^y \frac{1}{\sqrt{1+9t^2}}\,dt\) and \(\frac{d^2y}{dx^2} = ay\), then \(a\) is equal to</p><hr/><p>যদি \(x = \int_0^y \frac{1}{\sqrt{1+9t^2}}\,dt\) এবং \(\frac{d^2y}{dx^2} = ay\) হয়, তবে \(a\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(x = \int_0^y \frac{1}{\sqrt{1+9t^2}}\,dt\) and \(\frac{d^2y}{dx^2} = ay\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\frac{1}{\sqrt{1+9t^2}} &gt; 0\) for all real \(t\), \(x\) is a strictly increasing differentiable function of \(y\), so \(\frac{dy}{dx} = \left(\frac{dx}{dy}\right)^{-1}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus, \(\frac{d}{dy}\int_0^y g(t)\,dt = g(y)\). Also, by the chain rule, \(\frac{d}{dx} f(y) = f'(y)\frac{dy}{dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(x\) with respect to \(y\):
+\[\frac{dx}{dy} = \frac{1}{\sqrt{1+9y^2}}.\]
+Taking the reciprocal gives:
+\[\frac{dy}{dx} = \sqrt{1+9y^2}.\]
+Differentiating both sides with respect to \(x\) using the chain rule:
+\[\frac{d^2y}{dx^2} = \frac{1}{2\sqrt{1+9y^2}} \cdot (18y) \cdot \frac{dy}{dx} = \frac{9y}{\sqrt{1+9y^2}} \cdot \sqrt{1+9y^2} = 9y.\]
+Comparing with \(\frac{d^2y}{dx^2} = ay\), we obtain \(a = 9\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Evaluating directly: \(x = \frac{1}{3}\sinh^{-1}(3y) \implies y = \frac{1}{3}\sinh(3x)\), and \(\frac{d^2y}{dx^2} = 3\sinh(3x) = 9y\), confirming \(a = 9\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত আছে \(x = \int_0^y \frac{1}{\sqrt{1+9t^2}}\,dt\) এবং \(\frac{d^2y}{dx^2} = ay\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>সমস্ত বাস্তব \(t\)-এর জন্য \(\frac{1}{\sqrt{1+9t^2}} &gt; 0\) হওয়ায় \(x\) হল \(y\)-এর একটি যথার্থ বর্ধিষ্ণু অবকলনযোগ্য অপেক্ষক, ফলে \(\frac{dy}{dx} = \left(\frac{dx}{dy}\right)^{-1}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>কলনবিদ্যার মৌলিক উপপাদ্য অনুযায়ী \(\frac{d}{dy}\int_0^y g(t)\,dt = g(y)\) এবং শৃঙ্খল নিয়ম অনুযায়ী \(\frac{d}{dx} f(y) = f'(y)\frac{dy}{dx}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y\)-এর সাপেক্ষে \(x\)-এর অবকলন করে পাই:
+\[\frac{dx}{dy} = \frac{1}{\sqrt{1+9y^2}}।\]
+অনোন্যক নিয়ে পাই:
+\[\frac{dy}{dx} = \sqrt{1+9y^2}।\]
+শৃঙ্খল নিয়ম প্রয়োগ করে \(x\)-এর সাপেক্ষে উভয়পক্ষের অবকলন করে পাই:
+\[\frac{d^2y}{dx^2} = \frac{1}{2\sqrt{1+9y^2}} \cdot (18y) \cdot \frac{dy}{dx} = \frac{9y}{\sqrt{1+9y^2}} \cdot \sqrt{1+9y^2} = 9y।\]
+\(\frac{d^2y}{dx^2} = ay\)-এর সাথে তুলনা করে পাই \(a = 9\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সরাসরি সমাকলন করলে \(y = \frac{1}{3}\sinh(3x)\) পাওয়া যায়, যার দ্বিতীয় অবকলজ \(9y\)। অতএব, \(a = 9\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>9</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q15 - Symmetric definite integral with absolute value</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\int_{-1}^1 \frac{x^3 + |x| + 1}{x^2 + 2|x| + 1}\,dx\) is equal to</p><hr/><p>\(\int_{-1}^1 \frac{x^3 + |x| + 1}{x^2 + 2|x| + 1}\,dx\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral:
+\[I = \int_{-1}^1 \frac{x^3 + |x| + 1}{x^2 + 2|x| + 1}\,dx.\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integration interval \([-1, 1]\) is symmetric about \(0\), and the denominator \(x^2 + 2|x| + 1 = (|x| + 1)^2 \ge 1 &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a symmetric interval \([-a, a]\), the integral of an odd function is \(0\), and the integral of an even function is \(2\int_0^a f(x)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Splitting the integrand into two terms:
+\[I = \int_{-1}^1 \frac{x^3}{x^2 + 2|x| + 1}\,dx + \int_{-1}^1 \frac{|x| + 1}{x^2 + 2|x| + 1}\,dx.\]
+Since \(g(x) = \frac{x^3}{x^2 + 2|x| + 1}\) satisfies \(g(-x) = -g(x)\), it is an odd function, so its integral over \([-1, 1]\) is \(0\).
+The second integrand \(h(x) = \frac{|x| + 1}{x^2 + 2|x| + 1}\) satisfies \(h(-x) = h(x)\), so it is an even function. For \(x \in [0, 1]\), \(|x| = x\), giving:
+\[I = 2 \int_0^1 \frac{x + 1}{x^2 + 2x + 1}\,dx = 2 \int_0^1 \frac{x + 1}{(x + 1)^2}\,dx = 2 \int_0^1 \frac{1}{x + 1}\,dx.\]
+Evaluating the integral:
+\[I = 2 \left[\log(x + 1)\right]_0^1 = 2(\log 2 - \log 1) = 2 \log 2.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>On \([0, 1]\), \(\frac{1}{x+1}\) lies between \(\frac{1}{2}\) and \(1\), so \(2 \int_0^1 \frac{1}{x+1}\,dx\) lies between \(1\) and \(2\), and \(2\log 2 \approx 1.386\) is consistent. Thus, the value of the integral is \(2 \log 2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত নির্দিষ্ট সমাকলটির মান নির্ণয় করতে হবে:
+\[I = \int_{-1}^1 \frac{x^3 + |x| + 1}{x^2 + 2|x| + 1}\,dx।\]</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>সমাকলনের সীমা \([-1, 1]\) মূলবিন্দুর সাপেক্ষে প্রতিসম এবং হর \(x^2 + 2|x| + 1 = (|x| + 1)^2 \ge 1 &gt; 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতিসমূহ</strong><br/>প্রতিসম অন্তরাল \([-a, a]\)-তে অযুগ্ম অপেক্ষকের সমাকল \(0\) হয় এবং যুগ্ম অপেক্ষকের সমাকল \(2\int_0^a f(x)\,dx\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমাকল্যটিকে দুটি অংশে বিভক্ত করে পাই:
+\[I = \int_{-1}^1 \frac{x^3}{x^2 + 2|x| + 1}\,dx + \int_{-1}^1 \frac{|x| + 1}{x^2 + 2|x| + 1}\,dx।\]
+যেহেতু \(g(x) = \frac{x^3}{x^2 + 2|x| + 1}\) একটি অযুগ্ম অপেক্ষক (\(g(-x) = -g(x)\)), তাই \([-1, 1]\) অন্তরালে এর সমাকল \(0\)।
+দ্বিতীয় অপেক্ষক \(h(x) = \frac{|x| + 1}{x^2 + 2|x| + 1}\) একটি যুগ্ম অপেক্ষক (\(h(-x) = h(x)\))। \(x \in [0, 1]\)-এর জন্য \(|x| = x\), ফলে:
+\[I = 2 \int_0^1 \frac{x + 1}{x^2 + 2x + 1}\,dx = 2 \int_0^1 \frac{x + 1}{(x + 1)^2}\,dx = 2 \int_0^1 \frac{1}{x + 1}\,dx।\]
+সমাকলন করে পাই:
+\[I = 2 \left[\log(x + 1)\right]_0^1 = 2(\log 2 - \log 1) = 2 \log 2।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\([0, 1]\)-এ \(\frac{1}{x+1}\)-এর মান \(\frac{1}{2}\) ও \(1\)-এর মধ্যে থাকায় \(I\)-এর মান \(1\) ও \(2\)-এর মধ্যে হওয়া উচিত এবং \(2\log 2 \approx 1.386\) যুক্তিযুক্ত। অতএব, সমাকলটির মান হল \(2 \log 2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 \log 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4 \log 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q16 - Applicability of Rolle theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A function \(f\) is defined by \(f(x) = 2 + (x - 1)^{2/3}\) on \([0, 2]\). Which of the following statements is incorrect?</p><hr/><p>\(f(x) = 2 + (x - 1)^{2/3}\) অপেক্ষকটি \([0, 2]\)-তে সংজ্ঞাত। তাহলে নিম্নলিখিত বক্তব্যগুলির মধ্যে কোনটি সঠিক নয়?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's theorem on \([a, b]\) requires three conditions: (i) \(f\) is continuous on \([a, b]\), (ii) \(f\) is differentiable on \((a, b)\), and (iii) \(f(a) = f(b)\).</p>
+<p><strong>Step 2: Evaluation of Continuity and Endpoint Values</strong><br/>For \(f(x) = 2 + (x - 1)^{2/3}\), the function is continuous everywhere on \([0, 2]\). At the endpoints, \(f(0) = 2 + (-1)^{2/3} = 2 + 1 = 3\) and \(f(2) = 2 + (1)^{2/3} = 2 + 1 = 3\), so \(f(0) = f(2)\).</p>
+<p><strong>Step 3: Evaluation of Differentiability</strong><br/>Differentiating gives \(f'(x) = \frac{2}{3(x - 1)^{1/3}}\). At \(x = 1 \in (0, 2)\), the denominator becomes zero and \(f'(x) \to \pm\infty\), so \(f\) is not differentiable at \(x = 1\). Therefore, \(f\) is not derivable in \((0, 2)\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Because differentiability on the open interval \((0, 2)\) fails at \(x = 1\), the second hypothesis of Rolle's theorem is violated. Hence, the statement that Rolle's theorem is applicable on \([0, 2]\) is incorrect.</p><hr/><p><strong>ধাপ ১: মূল নীতি</strong><br/>\([a, b]\) অন্তরালে রোলের উপপাদ্য প্রযোজ্য হওয়ার জন্য তিনটি শর্ত প্রয়োজন: (i) \(f\), \([a, b]\)-তে সন্তত, (ii) \(f\), \((a, b)\)-তে অবকলনযোগ্য, এবং (iii) \(f(a) = f(b)\)।</p>
+<p><strong>ধাপ ২: সন্ততা ও প্রান্তবিন্দুর মান নির্ণয়</strong><br/>\(f(x) = 2 + (x - 1)^{2/3}\) অপেক্ষকটি \([0, 2]\) অন্তরালে সর্বত্র সন্তত। প্রান্তবিন্দুতে \(f(0) = 2 + (-1)^{2/3} = 3\) এবং \(f(2) = 2 + (1)^{2/3} = 3\), অর্থাৎ \(f(0) = f(2)\)।</p>
+<p><strong>ধাপ ৩: অবকলনযোগ্যতা পরীক্ষা</strong><br/>অবকলন করে পাই \(f'(x) = \frac{2}{3(x - 1)^{1/3}}\)। \(x = 1 \in (0, 2)\) বিন্দুতে হর শূন্য হয় এবং \(f'(x) \to \pm\infty\) হয়, ফলে \(x = 1\) বিন্দুতে \(f\) অবকলনযোগ্য নয়। অর্থাৎ \(f\), \((0, 2)\)-তে অবকলনযোগ্য নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>যেহেতু \((0, 2)\) মুক্ত অন্তরালের \(x = 1\) বিন্দুতে অবকলনযোগ্যতার শর্তটি সিদ্ধ হয় না, তাই রোলের উপপাদ্যটি \([0, 2]\)-তে প্রযোজ্য নয়। অতএব, রোলের উপপাদ্যটি \([0, 2]\)-তে প্রযোজ্য—এই বক্তব্যটি সঠিক নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is not derivable in \((0, 2)\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous in \([0, 2]\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(0) = f(2)\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Rolle's theorem is applicable on \([0, 2]\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

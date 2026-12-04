@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q01 - Hundredth power of a rotation matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(A = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\) and \(\theta = \frac{2\pi}{7}\), then \(A^{100} = A \times A \times \dots\) (100 times) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(2 \times 2\) matrix \(A = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\) with angle \(\theta = \frac{2\pi}{7}\), and we need to find \(A^{100}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard matrix multiplication and trigonometric periodicity with period \(2\pi\) are used.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a rotation matrix \(A(\theta) = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\), repeated multiplication yields \(A^n = \begin{pmatrix} \cos n\theta & -\sin n\theta \\ \sin n\theta & \cos n\theta \end{pmatrix}\) for any positive integer \(n\), which follows from the angle-addition identities \(\cos(a+b) = \cos a \cos b - \sin a \sin b\) and \(\sin(a+b) = \sin a \cos b + \cos a \sin b\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Setting \(n = 100\), we have:<br/>\[A^{100} = \begin{pmatrix} \cos 100\theta & -\sin 100\theta \\ \sin 100\theta & \cos 100\theta \end{pmatrix}\]<br/>Since \(\theta = \frac{2\pi}{7}\), it follows that \(7\theta = 2\pi\). Dividing \(100\) by \(7\) gives \(100 = 14 \times 7 + 2\). Therefore:<br/>\[100\theta = 14(7\theta) + 2\theta = 14(2\pi) + 2\theta = 28\pi + 2\theta\]<br/>Because \(\cos(28\pi + 2\theta) = \cos 2\theta\) and \(\sin(28\pi + 2\theta) = \sin 2\theta\), substituting these back gives:<br/>\[A^{100} = \begin{pmatrix} \cos 2\theta & -\sin 2\theta \\ \sin 2\theta & \cos 2\theta \end{pmatrix}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(A^7 = I\) (the identity matrix), so \(A^{100} = (A^7)^{14} A^2 = I^{14} A^2 = A^2\), confirming the result. Thus, the matrix \(A^{100}\) is \(\begin{pmatrix} \cos 2\theta & -\sin 2\theta \\ \sin 2\theta & \cos 2\theta \end{pmatrix}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{pmatrix} \cos 2\theta & -\sin 2\theta \\ \sin 2\theta & \cos 2\theta \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q02 - Alternating sum of even polynomial coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((1 + x + x^2 + x^3)^5 = \sum_{k=0}^{15} a_k x^k\) then \(\sum_{k=0}^{7} (-1)^k \cdot a_{2k}\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial identity \((1 + x + x^2 + x^3)^5 = \sum_{k=0}^{15} a_k x^k\), and we need to evaluate \(\sum_{k=0}^{7} (-1)^k \cdot a_{2k}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(i = \sqrt{-1}\) denote the imaginary unit, satisfying \(i^2 = -1\), \(i^3 = -i\), and \(i^4 = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any polynomial \(P(x) = \sum_{k=0}^{n} a_k x^k\) with real coefficients, evaluating \(P(i)\) separates the even-indexed and odd-indexed coefficients into real and imaginary parts:<br/>\[\operatorname{Re}(P(i)) = a_0 - a_2 + a_4 - a_6 + \dots = \sum_{k \ge 0} (-1)^k a_{2k}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(f(x) = (1 + x + x^2 + x^3)^5\). Substituting \(x = i\) into the right-hand side gives:<br/>\[f(i) = \sum_{k=0}^{15} a_k i^k = (a_0 - a_2 + a_4 - a_6 + a_8 - a_{10} + a_{12} - a_{14}) + i(a_1 - a_3 + a_5 - a_7 + a_9 - a_{11} + a_{13} - a_{15})\]<br/>The real part is precisely \(\sum_{k=0}^{7} (-1)^k a_{2k}\).<br/>Now substitute \(x = i\) into the left-hand side:<br/>\[1 + i + i^2 + i^3 = 1 + i - 1 - i = 0\]<br/>Therefore:<br/>\[f(i) = 0^5 = 0\]<br/>Equating the real parts of both sides yields \(\sum_{k=0}^{7} (-1)^k a_{2k} = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(1 + x + x^2 + x^3 = (1 + x)(1 + x^2)\), which vanishes at \(x = i\). Thus \(f(i) = 0\) and its real part is \(0\). The required sum is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4^5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4^4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>chapter:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q03 - Coefficient in multinomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The coefficient of \(a^{10}b^7c^3\) in the expansion of \((bc + ca + ab)^{10}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the coefficient of \(a^{10}b^7c^3\) in the expansion of \((bc + ca + ab)^{10}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(p, q, r\) be non-negative integers representing the powers of \(bc\), \(ca\), and \(ab\) respectively in a general term of the expansion.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the multinomial theorem, the general term in the expansion of \((x + y + z)^n\) is \(\frac{n!}{p!\,q!\,r!} x^p y^q z^r\), where \(p + q + r = n\) and \(p, q, r \ge 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The general term in \((bc + ca + ab)^{10}\) is:<br/>\[\frac{10!}{p!\,q!\,r!} (bc)^p (ca)^q (ab)^r = \frac{10!}{p!\,q!\,r!} a^{q+r} b^{p+r} c^{p+q}\]<br/>where \(p + q + r = 10\). Matching the exponents with \(a^{10}b^7c^3\) gives:<br/>\[q + r = 10, \quad p + r = 7, \quad p + q = 3\]<br/>Subtracting each equation from \(p + q + r = 10\):<br/>\[p = 10 - (q + r) = 10 - 10 = 0\]<br/>\[q = 10 - (p + r) = 10 - 7 = 3\]<br/>\[r = 10 - (p + q) = 10 - 3 = 7\]<br/>Thus, there is a unique non-negative integer solution \((p, q, r) = (0, 3, 7)\). The required coefficient is:<br/>\[\frac{10!}{0!\,3!\,7!} = \frac{10 \times 9 \times 8}{3 \times 2 \times 1} = 120\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the exponents for \((p, q, r) = (0, 3, 7)\): \(a^{3+7} b^{0+7} c^{0+3} = a^{10}b^7c^3\), which matches. Therefore, the coefficient is \(120\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(140\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(150\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(120\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(160\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>chapter:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q04 - Permutations with r numbers as neighbours</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The numbers \(1, 2, 3, \dots, m\) are arranged in random order. The number of ways this can be done, so that the numbers \(1, 2, \dots, r\) (\(r < m\)) appears as neighbours is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are arranging \(m\) distinct numbers \(1, 2, 3, \dots, m\) in a row such that the subset of \(r\) numbers \(1, 2, \dots, r\) (where \(r < m\)) always appear together as neighbours.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>"Appear as neighbours" means the \(r\) numbers form one contiguous block in any internal order among themselves.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of permutations of \(n\) distinct objects in a row is \(n!\). By the fundamental principle of counting (multiplication rule), if a task consists of independent sequential choices with \(k_1\) and \(k_2\) ways, the total number of ways is \(k_1 \times k_2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Treat the \(r\) numbers \(1, 2, \dots, r\) as a single combined unit or block. Together with the remaining \(m - r\) individual numbers, there are:<br/>\[(m - r) + 1 = m - r + 1\]<br/>distinct entities to arrange. These \(m - r + 1\) entities can be arranged in \((m - r + 1)!\) ways.<br/>Inside the block, the \(r\) distinct numbers \(1, 2, \dots, r\) can be permuted among themselves in \(r!\) ways.<br/>By the multiplication principle, the total number of favourable arrangements is:<br/>\[(m - r + 1)! \, r!\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For a quick check, let \(m = 3\) and \(r = 2\). The arrangements of \(1, 2, 3\) where \(1, 2\) are neighbours are \((1,2,3), (2,1,3), (3,1,2), (3,2,1)\), which is \(4\) ways. Using the formula: \((3 - 2 + 1)! \, 2! = 2! \times 2! = 4\), which matches. Hence, the number of ways is \((m - r + 1)! \, r!\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((m - r)!\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((m - r + 1)!\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((m - r)! \, r!\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((m - r + 1)! \, r!\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q05 - Value of k in determinant identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\begin{vmatrix} x^k & x^{k+2} & x^{k+3} \\ y^k & y^{k+2} & y^{k+3} \\ z^k & z^{k+2} & z^{k+3} \end{vmatrix} = (x - y)(y - z)(z - x)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right)\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the determinant equation:<br/>\[\begin{vmatrix} x^k & x^{k+2} & x^{k+3} \\ y^k & y^{k+2} & y^{k+3} \\ z^k & z^{k+2} & z^{k+3} \end{vmatrix} = (x - y)(y - z)(z - x)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right)\]</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x, y, z\) are non-zero distinct real numbers so that both sides are well-defined and non-zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Factoring a common scalar out of a row multiplies the determinant by that scalar. Also, the standard Vandermonde-type determinant identity is:<br/>\[\begin{vmatrix} 1 & x^2 & x^3 \\ 1 & y^2 & y^3 \\ 1 & z^2 & z^3 \end{vmatrix} = (x - y)(y - z)(z - x)(xy + yz + zx)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Factor out \(x^k\) from the first row, \(y^k\) from the second row, and \(z^k\) from the third row of the determinant on the left-hand side:<br/>\[\Delta = x^k y^k z^k \begin{vmatrix} 1 & x^2 & x^3 \\ 1 & y^2 & y^3 \\ 1 & z^2 & z^3 \end{vmatrix} = (xyz)^k (x - y)(y - z)(z - x)(xy + yz + zx)\]<br/>Now rewrite the right-hand side:<br\[\text{RHS} = (x - y)(y - z)(z - x)\left(\frac{xy + yz + zx}{xyz}\right) = (xyz)^{-1}(x - y)(y - z)(z - x)(xy + yz + zx)\]<br/>Comparing both sides gives:<br/>\[(xyz)^k = (xyz)^{-1} \implies k = -1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing degrees of homogeneity confirms the result: the left-hand side has degree \(k + (k+2) + (k+3) = 3k + 5\), while the right-hand side has degree \(3 - 1 = 2\). Solving \(3k + 5 = 2\) yields \(k = -1\). Thus, \(k = -1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = -3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(k = -1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q06 - Finding matrix A from matrix equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix} \cdot A \cdot \begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\), then \(A =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the matrix equation \(P A Q = I\), where \(P = \begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix}\), \(Q = \begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix}\), and \(I = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Matrix multiplication is associative but not commutative, so pre-multiplication and post-multiplication by inverses must preserve order.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(P A Q = I\) and \(P, Q\) are invertible, then \(A = P^{-1} Q^{-1}\). For a \(2 \times 2\) matrix \(M = \begin{bmatrix} a & b \\ c & d \end{bmatrix}\) with \(ad - bc \neq 0\), its inverse is \(M^{-1} = \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(P^{-1}\):<br/>\[\det(P) = (2)(2) - (1)(3) = 4 - 3 = 1 \implies P^{-1} = \begin{bmatrix} 2 & -1 \\ -3 & 2 \end{bmatrix}\]<br/>Next, compute \(Q^{-1}\):<br/>\[\det(Q) = (-3)(-3) - (2)(5) = 9 - 10 = -1 \implies Q^{-1} = \frac{1}{-1} \begin{bmatrix} -3 & -2 \\ -5 & -3 \end{bmatrix} = \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix}\]<br/>Now multiply \(P^{-1}\) and \(Q^{-1}\):<br/>\[A = P^{-1} Q^{-1} = \begin{bmatrix} 2 & -1 \\ -3 & 2 \end{bmatrix} \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix} = \begin{bmatrix} 2(3) + (-1)(5) & 2(2) + (-1)(3) \\ (-3)(3) + 2(5) & (-3)(2) + 2(3) \end{bmatrix} = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Verifying directly: \(\begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix} \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix} = \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix}\), and \(\begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix} \begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\). Thus, \(A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 & 0 \\ 1 & 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q07 - Limit of determinant divided by x squared</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \begin{vmatrix} \cos x & x & 1 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\), then \(\lim_{x \rightarrow 0} \frac{f(x)}{x^2} =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \begin{vmatrix} \cos x & x & 1 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\) and need to evaluate \(\lim_{x \to 0} \frac{f(x)}{x^2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0\), \(\cos x \to 1\) and \(\tan x \to 0\), and \(x \neq 0\) in the deleted neighbourhood of \(0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Subtracting one row of a determinant from another (\(R_1 \to R_1 - R_3\)) leaves the value of the determinant unchanged. Expanding along a row with zeros simplifies the determinant.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the row operation \(R_1 \to R_1 - R_3\) to \(f(x)\):<br/>\[f(x) = \begin{vmatrix} \cos x - \tan x & 0 & 0 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\]<br/>Expanding along the first row gives:<br/>\[f(x) = (\cos x - \tan x)(x^3 \cdot 1 - 2x \cdot x) = (\cos x - \tan x)(x^3 - 2x^2) = x^2 (\cos x - \tan x)(x - 2)\]<br/>Dividing by \(x^2\) for \(x \neq 0\):<br/>\[\frac{f(x)}{x^2} = (\cos x - \tan x)(x - 2)\]<br/>Taking the limit as \(x \to 0\):<br/>\[\lim_{x \to 0} \frac{f(x)}{x^2} = (\cos 0 - \tan 0)(0 - 2) = (1 - 0)(-2) = -2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Direct expansion of the determinant gives \(\cos x(x^3 - 2x^2) - x(2\sin x - 2x\tan x) + 1(2x\sin x - x^3\tan x) = -2x^2 + O(x^3)\), so dividing by \(x^2\) and taking \(x \to 0\) gives \(-2\). Thus, the limit is \(-2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:limits-and-determinants</text></tag>
+      <tag><text>chapter:limits-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q08 - Properties of a relation on real numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In \(\mathbb{R}\), a relation \(p\) is defined as follows :</p><p>\(\forall a, b \in \mathbb{R}, a\ p\ b\) holds iff \(a^2 - 4ab + 3b^2 = 0\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(p\) on a set \(\mathbb{R}\) is reflexive if \(a\ p\ a\) for all \(a \in \mathbb{R}\); symmetric if \(a\ p\ b \implies b\ p\ a\); transitive if \(a\ p\ b\) and \(b\ p\ c \implies a\ p\ c\); and an equivalence relation if it satisfies all three properties.</p><p><strong>Step 2: Evaluation</strong><br/>Factoring the defining condition gives:<br/>\[a^2 - 4ab + 3b^2 = (a - b)(a - 3b) = 0\]<br/>Thus, \(a\ p\ b\) holds if and only if \(a = b\) or \(a = 3b\).</p><p><strong>Step 3: Application</strong><br/>1. <em>Reflexivity:</em> For every \(a \in \mathbb{R}\), \(a = a\) holds, so \(a^2 - 4a^2 + 3a^2 = 0\). Hence \(p\) is reflexive.<br/>2. <em>Symmetry:</em> Take \(a = 3\) and \(b = 1\). Since \(a = 3b\), \(3\ p\ 1\) holds. However, for \(1\ p\ 3\), we get \(1^2 - 4(1)(3) + 3(3)^2 = 1 - 12 + 27 = 16 \neq 0\), so \(1\ p\ 3\) does not hold. Hence \(p\) is not symmetric.<br/>3. <em>Transitivity:</em> Take \(a = 9\), \(b = 3\), and \(c = 1\). Here \(9\ p\ 3\) holds (since \(9 = 3 \times 3\)) and \(3\ p\ 1\) holds (since \(3 = 3 \times 1\)). However, for \(9\ p\ 1\), \(9^2 - 4(9)(1) + 3(1)^2 = 81 - 36 + 3 = 48 \neq 0\), so \(9\ p\ 1\) does not hold. Hence \(p\) is not transitive.</p><p><strong>Step 4: Final Conclusion</strong><br/>Since \(p\) is reflexive but neither symmetric nor transitive, \(p\) is only a reflexive relation.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\) is only symmetric</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p\) is only reflexive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\) is only transitive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q09 - Injectivity and surjectivity of exponential function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be a function defined by \(f(x) = \frac{e^{|x|} - e^{-x}}{e^x + e^{-x}}\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : \mathbb{R} \to \mathbb{R}\) is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if its range equals its codomain \(\mathbb{R}\).</p><p><strong>Step 2: Evaluation</strong><br/>Split the definition of \(f(x)\) into two cases using \(|x| = -x\) for \(x < 0\) and \(|x| = x\) for \(x \ge 0\):<br/>- For \(x < 0\): \(f(x) = \frac{e^{-x} - e^{-x}}{e^x + e^{-x}} = 0\).<br/>- For \(x \ge 0\): \(f(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}} = \frac{e^{2x} - 1}{e^{2x} + 1} = 1 - \frac{2}{e^{2x} + 1}\).</p><p><strong>Step 3: Application</strong><br/>1. <em>Injectivity:</em> Since \(f(x) = 0\) for all \(x < 0\) (for example, \(f(-1) = f(-2) = 0\)), distinct inputs map to the same output. Therefore, \(f\) is not one-one.<br/>2. <em>Surjectivity:</em> For \(x \ge 0\), \(e^{2x} \ge 1\), so \(0 \le 1 - \frac{2}{e^{2x} + 1} < 1\). Combined with \(f(x) = 0\) for \(x < 0\), the range of \(f\) is \([0, 1)\), which is strictly smaller than the codomain \(\mathbb{R}\) (for instance, \(f(x)\) never takes negative values or values \(\ge 1\)). Therefore, \(f\) is not onto.</p><p><strong>Step 4: Final Conclusion</strong><br/>The function \(f\) is neither one-one nor onto.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is both one-one and onto</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is one-one but not onto</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is onto but not one-one</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is neither one-one nor onto</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q10 - Number of relations between two sets</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) be the set of even natural numbers that are \(< 8\) &amp; \(B\) be the set of prime integers that are \(< 7\)</p><p>The number of relations from \(A\) to \(B\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Set \(A\) consists of all even natural numbers less than \(8\), and set \(B\) consists of all prime integers less than \(7\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Natural numbers are positive integers \(\{1, 2, 3, \dots\}\), and prime integers are positive integers greater than \(1\) with exactly two positive divisors.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A relation from set \(A\) to set \(B\) is any subset of the Cartesian product \(A \times B\). If \(n(A) = p\) and \(n(B) = q\), then \(n(A \times B) = pq\), and the total number of subsets (and hence relations) is \(2^{pq}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Listing the elements of \(A\) and \(B\):<br/>\[A = \{2, 4, 6\} \implies n(A) = 3\]<br/>\[B = \{2, 3, 5\} \implies n(B) = 3\]<br/>The number of elements in \(A \times B\) is \(n(A) \times n(B) = 3 \times 3 = 9\).<br/>Therefore, the number of relations from \(A\) to \(B\) is \(2^9\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each of the \(9\) ordered pairs in \(A \times B\) can independently be included or excluded in a relation, giving \(2^9 = 512\) relations. Thus, the number of relations from \(A\) to \(B\) is \(2^9\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^{9-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2^9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:sets-and-relations</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

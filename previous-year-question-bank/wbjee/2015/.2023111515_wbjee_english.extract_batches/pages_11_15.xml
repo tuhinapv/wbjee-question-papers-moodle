@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q24 - Evaluation of inverse cotangent expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(2\cot^{-1}\frac{1}{2} - \cot^{-1}\frac{4}{3}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the inverse trigonometric expression \(2\cot^{-1}\frac{1}{2} - \cot^{-1}\frac{4}{3}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use principal values: \(\cot^{-1}(x) \in (0, \pi)\) and \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x &gt; 0\), \(\cot^{-1}(x) = \tan^{-1}\left(\frac{1}{x}\right)\).<br/>For \(x &gt; 1\), \(2\tan^{-1}(x) = \pi + \tan^{-1}\left(\frac{2x}{1 - x^2}\right)\).<br/>For any \(u \in \mathbb{R}\), \(\tan^{-1}(u) + \cot^{-1}(u) = \frac{\pi}{2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Convert the first term to inverse tangent:<br/>\(\cot^{-1}\frac{1}{2} = \tan^{-1} 2\).<br/>Since \(2 &gt; 1\):<br/>\(2\cot^{-1}\frac{1}{2} = 2\tan^{-1} 2 = \pi + \tan^{-1}\left(\frac{2(2)}{1 - 2^2}\right) = \pi + \tan^{-1}\left(-\frac{4}{3}\right) = \pi - \tan^{-1}\frac{4}{3}\).<br/>Now subtract \(\cot^{-1}\frac{4}{3}\):<br/>\(2\cot^{-1}\frac{1}{2} - \cot^{-1}\frac{4}{3} = \pi - \left(\tan^{-1}\frac{4}{3} + \cot^{-1}\frac{4}{3}\right) = \pi - \frac{\pi}{2} = \frac{\pi}{2}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\cot^{-1}\frac{1}{2} &gt; \frac{\pi}{4}\) (as \(\frac{1}{2} &lt; 1\)), \(2\cot^{-1}\frac{1}{2} \in \left(\frac{\pi}{2}, \pi\right)\), and subtracting \(\cot^{-1}\frac{4}{3} \in \left(0, \frac{\pi}{4}\right)\) yields a result in \(\left(\frac{\pi}{4}, \pi\right)\). Thus, the exact value is \(\frac{\pi}{2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{\pi}{8}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q25 - Angular interval for point in region between two lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the point \((2\cos\theta, 2\sin\theta)\), for \(\theta \in (0, 2\pi)\) lies in the region between the lines \(x+y=2\) and \(x-y=2\) containing the origin, then \(\theta\) lies in</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The point \(P(2\cos\theta, 2\sin\theta)\) with \(\theta \in (0, 2\pi)\) lies in the region bounded by \(x + y = 2\) and \(x - y = 2\) that contains the origin \((0, 0)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At the origin \((0, 0)\), \(x + y - 2 = -2 &lt; 0\) and \(x - y - 2 = -2 &lt; 0\). Therefore, any point \((x, y)\) in the same region as the origin must satisfy both \(x + y &lt; 2\) and \(x - y &lt; 2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\cos\theta + \sin\theta = \sqrt{2}\sin\left(\theta + \frac{\pi}{4}\right)\) and \(\cos\theta - \sin\theta = \sqrt{2}\cos\left(\theta + \frac{\pi}{4}\right)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \((x, y) = (2\cos\theta, 2\sin\theta)\) into both inequalities:<br/>1. \(2\cos\theta + 2\sin\theta &lt; 2 \implies \cos\theta + \sin\theta &lt; 1 \implies \sin\left(\theta + \frac{\pi}{4}\right) &lt; \frac{1}{\sqrt{2}}\).<br/>For \(\theta \in (0, 2\pi)\), \(\theta + \frac{\pi}{4} \in \left(\frac{\pi}{4}, \frac{9\pi}{4}\right)\), so \(\sin\left(\theta + \frac{\pi}{4}\right) &lt; \frac{1}{\sqrt{2}}\) holds when \(\theta + \frac{\pi}{4} \in \left(\frac{3\pi}{4}, \frac{9\pi}{4}\right)\), i.e., \(\theta \in \left(\frac{\pi}{2}, 2\pi\right)\).<br/>2. \(2\cos\theta - 2\sin\theta &lt; 2 \implies \cos\theta - \sin\theta &lt; 1 \implies \cos\left(\theta + \frac{\pi}{4}\right) &lt; \frac{1}{\sqrt{2}}\).<br/>For \(\theta \in (0, 2\pi)\), \(\cos\left(\theta + \frac{\pi}{4}\right) &lt; \frac{1}{\sqrt{2}}\) holds when \(\theta + \frac{\pi}{4} \in \left(\frac{\pi}{4}, \frac{7\pi}{4}\right)\), i.e., \(\theta \in \left(0, \frac{3\pi}{2}\right)\).<br/>Taking the intersection of \(\left(\frac{\pi}{2}, 2\pi\right)\) and \(\left(0, \frac{3\pi}{2}\right)\) gives \(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \pi\), the point is \((-2, 0)\), which satisfies \(-2 + 0 &lt; 2\) and \(-2 - 0 &lt; 2\). At \(\theta = \frac{\pi}{4}\), the point is \((\sqrt{2}, \sqrt{2})\), which fails \(x + y &lt; 2\). Thus, \(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(0, \frac{\pi}{2}\right) \cup \left(\frac{3\pi}{2}, 2\pi\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([0, \pi]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[\frac{\pi}{4}, \frac{\pi}{2}\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q26 - Number of points at fixed distances from two lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Number of points having distance \(\sqrt{5}\) from the straight line \(x-2y+1=0\) and a distance \(\sqrt{13}\) from the line \(2x+3y-1=0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Line 1: \(x - 2y + 1 = 0\), required distance \(d_1 = \sqrt{5}\).<br/>Line 2: \(2x + 3y - 1 = 0\), required distance \(d_2 = \sqrt{13}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the \(xy\)-plane, the locus of all points at a fixed positive distance \(d\) from a given straight line consists of two parallel straight lines, one on each side of the given line.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance from \((x, y)\) to \(ax + by + c = 0\) is \(\frac{|ax + by + c|}{\sqrt{a^2 + b^2}}\). Two non-parallel lines intersect at exactly one point.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>- Points at distance \(\sqrt{5}\) from \(x - 2y + 1 = 0\) satisfy \(\frac{|x - 2y + 1|}{\sqrt{1^2 + (-2)^2}} = \sqrt{5} \implies |x - 2y + 1| = 5\), which represents two parallel lines: \(x - 2y + 6 = 0\) and \(x - 2y - 4 = 0\) (each with slope \(\frac{1}{2}\)).<br/>- Points at distance \(\sqrt{13}\) from \(2x + 3y - 1 = 0\) satisfy \(\frac{|2x + 3y - 1|}{\sqrt{2^2 + 3^2}} = \sqrt{13} \implies |2x + 3y - 1| = 13\), which represents two parallel lines: \(2x + 3y + 12 = 0\) and \(2x + 3y - 14 = 0\) (each with slope \(-\frac{2}{3}\)).<br/>Since the slopes \(\frac{1}{2}\) and \(-\frac{2}{3}\) are unequal, every line in the first pair intersects every line in the second pair at a unique point.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The total number of intersection points is \(2 \times 2 = 4\). Thus, there are \(4\) such points.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q27 - Condition for equal power sums of two pairs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c, d\) be any four real numbers. Then \(a^n + b^n = c^n + d^n\) holds for any natural number \(n\) if</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Two pairs of real numbers \(\{a, b\}\) and \(\{c, d\}\) have equal power sums \(a^n + b^n = c^n + d^n\) for every natural number \(n\) if and only if they are the same multiset of two numbers (i.e., either \(a = c, b = d\) or \(a = d, b = c\)).</p>
+      <p><strong>Step 2: Evaluation of Conditions</strong><br/>If \(a + b = c + d\) and \(a^2 + b^2 = c^2 + d^2\), then using \((x + y)^2 = x^2 + y^2 + 2xy\):<br/>\(2ab = (a + b)^2 - (a^2 + b^2) = (c + d)^2 - (c^2 + d^2) = 2cd \implies ab = cd\).</p>
+      <p><strong>Step 3: Application to Quadratic Roots</strong><br/>Since \(a + b = c + d\) and \(ab = cd\), both \(\{a, b\}\) and \(\{c, d\}\) are the roots of the exact same quadratic equation \(t^2 - (a + b)t + ab = 0\). Hence, the pair \(\{a, b\}\) is identical to \(\{c, d\}\) (up to order), so \(a^n + b^n = c^n + d^n\) holds for every natural number \(n\).</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>The condition \(a + b = c + d\) and \(a^2 + b^2 = c^2 + d^2\) guarantees \(a^n + b^n = c^n + d^n\) for all natural numbers \(n\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a + b = c + d\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a - b = c - d\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a + b = c + d, a^2 + b^2 = c^2 + d^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a - b = c - d, a^2 - b^2 = c^2 - d^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q28 - Symmetric expression of roots of two quadratic equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\alpha, \beta\) are the roots of \(x^2 - px + 1 = 0\) and \(\gamma\) is a root of \(x^2 + px + 1 = 0\), then \((\alpha + \gamma)(\beta + \gamma)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta\) are the roots of \(x^2 - px + 1 = 0\), and \(\gamma\) is a root of \(x^2 + px + 1 = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use Vieta's formulas for the sum and product of roots of a quadratic equation.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(ax^2 + bx + c = 0\) with roots \(r_1, r_2\): \(r_1 + r_2 = -\frac{b}{a}\) and \(r_1 r_2 = \frac{c}{a}\). Also, a root \(\gamma\) of \(x^2 + px + 1 = 0\) satisfies \(\gamma^2 + p\gamma + 1 = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From \(x^2 - px + 1 = 0\), we have \(\alpha + \beta = p\) and \(\alpha\beta = 1\).<br/>Expand the target expression:<br/>\((\alpha + \gamma)(\beta + \gamma) = \alpha\beta + (\alpha + \beta)\gamma + \gamma^2\).<br/>Substitute \(\alpha\beta = 1\) and \(\alpha + \beta = p\):<br/>\((\alpha + \gamma)(\beta + \gamma) = 1 + p\gamma + \gamma^2 = \gamma^2 + p\gamma + 1\).<br/>Since \(\gamma\) is a root of \(x^2 + px + 1 = 0\), we have \(\gamma^2 + p\gamma + 1 = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \((\alpha + \gamma)(\beta + \gamma) = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q29 - Number of irrational terms in binomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Number of irrational terms in the binomial expansion of \((3^{1/5} + 7^{1/3})^{100}\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked for the number of irrational terms in the binomial expansion of \(\left(3^{1/5} + 7^{1/3}\right)^{100}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The expansion has \(100 + 1 = 101\) terms, indexed by \(r = 0, 1, 2, \dots, 100\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The general term is \(T_{r+1} = \binom{100}{r} \left(3^{1/5}\right)^{100-r} \left(7^{1/3}\right)^r = \binom{100}{r} 3^{\frac{100-r}{5}} 7^{\frac{r}{3}}\). Since \(3\) and \(7\) are distinct primes, \(T_{r+1}\) is rational if and only if both \(\frac{100-r}{5}\) and \(\frac{r}{3}\) are integers.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(\frac{100 - r}{5} = 20 - \frac{r}{5}\) to be an integer, \(r\) must be a multiple of \(5\).&lt;br/&gt;For \(\frac{r}{3}\) to be an integer, \(r\) must be a multiple of \(3\).&lt;br/&gt;Hence, \(r\) must be a multiple of \(\operatorname{lcm}(3, 5) = 15\).&lt;br/&gt;The multiples of \(15\) in \(\{0, 1, \dots, 100\}\) are \(0, 15, 30, 45, 60, 75, 90\), which gives \(7\) rational terms.&lt;br/&gt;Therefore, the number of irrational terms is \(101 - 7 = 94\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The exact mathematical answer is \(94\). However, \(94\) is not among the printed choices (\(90, 88, 93, 95\)). This question is flagged for review due to a discrepancy in the source paper options.&lt;/p&gt;
+    &lt;p&gt;The additional choice stating that none of the original options is correct is an editorial addition, not part of the printed paper.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(90\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(88\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(93\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(95\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;None of the original options is correct.&lt;/p&gt;</text></answer><tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q30 - Condition for quadratic expression to be nonzero for all real x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The quadratic expression \((2x + 1)^2 - px + q \neq 0\) for any real \(x\) if</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The quadratic expression \((2x + 1)^2 - px + q\) is nonzero for all \(x \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A quadratic polynomial \(ax^2 + bx + c\) with real coefficients has no real roots (and hence is never zero for any \(x \in \mathbb{R}\)) if and only if its discriminant \(\Delta = b^2 - 4ac &lt; 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(ax^2 + bx + c = 0\), \(\Delta = b^2 - 4ac\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Expand and collect like terms in the quadratic expression:<br/>\((2x + 1)^2 - px + q = 4x^2 + 4x + 1 - px + q = 4x^2 + (4 - p)x + (1 + q)\).<br/>Here \(a = 4\), \(b = 4 - p\), and \(c = 1 + q\).<br/>Require \(\Delta &lt; 0\):<br/>\((4 - p)^2 - 4(4)(1 + q) &lt; 0\)<br/>\(16 - 8p + p^2 - 16 - 16q &lt; 0\)<br/>\(p^2 - 8p - 16q &lt; 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>If \(p = 4\) and \(q = 0\), then \(p^2 - 8p - 16q = 16 - 32 = -16 &lt; 0\), and the expression is \(4x^2 + 1 &gt; 0\) for all \(x \in \mathbb{R}\). Thus, the required condition is \(p^2 - 8p - 16q &lt; 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p^2 - 16p - 8q &lt; 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p^2 - 8p + 16q &lt; 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p^2 - 8p - 16q &lt; 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p^2 - 16p + 8q &lt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q31 - Range of rational quadratic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: R \rightarrow R\) be defined as \(f(x) = \frac{x^2 - x + 4}{x^2 + x + 4}\). Then the range of the function \(f(x)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \rightarrow \mathbb{R}\) is given by \(f(x) = \frac{x^2 - x + 4}{x^2 + x + 4}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The denominator \(x^2 + x + 4 = \left(x + \frac{1}{2}\right)^2 + \frac{15}{4} &gt; 0\) for all \(x \in \mathbb{R}\), so \(f(x)\) is defined everywhere on \(\mathbb{R}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A real value \(y\) lies in the range of \(f\) if and only if the equation \(f(x) = y\) has at least one real solution \(x\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Set \(y = \frac{x^2 - x + 4}{x^2 + x + 4}\) and cross-multiply:<br/>\(y(x^2 + x + 4) = x^2 - x + 4\)<br/>\((y - 1)x^2 + (y + 1)x + 4(y - 1) = 0\).<br/>- If \(y = 1\), the equation becomes \(2x = 0 \implies x = 0\), so \(y = 1\) is in the range.<br/>- If \(y \neq 1\), this is a quadratic equation in \(x\) with real roots if and only if its discriminant \(\Delta \ge 0\):<br/>\((y + 1)^2 - 16(y - 1)^2 \ge 0\)<br/>\([(y + 1) - 4(y - 1)][(y + 1) + 4(y - 1)] \ge 0\)<br/>\((5 - 3y)(5y - 3) \ge 0 \implies (3y - 5)(5y - 3) \le 0 \implies \frac{3}{5} \le y \le \frac{5}{3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(y = 1\) lies inside \(\left[\frac{3}{5}, \frac{5}{3}\right]\). Checking endpoints: at \(x = 2\), \(f(2) = \frac{4 - 2 + 4}{4 + 2 + 4} = \frac{6}{10} = \frac{3}{5}\); at \(x = -2\), \(f(-2) = \frac{4 + 2 + 4}{4 - 2 + 4} = \frac{10}{6} = \frac{5}{3}\). Thus, the range is \(\left[\frac{3}{5}, \frac{5}{3}\right]\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left[\frac{3}{5}, \frac{5}{3}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{3}{5}, \frac{5}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(-\infty, \frac{3}{5}\right) \cup \left(\frac{5}{3}, \infty\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[-\frac{5}{3}, -\frac{3}{5}\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q32 - Least value of quadratic form in two variables</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The least value of \(2x^2 + y^2 + 2xy + 2x - 3y + 8\) for real numbers \(x\) and \(y\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the least value of \(f(x, y) = 2x^2 + y^2 + 2xy + 2x - 3y + 8\) for \(x, y \in \mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Group terms to express \(f(x, y)\) as a sum of squares plus a constant.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any real quantities \(u\) and \(v\), \(u^2 \ge 0\) and \(v^2 \ge 0\), with equality when \(u = v = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Complete the square first in \(y\):&lt;br/&gt;\(f(x, y) = y^2 + (2x - 3)y + 2x^2 + 2x + 8\)&lt;br/&gt;\(= \left(y + x - \frac{3}{2}\right)^2 - \left(x - \frac{3}{2}\right)^2 + 2x^2 + 2x + 8\)&lt;br/&gt;\(= \left(y + x - \frac{3}{2}\right)^2 - \left(x^2 - 3x + \frac{9}{4}\right) + 2x^2 + 2x + 8\)&lt;br/&gt;\(= \left(y + x - \frac{3}{2}\right)^2 + x^2 + 5x + \frac{23}{4}\).&lt;br/&gt;Now complete the square in \(x\):&lt;br/&gt;\(= \left(y + x - \frac{3}{2}\right)^2 + \left(x + \frac{5}{2}\right)^2 - \frac{25}{4} + \frac{23}{4}\)&lt;br/&gt;\(= \left(y + x - \frac{3}{2}\right)^2 + \left(x + \frac{5}{2}\right)^2 - \frac{1}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since both squared terms are non-negative and vanish simultaneously at \(x = -\frac{5}{2}\), \(y = 4\), the exact least value is \(-\frac{1}{2}\). However, \(-\frac{1}{2}\) is not among the printed options (\(2, 8, 3, 1\)). This question is flagged for review due to a discrepancy in the source paper.&lt;/p&gt;
+    &lt;p&gt;The additional choice stating that none of the original options is correct is an editorial addition, not part of the printed paper.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;None of the original options is correct.&lt;/p&gt;</text></answer><tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q33 - Continuous function taking only irrational values</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [-2, 2] \rightarrow R\) be a continuous function such that \(f(x)\) assumes only irrational values. If \(f(\sqrt{2}) = \sqrt{2}\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>By the Intermediate Value Theorem (IVT), a continuous real-valued function on a closed interval \([-2, 2]\) must attain every value between any two of its function values.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>Suppose, for the sake of contradiction, that \(f\) is not constant on \([-2, 2]\). Then there exist \(x_1, x_2 \in [-2, 2]\) such that \(f(x_1) \neq f(x_2)\); without loss of generality, \(f(x_1) &lt; f(x_2)\). Because the rational numbers \(\mathbb{Q}\) are dense in \(\mathbb{R}\), there exists a rational number \(r\) such that \(f(x_1) &lt; r &lt; f(x_2)\). By the IVT, there would exist \(c\) between \(x_1\) and \(x_2\) with \(f(c) = r \in \mathbb{Q}\), contradicting that \(f(x)\) assumes only irrational values.</p>
+      <p><strong>Step 3: Application</strong><br/>Therefore, \(f\) must be a constant function on \([-2, 2]\). Since \(f(\sqrt{2}) = \sqrt{2}\), we have \(f(x) = \sqrt{2}\) for all \(x \in [-2, 2]\).</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>Since \(\sqrt{2} - 1 \in [-2, 2]\), it follows that \(f(\sqrt{2} - 1) = \sqrt{2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(0) = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(\sqrt{2} - 1) = \sqrt{2} - 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(\sqrt{2} - 1) = \sqrt{2} + 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(\sqrt{2} - 1) = \sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q34 - Minimum value of trigonometric expression in first quadrant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The minimum value of \(\cos \theta + \sin \theta + \frac{2}{\sin 2\theta}\) for \(\theta \in (0, \pi/2)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We want the minimum value of \(E(\theta) = \cos\theta + \sin\theta + \frac{2}{\sin 2\theta}\) for \(\theta \in \left(0, \frac{\pi}{2}\right)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(t = \cos\theta + \sin\theta\). For \(\theta \in \left(0, \frac{\pi}{2}\right)\), \(t = \sqrt{2}\sin\left(\theta + \frac{\pi}{4}\right) \in (1, \sqrt{2}]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\((\cos\theta + \sin\theta)^2 = \cos^2\theta + \sin^2\theta + 2\sin\theta\cos\theta = 1 + \sin 2\theta\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Express \(\sin 2\theta\) in terms of \(t\): \(\sin 2\theta = t^2 - 1\).<br/>Substitute into \(E(\theta)\):<br/>\(g(t) = t + \frac{2}{t^2 - 1}\) for \(t \in (1, \sqrt{2}]\).<br/>Differentiate \(g(t)\) with respect to \(t\):<br/>\(g'(t) = 1 - \frac{4t}{(t^2 - 1)^2}\).<br/>For \(t \in (1, \sqrt{2}]\), we have \(0 &lt; t^2 - 1 \le 1\), so \((t^2 - 1)^2 \le 1\), while \(4t &gt; 4\). Hence \(\frac{4t}{(t^2 - 1)^2} &gt; 4 &gt; 1\), which means \(g'(t) &lt; 0\) for all \(t \in (1, \sqrt{2}]\).<br/>Therefore, \(g(t)\) is strictly decreasing on \((1, \sqrt{2}]\), and its minimum occurs at \(t = \sqrt{2}\) (corresponding to \(\theta = \frac{\pi}{4}\)):<br/>\(g(\sqrt{2}) = \sqrt{2} + \frac{2}{(\sqrt{2})^2 - 1} = \sqrt{2} + 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{4}\), \(\cos\frac{\pi}{4} + \sin\frac{\pi}{4} + \frac{2}{\sin(\pi/2)} = \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} + 2 = 2 + \sqrt{2}\). Thus, the minimum value is \(2 + \sqrt{2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 + \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 + \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q35 - Power 64 of complex cube roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\left(\frac{1+\sqrt{3}i}{1-\sqrt{3}i}\right)^{64} + \left(\frac{1-\sqrt{3}i}{1+\sqrt{3}i}\right)^{64}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\left(\frac{1+\sqrt{3}i}{1-\sqrt{3}i}\right)^{64} + \left(\frac{1-\sqrt{3}i}{1+\sqrt{3}i}\right)^{64}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Express the complex numbers in polar form or in terms of the complex cube root of unity \(\omega = e^{i 2\pi/3} = -\frac{1}{2} + i\frac{\sqrt{3}}{2}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(e^{i\theta} / e^{-i\theta} = e^{i 2\theta}\), \(\omega^3 = 1\), and \(1 + \omega + \omega^2 = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Write \(1 + \sqrt{3}i = 2e^{i\pi/3}\) and \(1 - \sqrt{3}i = 2e^{-i\pi/3}\).<br/>Then:<br/>\(\frac{1 + \sqrt{3}i}{1 - \sqrt{3}i} = \frac{2e^{i\pi/3}}{2e^{-i\pi/3}} = e^{i 2\pi/3} = \omega\),<br/>and its reciprocal is:<br/>\(\frac{1 - \sqrt{3}i}{1 + \sqrt{3}i} = e^{-i 2\pi/3} = \omega^2\).<br/>Substitute into the expression:<br/>\(\omega^{64} + (\omega^2)^{64} = \omega^{64} + \omega^{128}\).<br/>Since \(64 = 3 \times 21 + 1\) and \(128 = 3 \times 42 + 2\), using \(\omega^3 = 1\):<br/>\(\omega^{64} + \omega^{128} = \omega + \omega^2 = -1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, using De Moivre's theorem: \(2\cos\left(\frac{128\pi}{3}\right) = 2\cos\left(42\pi + \frac{2\pi}{3}\right) = 2\cos\left(\frac{2\pi}{3}\right) = 2\left(-\frac{1}{2}\right) = -1\). Thus, the value is \(-1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(i\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q36 - Maximum modulus of complex number satisfying equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Find the maximum value of \(|z|\) when \(\left|z - \frac{3}{z}\right| = 2\), \(z\) being a complex number.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(z \in \mathbb{C}\) satisfies \(\left|z - \frac{3}{z}\right| = 2\). We need the maximum value of \(|z|\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\frac{3}{z}\) is defined, \(z \neq 0\), so \(r = |z| &gt; 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Reverse triangle inequality: \(|u - v| \ge \big||u| - |v|\big| \ge |u| - |v|\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the reverse triangle inequality to \(\left|z - \frac{3}{z}\right| = 2\):<br/>\(|z| - \left|\frac{3}{z}\right| \le \left|z - \frac{3}{z}\right| = 2\).<br/>Let \(r = |z|\). Then:<br/>\(r - \frac{3}{r} \le 2\).<br/>Since \(r &gt; 0\), multiplying by \(r\) preserves the inequality:<br/>\(r^2 - 2r - 3 \le 0 \implies (r - 3)(r + 1) \le 0\).<br/>Since \(r + 1 &gt; 0\), we get \(r \le 3\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>To verify that \(|z| = 3\) is attained, take \(z = 3\): then \(\left|3 - \frac{3}{3}\right| = |3 - 1| = 2\). Thus, the maximum value of \(|z|\) is \(3\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 + \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 + \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q37 - Solution set of rational quadratic inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given that \(x\) is a real number satisfying \(\frac{5x^2 - 26x + 5}{3x^2 - 10x + 3} &lt; 0\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(x \in \mathbb{R}\) satisfies the rational inequality \(\frac{5x^2 - 26x + 5}{3x^2 - 10x + 3} &lt; 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Denominator must be nonzero, so \(3x^2 - 10x + 3 \neq 0\). Use the sign-scheme (wavy curve) method after factoring numerator and denominator.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A rational expression \(\frac{(x - a_1)(x - a_2)}{(x - b_1)(x - b_2)}\) with distinct critical points changes sign across each simple root/pole.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Factor the numerator and denominator:<br/>\(5x^2 - 26x + 5 = 5x^2 - 25x - x + 5 = (5x - 1)(x - 5)\).<br/>\(3x^2 - 10x + 3 = 3x^2 - 9x - x + 3 = (3x - 1)(x - 3)\).<br/>Thus, the inequality is:<br/>\(\frac{(5x - 1)(x - 5)}{(3x - 1)(x - 3)} &lt; 0\).<br/>The critical points in increasing order are \(\frac{1}{5}, \frac{1}{3}, 3, 5\).<br/>Testing the sign on each interval:<br/>- For \(x &gt; 5\): positive.<br/>- For \(3 &lt; x &lt; 5\): negative.<br/>- For \(\frac{1}{3} &lt; x &lt; 3\): positive.<br/>- For \(\frac{1}{5} &lt; x &lt; \frac{1}{3}\): negative.<br/>- For \(x &lt; \frac{1}{5}\): positive.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The expression is strictly negative on \(\left(\frac{1}{5}, \frac{1}{3}\right) \cup (3, 5)\). Thus, \(\frac{1}{5} &lt; x &lt; \frac{1}{3}\) or \(3 &lt; x &lt; 5\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x &lt; \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{5} &lt; x &lt; 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x &gt; 5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{5} &lt; x &lt; \frac{1}{3}\) or \(3 &lt; x &lt; 5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:inequalities</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q38 - Limit of infinite product with triangular numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\(x_n = \left(1 - \frac{1}{3}\right)^2 \left(1 - \frac{1}{6}\right)^2 \left(1 - \frac{1}{10}\right)^2 \dots \left(1 - \frac{1}{\frac{n(n+1)}{2}}\right)^2, n \geq 2.\)</p><p>Then the value of \(\lim_{n \rightarrow \infty} x_n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(x_n = \prod_{k=2}^n \left(1 - \frac{2}{k(k+1)}\right)^2\) for \(n \ge 2\). We need \(\lim_{n \rightarrow \infty} x_n\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>First simplify the general factor inside the square and telescope the finite product \(P_n = \prod_{k=2}^n \left(1 - \frac{2}{k(k+1)}\right)\), then square it since \(x_n = P_n^2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Telescoping product: \(\prod_{k=a}^b \frac{f(k)}{f(k+1)} = \frac{f(a)}{f(b+1)}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the \(k\)-th factor:<br/>\(1 - \frac{2}{k(k+1)} = \frac{k^2 + k - 2}{k(k+1)} = \frac{(k - 1)(k + 2)}{k(k + 1)} = \left(\frac{k - 1}{k}\right)\left(\frac{k + 2}{k + 1}\right)\).<br/>Take the product from \(k = 2\) to \(n\):<br/>\(P_n = \left(\prod_{k=2}^n \frac{k - 1}{k}\right)\left(\prod_{k=2}^n \frac{k + 2}{k + 1}\right)\)<br/>\(= \left(\frac{1}{2} \cdot \frac{2}{3} \cdots \frac{n-1}{n}\right)\left(\frac{4}{3} \cdot \frac{5}{4} \cdots \frac{n+2}{n+1}\right) = \frac{1}{n} \cdot \frac{n + 2}{3} = \frac{n + 2}{3n}\).<br/>Therefore, \(x_n = P_n^2 = \left(\frac{n + 2}{3n}\right)^2 = \frac{1}{9}\left(1 + \frac{2}{n}\right)^2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Taking the limit as \(n \rightarrow \infty\):<br/>\(\lim_{n \rightarrow \infty} x_n = \frac{1}{9}(1 + 0)^2 = \frac{1}{9}\).<br/>Checking for \(n = 2\): \(x_2 = (2/3)^2 = 4/9\), and \(\left(\frac{2+2}{6}\right)^2 = (2/3)^2 = 4/9\), which matches. Thus, the limit is \(\frac{1}{9}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1/9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/81\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q39 - Variance of first 20 natural numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The variance of first 20 natural numbers is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need the variance of the first \(n = 20\) natural numbers: \(1, 2, 3, \dots, 20\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Population variance \(\sigma^2 = \frac{1}{n}\sum_{i=1}^n x_i^2 - \left(\frac{1}{n}\sum_{i=1}^n x_i\right)^2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\sum_{k=1}^n k = \frac{n(n+1)}{2}\) and \(\sum_{k=1}^n k^2 = \frac{n(n+1)(2n+1)}{6}\). Consequently, the variance of the first \(n\) natural numbers is \(\sigma^2 = \frac{n^2 - 1}{12}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Using \(\sigma^2 = \frac{n^2 - 1}{12}\) with \(n = 20\):<br/>\(\sigma^2 = \frac{20^2 - 1}{12} = \frac{400 - 1}{12} = \frac{399}{12} = \frac{133}{4}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking directly: mean \(\bar{x} = \frac{21}{2}\), \(\frac{1}{20}\sum_{k=1}^{20} k^2 = \frac{21 \times 41}{6} = \frac{287}{2}\). Then \(\sigma^2 = \frac{287}{2} - \frac{441}{4} = \frac{574 - 441}{4} = \frac{133}{4}\). Thus, the variance is \(\frac{133}{4}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(133/4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(279/12\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(133/2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(399/4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:statistics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q40 - Binomial probability of getting one head</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A fair coin is tossed a fixed number of times. If the probability of getting exactly 3 heads equals the probability of getting exactly 5 heads, then the probability of getting exactly one head is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A fair coin is tossed \(n\) times (so \(p = \frac{1}{2}\)). We are given \(P(X = 3) = P(X = 5)\), where \(X\) is the number of heads. We need \(P(X = 1)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The tosses are independent Bernoulli trials with \(X \sim \operatorname{Binomial}\left(n, \frac{1}{2}\right)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(P(X = k) = \binom{n}{k}\left(\frac{1}{2}\right)^n\). Also, \(\binom{n}{a} = \binom{n}{b}\) with \(a \neq b\) implies \(n = a + b\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From \(P(X = 3) = P(X = 5)\):<br/>\(\binom{n}{3}\left(\frac{1}{2}\right)^n = \binom{n}{5}\left(\frac{1}{2}\right)^n \implies \binom{n}{3} = \binom{n}{5}\).<br/>Since \(3 \neq 5\), we must have \(n = 3 + 5 = 8\).<br/>Now compute \(P(X = 1)\):<br/>\(P(X = 1) = \binom{8}{1}\left(\frac{1}{2}\right)^8 = \frac{8}{256} = \frac{1}{32}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>\(P(X = 1) = \frac{1}{32}\) lies in \((0, 1)\). Thus, the probability of getting exactly one head is \(\frac{1}{32}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/64\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1/32\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q41 - Probability that two Bs are together in PROBABILITY</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the letters of the word PROBABILITY are written down at random in a row, the probability that two B-s are together is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The word PROBABILITY has \(11\) letters: P, R, O, B, A, B, I, L, I, T, Y. The letters are arranged uniformly at random in a row.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Among the \(11\) letters, B appears \(2\) times, I appears \(2\) times, and the remaining \(7\) letters (P, R, O, A, L, T, Y) appear once each.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Classical probability: \(P(E) = \frac{\text{number of favorable arrangements}}{\text{total number of distinct arrangements}}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of distinct arrangements of the \(11\) letters:<br/>\(N = \frac{11!}{2!\,2!}\).<br/>To count arrangements where the two B's are together, treat the pair (BB) as a single block. Now there are \(10\) units to arrange, among which I appears \(2\) times:<br/>\(N_{\text{fav}} = \frac{10!}{2!}\).<br/>The required probability is:<br/>\(P = \frac{N_{\text{fav}}}{N} = \frac{10!/2!}{11!/(2!\,2!)} = \frac{10! \cdot 2!}{11!} = \frac{2}{11}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, out of \(\binom{11}{2} = 55\) equally likely pairs of positions for the two B's, \(10\) pairs are adjacent, giving \(\frac{10}{55} = \frac{2}{11}\). Thus, the probability is \(\frac{2}{11}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2/11\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10/11\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3/11\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6/11\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

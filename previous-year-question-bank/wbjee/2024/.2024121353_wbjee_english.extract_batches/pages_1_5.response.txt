@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q01 - Velocity time graph from acceleration time graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The acceleration-time graph of a particle moving in a straight line is shown in the figure. If the initial velocity of the particle is zero then the velocity-time graph of the particle will be</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Acceleration-time graph" /></p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Velocity-time graph options A and C" /></p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Velocity-time graph options B and D" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given graph plots acceleration \(f\) versus time \(t\) for a particle moving along a straight line. From \(t = 0\) to \(t = \frac{T}{2}\), the acceleration increases linearly from \(0\) to a peak value. From \(t = \frac{T}{2}\) to \(t = T\), the acceleration decreases linearly from that peak value back to \(0\). The initial velocity at \(t = 0\) is \(v(0) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We take the direction of initial motion as positive. Since \(f(t) \ge 0\) for the entire interval \(0 \le t \le T\), the acceleration never becomes negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Acceleration is the time derivative of velocity: \(f(t) = \frac{dv}{dt}\). Therefore, the velocity at time \(t\) is \(v(t) = v(0) + \int_0^t f(t')\,dt'\), and the slope of the \(v\text{–}t\) graph at any instant equals the acceleration \(f(t)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(0 \le t \le \frac{T}{2}\), \(f(t) = kt\) where \(k &gt; 0\). Integrating gives \(v(t) = \frac{1}{2}kt^2\). Thus, starting from \(v = 0\), the velocity increases parabolically (concave upward) with an increasing positive slope.<br/>For \(\frac{T}{2} \le t \le T\), \(f(t)\) remains positive but decreases linearly to \(0\) at \(t = T\). Because \(f(t) &gt; 0\), the velocity \(v(t)\) continues to increase, while its slope \(\frac{dv}{dt} = f(t)\) decreases from its maximum value at \(t = \frac{T}{2}\) to \(0\) at \(t = T\). Thus, the \(v\text{–}t\) curve is concave downward on \(\left[\frac{T}{2}, T\right]\) and reaches a maximum with a horizontal tangent at \(t = T\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), \(v = 0\) and slope is \(0\); at \(t = \frac{T}{2}\), the curve has an inflection point with maximum positive slope; at \(t = T\), the velocity is maximum and the slope is \(0\). Therefore, the correct velocity-time graph is the one that rises concave upward from \(0\) to \(\frac{T}{2}\) and then rises concave downward from \(\frac{T}{2}\) to \(T\), flattening out at \(t = T\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (A)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (B)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (C)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Graph (D)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q02 - Angular momentum variation with angle for constant velocity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The position vector of a particle of mass \(m\) moving with a constant velocity \(\vec{v}\) is given by \(\vec{r} = x(t)\hat{i} + b\hat{j}\), where \(b\) is a constant. At an instant, \(\vec{r}\) makes an angle \(\theta\) with the \(x\)-axis as shown in the figure. The variation of the angular momentum of the particle about the origin with \(\theta\) will be</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Particle position and velocity diagram" /></p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Angular momentum graph options A and C" /></p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Angular momentum graph options B and D" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) moves with a constant velocity \(\vec{v}\). Its position vector at time \(t\) is \(\vec{r} = x(t)\hat{i} + b\hat{j}\), where \(b\) is a constant, and \(\vec{r}\) makes an angle \(\theta\) with the \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard right-handed Cartesian coordinate system with unit vectors \(\hat{i}, \hat{j}, \hat{k}\) and measure angular momentum about the origin \(O\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Velocity is \(\vec{v} = \frac{d\vec{r}}{dt}\). Angular momentum about the origin is \(\vec{L} = \vec{r} \times \vec{p} = m(\vec{r} \times \vec{v})\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(\vec{r}\) with respect to time gives \(\vec{v} = \frac{dx}{dt}\hat{i} = v\hat{i}\), since \(b\) is constant.<br/>Now compute the angular momentum about the origin:<br/>\[\vec{L} = m\left(x(t)\hat{i} + b\hat{j}\right) \times \left(v\hat{i}\right) = mbv(\hat{j} \times \hat{i}) = -mbv\hat{k}.\]<br/>Taking the magnitude gives \(|\vec{L}| = mbv\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(m\), \(b\), and \(v\) are all constants, the magnitude of angular momentum \(|\vec{L}|\) is constant and independent of \(\theta\). Hence, the graph of \(|\vec{L}|\) versus \(\theta\) is a horizontal straight line parallel to the \(\theta\)-axis.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Graph (A)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (B)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (C)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (D)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q03 - Peak voltage across inductor in series LCR circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Series LCR circuit" /></p><p>\[V = 50\sqrt{2}\sin\omega t\]</p><p>In a series LCR circuit, the rms voltage across the resistor and the capacitor are \(30\text{ V}\) and \(90\text{ V}\) respectively. If the applied voltage is \(50\sqrt{2}\sin\omega t\), then the peak voltage across the inductor is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In a series LCR circuit, the rms voltage across the resistor is \(V_R = 30\text{ V}\), and the rms voltage across the capacitor is \(V_C = 90\text{ V}\). The applied alternating voltage is \(V = 50\sqrt{2}\sin\omega t\text{ V}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All components are ideal and connected in series, so the same current flows through \(R\), \(L\), and \(C\). The inductor voltage leads the current by \(90^\circ\) and the capacitor voltage lags the current by \(90^\circ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a sinusoidal voltage \(V = V_0 \sin\omega t\), the rms source voltage is \(V_{\text{rms}} = \frac{V_0}{\sqrt{2}}\). In a series LCR circuit, the rms voltages satisfy:<br/>\[V_{\text{rms}}^2 = V_R^2 + (V_L - V_C)^2.\]<br/>The peak voltage across the inductor is \(V_{L,\text{peak}} = \sqrt{2}\,V_L\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the applied voltage \(V = 50\sqrt{2}\sin\omega t\), the peak source voltage is \(V_0 = 50\sqrt{2}\text{ V}\), so:<br/>\[V_{\text{rms}} = \frac{50\sqrt{2}}{\sqrt{2}} = 50\text{ V}.\]<br/>Substituting \(V_{\text{rms}} = 50\text{ V}\), \(V_R = 30\text{ V}\), and \(V_C = 90\text{ V}\) into the LCR voltage relation:<br/>\[50^2 = 30^2 + (V_L - 90)^2\]<br/>\[2500 = 900 + (V_L - 90)^2 \implies (V_L - 90)^2 = 1600 \implies V_L - 90 = \pm 40.\]<br/>This gives \(V_L = 130\text{ V}\) or \(V_L = 50\text{ V}\). Taking \(V_L = 50\text{ V}\), the peak voltage across the inductor is:<br/>\[V_{L,\text{peak}} = \sqrt{2}\,V_L = 50\sqrt{2}\text{ V}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(V_L = 50\text{ V}\): \(\sqrt{30^2 + (50 - 90)^2} = \sqrt{900 + 1600} = 50\text{ V}\), which matches the source rms voltage. Thus, the peak voltage across the inductor is \(50\sqrt{2}\text{ V}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(70\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(50\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(70\sqrt{2}\text{ V}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(50\sqrt{2}\text{ V}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q04 - Torque about centre of horizontal circle in conical pendulum</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Conical pendulum diagram" /></p><p>A small ball of mass \(m\) is suspended from the ceiling of a floor by a string of length \(L\). The ball moves along a horizontal circle with constant angular velocity \(\omega\) as shown in the figure. The torque about the centre (\(O\)) of the horizontal circle is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The net torque \(\vec{\tau}_O\) acting on a particle about a fixed point \(O\) is equal to the time rate of change of its angular momentum \(\vec{L}_O\) about that point: \(\vec{\tau}_O = \frac{d\vec{L}_O}{dt}\).</p><p><strong>Step 2: Evaluation</strong><br/>The ball moves in a horizontal circle of constant radius \(R = L\sin\theta\) around the centre \(O\) with constant angular velocity \(\omega\). Its position vector \(\vec{r}\) from \(O\) lies in the horizontal plane with constant magnitude \(R\), and its velocity \(\vec{v}\) lies in the horizontal plane perpendicular to \(\vec{r}\) with constant magnitude \(v = \omega R\).</p><p><strong>Step 3: Application</strong><br/>The angular momentum of the ball about \(O\) is \(\vec{L}_O = m(\vec{r} \times \vec{v})\), which has constant magnitude \(mR^2\omega\) and a fixed direction along the vertical axis. Since \(\vec{L}_O\) is constant in both magnitude and direction, its time derivative is zero:<br/>\[\vec{\tau}_O = \frac{d\vec{L}_O}{dt} = \vec{0}.\]<br/>Equivalently, the vertical component of tension \(T\cos\theta = mg\) balances gravity, so the torques of the vertical forces about \(O\) cancel, while the horizontal component of tension \(T\sin\theta\) passes directly through \(O\) and produces zero torque.</p><p><strong>Step 4: Final Conclusion</strong><br/>The net torque acting on the ball about the centre \(O\) of the horizontal circle is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(mg L \sin\theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(mg L\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(mg L \cos\theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q05 - Centre of mass of uniform L-shaped plate</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Uniform L-shaped plate with coordinate axes" /></p><p>The position of the centre of mass of the uniform plate as shown in the figure is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The figure shows a uniform L-shaped plate formed by removing a rectangle of width \(a\) and height \(b\) from the top-right corner of a larger rectangle of total width \(2a\) and total height \(2b\). The origin \((0,0)\) is located at the inner corner of the plate.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the plate is uniform, its mass per unit area \(\sigma\) is constant, so the centre of mass coincides with the geometric centroid. In the given coordinate system, the full rectangle spans \(-a \le x \le a\) and \(-b \le y \le b\), while the removed rectangle spans \(0 \le x \le a\) and \(0 \le y \le b\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the principle of superposition (treating the removed portion as negative area), the coordinates of the centre of mass are:<br/>\[x_{\text{cm}} = \frac{A_1 x_1 - A_2 x_2}{A_1 - A_2}, \qquad y_{\text{cm}} = \frac{A_1 y_1 - A_2 y_2}{A_1 - A_2}.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the full rectangle: area \(A_1 = (2a)(2b) = 4ab\) and centroid \((x_1, y_1) = (0, 0)\).<br/>For the removed rectangle: area \(A_2 = ab\) and centroid \((x_2, y_2) = \left(\frac{a}{2}, \frac{b}{2}\right)\).<br/>Substituting into the centre of mass formulas:<br/>\[x_{\text{cm}} = \frac{4ab(0) - ab\left(\frac{a}{2}\right)}{4ab - ab} = \frac{-\frac{1}{2}a^2 b}{3ab} = -\frac{a}{6},\]<br/>\[y_{\text{cm}} = \frac{4ab(0) - ab\left(\frac{b}{2}\right)}{4ab - ab} = \frac{-\frac{1}{2}ab^2}{3ab} = -\frac{b}{6}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the missing portion is in the first quadrant, the centre of mass must shift into the third quadrant (both coordinates negative). Therefore, the position of the centre of mass is \(\left(-\frac{a}{6}, -\frac{b}{6}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(-\frac{a}{2}, -\frac{b}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{a}{8}, \frac{b}{8}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(-\frac{b}{6}, -\frac{a}{6}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(-\frac{a}{6}, -\frac{b}{6}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q06 - Vector relation for reflected ray unit vector</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\hat{n}_1\), \(\hat{n}_2\) and \(\hat{t}\) represent, unit vectors along the incident ray, reflected ray and normal to the surface respectively, then</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Reflection of ray with unit vectors" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to the laws of reflection, the incident ray, reflected ray, and the normal to the reflecting surface lie in the same plane, and the angle of incidence equals the angle of reflection. In vector terms, the component of the ray's unit vector parallel to the surface remains unchanged upon reflection, while the component perpendicular to the surface (along the normal) reverses its direction.</p><p><strong>Step 2: Evaluation</strong><br/>From the diagram, \(\hat{n}_1\) points toward the surface, \(\hat{t}\) is the outward unit normal perpendicular to the surface, and \(\hat{n}_2\) points away from the surface.</p><p><strong>Step 3: Application</strong><br/>Decompose the incident unit vector \(\hat{n}_1\) into components perpendicular and parallel to the surface:<br/>\[\hat{n}_{1\perp} = (\hat{n}_1 \cdot \hat{t})\hat{t}, \qquad \hat{n}_{1\parallel} = \hat{n}_1 - (\hat{n}_1 \cdot \hat{t})\hat{t}.\]<br/>Upon reflection, \(\hat{n}_{2\parallel} = \hat{n}_{1\parallel}\) and \(\hat{n}_{2\perp} = -\hat{n}_{1\perp}\). Adding these components gives:<br/>\[\hat{n}_2 = \hat{n}_{1\parallel} - \hat{n}_{1\perp} = \hat{n}_1 - (\hat{n}_1 \cdot \hat{t})\hat{t} - (\hat{n}_1 \cdot \hat{t})\hat{t} = \hat{n}_1 - 2(\hat{n}_1 \cdot \hat{t})\hat{t}.\]</p><p><strong>Step 4: Final Conclusion</strong><br/>The unit vector along the reflected ray is \(\hat{n}_2 = \hat{n}_1 - 2(\hat{n}_1 \cdot \hat{t})\hat{t}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\hat{n}_2 = \hat{n}_1 - 2(\hat{n}_1 \cdot \hat{t})\hat{t}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{n}_2 = \hat{n}_1 + 2(\hat{n}_1 \cdot \hat{t})\hat{t}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{n}_2 = -\hat{n}_1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{n}_2 = 2\hat{n}_1 - (\hat{n}_1 \times \hat{t})\cdot\hat{n}_1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q07 - Graph of B squared versus inverse wavelength in photoelectric effect</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A beam of light of wavelength \(\lambda\) falls on a metal having work function \(\phi\) placed in a magnetic field \(B\). The most energetic electrons, perpendicular to the field are bent in circular arcs of radius \(R\). If the experiment is performed for different values of \(\lambda\), then \(B^2\) vs. \(\frac{1}{\lambda}\) graph will look like (keeping all other quantities constant)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Light of wavelength \(\lambda\) is incident on a metal with work function \(\phi\). The most energetic photoelectrons move perpendicular to a magnetic field \(B\) in a circular arc of constant radius \(R\). All quantities other than \(\lambda\) and \(B\) are held constant.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Photoelectric emission occurs only when the photon energy \(\frac{hc}{\lambda}\) exceeds the work function \(\phi\), and the electrons are treated non-relativistically with mass \(m\) and charge magnitude \(e\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Einstein's photoelectric equation, the maximum kinetic energy of emitted electrons is:<br/>\[K_{\max} = \frac{hc}{\lambda} - \phi.\]<br/>In a perpendicular magnetic field \(B\), the radius of the circular trajectory is:<br/>\[R = \frac{mv_{\max}}{eB} = \frac{\sqrt{2mK_{\max}}}{eB}.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Squaring the radius expression and solving for \(B^2\) yields:<br/>\[B^2 = \frac{2mK_{\max}}{e^2 R^2}.\]<br/>Substituting \(K_{\max} = \frac{hc}{\lambda} - \phi\):<br/>\[B^2 = \left(\frac{2mhc}{e^2 R^2}\right)\frac{1}{\lambda} - \frac{2m\phi}{e^2 R^2}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>This equation has the linear form \(y = mx - c\) with a positive slope \(\frac{2mhc}{e^2 R^2}\) and a negative vertical intercept \(-\frac{2m\phi}{e^2 R^2}\) (and a positive horizontal intercept at \(\frac{1}{\lambda} = \frac{\phi}{hc}\)). Therefore, the \(B^2\) versus \(\frac{1}{\lambda}\) graph is a straight line with a positive slope and a negative \(y\)-intercept.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Option A graph" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Option B graph" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Option C graph" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Option D graph" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q08 - Magnetic field vector from velocity and magnetic force</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charged particle moving with a velocity \(\vec{v} = v_1 \hat{i} + v_2 \hat{j}\) in a magnetic field \(\vec{B}\) experiences a force \(\vec{F} = F_1 \hat{i} + F_2 \hat{j}\). Here \(v_1, v_2, F_1, F_2\) all are constants. Then \(\vec{B}\) can be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The magnetic Lorentz force on a charge \(q\) moving with velocity \(\vec{v}\) in a magnetic field \(\vec{B}\) is \(\vec{F} = q(\vec{v} \times \vec{B})\).</p><p><strong>Step 2: Evaluation</strong><br/>Both \(\vec{v} = v_1\hat{i} + v_2\hat{j}\) and \(\vec{F} = F_1\hat{i} + F_2\hat{j}\) lie completely in the \(xy\)-plane, meaning the \(z\)-component of the magnetic force is zero (\(F_z = 0\)).</p><p><strong>Step 3: Application</strong><br/>Let \(\vec{B} = B_1\hat{i} + B_2\hat{j} + B_3\hat{k}\). Computing the cross product:<br/>\[\vec{v} \times \vec{B} = (v_1\hat{i} + v_2\hat{j}) \times (B_1\hat{i} + B_2\hat{j} + B_3\hat{k}) = v_2 B_3\hat{i} - v_1 B_3\hat{j} + (v_1 B_2 - v_2 B_1)\hat{k}.\]<br/>For the \(\hat{k}\)-component of \(\vec{F}\) to vanish, we must have:<br/>\[v_1 B_2 - v_2 B_1 = 0 \implies \frac{v_1}{v_2} = \frac{B_1}{B_2}.\]<br/>Meanwhile, a non-zero \(B_3\hat{k}\) component produces the \(xy\)-plane force components \(F_1 = q v_2 B_3\) and \(F_2 = -q v_1 B_3\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the magnetic field can be \(\vec{B} = B_1\hat{i} + B_2\hat{j} + B_3\hat{k}\) with \(\frac{v_1}{v_2} = \frac{B_1}{B_2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{B} = B_1 \hat{i} + B_2 \hat{j}\) with \(\frac{v_1}{v_2} = \frac{B_1}{B_2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\vec{B} = B_1 \hat{i} + B_2 \hat{j} + B_3 \hat{k}\) with \(\frac{v_1}{v_2} = \frac{B_1}{B_2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{B} = B_3 \hat{j}\) with \(B_1 = B_2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{B} = B_1 \hat{j} + B_2 \hat{k}\) with \(\frac{B_1}{B_2} = \frac{v_1}{v_2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q09 - Induced emf in conducting bar sliding on angled plates</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two straight conducting plates form an angle \(\theta\) where their ends are joined. A conducting bar in contact with the plates and forming an isosceles triangle with them starts at the vertex at time \(t = 0\) and moves with constant velocity \(\vec{v}\) to the right as shown in figure. A magnetic field \(\vec{B}\) points out of the page. The magnitude of emf induced at \(t = 1\text{ second}\) will be</p><p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Conducting bar moving on angled plates in magnetic field" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two conducting plates meet at an angle \(\theta\). A conducting bar forms an isosceles triangle with the plates, starting at the vertex at \(t = 0\) and moving to the right with constant speed \(v\). A uniform magnetic field \(B\) is directed out of the page (perpendicular to the plane of the loop).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The bar remains perpendicular to the angle bisector of \(\theta\) as it moves with constant velocity \(\vec{v}\), maintaining continuous electrical contact with both plates.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnitude of motional emf induced in a straight conductor of instantaneous length \(l\) moving perpendicular to both its length and a uniform magnetic field \(B\) at speed \(v\) is:<br/>\[|\mathcal{E}| = B l v.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At time \(t\), the distance of the bar from the vertex along the angle bisector is \(x = vt\).<br/>Since the triangle is isosceles with vertex angle \(\theta\), the half-angle is \(\frac{\theta}{2}\), so the active length of the bar between the two plates is:<br/>\[l(t) = 2x \tan\frac{\theta}{2} = 2vt \tan\frac{\theta}{2}.\]<br/>Substituting \(l(t)\) into the motional emf formula:<br/>\[|\mathcal{E}| = B \left(2vt \tan\frac{\theta}{2}\right) v = 2 B v^2 t \tan\frac{\theta}{2}.\]<br/>At \(t = 1\text{ s}\):<br/>\[|\mathcal{E}| = 2 B v^2 (1) \tan\frac{\theta}{2} = 2 B v^2 \tan\frac{\theta}{2}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \([B][v^2][t] = (\text{T})(\text{m}^2/\text{s}^2)(\text{s}) = \text{T}\cdot\text{m}^2/\text{s} = \text{Wb}/\text{s} = \text{V}\), which is the unit of emf. Thus, the magnitude of the induced emf at \(t = 1\text{ s}\) is \(2 B v^2 \tan\frac{\theta}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Bv \tan\frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 B v^2 \tan\frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 B v^2 \cot\frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 B v^2 \sin\frac{\theta}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

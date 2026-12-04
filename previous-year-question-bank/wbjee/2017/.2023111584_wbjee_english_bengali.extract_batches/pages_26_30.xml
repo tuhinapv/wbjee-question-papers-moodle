@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_Q64 - Positive integer power of an upper triangular matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\). Then for positive integer \(n\), \(A^n\) is</p><hr/><p>মনে কর \(A = \begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) । সেক্ষেত্রে ধনাত্মক পূর্ণসংখ্যা \(n\) - এর জন্য \(A^n\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) upper triangular matrix \(A = \begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\), and \(n\) is a positive integer.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use standard matrix multiplication and mathematical induction over positive integers \(n \ge 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Write \(A = I + N\), where \(I = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) and \(N = \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\). Since \(I\) and \(N\) commute, the binomial theorem for matrices applies: \(A^n = (I + N)^n = \sum_{k=0}^{n} \binom{n}{k} N^k\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute powers of \(N\):<br/>\(N^2 = \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix} \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix} = \begin{pmatrix} 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\).<br/>\(N^3 = N^2 N = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\), so \(N^k = 0\) for all \(k \ge 3\).<br/>Therefore, for any positive integer \(n\):<br/>\(A^n = I + \binom{n}{1}N + \binom{n}{2}N^2 = I + nN + \frac{n(n-1)}{2}N^2\).<br/>Adding the matrices entrywise:<br/>The \((1,2)\) and \((2,3)\) entries are \(n\).<br/>The \((1,3)\) entry is \(n + \frac{n(n-1)}{2} = \frac{2n + n^2 - n}{2} = \frac{n(n+1)}{2}\).<br/>Hence, \(A^n = \begin{pmatrix} 1 &amp; n &amp; n\left(\frac{n+1}{2}\right) \\ 0 &amp; 1 &amp; n \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), the formula gives \(\begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} = A\). For \(n = 2\), it gives \(\begin{pmatrix} 1 &amp; 2 &amp; 3 \\ 0 &amp; 1 &amp; 2 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} = A^2\). Thus, \(A^n = \begin{pmatrix} 1 &amp; n &amp; n\left(\frac{n+1}{2}\right) \\ 0 &amp; 1 &amp; n \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আমাদের একটি \(3 \times 3\) ঊর্ধ্ব-ত্রিভুজাকার ম্যাট্রিক্স \(A = \begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) দেওয়া আছে, এবং \(n\) একটি ধনাত্মক পূর্ণসংখ্যা।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>আমরা প্রমিত ম্যাট্রিক্স গুণন এবং ধনাত্মক পূর্ণসংখ্যা \(n \ge 1\)-এর জন্য দ্বিপদ উপপাদ্য ব্যবহার করছি।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(A = I + N\) আকারে লেখা যায়, যেখানে \(I = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) এবং \(N = \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\)। যেহেতু \(I\) এবং \(N\) বিনিময়যোগ্য (commute করে), তাই \(A^n = (I + N)^n = \sum_{k=0}^{n} \binom{n}{k} N^k\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(N\)-এর ঘাত নির্ণয় করে পাই:<br/>\(N^2 = \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix} \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix} = \begin{pmatrix} 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\)।<br/>\(N^3 = N^2 N = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\), অর্থাৎ সকল \(k \ge 3\)-এর জন্য \(N^k = 0\)।<br/>সুতরাং যে কোনো ধনাত্মক পূর্ণসংখ্যা \(n\)-এর জন্য:<br/>\(A^n = I + \binom{n}{1}N + \binom{n}{2}N^2 = I + nN + \frac{n(n-1)}{2}N^2\)।<br/>ম্যাট্রিক্সের উপাদানগুলো যোগ করে পাই:<br/>\((1,2)\) এবং \((2,3)\) অবস্থানের উপাদান হলো \(n\)।<br/>\((1,3)\) অবস্থানের উপাদান হলো \(n + \frac{n(n-1)}{2} = \frac{2n + n^2 - n}{2} = \frac{n(n+1)}{2}\)।<br/>অতএব, \(A^n = \begin{pmatrix} 1 &amp; n &amp; n\left(\frac{n+1}{2}\right) \\ 0 &amp; 1 &amp; n \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\) বসালে \(\begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} = A\) পাওয়া যায় এবং \(n = 2\) বসালে \(\begin{pmatrix} 1 &amp; 2 &amp; 3 \\ 0 &amp; 1 &amp; 2 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} = A^2\) পাওয়া যায়। সুতরাং নির্ণেয় উত্তর হলো \(\begin{pmatrix} 1 &amp; n &amp; n\left(\frac{n+1}{2}\right) \\ 0 &amp; 1 &amp; n \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 &amp; n &amp; n^2 \\ 0 &amp; n^2 &amp; n \\ 0 &amp; 0 &amp; n \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 &amp; n &amp; n\left(\frac{n+1}{2}\right) \\ 0 &amp; 1 &amp; n \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 &amp; n^2 &amp; n \\ 0 &amp; n &amp; n^2 \\ 0 &amp; 0 &amp; n^2 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 &amp; n &amp; 2n-1 \\ 0 &amp; \frac{n+1}{2} &amp; n^2 \\ 0 &amp; 0 &amp; \frac{n+1}{2} \end{pmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_Q65 - Condition on integer n for sum of two determinants</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c\) be such that \(b(a + c) \neq 0\).</p><p>If \(\begin{vmatrix} a &amp; a+1 &amp; a-1 \\ -b &amp; b+1 &amp; b-1 \\ c &amp; c-1 &amp; c+1 \end{vmatrix} + \begin{vmatrix} a+1 &amp; b+1 &amp; c-1 \\ a-1 &amp; b-1 &amp; c+1 \\ (-1)^{n+2}a &amp; (-1)^{n+1}b &amp; (-1)^n c \end{vmatrix} = 0\), then the value of \(n\) is</p><hr/><p>মনে কর \(a, b, c\) এরূপ যে \(b(a + c) \neq 0\) ।</p><p>যদি \(\begin{vmatrix} a &amp; a+1 &amp; a-1 \\ -b &amp; b+1 &amp; b-1 \\ c &amp; c-1 &amp; c+1 \end{vmatrix} + \begin{vmatrix} a+1 &amp; b+1 &amp; c-1 \\ a-1 &amp; b-1 &amp; c+1 \\ (-1)^{n+2}a &amp; (-1)^{n+1}b &amp; (-1)^n c \end{vmatrix} = 0\) হয়, সেক্ষেত্রে \(n\) - এর মান হল,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(b(a + c) \neq 0\) and the equation \(\Delta_1 + \Delta_2 = 0\), where<br/>\(\Delta_1 = \begin{vmatrix} a &amp; a+1 &amp; a-1 \\ -b &amp; b+1 &amp; b-1 \\ c &amp; c-1 &amp; c+1 \end{vmatrix}\) and \(\Delta_2 = \begin{vmatrix} a+1 &amp; b+1 &amp; c-1 \\ a-1 &amp; b-1 &amp; c+1 \\ (-1)^{n+2}a &amp; (-1)^{n+1}b &amp; (-1)^n c \end{vmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n\) is an integer so that \((-1)^n\) is well-defined and takes values \(+1\) or \(-1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A determinant is unchanged under transposition: \(\det(M^T) = \det(M)\).<br/>2. A cyclic shift of three columns (two column swaps) leaves the determinant unchanged.<br/>3. Elementary column operations of the form \(C_2 \to C_2 + C_3 - 2C_1\) preserve the value of the determinant.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, evaluate \(\Delta_1\) by applying \(C_2 \to C_2 + C_3 - 2C_1\):<br/>Row 1, Column 2: \((a+1) + (a-1) - 2a = 0\).<br/>Row 2, Column 2: \((b+1) + (b-1) - 2(-b) = 4b\).<br/>Row 3, Column 2: \((c-1) + (c+1) - 2c = 0\).<br/>Thus, \(\Delta_1 = \begin{vmatrix} a &amp; 0 &amp; a-1 \\ -b &amp; 4b &amp; b-1 \\ c &amp; 0 &amp; c+1 \end{vmatrix} = 4b \begin{vmatrix} a &amp; a-1 \\ c &amp; c+1 \end{vmatrix} = 4b[a(c+1) - c(a-1)] = 4b(a + c)\).<br/>Next, take the transpose of \(\Delta_2\) and note that \((-1)^{n+2} = (-1)^n\):<br/>\(\Delta_2 = \begin{vmatrix} a+1 &amp; a-1 &amp; (-1)^n a \\ b+1 &amp; b-1 &amp; (-1)^{n+1} b \\ c-1 &amp; c+1 &amp; (-1)^n c \end{vmatrix}\).<br/>Perform two column swaps to move the third column to the first position: \((C_1, C_2, C_3) \to (C_3, C_1, C_2)\). This is an even permutation, so the sign is preserved:<br/>\(\Delta_2 = \begin{vmatrix} (-1)^n a &amp; a+1 &amp; a-1 \\ (-1)^{n+1} b &amp; b+1 &amp; b-1 \\ (-1)^n c &amp; c-1 &amp; c+1 \end{vmatrix}\).<br/>Factoring \((-1)^n\) out of the first column gives:<br/>\(\Delta_2 = (-1)^n \begin{vmatrix} a &amp; a+1 &amp; a-1 \\ -b &amp; b+1 &amp; b-1 \\ c &amp; c-1 &amp; c+1 \end{vmatrix} = (-1)^n \Delta_1\).<br/>Substituting into \(\Delta_1 + \Delta_2 = 0\):<br/>\((1 + (-1)^n) \Delta_1 = 0 \implies (1 + (-1)^n) \cdot 4b(a + c) = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(b(a + c) \neq 0\), we must have \(1 + (-1)^n = 0\), which means \((-1)^n = -1\). This holds if and only if \(n\) is any odd integer.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত আছে \(b(a + c) \neq 0\) এবং \(\Delta_1 + \Delta_2 = 0\), যেখানে<br/>\(\Delta_1 = \begin{vmatrix} a &amp; a+1 &amp; a-1 \\ -b &amp; b+1 &amp; b-1 \\ c &amp; c-1 &amp; c+1 \end{vmatrix}\) এবং \(\Delta_2 = \begin{vmatrix} a+1 &amp; b+1 &amp; c-1 \\ a-1 &amp; b-1 &amp; c+1 \\ (-1)^{n+2}a &amp; (-1)^{n+1}b &amp; (-1)^n c \end{vmatrix}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(n\) একটি পূর্ণসংখ্যা যাতে \((-1)^n\) সংজ্ঞাত হয় এবং এর মান \(+1\) অথবা \(-1\) হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. কোনো নির্ণায়কের সারি ও স্তম্ভ পরিবর্তন করলে (transpose করলে) তার মান অপরিবর্তিত থাকে।<br/>২. তিনটি স্তম্ভের চক্রাকার পরিবর্তন (দুটি স্তম্ভের বিনিময়) নির্ণায়কের মান অপরিবর্তিত রাখে।<br/>৩. \(C_2 \to C_2 + C_3 - 2C_1\) ধরনের প্রাথমিক স্তম্ভ প্রক্রিয়ায় নির্ণায়কের মান একই থাকে।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(\Delta_1\)-এ \(C_2 \to C_2 + C_3 - 2C_1\) প্রয়োগ করে পাই:<br/>প্রথম সারি, দ্বিতীয় স্তম্ভ: \((a+1) + (a-1) - 2a = 0\)।<br/>দ্বিতীয় সারি, দ্বিতীয় স্তম্ভ: \((b+1) + (b-1) - 2(-b) = 4b\)।<br/>তৃতীয় সারি, দ্বিতীয় স্তম্ভ: \((c-1) + (c+1) - 2c = 0\)।<br/>সুতরাং, \(\Delta_1 = \begin{vmatrix} a &amp; 0 &amp; a-1 \\ -b &amp; 4b &amp; b-1 \\ c &amp; 0 &amp; c+1 \end{vmatrix} = 4b \begin{vmatrix} a &amp; a-1 \\ c &amp; c+1 \end{vmatrix} = 4b[a(c+1) - c(a-1)] = 4b(a + c)\)।<br/>এবার \(\Delta_2\)-এর transpose নিয়ে এবং \((-1)^{n+2} = (-1)^n\) ব্যবহার করে পাই:<br/>\(\Delta_2 = \begin{vmatrix} a+1 &amp; a-1 &amp; (-1)^n a \\ b+1 &amp; b-1 &amp; (-1)^{n+1} b \\ c-1 &amp; c+1 &amp; (-1)^n c \end{vmatrix}\)।<br/>তৃতীয় স্তম্ভকে প্রথম অবস্থানে আনতে পরপর দুটি স্তম্ভ বিনিময় করি: \((C_1, C_2, C_3) \to (C_3, C_1, C_2)\)। এটি জোড় সংখ্যক বিনিময় হওয়ায় চিহ্ন অপরিবর্তিত থাকে:<br/>\(\Delta_2 = \begin{vmatrix} (-1)^n a &amp; a+1 &amp; a-1 \\ (-1)^{n+1} b &amp; b+1 &amp; b-1 \\ (-1)^n c &amp; c-1 &amp; c+1 \end{vmatrix}\)।<br/>প্রথম স্তম্ভ থেকে \((-1)^n\) সাধারণ নিলে পাই:<br/>\(\Delta_2 = (-1)^n \begin{vmatrix} a &amp; a+1 &amp; a-1 \\ -b &amp; b+1 &amp; b-1 \\ c &amp; c-1 &amp; c+1 \end{vmatrix} = (-1)^n \Delta_1\)।<br/>\(\Delta_1 + \Delta_2 = 0\) সমীকরণে বসিয়ে পাই:<br/>\((1 + (-1)^n) \Delta_1 = 0 \implies (1 + (-1)^n) \cdot 4b(a + c) = 0\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(b(a + c) \neq 0\), তাই অবশ্যই \(1 + (-1)^n = 0\), অর্থাৎ \((-1)^n = -1\) হতে হবে। এটি তখনই সত্য যখন \(n\) যে কোনো অযুগ্ম (বিজোড়) পূর্ণসংখ্যা হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>any integer</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>zero</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>any even integer</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>any odd integer</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q66 - Application of Rolle's theorem to second derivative</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be twice continuously differentiable. Let \(f(0) = f(1) = f'(0) = 0\). Then</p><hr/><p>মনে কর \(f : \mathbb{R} \rightarrow \mathbb{R}\) -এর দ্বিতীয় ক্রমের অন্তরকলন সম্ভব। মনে কর \(f(0) = f(1) = f'(0) = 0\) । তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's theorem states that if a function \(g\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(g(a) = g(b)\), then there exists at least one point \(d \in (a, b)\) such that \(g'(d) = 0\).</p><p><strong>Step 2: Evaluation of First Derivative</strong><br/>Since \(f : \mathbb{R} \rightarrow \mathbb{R}\) is twice continuously differentiable, \(f\) is continuous on \([0, 1]\) and differentiable on \((0, 1)\). Moreover, \(f(0) = f(1) = 0\). By Rolle's theorem on \([0, 1]\), there exists \(d \in (0, 1)\) such that \(f'(d) = 0\).</p><p><strong>Step 3: Application to Second Derivative</strong><br/>Now consider \(f'\) on the interval \([0, d]\). Since \(f\) is twice continuously differentiable, \(f'\) is continuous on \([0, d]\) and differentiable on \((0, d)\). We are given \(f'(0) = 0\), and we found \(f'(d) = 0\). Applying Rolle's theorem to \(f'\) on \([0, d]\), there exists \(c \in (0, d) \subset \mathbb{R}\) such that \(f''(c) = 0\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Since \(c \in (0, d)\) satisfies \(c \neq 0\) and \(f''(c) = 0\), statements claiming \(f''(x) \neq 0\) for all \(x\) or for all \(x \neq 0\) are false. Also, \(f'(0) = 0\) contradicts \(f'(x) &gt; 0\) for all \(x\). Therefore, the only true conclusion is that \(f''(c) = 0\) for some \(c \in \mathbb{R}\).</p><hr/><p><strong>ধাপ ১: মূল নীতি</strong><br/>রোল-এর উপপাদ্য (Rolle's theorem) অনুসারে, যদি কোনো অপেক্ষক \(g\) বদ্ধ অন্তরাল \([a, b]\)-এ সন্তত হয়, মুক্ত অন্তরাল \((a, b)\)-এ অন্তরকলনযোগ্য হয় এবং \(g(a) = g(b)\) হয়, তবে \((a, b)\)-তে অন্তত একটি বিন্দু \(d\) থাকবে যেখানে \(g'(d) = 0\)।</p><p><strong>ধাপ ২: প্রথম অন্তরকলজের বিশ্লেষণ</strong><br/>যেহেতু \(f : \mathbb{R} \rightarrow \mathbb{R}\) দ্বিতীয় ক্রমে সন্ততভাবে অন্তরকলনযোগ্য, তাই \(f\) অপেক্ষকটি \([0, 1]\)-এ সন্তত এবং \((0, 1)\)-এ অন্তরকলনযোগ্য। তাছাড়া \(f(0) = f(1) = 0\)। সুতরাং \([0, 1]\) অন্তরালে রোল-এর উপপাদ্য প্রয়োগ করে পাওয়া যায় যে, এমন একটি \(d \in (0, 1)\) আছে যার জন্য \(f'(d) = 0\)।</p><p><strong>ধাপ ৩: দ্বিতীয় অন্তরকলজে প্রয়োগ</strong><br/>এবার \([0, d]\) অন্তরালে \(f'\) অপেক্ষকটি বিবেচনা করি। যেহেতু \(f\) দ্বিতীয় ক্রমে সন্ততভাবে অন্তরকলনযোগ্য, তাই \(f'\) অপেক্ষকটি \([0, d]\)-এ সন্তত এবং \((0, d)\)-এ অন্তরকলনযোগ্য। প্রদত্ত আছে \(f'(0) = 0\), এবং আমরা পেয়েছি \(f'(d) = 0\)। অতএব \([0, d]\)-এ \(f'\)-এর উপর রোল-এর উপপাদ্য প্রয়োগ করলে এমন একটি \(c \in (0, d) \subset \mathbb{R}\) পাওয়া যায় যার জন্য \(f''(c) = 0\)।</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>যেহেতু \(c \in (0, d)\) বিন্দুতে \(c \neq 0\) এবং \(f''(c) = 0\), তাই সকল \(x\)-এর জন্য বা \(x \neq 0\)-এর জন্য \(f''(x) \neq 0\) হওয়া সম্ভব নয়। আবার \(f'(0) = 0\) হওয়ায় সকল \(x\)-এর জন্য \(f'(x) &gt; 0\) হতে পারে না। সুতরাং একমাত্র সঠিক সিদ্ধান্ত হলো এমন \(c \in \mathbb{R}\) থাকবে যার জন্য \(f''(c) = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f''(x) \neq 0\) for all \(x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f''(c) = 0\) for some \(c \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f''(x) \neq 0\) if \(x \neq 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f'(x) &gt; 0\) for all \(x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q67 - Values of n for additive derivative property</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = x^n\), \(n\) being a non-negative integer, then the values of \(n\) for which \(f'(\alpha + \beta) = f'(\alpha) + f'(\beta)\) for all \(\alpha, \beta &gt; 0\) is</p><hr/><p>যদি \(f(x) = x^n\) হয় যেখানে \(n\) অ-ঋণাত্মক পূর্ণসংখ্যা, তবে সব \(\alpha, \beta &gt; 0\) -এর জন্য \(f'(\alpha + \beta) = f'(\alpha) + f'(\beta)\) হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = x^n\), where \(n\) is a non-negative integer (\(n \in \{0, 1, 2, \dots\}\)), and the condition \(f'(\alpha + \beta) = f'(\alpha) + f'(\beta)\) for all \(\alpha, \beta &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\alpha\) and \(\beta\) are strictly positive real numbers, and \(x^0 = 1\) for \(x &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The derivative of \(f(x) = x^n\) is \(f'(x) = 0\) for \(n = 0\), and \(f'(x) = n x^{n-1}\) for \(n \ge 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(n = 0\): \(f(x) = 1\), so \(f'(x) = 0\). Then \(f'(\alpha + \beta) = 0\) and \(f'(\alpha) + f'(\beta) = 0 + 0 = 0\). Thus \(n = 0\) satisfies the condition.<br/>2. For \(n = 1\): \(f(x) = x\), so \(f'(x) = 1\). Then \(f'(\alpha + \beta) = 1\), whereas \(f'(\alpha) + f'(\beta) = 1 + 1 = 2\). Since \(1 \neq 2\), \(n = 1\) does not satisfy the condition.<br/>3. For \(n = 2\): \(f(x) = x^2\), so \(f'(x) = 2x\). Then \(f'(\alpha + \beta) = 2(\alpha + \beta) = 2\alpha + 2\beta = f'(\alpha) + f'(\beta)\). Thus \(n = 2\) satisfies the condition.<br/>4. For \(n \ge 3\) (including \(n = 5\)): \(f'(x) = n x^{n-1}\) with \(n - 1 \ge 2\). By the binomial expansion for \(\alpha, \beta &gt; 0\), \((\alpha + \beta)^{n-1} &gt; \alpha^{n-1} + \beta^{n-1}\), so \(f'(\alpha + \beta) \neq f'(\alpha) + f'(\beta)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing all non-negative integers shows that only \(n = 0\) and \(n = 2\) satisfy \(f'(\alpha + \beta) = f'(\alpha) + f'(\beta)\) for all \(\alpha, \beta &gt; 0\). Thus, the correct values of \(n\) are \(0\) and \(2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত আছে \(f(x) = x^n\), যেখানে \(n\) একটি অ-ঋণাত্মক পূর্ণসংখ্যা (\(n \in \{0, 1, 2, \dots\}\)), এবং সকল \(\alpha, \beta &gt; 0\)-এর জন্য \(f'(\alpha + \beta) = f'(\alpha) + f'(\beta)\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(\alpha\) এবং \(\beta\) ধনাত্মক বাস্তব সংখ্যা, এবং \(x &gt; 0\)-এর জন্য \(x^0 = 1\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(f(x) = x^n\)-এর অন্তরকলজ হলো \(n = 0\)-এর জন্য \(f'(x) = 0\), এবং \(n \ge 1\)-এর জন্য \(f'(x) = n x^{n-1}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. \(n = 0\)-এর জন্য: \(f(x) = 1\), তাই \(f'(x) = 0\)। তাহলে \(f'(\alpha + \beta) = 0\) এবং \(f'(\alpha) + f'(\beta) = 0 + 0 = 0\)। সুতরাং \(n = 0\) শর্তটি সিদ্ধ করে।<br/>২. \(n = 1\)-এর জন্য: \(f(x) = x\), তাই \(f'(x) = 1\)। তাহলে \(f'(\alpha + \beta) = 1\), কিন্তু \(f'(\alpha) + f'(\beta) = 1 + 1 = 2\)। যেহেতু \(1 \neq 2\), তাই \(n = 1\) শর্তটি সিদ্ধ করে না।<br/>৩. \(n = 2\)-এর জন্য: \(f(x) = x^2\), তাই \(f'(x) = 2x\)। তাহলে \(f'(\alpha + \beta) = 2(\alpha + \beta) = 2\alpha + 2\beta = f'(\alpha) + f'(\beta)\)। সুতরাং \(n = 2\) শর্তটি সিদ্ধ করে।<br/>৪. \(n \ge 3\)-এর জন্য (যেমন \(n = 5\)): \(f'(x) = n x^{n-1}\) যেখানে \(n - 1 \ge 2\)। \(\alpha, \beta &gt; 0\)-এর জন্য দ্বিপদ বিস্তৃতি অনুসারে \((\alpha + \beta)^{n-1} &gt; \alpha^{n-1} + \beta^{n-1}\), তাই \(f'(\alpha + \beta) \neq f'(\alpha) + f'(\beta)\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সকল অ-ঋণাত্মক পূর্ণসংখ্যা যাচাই করে দেখা যায় কেবল \(n = 0\) এবং \(n = 2\)-এর জন্য শর্তটি সত্য। অতএব নির্ণেয় মানগুলি হলো \(0\) এবং \(2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q68 - Definite integral of a functional equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a non-constant continuous function for all \(x \geq 0\). Let \(f\) satisfy the relation \(f(x) f(a - x) = 1\) for some \(a \in \mathbb{R}^+\). Then \(I = \int_0^a \frac{dx}{1 + f(x)}\) is equal to</p><hr/><p>মনে কর সকল \(x \geq 0\) -এর জন্য \(f\) একটি অ-ধ্রুবক সন্তত অপেক্ষক। মনে কর \(f\) কোন \(a \in \mathbb{R}^+\) -এর জন্য \(f(x) f(a - x) = 1\) সমীকরণটি সিদ্ধ করে। তবে \(I = \int_0^a \frac{dx}{1 + f(x)}\) -এর মান হবে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is a non-constant continuous function for all \(x \ge 0\), and \(f(x) f(a - x) = 1\) for some \(a &gt; 0\). We need to evaluate \(I = \int_0^a \frac{dx}{1 + f(x)}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x) f(a - x) = 1\) on \([0, a]\), \(f(x) \neq 0\) for all \(x \in [0, a]\). Furthermore, since \(f\) is continuous and \(f(a/2)^2 = 1\) with \(f(x) \neq 0\), we have \(f(x) &gt; 0\) or \(f(x) &lt; 0\)? Wait: if \(f(x) &lt; 0\) for all \(x\), then \(1 + f(x)\) could be zero if \(f(x) = -1\), so for the integral to be well-defined and real, \(1 + f(x) \neq 0\) (in fact \(f(x) &gt; 0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The definite integral property (King's property): \(\int_0^a g(x)\,dx = \int_0^a g(a - x)\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(I = \int_0^a \frac{dx}{1 + f(x)}\).<br/>Applying \(\int_0^a g(x)\,dx = \int_0^a g(a - x)\,dx\), we get:<br/>\(I = \int_0^a \frac{dx}{1 + f(a - x)}\).<br/>Using \(f(x) f(a - x) = 1\), substitute \(f(a - x) = \frac{1}{f(x)}\):<br/>\(I = \int_0^a \frac{dx}{1 + \frac{1}{f(x)}} = \int_0^a \frac{f(x)}{1 + f(x)}\,dx\).<br/>Adding the two expressions for \(I\):<br/>\(2I = \int_0^a \frac{1}{1 + f(x)}\,dx + \int_0^a \frac{f(x)}{1 + f(x)}\,dx = \int_0^a \frac{1 + f(x)}{1 + f(x)}\,dx = \int_0^a 1\,dx = a\).<br/>Dividing by \(2\) gives \(I = \frac{a}{2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For example, \(f(x) = e^{x - a/2}\) is non-constant, continuous, and satisfies \(f(x)f(a-x) = 1\), with \(f(a) = e^{a/2} \neq \frac{a}{2}\). Thus, the integral \(I\) is uniquely equal to \(\frac{a}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>সকল \(x \ge 0\)-এর জন্য \(f\) একটি অ-ধ্রুবক সন্তত অপেক্ষক, এবং কোনো \(a &gt; 0\)-এর জন্য \(f(x) f(a - x) = 1\)। আমাদের \(I = \int_0^a \frac{dx}{1 + f(x)}\)-এর মান নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\([0, a]\) অন্তরালে \(f(x) f(a - x) = 1\) হওয়ায় \(f(x) \neq 0\) এবং সমাকল্যটি সংজ্ঞাত হওয়ার জন্য \(1 + f(x) \neq 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নির্দিষ্ট সমাকলের ধর্ম: \(\int_0^a g(x)\,dx = \int_0^a g(a - x)\,dx\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(I = \int_0^a \frac{dx}{1 + f(x)}\)।<br/>\(\int_0^a g(x)\,dx = \int_0^a g(a - x)\,dx\) ধর্ম প্রয়োগ করে পাই:<br/>\(I = \int_0^a \frac{dx}{1 + f(a - x)}\)।<br/>\(f(x) f(a - x) = 1\) থেকে \(f(a - x) = \frac{1}{f(x)}\) বসিয়ে পাই:<br/>\(I = \int_0^a \frac{dx}{1 + \frac{1}{f(x)}} = \int_0^a \frac{f(x)}{1 + f(x)}\,dx\)।<br/>\(I\)-এর দুটি সমীকরণ যোগ করে পাই:<br/>\(2I = \int_0^a \frac{1}{1 + f(x)}\,dx + \int_0^a \frac{f(x)}{1 + f(x)}\,dx = \int_0^a \frac{1 + f(x)}{1 + f(x)}\,dx = \int_0^a 1\,dx = a\)।<br/>উভয় পক্ষকে \(2\) দিয়ে ভাগ করে পাই \(I = \frac{a}{2}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উদাহরণস্বরূপ \(f(x) = e^{x - a/2}\) একটি অ-ধ্রুবক সন্তত অপেক্ষক যা \(f(x)f(a-x) = 1\) সিদ্ধ করে এবং \(f(a) = e^{a/2} \neq \frac{a}{2}\)। সুতরাং সমাকলটির মান এককভাবে \(\frac{a}{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{a}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{a}{2}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(a)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q69 - Sign of coefficients for tangent to hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the line \(ax + by + c = 0\), \(ab \neq 0\), is a tangent to the curve \(xy = 1 - 2x\), then</p><hr/><p>\(ax + by + c = 0\), \(ab \neq 0\) রেখাটি বক্ররেখা \(xy = 1 - 2x\) - এর স্পর্শক হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line \(ax + by + c = 0\) with \(ab \neq 0\) is tangent to the curve \(xy = 1 - 2x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(ab \neq 0\), both \(a\) and \(b\) are non-zero real numbers. Also, multiplying the line equation \(ax + by + c = 0\) by \(-1\) represents the same geometric line with negated coefficients.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of a tangent to the curve \(y = g(x)\) at a point is \(\frac{dy}{dx}\). The slope of the line \(ax + by + c = 0\) is \(-\frac{a}{b}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the curve equation for \(x \neq 0\):<br/>\(y = \frac{1}{x} - 2\).<br/>Differentiate with respect to \(x\):<br/>\(\frac{dy}{dx} = -\frac{1}{x^2}\).<br/>Since \(x \in \mathbb{R} \setminus \{0\}\), \(x^2 &gt; 0\), so \(\frac{dy}{dx} &lt; 0\) at every point on the curve.<br/>For the line \(ax + by + c = 0\) to be tangent to the curve, its slope must be negative:<br/>\(-\frac{a}{b} &lt; 0 \implies \frac{a}{b} &gt; 0\).<br/>This means \(a\) and \(b\) must have the same sign: either both \(a &gt; 0, b &gt; 0\) or both \(a &lt; 0, b &lt; 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(ax + by + c = 0\) and \((-a)x + (-b)y + (-c) = 0\) represent the exact same tangent line, both \(a &gt; 0, b &gt; 0\) and \(a &lt; 0, b &lt; 0\) are valid.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(ax + by + c = 0\) (\(ab \neq 0\)) সরলরেখাটি \(xy = 1 - 2x\) বক্ররেখার একটি স্পর্শক।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(ab \neq 0\), তাই \(a\) এবং \(b\) উভয়ই অশূন্য বাস্তব সংখ্যা। তাছাড়া \(ax + by + c = 0\) সমীকরণটিকে \(-1\) দিয়ে গুণ করলে একই সরলরেখা পাওয়া যায় যেখানে সহগগুলির চিহ্ন বিপরীত হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y = g(x)\) বক্ররেখার কোনো বিন্দুতে স্পর্শকের নতি (প্রবণতা) হলো \(\frac{dy}{dx}\)। \(ax + by + c = 0\) সরলরেখার নতি হলো \(-\frac{a}{b}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x \neq 0\)-এর জন্য বক্ররেখার সমীকরণটি সাজিয়ে পাই:<br/>\(y = \frac{1}{x} - 2\)।<br/>\(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(\frac{dy}{dx} = -\frac{1}{x^2}\)।<br/>যেহেতু \(x \in \mathbb{R} \setminus \{0\}\), তাই \(x^2 &gt; 0\), অর্থাৎ বক্ররেখার যে কোনো বিন্দুতে \(\frac{dy}{dx} &lt; 0\)।<br/>\(ax + by + c = 0\) রেখাটি স্পর্শক হলে এর নতি ঋণাত্মক হতে হবে:<br/>\(-\frac{a}{b} &lt; 0 \implies \frac{a}{b} &gt; 0\)।<br/>অর্থাৎ \(a\) এবং \(b\) একই চিহ্নযুক্ত হবে: হয় \(a &gt; 0, b &gt; 0\) অথবা \(a &lt; 0, b &lt; 0\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(ax + by + c = 0\) এবং \((-a)x + (-b)y + (-c) = 0\) একই স্পর্শককে নির্দেশ করে, তাই \(a &gt; 0, b &gt; 0\) এবং \(a &lt; 0, b &lt; 0\) উভয়ই সঠিক।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a &gt; 0, b &lt; 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a &gt; 0, b &gt; 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a &lt; 0, b &gt; 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a &lt; 0, b &lt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q70 - Maximum separation between two particles in rectilinear motion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two particles move in the same straight line starting at the same moment from the same point in the same direction. The first moves with constant velocity \(u\) and the second starts from rest with constant acceleration \(f\). Then</p><hr/><p>একই সরলরেখা বরাবর গতিশীল দুটি বস্তুকণা একই বিন্দু থেকে একই মুহূর্তে যাত্রা শুরু করে। প্রথমটি স্থির গতিবেগ \(u\)-তে এবং দ্বিতীয়টি স্থির অবস্থা থেকে ধ্রুবক ত্বরণ \(f\) সহ যাত্রা করে। তবে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two particles start from the same point at \(t = 0\) in the same direction along a straight line. Particle 1 moves with constant velocity \(u &gt; 0\). Particle 2 starts from rest (\(v_2(0) = 0\)) with constant acceleration \(f &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the starting point as the origin \(x = 0\) and the direction of motion as the positive \(x\)-axis. The greatest distance refers to the maximum separation while Particle 1 is ahead of Particle 2 before they meet again.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Position of Particle 1 at time \(t\): \(x_1(t) = ut\).<br/>Position of Particle 2 at time \(t\): \(x_2(t) = \frac{1}{2}ft^2\).<br/>Separation before overtaking: \(s(t) = x_1(t) - x_2(t)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The separation function is \(s(t) = ut - \frac{1}{2}ft^2\).<br/>Differentiate \(s(t)\) with respect to \(t\) to find the critical point:<br/>\(\frac{ds}{dt} = u - ft = 0 \implies t = \frac{u}{f}\).<br/>Check the second derivative:<br/>\(\frac{d^2s}{dt^2} = -f &lt; 0\), confirming a local (and global) maximum of \(s(t)\) at \(t = \frac{u}{f}\).<br/>Substitute \(t = \frac{u}{f}\) into \(s(t)\) to find the greatest distance:<br/>\(s_{\max} = u\left(\frac{u}{f}\right) - \frac{1}{2}f\left(\frac{u}{f}\right)^2 = \frac{u^2}{f} - \frac{u^2}{2f} = \frac{u^2}{2f}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = \frac{u}{f}\), the velocity of Particle 2 is \(ft = u\), which equals the velocity of Particle 1; this physically confirms maximum separation occurs at \(t = \frac{u}{f}\) and the greatest distance is \(\frac{u^2}{2f}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>দুটি বস্তুকণা \(t = 0\) মুহূর্তে একই বিন্দু থেকে একই সরলরেখা বরাবর একই দিকে যাত্রা শুরু করে। প্রথম কণাটি স্থির বেগ \(u &gt; 0\)-তে এবং দ্বিতীয় কণাটি স্থির অবস্থা থেকে ধ্রুবক ত্বরণ \(f &gt; 0\) নিয়ে যাত্রা করে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যাত্রা শুরুর বিন্দুকে মূলবিন্দু \(x = 0\) এবং গতির দিককে ধনাত্মক \(x\)-অক্ষ ধরা হলো। এখানে সর্বোচ্চ দূরত্ব বলতে দ্বিতীয় কণাটি প্রথম কণাকে অতিক্রম করার আগে তাদের মধ্যকার সর্বাধিক ব্যবধান বোঝায়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(t\) সময়ে প্রথম কণার অবস্থান: \(x_1(t) = ut\)।<br/>\(t\) সময়ে দ্বিতীয় কণার অবস্থান: \(x_2(t) = \frac{1}{2}ft^2\)।<br/>তাদের মধ্যকার দূরত্ব: \(s(t) = x_1(t) - x_2(t)\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>দূরত্ব অপেক্ষকটি হলো \(s(t) = ut - \frac{1}{2}ft^2\)।<br/>চরম মানের জন্য \(t\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(\frac{ds}{dt} = u - ft = 0 \implies t = \frac{u}{f}\)।<br/>দ্বিতীয় অন্তরকলজ পরীক্ষা করে পাই:<br/>\(\frac{d^2s}{dt^2} = -f &lt; 0\), যা নির্দেশ করে \(t = \frac{u}{f}\) সময়ে \(s(t)\) সর্বোচ্চ হয়।<br/>সর্বোচ্চ দূরত্ব নির্ণয়ের জন্য \(s(t)\)-তে \(t = \frac{u}{f}\) বসিয়ে পাই:<br/>\(s_{\max} = u\left(\frac{u}{f}\right) - \frac{1}{2}f\left(\frac{u}{f}\right)^2 = \frac{u^2}{f} - \frac{u^2}{2f} = \frac{u^2}{2f}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(t = \frac{u}{f}\) সময়ে দ্বিতীয় কণার বেগ হয় \(ft = u\), যা প্রথম কণার বেগের সমান; ভৌতভাবে এই মুহূর্তেই তাদের মধ্যে দূরত্ব সর্বোচ্চ হয়। সুতরাং তারা যাত্রার \(\frac{u}{f}\) সময় পরে সর্বোচ্চ দূরত্বে থাকবে এবং তাদের মধ্যেকার সর্বোচ্চ দূরত্ব হবে \(\frac{u^2}{2f}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>they will be at the greatest distance at the end of time \(\frac{u}{2f}\) from the start</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>they will be at the greatest distance at the end of time \(\frac{u}{f}\) from the start</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>their greatest distance is \(\frac{u^2}{2f}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>their greatest distance is \(\frac{u^2}{f}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q71 - Complex numbers satisfying two modulus equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The complex number \(z\) satisfying the equation \(|z - i| = |z + 1| = 1\) is</p><hr/><p>যে জটিল রাশি \(z, |z - i| = |z + 1| = 1\) সমীকরণকে সিদ্ধ করে, সেই \(z\) হবে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a complex number \(z\) satisfying \(|z - i| = 1\) and \(|z + 1| = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(z = x + iy\), where \(x, y \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The modulus of a complex number \(w = u + iv\) is \(|w| = \sqrt{u^2 + v^2}\), so \(|w|^2 = u^2 + v^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(|z - i| = 1\):<br/>\(|x + i(y - 1)|^2 = 1 \implies x^2 + (y - 1)^2 = 1 \implies x^2 + y^2 - 2y + 1 = 1 \implies x^2 + y^2 = 2y\).<br/>From \(|z + 1| = 1\):<br/>\(|(x + 1) + iy|^2 = 1 \implies (x + 1)^2 + y^2 = 1 \implies x^2 + 2x + 1 + y^2 = 1 \implies x^2 + y^2 = -2x\).<br/>Equating the two expressions for \(x^2 + y^2\):<br/>\(2y = -2x \implies y = -x\).<br/>Substitute \(y = -x\) into \(x^2 + y^2 = -2x\):<br/>\(x^2 + (-x)^2 = -2x \implies 2x^2 + 2x = 0 \implies 2x(x + 1) = 0\).<br/>Thus \(x = 0\) or \(x = -1\).<br/>- When \(x = 0\), \(y = 0\), giving \(z = 0\).<br/>- When \(x = -1\), \(y = 1\), giving \(z = -1 + i\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check \(z = 0\): \(|0 - i| = 1\) and \(|0 + 1| = 1\).<br/>Check \(z = -1 + i\): \(|-1 + i - i| = |-1| = 1\) and \(|-1 + i + 1| = |i| = 1\).<br/>Thus, the complex numbers satisfying the equation are \(0\) and \(-1 + i\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত আছে একটি জটিল রাশি \(z\) যা \(|z - i| = 1\) এবং \(|z + 1| = 1\) সমীকরণ দুটি সিদ্ধ করে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(z = x + iy\), যেখানে \(x, y \in \mathbb{R}\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একটি জটিল রাশি \(w = u + iv\)-এর মডিউলাস \(|w| = \sqrt{u^2 + v^2}\), অর্থাৎ \(|w|^2 = u^2 + v^2\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(|z - i| = 1\) থেকে পাই:<br/>\(|x + i(y - 1)|^2 = 1 \implies x^2 + (y - 1)^2 = 1 \implies x^2 + y^2 - 2y + 1 = 1 \implies x^2 + y^2 = 2y\)।<br/>\(|z + 1| = 1\) থেকে পাই:<br/>\(|(x + 1) + iy|^2 = 1 \implies (x + 1)^2 + y^2 = 1 \implies x^2 + 2x + 1 + y^2 = 1 \implies x^2 + y^2 = -2x\)।<br/>\(x^2 + y^2\)-এর মান দুটি সমান করে পাই:<br/>\(2y = -2x \implies y = -x\)।<br/>\(x^2 + y^2 = -2x\) সমীকরণে \(y = -x\) বসিয়ে পাই:<br/>\(x^2 + (-x)^2 = -2x \implies 2x^2 + 2x = 0 \implies 2x(x + 1) = 0\)।<br/>সুতরাং \(x = 0\) অথবা \(x = -1\)।<br/>- যখন \(x = 0\), তখন \(y = 0\), অর্থাৎ \(z = 0\)।<br/>- যখন \(x = -1\), তখন \(y = 1\), অর্থাৎ \(z = -1 + i\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(z = 0\) বসালে \(|0 - i| = 1\) এবং \(|0 + 1| = 1\)।<br/>\(z = -1 + i\) বসালে \(|-1 + i - i| = |-1| = 1\) এবং \(|-1 + i + 1| = |i| = 1\)।<br/>অতএব নির্ণেয় জটিল রাশিগুলি হলো \(0\) এবং \(-1 + i\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(1 + i\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-1 + i\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(1 - i\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q72 - Properties of relation 1 + ab > 0 on real numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On \(\mathbb{R}\), the set of real numbers, a relation \(\rho\) is defined as '\(a\rho b\) if and only if \(1 + ab &gt; 0\)'. Then</p><hr/><p>বাস্তব সংখ্যার সেট \(\mathbb{R}\) - এ সম্বন্ধ \(\rho\) এমন ভাবে সংজ্ঞাত আছে যে '\(a\rho b\) যদি ও কেবল মাত্র যদি \(1 + ab &gt; 0\) হয়'। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is:<br/>- Reflexive if \(a\rho a\) holds for all \(a \in \mathbb{R}\).<br/>- Symmetric if \(a\rho b \implies b\rho a\) for all \(a, b \in \mathbb{R}\).<br/>- Transitive if \(a\rho b\) and \(b\rho c \implies a\rho c\) for all \(a, b, c \in \mathbb{R}\).</p><p><strong>Step 2: Evaluation of Reflexivity and Symmetry</strong><br/>1. Reflexivity: For any \(a \in \mathbb{R}\), \(a^2 \ge 0\), so \(1 + a \cdot a = 1 + a^2 \ge 1 &gt; 0\). Thus \(a\rho a\) holds for all \(a \in \mathbb{R}\), so \(\rho\) is reflexive.<br/>2. Symmetry: Suppose \(a\rho b\), so \(1 + ab &gt; 0\). Since multiplication of real numbers is commutative (\(ba = ab\)), we have \(1 + ba &gt; 0\), so \(b\rho a\). Thus \(\rho\) is symmetric.</p><p><strong>Step 3: Application to Transitivity</strong><br/>3. Transitivity: Test with a counterexample: take \(a = -2\), \(b = 0\), and \(c = 2\).<br/>- \(1 + ab = 1 + (-2)(0) = 1 &gt; 0 \implies -2\rho 0\).<br/>- \(1 + bc = 1 + (0)(2) = 1 &gt; 0 \implies 0\rho 2\).<br/>- \(1 + ac = 1 + (-2)(2) = -3 \not&gt; 0\), so \(-2\rho 2\) does not hold.<br/>Hence \(\rho\) is not transitive (and consequently not an equivalence relation).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the relation \(\rho\) is reflexive and symmetric, but not transitive.</p><hr/><p><strong>ধাপ ১: মূল নীতি</strong><br/>\(\mathbb{R}\) সেটের উপর সংজ্ঞাত কোনো সম্বন্ধ \(\rho\):<br/>- স্বসম (reflexive) হবে যদি সকল \(a \in \mathbb{R}\)-এর জন্য \(a\rho a\) হয়।<br/>- প্রতিসম (symmetric) হবে যদি সকল \(a, b \in \mathbb{R}\)-এর জন্য \(a\rho b \implies b\rho a\) হয়।<br/>- সংক্রমণশীল (transitive) হবে যদি সকল \(a, b, c \in \mathbb{R}\)-এর জন্য \(a\rho b\) এবং \(b\rho c \implies a\rho c\) হয়।</p><p><strong>ধাপ ২: স্বসমতা ও প্রতিসমতার বিশ্লেষণ</strong><br/>১. স্বসমতা: যে কোনো \(a \in \mathbb{R}\)-এর জন্য \(a^2 \ge 0\), তাই \(1 + a \cdot a = 1 + a^2 \ge 1 &gt; 0\)। সুতরাং সকল \(a \in \mathbb{R}\)-এর জন্য \(a\rho a\) সত্য, অর্থাৎ \(\rho\) স্বসম।<br/>২. প্রতিসমতা: ধরি \(a\rho b\), অর্থাৎ \(1 + ab &gt; 0\)। বাস্তব সংখ্যার গুণ বিনিময়যোগ্য হওয়ায় (\(ba = ab\)), \(1 + ba &gt; 0\), অর্থাৎ \(b\rho a\)। সুতরাং \(\rho\) প্রতিসম।</p><p><strong>ধাপ ৩: সংক্রমণশীলতার পরীক্ষা</strong><br/>৩. সংক্রমণশীলতা: একটি পাল্টা উদাহরণ নিই: \(a = -2\), \(b = 0\), এবং \(c = 2\)।<br/>- \(1 + ab = 1 + (-2)(0) = 1 &gt; 0 \implies -2\rho 0\)।<br/>- \(1 + bc = 1 + (0)(2) = 1 &gt; 0 \implies 0\rho 2\)।<br/>- \(1 + ac = 1 + (-2)(2) = -3 \not&gt; 0\), অর্থাৎ \(-2\rho 2\) সত্য নয়।<br/>অতএব \(\rho\) সংক্রমণশীল নয় (এবং ফলে সমতুল্যতা সম্বন্ধও নয়)।</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং সম্বন্ধ \(\rho\) স্বসম ও প্রতিসম কিন্তু সংক্রমণশীল নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\rho\) is an equivalence relation</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and transitive but not symmetric</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and symmetric but not transitive</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\rho\) is only symmetric</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q73 - Real roots condition for quadratic with discrete coefficients</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(a, b \in \{1, 2, 3\}\) and the equation \(ax^2 + bx + 1 = 0\) has real roots, then&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;যদি \(a, b \in \{1, 2, 3\}\) হয় এবং \(ax^2 + bx + 1 = 0\) সমীকরণের বাস্তব বীজ থাকে তবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The quadratic equation is \(ax^2 + bx + 1 = 0\) with \(a, b \in \{1, 2, 3\}\), and it has real roots.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a \in \{1, 2, 3\}\), \(a \neq 0\), so the equation is strictly quadratic with real coefficients.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A quadratic equation \(Ax^2 + Bx + C = 0\) with real coefficients has real roots if and only if its discriminant \(\Delta = B^2 - 4AC \ge 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here, \(\Delta = b^2 - 4a(1) \ge 0 \implies b^2 \ge 4a\).&lt;br/&gt;Check each possible value of \(b \in \{1, 2, 3\}\):&lt;br/&gt;- For \(b = 1\): \(1 \ge 4a \implies a \le \frac{1}{4}\), which has no solution in \(\{1, 2, 3\}\).&lt;br/&gt;- For \(b = 2\): \(4 \ge 4a \implies a \le 1 \implies a = 1\), giving the pair \((1, 2)\).&lt;br/&gt;- For \(b = 3\): \(9 \ge 4a \implies a \le \frac{9}{4} = 2.25 \implies a \in \{1, 2\}\), giving the pairs \((1, 3)\) and \((2, 3)\).&lt;br/&gt;Thus, the valid ordered pairs \((a, b)\) are \((1, 2)\), \((1, 3)\), and \((2, 3)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;There are \(3\) possible ordered pairs \((a, b)\), and in every valid pair, \(a &amp;lt; b\).&lt;/p&gt;&lt;p&gt;Since \(a &amp;lt; b\), \(a \leq b\) is also true. Thus options B, C and D are correct.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;দ্বিঘাত সমীকরণটি হলো \(ax^2 + bx + 1 = 0\), যেখানে \(a, b \in \{1, 2, 3\}\) এবং সমীকরণটির বাস্তব বীজ আছে।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;যেহেতু \(a \in \{1, 2, 3\}\), তাই \(a \neq 0\), অর্থাৎ এটি বাস্তব সহগবিশিষ্ট একটি প্রকৃত দ্বিঘাত সমীকরণ।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;বাস্তব সহগবিশিষ্ট \(Ax^2 + Bx + C = 0\) দ্বিঘাত সমীকরণের বাস্তব বীজ থাকার শর্ত হলো নিরূপক \(\Delta = B^2 - 4AC \ge 0\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;এখানে, \(\Delta = b^2 - 4a(1) \ge 0 \implies b^2 \ge 4a\)।&lt;br/&gt;\(b \in \{1, 2, 3\}\)-এর প্রতিটি মানের জন্য পরীক্ষা করে পাই:&lt;br/&gt;- \(b = 1\) হলে: \(1 \ge 4a \implies a \le \frac{1}{4}\), যার \(\{1, 2, 3\}\)-এ কোনো সমাধান নেই।&lt;br/&gt;- \(b = 2\) হলে: \(4 \ge 4a \implies a \le 1 \implies a = 1\), অর্থাৎ ক্রমিক জোড় \((1, 2)\)।&lt;br/&gt;- \(b = 3\) হলে: \(9 \ge 4a \implies a \le \frac{9}{4} = 2.25 \implies a \in \{1, 2\}\), অর্থাৎ ক্রমিক জোড় \((1, 3)\) এবং \((2, 3)\)।&lt;br/&gt;সুতরাং সম্ভাব্য ক্রমিক জোড় \((a, b)\)-গুলি হলো \((1, 2)\), \((1, 3)\) এবং \((2, 3)\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;মোট সম্ভাব্য ক্রমিক জোড় \((a, b)\)-এর সংখ্যা হলো \(3\), এবং প্রতিটি ক্ষেত্রেই \(a &amp;lt; b\)।&lt;/p&gt;&lt;p&gt;যেহেতু \(a &amp;lt; b\), তাই \(a \leq b\)-ও সত্য। সুতরাং B, C এবং D সঠিক।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text>&lt;p&gt;\(a &amp;gt; b\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.33333" format="html"><text>&lt;p&gt;\(a \leq b\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.33333" format="html"><text>&lt;p&gt;number of possible ordered pairs \((a, b)\) is 3&lt;/p&gt;</text></answer>
+    <answer fraction="33.33333" format="html"><text>&lt;p&gt;\(a &amp;lt; b\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q74 - Common tangent to parabola and normal to hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the tangent to \(y^2 = 4ax\) at the point \((at^2, 2at)\) where \(|t| &gt; 1\) is a normal to \(x^2 - y^2 = a^2\) at the point \((a \sec \theta, a \tan \theta)\), then,</p><hr/><p>\(y^2 = 4ax\) এর \((at^2, 2at)\) (\(|t| &gt; 1\)) বিন্দুতে স্পর্শকটি \(x^2 - y^2 = a^2\) এর \((a \sec \theta, a \tan \theta)\) বিন্দুতে অভিলম্ব হলে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The tangent to the parabola \(y^2 = 4ax\) at \((at^2, 2at)\) with \(|t| &gt; 1\) is also the normal to the rectangular hyperbola \(x^2 - y^2 = a^2\) at \((a \sec \theta, a \tan \theta)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(a \neq 0\), \(|t| &gt; 1\) (so \(t \neq 0\)), and \(\theta\) is such that \(\sec \theta\) and \(\tan \theta\) are finite and \(\tan \theta \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equation of the tangent to \(y^2 = 4ax\) at \((at^2, 2at)\) is \(ty = x + at^2\).<br/>2. Equation of the normal to \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) at \((a\sec\theta, b\tan\theta)\) is \(\frac{ax}{\sec\theta} + \frac{by}{\tan\theta} = a^2 + b^2\). For \(x^2 - y^2 = a^2\) (\(b = a\)), this becomes \(x \cos\theta + y \cot\theta = 2a\), or equivalently \(x \sin\theta + y = 2a \tan\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite both lines in standard form \(Ax + By + C = 0\):<br/>Tangent to the parabola: \(x - ty + at^2 = 0\).<br/>Normal to the hyperbola: \((\sin\theta)x + y - 2a\tan\theta = 0\).<br/>Since these represent the same line, the ratios of corresponding coefficients are equal:<br/>\(\frac{1}{\sin\theta} = \frac{-t}{1} = \frac{at^2}{-2a\tan\theta}\).<br/>From the first equality:<br/>\(-t = \frac{1}{\sin\theta} = \csc\theta \implies t = -\csc\theta\).<br/>From the second equality:<br/>\(-t = \frac{t^2}{-2\tan\theta} \implies 2t\tan\theta = t^2\).<br/>Since \(|t| &gt; 1\) implies \(t \neq 0\), dividing by \(t\) yields:<br/>\(t = 2\tan\theta\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equating \(-\csc\theta = 2\tan\theta\) gives \(2\sin^2\theta = -\cos\theta \implies 2\cos^2\theta - \cos\theta - 2 = 0\), which has a valid real solution \(\cos\theta = \frac{1 - \sqrt{17}}{4} \in (-1, 1)\) with \(|t| = |\csc\theta| &gt; 1\). Thus, both \(t = -\csc\theta\) and \(t = 2\tan\theta\) hold.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(y^2 = 4ax\) অধিবৃত্তের \((at^2, 2at)\) (\(|t| &gt; 1\)) বিন্দুতে স্পর্শকটি \(x^2 - y^2 = a^2\) পরাবৃত্তের \((a \sec \theta, a \tan \theta)\) বিন্দুতে অভিলম্ব।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(a \neq 0\), \(|t| &gt; 1\) (অর্থাৎ \(t \neq 0\)), এবং \(\theta\)-এর এমন মানের জন্য \(\sec \theta\) ও \(\tan \theta\) সসীম ও \(\tan \theta \neq 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(y^2 = 4ax\)-এর \((at^2, 2at)\) বিন্দুতে স্পর্শকের সমীকরণ হলো \(ty = x + at^2\)।<br/>২. \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\)-এর \((a\sec\theta, b\tan\theta)\) বিন্দুতে অভিলম্বের সমীকরণ হলো \(\frac{ax}{\sec\theta} + \frac{by}{\tan\theta} = a^2 + b^2\)। \(x^2 - y^2 = a^2\) (\(b = a\))-এর ক্ষেত্রে এটি হয় \(x \cos\theta + y \cot\theta = 2a\), বা \(x \sin\theta + y = 2a \tan\theta\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উভয় সরলরেখাকে \(Ax + By + C = 0\) আকারে লিখে পাই:<br/>অধিবৃত্তের স্পর্শক: \(x - ty + at^2 = 0\)।<br/>পরাবৃত্তের অভিলম্ব: \((\sin\theta)x + y - 2a\tan\theta = 0\)।<br/>যেহেতু রেখা দুটি অভিন্ন, তাই সহগগুলির অনুপাত সমান হবে:<br/>\(\frac{1}{\sin\theta} = \frac{-t}{1} = \frac{at^2}{-2a\tan\theta}\)।<br/>প্রথম সমতা থেকে পাই:<br/>\(-t = \frac{1}{\sin\theta} = \csc\theta \implies t = -\csc\theta\)।<br/>দ্বিতীয় সমতা থেকে পাই:<br/>\(-t = \frac{t^2}{-2\tan\theta} \implies 2t\tan\theta = t^2\)।<br/>যেহেতু \(|t| &gt; 1\) অর্থাৎ \(t \neq 0\), তাই \(t\) দিয়ে ভাগ করে পাই:<br/>\(t = 2\tan\theta\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(-\csc\theta = 2\tan\theta\) থেকে পাই \(2\cos^2\theta - \cos\theta - 2 = 0\), যার বাস্তব সমাধান \(\cos\theta = \frac{1 - \sqrt{17}}{4} \in (-1, 1)\) এবং \(|t| = |\csc\theta| &gt; 1\)। সুতরাং \(t = -\csc\theta\) এবং \(t = 2\tan\theta\) উভয়ই সঠিক।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(t = -\csc \theta\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(t = -\sec \theta\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(t = 2 \tan \theta\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(t = 2 \cot \theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_Q75 - Focus of a downward-opening parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The focus of the conic \(x^2 - 6x + 4y + 1 = 0\) is</p><hr/><p>কণিক \(x^2 - 6x + 4y + 1 = 0\) এর নাভি হল,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the conic is \(x^2 - 6x + 4y + 1 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard Cartesian coordinate system \((x, y)\) and reduce the equation to the standard form of a vertical parabola.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a downward-opening parabola \((x - h)^2 = -4p(y - k)\) with \(p &gt; 0\):<br/>- Vertex is \((h, k)\).<br/>- Focus is \((h, k - p)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the square in \(x\):<br/>\(x^2 - 6x = -4y - 1\)<br/>\(x^2 - 6x + 9 = -4y - 1 + 9\)<br/>\((x - 3)^2 = -4y + 8\)<br/>\((x - 3)^2 = -4(y - 2)\).<br/>Comparing with \((x - h)^2 = -4p(y - k)\), we get \(h = 3\), \(k = 2\), and \(4p = 4 \implies p = 1\).<br/>Therefore, the focus is \((h, k - p) = (3, 2 - 1) = (3, 1)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The vertex is \((3, 2)\) and the parabola opens downward with latus rectum \(4p = 4\), placing the focus \(1\) unit below the vertex at \((3, 1)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>কণিকটির সমীকরণ হলো \(x^2 - 6x + 4y + 1 = 0\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রমিত কার্তেসীয় স্থানাঙ্ক ব্যবস্থা \((x, y)\)-এ সমীকরণটিকে একটি উল্লম্ব অধিবৃত্তের প্রমিত আকারে প্রকাশ করা হলো।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নিম্নমুখী অধিবৃত্ত \((x - h)^2 = -4p(y - k)\) (\(p &gt; 0\))-এর ক্ষেত্রে:<br/>- শীর্ষবিন্দু হলো \((h, k)\)।<br/>- নাভি হলো \((h, k - p)\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x\)-এর পূর্ণবর্গ আকার তৈরি করে পাই:<br/>\(x^2 - 6x = -4y - 1\)<br/>\(x^2 - 6x + 9 = -4y - 1 + 9\)<br/>\((x - 3)^2 = -4y + 8\)<br/>\((x - 3)^2 = -4(y - 2)\)।<br/>\((x - h)^2 = -4p(y - k)\)-এর সাথে তুলনা করে পাই \(h = 3\), \(k = 2\), এবং \(4p = 4 \implies p = 1\)।<br/>সুতরাং নাভির স্থানাঙ্ক হলো \((h, k - p) = (3, 2 - 1) = (3, 1)\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>শীর্ষবিন্দু \((3, 2)\) এবং অধিবৃত্তটি নিম্নমুখী যার নাভিলম্ব \(4p = 4\), ফলে নাভিটি শীর্ষবিন্দু থেকে \(1\) একক নিচে \((3, 1)\) বিন্দুতে অবস্থিত।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((2, 3)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((3, 2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((3, 1)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((1, 4)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

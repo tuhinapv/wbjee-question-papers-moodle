@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q37 - Five digit numbers with distinct digits</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of all numbers having 5 digits, with distinct digits is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We want to count all 5-digit numbers formed using the ten decimal digits \(\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}\) such that all 5 digits in each number are distinct.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A valid 5-digit number cannot have \(0\) in its leading (ten-thousands) place.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Fundamental counting principle.<br/>2. Number of permutations of \(r\) distinct objects chosen from \(n\) distinct objects: \({}^nP_r = \frac{n!}{(n - r)!}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>- For the first (ten-thousands) digit, any non-zero digit from \(\{1, 2, \dots, 9\}\) can be chosen, giving \(9\) choices.<br/>- After choosing the first digit, \(9\) digits remain (including \(0\)). The remaining \(4\) places can be filled with \(4\) distinct digits from these \(9\) remaining digits in \({}^9P_4\) ways.<br/>By the fundamental counting principle, the total number of such 5-digit numbers is:<br/>\[9 \times {}^9P_4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(9 \times {}^9P_4 = 9 \times 9 \times 8 \times 7 \times 6 = 27216\), which is less than \(99999\) and matches \({}^{10}P_5 - {}^9P_4 = 30240 - 3024 = 27216\). Thus, the number of 5-digit numbers with distinct digits is \(9 \times {}^9P_4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>99999</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9 \times {}^9P_4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{10}P_5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^9P_4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q38 - Greatest divisor of product of consecutive integers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The greatest integer which divides \((p + 1)(p + 2)(p + 3) \dots (p + q)\) for all \(p \in \mathbb{N}\) and fixed \(q \in \mathbb{N}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Consider the product \(P = (p + 1)(p + 2)(p + 3) \dots (p + q)\) for all natural numbers \(p \in \mathbb{N}\) and a fixed natural number \(q \in \mathbb{N}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(p\) and \(q\) are positive integers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The binomial coefficient \(\binom{p + q}{q} = \frac{(p + 1)(p + 2)\dots(p + q)}{q!}\) counts the number of ways to choose \(q\) objects from \(p + q\) objects, and is therefore always a positive integer.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\frac{(p + 1)(p + 2)\dots(p + q)}{q!} = \binom{p + q}{q}\) is an integer for every \(p \in \mathbb{N}\), \(q!\) always divides \((p + 1)(p + 2)\dots(p + q)\).<br/>To verify that no integer larger than \(q!\) can divide the product for all \(p \in \mathbb{N}\), observe that if \(q\) is fixed, any common divisor \(d\) must divide the greatest common divisor of the products over all \(p \in \mathbb{N}\). In fact, taking \(p = k \cdot q!\) gives \(\frac{(k \cdot q! + 1)\dots(k \cdot q! + q)}{q!}\), and for \(p = 1\) the product is \((q + 1)!\), while for \(p = q! - q\) (when \(q! &gt; q\)) or more generally by the property that \(\gcd_{p \ge 1} \binom{p+q}{q} = 1\), no factor larger than \(q!\) divides the product for every \(p \in \mathbb{N}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For example, if \(q = 2\), the product is \((p + 1)(p + 2)\); for \(p = 1\) it is \(6\) and for \(p = 2\) it is \(12\), and \(\gcd(6, 12, 20, \dots) = 2 = 2!\). Therefore, the greatest integer that always divides the product is \(q!\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p!\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(q!\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(q\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q39 - Parity of sum of even-indexed coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \((1 + x + x^2)^9 = a_0 + a_1 x + a_2 x^2 + \dots + a_{18} x^{18}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial identity \((1 + x + x^2)^9 = a_0 + a_1 x + a_2 x^2 + \dots + a_{18} x^{18}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The coefficients \(a_0, a_1, \dots, a_{18}\) are positive integers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>To isolate the sum of even-indexed coefficients \(a_0 + a_2 + \dots + a_{18}\), substitute \(x = 1\) and \(x = -1\) into the identity and add the resulting equations.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = 1\):<br/>\[(1 + 1 + 1)^9 = a_0 + a_1 + a_2 + \dots + a_{18} \implies 3^9 = a_0 + a_1 + a_2 + \dots + a_{18}\]<br/>Substitute \(x = -1\):<br/>\[(1 - 1 + 1)^9 = a_0 - a_1 + a_2 - a_3 + \dots + a_{18} \implies 1 = a_0 - a_1 + a_2 - a_3 + \dots + a_{18}\]<br/>Adding the two equations cancels all odd-indexed terms:<br/>\[3^9 + 1 = 2(a_0 + a_2 + \dots + a_{18})\]<br/>\[a_0 + a_2 + \dots + a_{18} = \frac{3^9 + 1}{2}\]<br/>Now check divisibility by \(2\) (parity): since \(3 \equiv -1 \pmod{4}\), we have \(3^9 \equiv (-1)^9 = -1 \pmod{4}\), so \(3^9 + 1\) is a multiple of \(4\). Dividing a multiple of \(4\) by \(2\) gives an even integer.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Also, \(3^9 + 1\) is not divisible by \(3\), so \(\frac{3^9 + 1}{2}\) is neither divisible by \(3\) nor by \(9\), and \(a_1 + a_3 + \dots + a_{17} = \frac{3^9 - 1}{2} \neq \frac{3^9 + 1}{2}\). Numerically, \(\frac{19683 + 1}{2} = 9842\), which is even. Thus, \(a_0 + a_2 + \dots + a_{18}\) is even.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18} = a_1 + a_3 + \dots + a_{17}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is even</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is divisible by 9</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is divisible by 3 but not by 9</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q40 - Solution nature of homogeneous linear system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The linear system of equations \[\begin{cases} 8x - 3y - 5z = 0 \\ 5x - 8y + 3z = 0 \\ 3x + 5y - 8z = 0 \end{cases}\] has</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a homogeneous system of three linear equations in three unknowns \(x, y, z\):<br/>\(8x - 3y - 5z = 0\), \(5x - 8y + 3z = 0\), and \(3x + 5y - 8z = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write the system in matrix form \(AX = O\), where \(A\) is the \(3 \times 3\) coefficient matrix.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A homogeneous system \(AX = O\) has infinitely many non-zero (non-trivial) solutions if and only if \(\det(A) = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the determinant of the coefficient matrix \(A\):<br/>\[\det(A) = \begin{vmatrix} 8 &amp; -3 &amp; -5 \\ 5 &amp; -8 &amp; 3 \\ 3 &amp; 5 &amp; -8 \end{vmatrix}\]<br/>Apply the column operation \(C_1 \to C_1 + C_2 + C_3\):<br/>\[\det(A) = \begin{vmatrix} 8 - 3 - 5 &amp; -3 &amp; -5 \\ 5 - 8 + 3 &amp; -8 &amp; 3 \\ 3 + 5 - 8 &amp; 5 &amp; -8 \end{vmatrix} = \begin{vmatrix} 0 &amp; -3 &amp; -5 \\ 0 &amp; -8 &amp; 3 \\ 0 &amp; 5 &amp; -8 \end{vmatrix} = 0\]<br/>Since \(\det(A) = 0\), the system has infinitely many non-zero solutions.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Indeed, setting \(x = y = z = k\) for any real \(k \neq 0\) satisfies all three equations (\(8k - 3k - 5k = 0\), \(5k - 8k + 3k = 0\), \(3k + 5k - 8k = 0\)). Hence, the system has infinitely many non-zero solutions.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>only 'zero solution'</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>only finite number of non-zero solutions</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no non-zero solution</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>infinitely many non-zero solutions</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q41 - Subset relation between orthogonal and non-singular matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be the set of all non-singular matrices of order 3 over \(\mathbb{R}\) and \(Q\) be the set of all orthogonal matrices of order 3 over \(\mathbb{R}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P\) is the set of all \(3 \times 3\) real non-singular matrices, and \(Q\) is the set of all \(3 \times 3\) real orthogonal matrices.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A matrix \(A\) is non-singular if \(\det(A) \neq 0\), and orthogonal if \(AA^T = I_3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\det(AA^T) = \det(A)\det(A^T) = (\det A)^2\).<br/>2. A set \(Q\) is a proper subset of \(P\) if every element of \(Q\) belongs to \(P\) and there exists at least one element of \(P\) not in \(Q\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>If \(A \in Q\), then \(AA^T = I_3\). Taking determinants on both sides:<br/>\[\det(AA^T) = \det(I_3) \implies (\det A)^2 = 1 \implies \det A = \pm 1 \neq 0\]<br/>Thus every orthogonal matrix is non-singular, so \(Q \subseteq P\).<br/>However, consider the scalar matrix \(B = 2I_3\). Its determinant is \(\det(B) = 2^3 = 8 \neq 0\), so \(B \in P\). Yet \(BB^T = 4I_3 \neq I_3\), so \(B \notin Q\).<br/>Therefore, \(Q\) is a proper subset of \(P\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Also \(I_3 \in P \cap Q\), so \(P \cap Q \neq \emptyset\). Hence, \(Q\) is a proper subset of \(P\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P\) is proper subset of \(Q\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(Q\) is proper subset of \(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Neither \(P\) is proper subset of \(Q\) nor \(Q\) is proper subset of \(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P \cap Q = \emptyset\), the void set</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q42 - Roots of determinant of matrix product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} x + 2 &amp; 3x \\ 3 &amp; x + 2 \end{pmatrix}\), \(B = \begin{pmatrix} x &amp; 0 \\ 5 &amp; x + 2 \end{pmatrix}\). Then all solutions of the equation \(\det(AB) = 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two \(2 \times 2\) matrices \(A = \begin{pmatrix} x + 2 &amp; 3x \\ 3 &amp; x + 2 \end{pmatrix}\) and \(B = \begin{pmatrix} x &amp; 0 \\ 5 &amp; x + 2 \end{pmatrix}\), and the equation \(\det(AB) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the multiplicative property of determinants for square matrices of the same order.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\det(AB) = \det(A) \cdot \det(B)\).<br/>2. For a \(2 \times 2\) matrix \(\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\), the determinant is \(ad - bc\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\det(A)\) and \(\det(B)\):<br/>\[\det(A) = (x + 2)^2 - 3(3x) = x^2 + 4x + 4 - 9x = x^2 - 5x + 4 = (x - 1)(x - 4)\]<br/>\[\det(B) = x(x + 2) - 0(5) = x(x + 2)\]<br/>Therefore, \(\det(AB) = 0\) gives:<br/>\[(x - 1)(x - 4)x(x + 2) = 0\]<br/>Thus, the solutions are \(x = 1, 4, 0, -2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 1\) or \(x = 4\), \(\det(A) = 0\); at \(x = 0\) or \(x = -2\), \(\det(B) = 0\). In all four cases \(\det(AB) = 0\). Hence, the solutions are \(1, 4, 0, -2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1, -1, 0, 2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1, 4, 0, -2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1, -1, 4, 3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-1, 4, 0, 3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q43 - Range of trigonometric determinant value</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\det A\), where \(A = \begin{pmatrix} 1 &amp; \cos \theta &amp; 0 \\ -\cos \theta &amp; 1 &amp; \cos \theta \\ -1 &amp; -\cos \theta &amp; 1 \end{pmatrix}\) lies</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) matrix \(A = \begin{pmatrix} 1 &amp; \cos\theta &amp; 0 \\ -\cos\theta &amp; 1 &amp; \cos\theta \\ -1 &amp; -\cos\theta &amp; 1 \end{pmatrix}\) for real \(\theta\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all real \(\theta\), \(-1 \le \cos\theta \le 1\), which implies \(0 \le \cos^2\theta \le 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Elementary row operations of the form \(R_i \to R_i + R_j\) do not change the value of a determinant.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the row operation \(R_1 \to R_1 + R_3\):<br/>\[\det A = \begin{vmatrix} 0 &amp; 0 &amp; 1 \\ -\cos\theta &amp; 1 &amp; \cos\theta \\ -1 &amp; -\cos\theta &amp; 1 \end{vmatrix}\]<br/>Expanding along the first row:<br/>\[\det A = 1 \cdot \big((-\cos\theta)(-\cos\theta) - (1)(-1)\big) = \cos^2\theta + 1\]<br/>Since \(0 \le \cos^2\theta \le 1\):<br/>\[1 \le 1 + \cos^2\theta \le 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{2}\), \(\det A = 1\), and at \(\theta = 0\), \(\det A = 2\). Both endpoints are attained, so \(\det A\) lies in the closed interval \([1, 2]\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>in the closed interval \([1, 2]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in the closed interval \([0, 1]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in the open interval \((0, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in the open interval \((1, 2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q44 - Injective functional equation and geometric progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \to \mathbb{R}\) be such that \(f\) is injective and \(f(x) f(y) = f(x + y)\) for \(\forall x, y \in \mathbb{R}\). If \(f(x), f(y), f(z)\) are in G.P, then \(x, y, z\) are in</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) is an injective (one-to-one) function satisfying \(f(x)f(y) = f(x + y)\) for all \(x, y \in \mathbb{R}\). Additionally, \(f(x), f(y), f(z)\) are in geometric progression (G.P.).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Three numbers \(a, b, c\) are in G.P. if \(b^2 = ac\) (with \(a, b, c \neq 0\)), and three numbers \(x, y, z\) are in arithmetic progression (A.P.) if \(2y = x + z\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Functional equation: \(f(x)f(y) = f(x + y)\).<br/>2. Injectivity: \(f(u) = f(v) \implies u = v\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(f(x), f(y), f(z)\) are in G.P.:<br/>\[[f(y)]^2 = f(x) f(z)\]<br/>Using the given functional relation \(f(u)f(v) = f(u + v)\):<br/>\[f(y) f(y) = f(y + y) = f(2y)\]<br/>\[f(x) f(z) = f(x + z)\]<br/>Equating both sides gives:<br/>\[f(2y) = f(x + z)\]<br/>Because \(f\) is injective, equal outputs imply equal inputs:<br/>\[2y = x + z\]<br/>This is the defining condition for \(x, y, z\) to be in arithmetic progression (A.P.).</p><p><strong>Step 5: Check and Final Answer</strong><br/>No restriction on the specific values of \(x, y, z\) is needed beyond \(f(x), f(y), f(z)\) forming a G.P. Therefore, \(x, y, z\) are in A.P. always.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>A.P always</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>G.P always</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>A.P depending on the value of \(x, y, z\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>G.P depending on the value of \(x, y, z\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q45 - Properties of non-negative product relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On the set \(\mathbb{R}\) of real numbers we define \(xPy\) if and only if \(xy \ge 0\). Then the relation \(P\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A binary relation \(P\) on \(\mathbb{R}\) is defined by \(xPy \iff xy \ge 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We test the three standard properties of relations—reflexivity, symmetry, and transitivity—over all real numbers \(x, y, z \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- Reflexive: \(xPx\) for all \(x \in \mathbb{R}\).<br/>- Symmetric: \(xPy \implies yPx\) for all \(x, y \in \mathbb{R}\).<br/>- Transitive: \(xPy\) and \(yPz \implies xPz\) for all \(x, y, z \in \mathbb{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Reflexivity</em>: For any \(x \in \mathbb{R}\), \(x \cdot x = x^2 \ge 0\), so \(xPx\) holds. Thus \(P\) is reflexive.<br/>2. <em>Symmetry</em>: If \(xPy\), then \(xy \ge 0\). By commutativity of multiplication, \(yx = xy \ge 0\), so \(yPx\). Thus \(P\) is symmetric.<br/>3. <em>Transitivity</em>: Consider \(x = -1\), \(y = 0\), and \(z = 2\). We have \((-1)(0) = 0 \ge 0\) (so \((-1)P0\)) and \((0)(2) = 0 \ge 0\) (so \(0P2\)), but \((-1)(2) = -2 &lt; 0\) (so \((-1)P2\) is false). Thus \(P\) is not transitive.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The counterexample \((-1, 0, 2)\) shows transitivity fails because \(0\) acts as a bridge between negative and positive numbers. Therefore, \(P\) is reflexive and symmetric, but not transitive.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>reflexive but not symmetric</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>symmetric but not reflexive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>transitive but not reflexive</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>reflexive and symmetric but not transitive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q46 - Properties of irrational difference relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On \(\mathbb{R}\), the relation \(\rho\) be defined by '\(x\rho y\) holds if and only if \(x - y\) is zero or irrational'. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is defined by \(x\rho y \iff x - y = 0\) or \(x - y \in \mathbb{R} \setminus \mathbb{Q}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We check reflexivity, symmetry, and transitivity on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- If \(d\) is zero or irrational, then \(-d\) is also zero or irrational.<br/>- The sum of two irrational numbers can be a non-zero rational number.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Reflexivity</em>: For any \(x \in \mathbb{R}\), \(x - x = 0\), so \(x\rho x\) holds. Thus \(\rho\) is reflexive.<br/>2. <em>Symmetry</em>: Suppose \(x\rho y\), so \(x - y\) is either \(0\) or irrational. Then \(y - x = -(x - y)\) is also \(0\) or irrational, which means \(y\rho x\). Thus \(\rho\) is symmetric.<br/>3. <em>Transitivity</em>: Take \(x = \sqrt{2}\), \(y = 1\), and \(z = \sqrt{2} + 1\). Then \(x - y = \sqrt{2} - 1\) (irrational, so \(x\rho y\)) and \(y - z = -\sqrt{2}\) (irrational, so \(y\rho z\)). However, \(x - z = \sqrt{2} - (\sqrt{2} + 1) = -1\), which is neither zero nor irrational. Hence \(x\rho z\) does not hold, so \(\rho\) is not transitive.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(\rho\) satisfies reflexivity and symmetry but fails transitivity on the counterexample \((\sqrt{2}, 1, \sqrt{2} + 1)\), \(\rho\) is reflexive and symmetric, but not transitive.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and transitive but not symmetric.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and symmetric but not transitive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is symmetric and transitive but not reflexive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q47 - New mean after replacing an observation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Mean of \(n\) observations \(x_1, x_2, \dots, x_n\) is \(\bar{x}\). If an observation \(x_q\) is replaced by \(x'_q\) then the new mean is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(n\) observations \(x_1, x_2, \dots, x_n\) with arithmetic mean \(\bar{x}\). One observation \(x_q\) is replaced by \(x'_q\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The total number of observations remains \(n\) after the replacement.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The arithmetic mean of \(n\) observations is \(\bar{x} = \frac{\sum_{i=1}^n x_i}{n}\), so the sum of the observations is \(\sum_{i=1}^n x_i = n\bar{x}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The original sum of the \(n\) observations is \(S_{\text{old}} = n\bar{x}\).<br/>When \(x_q\) is removed and \(x'_q\) is added, the new sum is:<br/>\[S_{\text{new}} = S_{\text{old}} - x_q + x'_q = n\bar{x} - x_q + x'_q\]<br/>Dividing by the total number of observations \(n\) gives the new mean:<br/>\[\bar{x}_{\text{new}} = \frac{n\bar{x} - x_q + x'_q}{n}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(x'_q = x_q\) (no change), the formula yields \(\frac{n\bar{x}}{n} = \bar{x}\), as expected. Therefore, the new mean is \(\frac{n\bar{x} - x_q + x'_q}{n}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\bar{x} - x_q + x'_q\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{(n - 1)\bar{x} + x'_q}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{(n - 1)\bar{x} - x'_q}{n}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{n\bar{x} - x_q + x'_q}{n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:statistics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q48 - Probability of 53 Sundays in non-leap year</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The probability that a non leap year selected at random will have 53 Sundays is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A non-leap year is selected at random, and we seek the probability that it contains 53 Sundays.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All 7 possible days of the week on which a non-leap year can begin (and hence end) are equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A non-leap year has \(365\) days.<br/>2. Classical probability: \(P(E) = \frac{\text{Number of favourable outcomes}}{\text{Total number of equally likely outcomes}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Divide \(365\) by \(7\):<br/>\[365 = 52 \times 7 + 1\]<br/>Thus, a non-leap year consists of \(52\) full weeks (which guarantee \(52\) Sundays) plus \(1\) remaining day.<br/>The \(1\) remaining day can be any one of the \(7\) days of the week: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, or Saturday.<br/>For the year to have \(53\) Sundays, this extra day must be a Sunday. There is \(1\) favourable outcome out of \(7\) equally likely outcomes.<br/>Therefore, the required probability is:<br/>\[P(\text{53 Sundays}) = \frac{1}{7}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The probability \(\frac{1}{7}\) lies in \([0, 1]\) and accounts for the single remainder day modulo \(7\). Thus, the probability is \(\frac{1}{7}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1/7</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2/7</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3/7</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q49 - Range of parameter for real trigonometric solutions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(\sin x(\sin x + \cos x) = k\) has real solutions, where \(k\) is a real number. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation \(\sin x(\sin x + \cos x) = k\) has at least one real solution \(x \in \mathbb{R}\), where \(k \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(k\) has a real solution if and only if \(k\) lies in the range of the continuous function \(f(x) = \sin x(\sin x + \cos x)\) over \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Double-angle identities: \(\sin^2 x = \frac{1 - \cos 2x}{2}\) and \(\sin x \cos x = \frac{\sin 2x}{2}\).<br/>2. For any real \(\theta\), \(-\sqrt{a^2 + b^2} \le a \sin \theta + b \cos \theta \le \sqrt{a^2 + b^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the left-hand side using double-angle identities:<br/>\[\sin^2 x + \sin x \cos x = k\]<br/>\[\frac{1 - \cos 2x}{2} + \frac{\sin 2x}{2} = k\]<br/>Multiply both sides by \(2\):<br/>\[1 - \cos 2x + \sin 2x = 2k \implies \sin 2x - \cos 2x = 2k - 1\]<br/>Since \(a = 1\) and \(b = -1\), the expression \(\sin 2x - \cos 2x\) takes all values in \([-\sqrt{1^2 + (-1)^2}, \sqrt{1^2 + (-1)^2}] = [-\sqrt{2}, \sqrt{2}]\). Therefore, a real solution exists if and only if:<br/>\[-\sqrt{2} \le 2k - 1 \le \sqrt{2}\]<br/>Adding \(1\) to all parts and dividing by \(2\):<br/>\[1 - \sqrt{2} \le 2k \le 1 + \sqrt{2}\]<br/>\[\frac{1 - \sqrt{2}}{2} \le k \le \frac{1 + \sqrt{2}}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(k = 0\), which lies inside \(\left[\frac{1 - \sqrt{2}}{2}, \frac{1 + \sqrt{2}}{2}\right]\) since \(1 - \sqrt{2} &lt; 0 &lt; 1 + \sqrt{2}\). Thus, \(\frac{1 - \sqrt{2}}{2} \le k \le \frac{1 + \sqrt{2}}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0 \le k \le \frac{1 + \sqrt{2}}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 - \sqrt{3} \le k \le 2 + \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0 \le k \le 2 - \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1 - \sqrt{2}}{2} \le k \le \frac{1 + \sqrt{2}}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q50 - Solutions of inverse tangent trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The possible values of \(x\), which satisfy the trigonometric equation \(\tan^{-1}\left(\frac{x - 1}{x - 2}\right) + \tan^{-1}\left(\frac{x + 1}{x + 2}\right) = \frac{\pi}{4}\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the inverse trigonometric equation:<br/>\[\tan^{-1}\left(\frac{x - 1}{x - 2}\right) + \tan^{-1}\left(\frac{x + 1}{x + 2}\right) = \frac{\pi}{4}\]</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the fractions to be defined, \(x \neq 2\) and \(x \neq -2\). The principal value of \(\tan^{-1}\) lies in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(AB &lt; 1\), \(\tan^{-1} A + \tan^{-1} B = \tan^{-1}\left(\frac{A + B}{1 - AB}\right)\). Taking \(\tan\) on both sides gives \(\frac{A + B}{1 - AB} = \tan\left(\frac{\pi}{4}\right) = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(A = \frac{x - 1}{x - 2}\) and \(B = \frac{x + 1}{x + 2}\). Applying \(\tan\) to both sides of the equation:<br/>\[\frac{\frac{x - 1}{x - 2} + \frac{x + 1}{x + 2}}{1 - \left(\frac{x - 1}{x - 2}\right)\left(\frac{x + 1}{x + 2}\right)} = \tan\frac{\pi}{4} = 1\]<br/>Simplify the numerator and denominator by multiplying both by \((x - 2)(x + 2) = x^2 - 4\):<br/>\[\frac{(x - 1)(x + 2) + (x + 1)(x - 2)}{(x^2 - 4) - (x^2 - 1)} = 1\]<br/>Expand the numerator:<br/>\[(x^2 + x - 2) + (x^2 - x - 2) = 2x^2 - 4\]<br/>Simplify the denominator:<br/>\[x^2 - 4 - x^2 + 1 = -3\]<br/>Thus:<br/>\[\frac{2x^2 - 4}{-3} = 1 \implies 2x^2 - 4 = -3 \implies 2x^2 = 1 \implies x^2 = \frac{1}{2} \implies x = \pm \frac{1}{\sqrt{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Verify that \(AB &lt; 1\) for \(x = \pm \frac{1}{\sqrt{2}}\):<br/>\[AB = \frac{x^2 - 1}{x^2 - 4} = \frac{\frac{1}{2} - 1}{\frac{1}{2} - 4} = \frac{-\frac{1}{2}}{-\frac{7}{2}} = \frac{1}{7} &lt; 1\]<br/>Also, \(A + B = \frac{2x^2 - 4}{x^2 - 4} = \frac{-3}{-7/2} = \frac{6}{7} &gt; 0\), confirming that \(\tan^{-1} A + \tan^{-1} B = \frac{\pi}{4}\) (and not \(\frac{\pi}{4} - \pi\)). Therefore, the possible values of \(x\) are \(\pm \frac{1}{\sqrt{2}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm \frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

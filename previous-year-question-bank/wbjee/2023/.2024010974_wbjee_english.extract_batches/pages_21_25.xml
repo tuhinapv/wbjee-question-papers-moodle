@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q54 - Limit of sum of two geometric series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lim_{n \rightarrow \infty} \left[ \left( \frac{1}{2 \cdot 3} + \frac{1}{2^2 \cdot 3} \right) + \left( \frac{1}{2^2 \cdot 3^2} + \frac{1}{2^3 \cdot 3^2} \right) + \dots + \left( \frac{1}{2^n \cdot 3^n} + \frac{1}{2^{n+1} \cdot 3^n} \right) \right]\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the infinite series limit:<br/>\(S = \lim_{n \to \infty} \sum_{k=1}^{n} \left( \frac{1}{2^k \cdot 3^k} + \frac{1}{2^{k+1} \cdot 3^k} \right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each term can be simplified and grouped into a single convergent infinite geometric series with common ratio \(r = \frac{1}{6}\), where \(|r| &lt; 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of an infinite geometric series: \(\sum_{k=1}^{\infty} a r^{k-1} = \frac{a}{1 - r}\) for \(|r| &lt; 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the \(k\)-th bracket:<br/>\(\frac{1}{2^k \cdot 3^k} + \frac{1}{2^{k+1} \cdot 3^k} = \frac{1}{6^k} + \frac{1}{2 \cdot 6^k} = \frac{3}{2} \cdot \frac{1}{6^k}\).<br/>Now sum from \(k = 1\) to \(\infty\):<br/>\(S = \frac{3}{2} \sum_{k=1}^{\infty} \left(\frac{1}{6}\right)^k = \frac{3}{2} \cdot \frac{1/6}{1 - 1/6} = \frac{3}{2} \cdot \frac{1/6}{5/6} = \frac{3}{2} \cdot \frac{1}{5} = \frac{3}{10}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Summing the two constituent geometric series separately gives \(\frac{1/6}{1 - 1/6} + \frac{1/12}{1 - 1/6} = \frac{1}{5} + \frac{1}{10} = \frac{3}{10}\). Thus, the value of the limit is \(\frac{3}{10}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{8}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3}{10}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{14}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{16}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q55 - Differential equation of exponential sine curve family</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The family of curves \(y = e^{a \sin x}\), where '\(a\)' is arbitrary constant, is represented by the differential equation</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The one-parameter family of curves is \(y = e^{a \sin x}\), where \(a\) is an arbitrary constant.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y = e^{a\sin x} &gt; 0\), \(\log y\) (natural logarithm) is well-defined. Eliminating one arbitrary constant yields a first-order differential equation.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Taking natural logarithm: \(\log y = a\sin x\).<br/>2. Chain rule: \(\frac{d}{dx}(e^{u}) = e^{u}\frac{du}{dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(y = e^{a\sin x}\), we have:<br/>\(\log y = a\sin x \implies a = \frac{\log y}{\sin x}\) (for \(\sin x \neq 0\)).<br/>Differentiate \(y = e^{a\sin x}\) with respect to \(x\):<br/>\(\frac{dy}{dx} = e^{a\sin x} \cdot a\cos x = y \cdot a\cos x\).<br/>Substitute \(a = \frac{\log y}{\sin x}\):<br/>\(\frac{dy}{dx} = y \left(\frac{\log y}{\sin x}\right)\cos x = y\log y \cot x\).<br/>Multiplying both sides by \(\tan x\):<br/>\(y\log y = \tan x \frac{dy}{dx}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(y = e^{a\sin x}\): \(\tan x \frac{dy}{dx} = \frac{\sin x}{\cos x} (a\cos x\,e^{a\sin x}) = (a\sin x)y = y\log y\). Thus, the differential equation is \(y \log y = \tan x \frac{dy}{dx}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y \log y = \tan x \frac{dy}{dx}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y \log x = \cot x \frac{dy}{dx}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log y = \tan x \frac{dy}{dx}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log y = \cot x \frac{dy}{dx}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q56 - Geometric locus of trigonometric sum of squares</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The locus of points \((x, y)\) in the plane satisfying \(\sin^2 x + \sin^2 y = 1\) consists of</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(\sin^2 x + \sin^2 y = 1\) for \((x, y) \in \mathbb{R}^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x\) and \(y\) are real Cartesian coordinates in the plane.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos 2\theta = 1 - 2\sin^2\theta\).<br/>2. Sum-to-product identity: \(\cos A + \cos B = 2\cos\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(\sin^2 x + \sin^2 y = 1\) using \(\sin^2\theta = \frac{1 - \cos 2\theta}{2}\):<br/>\(\frac{1 - \cos 2x}{2} + \frac{1 - \cos 2y}{2} = 1\)<br/>\(1 - \frac{\cos 2x + \cos 2y}{2} = 1 \implies \cos 2x + \cos 2y = 0\).<br/>Applying the sum-to-product formula:<br/>\(2\cos(x + y)\cos(x - y) = 0\).<br/>Thus either \(\cos(x + y) = 0\) or \(\cos(x - y) = 0\):<br/>- \(x + y = (2k + 1)\frac{\pi}{2}\) for any \(k \in \mathbb{Z}\) (lines with slope \(-1\)),<br/>- \(x - y = (2k + 1)\frac{\pi}{2}\) for any \(k \in \mathbb{Z}\) (lines with slope \(+1\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(k\) ranges over all integers \(\mathbb{Z}\), there are infinitely many parallel lines of slope \(+1\) and infinitely many parallel lines of slope \(-1\). Thus, the locus consists of infinitely many lines with slope \(\pm 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle centered at origin</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinitely many circles that are all centered at the origin</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>infinitely many lines with slope \(\pm 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>finitely many lines with slope \(\pm 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q57 - Second order differential equation of parametric sine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x = \sin \theta\) and \(y = \sin k\theta\), then \((1 - x^2)y_2 - xy_1 - \alpha y = 0\), for \(\alpha =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(x = \sin\theta\) and \(y = \sin k\theta\), and \((1 - x^2)y_2 - xy_1 - \alpha y = 0\), where \(y_1 = \frac{dy}{dx}\) and \(y_2 = \frac{d^2y}{dx^2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\cos\theta \neq 0\) so that \(\frac{dx}{d\theta} \neq 0\) and \(y_1, y_2\) are well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Parametric differentiation: \(y_1 = \frac{dy/d\theta}{dx/d\theta}\).<br/>2. Pythagorean identity: \(\cos^2\theta = 1 - \sin^2\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(y_1\):<br/>\(y_1 = \frac{k\cos k\theta}{\cos\theta}\).<br/>Square both sides and use \(\cos^2\theta = 1 - x^2\) and \(\cos^2 k\theta = 1 - y^2\):<br/>\(y_1^2 (1 - x^2) = k^2(1 - y^2)\).<br/>Differentiate both sides with respect to \(x\):<br/>\(2y_1 y_2 (1 - x^2) - 2x y_1^2 = -2k^2 y y_1\).<br/>Divide both sides by \(2y_1\) (for \(y_1 \neq 0\)):<br/>\((1 - x^2)y_2 - xy_1 + k^2 y = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \((1 - x^2)y_2 - xy_1 + k^2 y = 0\) with \((1 - x^2)y_2 - xy_1 - \alpha y = 0\), we obtain \(-\alpha = k^2\), so \(\alpha = -k^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-k\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-k^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q58 - Sign changes of oscillating sine reciprocal function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the interval \((-2\pi, 0)\), the function \(f(x) = \sin \left( \frac{1}{x^3} \right)\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The sine function \(\sin u\) changes sign at every integer multiple of \(\pi\), i.e., at \(u = -n\pi\) for \(n \in \mathbb{Z}^+\), alternating between positive and negative values on consecutive intervals of length \(\pi\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>As \(x\) approaches \(0\) from the left within \((-2\pi, 0)\), \(x^3 \to 0^-\) and therefore \(u = \frac{1}{x^3} \to -\infty\).</p>
+<p><strong>Step 3: Application</strong><br/>For every positive integer \(n \ge 1\), the point \(x_n = -\frac{1}{(n\pi)^{1/3}}\) satisfies \(-2\pi &lt; -\frac{1}{\pi^{1/3}} \le x_n &lt; 0\), so all \(x_n\) lie inside \((-2\pi, 0)\). At \(u = -\left(2n + \frac{1}{2}\right)\pi\), \(\sin u = -1\), and at \(u = -\left(2n + \frac{3}{2}\right)\pi\), \(\sin u = +1\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Because \(u = \frac{1}{x^3}\) passes through infinitely many intervals of both positive and negative sign as \(x \to 0^-\), the function \(f(x) = \sin\left(\frac{1}{x^3}\right)\) changes sign infinitely many times in \((-2\pi, 0)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>never changes sign.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>changes sign only once.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>changes sign more than once but finitely many times.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>changes sign infinitely many times.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q59 - Definite integral of product with odd trigonometric power</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\int_0^{2\pi} \theta \sin^6 \theta \cos \theta \, d\theta\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(I = \int_0^{2\pi} \theta \sin^6 \theta \cos \theta\,d\theta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand is continuous on \([0, 2\pi]\), so integration by parts and symmetry properties of definite integrals apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Integration by parts: \(\int_a^b u\,dv = [uv]_a^b - \int_a^b v\,du\).<br/>2. Symmetry on \([0, 2\pi]\): if \(g(2\pi - \theta) = -g(\theta)\), then \(\int_0^{2\pi} g(\theta)\,d\theta = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Integrate by parts with \(u = \theta\) and \(dv = \sin^6\theta\cos\theta\,d\theta\):<br/>\(du = d\theta\) and \(v = \frac{\sin^7\theta}{7}\).<br/>Then:<br/>\(I = \left[\theta \frac{\sin^7\theta}{7}\right]_0^{2\pi} - \frac{1}{7}\int_0^{2\pi} \sin^7\theta\,d\theta\).<br/>The boundary term vanishes since \(\sin(2\pi) = \sin(0) = 0\).<br/>For the remaining integral, let \(g(\theta) = \sin^7\theta\). Since \(g(2\pi - \theta) = \sin^7(2\pi - \theta) = (-\sin\theta)^7 = -\sin^7\theta = -g(\theta)\), we have:<br/>\(\int_0^{2\pi} \sin^7\theta\,d\theta = 0\).<br/>Hence, \(I = 0 - 0 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using \(\theta \mapsto 2\pi - \theta\) directly: \(I = \int_0^{2\pi} (2\pi - \theta)(-\sin^6\theta\cos\theta)\,d\theta\), which also yields \(0\) since \(\int_0^{2\pi} \sin^6\theta\cos\theta\,d\theta = \left[\frac{\sin^7\theta}{7}\right]_0^{2\pi} = 0\). Thus, the integral equals \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{16}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3\pi}{16}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{16\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q60 - Average ordinate of sine curve over half period</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The average ordinate of \(y = \sin x\) over \([0, \pi]\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the average ordinate (average value) of \(y = \sin x\) over the interval \([0, \pi]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\sin x \ge 0\) on \([0, \pi]\), so the average ordinate is positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The average value of a continuous function \(f(x)\) on \([a, b]\) is \(\frac{1}{b - a} \int_a^b f(x)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the average ordinate:<br/>\(\text{Average ordinate} = \frac{1}{\pi - 0} \int_0^\pi \sin x\,dx = \frac{1}{\pi} \left[-\cos x\right]_0^\pi\)<br/>\(= \frac{1}{\pi}\left(-\cos\pi - (-\cos 0)\right) = \frac{1}{\pi}(1 + 1) = \frac{2}{\pi}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 \le \sin x \le 1\) on \([0, \pi]\), the average value \(\frac{2}{\pi} \approx 0.637\) lies strictly between \(0\) and \(1\). Thus, the average ordinate is \(\frac{2}{\pi}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{\pi}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{\pi}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4}{\pi}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q61 - Tangent segment of astroid intercepted between axes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The portion of the tangent to the curve \(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\), \(a &gt; 0\) at any point of it, intercepted between the axes</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The curve is the astroid \(x^{2/3} + y^{2/3} = a^{2/3}\) with \(a &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any non-cusp point on the astroid can be parameterized as \((a\cos^3\theta, a\sin^3\theta)\) where \(\sin\theta \neq 0\) and \(\cos\theta \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Implicit differentiation to find the tangent slope \(\frac{dy}{dx}\).<br/>2. Distance between the \(x\)-intercept \((X, 0)\) and \(y\)-intercept \((0, Y)\) is \(\sqrt{X^2 + Y^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(x^{2/3} + y^{2/3} = a^{2/3}\) with respect to \(x\):<br/>\(\frac{2}{3}x^{-1/3} + \frac{2}{3}y^{-1/3}\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\left(\frac{y}{x}\right)^{1/3}\).<br/>At \((a\cos^3\theta, a\sin^3\theta)\), the slope is \(-\frac{\sin\theta}{\cos\theta}\).<br/>The equation of the tangent is:<br/>\(y - a\sin^3\theta = -\frac{\sin\theta}{\cos\theta}(x - a\cos^3\theta)\)<br/>\(x\sin\theta + y\cos\theta = a\sin\theta\cos\theta(\sin^2\theta + \cos^2\theta) = a\sin\theta\cos\theta\).<br/>Dividing by \(\sin\theta\cos\theta\):<br/>\(\frac{x}{a\cos\theta} + \frac{y}{a\sin\theta} = 1\).<br/>Thus, the \(x\)-intercept is \(X = a\cos\theta\) and the \(y\)-intercept is \(Y = a\sin\theta\).<br/>The length of the tangent segment intercepted between the coordinate axes is:<br/>\(L = \sqrt{X^2 + Y^2} = \sqrt{a^2\cos^2\theta + a^2\sin^2\theta} = a\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(L = a\) does not depend on \(\theta\) (or on the coordinates of the point of tangency), the intercepted portion is constant.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>varies as abscissa</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>varies as ordinate</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is constant</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>varies as the product of abscissa and ordinate</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q62 - Volume of parallelepiped formed by cross products</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the volume of the parallelopiped with \(\vec{a} \times \vec{b}\), \(\vec{b} \times \vec{c}\) and \(\vec{c} \times \vec{a}\) as coterminous edges is \(9\) cu. units, then the volume of the parallelopiped with \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\), \((\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a})\) and \((\vec{c} \times \vec{a}) \times (\vec{a} \times \vec{b})\) as coterminous edges is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The volume of the parallelepiped with coterminous edges \(\vec{u} = \vec{a}\times\vec{b}\), \(\vec{v} = \vec{b}\times\vec{c}\), and \(\vec{w} = \vec{c}\times\vec{a}\) is \(9\) cu. units. We need the volume of the parallelepiped with coterminous edges \(\vec{u}\times\vec{v}\), \(\vec{v}\times\vec{w}\), and \(\vec{w}\times\vec{u}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The volume of a parallelepiped with coterminous edges \(\vec{p}, \vec{q}, \vec{r}\) is the absolute value of their scalar triple product, \(|[\vec{p}\ \vec{q}\ \vec{r}]|\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any three vectors \(\vec{u}, \vec{v}, \vec{w}\):<br/>\([(\vec{u}\times\vec{v})\ (\vec{v}\times\vec{w})\ (\vec{w}\times\vec{u})] = [\vec{u}\ \vec{v}\ \vec{w}]^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Given \(|[\vec{u}\ \vec{v}\ \vec{w}]| = 9\).<br/>Using the identity:<br/>\(V = |[(\vec{u}\times\vec{v})\ (\vec{v}\times\vec{w})\ (\vec{w}\times\vec{u})]| = |[\vec{u}\ \vec{v}\ \vec{w}]^2| = 9^2 = 81\) cu. units.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that the result holds directly by substituting \(\vec{u}, \vec{v}, \vec{w}\) into the reciprocal-triad volume identity without needing \([\vec{a}\ \vec{b}\ \vec{c}]\). Thus, the required volume is \(81\) cu. units.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9\) cu. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(729\) cu. units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(81\) cu. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(243\) cu. units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q63 - Global maximum value of exponential trigonometric sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given \(f(x) = e^{\sin x} + e^{\cos x}\). The global maximum value of \(f(x)\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the periodic function \(f(x) = e^{\sin x} + e^{\cos x}\) for \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^{\sin x} &gt; 0\) and \(e^{\cos x} &gt; 0\) are continuous and periodic with period \(2\pi\), we can analyze the maximum on \([0, 2\pi]\). Moreover, to maximize \(e^{\sin x} + e^{\cos x}\), both \(\sin x\) and \(\cos x\) should be positive, which restricts the global maximum in \([0, 2\pi]\) to \(\left(0, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Critical points satisfy \(f'(x) = 0\).<br/>2. Second derivative test: \(f''(x) &lt; 0\) indicates a local maximum.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\):<br/>\(f'(x) = \cos x\,e^{\sin x} - \sin x\,e^{\cos x}\).<br/>Setting \(f'(x) = 0\) gives:<br/>\(\cos x\,e^{\sin x} = \sin x\,e^{\cos x}\).<br/>On \(\left(0, \frac{\pi}{2}\right)\), \(e^{\sin x}/\sin x\) is strictly decreasing while \(e^{\cos x}/\cos x\) is strictly increasing, so there is a unique solution where \(\sin x = \cos x\), namely \(x = \frac{\pi}{4}\).<br/>Checking the second derivative at \(x = \frac{\pi}{4}\):<br/>\(f''(x) = -\sin x\,e^{\sin x} + \cos^2 x\,e^{\sin x} - \cos x\,e^{\cos x} + \sin^2 x\,e^{\cos x}\)<br/>\(f''\left(\frac{\pi}{4}\right) = e^{1/\sqrt{2}}\left(-\frac{1}{\sqrt{2}} + \frac{1}{2} - \frac{1}{\sqrt{2}} + \frac{1}{2}\right) = e^{1/\sqrt{2}}(1 - \sqrt{2}) &lt; 0\).<br/>Thus \(x = \frac{\pi}{4}\) gives the maximum, with value:<br/>\(f\left(\frac{\pi}{4}\right) = e^{1/\sqrt{2}} + e^{1/\sqrt{2}} = 2e^{\frac{1}{\sqrt{2}}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Compare with endpoints \(f(0) = f\left(\frac{\pi}{2}\right) = 1 + e \approx 3.718\), whereas \(2e^{1/\sqrt{2}} \approx 4.056\). In the other quadrants, at least one of \(\sin x\) or \(\cos x\) is non-positive, keeping \(f(x) \le 1 + e\). Therefore, the global maximum exists at a point in \(\left(0, \frac{\pi}{2}\right)\) and its value is \(2e^{\frac{1}{\sqrt{2}}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>exists at a point in \(\left(0, \frac{\pi}{2}\right)\) and its value is \(2e^{\frac{1}{\sqrt{2}}}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>exists at infinitely many points.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>exists at \(x = 0\) only.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q64 - Progression possibility for quadratic with complex roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a quadratic equation \(ax^2 + 2bx + c = 0\) where \(a, b, c\) are positive real numbers. If the equation has no real root, then which of the following is true ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(ax^2 + 2bx + c = 0\) has \(a, b, c &gt; 0\) and has no real root.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a, b, c\) are positive real numbers, the arithmetic mean (AM), geometric mean (GM), and harmonic mean (HM) of \(a\) and \(c\) satisfy \(\text{AM} \ge \text{GM} \ge \text{HM}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A quadratic \(ax^2 + 2bx + c = 0\) has no real root if and only if its discriminant \(\Delta = 4b^2 - 4ac &lt; 0\), i.e., \(b^2 &lt; ac\).<br/>2. For \(a, c &gt; 0\): \(\frac{a + c}{2} \ge \sqrt{ac} \ge \frac{2ac}{a + c}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\Delta &lt; 0\), we have \(b^2 &lt; ac\), so \(b &lt; \sqrt{ac} = \text{GM}(a, c)\).<br/>- If \(a, b, c\) were in A.P., then \(b = \frac{a + c}{2} \ge \sqrt{ac}\), contradicting \(b &lt; \sqrt{ac}\).<br/>- If \(a, b, c\) were in G.P., then \(b = \sqrt{ac}\), contradicting \(b &lt; \sqrt{ac}\).<br/>- If \(a, b, c\) are in H.P. with \(a \neq c\), then \(b = \frac{2ac}{a + c} &lt; \sqrt{ac}\), which is consistent with \(b &lt; \sqrt{ac}\) (for example, \(a = 2, b = 3, c = 6\) gives \(b^2 = 9 &lt; 12 = ac\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(a, b, c\) cannot be in A.P. or G.P. but can be in H.P.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) cannot be in A.P. or H.P. but can be in G.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) cannot be in G.P. or H.P. but can be in A.P.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a, b, c\) cannot be in A.P. or G.P. but can be in H.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) cannot be in A.P., G.P. or H.P.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY2_Q65 - Minimum value of cyclic ratio sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a_1, a_2, a_3, \dots, a_n\) be positive real numbers. Then the minimum value of</p><p>\[\frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_n}{a_1} \text{ is}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_1, a_2, \dots, a_n\) are \(n\) positive real numbers, and we want the minimum value of \(S = \frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_n}{a_1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since all \(a_i &gt; 0\), each of the \(n\) ratios \(\frac{a_1}{a_2}, \frac{a_2}{a_3}, \dots, \frac{a_n}{a_1}\) is strictly positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>AM-GM inequality for \(n\) positive real numbers \(x_1, x_2, \dots, x_n\):<br/>\(\frac{x_1 + x_2 + \dots + x_n}{n} \ge (x_1 x_2 \dots x_n)^{1/n}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the AM-GM inequality to the \(n\) positive terms \(\frac{a_1}{a_2}, \frac{a_2}{a_3}, \dots, \frac{a_n}{a_1}\):<br/>\(\frac{\frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_n}{a_1}}{n} \ge \left( \frac{a_1}{a_2} \cdot \frac{a_2}{a_3} \cdots \frac{a_n}{a_1} \right)^{1/n} = 1^{1/n} = 1\).<br/>Multiplying both sides by \(n\):<br/>\(\frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_n}{a_1} \ge n\).<br/>Equality is achieved when \(a_1 = a_2 = \dots = a_n\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(a_1 = a_2 = \dots = a_n = 1\), the sum is \(1 + 1 + \dots + 1 = n\). Thus, the minimum value is \(n\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^nC_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

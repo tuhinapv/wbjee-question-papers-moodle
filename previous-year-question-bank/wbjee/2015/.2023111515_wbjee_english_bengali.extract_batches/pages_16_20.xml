@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q42 - Least positive parameter for concurrent lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The least positive value of \(l\) so that the lines \(x = t + \alpha, y + 16 = 0\) and \(y = \alpha x\) are concurrent is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(x = t + \alpha, y + 16 = 0\) এবং \(y = \alpha x\) সরলরেখাত্র সমবিন্দুগামী হলে \(t\)-এর সর্বনিম্ন ধনাত্মক মান হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Three straight lines are given: \(x = t + \alpha\), \(y + 16 = 0\), and \(y = \alpha x\), where \(t &gt; 0\) (denoted as \(l\) in the English wording) and \(\alpha \in \mathbb{R}\). The three lines are concurrent.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the lines \(y + 16 = 0\) and \(y = \alpha x\) to intersect, we must have \(\alpha \neq 0\). Since we seek a positive value of \(t\), we will check the sign of \(\alpha\) required for \(t &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Three lines are concurrent if the point of intersection of two of them lies on the third line. For any positive real number \(u &gt; 0\), the AM-GM inequality states \(u + \frac{16}{u} \geq 2\sqrt{u \cdot \frac{16}{u}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(y + 16 = 0\), we have \(y = -16\). Substituting this into \(y = \alpha x\) gives:&lt;br/&gt;\(-16 = \alpha x \implies x = -\frac{16}{\alpha}\).&lt;br/&gt;Since the line \(x = t + \alpha\) passes through this intersection point \(\left(-\frac{16}{\alpha}, -16\right)\):&lt;br/&gt;\(-\frac{16}{\alpha} = t + \alpha \implies t = -\left(\alpha + \frac{16}{\alpha}\right)\).&lt;br/&gt;For \(t &gt; 0\), we must have \(\alpha &lt; 0\). Setting \(\alpha = -u\) where \(u &gt; 0\):&lt;br/&gt;\(t = u + \frac{16}{u}\).&lt;br/&gt;By the AM-GM inequality:&lt;br/&gt;\(t = u + \frac{16}{u} \geq 2\sqrt{u \cdot \frac{16}{u}} = 2 \times 4 = 8\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Equality holds when \(u = \frac{16}{u} \implies u = 4\) (i.e., \(\alpha = -4\)), giving \(t = 8\). Thus, the least positive value is 8.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;তিনটি সরলরেখা প্রদত্ত: \(x = t + \alpha\), \(y + 16 = 0\) এবং \(y = \alpha x\), যেখানে \(t &gt; 0\) এবং \(\alpha \in \mathbb{R}\)। সরলরেখা তিনটি সমবিন্দুগামী।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(y + 16 = 0\) ও \(y = \alpha x\) সরলরেখা দুটি ছেদ করার জন্য \(\alpha \neq 0\) হতে হবে। \(t\)-এর ধনাত্মক মানের জন্য \(\alpha\)-এর চিহ্ন নির্ধারণ করা হলো।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;দুটি সরলরেখার ছেদবিন্দু তৃতীয় সরলরেখার ওপর অবস্থিত হলে রেখা তিনটি সমবিন্দুগামী হয়। যেকোনো \(u &gt; 0\)-এর জন্য AM-GM অসমতা অনুযায়ী \(u + \frac{16}{u} \geq 2\sqrt{u \cdot \frac{16}{u}}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(y + 16 = 0\) থেকে পাই \(y = -16\)। এটি \(y = \alpha x\) সমীকরণে বসিয়ে পাই:&lt;br/&gt;\(-16 = \alpha x \implies x = -\frac{16}{\alpha}\)।&lt;br/&gt;যেহেতু \(x = t + \alpha\) সরলরেখাটি \(\left(-\frac{16}{\alpha}, -16\right)\) বিন্দু দিয়ে যায়, তাই:&lt;br/&gt;\(-\frac{16}{\alpha} = t + \alpha \implies t = -\left(\alpha + \frac{16}{\alpha}\right)\)।&lt;br/&gt;\(t &gt; 0\) হওয়ার জন্য \(\alpha &lt; 0\) হতে হবে। ধরি \(\alpha = -u\) যেখানে \(u &gt; 0\):&lt;br/&gt;\(t = u + \frac{16}{u}\)।&lt;br/&gt;AM-GM অসমতা প্রয়োগ করে পাই:&lt;br/&gt;\(t = u + \frac{16}{u} \geq 2\sqrt{u \cdot \frac{16}{u}} = 2 \times 4 = 8\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(u = \frac{16}{u} \implies u = 4\) (অর্থাৎ \(\alpha = -4\)) হলে সমতা অর্জিত হয় এবং \(t = 8\) পাওয়া যায়। অতএব, সর্বনিম্ন ধনাত্মক মান 8।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;2&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;4&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;16&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;8&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q43 - Angle range in triangle using cosine rule</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If in a triangle \(\triangle ABC, a^2 \cos^2 A - b^2 - c^2 = 0\), then&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;একটি ত্রিভুজ \(\triangle ABC\) -তে \(a^2 \cos^2 A - b^2 - c^2 = 0\) হলে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;In \(\triangle ABC\), the side lengths \(a, b, c\) and angle \(A\) satisfy \(a^2 \cos^2 A - b^2 - c^2 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In any non-degenerate triangle \(\triangle ABC\), \(a, b, c &gt; 0\) and \(0 &lt; A &lt; \pi\), so \(\sin A &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Law of Cosines, \(a^2 = b^2 + c^2 - 2bc \cos A\), and the Pythagorean identity gives \(1 - \cos^2 A = \sin^2 A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given equation, \(b^2 + c^2 = a^2 \cos^2 A\).&lt;br/&gt;Substitute this into the Law of Cosines:&lt;br/&gt;\(a^2 = a^2 \cos^2 A - 2bc \cos A\)&lt;br/&gt;\(\implies a^2(1 - \cos^2 A) = -2bc \cos A\)&lt;br/&gt;\(\implies a^2 \sin^2 A = -2bc \cos A\).&lt;br/&gt;Since \(a &gt; 0, b &gt; 0, c &gt; 0\), and \(\sin A &gt; 0\), the left-hand side \(a^2 \sin^2 A &gt; 0\).&lt;br/&gt;Therefore, \(-2bc \cos A &gt; 0 \implies \cos A &lt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(A \in (0, \pi)\), \(\cos A &lt; 0\) holds if and only if \(\frac{\pi}{2} &lt; A &lt; \pi\) (an obtuse angle). Thus, \(\frac{\pi}{2} &lt; A &lt; \pi\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(\triangle ABC\) ত্রিভুজে বাহুগুলি \(a, b, c\) এবং কোণ \(A\) প্রদত্ত শর্ত \(a^2 \cos^2 A - b^2 - c^2 = 0\) সিদ্ধ করে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;যেকোনো ত্রিভুজে \(a, b, c &gt; 0\) এবং \(0 &lt; A &lt; \pi\), ফলে \(\sin A &gt; 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;কোসাইন সূত্র অনুযায়ী \(a^2 = b^2 + c^2 - 2bc \cos A\) এবং ত্রিকোণমিতিক অভেদ \(1 - \cos^2 A = \sin^2 A\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;প্রদত্ত সমীকরণ থেকে পাই \(b^2 + c^2 = a^2 \cos^2 A\)।&lt;br/&gt;কোসাইন সূত্রে বসিয়ে পাই:&lt;br/&gt;\(a^2 = a^2 \cos^2 A - 2bc \cos A\)&lt;br/&gt;\(\implies a^2(1 - \cos^2 A) = -2bc \cos A\)&lt;br/&gt;\(\implies a^2 \sin^2 A = -2bc \cos A\)।&lt;br/&gt;যেহেতু \(a &gt; 0, b &gt; 0, c &gt; 0\) এবং \(\sin A &gt; 0\), তাই বামপক্ষ \(a^2 \sin^2 A &gt; 0\)।&lt;br/&gt;অতএব, \(-2bc \cos A &gt; 0 \implies \cos A &lt; 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(A \in (0, \pi)\)-এর জন্য \(\cos A &lt; 0\) হয় যদি এবং কেবল যদি \(\frac{\pi}{2} &lt; A &lt; \pi\) হয়। অতএব, \(\frac{\pi}{2} &lt; A &lt; \pi\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{\pi}{4} &lt; A &lt; \frac{\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{\pi}{2} &lt; A &lt; \pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(A = \frac{\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(A &lt; \frac{\pi}{4}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q44 - Trigonometric inequality with absolute cosine</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\(\{x \in R : |\cos x| \geq \sin x\} \cap \left[0, \frac{3\pi}{2}\right] =\)&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\{x \in R : |\cos x| \geq \sin x\} \cap \left[0, \frac{3\pi}{2}\right] =\)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the set of all \(x \in \left[0, \frac{3\pi}{2}\right]\) satisfying \(|\cos x| \geq \sin x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We split \(\left[0, \frac{3\pi}{2}\right]\) according to the sign of \(\cos x\): \(\cos x \geq 0\) on \(\left[0, \frac{\pi}{2}\right]\) and \(\cos x \leq 0\) on \(\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;\(|\cos x| = \cos x\) when \(\cos x \geq 0\), and \(|\cos x| = -\cos x\) when \(\cos x \leq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Case 1: \(x \in \left[0, \frac{\pi}{2}\right]\). Here \(\cos x \geq 0\), so the inequality becomes \(\cos x \geq \sin x\). Since \(\cos x \geq \sin x\) on \(\left[0, \frac{\pi}{4}\right]\) and \(\cos x &lt; \sin x\) on \(\left(\frac{\pi}{4}, \frac{\pi}{2}\right]\), the solution in this interval is \(\left[0, \frac{\pi}{4}\right]\).&lt;br/&gt;Case 2: \(x \in \left[\frac{\pi}{2}, \pi\right]\). Here \(\cos x \leq 0\), so \(|\cos x| = -\cos x\). The inequality becomes \(-\cos x \geq \sin x \implies \sin x + \cos x \leq 0 \implies \sqrt{2}\sin\left(x + \frac{\pi}{4}\right) \leq 0\). Since \(x + \frac{\pi}{4} \in \left[\frac{3\pi}{4}, \frac{5\pi}{4}\right]\), \(\sin\left(x + \frac{\pi}{4}\right) \leq 0\) holds on \(\left[\pi, \frac{5\pi}{4}\right]\), which gives \(x \in \left[\frac{3\pi}{4}, \pi\right]\).&lt;br/&gt;Case 3: \(x \in \left[\pi, \frac{3\pi}{2}\right]\). Here \(\sin x \leq 0\) while \(|\cos x| \geq 0\), so \(|\cos x| \geq \sin x\) holds for all \(x \in \left[\pi, \frac{3\pi}{2}\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Combining all three cases gives \(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{3\pi}{4}, \frac{3\pi}{2}\right]\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(\left[0, \frac{3\pi}{2}\right]\) অন্তরালে \(|\cos x| \geq \sin x\) অসমীকরণের সমাধান সেট নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(\cos x\)-এর চিহ্ন অনুযায়ী \(\left[0, \frac{3\pi}{2}\right]\) অন্তরালকে ভাগ করা হলো: \(\left[0, \frac{\pi}{2}\right]\)-এ \(\cos x \geq 0\) এবং \(\left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\)-এ \(\cos x \leq 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(\cos x \geq 0\) হলে \(|\cos x| = \cos x\) এবং \(\cos x \leq 0\) হলে \(|\cos x| = -\cos x\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;ক্ষেত্র ১: \(x \in \left[0, \frac{\pi}{2}\right]\)। এখানে \(\cos x \geq \sin x\) সিদ্ধ হয় যখন \(x \in \left[0, \frac{\pi}{4}\right]\)।&lt;br/&gt;ক্ষেত্র ২: \(x \in \left[\frac{\pi}{2}, \pi\right]\)। এখানে \(-\cos x \geq \sin x \implies \sin x + \cos x \leq 0 \implies \sqrt{2}\sin\left(x + \frac{\pi}{4}\right) \leq 0\), যা \(x \in \left[\frac{3\pi}{4}, \pi\right]\)-এ সত্য।&lt;br/&gt;ক্ষেত্র ৩: \(x \in \left[\pi, \frac{3\pi}{2}\right]\)। এখানে \(\sin x \leq 0 \leq |\cos x|\), তাই সম্পূর্ণ অন্তরালেই অসমীকরণটি সত্য।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;তিনটি ক্ষেত্র একত্র করে পাই \(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{3\pi}{4}, \frac{3\pi}{2}\right]\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{3\pi}{4}, \frac{3\pi}{2}\right]\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{5\pi}{4}, \frac{3\pi}{2}\right]\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left[0, \frac{3\pi}{2}\right]\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q45 - Distinct real roots of trigonometric determinant equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The number of distinct real roots of&lt;/p&gt;&lt;p&gt;\[\begin{vmatrix} \sin x &amp; \cos x &amp; \cos x \\ \cos x &amp; \sin x &amp; \cos x \\ \cos x &amp; \cos x &amp; \sin x \end{vmatrix} = 0 \text{ in the interval } -\frac{\pi}{4} \leq x \leq \frac{\pi}{4} \text{ is}\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(-\frac{\pi}{4} \leq x \leq \frac{\pi}{4}\) অভ্যন্তরে&lt;/p&gt;&lt;p&gt;\[\begin{vmatrix} \sin x &amp; \cos x &amp; \cos x \\ \cos x &amp; \sin x &amp; \cos x \\ \cos x &amp; \cos x &amp; \sin x \end{vmatrix} = 0\]&lt;/p&gt;&lt;p&gt;সমীকরণের বাস্তব পৃথক বীজের সংখ্যা হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the number of distinct real roots of \(\begin{vmatrix} \sin x &amp; \cos x &amp; \cos x \\ \cos x &amp; \sin x &amp; \cos x \\ \cos x &amp; \cos x &amp; \sin x \end{vmatrix} = 0\) for \(x \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), \(\cos x &gt; 0\) and \(\tan x \in [-1, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Elementary row and column operations simplify the symmetric circulant-type determinant into factored form.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Apply the column operation \(C_1 \rightarrow C_1 + C_2 + C_3\):&lt;br/&gt;\(\begin{vmatrix} \sin x + 2\cos x &amp; \cos x &amp; \cos x \\ \sin x + 2\cos x &amp; \sin x &amp; \cos x \\ \sin x + 2\cos x &amp; \cos x &amp; \sin x \end{vmatrix} = (\sin x + 2\cos x) \begin{vmatrix} 1 &amp; \cos x &amp; \cos x \\ 1 &amp; \sin x &amp; \cos x \\ 1 &amp; \cos x &amp; \sin x \end{vmatrix} = 0\).&lt;br/&gt;Now apply \(R_2 \rightarrow R_2 - R_1\) and \(R_3 \rightarrow R_3 - R_1\):&lt;br/&gt;\((\sin x + 2\cos x) \begin{vmatrix} 1 &amp; \cos x &amp; \cos x \\ 0 &amp; \sin x - \cos x &amp; 0 \\ 0 &amp; 0 &amp; \sin x - \cos x \end{vmatrix} = (\sin x + 2\cos x)(\sin x - \cos x)^2 = 0\).&lt;br/&gt;Since \(\cos x &gt; 0\) on \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), we can divide by \(\cos x\):&lt;br/&gt;1. \(\sin x - \cos x = 0 \implies \tan x = 1 \implies x = \frac{\pi}{4}\), which lies in \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\).&lt;br/&gt;2. \(\sin x + 2\cos x = 0 \implies \tan x = -2\), which has no solution in \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\) because \(\tan x \in [-1, 1]\) there.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = \frac{\pi}{4}\), all entries of the determinant equal \(\frac{1}{\sqrt{2}}\), so the determinant is indeed \(0\). Thus, there is only 1 distinct real root in the given interval.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(x \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\) অন্তরালে \(\begin{vmatrix} \sin x &amp; \cos x &amp; \cos x \\ \cos x &amp; \sin x &amp; \cos x \\ \cos x &amp; \cos x &amp; \sin x \end{vmatrix} = 0\) সমীকরণের পৃথক বাস্তব বীজের সংখ্যা নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\) অন্তরালে \(\cos x &gt; 0\) এবং \(\tan x \in [-1, 1]\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;স্তম্ভ ও সারি প্রক্রিয়া প্রয়োগ করে নির্ণায়কটিকে উৎপাদকে বিশ্লেষণ করা হলো।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(C_1 \rightarrow C_1 + C_2 + C_3\) প্রয়োগ করে পাই:&lt;br/&gt;\((\sin x + 2\cos x) \begin{vmatrix} 1 &amp; \cos x &amp; \cos x \\ 1 &amp; \sin x &amp; \cos x \\ 1 &amp; \cos x &amp; \sin x \end{vmatrix} = 0\)।&lt;br/&gt;\(R_2 \rightarrow R_2 - R_1\) এবং \(R_3 \rightarrow R_3 - R_1\) প্রয়োগ করে পাই:&lt;br/&gt;\((\sin x + 2\cos x)(\sin x - \cos x)^2 = 0\)।&lt;br/&gt;\(\cos x &gt; 0\) হওয়ায়:&lt;br/&gt;১. \(\sin x - \cos x = 0 \implies \tan x = 1 \implies x = \frac{\pi}{4} \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\)।&lt;br/&gt;২. \(\sin x + 2\cos x = 0 \implies \tan x = -2\), যার \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\)-এ কোনো সমাধান নেই কারণ সেখানে \(\tan x \in [-1, 1]\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(x = \frac{\pi}{4}\)-এ নির্ণায়কের সব পদ সমান হওয়ায় এর মান শূন্য হয়। অতএব, পৃথক বাস্তব বীজের সংখ্যা 1।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;0 (zero)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;2&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;1&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;&amp;gt; 2&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q46 - Product of shifted distinct permutations</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(x_1, x_2, \dots, x_{15}\) be 15 distinct numbers chosen from \(1, 2, 3, \dots, 15\). Then the value of \((x_1 - 1)(x_2 - 1)(x_3 - 1) \dots (x_{15} - 1)\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(x_1, x_2, \dots, x_{15}\) হল 15 টি ভিন্ন সংখ্যা যাদের \(1, 2, 3, \dots, 15\) থেকে নেওয়া হয়েছে। তা হলে \((x_1 - 1)(x_2 - 1)(x_3 - 1) \dots (x_{15} - 1)\) -র মান হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;By the Pigeonhole Principle (or bijection of finite sets of equal size), choosing \(15\) distinct numbers from a set of \(15\) numbers \(\{1, 2, 3, \dots, 15\}\) must exhaust the entire set.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Thus, the tuple \((x_1, x_2, \dots, x_{15})\) is simply a permutation of \((1, 2, 3, \dots, 15)\). In particular, there exists a unique index \(k \in \{1, 2, \dots, 15\}\) such that \(x_k = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;For this index \(k\), the factor \((x_k - 1)\) equals \(1 - 1 = 0\). Since one factor in the product \((x_1 - 1)(x_2 - 1) \dots (x_{15} - 1)\) is zero, the entire product equals \(0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, the value of the product is 0 (zero).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: মৌলিক নীতি&lt;/strong&gt;&lt;br/&gt;\(15\)টি উপাদানের সেট \(\{1, 2, 3, \dots, 15\}\) থেকে \(15\)টি ভিন্ন সংখ্যা নিলে সেটটির প্রতিটি সংখ্যাই নির্বাচিত হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;সুতরাং \((x_1, x_2, \dots, x_{15})\) হলো \((1, 2, 3, \dots, 15)\)-এর একটি বিন্যাস মাত্র। অর্থাৎ অবশ্যই একটি সূচক \(k \in \{1, 2, \dots, 15\}\) থাকবে যার জন্য \(x_k = 1\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রয়োগ&lt;/strong&gt;&lt;br/&gt;এই \(k\)-এর জন্য উৎপাদক \((x_k - 1) = 1 - 1 = 0\)। যেহেতু গুণফলের একটি উৎপাদক শূন্য, তাই সম্পূর্ণ গুণফলটিই শূন্য হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;অতএব, গুণফলটির মান 0 (শূন্য)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;always \(\leq 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;0 (zero)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;always even&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;always odd&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q47 - Continuity using greatest integer of negative square</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \([x]\) denote the greatest integer less than or equal to \(x\). Then the value of \(\alpha\) for which the function&lt;/p&gt;&lt;p&gt;\[f(x) = \begin{cases} \frac{\sin[-x^2]}{[-x^2]}, &amp; x \neq 0 \\ \alpha, &amp; x = 0 \end{cases} \text{ is continuous at } x = 0 \text{ is}\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\([x]\) হল \(x\) অপেক্ষা ছোট বা সমান সর্ববৃহৎ পূর্ণ সংখ্যা।&lt;/p&gt;&lt;p&gt;\[f(x) = \begin{cases} \frac{\sin[-x^2]}{[-x^2]}, &amp; x \neq 0 \\ \alpha, &amp; x = 0 \end{cases}\]&lt;/p&gt;&lt;p&gt;\(x = 0\) বিন্দুতে সন্তত হবে যদি \(\alpha =\)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(f(x) = \frac{\sin[-x^2]}{[-x^2]}\) for \(x \neq 0\), and \(f(0) = \alpha\), where \([t]\) is the greatest integer \(\leq t\). The function \(f\) is continuous at \(x = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For continuity at \(x = 0\), we examine \(x\) in a punctured neighborhood \(0 &lt; |x| &lt; 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function \(f\) is continuous at \(x = 0\) if and only if \(\lim_{x \to 0} f(x) = f(0)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;When \(0 &lt; |x| &lt; 1\), we have \(0 &lt; x^2 &lt; 1\), so \(-1 &lt; -x^2 &lt; 0\).&lt;br/&gt;By definition of the greatest integer function, \([-x^2] = -1\) for all \(0 &lt; |x| &lt; 1\).&lt;br/&gt;Therefore, for \(0 &lt; |x| &lt; 1\):&lt;br/&gt;\(f(x) = \frac{\sin(-1)}{-1} = \frac{-\sin(1)}{-1} = \sin(1)\).&lt;br/&gt;Taking the limit as \(x \to 0\):&lt;br/&gt;\(\lim_{x \to 0} f(x) = \sin(1)\).&lt;br/&gt;For continuity at \(x = 0\), we need \(\alpha = f(0) = \lim_{x \to 0} f(x) = \sin(1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(f(x)\) is identically equal to \(\sin(1)\) on \((-1, 0) \cup (0, 1)\), setting \(\alpha = \sin(1)\) makes \(f\) constant and hence continuous at \(x = 0\). Thus, \(\alpha = \sin(1)\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(x \neq 0\)-এর জন্য \(f(x) = \frac{\sin[-x^2]}{[-x^2]}\) এবং \(f(0) = \alpha\), যেখানে \([t]\) হলো \(t\) অপেক্ষা ছোট বা সমান সর্ববৃহৎ পূর্ণসংখ্যা। \(x = 0\) বিন্দুতে \(f\) সন্তত।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(x = 0\)-তে সন্তততা পরীক্ষার জন্য \(0 &lt; |x| &lt; 1\) প্রতিবেশ বিবেচনা করা হলো।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(x = 0\) বিন্দুতে \(f\) সন্তত হবে যদি এবং কেবল যদি \(\lim_{x \to 0} f(x) = f(0)\) হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(0 &lt; |x| &lt; 1\) হলে \(0 &lt; x^2 &lt; 1\), অর্থাৎ \(-1 &lt; -x^2 &lt; 0\)।&lt;br/&gt;সুতরাং \(0 &lt; |x| &lt; 1\)-এর জন্য \([-x^2] = -1\)।&lt;br/&gt;তাহলে \(f(x) = \frac{\sin(-1)}{-1} = \frac{-\sin(1)}{-1} = \sin(1)\)।&lt;br/&gt;সুতরাং \(\lim_{x \to 0} f(x) = \sin(1)\) এবং সন্তততার শর্তানুযায়ী \(\alpha = \sin(1)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\((-1, 0) \cup (0, 1)\) অন্তরালে \(f(x) = \sin(1)\) হওয়ায় \(\alpha = \sin(1)\) হলে \(x = 0\)-তে \(f\) সন্তত হয়। অতএব, \(\alpha = \sin(1)\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\alpha = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\alpha = \sin(-1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\alpha = \sin(1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\alpha = 1\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q48 - Kinematics parameters from distance-time relation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A particle starts moving from rest from a fixed point in a fixed direction. The distance \(s\) from the fixed point at a time \(t\) is given by \(s = t^2 + at - b + 17\), where \(a, b\) are real numbers. If the particle comes to rest after 5 sec at a distance of \(s = 25\) units from the fixed point, then values of \(a\) and \(b\) are respectively&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;একটি কণা একটি নির্দিষ্ট বিন্দুতে স্থিতাবস্থা থেকে একটি নির্দিষ্ট দিকে যাত্রা শুরু করে। কণাটির \(t\) সময়ে ওই নির্দিষ্ট বিন্দু থেকে দূরত্ব \(s\) এবং \(s = t^2 + at - b + 17\); \(a, b\) বাস্তব সংখ্যা। কণাটি যদি আবার স্থিতাবস্থায় আসে 5 sec পরে \(s = 25\) একক দূরত্বে (প্রারম্ভিক বিন্দু থেকে) তবে \(a\) এবং \(b\) -র মান হল যথাক্রমে হল&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The position of the particle at time \(t\) is \(s = t^2 + at - b + 17\). At \(t = 5\text{ s}\), the particle comes to rest (\(v = 0\)) at \(s = 25\text{ units}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Velocity is the first derivative of distance with respect to time: \(v(t) = \frac{ds}{dt}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;\(v(t) = \frac{ds}{dt} = 0\) when the particle is at rest.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiating \(s(t) = t^2 + at - b + 17\) with respect to \(t\):&lt;br/&gt;\(v(t) = \frac{ds}{dt} = 2t + a\).&lt;br/&gt;Since the particle comes to rest at \(t = 5\text{ s}\):&lt;br/&gt;\(v(5) = 2(5) + a = 0 \implies 10 + a = 0 \implies a = -10\).&lt;br/&gt;Next, using \(s = 25\) at \(t = 5\text{ s}\):&lt;br/&gt;\(25 = (5)^2 + a(5) - b + 17\)&lt;br/&gt;\(\implies 25 = 25 + (-10)(5) - b + 17\)&lt;br/&gt;\(\implies 25 = 25 - 50 - b + 17 \implies 25 = -8 - b \implies b = -33\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(a = -10\) and \(b = -33\) gives \(s(t) = t^2 - 10t + 50\), so \(s(5) = 25 - 50 + 50 = 25\) and \(v(5) = 10 - 10 = 0\). Thus, the values of \(a\) and \(b\) are \(-10\) and \(-33\), respectively.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(t\) সময়ে কণাটির দূরত্ব \(s = t^2 + at - b + 17\)। \(t = 5\text{ sec}\) সময়ে কণাটি \(s = 25\) একক দূরত্বে স্থিতাবস্থায় আসে (\(v = 0\))।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সময়ের সাপেক্ষে দূরত্বের প্রথম অবকলজ হলো বেগ: \(v(t) = \frac{ds}{dt}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;কণাটি স্থিতাবস্থায় থাকলে \(v(t) = \frac{ds}{dt} = 0\) হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(s(t) = t^2 + at - b + 17\)-কে \(t\)-এর সাপেক্ষে অবকলন করে পাই:&lt;br/&gt;\(v(t) = \frac{ds}{dt} = 2t + a\)।&lt;br/&gt;\(t = 5\text{ sec}\) সময়ে \(v(5) = 0\) হওয়ায়:&lt;br/&gt;\(2(5) + a = 0 \implies a = -10\)।&lt;br/&gt;এখন \(t = 5\) সময়ে \(s = 25\) বসিয়ে পাই:&lt;br/&gt;\(25 = 5^2 + (-10)(5) - b + 17 \implies 25 = 25 - 50 - b + 17 \implies 25 = -8 - b \implies b = -33\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(a = -10\) ও \(b = -33\) বসালে \(s(5) = 25\) এবং \(v(5) = 0\) সিদ্ধ হয়। অতএব, \(a\) এবং \(b\)-এর মান যথাক্রমে \(-10, -33\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;10, -33&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;-10, -33&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;-8, 33&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;-10, 33&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q49 - Limit of sum via definite integral</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\[\lim_{n \rightarrow \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} =\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\[\lim_{n \rightarrow \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} =\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(\lim_{n \to \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We rewrite the expression as a Riemann sum on the interval \([0, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a continuous function \(f\) on \([0, 1]\), \(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{n-1} f\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Factor out \(n\sqrt{n} = n \cdot n^{1/2}\):&lt;br/&gt;\(\frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} = \frac{1}{n} \sum_{k=1}^{n-1} \sqrt{\frac{k}{n}}\).&lt;br/&gt;Taking the limit as \(n \to \infty\) and converting to a definite integral:&lt;br/&gt;\(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{n-1} \sqrt{\frac{k}{n}} = \int_0^1 \sqrt{x}\,dx = \int_0^1 x^{1/2}\,dx = \left[\frac{x^{3/2}}{3/2}\right]_0^1 = \frac{2}{3}(1 - 0) = \frac{2}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(x^{1/2}\) is continuous and bounded on \([0, 1]\), the Riemann sum converges to \(\frac{2}{3}\). Thus, the limit is \(\frac{2}{3}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(\lim_{n \to \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}}\)-এর মান নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;রাশিটিকে \([0, 1]\) অন্তরালে একটি রিমান সমষ্টি হিসেবে প্রকাশ করা হলো।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\([0, 1]\)-এ সন্তত অপেক্ষক \(f\)-এর জন্য \(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{n-1} f\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;রাশিটিকে সাজিয়ে পাই:&lt;br/&gt;\(\frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} = \frac{1}{n} \sum_{k=1}^{n-1} \sqrt{\frac{k}{n}}\)।&lt;br/&gt;\(n \to \infty\) সীমা নিয়ে নির্দিষ্ট সমাকলে রূপান্তর করে পাই:&lt;br/&gt;\(\int_0^1 \sqrt{x}\,dx = \left[\frac{2}{3}x^{3/2}\right]_0^1 = \frac{2}{3}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(x^{1/2}\) অপেক্ষকটি \([0, 1]\)-এ সন্তত হওয়ায় রিমান সমষ্টি \(\frac{2}{3}\)-তে অভিসারী হয়। অতএব, নির্ণেয় সীমা \(\frac{2}{3}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{2}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;0 (zero)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q50 - Finding parameters from finite exponential-logarithmic limit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(\lim_{x \rightarrow 0} \frac{axe^x - b \log(1+x)}{x^2} = 3\) then the values of \(a, b\) are respectively&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;যদি \(\lim_{x \rightarrow 0} \frac{axe^x - b \log(1+x)}{x^2} = 3\) হয় তবে \(a\) এবং \(b\) -র মান হবে যথাক্রমে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\lim_{x \to 0} \frac{axe^x - b\log(1+x)}{x^2} = 3\), where \(a, b \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Here \(\log(1+x)\) denotes the natural logarithm \(\ln(1+x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Maclaurin series expansions around \(x = 0\):&lt;br/&gt;\(e^x = 1 + x + \frac{x^2}{2!} + O(x^3)\) and \(\log(1+x) = x - \frac{x^2}{2} + O(x^3)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expand the numerator:&lt;br/&gt;\(axe^x - b\log(1+x) = ax\left(1 + x + O(x^2)\right) - b\left(x - \frac{x^2}{2} + O(x^3)\right)\)&lt;br/&gt;\(= (a - b)x + \left(a + \frac{b}{2}\right)x^2 + O(x^3)\).&lt;br/&gt;Dividing by \(x^2\):&lt;br/&gt;\(\frac{axe^x - b\log(1+x)}{x^2} = \frac{a - b}{x} + \left(a + \frac{b}{2}\right) + O(x)\).&lt;br/&gt;For the limit as \(x \to 0\) to be finite, the coefficient of \(\frac{1}{x}\) must vanish:&lt;br/&gt;\(a - b = 0 \implies a = b\).&lt;br/&gt;Then the limit equals:&lt;br/&gt;\(a + \frac{b}{2} = 3 \implies a + \frac{a}{2} = 3 \implies \frac{3a}{2} = 3 \implies a = 2\),&lt;br/&gt;and consequently \(b = 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(a = 2, b = 2\), the numerator is \(2x(1+x+\dots) - 2(x - x^2/2 + \dots) = 3x^2 + O(x^3)\), whose ratio to \(x^2\) approaches \(3\). Thus, \(a = 2\) and \(b = 2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;প্রদত্ত সীমা \(\lim_{x \to 0} \frac{axe^x - b\log(1+x)}{x^2} = 3\), যেখানে \(a, b \in \mathbb{R}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;এখানে \(\log(1+x)\) বলতে স্বাভাবিক লগারিদম \(\ln(1+x)\) বোঝায়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(x = 0\)-এর চারপাশে ম্যাকলরিন ধারা:&lt;br/&gt;\(e^x = 1 + x + \frac{x^2}{2!} + O(x^3)\) এবং \(\log(1+x) = x - \frac{x^2}{2} + O(x^3)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;লবটি বিস্তৃত করে পাই:&lt;br/&gt;\(axe^x - b\log(1+x) = (a - b)x + \left(a + \frac{b}{2}\right)x^2 + O(x^3)\)।&lt;br/&gt;\(x^2\) দিয়ে ভাগ করে পাই:&lt;br/&gt;\(\frac{axe^x - b\log(1+x)}{x^2} = \frac{a - b}{x} + \left(a + \frac{b}{2}\right) + O(x)\)।&lt;br/&gt;\(x \to 0\)-তে সীমা সসীম হওয়ার জন্য \(\frac{1}{x}\)-এর সহগ শূন্য হতে হবে:&lt;br/&gt;\(a - b = 0 \implies a = b\)।&lt;br/&gt;তাহলে সীমাটির মান হয়:&lt;br/&gt;\(a + \frac{b}{2} = 3 \implies \frac{3a}{2} = 3 \implies a = 2\), এবং \(b = 2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(a = 2, b = 2\) বসালে সীমার মান \(3\) পাওয়া যায়। অতএব, \(a\) এবং \(b\)-এর মান যথাক্রমে \(2, 2\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;2, 2&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;1, 2&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;2, 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;2, 0&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q51 - Area bounded by two absolute value graphs</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Area of the region bounded by \(y = |x|\) and \(y = -|x| + 2\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(y = |x|\) এবং \(y = -|x| + 2\) দ্বারা সীমাবদ্ধ অঞ্চলের ক্ষেত্রফল হল&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region is bounded by the two curves \(y = |x|\) and \(y = -|x| + 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both functions are even, so the bounded region is symmetric about the \(y\)-axis.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area bounded between \(y_{\text{upper}}\) and \(y_{\text{lower}}\) from \(x = -a\) to \(x = a\) for even functions is \(2\int_0^a (y_{\text{upper}} - y_{\text{lower}})\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the points of intersection:&lt;br/&gt;\(|x| = -|x| + 2 \implies 2|x| = 2 \implies |x| = 1 \implies x = \pm 1\).&lt;br/&gt;For \(x \in [-1, 1]\), \(-|x| + 2 \geq |x|\).&lt;br/&gt;Using symmetry about the \(y\)-axis (for \(x \geq 0\), \(|x| = x\)):&lt;br/&gt;\(\text{Area} = 2\int_0^1 \bigl((-x + 2) - x\bigr)\,dx = 2\int_0^1 (2 - 2x)\,dx\)&lt;br/&gt;\(= 2\left[2x - x^2\right]_0^1 = 2(2 - 1) = 2\text{ sq. units}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Geometrically, the region is a square with vertices \((0, 0), (1, 1), (0, 2), (-1, 1)\) and diagonals of length \(2\) along \(x = 0\) and \(y = 1\), so its area is \(\frac{1}{2} \times 2 \times 2 = 2\text{ sq. units}\). Thus, the area is 2 sq. units.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;ক্ষেত্রটি \(y = |x|\) এবং \(y = -|x| + 2\) রেখা দুটি দ্বারা সীমাবদ্ধ।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;উভয় অপেক্ষকই যুগ্ম হওয়ায় সীমাবদ্ধ অঞ্চলটি \(y\)-অক্ষের সাপেক্ষে প্রতিসম।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;যুগ্ম অপেক্ষকের জন্য \(x = -a\) থেকে \(x = a\) পর্যন্ত মধ্যবর্তী ক্ষেত্রফল \(= 2\int_0^a (y_{\text{upper}} - y_{\text{lower}})\,dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;ছেদবিন্দু নির্ণয় করে পাই:&lt;br/&gt;\(|x| = -|x| + 2 \implies 2|x| = 2 \implies |x| = 1 \implies x = \pm 1\)।&lt;br/&gt;\(x \in [-1, 1]\)-এ \(-|x| + 2 \geq |x|\)।&lt;br/&gt;\(y\)-অক্ষের প্রতিসাম্য ব্যবহার করে (\(x \geq 0\)-এ \(|x| = x\)):&lt;br/&gt;\(\text{ক্ষেত্রফল} = 2\int_0^1 \bigl((-x + 2) - x\bigr)\,dx = 2\int_0^1 (2 - 2x)\,dx = 2\left[2x - x^2\right]_0^1 = 2\text{ বর্গ একক}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;জ্যামিতিকভাবে এটি \((0, 0), (1, 1), (0, 2), (-1, 1)\) শীর্ষবিন্দুবিশিষ্ট একটি বর্গক্ষেত্র যার কর্ণদ্বয়ের দৈর্ঘ্য \(2\), ফলে ক্ষেত্রফল \(\frac{1}{2} \times 2 \times 2 = 2\) বর্গ একক। অতএব, নির্ণেয় ক্ষেত্রফল 2 বর্গ একক।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;4 sq. units&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;3 sq. units&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;2 sq. units&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;1 sq. units&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q52 - Progression of divisor counts of integers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(d(n)\) denote the number of divisors of \(n\) including 1 and itself. Then \(d(225)\), \(d(1125)\) and \(d(640)\) are&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(d(n)\) হল \(n\) -এর উৎপাদকের সংখ্যা (1 এবং \(n\) সমেত)। তবে \(d(225)\), \(d(1125)\) এবং \(d(640)\) সংখ্যাগুলি&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(d(n)\) denotes the total number of positive divisors of \(n\) (including \(1\) and \(n\)). We need to classify the progression formed by \(d(225)\), \(d(1125)\), and \(d(640)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the unique prime factorization of positive integers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}\) where \(p_i\) are distinct primes, then \(d(n) = (a_1 + 1)(a_2 + 1)\cdots(a_k + 1)\). Three numbers \(x, y, z\) are in GP if \(y^2 = xz\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Factorize each integer into primes:&lt;br/&gt;1. \(225 = 9 \times 25 = 3^2 \times 5^2 \implies d(225) = (2 + 1)(2 + 1) = 3 \times 3 = 9\).&lt;br/&gt;2. \(1125 = 9 \times 125 = 3^2 \times 5^3 \implies d(1125) = (2 + 1)(3 + 1) = 3 \times 4 = 12\).&lt;br/&gt;3. \(640 = 128 \times 5 = 2^7 \times 5^1 \implies d(640) = (7 + 1)(1 + 1) = 8 \times 2 = 16\).&lt;br/&gt;Checking the relation among \(9, 12, 16\):&lt;br/&gt;\(12^2 = 144\) and \(9 \times 16 = 144\), so \(12^2 = 9 \times 16\) (with common ratio \(\frac{12}{9} = \frac{16}{12} = \frac{4}{3}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the ratio between consecutive terms is constant (\(\frac{4}{3}\)), the three numbers \(9, 12, 16\) are in GP.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(d(n)\) হলো \(1\) এবং \(n\) সমেত \(n\)-এর মোট ধনাত্মক উৎপাদকের সংখ্যা। \(d(225)\), \(d(1125)\) এবং \(d(640)\) সংখ্যা তিনটি কোন প্রগতিতে আছে তা নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ধনাত্মক পূর্ণসংখ্যার মৌলিক উৎপাদকে বিশ্লেষণ পদ্ধতি ব্যবহার করা হলো।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}\) হলে \(d(n) = (a_1 + 1)(a_2 + 1)\cdots(a_k + 1)\)। তিনটি সংখ্যা \(x, y, z\) গুণোত্তর প্রগতিতে (GP) থাকে যদি \(y^2 = xz\) হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;প্রতিটি সংখ্যাকে মৌলিক উৎপাদকে বিশ্লেষণ করে পাই:&lt;br/&gt;১. \(225 = 3^2 \times 5^2 \implies d(225) = (2 + 1)(2 + 1) = 9\)।&lt;br/&gt;২. \(1125 = 3^2 \times 5^3 \implies d(1125) = (2 + 1)(3 + 1) = 12\)।&lt;br/&gt;৩. \(640 = 2^7 \times 5^1 \implies d(640) = (7 + 1)(1 + 1) = 16\)।&lt;br/&gt;\(9, 12, 16\)-এর মধ্যে সম্পর্ক যাচাই করে পাই:&lt;br/&gt;\(12^2 = 144 = 9 \times 16\) (সাধারণ অনুপাত \(\frac{4}{3}\))।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;পরপর পদগুলোর অনুপাত ধ্রুবক (\(\frac{4}{3}\)) হওয়ায় সংখ্যা তিনটি গুণোত্তর প্রগতিতে (GP) থাকবে।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;in AP&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;in HP&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;in GP&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;consecutive integers&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q53 - Condition for real solution of inverse sine equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The trigonometric equation \(\sin^{-1} x = 2\sin^{-1} 2a\) has a real solution if&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\sin^{-1} x = 2\sin^{-1} 2a\) সমীকরণের বাস্তব বীজ থাকবে যদি&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The equation \(\sin^{-1} x = 2\sin^{-1}(2a)\) must have a real solution \(x \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the principal domain \([-1, 1]\) and principal range \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) of the \(\sin^{-1}\) function.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(\sin^{-1} u\) to be defined, \(|u| \leq 1\), and its output lies in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). An equation \(\sin^{-1} x = \theta\) has a real solution \(x \in [-1, 1]\) if and only if \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. For \(\sin^{-1}(2a)\) to be real-valued: \(|2a| \leq 1 \implies |a| \leq \frac{1}{2}\).&lt;br/&gt;2. For \(\sin^{-1} x = 2\sin^{-1}(2a)\) to have a solution \(x \in [-1, 1]\), the right-hand side must lie in the range of \(\sin^{-1} x\):&lt;br/&gt;\(-\frac{\pi}{2} \leq 2\sin^{-1}(2a) \leq \frac{\pi}{2}\)&lt;br/&gt;\(\implies -\frac{\pi}{4} \leq \sin^{-1}(2a) \leq \frac{\pi}{4}\).&lt;br/&gt;Since \(\sin\) is strictly increasing on \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), taking the sine of all parts gives:&lt;br/&gt;\(-\frac{1}{\sqrt{2}} \leq 2a \leq \frac{1}{\sqrt{2}} \implies |2a| \leq \frac{1}{\sqrt{2}} \implies |a| \leq \frac{1}{2\sqrt{2}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(\frac{1}{2\sqrt{2}} &lt; \frac{1}{2}\), so \(|a| \leq \frac{1}{2\sqrt{2}}\) automatically satisfies the domain condition \(|a| \leq \frac{1}{2}\). For \(a = \frac{1}{2\sqrt{2}}\), \(2\sin^{-1}\left(\frac{1}{\sqrt{2}}\right) = \frac{\pi}{2} = \sin^{-1}(1)\). Thus, the condition is \(|a| \leq \frac{1}{2\sqrt{2}}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(\sin^{-1} x = 2\sin^{-1}(2a)\) সমীকরণটির একটি বাস্তব সমাধান \(x \in \mathbb{R}\) থাকতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(\sin^{-1}\) অপেক্ষকের মুখ্য ডোমেইন \([-1, 1]\) এবং মুখ্য প্রসার \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) ব্যবহার করা হলো।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(\sin^{-1} u\) সংজ্ঞায়িত হওয়ার শর্ত \(|u| \leq 1\)। \(\sin^{-1} x = \theta\) সমীকরণের বাস্তব সমাধান \(x \in [-1, 1]\) থাকবে যদি এবং কেবল যদি \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;১. \(\sin^{-1}(2a)\) বাস্তব হওয়ার শর্ত: \(|2a| \leq 1 \implies |a| \leq \frac{1}{2}\)।&lt;br/&gt;২. সমীকরণটির বাস্তব বীজ থাকার জন্য ডানপক্ষকে \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) অন্তরালে থাকতে হবে:&lt;br/&gt;\(-\frac{\pi}{2} \leq 2\sin^{-1}(2a) \leq \frac{\pi}{2} \implies -\frac{\pi}{4} \leq \sin^{-1}(2a) \leq \frac{\pi}{4}\)।&lt;br/&gt;যেহেতু \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)-এ \(\sin\) বর্ধিষ্ণু, তাই:&lt;br/&gt;\(-\frac{1}{\sqrt{2}} \leq 2a \leq \frac{1}{\sqrt{2}} \implies |a| \leq \frac{1}{2\sqrt{2}}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(\frac{1}{2\sqrt{2}} &lt; \frac{1}{2}\), তাই \(|a| \leq \frac{1}{2\sqrt{2}}\) হলে উভয় শর্তই সিদ্ধ হয়। অতএব, নির্ণেয় শর্ত হলো \(|a| \leq \frac{1}{2\sqrt{2}}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(|a| &gt; \frac{1}{\sqrt{2}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{2\sqrt{2}} &lt; |a| &lt; \frac{1}{\sqrt{2}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(|a| &gt; \frac{1}{2\sqrt{2}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(|a| \leq \frac{1}{2\sqrt{2}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q54 - Product of all roots of quartic with complex roots</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(2 + i\) and \(\sqrt{5} - 2i\) are the roots of the equation \((x^2 + ax + b)(x^2 + cx + d) = 0\), where \(a, b, c, d\) are real constants, then product of all roots of the equation is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\((x^2 + ax + b)(x^2 + cx + d) = 0\) সমীকরণে \(a, b, c, d\) বাস্তব ধ্রুবক। যদি এই সমীকরণে \(2 + i\), \(\sqrt{5} - 2i\) দুটি বীজ হয়, তবে ঐ সমীকরণের সমুদয় বীজগুলির গুণফল হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The equation \((x^2 + ax + b)(x^2 + cx + d) = 0\) has real constants \(a, b, c, d\), and two of its roots are \(2 + i\) and \(\sqrt{5} - 2i\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a, b, c, d \in \mathbb{R}\), each quadratic factor has real coefficients.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Complex roots of a polynomial equation with real coefficients occur in conjugate pairs: if \(\alpha + i\beta\) (\(\beta \neq 0\)) is a root, then \(\alpha - i\beta\) is also a root of the same quadratic factor.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(2 + i\) is a root of one quadratic factor with real coefficients, its conjugate \(2 - i\) must also be a root of that factor.&lt;br/&gt;Similarly, since \(\sqrt{5} - 2i\) is a root of the other quadratic factor (as its real and imaginary parts differ from \(2 \pm i\)), its conjugate \(\sqrt{5} + 2i\) must also be a root.&lt;br/&gt;Therefore, the four roots of the equation are \(2 + i\), \(2 - i\), \(\sqrt{5} - 2i\), and \(\sqrt{5} + 2i\).&lt;br/&gt;Their product is:&lt;br/&gt;\((2 + i)(2 - i)(\sqrt{5} - 2i)(\sqrt{5} + 2i) = \bigl(2^2 - i^2\bigr)\bigl((\sqrt{5})^2 - (2i)^2\bigr)\)&lt;br/&gt;\(= (4 + 1)(5 + 4) = 5 \times 9 = 45\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Here \(b = (2+i)(2-i) = 5\) and \(d = (\sqrt{5}-2i)(\sqrt{5}+2i) = 9\), so the product of all four roots is \(bd = 5 \times 9 = 45\). Thus, the product of all roots is 45.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\((x^2 + ax + b)(x^2 + cx + d) = 0\) সমীকরণে \(a, b, c, d\) বাস্তব ধ্রুবক এবং \(2 + i\) ও \(\sqrt{5} - 2i\) হলো এর দুটি বীজ।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(a, b, c, d \in \mathbb{R}\) হওয়ায় প্রতিটি দ্বিঘাত উৎপাদকের সহগ বাস্তব।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;বাস্তব সহগবিশিষ্ট বহুপদী সমীকরণের জটিল বীজ সর্বদা অনুবন্ধী (conjugate) জোড়ায় থাকে: \(\alpha + i\beta\) (\(\beta \neq 0\)) একটি বীজ হলে \(\alpha - i\beta\)-ও একটি বীজ হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;বাস্তব সহগ থাকায় \(2 + i\)-এর অনুবন্ধী \(2 - i\) এবং \(\sqrt{5} - 2i\)-এর অনুবন্ধী \(\sqrt{5} + 2i\) এই সমীকরণের অপর দুটি বীজ হবে।&lt;br/&gt;সুতরাং চারটি বীজের গুণফল:&lt;br/&gt;\((2 + i)(2 - i)(\sqrt{5} - 2i)(\sqrt{5} + 2i) = (4 + 1)(5 + 4) = 5 \times 9 = 45\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;এখানে \(b = 5\) এবং \(d = 9\), ফলে সব বীজের গুণফল \(bd = 45\)। অতএব, নির্ণেয় গুণফল 45।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;40&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(9\sqrt{5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;45&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;35&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q55 - Remainder of polynomial divided by quadratic factor</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P(x)\) be a polynomial, which when divided by \(x - 3\) and \(x - 5\) leaves remainders 10 and 6 respectively. If the polynomial is divided by \((x - 3)(x - 5)\) then the remainder is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(P(x)\) একটি বহুপদ রাশি (polynomial) যাকে \(x - 3\) এবং \(x - 5\) দিয়ে ভাগ করলে ভাগশেষ যথাক্রমে 10 এবং 6 হয়। \(P(x)\) -কে \((x - 3)(x - 5)\) দিয়ে ভাগ করলে ভাগশেষ হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P(x)\) is a polynomial leaving remainder \(10\) when divided by \(x - 3\) and remainder \(6\) when divided by \(x - 5\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;By the Division Algorithm for polynomials, dividing \(P(x)\) by a degree-\(2\) polynomial \((x - 3)(x - 5)\) yields a remainder \(R(x)\) of degree at most \(1\), so we write \(R(x) = ax + b\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Remainder Theorem, \(P(3) = 10\) and \(P(5) = 6\). Also, \(P(x) = (x - 3)(x - 5)Q(x) + (ax + b)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(x = 3\) and \(x = 5\) into \(P(x) = (x - 3)(x - 5)Q(x) + ax + b\):&lt;br/&gt;For \(x = 3\): \(P(3) = 0 + 3a + b = 10 \implies 3a + b = 10\).&lt;br/&gt;For \(x = 5\): \(P(5) = 0 + 5a + b = 6 \implies 5a + b = 6\).&lt;br/&gt;Subtracting the first equation from the second:&lt;br/&gt;\((5a + b) - (3a + b) = 6 - 10 \implies 2a = -4 \implies a = -2\).&lt;br/&gt;Substituting \(a = -2\) into \(3a + b = 10\):&lt;br/&gt;\(3(-2) + b = 10 \implies b = 16\).&lt;br/&gt;Therefore, the remainder is \(R(x) = -2x + 16\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 3\), \(-2(3) + 16 = 10\); at \(x = 5\), \(-2(5) + 16 = 6\). Both remainder conditions are satisfied. Thus, the remainder is \(-2x + 16\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(P(x)\) বহুপদ রাশিকে \(x - 3\) এবং \(x - 5\) দ্বারা ভাগ করলে ভাগশেষ যথাক্রমে \(10\) এবং \(6\) থাকে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;২ মাত্রার বহুপদ রাশি \((x - 3)(x - 5)\) দিয়ে ভাগ করলে ভাগশেষ \(R(x)\)-এর মাত্রা অনূর্ধ্ব \(1\) হবে, তাই ধরি \(R(x) = ax + b\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;ভাগশেষ উপপাদ্য অনুযায়ী \(P(3) = 10\) এবং \(P(5) = 6\)। এবং \(P(x) = (x - 3)(x - 5)Q(x) + (ax + b)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(x = 3\) এবং \(x = 5\) বসিয়ে পাই:&lt;br/&gt;\(3a + b = 10\) এবং \(5a + b = 6\)।&lt;br/&gt;দ্বিতীয় সমীকরণ থেকে প্রথম সমীকরণ বিয়োগ করে পাই:&lt;br/&gt;\(2a = -4 \implies a = -2\)।&lt;br/&gt;\(3a + b = 10\)-এ \(a = -2\) বসিয়ে পাই:&lt;br/&gt;\(-6 + b = 10 \implies b = 16\)।&lt;br/&gt;অতএব, ভাগশেষ \(R(x) = -2x + 16\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(x = 3\)-এ \(-2(3) + 16 = 10\) এবং \(x = 5\)-এ \(-2(5) + 16 = 6\)। অতএব, নির্ণেয় ভাগশেষ \(-2x + 16\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(-2x + 16\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;16&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2x - 16\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;60&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:polynomials</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q56 - Integrating factor of reducible linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The integrating factor of the differential equation&lt;/p&gt;&lt;p&gt;\[\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0 \text{ is}\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\[\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0\]&lt;/p&gt;&lt;p&gt;অন্তরকল সমীকরণের সমাকল গুণক (integrating factor) হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + y^2 &gt; 0\) for all \(y \in \mathbb{R}\), we can divide the equation by \(1 + y^2\) and substitute \(u = \tan^{-1} y\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear differential equation \(\frac{du}{dx} + P(x)u = Q(x)\), the integrating factor is \(\text{I.F.} = e^{\int P(x)\,dx}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Divide both sides by \(1 + y^2\):&lt;br/&gt;\(\frac{1}{1 + y^2}\frac{dy}{dx} + 3x^2 \tan^{-1} y - x^3 = 0 \implies \frac{1}{1 + y^2}\frac{dy}{dx} + 3x^2 \tan^{-1} y = x^3\).&lt;br/&gt;Let \(u = \tan^{-1} y\). Differentiating with respect to \(x\) gives \(\frac{du}{dx} = \frac{1}{1 + y^2}\frac{dy}{dx}\).&lt;br/&gt;Substituting into the equation:&lt;br/&gt;\(\frac{du}{dx} + (3x^2)u = x^3\).&lt;br/&gt;This is a linear first-order differential equation in \(u\) with \(P(x) = 3x^2\).&lt;br/&gt;Therefore, the integrating factor is:&lt;br/&gt;\(\text{I.F.} = e^{\int 3x^2\,dx} = e^{x^3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Multiplying \(\frac{du}{dx} + 3x^2 u = x^3\) by \(e^{x^3}\) gives \(\frac{d}{dx}(u e^{x^3}) = x^3 e^{x^3}\), an exact derivative. Thus, the integrating factor is \(e^{x^3}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;প্রদত্ত প্রথম ক্রমের অবকল সমীকরণ হলো \(\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সকল বাস্তব \(y\)-এর জন্য \(1 + y^2 &gt; 0\) হওয়ায় সমীকরণটিকে \(1 + y^2\) দিয়ে ভাগ করে \(u = \tan^{-1} y\) প্রতিস্থাপন করা হলো।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(\frac{du}{dx} + P(x)u = Q(x)\) আকারের রৈখিক অবকল সমীকরণের সমাকল গুণক \(\text{I.F.} = e^{\int P(x)\,dx}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;উভয় পক্ষকে \(1 + y^2\) দ্বারা ভাগ করে পাই:&lt;br/&gt;\(\frac{1}{1 + y^2}\frac{dy}{dx} + 3x^2 \tan^{-1} y = x^3\)।&lt;br/&gt;\(u = \tan^{-1} y\) ধরলে \(\frac{du}{dx} = \frac{1}{1 + y^2}\frac{dy}{dx}\), ফলে সমীকরণটি হয়:&lt;br/&gt;\(\frac{du}{dx} + (3x^2)u = x^3\)।&lt;br/&gt;এখানে \(P(x) = 3x^2\), সুতরাং সমাকল গুণক:&lt;br/&gt;\(\text{I.F.} = e^{\int 3x^2\,dx} = e^{x^3}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(e^{x^3}\) দ্বারা গুণ করলে বামপক্ষ \(\frac{d}{dx}(u e^{x^3})\) রূপে পূর্ণ অবকলজ হয়। অতএব, নির্ণেয় সমাকল গুণক \(e^{x^3}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(e^{x^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(e^{x^3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(e^{3x^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(e^{3x^3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q57 - Second-order differential equation satisfied by damped cosine</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(y = e^{-x} \cos 2x\) then which of the following differential equations is satisfied?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(y = e^{-x} \cos 2x\) নীচের কোন সমীকরণকে সিদ্ধ করে ?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the function \(y = e^{-x}\cos 2x\) and need to find the second-order linear differential equation it satisfies.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(y\) is twice differentiable for all \(x \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the product rule for differentiation: \((uv)' = u'v + uv'\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiate \(y = e^{-x}\cos 2x\) with respect to \(x\):&lt;br/&gt;\(\frac{dy}{dx} = -e^{-x}\cos 2x - 2e^{-x}\sin 2x = -y - 2e^{-x}\sin 2x\).&lt;br/&gt;Hence, \(2e^{-x}\sin 2x = -\left(\frac{dy}{dx} + y\right)\).&lt;br/&gt;Differentiate \(\frac{dy}{dx}\) again with respect to \(x\):&lt;br/&gt;\(\frac{d^2y}{dx^2} = -\frac{dy}{dx} - 2\left(-e^{-x}\sin 2x + 2e^{-x}\cos 2x\right)\)&lt;br/&gt;\(= -\frac{dy}{dx} + 2e^{-x}\sin 2x - 4e^{-x}\cos 2x\).&lt;br/&gt;Substitute \(2e^{-x}\sin 2x = -\left(\frac{dy}{dx} + y\right)\) and \(e^{-x}\cos 2x = y\):&lt;br/&gt;\(\frac{d^2y}{dx^2} = -\frac{dy}{dx} - \left(\frac{dy}{dx} + y\right) - 4y = -2\frac{dy}{dx} - 5y\).&lt;br/&gt;Rearranging gives:&lt;br/&gt;\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The characteristic equation of \(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\) is \(r^2 + 2r + 5 = 0\), whose roots are \(r = -1 \pm 2i\), corresponding to the solution \(e^{-x}\cos 2x\). Thus, the satisfied differential equation is \(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্ত&lt;/strong&gt;&lt;br/&gt;\(y = e^{-x}\cos 2x\) অপেক্ষকটি কোন দ্বিতীয় ক্রমের অবকল সমীকরণকে সিদ্ধ করে তা নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সকল \(x \in \mathbb{R}\)-এর জন্য \(y\) দুইবার অবকলনযোগ্য।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;গুণফলের অবকলন সূত্র \((uv)' = u'v + uv'\) ব্যবহার করা হলো।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(y = e^{-x}\cos 2x\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই:&lt;br/&gt;\(\frac{dy}{dx} = -e^{-x}\cos 2x - 2e^{-x}\sin 2x = -y - 2e^{-x}\sin 2x\)।&lt;br/&gt;সুতরাং \(2e^{-x}\sin 2x = -\left(\frac{dy}{dx} + y\right)\)।&lt;br/&gt;পুনরায় \(x\)-এর সাপেক্ষে অবকলন করে পাই:&lt;br/&gt;\(\frac{d^2y}{dx^2} = -\frac{dy}{dx} + 2e^{-x}\sin 2x - 4e^{-x}\cos 2x\)&lt;br/&gt;\(= -\frac{dy}{dx} - \left(\frac{dy}{dx} + y\right) - 4y = -2\frac{dy}{dx} - 5y\)।&lt;br/&gt;পক্ষান্তর করে পাই:&lt;br/&gt;\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)-এর সহায়ক সমীকরণ \(r^2 + 2r + 5 = 0\)-এর বীজ \(r = -1 \pm 2i\), যা \(e^{-x}\cos 2x\) সমাধান নির্দেশ করে। অতএব, নির্ণেয় সমীকরণ হলো \(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{d^2y}{dx^2} + 5\frac{dy}{dx} + 2y = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{d^2y}{dx^2} - 5\frac{dy}{dx} - 2y = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} - 5y = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+</quiz>

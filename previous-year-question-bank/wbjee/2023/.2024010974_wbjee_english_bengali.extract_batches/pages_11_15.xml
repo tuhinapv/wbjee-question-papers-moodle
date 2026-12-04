@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q24 - Limit of difference quotient using derivatives</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(f(x)\) is a differentiable function and given \(f'(2) = 6\) and \(f'(1) = 4\), then</p><p>\[L = \lim_{h \rightarrow 0} \frac{f(2 + 2h + h^2) - f(2)}{f(1 + h - h^2) - f(1)}\]</p><hr/><p>\(f(x)\) একটি অবকলন যোগ্য অপেক্ষক এবং \(f'(2) = 6\), \(f'(1) = 4\) দেওয়া আছে।</p><p>\[\text{সেক্ষেত্রে, } L = \lim_{h \rightarrow 0} \frac{f(2 + 2h + h^2) - f(2)}{f(1 + h - h^2) - f(1)}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) is differentiable with \(f'(2) = 6\) and \(f'(1) = 4\). We need to evaluate \(L = \lim_{h \to 0} \frac{f(2 + 2h + h^2) - f(2)}{f(1 + h - h^2) - f(1)}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(h \neq 0\) sufficiently close to \(0\), \(2h + h^2 \neq 0\) and \(h - h^2 \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Definition of derivative: \(\lim_{u \to 0} \frac{f(a + u) - f(a)}{u} = f'(a)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the numerator and denominator by multiplying and dividing by \(2h + h^2\) and \(h - h^2\), respectively:<br/>\[L = \lim_{h \to 0} \frac{\frac{f(2 + (2h + h^2)) - f(2)}{2h + h^2} \cdot (2h + h^2)}{\frac{f(1 + (h - h^2)) - f(1)}{h - h^2} \cdot (h - h^2)} = \lim_{h \to 0} \left( \frac{\frac{f(2 + 2h + h^2) - f(2)}{2h + h^2}}{\frac{f(1 + h - h^2) - f(1)}{h - h^2}} \cdot \frac{2 + h}{1 - h} \right)\]<br/>As \(h \to 0\), \(2h + h^2 \to 0\) and \(h - h^2 \to 0\), so:<br/>\[L = \frac{f'(2)}{f'(1)} \cdot \frac{2}{1} = \frac{6}{4} \cdot 2 = 3\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using L'Hôpital's rule directly with respect to \(h\) also gives \(\lim_{h \to 0} \frac{f'(2 + 2h + h^2)(2 + 2h)}{f'(1 + h - h^2)(1 - 2h)} = \frac{6 \cdot 2}{4 \cdot 1} = 3\). Thus, \(L\) is equal to \(3\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(f(x)\) একটি অবকলনযোগ্য অপেক্ষক যেখানে \(f'(2) = 6\) এবং \(f'(1) = 4\)। আমাদের \(L = \lim_{h \to 0} \frac{f(2 + 2h + h^2) - f(2)}{f(1 + h - h^2) - f(1)}\) নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(0\)-এর নিকটবর্তী \(h \neq 0\)-এর জন্য \(2h + h^2 \neq 0\) এবং \(h - h^2 \neq 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অন্তরকলজের সংজ্ঞা: \(\lim_{u \to 0} \frac{f(a + u) - f(a)}{u} = f'(a)\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>লব ও হরকে যথাক্রমে \((2h + h^2)\) ও \((h - h^2)\) দ্বারা গুণ ও ভাগ করে পাই:<br/>\[L = \lim_{h \to 0} \frac{\frac{f(2 + (2h + h^2)) - f(2)}{2h + h^2} \cdot (2h + h^2)}{\frac{f(1 + (h - h^2)) - f(1)}{h - h^2} \cdot (h - h^2)} = \lim_{h \to 0} \left( \frac{\frac{f(2 + 2h + h^2) - f(2)}{2h + h^2}}{\frac{f(1 + h - h^2) - f(1)}{h - h^2}} \cdot \frac{2 + h}{1 - h} \right)\]<br/>\(h \to 0\) হলে \(2h + h^2 \to 0\) এবং \(h - h^2 \to 0\), তাই:<br/>\[L = \frac{f'(2)}{f'(1)} \cdot \frac{2}{1} = \frac{6}{4} \cdot 2 = 3\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>এল'হসপিটাল নিয়ম প্রয়োগ করেও পাই \(\frac{f'(2) \cdot 2}{f'(1) \cdot 1} = \frac{12}{4} = 3\)। অতএব, \(L\)-এর মান \(3\)-এর সঙ্গে সমান।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>equal to \(-3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>equal to \(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>equal to \(3/2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q25 - Second order differential equation from inverse cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\cos^{-1}\left(\frac{y}{b}\right) = \log_e\left(\frac{x}{n}\right)^n\), then \(Ay_2 + By_1 + Cy = 0\) is possible for</p><p>where \(y_2 = \frac{d^2y}{dx^2},\ y_1 = \frac{dy}{dx}\)</p><hr/><p>মনে কর, \(\cos^{-1}\left(\frac{y}{b}\right) = \log_e\left(\frac{x}{n}\right)^n\)। সেক্ষেত্রে \(Ay_2 + By_1 + Cy = 0\) সম্ভব যখন</p><p>যেখানে \(y_2 = \frac{d^2y}{dx^2},\ y_1 = \frac{dy}{dx}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\cos^{-1}\left(\frac{y}{b}\right) = \log_e\left(\frac{x}{n}\right)^n\), where \(y_1 = \frac{dy}{dx}\) and \(y_2 = \frac{d^2y}{dx^2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x > 0, n > 0, b \neq 0\), and \(|y| < b\) so that the inverse cosine and logarithm are differentiable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\frac{d}{du}(\cos^{-1} u) = -\frac{1}{\sqrt{1 - u^2}}\).<br/>2. \(\log_e\left(\frac{x}{n}\right)^n = n(\log_e x - \log_e n)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(\cos^{-1}\left(\frac{y}{b}\right) = n(\log_e x - \log_e n)\) with respect to \(x\):<br/>\[-\frac{1}{\sqrt{1 - \frac{y^2}{b^2}}} \cdot \frac{y_1}{b} = \frac{n}{x} \implies -\frac{y_1}{\sqrt{b^2 - y^2}} = \frac{n}{x} \implies xy_1 = -n\sqrt{b^2 - y^2}\]<br/>Square both sides:<br/>\[x^2 y_1^2 = n^2(b^2 - y^2)\]<br/>Differentiate again with respect to \(x\):<br/>\[2x y_1^2 + 2x^2 y_1 y_2 = -2n^2 y y_1\]<br/>Dividing both sides by \(2y_1\) (for \(y_1 \neq 0\)):<br/>\[x^2 y_2 + x y_1 + n^2 y = 0\]<br/>Comparing with \(Ay_2 + By_1 + Cy = 0\), we get \(A = x^2, B = x, C = n^2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(y = b\cos(n\ln(x/n))\) directly into \(x^2 y_2 + xy_1 + n^2 y = 0\) confirms it is identically zero. Thus, \(A = x^2, B = x, C = n^2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(\cos^{-1}\left(\frac{y}{b}\right) = \log_e\left(\frac{x}{n}\right)^n\), যেখানে \(y_1 = \frac{dy}{dx}\) এবং \(y_2 = \frac{d^2y}{dx^2}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(x > 0, n > 0, b \neq 0\) এবং \(|y| < b\), যাতে অপেক্ষকগুলি অবকলনযোগ্য হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{d}{du}(\cos^{-1} u) = -\frac{1}{\sqrt{1 - u^2}}\)।<br/>২. \(\log_e\left(\frac{x}{n}\right)^n = n(\log_e x - \log_e n)\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\cos^{-1}\left(\frac{y}{b}\right) = n(\log_e x - \log_e n)\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[-\frac{1}{\sqrt{1 - \frac{y^2}{b^2}}} \cdot \frac{y_1}{b} = \frac{n}{x} \implies -\frac{y_1}{\sqrt{b^2 - y^2}} = \frac{n}{x} \implies xy_1 = -n\sqrt{b^2 - y^2}\]<br/>উভয় পক্ষকে বর্গ করে পাই:<br/>\[x^2 y_1^2 = n^2(b^2 - y^2)\]<br/>পুনরায় \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[2x y_1^2 + 2x^2 y_1 y_2 = -2n^2 y y_1\]<br/>\(2y_1 \neq 0\) দ্বারা ভাগ করে পাই:<br/>\[x^2 y_2 + x y_1 + n^2 y = 0\]<br/>\(Ay_2 + By_1 + Cy = 0\)-এর সাথে তুলনা করে পাই \(A = x^2, B = x, C = n^2\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y = b\cos(n\ln(x/n))\) সরাসরি বসালে \(x^2 y_2 + xy_1 + n^2 y = 0\) সিদ্ধ হয়। অতএব, \(A = x^2, B = x, C = n^2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = 2, B = x^2, C = n\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A = x^2, B = x, C = n^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = x, B = 2x, C = 3n + 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = x^2, B = 3x, C = 2n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q26 - Application of Mean Value Theorem on derivative bound</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [1, 3] \rightarrow \mathbb{R}\) be continuous and be derivable in \((1, 3)\) and \(f'(x) = [f(x)]^2 + 4\ \forall x \in (1, 3)\). Then</p><hr/><p>মনে কর, \(f: [1, 3] \rightarrow \mathbb{R}\) অপেক্ষকটি \([1, 3]\) অন্তরালে সন্তত ও \((1, 3)\) তে অবকলনক্ষেত্র অপেক্ষক। \(f'(x) = [f(x)]^2 + 4\) সকল \(x \in (1, 3)\)-এর জন্য। সেক্ষেত্রে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: [1, 3] \to \mathbb{R}\) is continuous on \([1, 3]\), differentiable on \((1, 3)\), and satisfies \(f'(x) = [f(x)]^2 + 4\) for all \(x \in (1, 3)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)\) is real-valued, \([f(x)]^2 \ge 0\) for all \(x \in (1, 3)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lagrange's Mean Value Theorem (LMVT): Since \(f\) is continuous on \([1, 3]\) and differentiable on \((1, 3)\), there exists \(c \in (1, 3)\) such that \(f'(c) = \frac{f(3) - f(1)}{3 - 1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>By LMVT, there exists \(c \in (1, 3)\) such that:<br/>\[\frac{f(3) - f(1)}{2} = f'(c) = [f(c)]^2 + 4\]<br/>Since \([f(c)]^2 \ge 0\), we have:<br/>\[\frac{f(3) - f(1)}{2} \ge 4 \implies f(3) - f(1) \ge 8\]<br/>Therefore, \(f(3) - f(1)\) cannot be \(5\) (nor \(3\) or \(4\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(3) - f(1) \ge 8 > 5\), the equality \(f(3) - f(1) = 5\) is impossible. Thus, \(f(3) - f(1) = 5\) does not hold.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(f: [1, 3] \to \mathbb{R}\) অপেক্ষকটি \([1, 3]\)-এ সন্তত, \((1, 3)\)-এ অবকলনযোগ্য এবং সকল \(x \in (1, 3)\)-এর জন্য \(f'(x) = [f(x)]^2 + 4\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>যেহেতু \(f(x)\) বাস্তব মানবিশিষ্ট, তাই সকল \(x \in (1, 3)\)-এর জন্য \([f(x)]^2 \ge 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ল্যাগ্রাঞ্জের মধ্যমান উপপাদ্য (LMVT): \(f\) যেহেতু \([1, 3]\)-এ সন্তত এবং \((1, 3)\)-এ অবকলনযোগ্য, তাই এমন একটি \(c \in (1, 3)\) থাকবে যাতে \(f'(c) = \frac{f(3) - f(1)}{3 - 1}\) হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>LMVT অনুযায়ী, এমন একটি \(c \in (1, 3)\) বিদ্যমান যে:<br/>\[\frac{f(3) - f(1)}{2} = f'(c) = [f(c)]^2 + 4\]<br/>যেহেতু \([f(c)]^2 \ge 0\), তাই:<br/>\[\frac{f(3) - f(1)}{2} \ge 4 \implies f(3) - f(1) \ge 8\]<br/>সুতরাং, \(f(3) - f(1)\)-এর মান \(5\) (বা \(3\), বা \(4\)) হতে পারে না।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(f(3) - f(1) \ge 8 > 5\), তাই \(f(3) - f(1) = 5\) যথার্থ নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(3) - f(1) = 5\) holds</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(3) - f(1) = 5\) does not hold</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(3) - f(1) = 3\) holds</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(3) - f(1) = 4\) holds</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q27 - Indefinite integral using partial fractions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{k} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\), then the value of \(k\) is</p><hr/><p>যদি \(\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{k} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\) হয়, তবে \(k\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{k} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x \notin \{-1, 2, 3\}\) so the integrand and logarithms are defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Partial fraction decomposition and \(\int \frac{dx}{x - a} = \log_e |x - a| + c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Decompose the integrand into partial fractions:<br/>\[\frac{1}{(x+1)(x-2)(x-3)} = \frac{A}{x+1} + \frac{B}{x-2} + \frac{C}{x-3}\]<br/>Find the constants using the cover-up method:<br/>- At \(x = -1\): \(A = \frac{1}{(-1 - 2)(-1 - 3)} = \frac{1}{12}\)<br/>- At \(x = 2\): \(B = \frac{1}{(2 + 1)(2 - 3)} = -\frac{1}{3} = -\frac{4}{12}\)<br/>- At \(x = 3\): \(C = \frac{1}{(3 + 1)(3 - 2)} = \frac{1}{4} = \frac{3}{12}\)<br/>Integrating term by term:<br/>\[\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{12} \left( \log_e|x+1| - 4\log_e|x-2| + 3\log_e|x-3| \right) + c\]<br/>\[= \frac{1}{12} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(\frac{1}{k} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\), we obtain \(k = 12\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{k} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(x \notin \{-1, 2, 3\}\) যাতে সমাকল্য এবং লগারিদম সংজ্ঞাত হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>আংশিক ভগ্নাংশে বিশ্লেষণ এবং \(\int \frac{dx}{x - a} = \log_e |x - a| + c\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>আংশিক ভগ্নাংশে বিশ্লেষণ করে পাই:<br/>\[\frac{1}{(x+1)(x-2)(x-3)} = \frac{A}{x+1} + \frac{B}{x-2} + \frac{C}{x-3}\]<br/>ধ্রুবকগুলির মান নির্ণয় করি:<br/>- \(x = -1\) বসিয়ে: \(A = \frac{1}{(-1 - 2)(-1 - 3)} = \frac{1}{12}\)<br/>- \(x = 2\) বসিয়ে: \(B = \frac{1}{(2 + 1)(2 - 3)} = -\frac{1}{3} = -\frac{4}{12}\)<br/>- \(x = 3\) বসিয়ে: \(C = \frac{1}{(3 + 1)(3 - 2)} = \frac{1}{4} = \frac{3}{12}\)<br/>সমাকলন করে পাই:<br/>\[\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{12} \left( \log_e|x+1| - 4\log_e|x-2| + 3\log_e|x-3| \right) + c\]<br/>\[= \frac{1}{12} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>তুলনা করে পাই \(k = 12\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:indefinite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q28 - Definite integral of greatest integer function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The expression \(\frac{\int_0^n [x]\,dx}{\int_0^n \{x\}\,dx}\), where \([x]\) and \(\{x\}\) are respectively integral and fractional part of \(x\) and \(n \in \mathbb{N}\), is equal to&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\frac{\int_0^n [x]\,dx}{\int_0^n \{x\}\,dx}\)-এর মান হবে (এখানে \([x]\) ও \(\{x\}\) বলিতে \(x\)-এর যথাক্রমে পূর্ণসংখ্যা মান ও অংশমান বুঝাইবে) এবং \(n \in \mathbb{N}\),&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;On each interval \([k,k+1)\), the integrals of \([x]\) and \(\{x\}\) are \(k\) and \(\frac12\), respectively. Their totals are \(\frac{n(n-1)}2\) and \(\frac n2\), so the ratio is \(n-1\), option D.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;প্রতি \([k,k+1)\) অন্তরালে \([x]\) ও \(\{x\}\)-এর সমাকল যথাক্রমে \(k\) ও \(\frac12\)। মোট সমাকল যথাক্রমে \(\frac{n(n-1)}2\) ও \(\frac n2\), তাই অনুপাত \(n-1\), উত্তর D।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{n-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{n}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(n\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(n-1\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q29 - Indefinite integral by parts with trigonometric function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(I = \int \frac{x^2 dx}{(x \sin x + \cos x)^2} = f(x) + \tan x + c\), then \(f(x)\) is</p><hr/><p>যদি \(I = \int \frac{x^2 dx}{(x \sin x + \cos x)^2} = f(x) + \tan x + c\) হয়, তবে \(f(x)\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I = \int \frac{x^2 dx}{(x \sin x + \cos x)^2} = f(x) + \tan x + c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\cos x \neq 0\) and \(x \sin x + \cos x \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\frac{d}{dx}(x\sin x + \cos x) = \sin x + x\cos x - \sin x = x\cos x\).<br/>2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the integrand as:<br/>\[I = \int \frac{x}{\cos x} \cdot \frac{x\cos x}{(x\sin x + \cos x)^2}\,dx\]<br/>Take \(u = \frac{x}{\cos x}\) and \(dv = \frac{x\cos x}{(x\sin x + \cos x)^2}\,dx\). Then:<br/>\[du = \frac{\cos x + x\sin x}{\cos^2 x}\,dx, \qquad v = -\frac{1}{x\sin x + \cos x}\]<br/>Applying integration by parts:<br/>\[I = -\frac{x}{\cos x(x\sin x + \cos x)} + \int \frac{x\sin x + \cos x}{\cos^2 x} \cdot \frac{1}{x\sin x + \cos x}\,dx\]<br/>\[I = \frac{-x}{\cos x(x\sin x + \cos x)} + \int \sec^2 x\,dx = \frac{-x}{\cos x(x\sin x + \cos x)} + \tan x + c\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(f(x) + \tan x + c\), we get \(f(x) = \frac{-x}{\cos x(x\sin x + \cos x)}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(I = \int \frac{x^2 dx}{(x \sin x + \cos x)^2} = f(x) + \tan x + c\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(\cos x \neq 0\) এবং \(x \sin x + \cos x \neq 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{d}{dx}(x\sin x + \cos x) = \sin x + x\cos x - \sin x = x\cos x\)।<br/>২. আংশিক সমাকলন: \(\int u\,dv = uv - \int v\,du\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমাকল্যটিকে সাজিয়ে লিখি:<br/>\[I = \int \frac{x}{\cos x} \cdot \frac{x\cos x}{(x\sin x + \cos x)^2}\,dx\]<br/>ধরি \(u = \frac{x}{\cos x}\) এবং \(dv = \frac{x\cos x}{(x\sin x + \cos x)^2}\,dx\)। তাহলে:<br/>\[du = \frac{\cos x + x\sin x}{\cos^2 x}\,dx, \qquad v = -\frac{1}{x\sin x + \cos x}\]<br/>আংশিক সমাকলন প্রয়োগ করে পাই:<br/>\[I = -\frac{x}{\cos x(x\sin x + \cos x)} + \int \frac{x\sin x + \cos x}{\cos^2 x} \cdot \frac{1}{x\sin x + \cos x}\,dx\]<br/>\[I = \frac{-x}{\cos x(x\sin x + \cos x)} + \int \sec^2 x\,dx = \frac{-x}{\cos x(x\sin x + \cos x)} + \tan x + c\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(f(x) + \tan x + c\)-এর সাথে তুলনা করে পাই \(f(x) = \frac{-x}{\cos x(x\sin x + \cos x)}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sin x}{x \sin x + \cos x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{(x \sin x + \cos x)^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{-x}{\cos x (x \sin x + \cos x)}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sin x (x \cos x + \sin x)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:indefinite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q30 - Progression of definite integrals of cosine powers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(I_n = \int_0^{\frac{\pi}{2}} \cos^n x \cos nx \, dx\), then \(I_1, I_2, I_3 \dots\) are in</p><hr/><p>যদি \(I_n = \int_0^{\frac{\pi}{2}} \cos^n x \cos nx \, dx\), তাহলে \(I_1, I_2, I_3 \dots\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I_n = \int_0^{\frac{\pi}{2}} \cos^n x \cos nx\,dx\) for \(n = 1, 2, 3, \dots\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use standard trigonometric identities and Wallis' integral formula on \([0, \frac{\pi}{2}]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos 2x = 2\cos^2 x - 1\) and \(\cos 3x = 4\cos^3 x - 3\cos x\).<br/>2. Wallis' formula for even \(2m\): \(\int_0^{\frac{\pi}{2}} \cos^{2m} x\,dx = \frac{(2m - 1)!!}{(2m)!!} \cdot \frac{\pi}{2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(I_1, I_2, I_3\):<br/>- For \(n = 1\):<br/>\[I_1 = \int_0^{\frac{\pi}{2}} \cos^2 x\,dx = \frac{1}{2} \cdot \frac{\pi}{2} = \frac{\pi}{4}\]<br/>- For \(n = 2\):<br/>\[I_2 = \int_0^{\frac{\pi}{2}} \cos^2 x(2\cos^2 x - 1)\,dx = 2\int_0^{\frac{\pi}{2}} \cos^4 x\,dx - \int_0^{\frac{\pi}{2}} \cos^2 x\,dx = 2\left(\frac{3\pi}{16}\right) - \frac{\pi}{4} = \frac{3\pi}{8} - \frac{2\pi}{8} = \frac{\pi}{8}\]<br/>- For \(n = 3\):<br/>\[I_3 = \int_0^{\frac{\pi}{2}} \cos^3 x(4\cos^3 x - 3\cos x)\,dx = 4\int_0^{\frac{\pi}{2}} \cos^6 x\,dx - 3\int_0^{\frac{\pi}{2}} \cos^4 x\,dx = 4\left(\frac{5\pi}{32}\right) - 3\left(\frac{3\pi}{16}\right) = \frac{5\pi}{8} - \frac{9\pi}{16} = \frac{\pi}{16}\]<br/>Observing the ratios: \(\frac{I_2}{I_1} = \frac{\pi/8}{\pi/4} = \frac{1}{2}\) and \(\frac{I_3}{I_2} = \frac{\pi/16}{\pi/8} = \frac{1}{2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>In general, \(I_n = \frac{\pi}{2^{n+1}}\), so each term is \(\frac{1}{2}\) times the previous term. Thus, \(I_1, I_2, I_3, \dots\) are in G.P.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(I_n = \int_0^{\frac{\pi}{2}} \cos^n x \cos nx\,dx\), যেখানে \(n = 1, 2, 3, \dots\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\([0, \frac{\pi}{2}]\) অন্তরালে ত্রিকোণমিতিক অভেদ এবং ওয়ালিসের সমাকলন সূত্র ব্যবহার করা হবে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\cos 2x = 2\cos^2 x - 1\) এবং \(\cos 3x = 4\cos^3 x - 3\cos x\)।<br/>২. জোড় ঘাতের জন্য ওয়ালিসের সূত্র: \(\int_0^{\frac{\pi}{2}} \cos^{2m} x\,dx = \frac{(2m - 1)!!}{(2m)!!} \cdot \frac{\pi}{2}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(I_1, I_2, I_3\)-এর মান নির্ণয় করি:<br/>- \(n = 1\)-এর জন্য:<br/>\[I_1 = \int_0^{\frac{\pi}{2}} \cos^2 x\,dx = \frac{1}{2} \cdot \frac{\pi}{2} = \frac{\pi}{4}\]<br/>- \(n = 2\)-এর জন্য:<br/>\[I_2 = \int_0^{\frac{\pi}{2}} \cos^2 x(2\cos^2 x - 1)\,dx = 2\int_0^{\frac{\pi}{2}} \cos^4 x\,dx - \int_0^{\frac{\pi}{2}} \cos^2 x\,dx = 2\left(\frac{3\pi}{16}\right) - \frac{\pi}{4} = \frac{\pi}{8}\]<br/>- \(n = 3\)-এর জন্য:<br/>\[I_3 = \int_0^{\frac{\pi}{2}} \cos^3 x(4\cos^3 x - 3\cos x)\,dx = 4\int_0^{\frac{\pi}{2}} \cos^6 x\,dx - 3\int_0^{\frac{\pi}{2}} \cos^4 x\,dx = 4\left(\frac{5\pi}{32}\right) - 3\left(\frac{3\pi}{16}\right) = \frac{\pi}{16}\]<br/>অনুপাতগুলি লক্ষ্য করি: \(\frac{I_2}{I_1} = \frac{1}{2}\) এবং \(\frac{I_3}{I_2} = \frac{1}{2}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সাধারণভাবে \(I_n = \frac{\pi}{2^{n+1}}\), যা একটি গুণোত্তর প্রগতি। অতএব, \(I_1, I_2, I_3, \dots\) গুণোত্তর প্রগতিতে (G.P.) থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>A.P.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>G.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>H.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no such relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q31 - Finding homogeneous differential equation from solution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = \frac{x}{\log_e |cx|}\) is the solution of the differential equation \(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\), then \(\phi\left(\frac{x}{y}\right)\) is given by</p><hr/><p>\(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\) অন্তরকল সমীকরণের সমাধান \(y = \frac{x}{\log_e |cx|}\) হলে, \(\phi\left(\frac{x}{y}\right)\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The general solution is \(y = \frac{x}{\log_e |cx|}\) and the differential equation is \(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x \neq 0, y \neq 0\), and \(c \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Quotient rule: \(\frac{d}{dx}\left(\frac{x}{y}\right) = \frac{y - x\frac{dy}{dx}}{y^2}\), and \(\frac{d}{dx}\log_e |cx| = \frac{1}{x}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Isolate the arbitrary constant \(c\) by rewriting the solution as:<br/>\[\frac{x}{y} = \log_e |cx|\]<br/>Differentiate both sides with respect to \(x\):<br/>\[\frac{y - x\frac{dy}{dx}}{y^2} = \frac{1}{x}\]<br/>Solve for \(\frac{dy}{dx}\):<br/>\[y - x\frac{dy}{dx} = \frac{y^2}{x} \implies x\frac{dy}{dx} = y - \frac{y^2}{x} \implies \frac{dy}{dx} = \frac{y}{x} - \frac{y^2}{x^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\), we obtain \(\phi\left(\frac{x}{y}\right) = -\frac{y^2}{x^2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সাধারণ সমাধানটি হল \(y = \frac{x}{\log_e |cx|}\) এবং অন্তরকল সমীকরণটি হল \(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(x \neq 0, y \neq 0\) এবং \(c \neq 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ভাগফলের অবকলন সূত্র: \(\frac{d}{dx}\left(\frac{x}{y}\right) = \frac{y - x\frac{dy}{dx}}{y^2}\) এবং \(\frac{d}{dx}\log_e |cx| = \frac{1}{x}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধ্রুবক \(c\)-কে আলাদা করতে সমীকরণটি সাজিয়ে লিখি:<br/>\[\frac{x}{y} = \log_e |cx|\]<br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[\frac{y - x\frac{dy}{dx}}{y^2} = \frac{1}{x}\]<br/>\(\frac{dy}{dx}\)-এর মান নির্ণয় করি:<br/>\[y - x\frac{dy}{dx} = \frac{y^2}{x} \implies x\frac{dy}{dx} = y - \frac{y^2}{x} \implies \frac{dy}{dx} = \frac{y}{x} - \frac{y^2}{x^2}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\)-এর সাথে তুলনা করে পাই \(\phi\left(\frac{x}{y}\right) = -\frac{y^2}{x^2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{y^2}{x^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{y^2}{x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x^2}{y^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{x^2}{y^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q32 - Upper bound for definite integral using comparison</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\int_0^{1/2} \frac{dx}{\sqrt{1-x^{2n}}}\) is \((n \in \mathbb{N})\)</p><hr/><p>\(\int_0^{1/2} \frac{dx}{\sqrt{1-x^{2n}}}\) \((n \in \mathbb{N})\)-এর মান</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The integral is \(I = \int_0^{1/2} \frac{dx}{\sqrt{1 - x^{2n}}}\), where \(n \in \mathbb{N}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \(0 \le x \le \frac{1}{2}\), we have \(0 \le x < 1\) and \(2n \ge 2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Comparison property of definite integrals: if \(f(x) \le g(x)\) on \([a, b]\), then \(\int_a^b f(x)\,dx \le \int_a^b g(x)\,dx\).<br/>2. \(\int \frac{dx}{\sqrt{1 - x^2}} = \sin^{-1} x + c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(0 \le x \le \frac{1}{2}\) and \(n \ge 1\), we have \(2n \ge 2\), so:<br/>\[x^{2n} \le x^2 \implies 1 - x^{2n} \ge 1 - x^2 > 0\]<br/>Taking square roots and reciprocals:<br/>\[\sqrt{1 - x^{2n}} \ge \sqrt{1 - x^2} \implies \frac{1}{\sqrt{1 - x^{2n}}} \le \frac{1}{\sqrt{1 - x^2}}\]<br/>Integrating from \(0\) to \(\frac{1}{2}\):<br/>\[\int_0^{1/2} \frac{dx}{\sqrt{1 - x^{2n}}} \le \int_0^{1/2} \frac{dx}{\sqrt{1 - x^2}} = \left[\sin^{-1} x\right]_0^{1/2} = \sin^{-1}\left(\frac{1}{2}\right) - \sin^{-1}(0) = \frac{\pi}{6}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), the integral equals \(\frac{\pi}{6}\); for \(n \ge 2\), it is strictly less than \(\frac{\pi}{6}\) (and greater than \(\frac{1}{2}\)). Thus, the value is less than or equal to \(\frac{\pi}{6}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত সমাকলনটি হল \(I = \int_0^{1/2} \frac{dx}{\sqrt{1 - x^{2n}}}\), যেখানে \(n \in \mathbb{N}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(0 \le x \le \frac{1}{2}\) অন্তরালে \(0 \le x < 1\) এবং \(2n \ge 2\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. নির্দিষ্ট সমাকলনের তুলনা ধর্ম: \([a, b]\) অন্তরালে \(f(x) \le g(x)\) হলে, \(\int_a^b f(x)\,dx \le \int_a^b g(x)\,dx\)।<br/>২. \(\int \frac{dx}{\sqrt{1 - x^2}} = \sin^{-1} x + c\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(0 \le x \le \frac{1}{2}\) এবং \(n \ge 1\)-এর জন্য \(2n \ge 2\), তাই:<br/>\[x^{2n} \le x^2 \implies 1 - x^{2n} \ge 1 - x^2 > 0\]<br/>বর্গমূল ও অনোন্যক নিয়ে পাই:<br/>\[\sqrt{1 - x^{2n}} \ge \sqrt{1 - x^2} \implies \frac{1}{\sqrt{1 - x^{2n}}} \le \frac{1}{\sqrt{1 - x^2}}\]<br/>\(0\) থেকে \(\frac{1}{2}\) পর্যন্ত সমাকলন করে পাই:<br/>\[\int_0^{1/2} \frac{dx}{\sqrt{1 - x^{2n}}} \le \int_0^{1/2} \frac{dx}{\sqrt{1 - x^2}} = \left[\sin^{-1} x\right]_0^{1/2} = \frac{\pi}{6}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\)-এর জন্য সমাকলনটির মান \(\frac{\pi}{6}\)-এর সমান এবং \(n \ge 2\)-এর জন্য \(\frac{\pi}{6}\)-এর চেয়ে ছোট। অতএব, মানটি \(\frac{\pi}{6}\)-এর চেয়ে ছোট বা সমান।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>less than or equal to \(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>greater than or equal to \(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>less than \(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>greater than \(\frac{\pi}{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q33 - Number of valid parameters k for exponential ODE solution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(y = e^{kx}\) satisfies \(\left(\frac{d^2y}{dx^2} + \frac{dy}{dx}\right)\left(\frac{dy}{dx} - y\right) = y\frac{dy}{dx}\). It is valid for</p><hr/><p>অপেক্ষক \(y = e^{kx}\), \(\left(\frac{d^2y}{dx^2} + \frac{dy}{dx}\right)\left(\frac{dy}{dx} - y\right) = y\frac{dy}{dx}\)-কে সিদ্ধ করে। এটি বৈধ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(y = e^{kx}\) satisfies \(\left(\frac{d^2y}{dx^2} + \frac{dy}{dx}\right)\left(\frac{dy}{dx} - y\right) = y\frac{dy}{dx}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(k\) is a real constant, and \(e^{kx} > 0\) for all \(x \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{d}{dx}(e^{kx}) = ke^{kx}\) and \(\frac{d^2}{dx^2}(e^{kx}) = k^2 e^{kx}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(y = e^{kx}\), \(\frac{dy}{dx} = ke^{kx}\), and \(\frac{d^2y}{dx^2} = k^2 e^{kx}\) into the differential equation:<br/>\[(k^2 e^{kx} + ke^{kx})(ke^{kx} - e^{kx}) = e^{kx}(ke^{kx})\]<br/>\[e^{2kx}(k^2 + k)(k - 1) = k e^{2kx}\]<br/>Since \(e^{2kx} \neq 0\), divide both sides by \(e^{2kx}\):<br/>\[k(k + 1)(k - 1) = k \implies k(k^2 - 1) - k = 0 \implies k(k^2 - 2) = 0\]<br/>Thus, \(k = 0, \sqrt{2}, -\sqrt{2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All three values \(k \in \{0, \sqrt{2}, -\sqrt{2}\}\) are distinct real numbers. Thus, it is valid for three distinct values of \(k\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(y = e^{kx}\) অপেক্ষকটি \(\left(\frac{d^2y}{dx^2} + \frac{dy}{dx}\right)\left(\frac{dy}{dx} - y\right) = y\frac{dy}{dx}\)-কে সিদ্ধ করে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(k\) একটি বাস্তব ধ্রুবক এবং সকল \(x \in \mathbb{R}\)-এর জন্য \(e^{kx} > 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\frac{d}{dx}(e^{kx}) = ke^{kx}\) এবং \(\frac{d^2}{dx^2}(e^{kx}) = k^2 e^{kx}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = e^{kx}\), \(\frac{dy}{dx} = ke^{kx}\) এবং \(\frac{d^2y}{dx^2} = k^2 e^{kx}\) সমীকরণে বসিয়ে পাই:<br/>\[(k^2 e^{kx} + ke^{kx})(ke^{kx} - e^{kx}) = e^{kx}(ke^{kx})\]<br/>\[e^{2kx}(k^2 + k)(k - 1) = k e^{2kx}\]<br/>যেহেতু \(e^{2kx} \neq 0\), উভয় পক্ষকে \(e^{2kx}\) দ্বারা ভাগ করে পাই:<br/>\[k(k + 1)(k - 1) = k \implies k(k^2 - 1) - k = 0 \implies k(k^2 - 2) = 0\]<br/>সুতরাং, \(k = 0, \sqrt{2}, -\sqrt{2}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(k\)-এর এই তিনটি মান (\(0, \sqrt{2}, -\sqrt{2}\)) পরস্পর পৃথক। অতএব, এটি \(k\)-এর তিনটি পৃথক পৃথক মানের জন্য বৈধ।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>exactly one value of \(k\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two distinct values of \(k\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>three distinct values of \(k\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinitely many values of \(k\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q34 - Transforming second order ODE by variable substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given \(\frac{d^2y}{dx^2} + \cot x\frac{dy}{dx} + 4y\csc^2 x = 0\). Changing the independent variable \(x\) to \(z\) by the substitution \(z = \log \tan \frac{x}{2}\), the equation is changed to</p><hr/><p>\(\frac{d^2y}{dx^2} + \cot x\frac{dy}{dx} + 4y\csc^2 x = 0\)। স্বাধীন চলরাশি \(x\)-এর বদলে \(z = \log \tan \frac{x}{2}\) হলে, সমীকরণটি পরিবর্তিত হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation: \(\frac{d^2y}{dx^2} + \cot x\frac{dy}{dx} + 4y\csc^2 x = 0\). Substitution: \(z = \log\tan\frac{x}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\sin x \neq 0\) and \(\tan\frac{x}{2} > 0\), so the substitution and derivatives are well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Chain rule: \(\frac{dy}{dx} = \frac{dy}{dz}\frac{dz}{dx}\).<br/>2. \(\frac{d}{dx}\left(\log\tan\frac{x}{2}\right) = \frac{1}{\tan\frac{x}{2}} \cdot \frac{1}{2}\sec^2\frac{x}{2} = \frac{1}{2\sin\frac{x}{2}\cos\frac{x}{2}} = \csc x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(z = \log\tan\frac{x}{2}\), we have \(\frac{dz}{dx} = \csc x\).<br/>Therefore:<br/>\[\frac{dy}{dx} = \csc x\frac{dy}{dz}\]<br/>Differentiating with respect to \(x\) using the product and chain rules:<br/>\[\frac{d^2y}{dx^2} = -\csc x\cot x\frac{dy}{dz} + \csc x\frac{d}{dz}\left(\frac{dy}{dz}\right)\frac{dz}{dx} = -\csc x\cot x\frac{dy}{dz} + \csc^2 x\frac{d^2y}{dz^2}\]<br/>Substitute \(\frac{dy}{dx}\) and \(\frac{d^2y}{dx^2}\) into the given equation:<br/>\[\left(-\csc x\cot x\frac{dy}{dz} + \csc^2 x\frac{d^2y}{dz^2}\right) + \cot x\left(\csc x\frac{dy}{dz}\right) + 4y\csc^2 x = 0\]<br/>The \(\frac{dy}{dz}\) terms cancel:<br/>\[\csc^2 x\left(\frac{d^2y}{dz^2} + 4y\right) = 0\]<br/>Since \(\csc^2 x \neq 0\), we obtain \(\frac{d^2y}{dz^2} + 4y = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All coefficients of \(x\) cancel cleanly, leaving the constant-coefficient equation \(\frac{d^2y}{dz^2} + 4y = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>অন্তরকল সমীকরণ: \(\frac{d^2y}{dx^2} + \cot x\frac{dy}{dx} + 4y\csc^2 x = 0\)। প্রতিস্থাপন: \(z = \log\tan\frac{x}{2}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(\sin x \neq 0\) এবং \(\tan\frac{x}{2} > 0\), যাতে প্রতিস্থাপন ও অন্তরকলজ সংজ্ঞাত হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. শৃঙ্খল নিয়ম: \(\frac{dy}{dx} = \frac{dy}{dz}\frac{dz}{dx}\)।<br/>২. \(\frac{d}{dx}\left(\log\tan\frac{x}{2}\right) = \frac{1}{\tan\frac{x}{2}} \cdot \frac{1}{2}\sec^2\frac{x}{2} = \frac{1}{\sin x} = \csc x\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(z = \log\tan\frac{x}{2}\) থেকে পাই \(\frac{dz}{dx} = \csc x\)।<br/>অতএব:<br/>\[\frac{dy}{dx} = \csc x\frac{dy}{dz}\]<br/>\(x\)-এর সাপেক্ষে পুনরায় অবকলন করে পাই:<br/>\[\frac{d^2y}{dx^2} = -\csc x\cot x\frac{dy}{dz} + \csc^2 x\frac{d^2y}{dz^2}\]<br/>প্রদত্ত সমীকরণে \(\frac{dy}{dx}\) ও \(\frac{d^2y}{dx^2}\) বসিয়ে পাই:<br/>\[\left(-\csc x\cot x\frac{dy}{dz} + \csc^2 x\frac{d^2y}{dz^2}\right) + \cot x\left(\csc x\frac{dy}{dz}\right) + 4y\csc^2 x = 0\]<br/>\(\frac{dy}{dz}\)-যুক্ত পদগুলি কেটে যায়:<br/>\[\csc^2 x\left(\frac{d^2y}{dz^2} + 4y\right) = 0\]<br/>যেহেতু \(\csc^2 x \neq 0\), তাই \(\frac{d^2y}{dz^2} + 4y = 0\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x\)-এর সমস্ত পদ অপসারিত হয়ে ধ্রুবক সহগবিশিষ্ট সমীকরণ \(\frac{d^2y}{dz^2} + 4y = 0\) পাওয়া যায়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dz^2} + \frac{3}{y} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\frac{d^2y}{dz^2} + e^y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dz^2} - 4y = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dz^2} + 4y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q35 - Maximum height of a vertically fired missile</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A missile is fired from the ground level rises \(x\) meters vertically upwards in \(t\) sec, where \(x = 100t - \frac{25}{2} t^2\). The maximum height reached is</p><hr/><p>ভূমি থেকে একটি ক্ষেপণাস্ত্র উল্লম্বভাবে উৎক্ষিপ্ত হয়, যেটি \(t\) সেকেন্ডে \(x\) মিটার পথ অতিক্রম করে যেখানে \(x = 100t - \frac{25}{2} t^2\)। ক্ষেপণাস্ত্রটি যে সর্বোচ্চ উচ্চতা পরিক্রম করে তার পরিমাপ</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The vertical height \(x\) (in meters) at time \(t\) (in seconds) is \(x(t) = 100t - \frac{25}{2}t^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Upward direction is taken as positive, with \(t \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maximum height occurs when the vertical velocity \(\frac{dx}{dt} = 0\) and \(\frac{d^2x}{dt^2} < 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(x\) with respect to \(t\):<br/>\[\frac{dx}{dt} = 100 - 25t\]<br/>Set \(\frac{dx}{dt} = 0\):<br/>\[100 - 25t = 0 \implies t = 4\text{ sec}\]<br/>Check the second derivative: \(\frac{d^2x}{dt^2} = -25 < 0\), confirming a maximum.<br/>Substitute \(t = 4\) into \(x(t)\):<br/>\[x_{\max} = 100(4) - \frac{25}{2}(4^2) = 400 - \frac{25}{2}(16) = 400 - 200 = 200\text{ m}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Completing the square: \(x = -\frac{25}{2}(t - 4)^2 + 200 \le 200\text{ m}\). Thus, the maximum height reached is \(200\text{ m}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(t\) সেকেন্ড সময়ে উল্লম্ব উচ্চতা \(x\) (মিটারে) হল \(x(t) = 100t - \frac{25}{2}t^2\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ঊর্ধ্বমুখী দিক ধনাত্মক ধরা হয়েছে এবং \(t \ge 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সর্বোচ্চ উচ্চতায় উল্লম্ব বেগ \(\frac{dx}{dt} = 0\) এবং \(\frac{d^2x}{dt^2} < 0\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(t\)-এর সাপেক্ষে \(x\)-কে অবকলন করে পাই:<br/>\[\frac{dx}{dt} = 100 - 25t\]<br/>\(\frac{dx}{dt} = 0\) বসিয়ে পাই:<br/>\[100 - 25t = 0 \implies t = 4\text{ সেকেন্ড}\]<br/>দ্বিতীয় অন্তরকলজ \(\frac{d^2x}{dt^2} = -25 < 0\), যা চরম মান নির্দেশ করে।<br/>\(t = 4\) বসিয়ে সর্বোচ্চ উচ্চতা পাই:<br/>\[x_{\max} = 100(4) - \frac{25}{2}(4^2) = 400 - \frac{25}{2}(16) = 400 - 200 = 200\text{ মিটার}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = -\frac{25}{2}(t - 4)^2 + 200 \le 200\text{ মিটার}\)। অতএব, সর্বোচ্চ উচ্চতা হল \(200\text{ m}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(100\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(300\text{ m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(200\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(125\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q36 - Equation of tangent to hyperbola given foci</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If a hyperbola passes through the point \(P(\sqrt{2}, \sqrt{3})\) and has foci at \((\pm 2, 0)\), then the tangent to this hyperbola at \(P\) is</p><hr/><p>\(P(\sqrt{2}, \sqrt{3})\) বিন্দুগামী একটি পরাবৃত্তের নাভিদ্বয় \((\pm 2, 0)\) হলে, \(P\) বিন্দুতে অঙ্কিত স্পর্শকের সমীকরণ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The hyperbola passes through \(P(\sqrt{2}, \sqrt{3})\) and has foci at \((\pm 2, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the foci lie on the \(x\)-axis symmetrically about the origin, the standard equation of the hyperbola is \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) with \(a > 0, b > 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), foci are \((\pm ae, 0)\) and \(a^2 + b^2 = a^2 e^2\).<br/>2. Tangent at \((x_1, y_1)\) to \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) is \(\frac{xx_1}{a^2} - \frac{yy_1}{b^2} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the foci \((\pm 2, 0)\), we have \(ae = 2\), so \(a^2 + b^2 = 4 \implies b^2 = 4 - a^2\).<br/>Since \(P(\sqrt{2}, \sqrt{3})\) lies on the hyperbola:<br/>\[\frac{2}{a^2} - \frac{3}{4 - a^2} = 1 \implies 2(4 - a^2) - 3a^2 = a^2(4 - a^2)\]<br/>\[8 - 5a^2 = 4a^2 - a^4 \implies a^4 - 9a^2 + 8 = 0 \implies (a^2 - 1)(a^2 - 8) = 0\]<br/>Since \(b^2 = 4 - a^2 > 0\), we must have \(a^2 < 4\), so \(a^2 = 1\) and \(b^2 = 3\).<br/>The hyperbola is \(x^2 - \frac{y^2}{3} = 1\).<br/>The tangent at \(P(\sqrt{2}, \sqrt{3})\) is:<br/>\[x\sqrt{2} - \frac{y\sqrt{3}}{3} = 1 \implies x\sqrt{2} - \frac{y}{\sqrt{3}} = 1 \implies y = x\sqrt{6} - \sqrt{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(P(\sqrt{2}, \sqrt{3})\) on \(y = x\sqrt{6} - \sqrt{3}\): \(\sqrt{2}\sqrt{6} - \sqrt{3} = 2\sqrt{3} - \sqrt{3} = \sqrt{3}\). Thus, the tangent is \(y = x\sqrt{6} - \sqrt{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>পরাবৃত্তটি \(P(\sqrt{2}, \sqrt{3})\) বিন্দুগামী এবং এর নাভিদ্বয় \((\pm 2, 0)\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>যেহেতু নাভিদ্বয় \(x\)-অক্ষের ওপর মূলবিন্দুর সাপেক্ষে প্রতিসম, তাই পরাবৃত্তটির আদর্শ সমীকরণ \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) (\(a > 0, b > 0\))।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\)-এর জন্য নাভিদ্বয় \((\pm ae, 0)\) এবং \(a^2 + b^2 = a^2 e^2\)।<br/>২. \((x_1, y_1)\) বিন্দুতে স্পর্শকের সমীকরণ \(\frac{xx_1}{a^2} - \frac{yy_1}{b^2} = 1\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>নাভিদ্বয় \((\pm 2, 0)\) হওয়ায় \(ae = 2\), অর্থাৎ \(a^2 + b^2 = 4 \implies b^2 = 4 - a^2\)।<br/>\(P(\sqrt{2}, \sqrt{3})\) পরাবৃত্তের ওপর অবস্থিত হওয়ায়:<br/>\[\frac{2}{a^2} - \frac{3}{4 - a^2} = 1 \implies 2(4 - a^2) - 3a^2 = a^2(4 - a^2)\]<br/>\[a^4 - 9a^2 + 8 = 0 \implies (a^2 - 1)(a^2 - 8) = 0\]<br/>যেহেতু \(b^2 = 4 - a^2 > 0\), তাই \(a^2 = 1\) এবং \(b^2 = 3\)।<br/>পরাবৃত্তটি হল \(x^2 - \frac{y^2}{3} = 1\)।<br/>\(P(\sqrt{2}, \sqrt{3})\) বিন্দুতে স্পর্শকের সমীকরণ:<br/>\[x\sqrt{2} - \frac{y\sqrt{3}}{3} = 1 \implies x\sqrt{2} - \frac{y}{\sqrt{3}} = 1 \implies y = x\sqrt{6} - \sqrt{3}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y = x\sqrt{6} - \sqrt{3}\) সমীকরণে \(x = \sqrt{2}\) বসালে \(y = \sqrt{3}\) পাওয়া যায়। অতএব, নির্ণেয় স্পর্শক হল \(y = x\sqrt{6} - \sqrt{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y = x\sqrt{6} - \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = x\sqrt{3} - \sqrt{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = x\sqrt{6} + \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = x\sqrt{3} + \sqrt{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q37 - Continuity and extrema of piecewise linear function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \begin{cases} x+1, & -1 \leq x \leq 0 \\ -x, & 0 < x \leq 1 \end{cases}\)</p><hr/><p>মনে কর, \(f(x) = \begin{cases} x+1, & -1 \leq x \leq 0 \\ -x, & 0 < x \leq 1 \end{cases}\)। সেক্ষেত্রে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f\) is continuous at \(x = c\) if \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\). The Extreme Value Theorem guarantees extrema for continuous functions on closed intervals, but a discontinuous function on a closed interval may still attain both a global maximum and a global minimum.</p><p><strong>Step 2: Evaluation</strong><br/>Check continuity at \(x = 0\):<br/>- Left-hand limit and value: \(\lim_{x \to 0^-} f(x) = 0 + 1 = 1 = f(0)\).<br/>- Right-hand limit: \(\lim_{x \to 0^+} f(x) = -0 = 0\).<br/>Since \(\lim_{x \to 0^-} f(x) \neq \lim_{x \to 0^+} f(x)\), \(f(x)\) is discontinuous at \(x = 0\) in \([-1, 1]\).</p><p><strong>Step 3: Application</strong><br/>Examine the range of \(f(x)\) on \([-1, 1]\):<br/>- For \(-1 \le x \le 0\), \(f(x) = x + 1\) increases from \(f(-1) = 0\) to \(f(0) = 1\).<br/>- For \(0 < x \le 1\), \(f(x) = -x\) decreases from \(0\) (not attained) to \(f(1) = -1\).<br/>Hence, \(-1 \le f(x) \le 1\) for all \(x \in [-1, 1]\), with maximum value \(1\) attained at \(x = 0\) and minimum value \(-1\) attained at \(x = 1\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f(x)\) is discontinuous in \([-1, 1]\) but still has the maximum and minimum value.</p><hr/><p><strong>ধাপ ১: তাত্ত্বিক নীতি</strong><br/>কোনো বিন্দু \(x = c\)-তে \(f\) সন্তত হবে যদি \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\) হয়। তবে কোনো বদ্ধ অন্তরালে একটি অপেক্ষক অসন্তত হলেও তার সর্বোচ্চ ও সর্বনিম্ন মান থাকতে পারে।</p><p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(x = 0\) বিন্দুতে সন্ততা পরীক্ষা করি:<br/>- বাম-সীমা ও মান: \(\lim_{x \to 0^-} f(x) = 0 + 1 = 1 = f(0)\)<br/>- ডান-সীমা: \(\lim_{x \to 0^+} f(x) = -0 = 0\)<br/>যেহেতু বাম-সীমা ও ডান-সীমা সমান নয়, তাই \(f(x)\), \([-1, 1]\) অন্তরালে \(x = 0\) বিন্দুতে অসন্তত।</p><p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\([-1, 1]\) অন্তরালে \(f(x)\)-এর প্রসার পরীক্ষা করি:<br/>- \(-1 \le x \le 0\) অংশে \(f(x) = x + 1\)-এর মান \(0\) (যেখানে \(x=-1\)) থেকে \(1\) (যেখানে \(x=0\)) পর্যন্ত বাড়ে।<br/>- \(0 < x \le 1\) অংশে \(f(x) = -x\)-এর মান \(0\) থেকে \(-1\) (যেখানে \(x=1\)) পর্যন্ত কমে।<br/>সুতরাং, \([-1, 1]\) অন্তরালে \(f(x)\)-এর সর্বোচ্চ মান \(1\) (যা \(x = 0\)-তে অর্জিত হয়) এবং সর্বনিম্ন মান \(-1\) (যা \(x = 1\)-এ অর্জিত হয়)।</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(f(x), [-1, 1]\)-এ অসন্তত কিন্তু তা সত্ত্বেও অপেক্ষকটি সর্বোচ্চ ও সর্বনিম্ন মান পরিগ্রহ করে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is discontinuous in \([-1, 1]\) and so has no maximum value or minimum value in \([-1, 1]\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is continuous in \([-1, 1]\) and so has maximum value and minimum value.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x)\) is discontinuous in \([-1, 1]\) but still has the maximum and minimum value.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is bounded in \([-1, 1]\) and does not attain maximum or minimum value.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

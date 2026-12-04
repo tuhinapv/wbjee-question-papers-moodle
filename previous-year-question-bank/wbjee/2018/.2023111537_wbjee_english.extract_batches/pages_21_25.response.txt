@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q51 - Area of quadrilateral formed by circle tangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) be the centre of the circle \(x^2 + y^2 - 2x - 4y - 20 = 0\). Let \(B(1, 7)\) and \(D(4, -2)\) be two points on the circle such that tangents at \(B\) and \(D\) meet at \(C\). The area of the quadrilateral \(ABCD\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circle is \(x^2 + y^2 - 2x - 4y - 20 = 0\) with center \(A\). Points \(B(1, 7)\) and \(D(4, -2)\) lie on the circle, and the tangents at \(B\) and \(D\) intersect at \(C\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The radius at the point of tangency is perpendicular to the tangent, so \(\angle ABC = \angle ADC = 90^\circ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Completing the square gives \((x - h)^2 + (y - k)^2 = r^2\).<br/>2. The tangent to \(x^2 + y^2 + 2gx + 2fy + c = 0\) at \((x_1, y_1)\) is \(xx_1 + yy_1 + g(x + x_1) + f(y + y_1) + c = 0\).<br/>3. Quadrilateral \(ABCD\) consists of two congruent right triangles \(\triangle ABC\) and \(\triangle ADC\), so \(\text{Area}(ABCD) = 2 \cdot \frac{1}{2} \cdot AB \cdot BC = AB \cdot BC\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the square for the circle:<br/>\[(x - 1)^2 + (y - 2)^2 = 1 + 4 + 20 = 25\]<br/>Thus, the center is \(A = (1, 2)\) and the radius is \(r = AB = AD = 5\).<br/>Find the tangent at \(B(1, 7)\):<br/>\[x(1) + y(7) - (x + 1) - 2(y + 7) - 20 = 0 \implies 5y - 35 = 0 \implies y = 7\]<br/>Find the tangent at \(D(4, -2)\):<br/>\[x(4) + y(-2) - (x + 4) - 2(y - 2) - 20 = 0 \implies 3x - 4y - 20 = 0\]<br/>Solve for the intersection point \(C\) by substituting \(y = 7\):<br/>\[3x - 4(7) - 20 = 0 \implies 3x = 48 \implies x = 16\]<br/>So \(C = (16, 7)\). The length of tangent \(BC\) is:<br/>\[BC = \sqrt{(16 - 1)^2 + (7 - 7)^2} = 15\]<br/>Therefore, the area of quadrilateral \(ABCD\) is:<br/>\begin{align*} \text{Area}(ABCD) &= AB \cdot BC = 5 \times 15 = 75\text{ sq. units} \end{align*}</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(DC = \sqrt{(16 - 4)^2 + (7 - (-2))^2} = \sqrt{144 + 81} = \sqrt{225} = 15 = BC\), confirming symmetry. Therefore, the area of the quadrilateral \(ABCD\) is \(75\text{ sq. units}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(150\) sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(50\) sq. units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(75\) sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(70\) sq. units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q52 - Continuity of piecewise trigonometric function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \begin{cases} -2 \sin x, &amp; \text{if } x \le -\frac{\pi}{2} \\ A \sin x + B, &amp; \text{if } -\frac{\pi}{2} < x < \frac{\pi}{2} \\ \cos x, &amp; \text{if } x \ge \frac{\pi}{2} \end{cases}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a piecewise function \(f(x)\) defined on \(\mathbb{R}\) with parameters \(A\) and \(B\), and breakpoint transitions at \(x = -\frac{\pi}{2}\) and \(x = \frac{\pi}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each piece (\(-2\sin x\), \(A\sin x + B\), and \(\cos x\)) is continuous on the interior of its respective interval, so \(f\) is continuous on \(\mathbb{R}\) if and only if it is continuous at \(x = -\frac{\pi}{2}\) and \(x = \frac{\pi}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f\) is continuous at \(x = c\) if \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Continuity at \(x = -\frac{\pi}{2}\):<br/>\[\lim_{x \to -\frac{\pi}{2}^-} f(x) = -2\sin\left(-\frac{\pi}{2}\right) = -2(-1) = 2 = f\left(-\frac{\pi}{2}\right)\]<br/>\[\lim_{x \to -\frac{\pi}{2}^+} f(x) = A\sin\left(-\frac{\pi}{2}\right) + B = -A + B\]<br/>Equating the two gives:<br/>\[-A + B = 2 \quad \text{(1)}\]<br/>2. Continuity at \(x = \frac{\pi}{2}\):<br/>\[\lim_{x \to \frac{\pi}{2}^-} f(x) = A\sin\left(\frac{\pi}{2}\right) + B = A + B\]<br/>\[\lim_{x \to \frac{\pi}{2}^+} f(x) = \cos\left(\frac{\pi}{2}\right) = 0 = f\left(\frac{\pi}{2}\right)\]<br/>Equating the two gives:<br/>\[A + B = 0 \quad \text{(2)}\]<br/>Adding equations (1) and (2):<br/>\[2B = 2 \implies B = 1\]<br/>Substituting \(B = 1\) into (2) gives \(A = -1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(A = -1\) and \(B = 1\), \(-\sin(-\pi/2) + 1 = 2\) and \(-\sin(\pi/2) + 1 = 0\), matching both boundary values. Therefore, \(f\) is continuous for \(A = -1\) and \(B = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is discontinuous for all \(A\) and \(B\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is continuous for all \(A = -1\) and \(B = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous for all \(A = 1\) and \(B = -1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous for all real values of \(A, B\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:limits-and-continuity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q53 - Concurrency of normals to a parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The normals to the curve \(y = x^2 - x + 1\), drawn at the points with the abscissa \(x_1 = 0\), \(x_2 = -1\) and \(x_3 = \frac{5}{2}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the curve \(y = x^2 - x + 1\) and three points on it with \(x\)-coordinates \(x_1 = 0\), \(x_2 = -1\), and \(x_3 = \frac{5}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(m_t = \frac{dy}{dx}\) be the slope of the tangent and \(m_n = -\frac{1}{m_t}\) be the slope of the normal at any point where \(m_t \ne 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of the normal to \(y = f(x)\) at \((x_0, y_0)\) is \(y - y_0 = -\frac{1}{f'(x_0)}(x - x_0)\). Three lines are concurrent if they intersect at a single common point.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(y = x^2 - x + 1\) to get \(\frac{dy}{dx} = 2x - 1\).<br/>1. At \(x_1 = 0\): \(y_1 = 1\), \(m_t = -1\), so \(m_n = 1\).<br/>   Normal 1: \(y - 1 = 1(x - 0) \implies x - y + 1 = 0\).<br/>2. At \(x_2 = -1\): \(y_2 = (-1)^2 - (-1) + 1 = 3\), \(m_t = -3\), so \(m_n = \frac{1}{3}\).<br/>   Normal 2: \(y - 3 = \frac{1}{3}(x + 1) \implies x - 3y + 10 = 0\).<br/>3. At \(x_3 = \frac{5}{2}\): \(y_3 = \left(\frac{5}{2}\right)^2 - \frac{5}{2} + 1 = \frac{19}{4}\), \(m_t = 4\), so \(m_n = -\frac{1}{4}\).<br/>   Normal 3: \(y - \frac{19}{4} = -\frac{1}{4}\left(x - \frac{5}{2}\right) \implies 2x + 8y - 43 = 0\).<br/>Find the intersection of Normal 1 and Normal 2: from \(y = x + 1\), substitute into \(x - 3(x + 1) + 10 = 0 \implies -2x + 7 = 0 \implies x = \frac{7}{2}\), and \(y = \frac{9}{2}\).<br/>Check if \(\left(\frac{7}{2}, \frac{9}{2}\right)\) satisfies Normal 3:<br/>\[2\left(\frac{7}{2}\right) + 8\left(\frac{9}{2}\right) - 43 = 7 + 36 - 43 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All three normals pass through the common point \(\left(\frac{7}{2}, \frac{9}{2}\right)\). Therefore, the normals are concurrent.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>are parallel to each other</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>are pair wise perpendicular</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>are concurrent</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>are not concurrent</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q54 - Root existence and uniqueness using monotonicity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(x \log x = 3 - x\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are analyzing the roots of the equation \(x \log x = 3 - x\) on the interval \([1, 3]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\log x\) denotes the natural logarithm \(\ln x\), which is continuous and differentiable on \((0, \infty)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Intermediate Value Theorem, if a continuous function \(g\) on \([a, b]\) satisfies \(g(a) \cdot g(b) < 0\), then \(g(x) = 0\) has at least one root in \((a, b)\). If \(g\) is also strictly monotonic on \([a, b]\), the root is unique.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Define \(g(x) = x \log x + x - 3\) for \(x \in [1, 3]\).<br/>Evaluate \(g\) at the endpoints:<br/>\[g(1) = 1 \cdot \log 1 + 1 - 3 = 0 + 1 - 3 = -2 < 0\]<br/>\[g(3) = 3 \log 3 + 3 - 3 = 3 \log 3 > 0\]<br/>Differentiate \(g(x)\):<br/>\[g'(x) = \log x + 1 + 1 = \log x + 2\]<br/>For all \(x \in [1, 3]\), \(\log x \ge 0\), so \(g'(x) \ge 2 > 0\). Hence, \(g(x)\) is strictly increasing on \([1, 3]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(g\) is continuous and strictly increasing on \([1, 3]\) with \(g(1) < 0\) and \(g(3) > 0\), the equation \(g(x) = 0\) has a unique root in \((1, 3)\). Therefore, the equation \(x \log x = 3 - x\) has exactly one root in \((1, 3)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>has no root in \((1, 3)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>has exactly one root in \((1, 3)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x \log x - (3 - x) > 0\) in \([1, 3]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x \log x - (3 - x) < 0\) in \([1, 3]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q55 - Maximum area of triangle inscribed in parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the parabola \(y^2 = 4x\). Let \(P\) and \(Q\) be points on the parabola where \(P(4, -4)\) &amp; \(Q(9, 6)\). Let \(R\) be a point on the arc of the parabola between \(P\) &amp; \(Q\). Then the area of \(\triangle PQR\) is largest when</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(P(4, -4)\) and \(Q(9, 6)\) lie on the parabola \(y^2 = 4x\), and \(R\) lies on the parabolic arc between \(P\) and \(Q\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the base \(PQ\) is fixed, maximizing the area of \(\triangle PQR\) is equivalent to maximizing the perpendicular distance from \(R\) to the line \(PQ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a convex arc \(PQ\), the point \(R\) on the arc farthest from the chord \(PQ\) is the point where the tangent to the curve is parallel to \(PQ\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the slope of chord \(PQ\):<br/>\[m_{PQ} = \frac{6 - (-4)}{9 - 4} = \frac{10}{5} = 2\]<br/>Differentiate \(y^2 = 4x\) implicitly with respect to \(x\):<br/>\[2y \frac{dy}{dx} = 4 \implies \frac{dy}{dx} = \frac{2}{y}\]<br/>Set the tangent slope at \(R(x, y)\) equal to \(m_{PQ}\):<br/>\[\frac{2}{y} = 2 \implies y = 1\]<br/>Substitute \(y = 1\) into \(y^2 = 4x\):<br/>\[1^2 = 4x \implies x = \frac{1}{4}\]<br/>Thus, \(R = \left(\frac{1}{4}, 1\right)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(y = 1\) lies strictly between \(-4\) and \(6\), \(R\left(\frac{1}{4}, 1\right)\) lies on the arc between \(P\) and \(Q\). Therefore, the area of \(\triangle PQR\) is largest when \(R\left(\frac{1}{4}, 1\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\angle PQR = 90^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R(4, 4)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(R\left(\frac{1}{4}, 1\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R\left(1, \frac{1}{4}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q56 - Related rates of sliding ladder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ladder \(20\text{ ft}\) long leans against a vertical wall. The top end slides downwards at the rate of \(2\text{ ft}\) per second. The rate at which the lower end moves on a horizontal floor when it is \(12\text{ ft}\) from the wall is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A ladder of length \(L = 20\text{ ft}\) leans against a vertical wall. At the instant when the lower end is \(x = 12\text{ ft}\) from the wall, the top end slides down at \(\frac{dy}{dt} = -2\text{ ft/s}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x(t)\) be the horizontal distance of the lower end from the wall and \(y(t)\) be the vertical height of the top end above the floor, both in feet.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Pythagorean theorem, \(x^2 + y^2 = L^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At \(x = 12\text{ ft}\), find \(y\):<br/>\[12^2 + y^2 = 20^2 \implies y^2 = 400 - 144 = 256 \implies y = 16\text{ ft}\]<br/>Differentiate \(x^2 + y^2 = 400\) with respect to time \(t\):<br/>\[2x \frac{dx}{dt} + 2y \frac{dy}{dt} = 0 \implies x \frac{dx}{dt} + y \frac{dy}{dt} = 0\]<br/>Substitute \(x = 12\), \(y = 16\), and \(\frac{dy}{dt} = -2\):<br/>\[12 \frac{dx}{dt} + 16(-2) = 0 \implies 12 \frac{dx}{dt} = 32 \implies \frac{dx}{dt} = \frac{32}{12} = \frac{8}{3}\text{ ft/s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the top slides down, \(x\) increases, so \(\frac{dx}{dt} > 0\), which matches \(\frac{8}{3}\). Therefore, the rate at which the lower end moves is \(\frac{8}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{8}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{6}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{17}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q57 - Inequality comparing power of sum and sum of powers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(0 \le p \le 1\) and for any positive \(a, b\); let \(I(p) = (a + b)^p\), \(J(p) = a^p + b^p\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 \le p \le 1\) and positive real numbers \(a, b > 0\), with \(I(p) = (a + b)^p\) and \(J(p) = a^p + b^p\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a > 0\) and \(b > 0\), the ratios \(u = \frac{a}{a + b}\) and \(v = \frac{b}{a + b}\) satisfy \(0 < u < 1\), \(0 < v < 1\), and \(u + v = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any \(0 < t < 1\) and \(0 \le p \le 1\), \(t^p \ge t^1 = t\) (with equality if and only if \(p = 1\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the inequality \(t^p \ge t\) to \(u = \frac{a}{a + b}\) and \(v = \frac{b}{a + b}\):<br/>\[\left(\frac{a}{a + b}\right)^p \ge \frac{a}{a + b} \quad \text{and} \quad \left(\frac{b}{a + b}\right)^p \ge \frac{b}{a + b}\]<br/>Add the two inequalities:<br/>\[\frac{a^p + b^p}{(a + b)^p} \ge \frac{a + b}{a + b} = 1\]<br/>Since \((a + b)^p > 0\), multiply both sides by \((a + b)^p\):<br/>\[a^p + b^p \ge (a + b)^p \implies I(p) \le J(p)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(p = 0\), \(I(0) = 1 < 2 = J(0)\); at \(p = 1\), \(I(1) = a + b = J(1)\). Thus \(I(p) \le J(p)\) holds for all \(0 \le p \le 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(p) > J(p)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I(p) \le J(p)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(p) < J(p)\) in \([0, \frac{p}{2}]\) &amp; \(I(p) > J(p)\) in \([\frac{p}{2}, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(p) < J(p)\) in \([\frac{p}{2}, \infty)\) &amp; \(J(p) < I(p)\) in \([0, \frac{p}{2}]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q58 - Coplanar vector with given scalar projection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{\alpha} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{\beta} = \hat{i} - \hat{j} - \hat{k}\) and \(\vec{\gamma} = -\hat{i} + \hat{j} - \hat{k}\) be three vectors. A vector \(\vec{\delta}\), in the plane of \(\vec{\alpha}\) and \(\vec{\beta}\), whose projection on \(\vec{\gamma}\) is \(\frac{1}{\sqrt{3}}\), is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\vec{\alpha} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{\beta} = \hat{i} - \hat{j} - \hat{k}\), and \(\vec{\gamma} = -\hat{i} + \hat{j} - \hat{k}\). Vector \(\vec{\delta}\) lies in the plane of \(\vec{\alpha}\) and \(\vec{\beta}\), and its projection on \(\vec{\gamma}\) is \(\frac{1}{\sqrt{3}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any vector \(\vec{\delta}\) in the plane of \(\vec{\alpha}\) and \(\vec{\beta}\) can be written as \(\vec{\delta} = \lambda \vec{\alpha} + \mu \vec{\beta}\) for scalars \(\lambda, \mu \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The scalar projection of \(\vec{\delta}\) on \(\vec{\gamma}\) is \(\frac{\vec{\delta} \cdot \vec{\gamma}}{|\vec{\gamma}|}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Write \(\vec{\delta}\) in component form:<br/>\[\vec{\delta} = \lambda(\hat{i} + \hat{j} + \hat{k}) + \mu(\hat{i} - \hat{j} - \hat{k}) = (\lambda + \mu)\hat{i} + (\lambda - \mu)\hat{j} + (\lambda - \mu)\hat{k}\]<br/>Thus, the \(\hat{j}\) and \(\hat{k}\) components of \(\vec{\delta}\) must be equal.<br/>Next, compute \(|\vec{\gamma}| = \sqrt{(-1)^2 + 1^2 + (-1)^2} = \sqrt{3}\). From the projection condition:<br/>\[\frac{\vec{\delta} \cdot \vec{\gamma}}{\sqrt{3}} = \frac{1}{\sqrt{3}} \implies \vec{\delta} \cdot \vec{\gamma} = 1\]<br/>Compute \(\vec{\delta} \cdot \vec{\gamma}\):<br/>\[-(\lambda + \mu) + (\lambda - \mu) - (\lambda - \mu) = 1 \implies -(\lambda + \mu) = 1 \implies \lambda + \mu = -1\]<br/>For \(\lambda - \mu = -3\) (with \(\lambda = -2, \mu = 1\)), we get \(\vec{\delta} = -\hat{i} - 3\hat{j} - 3\hat{k}\).<br/>For \(\lambda - \mu = 3\) (with \(\lambda = 1, \mu = -2\)), we get \(\vec{\delta} = -\hat{i} + 3\hat{j} + 3\hat{k}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(-\hat{i} - 3\hat{j} - 3\hat{k}\) and \(-\hat{i} + 3\hat{j} + 3\hat{k}\) have equal \(\hat{j}, \hat{k}\) components (so they lie in the plane of \(\vec{\alpha}\) and \(\vec{\beta}\)) and have dot product \(1\) with \(\vec{\gamma}\) (giving projection \(\frac{1}{\sqrt{3}}\)).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\hat{i} - 3\hat{j} - 3\hat{k}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{i} - 3\hat{j} - 3\hat{k}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\hat{i} + 3\hat{j} + 3\hat{k}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{i} + 3\hat{j} - 3\hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q59 - Unit vector perpendicular to two unit vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{\alpha}, \vec{\beta}, \vec{\gamma}\) be three unit vectors such that \(\vec{\alpha} \cdot \vec{\beta} = \vec{\alpha} \cdot \vec{\gamma} = 0\) and the angle between \(\vec{\beta}\) and \(\vec{\gamma}\) is \(30^\circ\). Then \(\vec{\alpha}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vectors \(\vec{\alpha}, \vec{\beta}, \vec{\gamma}\) are unit vectors (\(|\vec{\alpha}| = |\vec{\beta}| = |\vec{\gamma}| = 1\)) satisfying \(\vec{\alpha} \cdot \vec{\beta} = \vec{\alpha} \cdot \vec{\gamma} = 0\), and the angle between \(\vec{\beta}\) and \(\vec{\gamma}\) is \(30^\circ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\vec{\beta}\) and \(\vec{\gamma}\) are not collinear (angle \(30^\circ\)), \(\vec{\beta} \times \vec{\gamma} \ne \vec{0}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A vector perpendicular to both \(\vec{\beta}\) and \(\vec{\gamma}\) is parallel to \(\vec{\beta} \times \vec{\gamma}\).<br/>2. \(|\vec{\beta} \times \vec{\gamma}| = |\vec{\beta}| |\vec{\gamma}| \sin\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\vec{\alpha} \perp \vec{\beta}\) and \(\vec{\alpha} \perp \vec{\gamma}\), we can write:<br/>\[\vec{\alpha} = \lambda (\vec{\beta} \times \vec{\gamma})\]<br/>for some scalar \(\lambda \in \mathbb{R}\). Taking the magnitude of both sides:<br/>\[|\vec{\alpha}| = |\lambda| |\vec{\beta} \times \vec{\gamma}| = |\lambda| |\vec{\beta}| |\vec{\gamma}| \sin 30^\circ\]<br/>Substitute \(|\vec{\alpha}| = |\vec{\beta}| = |\vec{\gamma}| = 1\) and \(\sin 30^\circ = \frac{1}{2}\):<br/>\[1 = |\lambda| (1)(1)\left(\frac{1}{2}\right) \implies |\lambda| = 2 \implies \lambda = \pm 2\]<br/>Therefore:<br/>\[\vec{\alpha} = \pm 2(\vec{\beta} \times \vec{\gamma})\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(+2(\vec{\beta} \times \vec{\gamma})\) and \(-2(\vec{\beta} \times \vec{\gamma})\) have unit length and are orthogonal to both \(\vec{\beta}\) and \(\vec{\gamma}\). Therefore, \(\vec{\alpha}\) is \(\pm 2(\vec{\beta} \times \vec{\gamma})\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2(\vec{\beta} \times \vec{\gamma})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2(\vec{\beta} \times \vec{\gamma})\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm 2(\vec{\beta} \times \vec{\gamma})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((\vec{\beta} \times \vec{\gamma})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q60 - Nature of complex ratio with equal moduli</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z_1\) and \(z_2\) be complex numbers such that \(z_1 \ne z_2\) and \(|z_1| = |z_2|\). If \(\operatorname{Re}(z_1) > 0\) and \(\operatorname{Im}(z_2) < 0\), then \(\frac{z_1 + z_2}{z_1 - z_2}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given complex numbers \(z_1\) and \(z_2\) with \(z_1 \ne z_2\), \(|z_1| = |z_2|\), \(\operatorname{Re}(z_1) > 0\), and \(\operatorname{Im}(z_2) < 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\operatorname{Re}(z_1) > 0\), \(z_1 \ne 0\), so \(|z_1| = |z_2| = r > 0\). Also \(z_1 - z_2 \ne 0\) because \(z_1 \ne z_2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For any complex number \(z\), \(z\bar{z} = |z|^2\).<br/>2. A complex number \(w\) is purely imaginary if \(\bar{w} = -w\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(w = \frac{z_1 + z_2}{z_1 - z_2}\). Since \(z_1\bar{z}_1 = z_2\bar{z}_2 = r^2\), we have \(\bar{z}_1 = \frac{r^2}{z_1}\) and \(\bar{z}_2 = \frac{r^2}{z_2}\).<br/>Take the complex conjugate of \(w\):<br/>\[\bar{w} = \frac{\bar{z}_1 + \bar{z}_2}{\bar{z}_1 - \bar{z}_2} = \frac{\frac{r^2}{z_1} + \frac{r^2}{z_2}}{\frac{r^2}{z_1} - \frac{r^2}{z_2}} = \frac{\frac{z_2 + z_1}{z_1 z_2}}{\frac{z_2 - z_1}{z_1 z_2}} = \frac{z_1 + z_2}{-(z_1 - z_2)} = -w\]<br/>Thus, \(\bar{w} = -w\), which implies \(\operatorname{Re}(w) = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(z_1 = 1\) and \(z_2 = -i\) (so \(|z_1| = |z_2| = 1\), \(\operatorname{Re}(z_1) = 1 > 0\), \(\operatorname{Im}(z_2) = -1 < 0\)):<br/>\[\frac{1 - i}{1 + i} = \frac{(1 - i)^2}{2} = -i\]<br/>which is purely imaginary. Therefore, \(\frac{z_1 + z_2}{z_1 - z_2}\) is purely imaginary.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>One</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>real and positive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>real and negative</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>purely imaginary</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q61 - Selecting four numbers not all consecutive</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From a collection of \(20\) consecutive natural numbers, four are selected such that they are not consecutive. The number of such selections is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(20\) consecutive natural numbers (say \(1, 2, \dots, 20\)), and we select \(4\) numbers such that the \(4\) selected numbers do not form a block of \(4\) consecutive integers.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use complementary counting: subtract the number of invalid selections (where all \(4\) numbers are consecutive) from the total number of \(4\)-element selections.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of ways to choose \(4\) items from \(20\) distinct items is \(\binom{20}{4} = \frac{20 \times 19 \times 18 \times 17}{4 \times 3 \times 2 \times 1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Total number of ways to select \(4\) numbers from \(20\):<br/>\[\binom{20}{4} = \frac{20 \times 19 \times 18 \times 17}{24} = 5 \times 19 \times 3 \times 17 = 285 \times 17\]<br/>2. Number of ways to select \(4\) consecutive numbers from \(1, 2, \dots, 20\):<br/>The possible blocks are \((1,2,3,4), (2,3,4,5), \dots, (17,18,19,20)\), giving \(17\) selections.<br/>3. Subtracting the consecutive blocks from the total:<br\[\text{Required selections} = 285 \times 17 - 17 = (285 - 1) \times 17 = 284 \times 17\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(285 \times 17 = 4845\), and \(4845 - 17 = 4828 = 284 \times 17\). Therefore, the number of such selections is \(284 \times 17\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(284 \times 17\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(285 \times 17\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(284 \times 16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(285 \times 16\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT2_MCQ_Q62 - Least power of rotation matrix giving identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The least positive integer \(n\) such that \(\begin{pmatrix} \cos \frac{\pi}{4} &amp; \sin \frac{\pi}{4} \\ -\sin \frac{\pi}{4} &amp; \cos \frac{\pi}{4} \end{pmatrix}^n\) is an identity matrix of order \(2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(2 \times 2\) matrix \(A = \begin{pmatrix} \cos \frac{\pi}{4} &amp; \sin \frac{\pi}{4} \\ -\sin \frac{\pi}{4} &amp; \cos \frac{\pi}{4} \end{pmatrix}\), and we want the least positive integer \(n\) such that \(A^n = I_2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(I_2 = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}\) is the \(2 \times 2\) identity matrix, and \(n \in \mathbb{Z}^+\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a rotation matrix \(R(\theta) = \begin{pmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{pmatrix}\), its \(n\)-th power is \(R(\theta)^n = \begin{pmatrix} \cos(n\theta) &amp; \sin(n\theta) \\ -\sin(n\theta) &amp; \cos(n\theta) \end{pmatrix}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>With \(\theta = \frac{\pi}{4}\), we have:<br/>\[A^n = \begin{pmatrix} \cos \frac{n\pi}{4} &amp; \sin \frac{n\pi}{4} \\ -\sin \frac{n\pi}{4} &amp; \cos \frac{n\pi}{4} \end{pmatrix}\]<br/>Setting \(A^n = I_2\) requires:<br/>\[\cos \frac{n\pi}{4} = 1 \quad \text{and} \quad \sin \frac{n\pi}{4} = 0\]<br/>This holds if and only if \(\frac{n\pi}{4} = 2k\pi\) for some integer \(k\), i.e., \(n = 8k\).<br/>For the least positive integer \(n\), take \(k = 1\), which gives \(n = 8\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(n = 4\), \(A^4 = \begin{pmatrix} \cos\pi &amp; \sin\pi \\ -\sin\pi &amp; \cos\pi \end{pmatrix} = -I_2 \ne I_2\), whereas at \(n = 8\), \(A^8 = (-I_2)^2 = I_2\). Therefore, the least positive integer \(n\) is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(12\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

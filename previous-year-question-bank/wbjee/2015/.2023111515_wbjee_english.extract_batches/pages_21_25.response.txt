@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q58 - Definite integral of fractional part of x squared</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) denote the fractional part of a real number \(x\). Then the value of</p><p>\(\int_0^{\sqrt{3}} f(x^2) \, dx\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \{x\} = x - [x]\) is the fractional part function. We need to evaluate \(\int_0^{\sqrt{3}} f(x^2)\,dx\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in [0, \sqrt{3}]\), \(x^2 \in [0, 3]\). Thus, \([x^2]\) takes integer values \(0, 1, 2\) on the subintervals \([0, 1)\), \([1, \sqrt{2})\), and \([\sqrt{2}, \sqrt{3})\), respectively.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(f(u) = u - [u]\), and \(\int_a^b g(x)\,dx\) can be split at points where \([x^2]\) has jump discontinuities.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Split the integral at \(x = 1\) and \(x = \sqrt{2}\):<br/>\(\int_0^{\sqrt{3}} \{x^2\}\,dx = \int_0^1 x^2\,dx + \int_1^{\sqrt{2}} (x^2 - 1)\,dx + \int_{\sqrt{2}}^{\sqrt{3}} (x^2 - 2)\,dx\)<br/>\(= \int_0^{\sqrt{3}} x^2\,dx - \int_1^{\sqrt{2}} 1\,dx - \int_{\sqrt{2}}^{\sqrt{3}} 2\,dx\)<br/>\(= \left[\frac{x^3}{3}\right]_0^{\sqrt{3}} - (\sqrt{2} - 1) - 2(\sqrt{3} - \sqrt{2})\)<br/>\(= \frac{3\sqrt{3}}{3} - \sqrt{2} + 1 - 2\sqrt{3} + 2\sqrt{2}\)<br/>\(= \sqrt{2} - \sqrt{3} + 1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 \le \{x^2\} &lt; 1\), the integral must lie in \((0, \sqrt{3}) \approx (0, 1.732)\). Here \(\sqrt{2} - \sqrt{3} + 1 \approx 1.414 - 1.732 + 1 = 0.682\), which is plausible. Thus, the value of the integral is \(\sqrt{2} - \sqrt{3} + 1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{3} - \sqrt{2} - 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{2} - \sqrt{3} + 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{3} - \sqrt{2} + 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q59 - Number of ordered natural triples in AP summing to 21</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \{(a, b, c) \in N \times N \times N : a + b + c = 21, a \leq b \leq c\}\) and \(T = \{(a, b, c) \in N \times N \times N : a, b, c \text{ are in A.P.}\}\), where \(N\) is the set of all natural numbers. Then the number of elements in the set \(S \cap T\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = \{(a, b, c) \in \mathbb{N}^3 : a + b + c = 21, a \le b \le c\}\) and \(T = \{(a, b, c) \in \mathbb{N}^3 : a, b, c \text{ are in A.P.}\}\). Here \(\mathbb{N} = \{1, 2, 3, \dots\}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>An element \((a, b, c) \in S \cap T\) must satisfy \(a, b, c \in \mathbb{N}\), \(a \le b \le c\), \(a + b + c = 21\), and \(2b = a + c\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three numbers \(a, b, c\) are in arithmetic progression (A.P.) if and only if \(2b = a + c\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(a + c = 2b\) into \(a + b + c = 21\):<br/>\(2b + b = 21 \implies 3b = 21 \implies b = 7\).<br/>Then \(a + c = 14\), so \(c = 14 - a\).<br/>Using \(a \in \mathbb{N}\) and \(a \le b \le c\):<br/>\(1 \le a \le 7\) and \(14 - a \ge 7 \iff a \le 7\).<br/>Thus, \(a\) can take any integer value from \(1\) to \(7\), and each such \(a\) uniquely determines \(c = 14 - a\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The \(7\) valid triples are \((1, 7, 13), (2, 7, 12), (3, 7, 11), (4, 7, 10), (5, 7, 9), (6, 7, 8), (7, 7, 7)\). Thus, the number of elements in \(S \cap T\) is \(7\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(13\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(14\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q60 - Angle between tangents at intersection of two exponential curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y = e^{x^2}\) and \(y = e^{x^2} \sin x\) be two given curves. Then the angle between the tangents to the curves at any point of their intersection is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The two curves are \(y = e^{x^2}\) and \(y = e^{x^2}\sin x\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At any point of intersection \((x_0, y_0)\), both equations give the same \(y_0\), and \(e^{x_0^2} &gt; 0\) for all \(x_0 \in \mathbb{R}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent to \(y = f(x)\) at \(x = x_0\) is \(m = f'(x_0)\). If two tangents have equal slopes \(m_1 = m_2\), the angle between them is \(0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Find the \(x\)-coordinates of intersection:<br/>\(e^{x^2} = e^{x^2}\sin x \implies \sin x = 1\) (since \(e^{x^2} \neq 0\)).<br/>When \(\sin x = 1\), we also have \(\cos x = 0\).<br/>Differentiate both curves with respect to \(x\):<br/>For \(y = e^{x^2}\): \(m_1 = \frac{dy}{dx} = 2x e^{x^2}\).<br/>For \(y = e^{x^2}\sin x\): \(m_2 = \frac{dy}{dx} = 2x e^{x^2}\sin x + e^{x^2}\cos x\).<br/>At any intersection point, substitute \(\sin x = 1\) and \(\cos x = 0\):<br/>\(m_2 = 2x e^{x^2}(1) + e^{x^2}(0) = 2x e^{x^2} = m_1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(m_1 = m_2\) at every point of intersection, the two curves are tangent to each other there, and the angle between their tangents is \(0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q61 - Bayes theorem for reaching office in time by car</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A person goes to office by car or scooter or bus or train, probability of which are \(1/7\), \(3/7\), \(2/7\) and \(1/7\) respectively. Probability that he reaches office late, if he takes car, scooter, bus or train is \(2/9\), \(1/9\), \(4/9\) and \(1/9\) respectively. Given that he reached office in time, the probability that he travelled by a car is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Prior probabilities of transport modes: \(P(C) = \frac{1}{7}\), \(P(S) = \frac{3}{7}\), \(P(B) = \frac{2}{7}\), \(P(T) = \frac{1}{7}\).<br/>Probabilities of being late: \(P(L \mid C) = \frac{2}{9}\), \(P(L \mid S) = \frac{1}{9}\), \(P(L \mid B) = \frac{4}{9}\), \(P(L \mid T) = \frac{1}{9}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(E\) be the event that the person reaches office in time (not late), so \(P(E \mid M) = 1 - P(L \mid M)\) for each mode \(M \in \{C, S, B, T\}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Bayes' Theorem:<br/>\(P(C \mid E) = \frac{P(C)P(E \mid C)}{P(C)P(E \mid C) + P(S)P(E \mid S) + P(B)P(E \mid B) + P(T)P(E \mid T)}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the in-time conditional probabilities:<br/>\(P(E \mid C) = 1 - \frac{2}{9} = \frac{7}{9}\), \(P(E \mid S) = 1 - \frac{1}{9} = \frac{8}{9}\), \(P(E \mid B) = 1 - \frac{4}{9} = \frac{5}{9}\), \(P(E \mid T) = 1 - \frac{1}{9} = \frac{8}{9}\).<br/>Substitute into Bayes' formula:<br/>\(P(C \mid E) = \frac{\frac{1}{7} \cdot \frac{7}{9}}{\frac{1}{7}\cdot\frac{7}{9} + \frac{3}{7}\cdot\frac{8}{9} + \frac{2}{7}\cdot\frac{5}{9} + \frac{1}{7}\cdot\frac{8}{9}} = \frac{7}{7 + 24 + 10 + 8} = \frac{7}{49} = \frac{1}{7}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The posterior probability \(\frac{1}{7}\) lies in \((0, 1)\). Thus, the probability that he travelled by a car is \(\frac{1}{7}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1/7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2/7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3/7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4/7\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q62 - Indefinite integral of rational power expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\int \frac{(x-2)dx}{\{(x-2)^2(x+3)^7\}^{1/3}}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the indefinite integral \(I = \int \frac{(x - 2)\,dx}{\{(x - 2)^2(x + 3)^7\}^{1/3}}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the integrand so that the substitution \(t = \frac{x - 2}{x + 3}\) can be applied.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{d}{dx}\left(\frac{x - 2}{x + 3}\right) = \frac{(x + 3) - (x - 2)}{(x + 3)^2} = \frac{5}{(x + 3)^2}\), and \(\int t^n\,dt = \frac{t^{n+1}}{n + 1} + c\) (\(n \neq -1\)).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the integrand:<br/>\(\frac{x - 2}{(x - 2)^{2/3}(x + 3)^{7/3}} = \frac{(x - 2)^{1/3}}{(x + 3)^{7/3}} = \left(\frac{x - 2}{x + 3}\right)^{1/3} \frac{1}{(x + 3)^2}\).<br/>Let \(t = \frac{x - 2}{x + 3}\). Then \(dt = \frac{5}{(x + 3)^2}\,dx\), so \(\frac{dx}{(x + 3)^2} = \frac{dt}{5}\).<br/>Substitute into the integral:<br/>\(I = \frac{1}{5}\int t^{1/3}\,dt = \frac{1}{5} \cdot \frac{t^{4/3}}{4/3} + c = \frac{3}{20}t^{4/3} + c = \frac{3}{20}\left(\frac{x - 2}{x + 3}\right)^{4/3} + c\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{3}{20}\left(\frac{x - 2}{x + 3}\right)^{4/3}\) gives \(\frac{3}{20} \cdot \frac{4}{3}\left(\frac{x - 2}{x + 3}\right)^{1/3} \cdot \frac{5}{(x + 3)^2} = \frac{(x - 2)^{1/3}}{(x + 3)^{7/3}}\), which matches the integrand. Thus, the integral is \(\frac{3}{20}\left(\frac{x - 2}{x + 3}\right)^{4/3} + c\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3}{20}\left(\frac{x-2}{x+3}\right)^{4/3} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{20}\left(\frac{x-2}{x+3}\right)^{3/4} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{12}\left(\frac{x-2}{x+3}\right)^{4/3} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{20}\left(\frac{x-2}{x+3}\right)^{5/3} + c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:indefinite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q63 - Sum of inradius and circumradius in right triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle \(ABC\), \(\angle C = 90^\circ\), \(r\) and \(R\) are the in-radius and circum-radius of the triangle \(ABC\) respectively, then \(2(r + R)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), \(\angle C = 90^\circ\), \(a, b, c\) are the sides opposite to angles \(A, B, C\) respectively, \(r\) is the in-radius, and \(R\) is the circum-radius.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\angle C = 90^\circ\), side \(c\) is the hypotenuse and \(a, b\) are the legs, satisfying \(a^2 + b^2 = c^2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In a right-angled triangle with hypotenuse \(c\), the circum-radius is \(R = \frac{c}{2}\). The in-radius is \(r = \frac{\Delta}{s}\), where \(\Delta = \frac{1}{2}ab\) and \(s = \frac{a + b + c}{2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Express \(r\) in terms of \(a, b, c\):<br/>\(r = \frac{\frac{1}{2}ab}{\frac{a + b + c}{2}} = \frac{ab}{a + b + c}\).<br/>Using \(c^2 = a^2 + b^2\), we have \(2ab = (a + b)^2 - c^2 = (a + b - c)(a + b + c)\), so:<br/>\(r = \frac{(a + b - c)(a + b + c)}{2(a + b + c)} = \frac{a + b - c}{2}\).<br/>Now add \(r\) and \(R = \frac{c}{2}\):<br/>\(r + R = \frac{a + b - c}{2} + \frac{c}{2} = \frac{a + b}{2}\).<br/>Multiply by \(2\):<br/>\(2(r + R) = a + b\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For a \(3\)-\(4\)-\(5\) right triangle (\(a = 3, b = 4, c = 5\)), \(r = 1\) and \(R = 2.5\), so \(2(r + R) = 7 = 3 + 4 = a + b\). Thus, \(2(r + R) = a + b\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(c + a\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a + b\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a + b + c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q64 - Condition for sum of two roots of trigonometric equation to be a root</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta\) be two distinct roots of \(a \cos \theta + b \sin \theta = c\), where \(a, b\) and \(c\) are three real constants and \(\theta \in [0, 2\pi]\). Then \(\alpha + \beta\) is also a root of the same equation if</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \in [0, 2\pi]\) are two distinct roots of \(a\cos\theta + b\sin\theta = c\) (\(a, b, c \in \mathbb{R}\)), and \(\alpha + \beta\) is also a root of the same equation.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the half-angle tangent substitution \(t = \tan\frac{\theta}{2}\) (or the auxiliary angle form \(R\cos(\theta - \phi) = c\)). Note that if \(a + c \neq 0\), the roots are determined by the quadratic in \(t\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\cos\theta = \frac{1 - t^2}{1 + t^2}\) and \(\sin\theta = \frac{2t}{1 + t^2}\) where \(t = \tan\frac{\theta}{2}\). Also, \(\tan\left(\frac{\alpha + \beta}{2}\right) = \frac{t_1 + t_2}{1 - t_1 t_2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(t = \tan\frac{\theta}{2}\) into \(a\cos\theta + b\sin\theta = c\):<br/>\(a(1 - t^2) + 2bt = c(1 + t^2) \implies (c + a)t^2 - 2bt + (c - a) = 0\).<br/>Let \(t_1 = \tan\frac{\alpha}{2}\) and \(t_2 = \tan\frac{\beta}{2}\) be the two distinct roots. By Vieta's formulas:<br/>\(t_1 + t_2 = \frac{2b}{c + a}\) and \(t_1 t_2 = \frac{c - a}{c + a}\).<br/>Compute \(\tan\left(\frac{\alpha + \beta}{2}\right)\):<br/>\(\tan\left(\frac{\alpha + \beta}{2}\right) = \frac{t_1 + t_2}{1 - t_1 t_2} = \frac{\frac{2b}{c + a}}{1 - \frac{c - a}{c + a}} = \frac{2b}{(c + a) - (c - a)} = \frac{2b}{2a} = \frac{b}{a}\).<br/>Since \(\theta = \alpha + \beta\) is also a root of \(a\cos\theta + b\sin\theta = c\), substitute \(t = \frac{b}{a}\) into the equation:<br/>\(a\frac{1 - (b/a)^2}{1 + (b/a)^2} + b\frac{2(b/a)}{1 + (b/a)^2} = c \implies \frac{a(a^2 - b^2) + 2ab^2}{a^2 + b^2} = c \implies \frac{a(a^2 + b^2)}{a^2 + b^2} = c \implies c = a\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>When \(c = a\), the equation is \(a\cos\theta + b\sin\theta = a\), which has \(\theta = 0\) as one root and \(\beta \in (0, 2\pi)\) as the other, so \(\alpha + \beta = \beta\) is indeed a root. Thus, \(c = a\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a + b = c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b + c = a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(c + a = b\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(c = a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q65 - Sum of elements of inverse of matrix U</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a matrix</p><p>\(A = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 2 &amp; 1 &amp; 0 \\ 3 &amp; 2 &amp; 1 \end{pmatrix}\), if \(U_1\), \(U_2\) and \(U_3\) are \(3 \times 1\) column matrices satisfying</p><p>\(A U_1 = \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}\), \(A U_2 = \begin{pmatrix} 2 \\ 3 \\ 0 \end{pmatrix}\), \(A U_3 = \begin{pmatrix} 2 \\ 3 \\ 1 \end{pmatrix}\) and \(U\) is \(3 \times 3\) matrix whose columns are \(U_1\), \(U_2\) and \(U_3\). Then sum of the elements of \(U^{-1}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 2 &amp; 1 &amp; 0 \\ 3 &amp; 2 &amp; 1 \end{pmatrix}\), and \(U = \begin{pmatrix} U_1 &amp; U_2 &amp; U_3 \end{pmatrix}\) satisfies \(AU = B\), where \(B = \begin{pmatrix} 1 &amp; 2 &amp; 2 \\ 0 &amp; 3 &amp; 3 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(A\) and \(B\) are triangular matrices with nonzero diagonal entries, so both are invertible.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From \(AU = B\), we have \(U = A^{-1}B\), and therefore \(U^{-1} = (A^{-1}B)^{-1} = B^{-1}A\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, find \(B^{-1}\) by solving \(BX = I_3\) via back-substitution (or elementary row operations):<br/>Let \(B = \begin{pmatrix} 1 &amp; 2 &amp; 2 \\ 0 &amp; 3 &amp; 3 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\). Using row operations on \([B \mid I_3]\):<br/>- \(R_2 \rightarrow R_2 - 3R_3\) and then \(R_2 \rightarrow \frac{1}{3}R_2\) gives second row \(\begin{pmatrix} 0 &amp; 1 &amp; 0 \mid 0 &amp; \frac{1}{3} &amp; -1 \end{pmatrix}\).<br/>- \(R_1 \rightarrow R_1 - 2R_2 - 2R_3\) gives first row \(\begin{pmatrix} 1 &amp; 0 &amp; 0 \mid 1 &amp; -\frac{2}{3} &amp; 0 \end{pmatrix}\).<br/>Hence, \(B^{-1} = \begin{pmatrix} 1 &amp; -2/3 &amp; 0 \\ 0 &amp; 1/3 &amp; -1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\).<br/>Now compute \(U^{-1} = B^{-1}A\):<br/>\(U^{-1} = \begin{pmatrix} 1 &amp; -2/3 &amp; 0 \\ 0 &amp; 1/3 &amp; -1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 2 &amp; 1 &amp; 0 \\ 3 &amp; 2 &amp; 1 \end{pmatrix} = \begin{pmatrix} -1/3 &amp; -2/3 &amp; 0 \\ -7/3 &amp; -5/3 &amp; -1 \\ 3 &amp; 2 &amp; 1 \end{pmatrix}\).<br/>Sum of all elements of \(U^{-1}\):<br/>\((-1/3 - 2/3 + 0) + (-7/3 - 5/3 - 1) + (3 + 2 + 1) = -1 - 5 + 6 = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, the sum of all elements of \(U^{-1}\) is \(\mathbf{1}^T B^{-1} A \mathbf{1} = \begin{pmatrix} 1 &amp; 1 &amp; 1 \end{pmatrix} B^{-1} \begin{pmatrix} 1 \\ 3 \\ 6 \end{pmatrix} = \begin{pmatrix} 1 &amp; 1 &amp; 1 \end{pmatrix} \begin{pmatrix} -1 \\ -5 \\ 6 \end{pmatrix} = 0\). Thus, the sum of the elements of \(U^{-1}\) is \(0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2/3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q66 - Limit of sum of scaled differentiable function values</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: R \rightarrow R\) be differentiable at \(x = 0\). If \(f(0) = 0\) and \(f'(0) = 2\), then the value of \(\lim_{x \rightarrow 0} \frac{1}{x} [f(x) + f(2x) + f(3x) + \dots + f(2015x)]\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \rightarrow \mathbb{R}\) is differentiable at \(x = 0\) with \(f(0) = 0\) and \(f'(0) = 2\). We need \(\lim_{x \rightarrow 0} \frac{1}{x}\sum_{k=1}^{2015} f(kx)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is differentiable at \(0\) and \(f(0) = 0\), each term \(\frac{f(kx)}{x}\) has a finite limit as \(x \rightarrow 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Definition of derivative at \(0\): \(f'(0) = \lim_{h \rightarrow 0} \frac{f(h) - f(0)}{h}\). Sum of first \(n\) natural numbers: \(\sum_{k=1}^n k = \frac{n(n + 1)}{2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the limit as a finite sum:<br/>\(\lim_{x \rightarrow 0} \sum_{k=1}^{2015} k \cdot \frac{f(kx) - f(0)}{kx} = \sum_{k=1}^{2015} k \cdot f'(0)\).<br/>Substitute \(f'(0) = 2\):<br/>\(= 2 \sum_{k=1}^{2015} k = 2 \cdot \frac{2015 \times 2016}{2} = 2015 \times 2016\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For the linear function \(f(x) = 2x\) (which satisfies \(f(0) = 0\) and \(f'(0) = 2\)), the expression equals \(\frac{1}{x}\sum_{k=1}^{2015} 2kx = 2\sum_{k=1}^{2015} k = 2015 \times 2016\). Thus, the limit is \(2015 \times 2016\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2015\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2015 \times 2016\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2015 \times 2014\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q67 - Missing digits x and y in 17 factorial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x\) and \(y\) are digits such that \(17! = 3556xy428096000\), then \(x + y\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(17! = 3556xy428096000\), where \(x, y \in \{0, 1, 2, \dots, 9\}\) are base-10 digits. We need \(x + y\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(17!\) has \(9\) and \(11\) among its factors, \(17!\) is divisible by both \(9\) and \(11\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Divisibility by \(9\): the sum of all digits is a multiple of \(9\).<br/>Divisibility by \(11\): the alternating sum of digits is a multiple of \(11\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Sum of digits of \(3556xy428096000\):<br/>\(3 + 5 + 5 + 6 + x + y + 4 + 2 + 8 + 0 + 9 + 6 + 0 + 0 + 0 = 48 + x + y\).<br/>For divisibility by \(9\), \(48 + x + y \equiv 0 \pmod{9} \implies x + y \equiv 6 \pmod{9}\).<br/>Since \(0 \le x + y \le 18\), the possible values are \(x + y = 6\) or \(x + y = 15\).<br/>2. Alternating sum of digits (odd positions minus even positions from left):<br/>Odd positions: \(3 + 5 + x + 4 + 8 + 9 + 0 + 0 = 29 + x\).<br/>Even positions: \(5 + 6 + y + 2 + 0 + 6 + 0 = 19 + y\).<br/>Difference: \((29 + x) - (19 + y) = 10 + x - y \equiv 0 \pmod{11} \implies x - y \equiv 1 \pmod{11}\).<br/>Since \(-9 \le x - y \le 9\), we must have \(x - y = 1\).<br/>If \(x + y = 6\), then \(2x = 7\), which gives no integer solution. If \(x + y = 15\), then \(2x = 16 \implies x = 8\) and \(y = 7\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Both \(x = 8\) and \(y = 7\) are valid digits, giving \(x + y = 15\). Thus, \(x + y = 15\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(15\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(12\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(13\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:number-theory</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q68 - Recurrence relation for f(500) from weighted sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : N \rightarrow R\) be such that \(f(1) = 1\) and</p><p>\(f(1) + 2f(2) + 3f(3) + \dots + nf(n) = n(n+1)f(n)\), for all \(n \in N, n \geq 2\), where \(N\) is the set of natural numbers and \(R\) is the set of real numbers. Then the value of \(f(500)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(1) = 1\), and for all \(n \ge 2\), \(\sum_{k=1}^n k f(k) = n(n + 1)f(n)\). We need \(f(500)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(S_n = \sum_{k=1}^n k f(k)\). Note that the relation \(S_n = n(n + 1)f(n)\) is given for \(n \ge 2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(n \ge 3\), \(S_n - S_{n-1} = n f(n)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, evaluate \(f(2)\) by setting \(n = 2\):<br/>\(f(1) + 2f(2) = 2(3)f(2) \implies 1 + 2f(2) = 6f(2) \implies 4f(2) = 1 \implies f(2) = \frac{1}{4}\).<br/>Now, for any \(n \ge 3\), subtract \(S_{n-1} = (n - 1)n f(n - 1)\) from \(S_n = n(n + 1)f(n)\):<br/>\(n f(n) = n(n + 1)f(n) - (n - 1)n f(n - 1)\).<br/>Divide both sides by \(n\):<br/>\(f(n) = (n + 1)f(n) - (n - 1)f(n - 1) \implies n f(n) = (n - 1)f(n - 1)\).<br/>Thus, \(n f(n)\) is constant for all \(n \ge 2\):<br/>\(n f(n) = 2 f(2) = 2 \cdot \frac{1}{4} = \frac{1}{2} \implies f(n) = \frac{1}{2n}\) for all \(n \ge 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(n = 500\) gives \(f(500) = \frac{1}{2 \times 500} = \frac{1}{1000}\). Thus, \(f(500) = \frac{1}{1000}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1000\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(500\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/500\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1/1000\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q69 - Probability that exactly one of 5 cells is empty</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(5\) distinct balls are placed at random into \(5\) cells, then the probability that exactly one cell remains empty is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(5\) distinct balls are placed independently and uniformly at random into \(5\) distinct cells. We want the probability that exactly \(1\) cell remains empty.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each ball can be placed into any of the \(5\) cells, giving \(5^5\) equally likely outcomes. For exactly \(1\) cell to be empty, the \(5\) balls must occupy \(4\) cells with counts \((2, 1, 1, 1, 0)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(P = \frac{\text{Number of favorable placements}}{\text{Total number of placements}}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Count the favorable placements:<br/>1. Choose the \(1\) empty cell: \(\binom{5}{1} = 5\) ways.<br/>2. Choose the \(1\) cell (out of the remaining \(4\)) that receives \(2\) balls: \(\binom{4}{1} = 4\) ways.<br/>3. Choose which \(2\) of the \(5\) distinct balls go into that cell: \(\binom{5}{2} = 10\) ways.<br/>4. Place the remaining \(3\) distinct balls into the remaining \(3\) cells (\(1\) ball each): \(3! = 6\) ways.<br/>Total favorable ways \(= 5 \times 4 \times 10 \times 6 = 1200\).<br/>Therefore, the required probability is:<br/>\(P = \frac{1200}{5^5} = \frac{1200}{3125} = \frac{48}{125}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>\(\frac{48}{125} = 0.384 \in (0, 1)\). Thus, the probability that exactly one cell remains empty is \(\frac{48}{125}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(48/125\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(12/125\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8/125\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/125\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q70 - Conditional probability of lung cancer death among smokers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A survey of people in a given region showed that \(20\%\) were smokers. The probability of death due to lung cancer, given that a person smoked, was \(10\) times the probability of death due to lung cancer, given that a person did not smoke. If the probability of death due to lung cancer in the region is \(0.006\), what is the probability of death due to lung cancer given that a person is a smoker?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(S\) be the event that a person is a smoker, \(S'\) that a person is a non-smoker, and \(D\) be the event of death due to lung cancer.<br/>Given: \(P(S) = 0.2\), \(P(S') = 0.8\), \(P(D \mid S) = 10 P(D \mid S')\), and \(P(D) = 0.006\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The events \(S\) and \(S'\) partition the population. Let \(p = P(D \mid S')\), so \(P(D \mid S) = 10p\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Law of Total Probability: \(P(D) = P(S)P(D \mid S) + P(S')P(D \mid S')\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given values into the Law of Total Probability:<br/>\(0.006 = (0.2)(10p) + (0.8)(p)\)<br/>\(0.006 = 2p + 0.8p = 2.8p\)<br/>\(p = \frac{0.006}{2.8} = \frac{6}{2800} = \frac{3}{1400}\).<br/>Now compute \(P(D \mid S) = 10p\):<br/>\(P(D \mid S) = 10 \times \frac{3}{1400} = \frac{3}{140}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(0.2 \times \frac{3}{140} + 0.8 \times \frac{3}{1400} = \frac{0.6 + 0.24}{140} = \frac{0.84}{140} = 0.006\). Thus, the probability of death due to lung cancer given that a person is a smoker is \(\frac{3}{140}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/140\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/70\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3/140\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1/10\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q01 - Condition for unique solution of linear system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Under which of the following condition(s) does(do) the system of equations</p>
+\[\begin{pmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & (a-4) \end{pmatrix} \begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} 6 \\ 4 \\ a \end{pmatrix}\]
+<p>possesses(posses) unique solution ?</p>
+<hr/>
+<p>নিম্নলিখিত কোন শর্তাবলীর অধীনে</p>
+\[\begin{pmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & (a-4) \end{pmatrix} \begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} 6 \\ 4 \\ a \end{pmatrix}\]
+<p>সমীকরণগুচ্ছের অনন্য সমাধান থাকবে ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a system of three linear equations in three variables \(x, y, z\) in matrix form \(AX = B\), where \(A = \begin{pmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & a-4 \end{pmatrix}\), \(X = \begin{pmatrix} x \\ y \\ z \end{pmatrix}\), and \(B = \begin{pmatrix} 6 \\ 4 \\ a \end{pmatrix}\), with parameter \(a \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The system is over the field of real numbers, and the standard definition of the determinant of a \(3 \times 3\) matrix applies.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Cramer's rule (or invertibility of the coefficient matrix), a system of linear equations \(AX = B\) possesses a unique solution if and only if the determinant of the coefficient matrix is non-zero, i.e., \(\det(A) \neq 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the determinant of \(A\):
+\[\det(A) = \begin{vmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & a-4 \end{vmatrix}\]
+Applying the row operation \(R_3 \to R_3 - R_1\):
+\[\det(A) = \begin{vmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 0 & 0 & a-8 \end{vmatrix}\]
+Expanding along the third row:
+\[\det(A) = (a - 8)(1 \cdot 1 - 2 \cdot 2) = (a - 8)(1 - 4) = -3(a - 8)\]
+For a unique solution, \(\det(A) \neq 0\):
+\[-3(a - 8) \neq 0 \implies a \neq 8\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(a = 8\), the third row of \(A\) becomes identical to the first row, making \(\det(A) = 0\) and preventing a unique solution. For any \(a \neq 8\), \(A\) is invertible and \(X = A^{-1}B\) gives a unique solution. Thus, the required condition is \(a \neq 8\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের তিনটি চলরাশি \(x, y, z\)-বিশিষ্ট তিনটি রৈখিক সমীকরণের একটি গুচ্ছ ম্যাট্রিক্স আকারে \(AX = B\) দেওয়া হয়েছে, যেখানে \(A = \begin{pmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & a-4 \end{pmatrix}\), \(X = \begin{pmatrix} x \\ y \\ z \end{pmatrix}\), এবং \(B = \begin{pmatrix} 6 \\ 4 \\ a \end{pmatrix}\), এবং \(a \in \mathbb{R}\) একটি প্যারামিটার।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমীকরণগুচ্ছটি বাস্তব সংখ্যার ক্ষেত্রে বিবেচিত হয়েছে এবং \(3 \times 3\) ম্যাট্রিক্সের নির্ণায়কের সাধারণ সংজ্ঞা প্রযোজ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ক্রেমারের নিয়ম (বা সহগ ম্যাট্রিক্সের বিপরীতযোগ্যতা) অনুসারে, \(AX = B\) রৈখিক সমীকরণগুচ্ছের অনন্য সমাধান থাকবে যদি এবং কেবল যদি সহগ ম্যাট্রিক্সের নির্ণায়ক অশূন্য হয়, অর্থাৎ \(\det(A) \neq 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(A\)-এর নির্ণায়ক নির্ণয় করি:
+\[\det(A) = \begin{vmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 1 & 2 & a-4 \end{vmatrix}\]
+\(R_3 \to R_3 - R_1\) সারি প্রক্রিয়া প্রয়োগ করে পাই:
+\[\det(A) = \begin{vmatrix} 1 & 2 & 4 \\ 2 & 1 & 2 \\ 0 & 0 & a-8 \end{vmatrix}\]
+তৃতীয় সারি বরাবর বিস্তার করে পাই:
+\[\det(A) = (a - 8)(1 \cdot 1 - 2 \cdot 2) = (a - 8)(1 - 4) = -3(a - 8)\]
+অনন্য সমাধানের জন্য, \(\det(A) \neq 0\):
+\[-3(a - 8) \neq 0 \implies a \neq 8\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যখন \(a = 8\), তখন \(A\)-এর তৃতীয় সারি প্রথম সারির সাথে অভিন্ন হয়ে যায়, ফলে \(\det(A) = 0\) হয় এবং অনন্য সমাধান পাওয়া যায় না। \(a \neq 8\)-এর যেকোনো মানের জন্য \(A\) বিপরীতযোগ্য এবং \(X = A^{-1}B\) অনন্য সমাধান দেয়। সুতরাং, নির্ণেয় শর্তটি হলো \(a \neq 8\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\forall a \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>for all integral values of \(a\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a \neq 8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q02 - Coefficient of x in polynomial determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ x-1 & x^2 & (x+1)^3 \\ x & (x+1)^2 & (x+2)^3 \end{vmatrix}\), then coefficient of \(x\) in \(\Delta(x)\) is</p>
+<hr/>
+<p>যদি \(\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ x-1 & x^2 & (x+1)^3 \\ x & (x+1)^2 & (x+2)^3 \end{vmatrix}\) হয়, তবে \(\Delta(x)\)-এ \(x\) পদের সহগ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a \(3 \times 3\) determinant \(\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ x-1 & x^2 & (x+1)^3 \\ x & (x+1)^2 & (x+2)^3 \end{vmatrix}\), which is a polynomial in \(x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard algebraic expansion and row operations on determinants are valid for polynomial entries.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Row operations of the form \(R_i \to R_i - R_j\) leave the value of a determinant unchanged. Also, for any polynomial \(P(x)\), the coefficient of \(x\) is \(P'(0)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Apply \(R_3 \to R_3 - R_2\) and \(R_2 \to R_2 - R_1\) simultaneously:
+\[R_2 - R_1: \quad (1,\; 2x-1,\; 3x^2+3x+1)\]
+\[R_3 - R_2: \quad (1,\; 2x+1,\; 3x^2+9x+7)\]
+Thus,
+\[\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ 1 & 2x-1 & 3x^2+3x+1 \\ 1 & 2x+1 & 3x^2+9x+7 \end{vmatrix}\]
+Now apply \(R_3 \to R_3 - R_2\):
+\[\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ 1 & 2x-1 & 3x^2+3x+1 \\ 0 & 2 & 6x+6 \end{vmatrix}\]
+Expanding along the first column:
+\[\Delta(x) = (x-2)\left[(2x-1)(6x+6) - 2(3x^2+3x+1)\right] - 1\left[(x-1)^2(6x+6) - 2x^3\right]\]
+Simplify the first term:
+\[(x-2)(12x^2 + 6x - 6 - 6x^2 - 6x - 2) = (x-2)(6x^2 - 8) = 6x^3 - 12x^2 - 8x + 16\]
+Simplify the second term:
+\[-\left[(x^2 - 2x + 1)(6x + 6) - 2x^3\right] = -\left[6x^3 - 6x^2 - 6x + 6 - 2x^3\right] = -4x^3 + 6x^2 + 6x - 6\]
+Adding both terms gives:
+\[\Delta(x) = 2x^3 - 6x^2 - 2x + 10\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check at \(x = 0\): \(\Delta(0) = \begin{vmatrix} -2 & 1 & 0 \\ -1 & 0 & 1 \\ 0 & 1 & 8 \end{vmatrix} = -2(-1) - 1(-8) = 10\), which matches the constant term \(10\). Check at \(x = 1\): \(\Delta(1) = \begin{vmatrix} -1 & 0 & 1 \\ 0 & 1 & 8 \\ 1 & 4 & 27 \end{vmatrix} = -1(27-32) + 1(-1) = 4\), and \(2(1)^3 - 6(1)^2 - 2(1) + 10 = 4\). Therefore, the coefficient of \(x\) in \(\Delta(x)\) is \(-2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের একটি \(3 \times 3\) নির্ণায়ক \(\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ x-1 & x^2 & (x+1)^3 \\ x & (x+1)^2 & (x+2)^3 \end{vmatrix}\) দেওয়া হয়েছে, যা \(x\)-এর একটি বহুপদী সংখ্যামালা।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বহুপদী পদবিশিষ্ট নির্ণায়কের ক্ষেত্রে সাধারণ বীজগাণিতিক বিস্তার এবং সারি প্রক্রিয়া প্রযোজ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(R_i \to R_i - R_j\) আকারের সারি প্রক্রিয়া প্রয়োগ করলে নির্ণায়কের মান অপরিবর্তিত থাকে। এছাড়া, যেকোনো বহুপদী \(P(x)\)-এ \(x\)-এর সহগ হলো \(P'(0)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>একইসাথে \(R_3 \to R_3 - R_2\) এবং \(R_2 \to R_2 - R_1\) প্রয়োগ করে পাই:
+\[R_2 - R_1: \quad (1,\; 2x-1,\; 3x^2+3x+1)\]
+\[R_3 - R_2: \quad (1,\; 2x+1,\; 3x^2+9x+7)\]
+সুতরাং,
+\[\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ 1 & 2x-1 & 3x^2+3x+1 \\ 1 & 2x+1 & 3x^2+9x+7 \end{vmatrix}\]
+এখন \(R_3 \to R_3 - R_2\) প্রয়োগ করে পাই:
+\[\Delta(x) = \begin{vmatrix} x-2 & (x-1)^2 & x^3 \\ 1 & 2x-1 & 3x^2+3x+1 \\ 0 & 2 & 6x+6 \end{vmatrix}\]
+প্রথম স্তম্ভ বরাবর বিস্তার করে পাই:
+\[\Delta(x) = (x-2)\left[(2x-1)(6x+6) - 2(3x^2+3x+1)\right] - 1\left[(x-1)^2(6x+6) - 2x^3\right]\]
+প্রথম পদটি সরল করে পাই:
+\[(x-2)(12x^2 + 6x - 6 - 6x^2 - 6x - 2) = (x-2)(6x^2 - 8) = 6x^3 - 12x^2 - 8x + 16\]
+দ্বিতীয় পদটি সরল করে পাই:
+\[-\left[(x^2 - 2x + 1)(6x + 6) - 2x^3\right] = -\left[6x^3 - 6x^2 - 6x + 6 - 2x^3\right] = -4x^3 + 6x^2 + 6x - 6\]
+উভয় পদ যোগ করে পাই:
+\[\Delta(x) = 2x^3 - 6x^2 - 2x + 10\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 0\) বসিয়ে যাচাই: \(\Delta(0) = \begin{vmatrix} -2 & 1 & 0 \\ -1 & 0 & 1 \\ 0 & 1 & 8 \end{vmatrix} = -2(-1) - 1(-8) = 10\), যা ধ্রুবক পদ \(10\)-এর সাথে মেলে। \(x = 1\) বসিয়ে যাচাই: \(\Delta(1) = \begin{vmatrix} -1 & 0 & 1 \\ 0 & 1 & 8 \\ 1 & 4 & 27 \end{vmatrix} = -1(27-32) + 1(-1) = 4\), এবং \(2(1)^3 - 6(1)^2 - 2(1) + 10 = 4\)। অতএব, \(\Delta(x)\)-এ \(x\)-এর সহগ হলো \(-2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>-2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q03 - Trace of high power of upper triangular matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(A = \begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix}\) and \(A^{2018} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}\), then \((a + d)\) equals</p>
+<hr/>
+<p>যদি \(A = \begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix}\) ও \(A^{2018} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}\) হয়, তবে \((a + d)\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a \(2 \times 2\) complex matrix \(A = \begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix}\), where \(i = \sqrt{-1}\), and \(A^{2018} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard matrix multiplication over \(\mathbb{C}\) and the cyclic property \(i^2 = -1, i^4 = 1\) are used.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any upper triangular matrix \(A = \begin{pmatrix} \lambda_1 & k \\ 0 & \lambda_2 \end{pmatrix}\), its \(n\)-th power \(A^n\) for any positive integer \(n\) is also upper triangular with diagonal entries \(\lambda_1^n\) and \(\lambda_2^n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(A^2\):
+\[A^2 = \begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix}\begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix} = \begin{pmatrix} 1^2 & 1+i \\ 0 & i^2 \end{pmatrix}\]
+By mathematical induction, for any positive integer \(n\),
+\[A^n = \begin{pmatrix} 1^n & b_n \\ 0 & i^n \end{pmatrix}\]
+Setting \(n = 2018\):
+\[a = 1^{2018} = 1\]
+\[d = i^{2018} = i^{4 \times 504 + 2} = (i^4)^{504} \cdot i^2 = 1 \cdot (-1) = -1\]
+Therefore,
+\[a + d = 1 + (-1) = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(2018 \equiv 2 \pmod 4\), \(i^{2018} = -1\) is exact. Adding the two diagonal entries gives \(a + d = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের একটি \(2 \times 2\) জটিল ম্যাট্রিক্স \(A = \begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix}\) দেওয়া হয়েছে, যেখানে \(i = \sqrt{-1}\), এবং \(A^{2018} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>জটিল সংখ্যার ক্ষেত্রে সাধারণ ম্যাট্রিক্স গুণন এবং \(i^2 = -1, i^4 = 1\) চক্রাকার ধর্ম ব্যবহৃত হয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো ঊর্ধ্ব-ত্রিভুজাকার ম্যাট্রিক্স \(A = \begin{pmatrix} \lambda_1 & k \\ 0 & \lambda_2 \end{pmatrix}\)-এর জন্য, যেকোনো ধনাত্মক পূর্ণসংখ্যা \(n\)-এর ক্ষেত্রে \(A^n\)-ও একটি ঊর্ধ্ব-ত্রিভুজাকার ম্যাট্রিক্স হয় যার কর্ণীয় পদগুলি হলো \(\lambda_1^n\) এবং \(\lambda_2^n\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(A^2\) নির্ণয় করি:
+\[A^2 = \begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix}\begin{pmatrix} 1 & 1 \\ 0 & i \end{pmatrix} = \begin{pmatrix} 1^2 & 1+i \\ 0 & i^2 \end{pmatrix}\]
+গাণিতিক আরোহ পদ্ধতিতে, যেকোনো ধনাত্মক পূর্ণসংখ্যা \(n\)-এর জন্য,
+\[A^n = \begin{pmatrix} 1^n & b_n \\ 0 & i^n \end{pmatrix}\]
+\(n = 2018\) বসিয়ে পাই:
+\[a = 1^{2018} = 1\]
+\[d = i^{2018} = i^{4 \times 504 + 2} = (i^4)^{504} \cdot i^2 = 1 \cdot (-1) = -1\]
+অতএব,
+\[a + d = 1 + (-1) = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(2018 \equiv 2 \pmod 4\), তাই \(i^{2018} = -1\) সঠিক। দুটি কর্ণীয় পদের যোগফল \(a + d = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 + i\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2018</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q04 - Injectivity of composite function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S, T, U\) be three non-void sets and \(f : S \rightarrow T\), \(g : T \rightarrow U\) and composed mapping \(g \circ f : S \rightarrow U\) be defined. Let \(g \circ f\) be injective mapping. Then</p>
+<hr/>
+<p>মনে কর \(S, T, U\) তিনটি অশূন্য সেট এবং \(f : S \rightarrow T\), \(g : T \rightarrow U\) ও সংযোজক চিত্রণ \(g \circ f : S \rightarrow U\) সংজ্ঞাত করা যায়। যদি \(g \circ f\) একেক চিত্রণ হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(h : X \to Y\) is injective (one-one) if for all \(x_1, x_2 \in X\), \(h(x_1) = h(x_2)\) implies \(x_1 = x_2\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>We are given that the composite mapping \(g \circ f : S \to U\) is injective. Let \(x_1, x_2 \in S\) be any two elements such that \(f(x_1) = f(x_2)\). Applying the function \(g\) to both sides yields \(g(f(x_1)) = g(f(x_2))\), which means \((g \circ f)(x_1) = (g \circ f)(x_2)\). Since \(g \circ f\) is injective, it follows that \(x_1 = x_2\). Therefore, \(f\) must be injective.</p>
+<p><strong>Step 3: Application</strong><br/>However, \(g\) need not be injective. For instance, let \(S = \{1\}\), \(T = \{1, 2\}\), and \(U = \{1\}\), with \(f(1) = 1\) and \(g(1) = g(2) = 1\). Here \(g \circ f : S \to U\) is injective because \(S\) has only one element, and \(f\) is injective, but \(g\) is not injective because \(g(1) = g(2)\) with \(1 \neq 2\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>When \(g \circ f\) is injective, \(f\) is obviously injective, while \(g\) may or may not be injective.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>একটি চিত্রণ \(h : X \to Y\) একেক (injective) হবে যদি সকল \(x_1, x_2 \in X\)-এর জন্য \(h(x_1) = h(x_2)\) হলে \(x_1 = x_2\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>প্রদত্ত আছে যে সংযোজক চিত্রণ \(g \circ f : S \to U\) একটি একেক চিত্রণ। ধরি \(x_1, x_2 \in S\) এমন দুটি পদ যাতে \(f(x_1) = f(x_2)\)। উভয় পক্ষে \(g\) প্রয়োগ করে পাই \(g(f(x_1)) = g(f(x_2))\), অর্থাৎ \((g \circ f)(x_1) = (g \circ f)(x_2)\)। যেহেতু \(g \circ f\) একেক চিত্রণ, তাই \(x_1 = x_2\) হবে। সুতরাং, \(f\) অবশ্যই একেক চিত্রণ হবে।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>কিন্তু \(g\)-এর একেক হওয়া বাধ্যতামূলক নয়। উদাহরণস্বরূপ, ধরি \(S = \{1\}\), \(T = \{1, 2\}\), এবং \(U = \{1\}\), যেখানে \(f(1) = 1\) এবং \(g(1) = g(2) = 1\)। এখানে \(g \circ f : S \to U\) একেক চিত্রণ কারণ \(S\)-এ মাত্র একটি পদ আছে, এবং \(f\)-ও একেক, কিন্তু \(g\) একেক নয় কারণ \(1 \neq 2\) হওয়া সত্ত্বেও \(g(1) = g(2)\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>যখন \(g \circ f\) একেক চিত্রণ হয়, তখন \(f\) অবশ্যই একেক হবে, কিন্তু \(g\) একেক হতেও পারে আবার নাও হতে পারে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f, g\) both are injective.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>neither \(f\) nor \(g\) is injective.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is obviously injective.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g\) is obviously injective.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q05 - Finding unknown entry in adjoint matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(p = \begin{bmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{bmatrix}\) is the adjoint of the \(3 \times 3\) matrix \(A\) and \(\det A = 4\), then \(\alpha\) is equal to</p>
+<hr/>
+<p>যদি \(p = \begin{bmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{bmatrix}\), \(3 \times 3\) ম্যাট্রিক্স \(A\)-এর adjoint ম্যাট্রিক্স হয় এবং \(\det A = 4\) হয় তবে \(\alpha\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(p = \operatorname{adj}(A) = \begin{bmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{bmatrix}\), where \(A\) is a \(3 \times 3\) matrix with \(\det(A) = 4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard properties of determinants and adjoint matrices of order \(n = 3\) apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any \(n \times n\) matrix \(A\), the determinant of its adjoint satisfies:
+\[\det(\operatorname{adj}(A)) = (\det A)^{n-1}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(n = 3\) and \(\det A = 4\), so:
+\[\det(p) = (\det A)^{3-1} = 4^2 = 16\]
+Now evaluate \(\det(p)\) by expanding along the first row:
+\[\det(p) = \begin{vmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{vmatrix} = 1(3 \cdot 4 - 3 \cdot 4) - \alpha(1 \cdot 4 - 3 \cdot 2) + 3(1 \cdot 4 - 3 \cdot 2)\]
+\[= 1(0) - \alpha(4 - 6) + 3(4 - 6) = 2\alpha - 6\]
+Equating the two expressions for \(\det(p)\):
+\[2\alpha - 6 = 16 \implies 2\alpha = 22 \implies \alpha = 11\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(\alpha = 11\) back into \(\det(p)\) gives \(2(11) - 6 = 16 = 4^2\), which is consistent with \(\det(\operatorname{adj}(A)) = (\det A)^2\). Thus, \(\alpha = 11\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত আছে যে \(p = \operatorname{adj}(A) = \begin{bmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{bmatrix}\), যেখানে \(A\) একটি \(3 \times 3\) ম্যাট্রিক্স এবং \(\det(A) = 4\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(n = 3\) ক্রমের ম্যাট্রিক্সের নির্ণায়ক ও অ্যাডজয়েন্ট ম্যাট্রিক্সের সাধারণ ধর্মাবলী প্রযোজ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো \(n \times n\) ম্যাট্রিক্স \(A\)-এর অ্যাডজয়েন্টের নির্ণায়ক নিচের সূত্র মেনে চলে:
+\[\det(\operatorname{adj}(A)) = (\det A)^{n-1}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>এখানে \(n = 3\) এবং \(\det A = 4\), তাই:
+\[\det(p) = (\det A)^{3-1} = 4^2 = 16\]
+এখন প্রথম সারি বরাবর বিস্তার করে \(\det(p)\) নির্ণয় করি:
+\[\det(p) = \begin{vmatrix} 1 & \alpha & 3 \\ 1 & 3 & 3 \\ 2 & 4 & 4 \end{vmatrix} = 1(3 \cdot 4 - 3 \cdot 4) - \alpha(1 \cdot 4 - 3 \cdot 2) + 3(1 \cdot 4 - 3 \cdot 2)\]
+\[= 1(0) - \alpha(4 - 6) + 3(4 - 6) = 2\alpha - 6\]
+\(\det(p)\)-এর মান দুটি সমান করে পাই:
+\[2\alpha - 6 = 16 \implies 2\alpha = 22 \implies \alpha = 11\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\det(p)\)-এ \(\alpha = 11\) বসিয়ে পাই \(2(11) - 6 = 16 = 4^2\), যা \(\det(\operatorname{adj}(A)) = (\det A)^2\) সূত্রের সাথে সামঞ্জস্যপূর্ণ। সুতরাং, \(\alpha = 11\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>11</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q06 - Range of parameter for mutually exclusive events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(A, B, C\) are mutually exclusive events such that \(P(A) = \frac{3x+1}{3}\), \(P(B) = \frac{1-x}{4}\) and \(P(C) = \frac{1-2x}{2}\). Then the set of possible values of \(x\) are in</p>
+<hr/>
+<p>\(A, B\) ও \(C\) এমন তিনটি পরস্পর বিচ্ছিন্ন ঘটনা যে \(P(A) = \frac{3x+1}{3}\), \(P(B) = \frac{1-x}{4}\) এবং \(P(C) = \frac{1-2x}{2}\) হয়। সেক্ষেত্রে \(x\)-এর সম্ভাব্য মানের সেট হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A, B, C\) are mutually exclusive events with probabilities \(P(A) = \frac{3x+1}{3}\), \(P(B) = \frac{1-x}{4}\), and \(P(C) = \frac{1-2x}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the axioms of probability, every event's probability lies in \([0, 1]\), and the probability of the union of mutually exclusive events is the sum of their individual probabilities, which must also be at most \(1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(0 \le P(E) \le 1\) for any event \(E\).<br/>2. For mutually exclusive events \(A, B, C\): \(0 \le P(A) + P(B) + P(C) \le 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Apply \(0 \le P(E) \le 1\) to each event:
+\[0 \le \frac{3x+1}{3} \le 1 \implies -1 \le 3x \le 2 \implies -\frac{1}{3} \le x \le \frac{2}{3}\]
+\[0 \le \frac{1-x}{4} \le 1 \implies 0 \le 1-x \le 4 \implies -3 \le x \le 1\]
+\[0 \le \frac{1-2x}{2} \le 1 \implies 0 \le 1-2x \le 2 \implies -\frac{1}{2} \le x \le \frac{1}{2}\]
+Next, apply \(P(A) + P(B) + P(C) \le 1\):
+\[\frac{3x+1}{3} + \frac{1-x}{4} + \frac{1-2x}{2} \le 1\]
+Multiply through by \(12\):
+\[4(3x+1) + 3(1-x) + 6(1-2x) \le 12\]
+\[12x + 4 + 3 - 3x + 6 - 12x \le 12\]
+\[-3x + 13 \le 12 \implies 3x \ge 1 \implies x \ge \frac{1}{3}\]
+Taking the intersection of all intervals:
+\[\max\left(-\frac{1}{3}, -3, -\frac{1}{2}, \frac{1}{3}\right) \le x \le \min\left(\frac{2}{3}, 1, \frac{1}{2}\right)\]
+\[\frac{1}{3} \le x \le \frac{1}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \frac{1}{3}\), \(P(A) = \frac{2}{3}\), \(P(B) = \frac{1}{6}\), \(P(C) = \frac{1}{6}\), and their sum is \(1\). At \(x = \frac{1}{2}\), \(P(A) = \frac{5}{6}\), \(P(B) = \frac{1}{8}\), \(P(C) = 0\), and their sum is \(\frac{23}{24} \le 1\). Thus, \(x \in \left[\frac{1}{3}, \frac{1}{2}\right]\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(A, B, C\) হলো পরস্পর বিচ্ছিন্ন ঘটনা যাদের সম্ভাবনা যথাক্রমে \(P(A) = \frac{3x+1}{3}\), \(P(B) = \frac{1-x}{4}\), এবং \(P(C) = \frac{1-2x}{2}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সম্ভাবনার স্বতঃসিদ্ধ অনুসারে, প্রতিটি ঘটনার সম্ভাবনা \([0, 1]\) ব্যবধিতে থাকে এবং পরস্পর বিচ্ছিন্ন ঘটনাগুলির সংযোগের সম্ভাবনা তাদের পৃথক সম্ভাবনার সমষ্টির সমান, যা অনধিক \(1\) হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. যেকোনো ঘটনা \(E\)-এর জন্য \(0 \le P(E) \le 1\)।<br/>২. পরস্পর বিচ্ছিন্ন ঘটনা \(A, B, C\)-এর জন্য: \(0 \le P(A) + P(B) + P(C) \le 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রতিটি ঘটনার জন্য \(0 \le P(E) \le 1\) প্রয়োগ করে পাই:
+\[0 \le \frac{3x+1}{3} \le 1 \implies -1 \le 3x \le 2 \implies -\frac{1}{3} \le x \le \frac{2}{3}\]
+\[0 \le \frac{1-x}{4} \le 1 \implies 0 \le 1-x \le 4 \implies -3 \le x \le 1\]
+\[0 \le \frac{1-2x}{2} \le 1 \implies 0 \le 1-2x \le 2 \implies -\frac{1}{2} \le x \le \frac{1}{2}\]
+এখন \(P(A) + P(B) + P(C) \le 1\) প্রয়োগ করে পাই:
+\[\frac{3x+1}{3} + \frac{1-x}{4} + \frac{1-2x}{2} \le 1\]
+উভয় পক্ষকে \(12\) দিয়ে গুণ করে পাই:
+\[4(3x+1) + 3(1-x) + 6(1-2x) \le 12\]
+\[12x + 4 + 3 - 3x + 6 - 12x \le 12\]
+\[-3x + 13 \le 12 \implies 3x \ge 1 \implies x \ge \frac{1}{3}\]
+সবকটি ব্যবধির ছেদ (intersection) নিয়ে পাই:
+\[\frac{1}{3} \le x \le \frac{1}{2}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = \frac{1}{3}\)-তে, \(P(A) = \frac{2}{3}\), \(P(B) = \frac{1}{6}\), \(P(C) = \frac{1}{6}\), এবং এদের সমষ্টি \(1\)। \(x = \frac{1}{2}\)-তে, \(P(A) = \frac{5}{6}\), \(P(B) = \frac{1}{8}\), \(P(C) = 0\), এবং এদের সমষ্টি \(\frac{23}{24} \le 1\)। সুতরাং, \(x \in \left[\frac{1}{3}, \frac{1}{2}\right]\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([0, 1]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left[\frac{1}{3}, \frac{1}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[\frac{1}{3}, \frac{2}{3}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[\frac{1}{3}, \frac{13}{3}\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q07 - Probability of non-zero binary 2x2 determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A determinant is chosen at random from the set of all determinants of order 2 with elements 0 or 1 only. The probability that the determinant chosen is non-zero is</p>
+<hr/>
+<p>দ্বিতীয় ক্রমের সকল নির্ণায়ক থেকে এমন একটি নির্ণায়ক নেওয়া হল যার প্রতিটি উপাদান কেবল মাত্র 0 অথবা 1। নির্ণায়কটির মান অশূন্য হওয়ার সম্ভাবনা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We consider all \(2 \times 2\) determinants \(\Delta = \begin{vmatrix} a & b \\ c & d \end{vmatrix}\) where each entry \(a, b, c, d \in \{0, 1\}\). One determinant is chosen uniformly at random.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(2 \times 2\) binary matrices are equally likely.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The value of the determinant is \(\Delta = ad - bc\), and the classical probability is:
+\[P(\Delta \neq 0) = \frac{\text{Number of favourable outcomes}}{\text{Total number of outcomes}}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since each of the \(4\) positions \(a, b, c, d\) can be filled in \(2\) ways (\(0\) or \(1\)), the total number of such determinants is:
+\[2^4 = 16\]
+Because \(a, b, c, d \in \{0, 1\}\), both products \(ad\) and \(bc\) can only take values \(0\) or \(1\). Thus, \(\Delta = ad - bc \neq 0\) if and only if \(ad \neq bc\), which splits into two mutually exclusive cases:<br/>
+Case 1: \(ad = 1\) and \(bc = 0\). Here \((a, d) = (1, 1)\) (1 way), while \((b, c) \in \{(0, 0), (0, 1), (1, 0)\}\) (3 ways). This gives \(1 \times 3 = 3\) determinants.<br/>
+Case 2: \(ad = 0\) and \(bc = 1\). Here \((b, c) = (1, 1)\) (1 way), while \((a, d) \in \{(0, 0), (0, 1), (1, 0)\}\) (3 ways). This gives \(3 \times 1 = 3\) determinants.<br/>
+Total number of non-zero determinants \(= 3 + 3 = 6\).<br/>
+Therefore, the required probability is:
+\[P(\Delta \neq 0) = \frac{6}{16} = \frac{3}{8}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The probability lies between \(0\) and \(1\), and the remaining \(10\) determinants have \(\Delta = 0\) (9 with \(ad=bc=0\) and 1 with \(ad=bc=1\)), summing to \(16\). Thus, the probability is \(\frac{3}{8}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমরা দ্বিতীয় ক্রমের সকল নির্ণায়ক \(\Delta = \begin{vmatrix} a & b \\ c & d \end{vmatrix}\) বিবেচনা করছি যেখানে প্রতিটি উপাদান \(a, b, c, d \in \{0, 1\}\)। এগুলির মধ্য থেকে যথেচ্ছভাবে একটি নির্ণায়ক নির্বাচন করা হলো।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিটি \(2 \times 2\) নির্ণায়ক নির্বাচিত হওয়ার সম্ভাবনা সমান।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নির্ণায়কটির মান হলো \(\Delta = ad - bc\), এবং সম্ভাবনার সাধারণ সূত্র হলো:
+\[P(\Delta \neq 0) = \frac{\text{অনুকূল ফলাফলের সংখ্যা}}{\text{মোট ফলাফলের সংখ্যা}}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(a, b, c, d\) এই \(4\)-টি স্থানের প্রতিটি \(2\) ভাবে (\(0\) অথবা \(1\)) পূরণ করা যায়, তাই মোট নির্ণায়কের সংখ্যা:
+\[2^4 = 16\]
+যেহেতু \(a, b, c, d \in \{0, 1\}\), তাই \(ad\) এবং \(bc\) উভয়ের মান কেবল \(0\) বা \(1\) হতে পারে। সুতরাং, \(\Delta = ad - bc \neq 0\) হবে যদি এবং কেবল যদি \(ad \neq bc\) হয়, যা দুটি পরস্পর বিচ্ছিন্ন ক্ষেত্রে ঘটে:<br/>
+ক্ষেত্র ১: \(ad = 1\) এবং \(bc = 0\)। এখানে \((a, d) = (1, 1)\) (১টি উপায়) এবং \((b, c) \in \{(0, 0), (0, 1), (1, 0)\}\) (৩টি উপায়)। এতে \(1 \times 3 = 3\)-টি নির্ণায়ক পাওয়া যায়।<br/>
+ক্ষেত্র ২: \(ad = 0\) এবং \(bc = 1\)। এখানে \((b, c) = (1, 1)\) (১টি উপায়) এবং \((a, d) \in \{(0, 0), (0, 1), (1, 0)\}\) (৩টি উপায়)। এতে \(3 \times 1 = 3\)-টি নির্ণায়ক পাওয়া যায়।<br/>
+মোট অশূন্য নির্ণায়কের সংখ্যা \(= 3 + 3 = 6\)।<br/>
+অতএব, নির্ণেয় সম্ভাবনা:
+\[P(\Delta \neq 0) = \frac{6}{16} = \frac{3}{8}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সম্ভাবনার মান \(0\) ও \(1\)-এর মধ্যে অবস্থিত, এবং বাকি \(10\)-টি নির্ণায়কের মান শূন্য (যার মধ্যে ৯টিতে \(ad=bc=0\) এবং ১টিতে \(ad=bc=1\)), মোট \(16\)-টি। সুতরাং, নির্ণেয় সম্ভাবনা হলো \(\frac{3}{8}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{16}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3}{8}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{8}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q08 - Bijectivity of rational mapping</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For the mapping \(f : \mathbb{R} - \{1\} \rightarrow \mathbb{R} - \{2\}\), given by \(f(x) = \frac{2x}{x-1}\), which of the following is correct ?</p>
+<hr/>
+<p>\(f : \mathbb{R} - \{1\} \rightarrow \mathbb{R} - \{2\}\) চিত্রণটি এভাবে সজ্ঞাত আছে যে \(f(x) = \frac{2x}{x-1}\) হবে। তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A mapping \(f : A \to B\) is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\) for all \(x_1, x_2 \in A\). It is onto (surjective) if for every \(y \in B\), there exists \(x \in A\) such that \(f(x) = y\).</p>
+<p><strong>Step 2: Evaluation (One-One Check)</strong><br/>Let \(x_1, x_2 \in \mathbb{R} - \{1\}\) be such that \(f(x_1) = f(x_2)\):
+\[\frac{2x_1}{x_1 - 1} = \frac{2x_2}{x_2 - 1}\]
+Cross-multiplying gives:
+\[x_1(x_2 - 1) = x_2(x_1 - 1) \implies x_1 x_2 - x_1 = x_1 x_2 - x_2 \implies x_1 = x_2\]
+Hence, \(f\) is one-one.</p>
+<p><strong>Step 3: Application (Onto Check)</strong><br/>Let \(y \in \mathbb{R} - \{2\}\) be an arbitrary element in the codomain. Setting \(y = \frac{2x}{x-1}\):
+\[y(x - 1) = 2x \implies x(y - 2) = y \implies x = \frac{y}{y - 2}\]
+Since \(y \neq 2\), \(x\) is a well-defined real number. Moreover, \(x = \frac{y}{y-2} \neq 1\) (since \(\frac{y}{y-2} = 1\) would imply \(y = y - 2\), which is impossible). Therefore, \(x \in \mathbb{R} - \{1\}\) and \(f(x) = y\), proving that \(f\) is onto.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The mapping \(f\) is both one-one and onto.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>একটি চিত্রণ \(f : A \to B\) একেক (one-one) হবে যদি সকল \(x_1, x_2 \in A\)-এর জন্য \(f(x_1) = f(x_2) \implies x_1 = x_2\) হয়। এটি উপরিচিত্রণ (onto) হবে যদি প্রতিটি \(y \in B\)-এর জন্য এমন একটি \(x \in A\) থাকে যাতে \(f(x) = y\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন (একেক চিত্রণ যাচাই)</strong><br/>ধরি \(x_1, x_2 \in \mathbb{R} - \{1\}\) এমন যে \(f(x_1) = f(x_2)\):
+\[\frac{2x_1}{x_1 - 1} = \frac{2x_2}{x_2 - 1}\]
+বজ্রগুণন করে পাই:
+\[x_1(x_2 - 1) = x_2(x_1 - 1) \implies x_1 x_2 - x_1 = x_1 x_2 - x_2 \implies x_1 = x_2\]
+সুতরাং, \(f\) একটি একেক চিত্রণ।</p>
+<p><strong>ধাপ ৩: প্রয়োগ (উপরিচিত্রণ যাচাই)</strong><br/>ধরি সহ-ক্ষেত্রের যেকোনো একটি পদ \(y \in \mathbb{R} - \{2\}\)। \(y = \frac{2x}{x-1}\) ধরে পাই:
+\[y(x - 1) = 2x \implies x(y - 2) = y \implies x = \frac{y}{y - 2}\]
+যেহেতু \(y \neq 2\), তাই \(x\) একটি সুসংজ্ঞাত বাস্তব সংখ্যা। তাছাড়া, \(x = \frac{y}{y-2} \neq 1\) (কারণ \(\frac{y}{y-2} = 1\) হলে \(y = y - 2\) হয়, যা অসম্ভব)। অতএব, \(x \in \mathbb{R} - \{1\}\) এবং \(f(x) = y\), যা প্রমাণ করে যে \(f\) একটি উপরিচিত্রণ।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(f\) চিত্রণটি একেক এবং উপরিচিত্রণ উভয়ই হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is one-one but not onto</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is onto but not one-one</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is neither one-one nor onto</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is both one-one and onto</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q09 - Fixed point of variable straight line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the algebraic sum of the distances from the points \((2, 0)\), \((0, 2)\) and \((1, 1)\) to a variable straight line be zero, then the line passes through the fixed point</p>
+<hr/>
+<p>একটি চলমান সরলরেখা থেকে তিনটি বিন্দু \((2, 0)\), \((0, 2)\) ও \((1, 1)\)-এর দূরত্বের বীজগণিতীয় সমষ্টি যদি শূন্য হয়, তবে ঐ সরলরেখাটি যে নির্দিষ্ট বিন্দুগামী হবে সেটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three fixed points \((2, 0)\), \((0, 2)\), and \((1, 1)\) are given, and the algebraic sum of their perpendicular distances to a variable straight line is zero.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the variable straight line be \(ax + by + c = 0\), where \(a, b, c \in \mathbb{R}\) with \(a^2 + b^2 \neq 0\). The signed (algebraic) perpendicular distance from a point \((x_1, y_1)\) to this line is \(\frac{ax_1 + by_1 + c}{\sqrt{a^2 + b^2}}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The algebraic sum of distances from \(n\) points \((x_i, y_i)\) to \(ax + by + c = 0\) is zero if and only if the line passes through the centroid \(\left(\frac{\sum x_i}{n}, \frac{\sum y_i}{n}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Summing the signed distances from \((2, 0)\), \((0, 2)\), and \((1, 1)\) to \(ax + by + c = 0\):
+\[\frac{2a + 0\cdot b + c}{\sqrt{a^2 + b^2}} + \frac{0\cdot a + 2b + c}{\sqrt{a^2 + b^2}} + \frac{a + b + c}{\sqrt{a^2 + b^2}} = 0\]
+Since \(\sqrt{a^2 + b^2} \neq 0\), the numerator must be zero:
+\[(2a + c) + (2b + c) + (a + b + c) = 0\]
+\[3a + 3b + 3c = 0 \implies a(1) + b(1) + c = 0\]
+This condition shows that \((x, y) = (1, 1)\) satisfies the line equation \(ax + by + c = 0\) for all permissible \(a, b, c\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The centroid of \((2, 0)\), \((0, 2)\), and \((1, 1)\) is \(\left(\frac{2+0+1}{3}, \frac{0+2+1}{3}\right) = (1, 1)\). Hence, the variable line always passes through the fixed point \((1, 1)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>তিনটি নির্দিষ্ট বিন্দু \((2, 0)\), \((0, 2)\) এবং \((1, 1)\) দেওয়া আছে, এবং একটি চলমান সরলরেখা থেকে এদের লম্ব দূরত্বের বীজগণিতীয় সমষ্টি শূন্য।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি চলমান সরলরেখাটির সমীকরণ \(ax + by + c = 0\), যেখানে \(a, b, c \in \mathbb{R}\) এবং \(a^2 + b^2 \neq 0\)। একটি বিন্দু \((x_1, y_1)\) থেকে এই রেখার সচিহ্ন (বীজগণিতীয়) লম্ব দূরত্ব হলো \(\frac{ax_1 + by_1 + c}{\sqrt{a^2 + b^2}}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\)-টি বিন্দু \((x_i, y_i)\) থেকে \(ax + by + c = 0\) রেখার দূরত্বের বীজগণিতীয় সমষ্টি শূন্য হবে যদি এবং কেবল যদি রেখাটি বিন্দুগুলির ভরকেন্দ্র \(\left(\frac{\sum x_i}{n}, \frac{\sum y_i}{n}\right)\) দিয়ে যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\((2, 0)\), \((0, 2)\) এবং \((1, 1)\) থেকে \(ax + by + c = 0\) রেখার সচিহ্ন দূরত্বগুলির সমষ্টি শূন্য করে পাই:
+\[\frac{2a + 0\cdot b + c}{\sqrt{a^2 + b^2}} + \frac{0\cdot a + 2b + c}{\sqrt{a^2 + b^2}} + \frac{a + b + c}{\sqrt{a^2 + b^2}} = 0\]
+যেহেতু \(\sqrt{a^2 + b^2} \neq 0\), তাই লব শূন্য হবে:
+\[(2a + c) + (2b + c) + (a + b + c) = 0\]
+\[3a + 3b + 3c = 0 \implies a(1) + b(1) + c = 0\]
+এই শর্তটি দেখায় যে \((x, y) = (1, 1)\) বিন্দুটি \(a, b, c\)-এর সকল বৈধ মানের জন্য \(ax + by + c = 0\) সমীকরণকে সিদ্ধ করে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\((2, 0)\), \((0, 2)\) ও \((1, 1)\)-এর ভরকেন্দ্র হলো \(\left(\frac{2+0+1}{3}, \frac{0+2+1}{3}\right) = (1, 1)\)। অতএব, চলমান সরলরেখাটি সর্বদা \((1, 1)\) নির্দিষ্ট বিন্দুগামী হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-1, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1, -1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-1, -1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((1, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q10 - Locus of vertex with constant vertical angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The side \(AB\) of \(\triangle ABC\) is fixed and is of length \(2a\) unit. The vertex moves in the plane such that the vertical angle is always constant and is \(\alpha\). Let \(x\)-axis be along \(AB\) and the origin be at \(A\). Then the locus of the vertex is</p>
+<hr/>
+<p>\(\triangle ABC\) ত্রিভুজের \(AB\) বাহু অনড় ও \(2a\) একক দৈর্ঘ্য সম্পন্ন। শীর্ষকৌণিক বিন্দুটি ঐ তলে এরূপভাবে চলমান যে শীর্ষকোণটি সর্বদাই ধ্রুবক \(\alpha\) হবে। মনে কর ভূমি রেখা \(AB\) বরাবর \(x\)-অক্ষ রয়েছে ও মূলবিন্দুটি \(A\)-তে রয়েছে। সেক্ষেত্রে শীর্ষবিন্দুর সঞ্চারণপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), side \(AB\) has fixed length \(2a\), with \(A\) at the origin \((0, 0)\) and \(AB\) along the positive \(x\)-axis, so \(B = (2a, 0)\). The moving vertex \(C(x, y)\) moves such that \(\angle ACB = \alpha\) (constant).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(C(x, y)\) lies in the upper half-plane (\(y > 0\)) with \(0 < \alpha < \pi\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the angle-between-two-lines formula, if \(m_1\) and \(m_2\) are the slopes of \(AC\) and \(BC\) respectively, then \(\tan \alpha = \frac{m_1 - m_2}{1 + m_1 m_2}\) (for acute \(\alpha\), or more generally the directed angle from \(BC\) to \(AC\) is \(\alpha\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The slopes of \(AC\) and \(BC\) are:
+\[m_1 = \frac{y}{x}, \qquad m_2 = \frac{y}{x - 2a}\]
+Since the angle from \(BC\) to \(AC\) is \(\alpha\) (counterclockwise when \(y > 0\)):
+\[\tan \alpha = \frac{m_2 - m_1}{1 + m_1 m_2} \text{ or } \frac{m_1 - m_2}{1 + m_1 m_2}\]
+Wait: let us check the orientation carefully. For \(C\) at \((a, a\cot(\alpha/2))\) on the perpendicular bisector of \(AB\), \(m_1 = \cot(\alpha/2) > 0\) and \(m_2 = -\cot(\alpha/2) < 0\), so \(m_1 - m_2 > 0\) and \(1 + m_1 m_2 = 1 - \cot^2(\alpha/2)\). Actually, using the circle geometry directly avoids sign ambiguity: the locus of \(C\) is a circular arc passing through \(A(0,0)\) and \(B(2a,0)\) whose center lies on the perpendicular bisector \(x = a\). Since chord \(AB\) subtends angle \(\alpha\) at \(C\), it subtends \(2\alpha\) at the center \(O(a, k)\), so \(k = a \cot \alpha\) and the radius is \(R = \sqrt{a^2 + a^2 \cot^2 \alpha}\).<br/>
+The equation of this circle is:
+\[(x - a)^2 + (y - a\cot\alpha)^2 = a^2 + a^2\cot^2\alpha\]
+Expanding both sides:
+\[x^2 - 2ax + a^2 + y^2 - 2ay\cot\alpha + a^2\cot^2\alpha = a^2 + a^2\cot^2\alpha\]
+\[x^2 + y^2 - 2ax - 2ay\cot\alpha = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check at \(\alpha = \frac{\pi}{2}\): \(\cot\frac{\pi}{2} = 0\), and the equation reduces to \(x^2 + y^2 - 2ax = 0\), which is the circle with \(AB\) as diameter, as expected by Thales's theorem. Thus, the locus is \(x^2 + y^2 - 2ax - 2ay \cot \alpha = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(\triangle ABC\)-তে, \(AB\) বাহুর দৈর্ঘ্য \(2a\) (স্থির), \(A\) মূলবিন্দু \((0, 0)\)-তে অবস্থিত এবং \(AB\) ধনাত্মক \(x\)-অক্ষ বরাবর অবস্থিত, অর্থাৎ \(B = (2a, 0)\)। চলমান শীর্ষবিন্দু \(C(x, y)\) এমনভাবে চলে যাতে \(\angle ACB = \alpha\) (ধ্রুবক) হয়।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(C(x, y)\) উপরের অর্ধতলে (\(y > 0\)) অবস্থিত এবং \(0 < \alpha < \pi\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>বৃত্তের জ্যামিতি অনুসারে, \(A(0,0)\) এবং \(B(2a,0)\) বিন্দুগামী যে বৃত্তের উপরস্থ বিন্দু \(C\)-তে \(AB\) জ্যা \(\alpha\) কোণ উৎপন্ন করে, তার কেন্দ্র \(AB\)-এর লম্ব সমদ্বিখণ্ডক \(x = a\)-এর উপর অবস্থিত এবং কেন্দ্রে উৎপন্ন কোণ \(2\alpha\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>কেন্দ্র \(O(a, k)\) এবং \(AB\)-এর মধ্যবিন্দু \(M(a, 0)\) হলে, \(\triangle OAM\)-এ \(\angle AOM = \alpha\) এবং \(AM = a\), তাই \(k = OM = a \cot \alpha\)। বৃত্তের ব্যাসার্ধ \(R = OA = \sqrt{a^2 + a^2 \cot^2 \alpha}\)।<br/>
+সুতরাং বৃত্তটির সমীকরণ:
+\[(x - a)^2 + (y - a\cot\alpha)^2 = a^2 + a^2\cot^2\alpha\]
+উভয় পক্ষ বিস্তার করে পাই:
+\[x^2 - 2ax + a^2 + y^2 - 2ay\cot\alpha + a^2\cot^2\alpha = a^2 + a^2\cot^2\alpha\]
+\[x^2 + y^2 - 2ax - 2ay\cot\alpha = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\alpha = \frac{\pi}{2}\) বসালে \(\cot\frac{\pi}{2} = 0\) হয় এবং সমীকরণটি \(x^2 + y^2 - 2ax = 0\)-এ পরিণত হয়, যা \(AB\)-কে ব্যাস করে অঙ্কিত বৃত্ত (থ্যালেসের উপপাদ্য অনুসারে সঠিক)। অতএব, সঞ্চারপথের সমীকরণ হলো \(x^2 + y^2 - 2ax - 2ay \cot \alpha = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 2ax \sin \alpha + a^2 \cos \alpha = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 2ax - 2ay \cot \alpha = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 2ax \cos \alpha - a^2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - ax \sin \alpha - ay \cos \alpha = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q11 - Maximum value of product of cosines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((\cot \alpha_1)(\cot \alpha_2) \dots (\cot \alpha_n) = 1\), \(0 < \alpha_1, \alpha_2, \dots, \alpha_n < \pi/2\), then the maximum value of \((\cos \alpha_1)(\cos \alpha_2) \dots (\cos \alpha_n)\) is given by</p>
+<hr/>
+<p>\((\cot \alpha_1)(\cot \alpha_2) \dots (\cot \alpha_n) = 1\), \(0 < \alpha_1, \alpha_2, \dots, \alpha_n < \pi/2\) হলে \((\cos \alpha_1)(\cos \alpha_2) \dots (\cos \alpha_n)\)-এর সর্বোচ্চ মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\prod_{i=1}^{n} \cot \alpha_i = 1\), where \(0 < \alpha_i < \frac{\pi}{2}\) for each \(i = 1, 2, \dots, n\). We need to maximize \(P = \prod_{i=1}^{n} \cos \alpha_i\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 < \alpha_i < \frac{\pi}{2}\), all \(\sin \alpha_i > 0\), \(\cos \alpha_i > 0\), and \(0 < 2\alpha_i < \pi\), so \(\sin(2\alpha_i) > 0\) and \(P > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cot \alpha_i = \frac{\cos \alpha_i}{\sin \alpha_i}\).<br/>2. \(\sin(2\alpha_i) = 2 \sin \alpha_i \cos \alpha_i \le 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the given condition:
+\[\frac{\cos \alpha_1 \cos \alpha_2 \dots \cos \alpha_n}{\sin \alpha_1 \sin \alpha_2 \dots \sin \alpha_n} = 1 \implies P = \prod_{i=1}^{n} \cos \alpha_i = \prod_{i=1}^{n} \sin \alpha_i\]
+Squaring \(P\) by multiplying the two equal expressions:
+\[P^2 = \left(\prod_{i=1}^{n} \cos \alpha_i\right)\left(\prod_{i=1}^{n} \sin \alpha_i\right) = \prod_{i=1}^{n} (\sin \alpha_i \cos \alpha_i) = \prod_{i=1}^{n} \frac{\sin(2\alpha_i)}{2} = \frac{1}{2^n} \prod_{i=1}^{n} \sin(2\alpha_i)\]
+Since \(\sin(2\alpha_i) \le 1\) for all \(i\):
+\[P^2 \le \frac{1}{2^n} \cdot 1^n = \frac{1}{2^n}\]
+Taking the positive square root (as \(P > 0\)):
+\[P \le \frac{1}{2^{n/2}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Equality holds when \(\sin(2\alpha_i) = 1\), i.e., \(\alpha_i = \frac{\pi}{4}\) for all \(i = 1, \dots, n\), which satisfies \(\prod_{i=1}^{n} \cot \frac{\pi}{4} = 1\). Thus, the maximum value is \(\frac{1}{2^{n/2}}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত আছে \(\prod_{i=1}^{n} \cot \alpha_i = 1\), যেখানে প্রতিটি \(i = 1, 2, \dots, n\)-এর জন্য \(0 < \alpha_i < \frac{\pi}{2}\)। আমাদের \(P = \prod_{i=1}^{n} \cos \alpha_i\)-এর সর্বোচ্চ মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(0 < \alpha_i < \frac{\pi}{2}\), তাই সকল \(\sin \alpha_i > 0\), \(\cos \alpha_i > 0\), এবং \(0 < 2\alpha_i < \pi\), ফলে \(\sin(2\alpha_i) > 0\) এবং \(P > 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\cot \alpha_i = \frac{\cos \alpha_i}{\sin \alpha_i}\)।<br/>২. \(\sin(2\alpha_i) = 2 \sin \alpha_i \cos \alpha_i \le 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত শর্ত থেকে পাই:
+\[\frac{\cos \alpha_1 \cos \alpha_2 \dots \cos \alpha_n}{\sin \alpha_1 \sin \alpha_2 \dots \sin \alpha_n} = 1 \implies P = \prod_{i=1}^{n} \cos \alpha_i = \prod_{i=1}^{n} \sin \alpha_i\]
+সমান রাশি দুটি গুণ করে \(P^2\) নির্ণয় করি:
+\[P^2 = \left(\prod_{i=1}^{n} \cos \alpha_i\right)\left(\prod_{i=1}^{n} \sin \alpha_i\right) = \prod_{i=1}^{n} (\sin \alpha_i \cos \alpha_i) = \prod_{i=1}^{n} \frac{\sin(2\alpha_i)}{2} = \frac{1}{2^n} \prod_{i=1}^{n} \sin(2\alpha_i)\]
+যেহেতু সকল \(i\)-এর জন্য \(\sin(2\alpha_i) \le 1\):
+\[P^2 \le \frac{1}{2^n} \cdot 1^n = \frac{1}{2^n}\]
+ধনাত্মক বর্গমূল নিয়ে পাই (যেহেতু \(P > 0\)):
+\[P \le \frac{1}{2^{n/2}}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমতা চিহ্ন প্রযোজ্য হয় যখন \(\sin(2\alpha_i) = 1\), অর্থাৎ সকল \(i = 1, \dots, n\)-এর জন্য \(\alpha_i = \frac{\pi}{4}\), যা \(\prod_{i=1}^{n} \cot \frac{\pi}{4} = 1\) শর্তটিকে সিদ্ধ করে। সুতরাং, সর্বোচ্চ মান হলো \(\frac{1}{2^{n/2}}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2^{n/2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2^n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2^n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

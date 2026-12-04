@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q10 - Time for floating body to rise to water surface</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A body floats with \(\frac{1}{n}\) of its volume keeping outside of water. If the body has been taken to height \(h\) inside water and released, it will come to the surface after time \(t\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A body of volume \(V\) and density \(\rho\) floats in water of density \(\rho_w\) with \(\frac{1}{n}\) of its volume outside water. It is then pushed to a depth \(h\) inside water and released from rest, reaching the surface in time \(t\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We neglect viscous drag and surface effects, taking the upward direction as positive. The acceleration due to gravity is \(g\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Archimedes' principle, the upward buoyant force on a submerged volume \(V_{\text{sub}}\) is \(F_B = \rho_w V_{\text{sub}} g\). For constant upward acceleration \(a\) starting from rest over distance \(h\), \(h = \frac{1}{2}at^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>While floating, the submerged volume is \(V_{\text{sub}} = V - \frac{V}{n} = \left(\frac{n-1}{n}\right)V\). Equating weight to buoyant force:<br/>\[\rho V g = \rho_w \left(\frac{n-1}{n}\right) V g \implies \rho = \left(\frac{n-1}{n}\right)\rho_w.\]<br/>When completely submerged at depth \(h\), the net upward force is:<br/>\[F_{\text{net}} = \rho_w V g - \rho V g = \rho_w V g \left(1 - \frac{n-1}{n}\right) = \frac{\rho_w V g}{n}.\]<br/>The upward acceleration is:<br/>\[a = \frac{F_{\text{net}}}{\rho V} = \frac{\frac{\rho_w V g}{n}}{\left(\frac{n-1}{n}\right)\rho_w V} = \frac{g}{n-1}.\]<br/>Using \(h = \frac{1}{2}at^2\):<br/>\[t = \sqrt{\frac{2h}{a}} = \sqrt{\frac{2h(n-1)}{g}}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(h\) and \(g\) are constants, the time \(t\) is proportional to \(\sqrt{n-1}\). Notice that as \(n \to 1\) (almost all volume outside, meaning \(\rho \to 0\)), the upward acceleration becomes very large and \(t \to 0\), which is physically consistent. Hence, \(t \propto \sqrt{n-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(t \propto \sqrt{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(t \propto n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(t \propto \sqrt{n+1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(t \propto \sqrt{n-1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q11 - Kinetic energy of small sphere sliding in hemispherical bowl</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small sphere of mass \(m\) and radius \(r\) slides down the smooth surface of a large hemispherical bowl of radius \(R\). If the sphere starts sliding from rest, the total kinetic energy of the sphere at the lowest point \(A\) of the bowl will be [given, moment of inertia of sphere \(= \frac{2}{5} m r^2\)]</p><p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Hemispherical bowl with lowest point A" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A small sphere of mass \(m\) and radius \(r\) starts from rest at the rim of a smooth hemispherical bowl of radius \(R\) and reaches the lowest point \(A\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the bowl surface is smooth (frictionless), no non-conservative forces do work on the sphere, and the normal force is always perpendicular to the displacement. We take the lowest position of the sphere's centre of mass as the zero reference for gravitational potential energy.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the law of conservation of mechanical energy:<br/>\[K_i + U_i = K_f + U_f.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At the rim of the bowl, the centre of the sphere is at the level of the bowl's centre \(O\), and its initial kinetic energy is \(K_i = 0\).<br/>At the lowest point \(A\), the centre of the sphere is at a distance \(r\) above \(A\), which is a vertical distance \(R - r\) below \(O\). Thus, the loss in gravitational potential energy is:<br/>\[\Delta U = mg(R - r).\]<br/>Since mechanical energy is conserved, the total kinetic energy at the lowest point \(A\) equals this loss in potential energy:<br/>\[K_{\text{total}} = mg(R - r).\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The given moment of inertia does not alter the total kinetic energy because total mechanical energy is conserved regardless of whether energy is purely translational or split between translation and rotation. Therefore, the total kinetic energy at \(A\) is \(mg(R - r)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(mg(R-r)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{7}{10} mg(R-r)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{7} mg(R-r)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{10}{7} mg(R-r)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q12 - Electric field of linear quadrupole on x axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three point charges \(q, -2q\) and \(q\) are placed along \(x\) axis at \(x = -a, 0\) and \(a\) respectively. As \(a \rightarrow 0\) and \(q \rightarrow \infty\) while \(q a^2 = Q\) remains finite, the electric field at a point \(P\), at a distance \(x\) (\(x \gg a\)) from \(x = 0\) is \(\vec{E} = \frac{\alpha Q}{4\pi \epsilon_0 x^\beta} \hat{i}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three point charges \(q\), \(-2q\), and \(q\) are located along the \(x\)-axis at \(x = -a\), \(0\), and \(a\), respectively. In the limit \(a \to 0\) and \(q \to \infty\) with \(qa^2 = Q\) finite, the electric field at distance \(x \gg a\) is given as \(\vec{E} = \frac{\alpha Q}{4\pi\epsilon_0 x^\beta}\hat{i}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We consider \(x &gt; 0\) along the positive \(x\)-axis and use the binomial approximation for \(\frac{a}{x} \ll 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The electrostatic potential of a point charge \(q_i\) at distance \(r_i\) is \(V_i = \frac{q_i}{4\pi\epsilon_0 r_i}\). By superposition, the net potential is \(V = \sum V_i\), and the electric field along the \(x\)-axis is \(E_x = -\frac{dV}{dx}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The potential at point \(P(x, 0, 0)\) is:<br/>\[V(x) = \frac{q}{4\pi\epsilon_0}\left[\frac{1}{x+a} - \frac{2}{x} + \frac{1}{x-a}\right] = \frac{q}{4\pi\epsilon_0 x}\left[\left(1 + \frac{a}{x}\right)^{-1} - 2 + \left(1 - \frac{a}{x}\right)^{-1}\right].\]<br/>Expanding using \((1 \pm u)^{-1} = 1 \mp u + u^2 \mp \dots\) for \(u = \frac{a}{x} \ll 1\):<br/>\[\left(1 + \frac{a}{x}\right)^{-1} + \left(1 - \frac{a}{x}\right)^{-1} = 2 + \frac{2a^2}{x^2} + \mathcal{O}\left(\frac{a^4}{x^4}\right).\]<br/>Thus, in the limit \(a \to 0\) with \(qa^2 = Q\):<br/>\[V(x) = \frac{2qa^2}{4\pi\epsilon_0 x^3} = \frac{2Q}{4\pi\epsilon_0 x^3}.\]<br/>Differentiating to find the electric field:<br/>\[E_x = -\frac{dV}{dx} = -\frac{2Q}{4\pi\epsilon_0}\left(-\frac{3}{x^4}\right) = \frac{6Q}{4\pi\epsilon_0 x^4}.\]<br/>Comparing with \(\vec{E} = \frac{\alpha Q}{4\pi\epsilon_0 x^\beta}\hat{i}\) gives \(\alpha = 6\) and \(\beta = 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the relationship between \(\alpha = 6\) and \(\beta = 4\): \(2\alpha = 2(6) = 12\) and \(3\beta = 3(4) = 12\). Therefore, \(2\alpha = 3\beta\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = \beta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = 2\beta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = \frac{2}{3}\beta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\alpha = 3\beta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q13 - Final image position for two convex lenses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two convex lens (\(L_1\) and \(L_2\)) of equal focal length \(f\) are placed at a distance \(f/2\) apart. An object is placed at a distance \(4f\) in the left of \(L_1\) as shown in figure. The final image is at</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Two convex lenses separated by f/2 with object at 4f" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two thin convex lenses \(L_1\) and \(L_2\), each of focal length \(f\), are separated by distance \(d = \frac{f}{2}\). An object is placed at distance \(4f\) to the left of \(L_1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Light travels from left to right. Distances measured in the direction of incident light (to the right of a lens) are positive, and distances against incident light (to the left) are negative. Both convex lenses have positive focal length \(+f\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The thin lens formula is:<br/>\[\frac{1}{v} - \frac{1}{u} = \frac{1}{f}.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first lens \(L_1\), \(u_1 = -4f\) and \(f_1 = +f\):<br/>\[\frac{1}{v_1} - \frac{1}{-4f} = \frac{1}{f} \implies \frac{1}{v_1} = \frac{1}{f} - \frac{1}{4f} = \frac{3}{4f} \implies v_1 = +\frac{4f}{3}.\]<br/>This intermediate image lies \(\frac{4f}{3}\) to the right of \(L_1\). Since \(L_2\) is at \(\frac{f}{2}\) to the right of \(L_1\), the intermediate image is at a distance:<br/>\[u_2 = +\left(\frac{4f}{3} - \frac{f}{2}\right) = +\frac{5f}{6}\]<br/>to the right of \(L_2\) (acting as a virtual object for \(L_2\)).<br/>Applying the lens formula to \(L_2\) with \(u_2 = +\frac{5f}{6}\) and \(f_2 = +f\):<br/>\[\frac{1}{v_2} - \frac{6}{5f} = \frac{1}{f} \implies \frac{1}{v_2} = \frac{1}{f} + \frac{6}{5f} = \frac{11}{5f} \implies v_2 = +\frac{5f}{11}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(v_2 &gt; 0\), the final image is formed to the right of \(L_2\) at a distance of \(\frac{5f}{11}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5f/11\) right of \(L_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5f/11\) left of \(L_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5f\) right of \(L_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5f\) left of \(L_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q14 - Quantity with dimension of length from h m c</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following quantity has the dimension of length ? (\(h\) is Planck's constant, \(m\) is the mass of electron and \(c\) is the velocity of light)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given Planck's constant \(h\), electron mass \(m\), and speed of light \(c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use standard \([\text{M}, \text{L}, \text{T}]\) dimensional analysis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From \(E = h\nu\), \([h] = \frac{[E]}{[\nu]} = \frac{[\text{M L}^2 \text{T}^{-2}]}{[\text{T}^{-1}]} = [\text{M L}^2 \text{T}^{-1}]\).<br/>Also, \([m] = [\text{M}]\) and \([c] = [\text{L T}^{-1}]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the dimensions of \(\frac{h}{mc}\):<br/>\[\left[\frac{h}{mc}\right] = \frac{[\text{M L}^2 \text{T}^{-1}]}{[\text{M}][\text{L T}^{-1}]} = [\text{L}].\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The quantity \(\frac{h}{mc}\) is the Compton wavelength of the electron, which has the dimension of length. Hence, the correct quantity is \(h/mc\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(hc/m\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(h/mc^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(h^2/mc^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(h/mc\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q15 - Direction of vector B minus perpendicular component</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\theta\) be the angle between two vectors \(\vec{A}\) and \(\vec{B}\). If \(\hat{a}_\perp\) is the unit vector perpendicular to \(\vec{A}\), then the direction of \(\vec{B} - B \sin\theta\,\hat{a}_\perp\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Any vector \(\vec{B}\) can be decomposed into two orthogonal components in the plane containing \(\vec{A}\) and \(\vec{B}\): one parallel to \(\vec{A}\) and one perpendicular to \(\vec{A}\).</p><p><strong>Step 2: Evaluation</strong><br/>Let \(\hat{a}_\parallel\) be the unit vector along \(\vec{A}\) and \(\hat{a}_\perp\) be the unit vector perpendicular to \(\vec{A}\) in the plane of \(\vec{A}\) and \(\vec{B}\), oriented toward \(\vec{B}\).</p><p><strong>Step 3: Application</strong><br/>In terms of these orthogonal unit vectors:<br/>\[\vec{B} = B\cos\theta\,\hat{a}_\parallel + B\sin\theta\,\hat{a}_\perp.\]<br/>Subtracting \(B\sin\theta\,\hat{a}_\perp\) gives:<br/>\[\vec{B} - B\sin\theta\,\hat{a}_\perp = B\cos\theta\,\hat{a}_\parallel.\]</p><p><strong>Step 4: Final Conclusion</strong><br/>Since the remaining vector is a scalar multiple of \(\hat{a}_\parallel\), the direction of \(\vec{B} - B\sin\theta\,\hat{a}_\perp\) is along \(\vec{A}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>along \(\vec{B}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>perpendicular to \(\vec{B}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>along \(\vec{A}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>perpendicular to \(\vec{A}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q16 - Dimensional analysis of power radiated by accelerated charge</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The Power (\(P\)) radiated from an accelerated charged particle is given by \[P \propto \frac{(q a)^m}{c^n}\] where \(q\) is the charge, \(a\) is the acceleration of the particle and \(c\) is speed of light in vacuum. From dimensional analysis, the value of \(m\) and \(n\) respectively, are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The radiated power \(P\) depends on charge \(q\), acceleration \(a\), and speed of light \(c\) as \(P \propto \frac{(qa)^m}{c^n}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In electrostatic/electromagnetic proportionality, the Coulomb constant \(\frac{1}{4\pi\epsilon_0}\) carries the charge-squared conversion factor, so \(\left[\frac{q^2}{4\pi\epsilon_0}\right] = [\text{Force} \times \text{Distance}^2] = [\text{M L}^3 \text{T}^{-2}]\), or equivalently in CGS units \([q] = [\text{M}^{1/2}\text{L}^{3/2}\text{T}^{-1}]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The dimensions of the physical quantities are:<br/>\([P] = [\text{M L}^2 \text{T}^{-3}]\), \([a] = [\text{L T}^{-2}]\), \([c] = [\text{L T}^{-1}]\), and in Gaussian units \([q] = [\text{M}^{1/2}\text{L}^{3/2}\text{T}^{-1}]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating dimensions on both sides:<br/>\[[\text{M L}^2 \text{T}^{-3}] = \left([\text{M}^{1/2}\text{L}^{3/2}\text{T}^{-1}][\text{L T}^{-2}]\right)^m [\text{L T}^{-1}]^{-n} = [\text{M}^{m/2} \text{L}^{(5m/2)-n} \text{T}^{-3m+n}].\]<br/>Comparing the exponent of \(\text{M}\):<br/>\[\frac{m}{2} = 1 \implies m = 2.\]<br/>Comparing the exponent of \(\text{L}\) with \(m = 2\):<br/>\["\frac{5(2)}{2} - n = 2 \implies 5 - n = 2 \implies n = 3.\] \[5 - n = 2 \implies n = 3.\]<br/>Checking the exponent of \(\text{T}\): \(-3(2) + 3 = -3\), which matches.</p><p><strong>Step 5: Check and Final Answer</strong><br/>This matches Larmor's formula \(P = \frac{q^2 a^2}{6\pi\epsilon_0 c^3}\). Thus, \(m = 2\) and \(n = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(m = 2, n = 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(m = 2, n = 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(m = 3, n = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(m = 0, n = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q17 - Exponent of volume in internal energy from extensivity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The internal energy of a thermodynamic system is given by \(U = a s^{4/3} V^\alpha\) where \(s\) is entropy, \(V\) is volume and '\(a\)' and '\(\alpha\)' are constants. The value of \(\alpha\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The internal energy of a thermodynamic system is \(U = a s^{4/3} V^\alpha\), where \(s\) is entropy, \(V\) is volume, and \(a, \alpha\) are constants.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Internal energy \(U\), entropy \(s\), and volume \(V\) are all extensive thermodynamic variables, while \(a\) is an intensive constant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>An extensive property is a homogeneous function of degree \(1\) in the extensive variables: if the system size is scaled by a factor \(\lambda\), then \(s \to \lambda s\), \(V \to \lambda V\), and \(U \to \lambda U\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Scaling \(s\) and \(V\) by \(\lambda\):<br/>\[U(\lambda s, \lambda V) = a(\lambda s)^{4/3}(\lambda V)^\alpha = \lambda^{\frac{4}{3} + \alpha} a s^{4/3} V^\alpha = \lambda^{\frac{4}{3} + \alpha} U(s, V).\]<br/>For \(U(\lambda s, \lambda V) = \lambda^1 U(s, V)\):<br/>\[\frac{4}{3} + \alpha = 1 \implies \alpha = 1 - \frac{4}{3} = -\frac{1}{3}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that for photon gas (blackbody radiation), \(U \propto S^{4/3} V^{-1/3}\), which matches \(\alpha = -\frac{1}{3}\). Therefore, \(\alpha = -\frac{1}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{1}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q18 - Angular frequency of small oscillation in potential well</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass '\(m\)' moves in one dimension under the action of a conservative force whose potential energy has the form of \(U(x) = -\frac{\alpha x}{x^2 + \beta^2}\) where \(\alpha\) and \(\beta\) are dimensional parameters. The angular frequency of the oscillation is proportional to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) moves in one dimension under a conservative force with potential energy \(U(x) = -\frac{\alpha x}{x^2 + \beta^2}\), where \(\alpha\) and \(\beta\) are positive dimensional constants.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The particle undergoes small oscillations around its stable equilibrium position \(x_0\), where \(\left.\frac{dU}{dx}\right|_{x_0} = 0\) and \(\left.\frac{d^2 U}{dx^2}\right|_{x_0} &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For small oscillations about a stable equilibrium point \(x_0\), the effective spring constant is \(k = \left.\frac{d^2 U}{dx^2}\right|_{x_0}\), and the angular frequency is \(\omega = \sqrt{\frac{k}{m}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the equilibrium positions by setting \(\frac{dU}{dx} = 0\):<br/>\[\frac{dU}{dx} = -\alpha \frac{(x^2 + \beta^2) - x(2x)}{(x^2 + \beta^2)^2} = -\alpha \frac{\beta^2 - x^2}{(x^2 + \beta^2)^2} = 0 \implies x = \pm\beta.\]<br/>Differentiating a second time:<br/>\[\frac{d^2 U}{dx^2} = -\alpha \frac{(-2x)(x^2+\beta^2)^2 - (\beta^2 - x^2) \cdot 4x(x^2+\beta^2)}{(x^2+\beta^2)^4}.\]<br/>At \(x = \beta\) (the potential minimum since \(\beta^2 - x^2 = 0\)):<br/>\[k = \left.\frac{d^2 U}{dx^2}\right|_{x=\beta} = -\alpha \frac{(-2\beta)(2\beta^2)^2}{(2\beta^2)^4} = \frac{2\alpha\beta}{4\beta^4} = \frac{\alpha}{2\beta^3}.\]<br/>Thus, the angular frequency is:<br/>\[\omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{\alpha}{2m\beta^3}}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \([\alpha] = [U][L] = [\text{M L}^3 \text{T}^{-2}]\) and \([\beta] = [\text{L}]\), so \(\left[\sqrt{\frac{\alpha}{m\beta^3}}\right] = \sqrt{\frac{\text{M L}^3 \text{T}^{-2}}{\text{M L}^3}} = [\text{T}^{-1}]\), which is the dimension of angular frequency. Therefore, the angular frequency is proportional to \(\sqrt{\frac{\alpha}{m\beta^3}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{\alpha^3}{m\beta^4}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{\alpha}{m\beta^4}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{\alpha}{m\beta^3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{\alpha}{m\beta^6}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q19 - Number of gas particles in speed interval from distribution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The speed distribution for a sample of \(N\) gas particles is shown below. \(P(v) = 0\) for \(v &gt; 2v_0\). How many particles have speeds between \(1.2\,v_0\) and \(1.8\,v_0\) ?</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Speed probability distribution graph" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A sample has \(N\) gas particles. From the graph of the probability density \(P(v)\) versus speed \(v\), \(P(v)\) increases linearly from \(0\) at \(v = 0\) to \(a\) at \(v = v_0\), remains constant at \(a\) for \(v_0 \le v \le 2v_0\), and is \(0\) for \(v &gt; 2v_0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(P(v)\) is a normalized probability density function, so the total area under the \(P(v)\text{–}v\) curve from \(0\) to \(2v_0\) equals \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Normalization requires \(\int_0^\infty P(v)\,dv = 1\). The number of particles with speeds between \(v_1\) and \(v_2\) is:<br/>\[\Delta N = N \int_{v_1}^{v_2} P(v)\,dv.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the total area under the curve (a triangle from \(0\) to \(v_0\) plus a rectangle from \(v_0\) to \(2v_0\)):<br/>\[\text{Total Area} = \frac{1}{2}(v_0)(a) + (2v_0 - v_0)(a) = \frac{3}{2} a v_0 = 1 \implies a v_0 = \frac{2}{3}.\]<br/>In the interval \([1.2\,v_0, 1.8\,v_0]\), \(P(v)\) has the constant value \(a\). Thus:<br/>\[\Delta N = N \int_{1.2\,v_0}^{1.8\,v_0} a\,dv = N a (1.8\,v_0 - 1.2\,v_0) = 0.6\,N(a v_0) = 0.6\,N\left(\frac{2}{3}\right) = 0.4\,N.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The interval width is \(0.6\,v_0\), which is \(60\%\) of the flat region \([v_0, 2v_0]\). Since the flat region contains \(\frac{2}{3}\) of the total area, the fraction of particles is \(0.6 \times \frac{2}{3} = 0.4\). Thus, \(0.4\,N\) particles have speeds between \(1.2\,v_0\) and \(1.8\,v_0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.2\,N\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.4\,N\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.6\,N\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.8\,N\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q20 - Total electric flux through six faces of cube</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charge \(Q\) is placed at the centre of a cube of sides \(a\). The total flux of electric field through the six surfaces of the cube is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to Gauss's law in electrostatics, the total electric flux \(\Phi_E\) passing through any closed Gaussian surface is equal to \(\frac{1}{\epsilon_0}\) times the net electric charge \(Q_{\text{enc}}\) enclosed within that surface.</p><p><strong>Step 2: Evaluation</strong><br/>Here, a charge \(Q\) is placed at the centre of a cube of side \(a\), which forms a closed surface consisting of six square faces.</p><p><strong>Step 3: Application</strong><br/>Applying Gauss's law to the entire cube:<br/>\[\Phi_{\text{total}} = \oint \vec{E} \cdot d\vec{A} = \frac{Q}{\epsilon_0}.\]<br/>This total flux is independent of the side length \(a\).</p><p><strong>Step 4: Final Conclusion</strong><br/>The total electric flux through the six surfaces of the cube is \(Q/\epsilon_0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{6 Q a^2}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{Q a^2}{6\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(Q / \epsilon_0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Q a^2/\epsilon_0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q21 - Elastic potential energy of a strained body</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The elastic potential energy of a strained body is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Within the elastic limit, the restoring force in a strained body is proportional to the deformation, so the work done in deforming the body is stored as elastic potential energy.</p><p><strong>Step 2: Evaluation</strong><br/>The elastic potential energy stored per unit volume (energy density \(u\)) is given by \(u = \frac{1}{2} \times \text{stress} \times \text{strain}\).</p><p><strong>Step 3: Application</strong><br/>Multiplying the energy density by the total volume \(V\) of the strained body gives the total elastic potential energy:<br/>\[U = u \times \text{volume} = \frac{1}{2} \times \text{stress} \times \text{strain} \times \text{volume}.\]</p><p><strong>Step 4: Final Conclusion</strong><br/>The elastic potential energy of a strained body is \(\frac{1}{2} \times \text{stress} \times \text{strain} \times \text{volume}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{stress} \times \text{strain}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{stress} / \text{strain}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{stress} \times \text{strain} / \text{volume}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2} \times \text{stress} \times \text{strain} \times \text{volume}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q22 - Property that longitudinal waves cannot exhibit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Longitudinal waves cannot</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Polarization is the restriction of wave oscillations to a single plane or direction perpendicular to the direction of wave propagation. Only transverse waves can be polarized.</p><p><strong>Step 2: Evaluation</strong><br/>In a longitudinal wave (such as sound waves in air), the particles of the medium oscillate parallel to the direction of wave propagation. Because there are no oscillations perpendicular to the propagation direction, there is no transverse orientation to restrict.</p><p><strong>Step 3: Application</strong><br/>Meanwhile, longitudinal waves do have a well-defined wavelength, a unique wave velocity in a given medium, and they transmit energy along the direction of propagation.</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, longitudinal waves cannot be polarized.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>have a unique wave length</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>have a unique wave velocity</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>transmit energy</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>be polarized</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q23 - Current supplied by cell in diode resistor circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A \(2\text{ V}\) cell is connected across the points \(A\) and \(B\) as shown in the figure. Assume that the resistance of each diode is zero in forward bias and infinity in reverse bias. The current supplied by the cell is</p><p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Parallel diode resistor circuit with 2V cell" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(2\text{ V}\) cell is connected across points \(A\) (positive terminal) and \(B\) (negative terminal). The upper branch contains a diode in series with a \(10\,\Omega\) resistor, and the lower branch contains an oppositely oriented diode in series with a \(20\,\Omega\) resistor. Each ideal diode has \(0\,\Omega\) resistance in forward bias and infinite resistance in reverse bias.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Conventional current flows from the positive terminal (\(A\)) to the negative terminal (\(B\)). A diode conducts when its p-side is at a higher potential than its n-side.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Ohm's law, the current through a conducting branch of resistance \(R\) across potential difference \(V\) is \(I = \frac{V}{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In the upper branch, the diode's anode is connected to the positive terminal \(A\), so it is forward-biased and acts as a short circuit (\(0\,\Omega\)).<br/>In the lower branch, the diode's cathode is connected to the positive terminal \(A\), so it is reverse-biased and acts as an open circuit (infinite resistance), carrying zero current.<br/>Therefore, the entire current from the cell flows through the upper \(10\,\Omega\) branch:<br/>\[I = \frac{2\text{ V}}{10\,\Omega} = 0.2\text{ A}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(V = 2\text{ V}\) and effective resistance \(10\,\Omega\), the current is \(0.2\text{ A}\). Hence, the current supplied by the cell is \(0.2\text{ A}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.5\text{ A}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.2\text{ A}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.1\text{ A}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.25\text{ A}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q24 - True statements regarding nuclear binding energy</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following statement(s) is/are true in respect of nuclear binding energy ?</p><ul><li>(i) The mass energy of a nucleus is larger than the total mass energy of its individual protons and neutrons.</li><li>(ii) If a nucleus could be separated into its nucleons, an energy equal to the binding energy would have to be transferred to the particles during the separating process.</li><li>(iii) The binding energy is a measure of how well the nucleons in a nucleus are held together.</li><li>(iv) The nuclear fission is somehow related to acquiring higher binding energy.</li></ul>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Nuclear binding energy is the energy required to disassemble a nucleus completely into its individual free protons and neutrons, and it corresponds to the mass defect \(\Delta m = \left(Zm_p + Nm_n - M_{\text{nucleus}}\right)\).</p><p><strong>Step 2: Evaluation</strong><br/>Because energy is released when free nucleons bind to form a nucleus, the mass energy of a bound nucleus is always <em>smaller</em> (not larger) than the total mass energy of its individual protons and neutrons.<br/>Conversely, separating a nucleus into its constituent nucleons requires supplying an amount of energy equal to the binding energy.</p><p><strong>Step 3: Application</strong><br/>Binding energy directly measures how tightly the nucleons are held together in a nucleus. Furthermore, in nuclear fission, a heavy nucleus with lower binding energy per nucleon splits into lighter daughter nuclei that have higher binding energy per nucleon, releasing the excess energy.</p><p><strong>Step 4: Final Conclusion</strong><br/>The claim that the mass energy of a nucleus exceeds the total mass energy of its individual nucleons is false, whereas the other three claims about energy required for separation, measure of nuclear stability, and nuclear fission acquiring higher binding energy per nucleon are true.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Statements (i), (ii) and (iii) are true</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Statements (ii), (iii) and (iv) are true</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Statements (ii) and (iii) are true</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>All the four statements are true</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:statement-based-4</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

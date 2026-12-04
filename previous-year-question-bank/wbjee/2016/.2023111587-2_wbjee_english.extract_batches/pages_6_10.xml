@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q12 - Solution of first-order linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the solution of the differential equation \(x \frac{dy}{dx} + y = xe^x\) be \(xy = e^x \phi(x) + c\), then \(\phi(x)\) is equal to&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The differential equation is \(x\frac{dy}{dx} + y = xe^x\), and its general solution is written in the form \(xy = e^x\phi(x) + c\), where \(c\) is an arbitrary constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We assume \(y\) is a differentiable function of \(x\) on a suitable interval.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the product rule of differentiation, \(\frac{d}{dx}(xy) = x\frac{dy}{dx} + y\). Also, integration by parts states \(\int u \, dv = uv - \int v \, du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Recognizing the left-hand side as the derivative of \(xy\):&lt;br/&gt;\(\frac{d}{dx}(xy) = xe^x\)&lt;br/&gt;Integrating both sides with respect to \(x\):&lt;br/&gt;\(xy = \int xe^x \, dx\)&lt;br/&gt;Using integration by parts with \(u = x\) and \(dv = e^x \, dx\) (so \(du = dx\) and \(v = e^x\)):&lt;br/&gt;\(xy = xe^x - \int e^x \, dx = xe^x - e^x + c = e^x(x - 1) + c\)&lt;br/&gt;Comparing this with \(xy = e^x\phi(x) + c\), we obtain \(\phi(x) = x - 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(xy = e^x(x - 1) + c\) with respect to \(x\) gives \(x\frac{dy}{dx} + y = e^x(x - 1) + e^x(1) = xe^x\), which matches the original differential equation. Therefore, \(\phi(x) = x - 1\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x + 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(x - 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1 - x\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q13 - Order of differential equation of parabolas</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The order of the differential equation of all parabolas whose axis of symmetry along \(x\)-axis is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We consider the family of all parabolas whose axis of symmetry lies along the \(x\)-axis.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The vertex of such a parabola lies on the \(x\)-axis at \((h, 0)\), and the latus rectum has length \(|4a|\) with \(a \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The general equation of a parabola with axis along the \(x\)-axis is \(y^2 = 4a(x - h)\), where \(a\) and \(h\) are two independent arbitrary constants. The order of the differential equation representing a family of curves equals the number of independent arbitrary constants in its general equation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Start with the two-parameter family:&lt;br/&gt;\(y^2 = 4a(x - h)\)&lt;br/&gt;Differentiating once with respect to \(x\) eliminates \(h\):&lt;br/&gt;\(2y\frac{dy}{dx} = 4a \implies y\frac{dy}{dx} = 2a\)&lt;br/&gt;Differentiating a second time with respect to \(x\) eliminates \(a\):&lt;br/&gt;\(y\frac{d^2y}{dx^2} + \left(\frac{dy}{dx}\right)^2 = 0\)&lt;br/&gt;The highest-order derivative appearing in this differential equation is \(\frac{d^2y}{dx^2}\), which is of order \(2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the family has \(2\) independent arbitrary constants (\(a\) and \(h\)), the resulting differential equation has order \(2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;None of these&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q14 - Line tangent to a given ellipse</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The line \(y = x + \lambda\) is tangent to the ellipse \(2x^2 + 3y^2 = 1\). Then \(\lambda\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The line \(y = x + \lambda\) is tangent to the ellipse \(2x^2 + 3y^2 = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in the standard Cartesian plane where the ellipse is centered at the origin with axes along the coordinate axes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A line \(y = mx + c\) is tangent to the standard ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) if and only if \(c^2 = a^2 m^2 + b^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the ellipse in standard form:&lt;br/&gt;\(\frac{x^2}{1/2} + \frac{y^2}{1/3} = 1\)&lt;br/&gt;Thus \(a^2 = \frac{1}{2}\) and \(b^2 = \frac{1}{3}\).&lt;br/&gt;From the line \(y = x + \lambda\), the slope is \(m = 1\) and the \(y\)-intercept is \(c = \lambda\).&lt;br/&gt;Applying the tangency condition:&lt;br/&gt;\(\lambda^2 = \left(\frac{1}{2}\right)(1)^2 + \frac{1}{3} = \frac{1}{2} + \frac{1}{3} = \frac{5}{6}\)&lt;br/&gt;Taking the square root gives \(\lambda = \pm\sqrt{\frac{5}{6}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(y = x + \lambda\) into \(2x^2 + 3y^2 = 1\) yields \(5x^2 + 6\lambda x + (3\lambda^2 - 1) = 0\), whose discriminant is \(36\lambda^2 - 20(3\lambda^2 - 1) = -24\lambda^2 + 20 = 0 \implies \lambda^2 = \frac{5}{6}\). Thus, \(\lambda = \sqrt{\frac{5}{6}}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(-2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\sqrt{\frac{5}{6}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\sqrt{\frac{2}{3}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q15 - Area enclosed by semicircle and absolute value</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The area enclosed by \(y = \sqrt{5 - x^2}\) and \(y = |x - 1|\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The bounding curves are \(y = \sqrt{5 - x^2}\) and \(y = |x - 1|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(y = \sqrt{5 - x^2}\) represents the upper semicircle of radius \(\sqrt{5}\) centered at the origin \(O(0, 0)\). \(y = |x - 1|\) is a V-shaped graph with vertex at \(V(1, 0)\), lying above or on the \(x\)-axis.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area enclosed between an upper curve \(y = f(x)\) and a lower curve \(y = g(x)\) over \([a, b]\) is \(\int_a^b (f(x) - g(x)) \, dx\). Also, \(\int \sqrt{r^2 - x^2} \, dx = \frac{x}{2}\sqrt{r^2 - x^2} + \frac{r^2}{2}\sin^{-1}\left(\frac{x}{r}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the points of intersection by solving \(x^2 + (x - 1)^2 = 5\):&lt;br/&gt;\(2x^2 - 2x - 4 = 0 \implies x^2 - x - 2 = 0 \implies (x - 2)(x + 1) = 0\)&lt;br/&gt;Thus the curves intersect at \(x = -1\) (giving \(y = 2\)) and \(x = 2\) (giving \(y = 1\)).&lt;br/&gt;On \([-1, 2]\), the semicircle lies above \(y = |x - 1|\), so the enclosed area is:&lt;br/&gt;\(A = \int_{-1}^2 \left(\sqrt{5 - x^2} - |x - 1|\right) dx = \int_{-1}^2 \sqrt{5 - x^2} \, dx - \int_{-1}^2 |x - 1| \, dx\)&lt;br/&gt;First, evaluate the semicircle integral:&lt;br/&gt;\(\int_{-1}^2 \sqrt{5 - x^2} \, dx = \left[\frac{x}{2}\sqrt{5 - x^2} + \frac{5}{2}\sin^{-1}\left(\frac{x}{\sqrt{5}}\right)\right]_{-1}^2\)&lt;br/&gt;\(= \left(1 + \frac{5}{2}\sin^{-1}\frac{2}{\sqrt{5}}\right) - \left(-1 - \frac{5}{2}\sin^{-1}\frac{1}{\sqrt{5}}\right) = 2 + \frac{5}{2}\left(\sin^{-1}\frac{2}{\sqrt{5}} + \sin^{-1}\frac{1}{\sqrt{5}}\right)\)&lt;br/&gt;Since \(\sin^{-1}\frac{2}{\sqrt{5}} + \sin^{-1}\frac{1}{\sqrt{5}} = \sin^{-1}\frac{2}{\sqrt{5}} + \cos^{-1}\frac{2}{\sqrt{5}} = \frac{\pi}{2}\), we get:&lt;br/&gt;\(\int_{-1}^2 \sqrt{5 - x^2} \, dx = 2 + \frac{5\pi}{4}\)&lt;br/&gt;Second, evaluate the integral of \(|x - 1|\) as the sum of areas of two right triangles:&lt;br/&gt;\(\int_{-1}^2 |x - 1| \, dx = \int_{-1}^1 (1 - x) \, dx + \int_1^2 (x - 1) \, dx = \frac{1}{2}(2)(2) + \frac{1}{2}(1)(1) = 2 + \frac{1}{2} = \frac{5}{2}\)&lt;br/&gt;Subtracting gives:&lt;br/&gt;\(A = \left(2 + \frac{5\pi}{4}\right) - \frac{5}{2} = \frac{5\pi}{4} - \frac{1}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Geometrically, the radii to \((-1, 2)\) and \((2, 1)\) are perpendicular (dot product \(-2 + 2 = 0\)), forming a quarter-circle sector of area \(\frac{5\pi}{4}\) minus \(\triangle OAB\) of area \(\frac{5}{2}\) plus \(\triangle VAB\) of area \(2\), which again gives \(\frac{5\pi}{4} - \frac{1}{2}\) sq. units.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(\frac{5\pi}{4} - 2\right)\) sq. units&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{5\pi - 2}{2}\) sq. units&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\left(\frac{5\pi}{4} - \frac{1}{2}\right)\) sq. units&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(\frac{\pi}{2} - 5\right)\) sq. units&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q16 - Minimum distance sum for lattice points</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(S\) be the set of points whose abscissas and ordinates are natural numbers. Let \(P \in S\) such that the sum of the distance of \(P\) from \((8, 0)\) and \((0, 12)\) is minimum among all elements in \(S\). Then the number of such points \(P\) in \(S\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(S = \{(x, y) : x, y \in \mathbb{N}\}\), where \(\mathbb{N} = \{1, 2, 3, \dots\}\). The fixed points are \(A(8, 0)\) and \(B(0, 12)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Natural numbers are taken as positive integers \(\{1, 2, 3, \dots\}\). Distances are Euclidean distances in the plane.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the triangle inequality, \(PA + PB \ge AB\) for any point \(P\), with equality holding if and only if \(P\) lies on the line segment joining \(A\) and \(B\). The intercept form of the line through \((a, 0)\) and \((0, b)\) is \(\frac{x}{a} + \frac{y}{b} = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The equation of the line passing through \(A(8, 0)\) and \(B(0, 12)\) is:&lt;br/&gt;\(\frac{x}{8} + \frac{y}{12} = 1 \implies 3x + 2y = 24 \implies y = 12 - \frac{3}{2}x\)&lt;br/&gt;For \(P(x, y) \in S\) to lie on the segment \(AB\), we need \(x, y \in \mathbb{N}\) with \(0 &amp;lt; x &amp;lt; 8\) and \(0 &amp;lt; y &amp;lt; 12\).&lt;br/&gt;For \(y = 12 - \frac{3}{2}x\) to be an integer, \(x\) must be an even positive integer. Testing even values of \(x\) in \((0, 8)\):&lt;br/&gt;- For \(x = 2\): \(y = 12 - 3 = 9 \implies (2, 9) \in S\).&lt;br/&gt;- For \(x = 4\): \(y = 12 - 6 = 6 \implies (4, 6) \in S\).&lt;br/&gt;- For \(x = 6\): \(y = 12 - 9 = 3 \implies (6, 3) \in S\).&lt;br/&gt;Each of these three points achieves the absolute minimum sum \(PA + PB = AB = \sqrt{8^2 + 12^2} = 4\sqrt{13}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;No other positive integer pair satisfies \(3x + 2y = 24\). Hence, there are \(3\) such points in \(S\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(11\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q17 - Approximate percentage change in time period</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Time period \(T\) of a simple pendulum of length \(l\) is given by \(T = 2\pi\sqrt{\frac{l}{g}}\). If the length is increased by \(2\%\), then an approximate change in the time period is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The time period is \(T = 2\pi\sqrt{\frac{l}{g}}\), and the percentage increase in length \(l\) is \(\frac{\Delta l}{l} \times 100\% = 2\%\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Acceleration due to gravity \(g\) is constant, and \(\Delta l\) is small enough for first-order differential approximation (\(\Delta T \approx dT\)) to apply.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Taking natural logarithms and differentiating gives the relative error/change formula: if \(T = k l^{1/2}\), then \(\frac{\Delta T}{T} \approx \frac{1}{2}\frac{\Delta l}{l}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the natural logarithm of both sides of \(T = 2\pi l^{1/2} g^{-1/2}\):&lt;br/&gt;\(\ln T = \ln(2\pi) + \frac{1}{2}\ln l - \frac{1}{2}\ln g\)&lt;br/&gt;Taking differentials:&lt;br/&gt;\(\frac{dT}{T} = \frac{1}{2}\frac{dl}{l}\)&lt;br/&gt;Converting to percentage change:&lt;br/&gt;\(\frac{\Delta T}{T} \times 100\% \approx \frac{1}{2}\left(\frac{\Delta l}{l} \times 100\%\right) = \frac{1}{2}(2\%) = 1\%\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Directly, \(\sqrt{1.02} \approx 1 + \frac{1}{2}(0.02) = 1.01\), representing a \(1\%\) increase. Thus, the approximate change in the time period is \(1\%\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2\%\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(1\%\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{2}\%\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;None of these&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q18 - Cosine of angle between cube diagonals</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The cosine of the angle between any two diagonals of a cube is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the cosine of the acute angle between any two space diagonals of a cube.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Place a unit cube in the first octant with one vertex at the origin \((0, 0, 0)\) and edges of length \(1\) along the positive \(x, y, z\)-axes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The acute angle \(\theta\) between two vectors \(\vec{u}\) and \(\vec{v}\) satisfies \(\cos\theta = \frac{|\vec{u} \cdot \vec{v}|}{|\vec{u}||\vec{v}|}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Consider the space diagonal from \((0, 0, 0)\) to \((1, 1, 1)\), which has direction vector \(\vec{d}_1 = (1, 1, 1)\).&lt;br/&gt;Consider a second space diagonal from \((1, 0, 0)\) to \((0, 1, 1)\), which has direction vector \(\vec{d}_2 = (-1, 1, 1)\).&lt;br/&gt;Compute the dot product and magnitudes:&lt;br/&gt;\(|\vec{d}_1 \cdot \vec{d}_2| = |(1)(-1) + (1)(1) + (1)(1)| = |-1 + 1 + 1| = 1\)&lt;br/&gt;\(|\vec{d}_1| = \sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}\), and \(|\vec{d}_2| = \sqrt{(-1)^2 + 1^2 + 1^2} = \sqrt{3}\)&lt;br/&gt;Therefore:&lt;br/&gt;\(\cos\theta = \frac{1}{\sqrt{3} \cdot \sqrt{3}} = \frac{1}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;By symmetry of the cube, any pair of distinct space diagonals has direction vectors with one sign flipped (or two signs flipped, giving \(|-1| = 1\) in the dot product magnitude). Thus, the cosine of the angle between any two diagonals of a cube is \(\frac{1}{3}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{1}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{2}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{\sqrt{3}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q19 - Logarithms in arithmetic progression relation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(x\) is a positive real number different from \(1\) such that \(\log_a x\), \(\log_b x\), \(\log_c x\) are in A.P., then&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(x &amp;gt; 0\) with \(x \neq 1\), and \(\log_a x, \log_b x, \log_c x\) are in arithmetic progression (A.P.).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The bases \(a, b, c\) are valid logarithmic bases (\(a, b, c &amp;gt; 0\) and \(a, b, c \neq 1\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Three numbers \(u, v, w\) are in A.P. if and only if \(2v = u + w\). The change-of-base identity is \(\log_a x = \frac{1}{\log_x a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(\log_a x, \log_b x, \log_c x\) are in A.P.:&lt;br/&gt;\(2\log_b x = \log_a x + \log_c x\)&lt;br/&gt;Applying the change-of-base formula to base \(x\):&lt;br/&gt;\(\frac{2}{\log_x b} = \frac{1}{\log_x a} + \frac{1}{\log_x c} = \frac{\log_x c + \log_x a}{\log_x a \cdot \log_x c} = \frac{\log_x(ac)}{\log_x a \cdot \log_x c}\)&lt;br/&gt;Cross-multiplying:&lt;br/&gt;\(2\log_x a \cdot \log_x c = \log_x(ac) \cdot \log_x b\)&lt;br/&gt;Dividing both sides by \(\log_x a\) (which is non-zero since \(a \neq 1\)):&lt;br/&gt;\(2\log_x c = \log_x(ac) \cdot \frac{\log_x b}{\log_x a}\)&lt;br/&gt;Using \(\frac{\log_x b}{\log_x a} = \log_a b\) and \(2\log_x c = \log_x(c^2)\):&lt;br/&gt;\(\log_x(c^2) = (\log_a b)\log_x(ac) = \log_x\left((ac)^{\log_a b}\right)\)&lt;br/&gt;Since \(\log_x\) is one-to-one, it follows that:&lt;br/&gt;\(c^2 = (ac)^{\log_a b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing with \(a = 2\), \(c = 8\), we need \(\frac{2}{\log_2 b} = 1 + \frac{1}{3} = \frac{4}{3} \implies \log_2 b = \frac{3}{2} \implies b = 2^{3/2}\). Then \((ac)^{\log_a b} = 16^{3/2} = 64 = c^2\), confirming the relation \(c^2 = (ac)^{\log_a b}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(b = \frac{a+c}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(b = \sqrt{ac}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(c^2 = (ac)^{\log_a b}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;None of (A), (B), (C) are correct&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q20 - Sum of infinite arithmetico-geometric type series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(a, x\) are real numbers and \(|a| &amp;lt; 1\), \(|x| &amp;lt; 1\), then \(1 + (1+a)x + (1+a+a^2)x^2 + \dots\) is equal to&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the infinite series \(S = 1 + (1 + a)x + (1 + a + a^2)x^2 + \dots\), where \(a, x \in \mathbb{R}\) with \(|a| &amp;lt; 1\) and \(|x| &amp;lt; 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(|a| &amp;lt; 1\) and \(|x| &amp;lt; 1\), we have \(|ax| &amp;lt; 1\) and \(a \neq 1\), ensuring absolute convergence of the geometric series \(\sum x^k\) and \(\sum (ax)^k\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The finite geometric sum is \(1 + a + a^2 + \dots + a^k = \frac{1 - a^{k+1}}{1 - a}\), and the infinite geometric series sum is \(\sum_{k=0}^{\infty} r^k = \frac{1}{1 - r}\) for \(|r| &amp;lt; 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Multiply the series \(S\) by \((1 - a)\):&lt;br/&gt;\((1 - a)S = (1 - a) + (1 - a^2)x + (1 - a^3)x^2 + \dots\)&lt;br/&gt;Separate into two convergent infinite geometric series:&lt;br/&gt;\((1 - a)S = (1 + x + x^2 + \dots) - a(1 + ax + a^2x^2 + \dots)\)&lt;br/&gt;Evaluate each sum:&lt;br/&gt;\((1 - a)S = \frac{1}{1 - x} - \frac{a}{1 - ax} = \frac{(1 - ax) - a(1 - x)}{(1 - x)(1 - ax)} = \frac{1 - ax - a + ax}{(1 - x)(1 - ax)} = \frac{1 - a}{(1 - x)(1 - ax)}\)&lt;br/&gt;Since \(|a| &amp;lt; 1\), \(1 - a \neq 0\); dividing both sides by \((1 - a)\) yields:&lt;br/&gt;\(S = \frac{1}{(1 - x)(1 - ax)}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Setting \(a = 0\) gives \(S = 1 + x + x^2 + \dots = \frac{1}{1 - x}\), which matches \(\frac{1}{(1 - x)(1 - 0)}\). Therefore, the sum equals \(\frac{1}{(1 - x)(1 - ax)}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{(1-a)(1-ax)}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{(1-a)(1-x)}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{1}{(1-x)(1-ax)}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{(1+ax)(1-a)}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q21 - Logarithmic inequality with fractional bases</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(\log_{0.5}(x-1) &amp;lt; \log_{0.09}(x-1)\), then \(x\) lies in the interval&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The inequality is \(\log_{0.5}(x - 1) &amp;lt; \log_{0.09}(x - 1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the logarithms to be defined as real numbers, the argument must be positive: \(x - 1 &amp;gt; 0 \implies x &amp;gt; 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the change-of-base formula, \(\log_b u = \frac{\ln u}{\ln b}\). Since \(0 &amp;lt; 0.09 &amp;lt; 0.5 &amp;lt; 1\), we have \(\ln(0.09) &amp;lt; \ln(0.5) &amp;lt; 0\), so \(\frac{1}{\ln(0.5)} &amp;lt; \frac{1}{\ln(0.09)} &amp;lt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite both sides using natural logarithms:&lt;br/&gt;\(\frac{\ln(x - 1)}{\ln(0.5)} &amp;lt; \frac{\ln(x - 1)}{\ln(0.09)}\)&lt;br/&gt;Rearrange to bring all terms to the left-hand side:&lt;br/&gt;\(\ln(x - 1)\left(\frac{1}{\ln(0.5)} - \frac{1}{\ln(0.09)}\right) &amp;lt; 0\)&lt;br/&gt;Since \(\ln(0.09) &amp;lt; \ln(0.5) &amp;lt; 0\), the factor \(\frac{1}{\ln(0.5)} - \frac{1}{\ln(0.09)}\) is strictly negative.&lt;br/&gt;Dividing both sides by this negative constant reverses the inequality sign:&lt;br/&gt;\(\ln(x - 1) &amp;gt; 0\)&lt;br/&gt;Exponentiating gives:&lt;br/&gt;\(x - 1 &amp;gt; 1 \implies x &amp;gt; 2\)&lt;br/&gt;Intersecting with the domain \(x &amp;gt; 1\) gives \(x \in (2, \infty)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing \(x = 3\) gives \(\log_{0.5}(2) = -1\) and \(\log_{0.09}(2) \approx -0.315\), and indeed \(-1 &amp;lt; -0.315\). Thus, \(x\) lies in \((2, \infty)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\((2, \infty)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((1, 2)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((-2, -1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;None of these&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q22 - Sum of consecutive powers of imaginary unit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The value of \(\sum_{n=1}^{13} (i^n + i^{n+1})\), \(i = \sqrt{-1}\), is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the finite sum \(S = \sum_{n=1}^{13} (i^n + i^{n+1})\), where \(i = \sqrt{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The imaginary unit satisfies \(i^2 = -1\), \(i^3 = -i\), and \(i^4 = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Any sum of four consecutive integer powers of \(i\) equals zero: \(i^k + i^{k+1} + i^{k+2} + i^{k+3} = i^k(1 + i - 1 - i) = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Factor out \((1 + i)\) from each term:&lt;br/&gt;\(S = \sum_{n=1}^{13} i^n(1 + i) = (1 + i)\sum_{n=1}^{13} i^n\)&lt;br/&gt;Group the first \(12\) terms into three blocks of \(4\) consecutive powers:&lt;br/&gt;\(\sum_{n=1}^{13} i^n = \left(\sum_{n=1}^{4} i^n\right) + \left(\sum_{n=5}^{8} i^n\right) + \left(\sum_{n=9}^{12} i^n\right) + i^{13} = 0 + 0 + 0 + i^{13}\)&lt;br/&gt;Since \(i^{13} = (i^4)^3 \cdot i = 1^3 \cdot i = i\):&lt;br/&gt;\(S = (1 + i)i = i + i^2 = i - 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Separating into \(\sum_{n=1}^{13} i^n + \sum_{n=1}^{13} i^{n+1} = i^{13} + i^{14} = i + (-1) = i - 1\) gives the same result. Therefore, the value of the sum is \(i - 1\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(i\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(i - 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q23 - Modulus of sum of unimodular complex numbers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(z_1, z_2, z_3\) are imaginary numbers such that \(|z_1| = |z_2| = |z_3| = \left| \frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3} \right| = 1\), then \(|z_1 + z_2 + z_3|\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(z_1, z_2, z_3\) are complex numbers satisfying \(|z_1| = |z_2| = |z_3| = 1\) and \(\left|\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3}\right| = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For any non-zero complex number \(z\), \(\bar{z}\) denotes its complex conjugate and \(|z|\) its modulus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any complex number \(z\), \(z\bar{z} = |z|^2\). Also, \(\overline{w_1 + w_2 + w_3} = \bar{w}_1 + \bar{w}_2 + \bar{w}_3\) and \(|\bar{w}| = |w|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(|z_k| = 1\) for \(k = 1, 2, 3\), we have \(|z_k|^2 = 1\), so:&lt;br/&gt;\(z_k \bar{z}_k = 1 \implies \frac{1}{z_k} = \bar{z}_k\) for \(k = 1, 2, 3\)&lt;br/&gt;Substituting these into the given modulus condition:&lt;br/&gt;\(\left|\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3}\right| = |\bar{z}_1 + \bar{z}_2 + \bar{z}_3| = |\overline{z_1 + z_2 + z_3}| = |z_1 + z_2 + z_3|\)&lt;br/&gt;Since the left-hand side equals \(1\), we obtain:&lt;br/&gt;\(\left|z_1 + z_2 + z_3\right| = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Taking \(z_1 = i\), \(z_2 = i\), \(z_3 = -i\) gives \(|z_1| = |z_2| = |z_3| = 1\), \(\left|\frac{1}{i} + \frac{1}{i} - \frac{1}{i}\right| = |-i| = 1\), and \(|z_1 + z_2 + z_3| = |i| = 1\). Thus, \(|z_1 + z_2 + z_3|\) is equal to \(1\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;equal to \(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;less than \(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;greater than \(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;equal to \(3\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q24 - Coefficients as roots of quadratic equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(p, q\) are the roots of the equation \(x^2 + px + q = 0\), then&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(p\) and \(q\) are the roots of the quadratic equation \(x^2 + px + q = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(p\) and \(q\) are real constants; if \(p = q\), it represents a repeated root.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Vieta's formulas, for \(ax^2 + bx + c = 0\) with roots \(\alpha\) and \(\beta\), \(\alpha + \beta = -\frac{b}{a}\) and \(\alpha\beta = \frac{c}{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying Vieta's formulas to \(x^2 + px + q = 0\) with roots \(p\) and \(q\):&lt;br/&gt;Sum of roots: \(p + q = -p \implies 2p + q = 0 \implies q = -2p\)&lt;br/&gt;Product of roots: \(pq = q \implies q(p - 1) = 0\)&lt;br/&gt;From the product equation, either \(q = 0\) or \(p = 1\):&lt;br/&gt;- If \(q = 0\), then \(p = -\frac{q}{2} = 0\), giving \((p, q) = (0, 0)\).&lt;br/&gt;- If \(p = 1\), then \(q = -2(1) = -2\), giving \((p, q) = (1, -2)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(p = 1, q = -2\), the equation becomes \(x^2 + x - 2 = (x - 1)(x + 2) = 0\), whose roots are indeed \(1\) and \(-2\). Thus, \(p = 1, q = -2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(p = 1, q = -2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(p = 0, q = 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(p = -2, q = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(p = -2, q = 1\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q25 - Location of roots of quadratic in interval</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The number of values of \(k\) for which the equation \(x^2 - 3x + k = 0\) has two distinct roots lying in the interval \((0, 1)\) are&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We consider the quadratic equation \(x^2 - 3x + k = 0\) and require both of its roots to be distinct and lie in the open interval \((0, 1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\alpha\) and \(\beta\) be the two distinct real roots of \(x^2 - 3x + k = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If two numbers \(\alpha, \beta\) both lie in \((0, 1)\), then their sum must satisfy \(0 &amp;lt; \alpha + \beta &amp;lt; 2\) (equivalently, their average \(\frac{\alpha + \beta}{2}\) must lie in \((0, 1)\)). By Vieta's formulas, \(\alpha + \beta = -\frac{b}{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For the given quadratic \(x^2 - 3x + k = 0\), the sum of the roots is:&lt;br/&gt;\(\alpha + \beta = 3\)&lt;br/&gt;However, if both \(\alpha \in (0, 1)\) and \(\beta \in (0, 1)\), then adding the inequalities \(0 &amp;lt; \alpha &amp;lt; 1\) and \(0 &amp;lt; \beta &amp;lt; 1\) requires:&lt;br/&gt;\(0 &amp;lt; \alpha + \beta &amp;lt; 2\)&lt;br/&gt;Since \(\alpha + \beta = 3 &amp;gt; 2\) for every value of \(k \in \mathbb{R}\), it is impossible for both roots to lie in \((0, 1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Equivalently, the vertex of the parabola \(y = x^2 - 3x + k\) is at \(x = \frac{3}{2} = 1.5\), which lies outside \((0, 1)\), so it cannot have two roots in \((0, 1)\). Therefore, no value of \(k\) satisfies the requirement.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;three&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;two&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;infinitely many&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;no value of \(k\) satisfies the requirement&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q26 - Permutations of ARRANGE with Rs together</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The number of ways in which the letters of the word ARRANGE can be permuted such that the R's occur together is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The word is ARRANGE, which consists of \(7\) letters: two A's, two R's, one N, one G, and one E. The two R's must occur together.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Identical letters are indistinguishable. Treating the two R's as a single block ensures they always appear adjacent.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of distinct permutations of \(n\) objects where \(n_1, n_2, \dots\) are identical is \(\frac{n!}{n_1! n_2! \dots}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Bundle the two R's into one single block \((RR)\).&lt;br/&gt;Now we have \(6\) units to arrange: \((RR)\), A, A, N, G, E.&lt;br/&gt;Among these \(6\) units, the letter A is repeated \(2\) times, while the remaining units are distinct.&lt;br/&gt;Therefore, the number of arrangements of these \(6\) units is \(\frac{6!}{2!}\).&lt;br/&gt;Inside the block \((RR)\), the two identical R's can be arranged in \(\frac{2!}{2!} = 1\) way.&lt;br/&gt;Hence, the total number of valid permutations is \(\frac{6!}{2!}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Evaluating numerically gives \(\frac{720}{2} = 360\). Thus, the number of ways is \(\frac{6!}{2!}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{7!}{2!\,2!}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{7!}{2!}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{6!}{2!}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{5!}{2!} \times \frac{2!}{2!}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q27 - Equation involving reciprocals of binomial coefficients</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(\frac{1}{{}^{5}C_r} + \frac{1}{{}^{6}C_r} = \frac{1}{{}^{4}C_r}\), then the value of \(r\) equals to&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The equation is \(\frac{1}{{}^{5}C_r} + \frac{1}{{}^{6}C_r} = \frac{1}{{}^{4}C_r}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \({}^{4}C_r\), \({}^{5}C_r\), and \({}^{6}C_r\) to be defined, \(r\) must be a non-negative integer with \(0 \le r \le 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The binomial coefficient is \({}^{n}C_r = \frac{n!}{r!(n - r)!}\), so \(\frac{1}{{}^{n}C_r} = \frac{r!(n - r)!}{n!}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Express each reciprocal using factorials:&lt;br/&gt;\(\frac{r!(5 - r)!}{5!} + \frac{r!(6 - r)!}{6!} = \frac{r!(4 - r)!}{4!}\)&lt;br/&gt;Divide both sides by \(r!(4 - r)!\) and multiply by \(6!\):&lt;br/&gt;\(6(5 - r) + (6 - r)(5 - r) = 6 \times 5\)&lt;br/&gt;Expand and simplify:&lt;br/&gt;\(30 - 6r + 30 - 11r + r^2 = 30\)&lt;br/&gt;\(r^2 - 17r + 30 = 0\)&lt;br/&gt;\((r - 2)(r - 15) = 0\)&lt;br/&gt;Thus \(r = 2\) or \(r = 15\). Since \(0 \le r \le 4\), \(r = 15\) is rejected, leaving \(r = 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(r = 2\): \(\frac{1}{{}^{5}C_2} + \frac{1}{{}^{6}C_2} = \frac{1}{10} + \frac{1}{15} = \frac{5}{30} = \frac{1}{6} = \frac{1}{{}^{4}C_2}\), which holds. Therefore, \(r = 2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(4\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q28 - Divisibility of n cube plus 2n</text></name>
+    <questiontext format="html"><text>&lt;p&gt;For positive integer \(n\), \(n^3 + 2n\) is always divisible by&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the expression \(n^3 + 2n\) where \(n\) is a positive integer (\(n \in \mathbb{N}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Divisibility is over the integers \(\mathbb{Z}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The product of any three consecutive integers is always divisible by \(3! = 6\), and in particular by \(3\). Equivalently, every integer leaves a remainder of \(0, 1,\) or \(2\) upon division by \(3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite \(n^3 + 2n\) by adding and subtracting \(n\):&lt;br/&gt;\(n^3 + 2n = (n^3 - n) + 3n = n(n^2 - 1) + 3n = (n - 1)n(n + 1) + 3n\)&lt;br/&gt;Here, \((n - 1)n(n + 1)\) is the product of three consecutive integers, so it is always divisible by \(3\).&lt;br/&gt;The second term \(3n\) is also explicitly a multiple of \(3\).&lt;br/&gt;Therefore, their sum \((n - 1)n(n + 1) + 3n = n^3 + 2n\) is always divisible by \(3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(n = 1\), \(1^3 + 2(1) = 3\), which is divisible by \(3\) but not by \(5, 6,\) or \(7\). Thus, \(n^3 + 2n\) is always divisible by \(3\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(7\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q29 - Coefficient of x to the 17 in product</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the expansion of \((x - 1)(x - 2) \dots (x - 18)\), the coefficient of \(x^{17}\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The polynomial is \(P(x) = (x - 1)(x - 2) \dots (x - 18)\), a product of \(18\) linear factors.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard polynomial expansion in descending powers of \(x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In the expansion of \(\prod_{k=1}^{n} (x - a_k) = x^n - \left(\sum_{k=1}^{n} a_k\right) x^{n-1} + \dots\), the coefficient of \(x^{n-1}\) is \(-\sum_{k=1}^{n} a_k\). The sum of the first \(n\) positive integers is \(\sum_{k=1}^{n} k = \frac{n(n + 1)}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(n = 18\) and \(a_k = k\) for \(k = 1, 2, \dots, 18\).&lt;br/&gt;To form a term in \(x^{17}\), we choose \(x\) from \(17\) of the \(18\) factors and the constant \(-k\) from the remaining factor.&lt;br/&gt;Thus, the coefficient of \(x^{17}\) is:&lt;br/&gt;\(-(1 + 2 + 3 + \dots + 18) = -\frac{18 \times (18 + 1)}{2} = -9 \times 19 = -171\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since all constants \(-k\) are negative, the coefficient of \(x^{17}\) must be negative, and \(9 \times 19 = 171\). Therefore, the coefficient of \(x^{17}\) is \(-171\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(684\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(-171\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(171\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(-342\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_Q30 - Binomial cosine series sum</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\(1 + {}^nC_1 \cos \theta + {}^nC_2 \cos 2\theta + \dots + {}^nC_n \cos n\theta\) equals&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to simplify the finite trigonometric-binomial sum \(S = 1 + {}^nC_1 \cos\theta + {}^nC_2 \cos 2\theta + \dots + {}^nC_n \cos n\theta\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(n\) is a positive integer and \(\theta \in \mathbb{R}\). We use Euler's formula \(e^{i\phi} = \cos\phi + i\sin\phi\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the binomial theorem, \(\sum_{k=0}^{n} {}^nC_k z^k = (1 + z)^n\). Also, \(1 + e^{i\theta} = e^{i\theta/2}(e^{-i\theta/2} + e^{i\theta/2}) = 2\cos\frac{\theta}{2}\,e^{i\theta/2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Notice that \(S\) is the real part of the complex binomial sum:&lt;br/&gt;\(S = \operatorname{Re}\left(\sum_{k=0}^{n} {}^nC_k e^{ik\theta}\right) = \operatorname{Re}\left[(1 + e^{i\theta})^n\right]\)&lt;br/&gt;Factor \(e^{i\theta/2}\) from \(1 + e^{i\theta}\):&lt;br/&gt;\(1 + e^{i\theta} = e^{i\theta/2}\left(e^{-i\theta/2} + e^{i\theta/2}\right) = 2\cos\frac{\theta}{2} \cdot e^{i\theta/2}\)&lt;br/&gt;Raise to the \(n\)-th power:&lt;br/&gt;\((1 + e^{i\theta})^n = \left(2\cos\frac{\theta}{2}\right)^n e^{in\theta/2} = \left(2\cos\frac{\theta}{2}\right)^n \left(\cos\frac{n\theta}{2} + i\sin\frac{n\theta}{2}\right)\)&lt;br/&gt;Taking the real part gives:&lt;br/&gt;\(S = \left(2\cos\frac{\theta}{2}\right)^n \cos\frac{n\theta}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing \(n = 1\) gives \(1 + \cos\theta = 2\cos^2\frac{\theta}{2} = \left(2\cos\frac{\theta}{2}\right)^1 \cos\frac{\theta}{2}\), which matches. Therefore, the sum equals \(\left(2\cos\frac{\theta}{2}\right)^n \cos\frac{n\theta}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\left(2\cos\frac{\theta}{2}\right)^n \cos\frac{n\theta}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2\cos^2\frac{n\theta}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2\cos^{2n}\frac{\theta}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\left(2\cos^2\frac{\theta}{2}\right)^n\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+</quiz>

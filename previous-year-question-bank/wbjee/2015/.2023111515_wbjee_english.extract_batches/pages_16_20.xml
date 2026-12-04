@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q42 - Least positive value of parameter for concurrent lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The least positive value of \(t\) so that the lines \(x = t + \alpha\), \(y + 16 = 0\) and \(y = \alpha x\) are concurrent is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The three straight lines are \(x = t + \alpha\), \(y + 16 = 0\), and \(y = \alpha x\), and they are concurrent (intersect at a common point). We need the least positive value of \(t\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the lines \(y = -16\) and \(y = \alpha x\) to intersect, we must have \(\alpha \neq 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three lines are concurrent if the intersection point of two of them satisfies the equation of the third. For any positive real number \(u &gt; 0\), the AM-GM inequality gives \(u + \frac{c^2}{u} \ge 2c\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From \(y + 16 = 0\), we get \(y = -16\).<br/>Substitute \(y = -16\) into \(y = \alpha x\):<br/>\(-16 = \alpha x \implies x = -\frac{16}{\alpha}\).<br/>Since the three lines are concurrent, \(\left(-\frac{16}{\alpha}, -16\right)\) must lie on \(x = t + \alpha\):<br/>\(-\frac{16}{\alpha} = t + \alpha \implies t = -\alpha - \frac{16}{\alpha} = -\left(\alpha + \frac{16}{\alpha}\right)\).<br/>For \(t &gt; 0\), we must have \(\alpha &lt; 0\). Let \(\alpha = -u\) where \(u &gt; 0\). Then:<br/>\(t = u + \frac{16}{u}\).<br/>By the AM-GM inequality:<br/>\(t = u + \frac{16}{u} \ge 2\sqrt{u \cdot \frac{16}{u}} = 2(4) = 8\),<br/>with equality when \(u = \frac{16}{u}\), i.e., \(u = 4\) (\(\alpha = -4\)).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>When \(\alpha = -4\) and \(t = 8\), the lines are \(x = 4\), \(y = -16\), and \(y = -4x\), which all pass through \((4, -16)\). Thus, the least positive value of \(t\) is \(8\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q43 - Angle range in triangle from cosine relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If in a triangle \(\triangle ABC\), \(a^2 \cos^2 A - b^2 - c^2 = 0\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), the side lengths \(a, b, c &gt; 0\) and angle \(A \in (0, \pi)\) satisfy \(a^2 \cos^2 A - b^2 - c^2 = 0\), i.e., \(a^2 \cos^2 A = b^2 + c^2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In any non-degenerate triangle, \(a, b, c &gt; 0\) and \(0 &lt; A &lt; \pi\), so \(\cos^2 A \le 1\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Law of Cosines, \(\cos A = \frac{b^2 + c^2 - a^2}{2bc}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, note that \(\cos A \neq 0\); otherwise \(0 = b^2 + c^2\), which is impossible since \(b, c &gt; 0\).<br/>Also, if \(\cos^2 A = 1\), then \(A = 0\) or \(A = \pi\), which is impossible in a triangle. Thus, \(0 &lt; \cos^2 A &lt; 1\).<br/>Multiplying by \(a^2 &gt; 0\) gives:<br/>\(b^2 + c^2 = a^2 \cos^2 A &lt; a^2 \implies b^2 + c^2 - a^2 &lt; 0\).<br/>From the Law of Cosines:<br/>\(\cos A = \frac{b^2 + c^2 - a^2}{2bc} &lt; 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(A \in (0, \pi)\) and \(\cos A &lt; 0\), angle \(A\) must be obtuse. Therefore, \(\frac{\pi}{2} &lt; A &lt; \pi\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4} &lt; A &lt; \frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2} &lt; A &lt; \pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = \frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A &lt; \frac{\pi}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q44 - Solution set of trigonometric inequality with absolute cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\{x \in R : |\cos x| \geq \sin x\} \cap \left[0, \frac{3\pi}{2}\right] =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the set of \(x \in \left[0, \frac{3\pi}{2}\right]\) satisfying \(|\cos x| \ge \sin x\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Split \(\left[0, \frac{3\pi}{2}\right]\) into subintervals according to the signs of \(\cos x\) and \(\sin x\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(|\cos x| = \cos x\) when \(\cos x \ge 0\), and \(|\cos x| = -\cos x\) when \(\cos x &lt; 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>- For \(x \in \left[0, \frac{\pi}{2}\right]\): \(\cos x \ge 0\) and \(\sin x \ge 0\). The inequality \(\cos x \ge \sin x\) holds for \(x \in \left[0, \frac{\pi}{4}\right]\).<br/>- For \(x \in \left(\frac{\pi}{2}, \pi\right]\): \(\cos x &lt; 0\), so \(|\cos x| = -\cos x\). The inequality \(-\cos x \ge \sin x\) is equivalent to \(\sin x + \cos x \le 0\), i.e., \(\sqrt{2}\sin\left(x + \frac{\pi}{4}\right) \le 0\). Since \(x + \frac{\pi}{4} \in \left(\frac{3\pi}{4}, \frac{5\pi}{4}\right]\), this holds for \(x + \frac{\pi}{4} \in \left[\pi, \frac{5\pi}{4}\right]\), which gives \(x \in \left[\frac{3\pi}{4}, \pi\right]\).<br/>- For \(x \in \left(\pi, \frac{3\pi}{2}\right]\): \(\sin x &lt; 0\), whereas \(|\cos x| \ge 0\). Thus \(|\cos x| \ge \sin x\) holds for all \(x \in \left(\pi, \frac{3\pi}{2}\right]\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Taking the union of the valid subintervals yields \(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{3\pi}{4}, \frac{3\pi}{2}\right]\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{3\pi}{4}, \frac{3\pi}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{\pi}{2}, \frac{3\pi}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[0, \frac{\pi}{4}\right] \cup \left[\frac{5\pi}{4}, \frac{3\pi}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left[0, \frac{3\pi}{2}\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q45 - Distinct real roots of trigonometric determinant equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of distinct real roots of</p><p>\(\begin{vmatrix} \sin x &amp; \cos x &amp; \cos x \\ \cos x &amp; \sin x &amp; \cos x \\ \cos x &amp; \cos x &amp; \sin x \end{vmatrix} = 0\) in the interval \(-\frac{\pi}{4} \leq x \leq \frac{\pi}{4}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need the number of distinct real roots of \(\begin{vmatrix} \sin x &amp; \cos x &amp; \cos x \\ \cos x &amp; \sin x &amp; \cos x \\ \cos x &amp; \cos x &amp; \sin x \end{vmatrix} = 0\) in the interval \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), \(\cos x &gt; 0\) and \(\tan x \in [-1, 1]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Elementary row and column operations simplify the circulant determinant into factored form.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Apply \(C_1 \rightarrow C_1 + C_2 + C_3\):<br/>\(\begin{vmatrix} \sin x + 2\cos x &amp; \cos x &amp; \cos x \\ \sin x + 2\cos x &amp; \sin x &amp; \cos x \\ \sin x + 2\cos x &amp; \cos x &amp; \sin x \end{vmatrix} = 0\).<br/>Factor out \((\sin x + 2\cos x)\) from the first column, then apply \(R_2 \rightarrow R_2 - R_1\) and \(R_3 \rightarrow R_3 - R_1\):<br/>\((\sin x + 2\cos x)\begin{vmatrix} 1 &amp; \cos x &amp; \cos x \\ 0 &amp; \sin x - \cos x &amp; 0 \\ 0 &amp; 0 &amp; \sin x - \cos x \end{vmatrix} = (\sin x + 2\cos x)(\sin x - \cos x)^2 = 0\).<br/>This gives two cases:<br/>1. \(\sin x - \cos x = 0 \implies \tan x = 1 \implies x = \frac{\pi}{4}\), which lies in \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\).<br/>2. \(\sin x + 2\cos x = 0 \implies \tan x = -2\). Since \(\tan x \in [-1, 1]\) on \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), there is no solution in this interval.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The only root in \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\) is \(x = \frac{\pi}{4}\). Hence, the number of distinct real roots is \(1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(&gt; 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q46 - Product of differences of 15 distinct numbers from 1 to 15</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(x_1, x_2, \dots, x_{15}\) be \(15\) distinct numbers chosen from \(1, 2, 3, \dots, 15\). Then the value of \((x_1 - 1)(x_2 - 1)(x_3 - 1) \dots (x_{15} - 1)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>If \(n\) distinct elements are chosen from a finite set of size \(n\), then the chosen elements must exhaust the entire set.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>The set \(\{1, 2, 3, \dots, 15\}\) has exactly \(15\) elements. Since \(x_1, x_2, \dots, x_{15}\) are \(15\) distinct numbers chosen from this set, the collection \(\{x_1, x_2, \dots, x_{15}\}\) is a permutation of \(\{1, 2, 3, \dots, 15\}\).</p>
+      <p><strong>Step 3: Application</strong><br/>In particular, there must exist an index \(k \in \{1, 2, \dots, 15\}\) such that \(x_k = 1\). Therefore, the factor \((x_k - 1) = 1 - 1 = 0\).</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>Since one of the factors in the product \((x_1 - 1)(x_2 - 1)\cdots(x_{15} - 1)\) is zero, the entire product equals \(0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>always \(\leq 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>always even</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>always odd</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q47 - Continuity at zero of greatest integer sine function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \([x]\) denote the greatest integer less than or equal to \(x\). Then the value of \(\alpha\) for which the function \(f(x) = \begin{cases} \frac{\sin[-x^2]}{[-x^2]}, &amp; x \neq 0 \\ \alpha, &amp; x = 0 \end{cases}\) is continuous at \(x = 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\([x]\) is the greatest integer function (floor function). \(f(x) = \frac{\sin[-x^2]}{[-x^2]}\) for \(x \neq 0\), and \(f(0) = \alpha\). \(f\) is continuous at \(x = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Continuity at \(x = 0\) requires \(\lim_{x \rightarrow 0} f(x) = f(0) = \alpha\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any real number \(u \in (-1, 0)\), \([u] = -1\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For \(0 &lt; |x| &lt; 1\), we have \(0 &lt; x^2 &lt; 1\), so \(-1 &lt; -x^2 &lt; 0\).<br/>Therefore, \([-x^2] = -1\) for all \(x\) in the deleted neighborhood \((-1, 0) \cup (0, 1)\).<br/>Substituting \([-x^2] = -1\) into \(f(x)\):<br/>\(f(x) = \frac{\sin(-1)}{-1} = \frac{-\sin(1)}{-1} = \sin(1)\) for all \(0 &lt; |x| &lt; 1\).<br/>Hence, \(\lim_{x \rightarrow 0} f(x) = \sin(1)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For continuity at \(x = 0\), we must have \(\alpha = f(0) = \lim_{x \rightarrow 0} f(x) = \sin(1)\). Thus, \(\alpha = \sin(1)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = \sin(-1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\alpha = \sin(1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q48 - Particle motion parameters a and b from rest condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle starts moving from rest from a fixed point in a fixed direction. The distance \(s\) from the fixed point at a time \(t\) is given by \(s = t^2 + at - b + 17\), where \(a, b\) are real numbers. If the particle comes to rest after \(5\text{ sec}\) at a distance of \(s = 25\) units from the fixed point, then values of \(a\) and \(b\) are respectively</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Position function: \(s(t) = t^2 + at - b + 17\). At \(t = 5\text{ sec}\), the particle comes to rest (\(v(5) = 0\)) and is at \(s(5) = 25\) units.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Velocity is the first derivative of displacement with respect to time: \(v(t) = \frac{ds}{dt}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(v(t) = \frac{ds}{dt} = 2t + a\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since the particle comes to rest at \(t = 5\):<br/>\(v(5) = 2(5) + a = 0 \implies 10 + a = 0 \implies a = -10\).<br/>Substitute \(t = 5\), \(s = 25\), and \(a = -10\) into the distance equation:<br/>\(25 = 5^2 + (-10)(5) - b + 17\)<br/>\(25 = 25 - 50 - b + 17\)<br/>\(25 = -8 - b \implies b = -8 - 25 = -33\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = -10\) and \(b = -33\), \(s(t) = t^2 - 10t + 50\), so \(s(5) = 25 - 50 + 50 = 25\) and \(v(5) = 10 - 10 = 0\). Thus, \(a = -10\) and \(b = -33\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10, -33\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-10, -33\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-8, 33\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-10, 33\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q49 - Limit of sum using Riemann integration</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{n \rightarrow \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\lim_{n \rightarrow \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the expression as a Riemann sum on the interval \([0, 1]\) with uniform partition width \(\frac{1}{n}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a continuous function \(f\) on \([0, 1]\), \(\lim_{n \rightarrow \infty} \frac{1}{n}\sum_{k=1}^{n-1} f\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Divide numerator and denominator by \(n\sqrt{n}\):<br/>\(\frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n-1}}{n\sqrt{n}} = \frac{1}{n}\sum_{k=1}^{n-1} \sqrt{\frac{k}{n}}\).<br/>Taking the limit as \(n \rightarrow \infty\) converts the Riemann sum into a definite integral with \(f(x) = \sqrt{x}\):<br/>\(\lim_{n \rightarrow \infty} \frac{1}{n}\sum_{k=1}^{n-1} \sqrt{\frac{k}{n}} = \int_0^1 \sqrt{x}\,dx = \left[\frac{x^{3/2}}{3/2}\right]_0^1 = \frac{2}{3}(1 - 0) = \frac{2}{3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sqrt{x} \in [0, 1]\) on \([0, 1]\), the integral is between \(0\) and \(1\), and \(\frac{2}{3}\) is consistent. Thus, the limit is \(\frac{2}{3}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q50 - Finding parameters a and b from limit of indeterminate form</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\lim_{x \rightarrow 0} \frac{axe^x - b \log(1+x)}{x^2} = 3\) then the values of \(a, b\) are respectively</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(\lim_{x \rightarrow 0} \frac{axe^x - b\log(1 + x)}{x^2} = 3\). We need to find \(a\) and \(b\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\log(1 + x)\) denotes the natural logarithm \(\ln(1 + x)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maclaurin series expansions around \(x = 0\):<br/>\(e^x = 1 + x + \frac{x^2}{2!} + \dots\)<br/>\(\log(1 + x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \dots\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the Maclaurin expansions into the numerator:<br/>\(axe^x - b\log(1 + x) = ax\left(1 + x + \frac{x^2}{2} + \dots\right) - b\left(x - \frac{x^2}{2} + \frac{x^3}{3} - \dots\right)\)<br/>\(= (a - b)x + \left(a + \frac{b}{2}\right)x^2 + O(x^3)\).<br/>Divide by \(x^2\):<br/>\(\frac{axe^x - b\log(1 + x)}{x^2} = \frac{a - b}{x} + \left(a + \frac{b}{2}\right) + O(x)\).<br/>For the limit as \(x \rightarrow 0\) to exist finitely, the coefficient of \(\frac{1}{x}\) must be zero:<br/>\(a - b = 0 \implies b = a\).<br/>Then the limit equals \(a + \frac{b}{2} = 3\). Substituting \(b = a\):<br/>\(a + \frac{a}{2} = 3 \implies \frac{3a}{2} = 3 \implies a = 2\), and hence \(b = 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = 2, b = 2\), \(\lim_{x \rightarrow 0} \frac{2xe^x - 2\log(1+x)}{x^2} = 2 + \frac{2}{2} = 3\). Thus, \(a = 2\) and \(b = 2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2, 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1, 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2, 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2, 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q51 - Area bounded by two absolute value graphs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Area of the region bounded by \(y = |x|\) and \(y = -|x| + 2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The region is bounded by the curves \(y = |x|\) and \(y = -|x| + 2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both functions are even, so the bounded region is symmetric about the \(y\)-axis. Also, \(|x| \le -|x| + 2 \iff |x| \le 1\), so \(x \in [-1, 1]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\text{Area} = \int_a^b (y_{\text{upper}} - y_{\text{lower}})\,dx\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection:<br/>\(|x| = -|x| + 2 \implies 2|x| = 2 \implies |x| = 1 \implies x = \pm 1\), with \(y = 1\).<br/>On \([-1, 1]\), \(-|x| + 2 \ge |x|\). By symmetry about the \(y\)-axis:<br/>\(\text{Area} = 2\int_0^1 \big((-x + 2) - x\big)\,dx = 2\int_0^1 (2 - 2x)\,dx = 4\left[x - \frac{x^2}{2}\right]_0^1 = 4\left(1 - \frac{1}{2}\right) = 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, the region is a square with vertices \((0, 0), (1, 1), (0, 2), (-1, 1)\) whose diagonals both have length \(2\). Its area is \(\frac{1}{2} \times 2 \times 2 = 2\) sq. units. Thus, the area is \(2\) sq. units.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\) sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\) sq. units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\) sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\) sq. units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q52 - Progression of number of divisors d(225), d(1125), d(640)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(d(n)\) denote the number of divisors of \(n\) including \(1\) and itself. Then \(d(225)\), \(d(1125)\) and \(d(640)\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(d(n)\) is the number of positive divisors of \(n\) (including \(1\) and \(n\)). We need to classify the sequence \(d(225), d(1125), d(640)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Factor each integer into its prime factorization.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}\) is the prime factorization of \(n\), then \(d(n) = (a_1 + 1)(a_2 + 1)\cdots(a_k + 1)\). Three numbers \(x, y, z\) are in geometric progression (GP) if \(y^2 = xz\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute each divisor count:<br/>1. \(225 = 15^2 = 3^2 \times 5^2 \implies d(225) = (2 + 1)(2 + 1) = 3 \times 3 = 9\).<br/>2. \(1125 = 5 \times 225 = 3^2 \times 5^3 \implies d(1125) = (2 + 1)(3 + 1) = 3 \times 4 = 12\).<br/>3. \(640 = 64 \times 10 = 2^7 \times 5^1 \implies d(640) = (7 + 1)(1 + 1) = 8 \times 2 = 16\).<br/>Now check the relationship among \(9, 12, 16\):<br/>\(12^2 = 144\) and \(9 \times 16 = 144\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(12^2 = 9 \times 16\), the common ratio is \(\frac{12}{9} = \frac{16}{12} = \frac{4}{3}\). Thus, \(d(225)\), \(d(1125)\), and \(d(640)\) are in GP.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in AP</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in HP</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>in GP</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>consecutive integers</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q53 - Condition for real solution of inverse sine equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The trigonometric equation \(\sin^{-1} x = 2\sin^{-1} 2a\) has a real solution if</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\sin^{-1} x = 2\sin^{-1}(2a)\) and require that a real solution \(x \in \mathbb{R}\) exists.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal range of \(\sin^{-1}(u)\) is \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) for \(u \in [-1, 1]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>An equation \(\sin^{-1} x = \theta\) has a real solution \(x \in [-1, 1]\) if and only if \(\theta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For \(\sin^{-1} x = 2\sin^{-1}(2a)\) to have a real solution \(x\):<br/>\(-\frac{\pi}{2} \le 2\sin^{-1}(2a) \le \frac{\pi}{2}\)<br/>\(-\frac{\pi}{4} \le \sin^{-1}(2a) \le \frac{\pi}{4}\).<br/>Since \(\sin\) is strictly increasing on \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), taking the sine of all parts gives:<br/>\(-\frac{1}{\sqrt{2}} \le 2a \le \frac{1}{\sqrt{2}}\)<br/>\(-\frac{1}{2\sqrt{2}} \le a \le \frac{1}{2\sqrt{2}}\), i.e., \(|a| \le \frac{1}{2\sqrt{2}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(|a| \le \frac{1}{2\sqrt{2}}\) also ensures \(|2a| \le \frac{1}{\sqrt{2}} &lt; 1\), so \(\sin^{-1}(2a)\) is well-defined. Thus, the equation has a real solution if \(|a| \le \frac{1}{2\sqrt{2}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|a| &gt; \frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2\sqrt{2}} &lt; |a| &lt; \frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|a| &gt; \frac{1}{2\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(|a| \leq \frac{1}{2\sqrt{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q54 - Product of all roots of quartic with real coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(2 + i\) and \(\sqrt{5} - 2i\) are the roots of the equation \((x^2 + ax + b)(x^2 + cx + d) = 0\), where \(a, b, c, d\) are real constants, then product of all roots of the equation is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(2 + i\) and \(\sqrt{5} - 2i\) are two roots of \((x^2 + ax + b)(x^2 + cx + d) = 0\), where \(a, b, c, d \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each quadratic factor has real coefficients, so non-real complex roots must occur in complex conjugate pairs.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Complex Conjugate Root Theorem: if \(p + qi\) (\(q \neq 0\)) is a root of a polynomial with real coefficients, then \(p - qi\) is also a root. Moreover, \((p + qi)(p - qi) = p^2 + q^2\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(2 + i\) and \(\sqrt{5} - 2i\) are not conjugates of each other, one quadratic factor has roots \(2 + i\) and its conjugate \(2 - i\), while the other quadratic factor has roots \(\sqrt{5} - 2i\) and its conjugate \(\sqrt{5} + 2i\).<br/>Compute the product of all four roots:<br/>\(P = (2 + i)(2 - i)(\sqrt{5} - 2i)(\sqrt{5} + 2i)\)<br/>\(= (2^2 + 1^2)\left((\sqrt{5})^2 + 2^2\right) = (4 + 1)(5 + 4) = 5 \times 9 = 45\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Here \(b = (2+i)(2-i) = 5\) and \(d = (\sqrt{5}-2i)(\sqrt{5}+2i) = 9\), so the product of all roots is \(bd = 5 \times 9 = 45\). Thus, the product of all roots is \(45\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(40\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9\sqrt{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(45\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(35\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q55 - Remainder of polynomial divided by quadratic divisor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(x)\) be a polynomial, which when divided by \(x - 3\) and \(x - 5\) leaves remainders \(10\) and \(6\) respectively. If the polynomial is divided by \((x - 3)(x - 5)\) then the remainder is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(x)\) leaves remainder \(10\) when divided by \(x - 3\), and remainder \(6\) when divided by \(x - 5\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>When dividing a polynomial \(P(x)\) by a quadratic divisor \((x - 3)(x - 5)\), the remainder \(R(x)\) has degree at most \(1\), so we can write \(R(x) = Ax + B\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Remainder Theorem, \(P(3) = 10\) and \(P(5) = 6\). By the Division Algorithm, \(P(x) = (x - 3)(x - 5)Q(x) + Ax + B\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = 3\) and \(x = 5\) into \(P(x) = (x - 3)(x - 5)Q(x) + Ax + B\):<br/>\(P(3) = 3A + B = 10\)<br/>\(P(5) = 5A + B = 6\).<br/>Subtract the first equation from the second:<br/>\((5A + B) - (3A + B) = 6 - 10 \implies 2A = -4 \implies A = -2\).<br/>Substitute \(A = -2\) into \(3A + B = 10\):<br/>\(3(-2) + B = 10 \implies B = 16\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For \(R(x) = -2x + 16\), \(R(3) = -6 + 16 = 10\) and \(R(5) = -10 + 16 = 6\). Thus, the remainder is \(-2x + 16\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-2x + 16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2x - 16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(60\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:polynomials</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q56 - Integrating factor of reducible linear differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The integrating factor of the differential equation</p><p>\(\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(\frac{dy}{dx} + (3x^2 \tan^{-1} y - x^3)(1 + y^2) = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(1 + y^2 &gt; 0\) for all \(y \in \mathbb{R}\), we can divide the equation by \(1 + y^2\) and substitute \(u = \tan^{-1} y\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{d}{dx}(\tan^{-1} y) = \frac{1}{1 + y^2}\frac{dy}{dx}\). For a first-order linear differential equation \(\frac{du}{dx} + P(x)u = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Divide both sides by \(1 + y^2\):<br/>\(\frac{1}{1 + y^2}\frac{dy}{dx} + 3x^2 \tan^{-1} y - x^3 = 0 \implies \frac{1}{1 + y^2}\frac{dy}{dx} + 3x^2 \tan^{-1} y = x^3\).<br/>Let \(u = \tan^{-1} y\), so \(\frac{du}{dx} = \frac{1}{1 + y^2}\frac{dy}{dx}\). The equation becomes:<br/>\(\frac{du}{dx} + 3x^2 u = x^3\).<br/>This is linear in \(u\) with \(P(x) = 3x^2\). Therefore, the integrating factor is:<br/>\(\text{IF} = e^{\int 3x^2\,dx} = e^{x^3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Multiplying \(\frac{du}{dx} + 3x^2 u = x^3\) by \(e^{x^3}\) gives \(\frac{d}{dx}\left(u e^{x^3}\right) = x^3 e^{x^3}\), confirming that the integrating factor is \(e^{x^3}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{x^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e^{x^3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{3x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{3x^3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q57 - Second-order differential equation satisfied by damped cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = e^{-x} \cos 2x\) then which of the following differential equations is satisfied?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(y = e^{-x} \cos 2x\). We need to find the second-order linear differential equation satisfied by \(y\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Differentiate \(y\) twice with respect to \(x\) using the product rule, or use the characteristic equation corresponding to \(e^{\alpha x}\cos(\beta x)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{d}{dx}(uv) = u'v + uv'\). Also, \(e^{\alpha x}\cos(\beta x)\) is a solution to a second-order homogeneous linear ODE with characteristic roots \(\alpha \pm i\beta\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(y = e^{-x}\cos 2x\):<br/>\(\frac{dy}{dx} = -e^{-x}\cos 2x - 2e^{-x}\sin 2x = -y - 2e^{-x}\sin 2x\).<br/>Differentiate again with respect to \(x\):<br/>\(\frac{d^2y}{dx^2} = -\frac{dy}{dx} - 2\left(-e^{-x}\sin 2x + 2e^{-x}\cos 2x\right)\)<br/>\(= -\frac{dy}{dx} + 2e^{-x}\sin 2x - 4y\).<br/>From the first derivative, \(2e^{-x}\sin 2x = -y - \frac{dy}{dx}\). Substitute this in:<br/>\(\frac{d^2y}{dx^2} = -\frac{dy}{dx} + \left(-y - \frac{dy}{dx}\right) - 4y = -2\frac{dy}{dx} - 5y\).<br/>Rearranging gives:<br/>\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The characteristic equation \(r^2 + 2r + 5 = 0\) has roots \(r = -1 \pm 2i\), which directly corresponds to \(y = e^{-x}\cos 2x\). Thus, the satisfied differential equation is \(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} + 5y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} + 5\frac{dy}{dx} + 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} - 5\frac{dy}{dx} - 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} + 2\frac{dy}{dx} - 5y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

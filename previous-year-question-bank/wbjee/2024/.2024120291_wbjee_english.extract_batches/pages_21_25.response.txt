@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q58 - Limit of power sum as Riemann integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{n \to \infty} \frac{1}{n^{k+1}} \left[ 2^k + 4^k + 6^k + \dots + (2n)^k \right] =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit \(\lim_{n \to \infty} \frac{1}{n^{k+1}} \big[ 2^k + 4^k + 6^k + \dots + (2n)^k \big]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(k > -1\) so that the resulting definite integral converges.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the definition of a Riemann sum on \([0, 1]\), \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} f\left(\frac{r}{n}\right) = \int_0^1 f(x) \, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the general \(r^{\text{th}}\) term of the sum as \((2r)^k = 2^k r^k\):<br/>\[\lim_{n \to \infty} \frac{1}{n^{k+1}} \sum_{r=1}^{n} (2r)^k = \lim_{n \to \infty} \frac{2^k}{n} \sum_{r=1}^{n} \left(\frac{r}{n}\right)^k\]<br/>Converting the Riemann sum to a definite integral:<br/>\[= 2^k \int_0^1 x^k \, dx = 2^k \left[ \frac{x^{k+1}}{k + 1} \right]_0^1 = \frac{2^k}{k + 1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(k = 1\), the sum is \(\frac{2(1 + 2 + \dots + n)}{n^2} = \frac{n(n+1)}{n^2} \to 1\), and \(\frac{2^1}{1 + 1} = 1\), which matches. Thus, the limit is \(\frac{2^k}{k + 1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^k}{k}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^{k+1}}{k+1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2^k}{k+1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^k}{k-1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q59 - Second derivative of inverse tangent logarithmic expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = \tan^{-1} \left[ \frac{\log_e \left( \frac{e}{x^2} \right)}{\log_e (ex^2)} \right] + \tan^{-1} \left[ \frac{3 + 2 \log_e x}{1 - 6 \cdot \log_e x} \right]\), then \(\frac{d^2y}{dx^2} =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(y = \tan^{-1} \left[ \frac{\log_e \left( \frac{e}{x^2} \right)}{\log_e (ex^2)} \right] + \tan^{-1} \left[ \frac{3 + 2 \log_e x}{1 - 6 \cdot \log_e x} \right]\) and need \(\frac{d^2y}{dx^2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x > 0\) and \(\log_e(ex^2) \neq 0\), \(1 - 6\log_e x \neq 0\), so that \(y\) is twice differentiable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Logarithm properties: \(\log_e(ab) = \log_e a + \log_e b\), \(\log_e\left(\frac{a}{b}\right) = \log_e a - \log_e b\), \(\log_e e = 1\).<br/>2. Inverse tangent identities: \(\tan^{-1}\left(\frac{u - v}{1 + uv}\right) = \tan^{-1} u - \tan^{-1} v\) and \(\tan^{-1}\left(\frac{u + v}{1 - uv}\right) = \tan^{-1} u + \tan^{-1} v\) (up to an additive integer multiple of \(\pi\) on each branch).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(t = \log_e x\). Simplify the arguments of the two \(\tan^{-1}\) terms:<br/>\[\frac{\log_e(e/x^2)}{\log_e(ex^2)} = \frac{1 - 2\log_e x}{1 + 2\log_e x} = \frac{1 - 2t}{1 + 1 \cdot (2t)}\]<br/>\[\frac{3 + 2\log_e x}{1 - 6\log_e x} = \frac{3 + 2t}{1 - 3 \cdot (2t)}\]<br/>Thus, on any open interval where \(y\) is differentiable, we can write:<br/>\[y = \big(\tan^{-1}(1) - \tan^{-1}(2t)\big) + \big(\tan^{-1}(3) + \tan^{-1}(2t)\big) + k\pi\]<br/>where \(k \in \mathbb{Z}\) is locally constant. The \(\tan^{-1}(2t)\) terms cancel:<br/>\[y = \frac{\pi}{4} + \tan^{-1}(3) + k\pi\]<br/>Since \(y\) is locally constant, its first and second derivatives vanish:<br/>\[\frac{dy}{dx} = 0 \implies \frac{d^2y}{dx^2} = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\tan^{-1}\left(\frac{1 - 2t}{1 + 2t}\right)\) with respect to \(t\) gives \(-\frac{2}{1 + 4t^2}\), and differentiating \(\tan^{-1}\left(\frac{3 + 2t}{1 - 6t}\right)\) with respect to \(t\) gives \(+\frac{2}{1 + 4t^2}\), whose sum is \(0\). Thus, \(\frac{d^2y}{dx^2} = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:differentiation</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q60 - Number of local maxima of degree 101 polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f(x) = x(x - 1)(x - 2) \dots (x - 100)\). Which one of the following is correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By Rolle's Theorem, between any two consecutive real roots of a polynomial \(f(x)\), there is at least one root of \(f'(x)\). When all \(n\) roots of a degree-\(n\) polynomial are real and distinct, \(f'(x)\) has \(n - 1\) distinct real roots, alternating between local maxima and local minima.</p><p><strong>Step 2: Evaluation</strong><br/>The polynomial \(f(x) = x(x - 1)(x - 2)\dots(x - 100)\) has degree \(101\) and \(101\) distinct real roots at \(x = 0, 1, 2, \dots, 100\).<br/>Hence \(f'(x)\) (degree \(100\)) has exactly \(100\) distinct real roots—one in each open interval \((k, k + 1)\) for \(k = 0, 1, \dots, 99\).</p><p><strong>Step 3: Application</strong><br/>Check the sign of \(f(x)\) on the first interval \((0, 1)\):<br/>- \(x > 0\) (positive),<br/>- each of the remaining \(100\) factors \((x - 1), (x - 2), \dots, (x - 100)\) is negative.<br/>Since the product of \(100\) negative numbers is positive, \(f(x) > 0\) on \((0, 1)\) while \(f(0) = f(1) = 0\). Thus, the critical point in \((0, 1)\) is a local maximum.<br/>Crossing each simple root \(1, 2, \dots, 99\) reverses the sign of \(f(x)\), so the \(100\) intervals alternate between local maxima (for even \(k = 0, 2, \dots, 98\)) and local minima (for odd \(k = 1, 3, \dots, 99\)).<br/>The number of even integers from \(0\) to \(98\) inclusive is \(\frac{98}{2} + 1 = 50\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the function has \(50\) local maxima (and \(50\) local minima).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>This function has \(100\) local maxima</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This function has \(50\) local maxima</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>This function has \(51\) local maxima</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Local minima do not exist for this function</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q61 - Comparability of definite integral with upper limit R</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I(R) = \int_0^R e^{-R \sin x} \, dx, R > 0\). then,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For two functions \(f(R)\) and \(g(R)\) to satisfy a universal inequality such as \(f(R) > g(R)\), \(f(R) < g(R)\), or \(f(R) = g(R)\) for all \(R > 0\), the direction of the inequality must not reverse across different values of \(R > 0\).</p><p><strong>Step 2: Evaluation</strong><br/>Let \(I(R) = \int_0^R e^{-R \sin x} \, dx\) and \(g(R) = \frac{\pi}{2R}(1 - e^{-R})\) for \(R > 0\).</p><p><strong>Step 3: Application</strong><br/>- For small \(R > 0\) (as \(R \to 0^+\)): \(e^{-R\sin x} \le 1\), so \(I(R) \le \int_0^R 1 \, dx = R \to 0\), whereas \(\lim_{R \to 0^+} \frac{\pi}{2R}(1 - e^{-R}) = \frac{\pi}{2} \approx 1.57\). Thus, for small \(R > 0\), \(I(R) < \frac{\pi}{2R}(1 - e^{-R})\).<br/>- For large \(R\), say \(R = 2\pi\): since \(\sin x \le 0\) on \([\pi, 2\pi]\), we have \(e^{-2\pi \sin x} \ge 1\) on \([\pi, 2\pi]\), so \(I(2\pi) > \int_\pi^{2\pi} 1 \, dx = \pi\). Meanwhile, \(\frac{\pi}{2(2\pi)}(1 - e^{-2\pi}) = \frac{1}{4}(1 - e^{-2\pi}) < \frac{1}{4}\). Thus, for \(R = 2\pi\), \(I(R) > \frac{\pi}{2R}(1 - e^{-R})\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Because the inequality reverses between small and large values of \(R > 0\), \(I(R)\) and \(\frac{\pi}{2R}(1 - e^{-R})\) are not comparable for all \(R > 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(R) > \frac{\pi}{2R} (1 - e^{-R})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(R) < \frac{\pi}{2R} (1 - e^{-R})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(R) = \frac{\pi}{2R} (1 - e^{-R})\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I(R)\) and \(\frac{\pi}{2R} (1 - e^{-R})\) are not comparable</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q62 - Eccentricity of hyperbola from vector locus</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a plane \(\vec{a}\) and \(\vec{b}\) are the position vectors of two points \(A\) and \(B\) respectively. A point \(P\) with position vector \(\vec{r}\) moves on that plane in such a way that \(|\vec{r} - \vec{a}| \sim |\vec{r} - \vec{b}| = c\) (real constant). The locus of \(P\) is a conic section whose eccentricity is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(A\) and \(B\) have position vectors \(\vec{a}\) and \(\vec{b}\), and point \(P\) with position vector \(\vec{r}\) satisfies \(|\vec{r} - \vec{a}| \sim |\vec{r} - \vec{b}| = c\), where \(\sim\) denotes the absolute difference \(\big| |\vec{r} - \vec{a}| - |\vec{r} - \vec{b}| \big| = c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(0 < c < |\vec{a} - \vec{b}|\) so that the locus is a non-degenerate hyperbola.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The locus of a point \(P\) such that \(|PA - PB| = \text{constant}\) is a hyperbola with foci at \(A\) and \(B\). For a hyperbola with semi-transverse axis \(a_0\) and eccentricity \(e\):<br/>- The length of the transverse axis is \(2a_0 = |PA - PB| = c\).<br/>- The distance between the foci is \(2a_0 e = AB = |\vec{a} - \vec{b}|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Divide the focal distance by the transverse axis length:<br/>\[e = \frac{2a_0 e}{2a_0} = \frac{|\vec{a} - \vec{b}|}{c}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(|\vec{a} - \vec{b}| > c\) for a hyperbola, \(e > 1\), as required. Thus, the eccentricity is \(\frac{|\vec{a} - \vec{b}|}{c}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{|\vec{a} - \vec{b}|}{c}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{|\vec{a} + \vec{b}|}{c}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{|\vec{a} - \vec{b}|}{2c}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{|\vec{a} + \vec{b}|}{2c}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>chapter:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q63 - Distributing 5 distinct balls into 3 distinct boxes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Five balls of different colours are to be placed in three boxes of different sizes. The number of ways in which we can place the balls in the boxes so that no box remains empty is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(5\) distinct balls to be placed into \(3\) distinct boxes such that every box receives at least one ball.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both the balls and the boxes are distinguishable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Principle of Inclusion–Exclusion, the number of onto functions from a set of \(n\) elements to a set of \(k\) elements is:<br/>\[k^n - \binom{k}{1}(k - 1)^n + \binom{k}{2}(k - 2)^n - \dots\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Setting \(n = 5\) and \(k = 3\):<br/>\[\text{Number of ways} = 3^5 - \binom{3}{1} 2^5 + \binom{3}{2} 1^5\]<br/>\[= 243 - 3(32) + 3(1) = 243 - 96 + 3 = 150\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, by grouping the \(5\) balls into \(3\) non-empty groups of sizes \((3, 1, 1)\) or \((2, 2, 1)\) and assigning to the \(3\) boxes:<br/>\[\left(\frac{5!}{3!\,1!\,1!\,2!} + \frac{5!}{2!\,2!\,1!\,2!}\right) \times 3! = (10 + 15) \times 6 = 150\]<br/>Thus, the number of ways is \(150\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(160\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(140\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(180\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(150\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q64 - Solving linear system AX equals B</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 1 & -1 & 0 \\ 0 & 1 & -1 \\ 1 & 1 & 1 \end{pmatrix}\), \(B = \begin{pmatrix} 2 \\ 1 \\ 7 \end{pmatrix}\)</p><p>Then for the validity of the result \(AX = B\), \(X\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(A = \begin{pmatrix} 1 & -1 & 0 \\ 0 & 1 & -1 \\ 1 & 1 & 1 \end{pmatrix}\) and \(B = \begin{pmatrix} 2 \\ 1 \\ 7 \end{pmatrix}\), and we need \(X\) such that \(AX = B\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(X = \begin{pmatrix} x \\ y \\ z \end{pmatrix}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Matrix multiplication \(AX = B\) yields a system of three linear equations in \(x, y, z\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying \(AX = B\) gives:<br/>\[x - y = 2 \implies x = y + 2\]<br/>\[y - z = 1 \implies z = y - 1\]<br/>\[x + y + z = 7\]<br/>Substitute \(x = y + 2\) and \(z = y - 1\) into the third equation:<br/>\[(y + 2) + y + (y - 1) = 7 \implies 3y + 1 = 7 \implies 3y = 6 \implies y = 2\]<br/>Then \(x = 2 + 2 = 4\) and \(z = 2 - 1 = 1\), giving:<br/>\[X = \begin{pmatrix} 4 \\ 2 \\ 1 \end{pmatrix}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(AX\): \(4 - 2 = 2\), \(2 - 1 = 1\), and \(4 + 2 + 1 = 7\), which matches \(B\). Thus, \(X = \begin{pmatrix} 4 \\ 2 \\ 1 \end{pmatrix}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} -1 \\ 1 \\ 7 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 \\ 2 \\ 4 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 3 \\ 1 \\ -1 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 4 \\ 2 \\ 1 \end{pmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q65 - Telescoping sum of secant products</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\alpha_1, \alpha_2, \dots, \alpha_n\) are in A.P. with common difference \(\theta\), then the sum of the series</p><p>\[\sec \alpha_1 \sec \alpha_2 + \sec \alpha_2 \sec \alpha_3 + \dots + \sec \alpha_{n-1} \sec \alpha_n = k(\tan \alpha_n - \tan \alpha_1)\]</p><p>where \(k =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha_1, \alpha_2, \dots, \alpha_n\) form an A.P. with common difference \(\theta = \alpha_{r+1} - \alpha_r\), and \(\sum_{r=1}^{n-1} \sec\alpha_r \sec\alpha_{r+1} = k(\tan\alpha_n - \tan\alpha_1)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\theta\) is not an integer multiple of \(\pi\) and \(\cos\alpha_r \neq 0\) for all \(r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(\tan A - \tan B = \frac{\sin(A - B)}{\cos A \cos B} = \sin(A - B)\sec A \sec B\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For each \(r = 1, 2, \dots, n - 1\), since \(\alpha_{r+1} - \alpha_r = \theta\):<br/>\[\tan\alpha_{r+1} - \tan\alpha_r = \sin(\alpha_{r+1} - \alpha_r)\sec\alpha_r \sec\alpha_{r+1} = \sin\theta \sec\alpha_r \sec\alpha_{r+1}\]<br/>Rearranging:<br/>\[\sec\alpha_r \sec\alpha_{r+1} = \csc\theta (\tan\alpha_{r+1} - \tan\alpha_r)\]<br/>Summing from \(r = 1\) to \(n - 1\) yields a telescoping sum:<br/>\[\sum_{r=1}^{n-1} \sec\alpha_r \sec\alpha_{r+1} = \csc\theta \sum_{r=1}^{n-1} (\tan\alpha_{r+1} - \tan\alpha_r) = \csc\theta (\tan\alpha_n - \tan\alpha_1)\]<br/>Comparing with \(k(\tan\alpha_n - \tan\alpha_1)\) gives \(k = \csc\theta\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\), \(\sec\alpha_1 \sec\alpha_2 = \csc\theta(\tan\alpha_2 - \tan\alpha_1)\), which holds identically since \(\alpha_2 - \alpha_1 = \theta\). Thus, \(k = \csc\theta\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sin \theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos \theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sec \theta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\csc \theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:trigonometric-identities</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q66 - Bijectivity of hyperbolic cosine type function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f : \mathbb{R} \rightarrow \mathbb{R}\) defined by \(f(x) = e^x + e^{-x}\) is :</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : \mathbb{R} \to \mathbb{R}\) is bijective if and only if it is both one-one (injective) and onto (surjective).</p><p><strong>Step 2: Evaluation</strong><br/>1. <em>Injectivity:</em> Notice that \(f(-x) = e^{-x} + e^x = f(x)\) for all \(x \in \mathbb{R}\). For example, \(f(-1) = f(1) = e + e^{-1}\). Hence \(f\) is not one-one.<br/>2. <em>Surjectivity:</em> Since \(e^x > 0\) and \(e^{-x} > 0\), by the AM–GM inequality:<br/>\[f(x) = e^x + e^{-x} \ge 2\sqrt{e^x \cdot e^{-x}} = 2\]<br/>Thus, the range of \(f\) is \([2, \infty)\), which does not cover the entire codomain \(\mathbb{R}\). Hence \(f\) is not onto.</p><p><strong>Step 3: Application</strong><br/>Since \(f\) fails to be both one-one and onto, it is not bijective.</p><p><strong>Step 4: Final Conclusion</strong><br/>The function \(f\) is not bijective.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>one-one</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>onto</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>bijective</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>not bijective</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q67 - Conditions for vanishing of parametric determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a_i, b_i, c_i \in \mathbb{R}\) (\(i = 1, 2, 3\)) and \(x \in \mathbb{R}\) and \(\begin{vmatrix} a_1 + b_1x & a_1x + b_1 & c_1 \\ a_2 + b_2x & a_2x + b_2 & c_2 \\ a_3 + b_3x & a_3x + b_3 & c_3 \end{vmatrix} = 0\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the determinant equation \(\Delta(x) = \begin{vmatrix} a_1 + b_1x & a_1x + b_1 & c_1 \\ a_2 + b_2x & a_2x + b_2 & c_2 \\ a_3 + b_3x & a_3x + b_3 & c_3 \end{vmatrix} = 0\), where \(a_i, b_i, c_i, x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Elementary column operations of the form \(C_j \to C_j + k C_m\) preserve the value of a determinant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A product of factors equals zero if and only if at least one of the factors is zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the column operation \(C_1 \to C_1 - x C_2\):<br/>\[\Delta(x) = \begin{vmatrix} a_1(1 - x^2) & a_1x + b_1 & c_1 \\ a_2(1 - x^2) & a_2x + b_2 & c_2 \\ a_3(1 - x^2) & a_3x + b_3 & c_3 \end{vmatrix} = (1 - x^2) \begin{vmatrix} a_1 & a_1x + b_1 & c_1 \\ a_2 & a_2x + b_2 & c_2 \\ a_3 & a_3x + b_3 & c_3 \end{vmatrix}\]<br/>Now apply \(C_2 \to C_2 - x C_1\):<br/>\[\Delta(x) = (1 - x^2) \begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix}\]<br/>For \(\Delta(x) = 0\) to hold, it suffices that either \(1 - x^2 = 0\) (which gives \(x = 1\) or \(x = -1\)) or \(\begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\). For \(x = 2\), \(1 - x^2 = -3 \neq 0\), which does not make \(\Delta(x) = 0\) in general.</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 1\), \(C_1\) and \(C_2\) are identical; at \(x = -1\), \(C_1 = -C_2\); and if \(\det[a_i, b_i, c_i] = 0\), then \(\Delta(x) = 0\) for all \(x\). Thus, the sufficient conditions are \(x = 1\), \(x = -1\), and \(\begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(x = 1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(x = -1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(x = 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

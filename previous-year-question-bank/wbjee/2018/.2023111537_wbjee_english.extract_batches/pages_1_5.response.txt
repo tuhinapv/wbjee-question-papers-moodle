@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q01 - Sum of binomial coefficients using Pascal identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((2 \le r \le n)\), then \({}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2}\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the condition \(2 \le r \le n\) and the combinatorial expression \({}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n\) and \(r\) are positive integers with \(2 \le r \le n\), and \({}^nC_k\) denotes the binomial coefficient \(\binom{n}{k}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Pascal's identity for binomial coefficients states that for non-negative integers \(m\) and \(k\):<br/>\[{}^mC_k + {}^mC_{k+1} = {}^{m+1}C_{k+1}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Split the middle term \(2 \cdot {}^nC_{r+1}\) into \({}^nC_{r+1} + {}^nC_{r+1}\) and group the terms in pairs:<br/>\[{}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2} = \left({}^nC_r + {}^nC_{r+1}\right) + \left({}^nC_{r+1} + {}^nC_{r+2}\right)\]<br/>Applying Pascal's identity to the first pair gives \({}^{n+1}C_{r+1}\), and applying it to the second pair gives \({}^{n+1}C_{r+2}\):<br/>\[= {}^{n+1}C_{r+1} + {}^{n+1}C_{r+2}\]<br/>Applying Pascal's identity once more with \(m = n+1\) and \(k = r+1\):<br/>\[= {}^{n+2}C_{r+2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(n = 2, r = 2\): \({}^2C_2 + 2\cdot{}^2C_3 + {}^2C_4 = 1 + 0 + 0 = 1\), and \({}^4C_4 = 1\), which matches. Therefore, the given expression is equal to \({}^{n+2}C_{r+2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 \cdot {}^nC_{r+2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{n+1}C_{r+1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\({}^{n+2}C_{r+2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{n+1}C_r\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q02 - Highest power of ten dividing binomial expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number \((101)^{100} - 1\) is divisible by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to determine the divisibility of the integer \((101)^{100} - 1\) by powers of \(10\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write \(101\) as \(1 + 100 = 1 + 10^2\) so that the binomial expansion produces powers of \(10\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the binomial theorem for a positive integer \(n\):<br/>\[(1 + x)^n = 1 + \binom{n}{1}x + \binom{n}{2}x^2 + \binom{n}{3}x^3 + \dots + \binom{n}{n}x^n\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(n = 100\) and \(x = 100 = 10^2\):<br/>\[(1 + 100)^{100} - 1 = \binom{100}{1}(10^2) + \binom{100}{2}(10^2)^2 + \binom{100}{3}(10^2)^3 + \dots + \binom{100}{100}(10^2)^{100}\]<br/>Evaluate the first two terms:<br/>\[\binom{100}{1}(10^2) = 100 \times 10^2 = 10^4\]<br/>\[\binom{100}{2}(10^4) = \frac{100 \times 99}{2} \times 10^4 = 4950 \times 10^4 = 495 \times 10^5\]<br/>For all \(k \ge 3\), \((10^2)^k = 10^{2k} \ge 10^6\), so every remaining term is divisible by \(10^6\) (and hence by \(10^4\)).<br/>Adding the terms:<br/>\[(101)^{100} - 1 = 10^4 + 4950 \times 10^4 + 10^6 M = 10^4 (1 + 4950 + 100 M) = 10^4 (4951 + 100 M)\]<br/>where \(M\) is an integer. Since \(4951 + 100M\) ends in \(1\), it is not divisible by \(10\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The exact highest power of \(10\) dividing \((101)^{100} - 1\) is \(10^4\), and it is not divisible by \(10^6\), \(10^8\), or \(10^{12}\). Therefore, \((101)^{100} - 1\) is divisible by \(10^4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10^4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^{12}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q03 - Condition for greatest term having greatest coefficient</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(n\) is even positive integer, then the condition that the greatest term in the expansion of \((1 + x)^n\) may also have the greatest coefficient is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the binomial expansion of \((1 + x)^n\), where \(n\) is an even positive integer, and we require the greatest term to also have the greatest binomial coefficient.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(T_{r+1} = {}^nC_r x^r\) denote the \((r+1)\)-th term. Here \(x > 0\) is assumed so that terms are positive and strictly comparable as given by the bounding intervals.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>When \(n\) is even, the unique greatest binomial coefficient in \((1 + x)^n\) is \({}^nC_{n/2}\), which occurs in the middle term \(T_{\frac{n}{2} + 1}\). For \(T_{\frac{n}{2} + 1}\) to be the greatest term, it must satisfy:<br/>\[T_{\frac{n}{2} + 1} > T_{\frac{n}{2}} \quad \text{and} \quad T_{\frac{n}{2} + 1} > T_{\frac{n}{2} + 2}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compare \(T_{\frac{n}{2} + 1}\) with \(T_{\frac{n}{2}}\):<br/>\[\frac{T_{\frac{n}{2} + 1}}{T_{\frac{n}{2}}} = \frac{{}^nC_{n/2} \, x^{n/2}}{{}^nC_{\frac{n}{2} - 1} \, x^{\frac{n}{2} - 1}} = \frac{n - \left(\frac{n}{2} - 1\right)}{\frac{n}{2}} x = \frac{\frac{n}{2} + 1}{\frac{n}{2}} x = \frac{n + 2}{n} x\]<br/>Setting this ratio greater than \(1\) gives:<br/>\[\frac{n + 2}{n} x > 1 \implies x > \frac{n}{n + 2}\]<br/>Next, compare \(T_{\frac{n}{2} + 2}\) with \(T_{\frac{n}{2} + 1}\):<br/>\[\frac{T_{\frac{n}{2} + 2}}{T_{\frac{n}{2} + 1}} = \frac{{}^nC_{\frac{n}{2} + 1} \, x^{\frac{n}{2} + 1}}{{}^nC_{n/2} \, x^{n/2}} = \frac{n - \frac{n}{2}}{\frac{n}{2} + 1} x = \frac{n}{n + 2} x\]<br/>Setting this ratio less than \(1\) gives:<br/>\[\frac{n}{n + 2} x < 1 \implies x < \frac{n + 2}{n}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Combining both inequalities yields \(\frac{n}{n + 2} < x < \frac{n + 2}{n}\). For \(n = 2\), this gives \(\frac{1}{2} < x < 2\), where \(2x > 1\) and \(2x > x^2\), confirming that \(T_2 = 2x\) is indeed the greatest term. Therefore, the required condition is \(\frac{n}{n+2} < x < \frac{n+2}{n}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{n}{n+2} < x < \frac{n+2}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n}{n+1} < x < \frac{n+1}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n+1}{n+2} < x < \frac{n+2}{n+1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n+2}{n+3} < x < \frac{n+3}{n+2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q04 - Determinant of cofactor matrix relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\begin{vmatrix} -1 &amp; 7 &amp; 0 \\ 2 &amp; 1 &amp; -3 \\ 3 &amp; 4 &amp; 1 \end{vmatrix} = A\), then \(\begin{vmatrix} 13 &amp; -11 &amp; 5 \\ -7 &amp; -1 &amp; 25 \\ -21 &amp; -3 &amp; -15 \end{vmatrix}\) is</p><p>(\(I_3\) denotes the det of the identity matrix of order \(3\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(M = \begin{pmatrix} -1 &amp; 7 &amp; 0 \\ 2 &amp; 1 &amp; -3 \\ 3 &amp; 4 &amp; 1 \end{pmatrix}\) with \(\det(M) = A\), and let \(C = \begin{pmatrix} 13 &amp; -11 &amp; 5 \\ -7 &amp; -1 &amp; 25 \\ -21 &amp; -3 &amp; -15 \end{pmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C_{ij} = (-1)^{i+j} M_{ij}\) denote the cofactor of the element in the \(i\)-th row and \(j\)-th column of \(M\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an \(n \times n\) matrix \(M\), the determinant of its cofactor matrix (or adjugate matrix) satisfies \(\det(\text{adj}(M)) = (\det(M))^{n-1}\). For \(n = 3\), this gives \(\det(C) = A^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the cofactors of the elements of \(M\):<br/>\(C_{11} = +(1 \cdot 1 - (-3) \cdot 4) = 13\), \(C_{12} = -(2 \cdot 1 - (-3) \cdot 3) = -11\), \(C_{13} = +(2 \cdot 4 - 1 \cdot 3) = 5\).<br/>\(C_{21} = -(7 \cdot 1 - 0 \cdot 4) = -7\), \(C_{22} = +((-1) \cdot 1 - 0 \cdot 3) = -1\), \(C_{23} = -((-1) \cdot 4 - 7 \cdot 3) = 25\).<br/>\(C_{31} = +(7 \cdot (-3) - 0 \cdot 1) = -21\), \(C_{32} = -((-1) \cdot (-3) - 0 \cdot 2) = -3\), \(C_{33} = +((-1) \cdot 1 - 7 \cdot 2) = -15\).<br/>Thus, \(C\) is the cofactor matrix of \(M\), so \(\det(C) = A^{3-1} = A^2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>By direct expansion, \(A = -1(13) + 7(-11) + 0 = -13 - 77 = -90\), and \(A^2 = 8100\). Expanding the second determinant gives \(13(15 + 75) + 11(105 + 525) + 5(21 - 21) = 1170 + 6930 = 8100 = A^2\). Therefore, the value of the determinant is \(A^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A^2 - A + I_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A^2 - 3A - I_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3A^2 - 5A - 4I_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q05 - Determinant with complex roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a_r = (\cos 2r\pi + i \sin 2r\pi)^{1/9}\), then the value of \(\begin{vmatrix} a_1 &amp; a_2 &amp; a_3 \\ a_4 &amp; a_5 &amp; a_6 \\ a_7 &amp; a_8 &amp; a_9 \end{vmatrix}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(a_r = (\cos 2r\pi + i \sin 2r\pi)^{1/9}\) for \(r = 1, 2, \dots, 9\), and we need to evaluate the \(3 \times 3\) determinant \(\Delta = \begin{vmatrix} a_1 &amp; a_2 &amp; a_3 \\ a_4 &amp; a_5 &amp; a_6 \\ a_7 &amp; a_8 &amp; a_9 \end{vmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using De Moivre's theorem (principal value), let \(\omega = \cos\frac{2\pi}{9} + i \sin\frac{2\pi}{9} = e^{i 2\pi / 9}\), so that \(a_r = \omega^r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If two rows (or columns) of a determinant are proportional, the value of the determinant is zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(a_r = \omega^r\) into the determinant:<br/>\[\Delta = \begin{vmatrix} \omega &amp; \omega^2 &amp; \omega^3 \\ \omega^4 &amp; \omega^5 &amp; \omega^6 \\ \omega^7 &amp; \omega^8 &amp; \omega^9 \end{vmatrix}\]<br/>Factor out \(\omega^3\) from the second row and \(\omega^6\) from the third row:<br/>\[\Delta = \omega^3 \cdot \omega^6 \begin{vmatrix} \omega &amp; \omega^2 &amp; \omega^3 \\ \omega &amp; \omega^2 &amp; \omega^3 \\ \omega &amp; \omega^2 &amp; \omega^3 \end{vmatrix}\]<br/>Since all three rows are identical, the determinant evaluates to \(0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Even if \(a_r\) is taken as \(1\) for every \(r\), all entries of the determinant are \(1\) and the determinant is still \(0\). Therefore, the value of the determinant is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q06 - Summation of determinant with identical columns</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(S_r = \begin{vmatrix} 2r &amp; x &amp; n(n+1) \\ 6r^2 - 1 &amp; y &amp; n^2(2n+3) \\ 4r^3 - 2nr &amp; z &amp; n^3(n+1) \end{vmatrix}\) then the value of \(\sum_{r=1}^n S_r\) is independent of</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the determinant \(S_r = \begin{vmatrix} 2r &amp; x &amp; n(n+1) \\ 6r^2 - 1 &amp; y &amp; n^2(2n+3) \\ 4r^3 - 2nr &amp; z &amp; n^3(n+1) \end{vmatrix}\) and need to evaluate \(\sum_{r=1}^n S_r\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that the second and third columns are independent of the summation index \(r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the linearity of determinants in a single column, \(\sum_{r=1}^n S_r\) is obtained by summing each entry of the first column from \(r = 1\) to \(n\) while keeping the other two columns unchanged. We use the standard summation formulae:<br/>\[\sum_{r=1}^n r = \frac{n(n+1)}{2}, \quad \sum_{r=1}^n r^2 = \frac{n(n+1)(2n+1)}{6}, \quad \sum_{r=1}^n r^3 = \left(\frac{n(n+1)}{2}\right)^2\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the sum of each entry in the first column:<br/>1. \(\sum_{r=1}^n 2r = 2 \cdot \frac{n(n+1)}{2} = n(n+1)\).<br/>2. \(\sum_{r=1}^n (6r^2 - 1) = 6 \cdot \frac{n(n+1)(2n+1)}{6} - n = n\left[(n+1)(2n+1) - 1\right] = n(2n^2 + 3n) = n^2(2n+3)\).<br/>3. \(\sum_{r=1}^n (4r^3 - 2nr) = 4 \cdot \frac{n^2(n+1)^2}{4} - 2n \cdot \frac{n(n+1)}{2} = n^2(n+1)^2 - n^2(n+1) = n^2(n+1)(n+1-1) = n^3(n+1)\).<br/>Substituting these sums into \(\sum_{r=1}^n S_r\) gives:<br/>\[\sum_{r=1}^n S_r = \begin{vmatrix} n(n+1) &amp; x &amp; n(n+1) \\ n^2(2n+3) &amp; y &amp; n^2(2n+3) \\ n^3(n+1) &amp; z &amp; n^3(n+1) \end{vmatrix}\]<br/>Since the first and third columns are identical, the determinant is \(0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(\sum_{r=1}^n S_r = 0\) identically for all \(x, y, z,\) and \(n\), its value is independent of \(x, y, z,\) and \(n\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x\) only</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y\) only</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\) only</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x, y, z\) and \(n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q07 - Non-trivial solution of homogeneous linear system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the following three linear equations have a non-trivial solution, then</p><p>\(x + 4ay + az = 0\)</p><p>\(x + 3by + bz = 0\)</p><p>\(x + 2cy + cz = 0\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the homogeneous system of three linear equations in \(x, y, z\):<br/>\[x + 4ay + az = 0\]<br/>\[x + 3by + bz = 0\]<br/>\[x + 2cy + cz = 0\]<br/>and it is given that the system has a non-trivial solution.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a, b, c\) are non-zero real numbers so that progression ratios/reciprocals are well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A homogeneous system of linear equations \(AX = 0\) has a non-trivial solution if and only if the determinant of the coefficient matrix is zero, i.e., \(\det(A) = 0\). Three non-zero numbers \(a, b, c\) are in harmonic progression (H.P.) if \(\frac{2}{b} = \frac{1}{a} + \frac{1}{c}\), or equivalently \(2ac = ab + bc\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Set the determinant of the coefficient matrix to zero:<br/>\[\begin{vmatrix} 1 &amp; 4a &amp; a \\ 1 &amp; 3b &amp; b \\ 1 &amp; 2c &amp; c \end{vmatrix} = 0\]<br/>Apply the row operations \(R_2 \to R_2 - R_1\) and \(R_3 \to R_3 - R_1\):<br/>\[\begin{vmatrix} 1 &amp; 4a &amp; a \\ 0 &amp; 3b - 4a &amp; b - a \\ 0 &amp; 2c - 4a &amp; c - a \end{vmatrix} = 0\]<br/>Expand along the first column:<br/>\[(3b - 4a)(c - a) - (2c - 4a)(b - a) = 0\]<br/>\[(3bc - 3ab - 4ac + 4a^2) - (2bc - 2ac - 4ab + 4a^2) = 0\]<br/>\[bc + ab - 2ac = 0 \implies ab + bc = 2ac\]<br/>Dividing both sides by \(abc\):<br/>\[\frac{1}{c} + \frac{1}{a} = \frac{2}{b}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The condition \(\frac{1}{a} + \frac{1}{c} = \frac{2}{b}\) shows that \(\frac{1}{a}, \frac{1}{b}, \frac{1}{c}\) are in arithmetic progression. Therefore, \(a, b, c\) are in H.P.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) are in A.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) are in G.P.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a, b, c\) are in H.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a + b + c = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q08 - Reflexive symmetric and transitive properties of relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On \(\mathbb{R}\), a relation \(\rho\) is defined by \(x \rho y\) if and only if \(x - y\) is zero or irrational. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on a set \(S\) is:<br/>- <strong>Reflexive</strong> if \(x \rho x\) for all \(x \in S\);<br/>- <strong>Symmetric</strong> if \(x \rho y \implies y \rho x\) for all \(x, y \in S\);<br/>- <strong>Transitive</strong> if \(x \rho y\) and \(y \rho z \implies x \rho z\) for all \(x, y, z \in S\).</p><p><strong>Step 2: Evaluation of Reflexivity and Symmetry</strong><br/>- <strong>Reflexivity:</strong> For any real number \(x\), \(x - x = 0\). Since \(x - x\) is zero, \(x \rho x\) holds for all \(x \in \mathbb{R}\). Hence, \(\rho\) is reflexive.<br/>- <strong>Symmetry:</strong> Suppose \(x \rho y\). Then \(x - y\) is either \(0\) or irrational. Consequently, \(y - x = -(x - y)\) is also \(0\) (if \(x - y = 0\)) or irrational (since the negative of an irrational number is irrational). Thus \(y \rho x\), so \(\rho\) is symmetric.</p><p><strong>Step 3: Application to Transitivity</strong><br/>To test transitivity, consider the counterexample \(x = \sqrt{2}\), \(y = 1\), and \(z = 2 + \sqrt{2}\):<br/>- \(x - y = \sqrt{2} - 1\), which is irrational, so \(x \rho y\) holds.<br/>- \(y - z = 1 - (2 + \sqrt{2}) = -1 - \sqrt{2}\), which is irrational, so \(y \rho z\) holds.<br/>- However, \(x - z = \sqrt{2} - (2 + \sqrt{2}) = -2\), which is a non-zero rational number, so \(x \rho z\) does not hold.<br/>Hence, \(\rho\) is not transitive.</p><p><strong>Step 4: Final Conclusion</strong><br/>The relation \(\rho\) is reflexive and symmetric, but not transitive.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive but neither symmetric nor transitive</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive &amp; symmetric but not transitive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is symmetric &amp; transitive but not reflexive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

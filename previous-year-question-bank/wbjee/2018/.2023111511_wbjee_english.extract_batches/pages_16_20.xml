@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CAT2_Q32 - Magnetic field at centre due to revolving charge</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A light charged particle is revolving in a circle of radius '\(r\)' in electrostatic attraction of a static heavy particle with opposite charge. How does the magnetic field '\(B\)' at the centre of the circle due to the moving charge depend on '\(r\)'?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A light particle of mass \(m\) and charge magnitude \(q_1\) revolves in a circular orbit of radius \(r\) around a fixed heavy particle of opposite charge magnitude \(q_2\) under electrostatic attraction.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The heavy particle remains stationary at the centre of the circle, and the motion is non-relativistic.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Centripetal force from Coulomb attraction: \(\frac{m v^2}{r} = \frac{1}{4\pi\epsilon_0}\frac{q_1 q_2}{r^2}\).<br/>2. Equivalent circular current: \(I = \frac{q_1}{T} = \frac{q_1 v}{2\pi r}\).<br/>3. Magnetic field at the centre of a circular current loop: \(B = \frac{\mu_0 I}{2r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the force balance:<br/>\[v = \sqrt{\frac{q_1 q_2}{4\pi\epsilon_0 m r}} \propto r^{-1/2}\]<br/>Substituting \(v \propto r^{-1/2}\) into the expression for equivalent current:<br/>\[I = \frac{q_1 v}{2\pi r} \propto \frac{r^{-1/2}}{r} = r^{-3/2}\]<br/>Substituting \(I \propto r^{-3/2}\) into the magnetic field at the centre:<br/>\[B = \frac{\mu_0 I}{2r} \propto \frac{r^{-3/2}}{r} = r^{-5/2} = \frac{1}{r^{\frac{5}{2}}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>As \(r\) increases, both the orbital frequency and the \(1/r\) Biot-Savart factor decrease, giving a steeper decay than \(1/r^2\). Thus, \(B \propto \frac{1}{r^{\frac{5}{2}}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(B \propto \frac{1}{r}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(B \propto \frac{1}{r^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(B \propto \frac{1}{r^{\frac{3}{2}}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(B \propto \frac{1}{r^{\frac{5}{2}}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CAT2_Q33 - Induced emf in loop moving away from wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>As shown in the figure, a rectangular loop of a conducting wire is moving away with a constant velocity '\(v\)' in a perpendicular direction from a very long straight conductor carrying a steady current '\(I\)'. When the breadth of the rectangular loop is very small compared to its distance from the straight conductor, how does the e.m.f. '\(E\)' induced in the loop vary with time '\(t\)'?</p><p><img src="@@PLUGINFILE@@/img-21.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A rectangular conducting loop of length \(l\) (parallel to the wire) and small breadth \(b\) moves perpendicularly away from a very long straight wire carrying steady current \(I\) at constant speed \(v\), with \(b \ll x\) where \(x\) is the distance from the wire.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Taking \(x = vt\) for the distance of the loop from the wire at time \(t\) (with the loop starting near the wire), the magnetic field across the narrow breadth \(b\) is approximately uniform.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic field at distance \(x\) from an infinitely long straight wire is \(B(x) = \frac{\mu_0 I}{2\pi x}\). By Faraday's law, the magnitude of induced emf is \(E = \left|\frac{d\Phi}{dt}\right|\), where \(\Phi \approx B(x) l b\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The magnetic flux through the narrow loop is:<br/>\[\Phi = \frac{\mu_0 I l b}{2\pi x}\]<br/>Differentiating with respect to time \(t\) using \(\frac{dx}{dt} = v\):<br/>\[E = \left|\frac{d\Phi}{dt}\right| = \frac{\mu_0 I l b}{2\pi x^2} \frac{dx}{dt} = \frac{\mu_0 I l b v}{2\pi x^2}\]<br/>Substituting \(x = vt\):<br/>\[E = \frac{\mu_0 I l b}{2\pi v t^2} \implies E \propto \frac{1}{t^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equivalently, by motional emf, \(E = (B(x) - B(x+b)) l v \approx \frac{\mu_0 I l b v}{2\pi x^2} \propto \frac{1}{t^2}\). Thus, the induced e.m.f. varies as \(E \propto \frac{1}{t^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(E \propto \frac{1}{t^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(E \propto \frac{1}{t}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(E \propto -\ln(t)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(E \propto \frac{1}{t^3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CAT2_Q34 - Ratio of moments of inertia of spheres</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A solid spherical ball and a hollow spherical ball of two different materials of densities \(\rho_1\) and \(\rho_2\) respectively have same outer radii and same mass. What will be the ratio the moment of inertia (about an axis passing through the centre) of the hollow sphere to that of the solid sphere?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A solid sphere of density \(\rho_1\) and a hollow sphere of density \(\rho_2\) have the same outer radius \(R\) and the same mass \(M\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both spheres have uniform density in their respective material regions. Let \(r\) be the inner radius of the hollow sphere (\(0 &lt; r &lt; R\), which requires \(\rho_2 &gt; \rho_1\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Mass of a uniform spherical shell of inner radius \(r\) and outer radius \(R\): \(M = \frac{4}{3}\pi \rho (R^3 - r^3)\).<br/>2. Moment of inertia of a uniform spherical shell about a diameter: \(I = \frac{2}{5} M \frac{R^5 - r^5}{R^3 - r^3} = \frac{8}{15}\pi \rho (R^5 - r^5)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the masses of the solid and hollow spheres:<br/>\[\frac{4}{3}\pi \rho_1 R^3 = \frac{4}{3}\pi \rho_2 (R^3 - r^3) \implies 1 - \frac{r^3}{R^3} = \frac{\rho_1}{\rho_2}\]<br/>Solving for \(\frac{r}{R}\):<br/>\[\frac{r^3}{R^3} = 1 - \frac{\rho_1}{\rho_2} \implies \frac{r}{R} = \left(1 - \frac{\rho_1}{\rho_2}\right)^{\frac{1}{3}}\]<br/>Taking the ratio of the moment of inertia \(I_2\) of the hollow sphere to \(I_1\) of the solid sphere:<br/>\[\frac{I_2}{I_1} = \frac{\frac{8}{15}\pi \rho_2 (R^5 - r^5)}{\frac{8}{15}\pi \rho_1 R^5} = \frac{\rho_2}{\rho_1}\left[1 - \left(\frac{r}{R}\right)^5\right] = \frac{\rho_2}{\rho_1}\left[1 - \left(1 - \frac{\rho_1}{\rho_2}\right)^{\frac{5}{3}}\right]\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\rho_2 &gt; \rho_1\), the term \(1 - \frac{\rho_1}{\rho_2}\) is positive and less than \(1\), making the ratio positive and greater than \(1\) (as mass in the hollow sphere is distributed farther from the centre). Thus, the ratio is \(\frac{\rho_2}{\rho_1}\left[1 - \left(1 - \frac{\rho_1}{\rho_2}\right)^{\frac{5}{3}}\right]\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho_2}{\rho_1} \left(1 - \frac{\rho_2}{\rho_1}\right)^{\frac{5}{3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho_2}{\rho_1} \left[ 1 - \left(1 - \frac{\rho_2}{\rho_1}\right)^{\frac{5}{3}} \right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho_2}{\rho_1} \left(1 - \frac{\rho_1}{\rho_2}\right)^{\frac{5}{3}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\rho_2}{\rho_1} \left[ 1 - \left(1 - \frac{\rho_1}{\rho_2}\right)^{\frac{5}{3}} \right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CAT2_Q35 - Potential difference vs time for approaching capacitor plates</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The insulated plates of a charged parallel plate capacitor (with small separation between the plates) are approaching each other due to electrostatic attraction. Assuming no other force to be operative and no radiation taking place, which of the following graphs approximately shows the variation with time (\(t\)) of the potential difference (\(V\)) between the plates?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The insulated plates of a charged parallel plate capacitor, initially at a small separation \(d_0\), move toward each other from rest under their mutual electrostatic attraction with no other forces or radiation.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the plates are insulated, the charge \(Q\) on each plate remains constant. With small plate separation, edge effects are neglected so the electric field \(E\) between the plates is uniform.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Uniform electric field between plates: \(E = \frac{Q}{A\epsilon_0} = \text{constant}\).<br/>2. Electrostatic force between plates: \(F = \frac{Q^2}{2A\epsilon_0} = \text{constant}\).<br/>3. Potential difference: \(V(t) = E\, d(t)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the attractive force \(F\) on each plate is constant, the plates approach each other with constant relative acceleration \(a_{\text{rel}} = \frac{2F}{m} = \frac{Q^2}{m A \epsilon_0}\) (assuming identical plate mass \(m\)).<br/>Starting from rest at \(t = 0\), the separation at time \(t\) is:<br/>\[d(t) = d_0 - \frac{1}{2}a_{\text{rel}} t^2\]<br/>Multiplying by the constant electric field \(E\):<br/>\[V(t) = E d_0 - \frac{1}{2} E a_{\text{rel}} t^2 = V_0 - k t^2\]<br/>where \(V_0 = E d_0\) and \(k = \frac{1}{2} E a_{\text{rel}} &gt; 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The equation \(V(t) = V_0 - k t^2\) describes a downward-opening parabola starting at \((0, V_0)\) with zero initial slope and decreasing to \(V = 0\) at a finite time when the plates meet. Therefore, the concave-down parabolic curve that reaches zero at finite \(t\) represents the correct variation.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-23.jpeg" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-24.jpeg" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-25.jpeg" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-26.jpeg" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CAT3_Q36 - Minimum electric potential on line joining charges</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two positive charges \(Q\) and \(4Q\) are placed at points \(A\) and \(B\) respectively, where \(B\) is at a distance '\(d\)' units to the right of \(A\). The total electric potential due to these charges is minimum at \(P\) on the line through \(A\) and \(B\). What is (are) the distance(s) of \(P\) from \(A\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Positive charges \(Q\) and \(4Q\) are placed at \(A\) and \(B\) respectively, with \(B\) at distance \(d\) to the right of \(A\). Point \(P\) lies on the line \(AB\) where the total electric potential \(V\) is minimum.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Choose a coordinate axis along the line \(AB\) with \(A\) at \(x = 0\) and \(B\) at \(x = d\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total electric potential at position \(x\) is:<br/>\[V(x) = \frac{1}{4\pi\epsilon_0}\left(\frac{Q}{|x|} + \frac{4Q}{|x - d|}\right)\]<br/>A local minimum occurs where \(\frac{dV}{dx} = 0\) and \(\frac{d^2V}{dx^2} &gt; 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(x &lt; 0\) (left of \(A\)), \(V(x)\) is positive and strictly increases as \(x\) moves from \(-\infty\) toward \(0\), so there is no stationary point.<br/>2. For \(x &gt; d\) (right of \(B\)), \(V(x)\) is positive and strictly decreases as \(x \to +\infty\), so there is no stationary point.<br/>3. For \(0 &lt; x &lt; d\) (between \(A\) and \(B\)):<br/>\[V(x) = \frac{Q}{4\pi\epsilon_0}\left(\frac{1}{x} + \frac{4}{d - x}\right)\]<br/>Setting the first derivative to zero:<br/>\[\frac{dV}{dx} = \frac{Q}{4\pi\epsilon_0}\left(-\frac{1}{x^2} + \frac{4}{(d - x)^2}\right) = 0 \implies \frac{4}{(d - x)^2} = \frac{1}{x^2}\]<br/>Since \(x &gt; 0\) and \(d - x &gt; 0\):<br/>\[\frac{2}{d - x} = \frac{1}{x} \implies 2x = d - x \implies x = \frac{d}{3}\]<br/>Checking the second derivative at \(x = \frac{d}{3}\):<br/>\[\frac{d^2V}{dx^2} = \frac{Q}{4\pi\epsilon_0}\left(\frac{2}{x^3} + \frac{8}{(d - x)^3}\right) &gt; 0\]<br/>confirming a minimum.</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \frac{d}{3}\), the electric field \(-\frac{dV}{dx}\) is zero because the repulsive fields of \(Q\) and \(4Q\) balance. Therefore, the only point \(P\) on the line where the potential is minimum is at \(\frac{d}{3}\) units to the right of \(A\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{d}{3}\) units to the right of \(A\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{d}{3}\) units to the left of \(A\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{d}{5}\) units to the right of \(A\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(d\) units to the left of \(A\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CAT3_Q37 - Balanced Wheatstone bridge with galvanometer and key</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A non-zero current passes through the galvanometer \(G\) shown in the circuit when the key '\(K\)' is closed and its value does not change when the key is opened. Then which of the following statement(s) is/are true?</p><p><img src="@@PLUGINFILE@@/img-31.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(10\text{ V}\) battery is connected across a bridge with upper resistors \(200\text{ }\Omega\) and \(300\text{ }\Omega\), lower-left resistor \(100\text{ }\Omega\), and galvanometer \(G\) in the lower-right arm. Key \(K\) connects the top node to the bottom node. The current through \(G\) is non-zero and remains unchanged whether \(K\) is open or closed.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The \(10\text{ V}\) battery and closed key \(K\) have negligible internal resistance.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If closing or opening key \(K\) does not alter the current in \(G\), then no current flows through \(K\) when closed, which means the top and bottom nodes are at equal potential (the bridge is balanced):<br/>\[\frac{R_1}{R_2} = \frac{R_3}{R_G}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Applying the Wheatstone bridge balance condition:<br/>\[\frac{200\text{ }\Omega}{300\text{ }\Omega} = \frac{100\text{ }\Omega}{R_G} \implies R_G = \frac{100 \times 300}{200} = 150\text{ }\Omega\]<br/>2. Since the current through \(K\) is zero when closed, the \(200\text{ }\Omega\) and \(300\text{ }\Omega\) resistors carry the exact same current.<br/>3. Similarly, the \(100\text{ }\Omega\) resistor and galvanometer \(G\) (\(150\text{ }\Omega\)) are effectively in series across \(10\text{ V}\), so the current through the galvanometer is:<br/>\[I_G = \frac{10\text{ V}}{100\text{ }\Omega + 150\text{ }\Omega} = \frac{10\text{ V}}{250\text{ }\Omega} = 0.04\text{ A} = 40\text{ mA}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(I_G = 40\text{ mA} \neq 0\), the galvanometer resistance is finite (\(150\text{ }\Omega\)), the current through the galvanometer is \(40\text{ mA}\), and the currents through the \(200\text{ }\Omega\) and \(300\text{ }\Omega\) resistors are equal when \(K\) is closed.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The galvanometer resistance is infinite.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The current through the galvanometer is \(40\text{ mA}\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>After the key is closed, the current through the \(200\text{ }\Omega\) resistor is same as the current through the \(300\text{ }\Omega\) resistor.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The galvanometer resistance is \(150\text{ }\Omega\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

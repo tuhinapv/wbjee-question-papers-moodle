@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q54 - Limit of an infinite geometric series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lim_{n \rightarrow \infty} \left[ \left( \frac{1}{2 \cdot 3} + \frac{1}{2^2 \cdot 3} \right) + \left( \frac{1}{2^2 \cdot 3^2} + \frac{1}{2^3 \cdot 3^2} \right) + \dots + \left( \frac{1}{2^n \cdot 3^n} + \frac{1}{2^{n+1} \cdot 3^n} \right) \right]\) is</p><hr/><p>\(\lim_{n \rightarrow \infty} \left[ \left( \frac{1}{2 \cdot 3} + \frac{1}{2^2 \cdot 3} \right) + \left( \frac{1}{2^2 \cdot 3^2} + \frac{1}{2^3 \cdot 3^2} \right) + \dots + \left( \frac{1}{2^n \cdot 3^n} + \frac{1}{2^{n+1} \cdot 3^n} \right) \right]\) এর মান</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are asked to evaluate the limit \(L = \lim_{n \rightarrow \infty} \sum_{k=1}^{n} \left( \frac{1}{2^k \cdot 3^k} + \frac{1}{2^{k+1} \cdot 3^k} \right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each bracketed term is positive, and as \(n \to \infty\), the finite sum becomes an infinite geometric series.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of an infinite geometric progression with first term \(a\) and common ratio \(r\) satisfying \(|r| &lt; 1\) is given by \(S_\infty = \frac{a}{1 - r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the \(k\)-th term of the series:<br/>\[T_k = \frac{1}{2^k \cdot 3^k} + \frac{1}{2^{k+1} \cdot 3^k} = \frac{1}{6^k} \left( 1 + \frac{1}{2} \right) = \frac{3}{2} \cdot \left(\frac{1}{6}\right)^k\]<br/>Thus, the limit is the sum of an infinite geometric series:<br/>\[L = \sum_{k=1}^{\infty} \frac{3}{2} \cdot \left(\frac{1}{6}\right)^k\]<br/>Here, the first term is \(a = \frac{3}{2} \cdot \frac{1}{6} = \frac{1}{4}\) and the common ratio is \(r = \frac{1}{6}\). Since \(|r| = \frac{1}{6} &lt; 1\), the series converges:<br/>\[L = \frac{\frac{1}{4}}{1 - \frac{1}{6}} = \frac{\frac{1}{4}}{\frac{5}{6}} = \frac{1}{4} \cdot \frac{6}{5} = \frac{3}{10}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the first term is \(\frac{1}{4} = 0.25\) and the remaining terms are positive, the sum must be slightly greater than \(0.25\), which is consistent with \(\frac{3}{10} = 0.3\). Therefore, the value of the limit is \(\frac{3}{10}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(L = \lim_{n \rightarrow \infty} \sum_{k=1}^{n} \left( \frac{1}{2^k \cdot 3^k} + \frac{1}{2^{k+1} \cdot 3^k} \right)\) সীমাটির মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বন্ধনীর ভেতরের প্রতিটি পদ ধনাত্মক এবং \(n \to \infty\) হলে সসীম সমষ্টিটি একটি অসীম গুণোত্তর শ্রেণিতে পরিণত হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রথম পদ \(a\) এবং সাধারণ অনুপাত \(r\) (যেখানে \(|r| &lt; 1\)) বিশিষ্ট একটি অসীম গুণোত্তর প্রগতির সমষ্টি হল \(S_\infty = \frac{a}{1 - r}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>শ্রেণিটির \(k\)-তম পদটি সরল করে পাই:<br/>\[T_k = \frac{1}{2^k \cdot 3^k} + \frac{1}{2^{k+1} \cdot 3^k} = \frac{1}{6^k} \left( 1 + \frac{1}{2} \right) = \frac{3}{2} \cdot \left(\frac{1}{6}\right)^k\]<br/>সুতরাং, নির্ণেয় সীমাটি একটি অসীম গুণোত্তর শ্রেণির সমষ্টি:<br/>\[L = \sum_{k=1}^{\infty} \frac{3}{2} \cdot \left(\frac{1}{6}\right)^k\]<br/>এখানে প্রথম পদ \(a = \frac{3}{2} \cdot \frac{1}{6} = \frac{1}{4}\) এবং সাধারণ অনুপাত \(r = \frac{1}{6}\)। যেহেতু \(|r| = \frac{1}{6} &lt; 1\), তাই শ্রেণিটি অভিসারী:<br/>\[L = \frac{\frac{1}{4}}{1 - \frac{1}{6}} = \frac{\frac{1}{4}}{\frac{5}{6}} = \frac{1}{4} \cdot \frac{6}{5} = \frac{3}{10}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু প্রথম পদ \(\frac{1}{4} = 0.25\) এবং পরবর্তী সমস্ত পদ ধনাত্মক, তাই সমষ্টিটি \(0.25\)-এর থেকে সামান্য বড় হবে, যা \(\frac{3}{10} = 0.3\)-এর সাথে সামঞ্জস্যপূর্ণ। অতএব, সীমাটির মান \(\frac{3}{10}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{8}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3}{10}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{14}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{16}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q55 - Differential equation of exponential sine curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The family of curves \(y = e^{a \sin x}\), where '\(a\)' is arbitrary constant, is represented by the differential equation</p><hr/><p>বক্ররেখা পরিবার \(y = e^{a \sin x}\), '\(a\)' - যদৃচ্ছ ধ্রুবক, যে অবকল সমীকরণ দ্বারা সংজ্ঞাত হবে সেটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the family of curves \(y = e^{a \sin x}\), where \(a\) is a single arbitrary constant and \(y &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\log y\) denotes the natural logarithm \(\ln y\). Since there is one arbitrary constant \(a\), the corresponding differential equation will be of first order.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>To form the differential equation, eliminate the arbitrary constant \(a\) using the given equation and its first derivative with respect to \(x\): \(\frac{d}{dx}(\log y) = \frac{1}{y}\frac{dy}{dx}\) and \(\frac{d}{dx}(\sin x) = \cos x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the natural logarithm on both sides of \(y = e^{a \sin x}\):<br/>\[\log y = a \sin x \quad \dots (1)\]<br/>Differentiating both sides with respect to \(x\):<br/>\[\frac{1}{y} \frac{dy}{dx} = a \cos x \implies a = \frac{1}{y \cos x} \frac{dy}{dx}\]<br/>Substituting this expression for \(a\) back into equation \((1)\):<br/>\[\log y = \left( \frac{1}{y \cos x} \frac{dy}{dx} \right) \sin x = \frac{\tan x}{y} \frac{dy}{dx}\]<br/>Multiplying both sides by \(y\):<br/>\[y \log y = \tan x \frac{dy}{dx}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(y = e^{a \sin x}\), \(\frac{dy}{dx} = a \cos x \, e^{a \sin x} = a y \cos x\), so \(\tan x \frac{dy}{dx} = a y \sin x = y \log y\), which matches the left-hand side. Thus, the required differential equation is \(y \log y = \tan x \frac{dy}{dx}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত বক্ররেখা পরিবারটি হল \(y = e^{a \sin x}\), যেখানে \(a\) একটি যদৃচ্ছ ধ্রুবক এবং \(y &gt; 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(\log y\) বলতে প্রাকৃতিক লগারিদম \(\ln y\) বোঝানো হয়েছে। যেহেতু একটিমাত্র যদৃচ্ছ ধ্রুবক \(a\) রয়েছে, তাই নির্ণেয় অবকল সমীকরণটি প্রথম ক্রমের হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অবকল সমীকরণ গঠনের জন্য প্রদত্ত সমীকরণ এবং \(x\)-এর সাপেক্ষে তার প্রথম অন্তরকলজ ব্যবহার করে ধ্রুবক \(a\)-কে অপনয়ন করতে হবে: \(\frac{d}{dx}(\log y) = \frac{1}{y}\frac{dy}{dx}\) এবং \(\frac{d}{dx}(\sin x) = \cos x\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(y = e^{a \sin x}\)-এর উভয় পক্ষে প্রাকৃতিক লগারিদম নিয়ে পাই:<br/>\[\log y = a \sin x \quad \dots (1)\]<br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[\frac{1}{y} \frac{dy}{dx} = a \cos x \implies a = \frac{1}{y \cos x} \frac{dy}{dx}\]<br/>\(a\)-এর এই মান \((1)\) নম্বর সমীকরণে বসিয়ে পাই:<br/>\[\log y = \left( \frac{1}{y \cos x} \frac{dy}{dx} \right) \sin x = \frac{\tan x}{y} \frac{dy}{dx}\]<br/>উভয় পক্ষকে \(y\) দিয়ে গুণ করে পাই:<br/>\[y \log y = \tan x \frac{dy}{dx}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y = e^{a \sin x}\) হলে \(\frac{dy}{dx} = a y \cos x\), ফলে \(\tan x \frac{dy}{dx} = a y \sin x = y \log y\), যা বামপক্ষের সমান। অতএব, নির্ণেয় অবকল সমীকরণটি হল \(y \log y = \tan x \frac{dy}{dx}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y \log y = \tan x \frac{dy}{dx}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y \log x = \cot x \frac{dy}{dx}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log y = \tan x \frac{dy}{dx}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log y = \cot x \frac{dy}{dx}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q56 - Locus of points satisfying trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The locus of points \((x, y)\) in the plane satisfying \(\sin^2 x + \sin^2 y = 1\) consists of</p><hr/><p>\(\sin^2 x + \sin^2 y = 1\) সমীকরণকে সিদ্ধ করে, এমন \((x, y)\) তলস্থিত সকল বিন্দুর সঞ্চারণপথ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the locus in the \(xy\)-plane is \(\sin^2 x + \sin^2 y = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x\) and \(y\) are real coordinates in the Cartesian plane.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the identities \(2\sin^2 \theta = 1 - \cos 2\theta\) and \(\cos A + \cos B = 2\cos\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\), and the general solution of \(\cos \alpha = 0\) being \(\alpha = (2n+1)\frac{\pi}{2}\) for \(n \in \mathbb{Z}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the given equation:<br/>\[\frac{1 - \cos 2x}{2} + \frac{1 - \cos 2y}{2} = 1\]<br/>\[1 - \frac{\cos 2x + \cos 2y}{2} = 1 \implies \cos 2x + \cos 2y = 0\]<br/>Applying the sum-to-product identity:<br/>\[2\cos(x + y)\cos(x - y) = 0\]<br/>Thus, either \(\cos(x + y) = 0\) or \(\cos(x - y) = 0\).<br/>Case 1: \(\cos(x + y) = 0 \implies x + y = (2n + 1)\frac{\pi}{2}\), \(n \in \mathbb{Z}\). This represents infinitely many parallel straight lines with slope \(-1\).<br/>Case 2: \(\cos(x - y) = 0 \implies x - y = (2m + 1)\frac{\pi}{2}\), \(m \in \mathbb{Z}\). This represents infinitely many parallel straight lines with slope \(+1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For example, on \(x + y = \frac{\pi}{2}\), \(\sin y = \sin\left(\frac{\pi}{2} - x\right) = \cos x\), so \(\sin^2 x + \sin^2 y = \sin^2 x + \cos^2 x = 1\). Therefore, the locus consists of infinitely many lines with slope \(\pm 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(xy\)-সমতলে সঞ্চারপথের সমীকরণটি হল \(\sin^2 x + \sin^2 y = 1\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x\) এবং \(y\) কার্তেসীয় সমতলের বাস্তব স্থানাঙ্ক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(2\sin^2 \theta = 1 - \cos 2\theta\), \(\cos A + \cos B = 2\cos\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\) অভেদগুলি এবং \(\cos \alpha = 0\)-এর সাধারণ সমাধান \(\alpha = (2n+1)\frac{\pi}{2}\) (\(n \in \mathbb{Z}\)) ব্যবহার করা হয়েছে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রদত্ত সমীকরণটিকে পুনর্লিখন করে পাই:<br/>\[\frac{1 - \cos 2x}{2} + \frac{1 - \cos 2y}{2} = 1\]<br/>\[1 - \frac{\cos 2x + \cos 2y}{2} = 1 \implies \cos 2x + \cos 2y = 0\]<br/>যোগফল থেকে গুণফল সূত্র প্রয়োগ করে পাই:<br/>\[2\cos(x + y)\cos(x - y) = 0\]<br/>অতএব, হয় \(\cos(x + y) = 0\) অথবা \(\cos(x - y) = 0\)।<br/>ক্ষেত্রে ১: \(\cos(x + y) = 0 \implies x + y = (2n + 1)\frac{\pi}{2}\), \(n \in \mathbb{Z}\)। এটি \(-1\) নতিবিশিষ্ট অসীম সংখ্যক সমান্তরাল সরলরেখা নির্দেশ করে।<br/>ক্ষেত্রে ২: \(\cos(x - y) = 0 \implies x - y = (2m + 1)\frac{\pi}{2}\), \(m \in \mathbb{Z}\)। এটি \(+1\) নতিবিশিষ্ট অসীম সংখ্যক সমান্তরাল সরলরেখা নির্দেশ করে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উদাহরণস্বরূপ, \(x + y = \frac{\pi}{2}\) রেখার ওপর \(\sin y = \sin\left(\frac{\pi}{2} - x\right) = \cos x\), ফলে \(\sin^2 x + \sin^2 y = 1\) সিদ্ধ হয়। অতএব, সঞ্চারপথটি \(\pm 1\) নতিবিশিষ্ট অসীম সংখ্যক রেখার পরিবার।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle centered at origin</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinitely many circles that are all centered at the origin</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>infinitely many lines with slope \(\pm 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>finitely many lines with slope \(\pm 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q57 - Second-order differential equation from parametric form</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x = \sin \theta\) and \(y = \sin k\theta\), then \((1 - x^2)y_2 - xy_1 - \alpha y = 0\), for \(\alpha =\)</p><hr/><p>\(x = \sin \theta\) ও \(y = \sin k\theta\) প্রদত্ত। \((1 - x^2)y_2 - xy_1 - \alpha y = 0\) হলে, \(\alpha\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the parametric equations \(x = \sin \theta\) and \(y = \sin k\theta\), and the differential equation \((1 - x^2)y_2 - xy_1 - \alpha y = 0\), where \(y_1 = \frac{dy}{dx}\) and \(y_2 = \frac{d^2y}{dx^2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\cos \theta \neq 0\) so that \(y_1\) and \(y_2\) are well-defined with respect to \(x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use parametric differentiation: \(y_1 = \frac{dy/d\theta}{dx/d\theta}\) and \(y_2 = \frac{dy_1/d\theta}{dx/d\theta}\), along with \(\cos^2 \theta = 1 - \sin^2 \theta = 1 - x^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(x = \sin \theta\) and \(y = \sin k\theta\) with respect to \(\theta\):<br/>\[\frac{dx}{d\theta} = \cos \theta, \quad \frac{dy}{d\theta} = k \cos k\theta\]<br/>Therefore,<br/>\[y_1 = \frac{dy}{dx} = \frac{k \cos k\theta}{\cos \theta} \implies \cos \theta \cdot y_1 = k \cos k\theta\]<br/>Differentiating both sides with respect to \(\theta\):<br/>\[-\sin \theta \cdot y_1 + \cos \theta \cdot \frac{dy_1}{d\theta} = -k^2 \sin k\theta\]<br/>Since \(\frac{dy_1}{d\theta} = \frac{dy_1}{dx}\frac{dx}{d\theta} = y_2 \cos \theta\) and \(\sin \theta = x\), \(\sin k\theta = y\):<br/>\[-x y_1 + \cos^2 \theta \cdot y_2 = -k^2 y\]<br/>Replacing \(\cos^2 \theta\) with \(1 - x^2\):<br/>\[(1 - x^2) y_2 - x y_1 + k^2 y = 0\]<br/>Comparing this with \((1 - x^2) y_2 - x y_1 - \alpha y = 0\), we obtain \(-\alpha = k^2\), so \(\alpha = -k^2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(k = 1\), \(y = x\), so \(y_1 = 1\), \(y_2 = 0\), and \((1-x^2)(0) - x(1) - \alpha x = 0 \implies \alpha = -1 = -1^2\), which confirms the formula. Hence, \(\alpha = -k^2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত পরামিতিক সমীকরণগুলি হল \(x = \sin \theta\) এবং \(y = \sin k\theta\), এবং অবকল সমীকরণটি হল \((1 - x^2)y_2 - xy_1 - \alpha y = 0\), যেখানে \(y_1 = \frac{dy}{dx}\) এবং \(y_2 = \frac{d^2y}{dx^2}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(\cos \theta \neq 0\), যাতে \(x\)-এর সাপেক্ষে \(y_1\) ও \(y_2\) সুসংজ্ঞাত হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পরামিতিক অবকলনের সূত্র ব্যবহার করি: \(y_1 = \frac{dy/d\theta}{dx/d\theta}\) এবং \(y_2 = \frac{dy_1/d\theta}{dx/d\theta}\), এবং \(\cos^2 \theta = 1 - \sin^2 \theta = 1 - x^2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(x = \sin \theta\) এবং \(y = \sin k\theta\)-কে \(\theta\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[\frac{dx}{d\theta} = \cos \theta, \quad \frac{dy}{d\theta} = k \cos k\theta\]<br/>অতএব,<br/>\[y_1 = \frac{dy}{dx} = \frac{k \cos k\theta}{\cos \theta} \implies \cos \theta \cdot y_1 = k \cos k\theta\]<br/>উভয় পক্ষকে \(\theta\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[-\sin \theta \cdot y_1 + \cos \theta \cdot \frac{dy_1}{d\theta} = -k^2 \sin k\theta\]<br/>যেহেতু \(\frac{dy_1}{d\theta} = \frac{dy_1}{dx}\frac{dx}{d\theta} = y_2 \cos \theta\) এবং \(\sin \theta = x\), \(\sin k\theta = y\):<br/>\[-x y_1 + \cos^2 \theta \cdot y_2 = -k^2 y\]<br/>\(\cos^2 \theta\)-এর স্থানে \(1 - x^2\) বসিয়ে পাই:<br/>\[(1 - x^2) y_2 - x y_1 + k^2 y = 0\]<br/>এটিকে \((1 - x^2) y_2 - x y_1 - \alpha y = 0\)-এর সাথে তুলনা করে পাই \(-\alpha = k^2\), অর্থাৎ \(\alpha = -k^2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(k = 1\) হলে \(y = x\), ফলে \(y_1 = 1\), \(y_2 = 0\) এবং \((1-x^2)(0) - x(1) - \alpha x = 0 \implies \alpha = -1 = -1^2\), যা সূত্রটিকে যাচাই করে। অতএব, \(\alpha = -k^2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-k\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-k^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q58 - Sign changes of oscillating sine function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the interval \((-2\pi, 0)\), the function \(f(x) = \sin \left( \frac{1}{x^3} \right)\).</p><hr/><p>\((-2\pi, 0)\) অন্তরালে অপেক্ষক হল \(f(x) = \sin \left( \frac{1}{x^3} \right)\)। অপেক্ষকটি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A continuous function \(f(x)\) changes sign across a zero \(c\) if \(f(x)\) takes opposite signs immediately to the left and right of \(c\). For \(\sin t\), it changes sign at every \(t = -n\pi\) (\(n \in \mathbb{N}\)), attaining positive values near \(t = -(2m - \frac{3}{2})\pi\) and negative values near \(t = -(2m - \frac{1}{2})\pi\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Consider \(x \in (-2\pi, 0)\). As \(x\) varies from \(-2\pi\) to \(0^-\), \(x^3\) varies from \(-8\pi^3\) to \(0^-\), so \(t = \frac{1}{x^3}\) takes all values in \(\left(-\infty, -\frac{1}{8\pi^3}\right)\).</p>
+<p><strong>Step 3: Application</strong><br/>For every positive integer \(n \ge 1\), \(-n\pi &lt; -\frac{1}{8\pi^3}\), so there exists a point \(x_n = -\frac{1}{(n\pi)^{1/3}} \in (-2\pi, 0)\) where \(f(x_n) = \sin(-n\pi) = 0\). Specifically, at \(x = -\left[\left(2m - \frac{1}{2}\right)\pi\right]^{-1/3}\) we have \(f(x) = -1 &lt; 0\), and at \(x = -\left[\left(2m + \frac{1}{2}\right)\pi\right]^{-1/3}\) we have \(f(x) = +1 &gt; 0\) for all integers \(m \ge 1\), all of which lie in \((-2\pi, 0)\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Because \(f(x)\) alternates between \(+1\) and \(-1\) for infinitely many values of \(x\) approaching \(0^-\) inside \((-2\pi, 0)\), the function changes sign infinitely many times.</p><hr/><p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>একটি সন্তত অপেক্ষক \(f(x)\) তার কোনো শূন্য \(c\)-এর দুই পাশে বিপরীত চিহ্ন ধারণ করলে সেখানে চিহ্ন পরিবর্তন করে। \(\sin t\) অপেক্ষকটি প্রতিটি \(t = -n\pi\) (\(n \in \mathbb{N}\)) বিন্দুতে চিহ্ন পরিবর্তন করে, এবং \(t = -(2m - \frac{3}{2})\pi\)-এর কাছে ধনাত্মক ও \(t = -(2m - \frac{1}{2})\pi\)-এর কাছে ঋণাত্মক মান নেয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(x \in (-2\pi, 0)\) বিবেচনা করি। যখন \(x\) মান \(-2\pi\) থেকে \(0^-\)-এর দিকে যায়, তখন \(x^3\) মান \(-8\pi^3\) থেকে \(0^-\)-এর দিকে যায়, ফলে \(t = \frac{1}{x^3}\) মান \(\left(-\infty, -\frac{1}{8\pi^3}\right)\) অন্তরালের সমস্ত মান গ্রহণ করে।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>প্রতিটি ধনাত্মক পূর্ণসংখ্যা \(n \ge 1\)-এর জন্য \(-n\pi &lt; -\frac{1}{8\pi^3}\), তাই \((-2\pi, 0)\) অন্তরালে \(x_n = -\frac{1}{(n\pi)^{1/3}}\) বিন্দু পাওয়া যায় যেখানে \(f(x_n) = \sin(-n\pi) = 0\)। বিশেষত, সকল পূর্ণসংখ্যা \(m \ge 1\)-এর জন্য \(x = -\left[\left(2m - \frac{1}{2}\right)\pi\right]^{-1/3}\) বিন্দুতে \(f(x) = -1 &lt; 0\) এবং \(x = -\left[\left(2m + \frac{1}{2}\right)\pi\right]^{-1/3}\) বিন্দুতে \(f(x) = +1 &gt; 0\) হয়, এবং এই সমস্ত বিন্দু \((-2\pi, 0)\) অন্তরালের মধ্যে অবস্থিত।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>যেহেতু \((-2\pi, 0)\) অন্তরালে \(0^-\)-এর দিকে অগ্রসর হওয়ার সাথে সাথে \(f(x)\) অসীম সংখ্যক বার \(+1\) এবং \(-1\)-এর মধ্যে পরিবর্তিত হয়, তাই অপেক্ষকটি অসীম সংখ্যক বার চিহ্ন পরিবর্তন করে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>never changes sign.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>changes sign only once.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>changes sign more than once but finitely many times.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>changes sign infinitely many times.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q59 - Definite integral of theta sin^6 theta cos theta</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\int_0^{2\pi} \theta \sin^6 \theta \cos \theta \, d\theta\) is equal to</p><hr/><p>\(\int_0^{2\pi} \theta \sin^6 \theta \cos \theta \, d\theta\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral \(I = \int_0^{2\pi} \theta \sin^6 \theta \cos \theta \, d\theta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand is continuous on the closed interval \([0, 2\pi]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Integration by parts: \(\int u \, dv = [uv]_a^b - \int_a^b v \, du\), and the definite integral property \(\int_0^{2a} g(\theta) \, d\theta = 0\) if \(g(2a - \theta) = -g(\theta)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = \theta\) and \(dv = \sin^6 \theta \cos \theta \, d\theta\). Then \(du = d\theta\) and<br/>\[v = \int \sin^6 \theta \cos \theta \, d\theta = \frac{\sin^7 \theta}{7}\]<br/>Applying integration by parts:<br/>\[I = \left[ \theta \frac{\sin^7 \theta}{7} \right]_0^{2\pi} - \frac{1}{7} \int_0^{2\pi} \sin^7 \theta \, d\theta\]<br/>At both \(\theta = 0\) and \(\theta = 2\pi\), \(\sin \theta = 0\), so the boundary term vanishes:<br/>\[\left[ \theta \frac{\sin^7 \theta}{7} \right]_0^{2\pi} = 0 - 0 = 0\]<br/>Now consider \(g(\theta) = \sin^7 \theta\). Since \(\sin(2\pi - \theta) = -\sin \theta\), we have:<br/>\[g(2\pi - \theta) = \sin^7(2\pi - \theta) = (-\sin \theta)^7 = -\sin^7 \theta = -g(\theta)\]<br/>Therefore, \(\int_0^{2\pi} \sin^7 \theta \, d\theta = 0\), which gives \(I = 0 - 0 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, replacing \(\theta\) by \(2\pi - \theta\) in \(I\) gives \(I = \int_0^{2\pi} (2\pi - \theta)\sin^6 \theta \cos \theta \, d\theta = 2\pi \left[\frac{\sin^7 \theta}{7}\right]_0^{2\pi} - I = 0 - I \implies 2I = 0 \implies I = 0\). Thus, the value of the integral is \(0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(I = \int_0^{2\pi} \theta \sin^6 \theta \cos \theta \, d\theta\) নির্দিষ্ট সমাকলটির মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমাকল্য অপেক্ষকটি \([0, 2\pi]\) বদ্ধ অন্তরালে সন্তত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>আংশিক সমাকলনের সূত্র \(\int u \, dv = [uv]_a^b - \int_a^b v \, du\) এবং নির্দিষ্ট সমাকলনের ধর্ম: যদি \(g(2a - \theta) = -g(\theta)\) হয়, তবে \(\int_0^{2a} g(\theta) \, d\theta = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>ধরি \(u = \theta\) এবং \(dv = \sin^6 \theta \cos \theta \, d\theta\)। তাহলে \(du = d\theta\) এবং<br/>\[v = \int \sin^6 \theta \cos \theta \, d\theta = \frac{\sin^7 \theta}{7}\]<br/>আংশিক সমাকলন প্রয়োগ করে পাই:<br/>\[I = \left[ \theta \frac{\sin^7 \theta}{7} \right]_0^{2\pi} - \frac{1}{7} \int_0^{2\pi} \sin^7 \theta \, d\theta\]<br/>\(\theta = 0\) এবং \(\theta = 2\pi\) উভয় প্রান্তেই \(\sin \theta = 0\), তাই প্রথম পদটি শূন্য হয়:<br/>\[\left[ \theta \frac{\sin^7 \theta}{7} \right]_0^{2\pi} = 0 - 0 = 0\]<br/>এখন \(g(\theta) = \sin^7 \theta\) ধরি। যেহেতু \(\sin(2\pi - \theta) = -\sin \theta\), তাই:<br/>\[g(2\pi - \theta) = \sin^7(2\pi - \theta) = (-\sin \theta)^7 = -\sin^7 \theta = -g(\theta)\]<br/>সুতরাং, \(\int_0^{2\pi} \sin^7 \theta \, d\theta = 0\), যার ফলে \(I = 0 - 0 = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বিকল্পভাবে, \(\int_0^{2\pi} f(\theta) d\theta = \int_0^{2\pi} f(2\pi - \theta) d\theta\) ধর্ম ব্যবহার করে পাই \(I = 2\pi \int_0^{2\pi} \sin^6\theta\cos\theta \, d\theta - I = 0 - I \implies 2I = 0 \implies I = 0\)। অতএব, নির্ণেয় সমাকলটির মান \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{16}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3\pi}{16}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{16\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q60 - Average ordinate of sine curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The average ordinate of \(y = \sin x\) over \([0, \pi]\) is</p><hr/><p>\([0, \pi]\) -এর ওপরে \(y = \sin x\) বক্ররেখার কোটি সমূহের দৈর্ঘ্যের গড় হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the curve \(y = \sin x\) over the interval \([0, \pi]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \([0, \pi]\), \(\sin x \ge 0\), so the ordinate \(y\) is non-negative throughout the interval.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The average value (average ordinate) of a continuous function \(y = f(x)\) over an interval \([a, b]\) is given by:<br/>\[y_{\text{avg}} = \frac{1}{b - a} \int_a^b f(x) \, dx\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(f(x) = \sin x\), \(a = 0\), and \(b = \pi\):<br/>\[y_{\text{avg}} = \frac{1}{\pi - 0} \int_0^{\pi} \sin x \, dx = \frac{1}{\pi} \left[ -\cos x \right]_0^{\pi}\]<br/>\[y_{\text{avg}} = \frac{1}{\pi} \left( -\cos \pi - (-\cos 0) \right) = \frac{1}{\pi} \left( -(-1) + 1 \right) = \frac{2}{\pi}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the maximum ordinate on \([0, \pi]\) is \(1\) and the minimum is \(0\), the average ordinate \(\frac{2}{\pi} \approx 0.637\) lies strictly between \(0\) and \(1\), which is physically and geometrically plausible. Thus, the average ordinate is \(\frac{2}{\pi}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\([0, \pi]\) অন্তরালে প্রদত্ত বক্ররেখাটি হল \(y = \sin x\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\([0, \pi]\) অন্তরালে \(\sin x \ge 0\), অর্থাৎ সমগ্র অন্তরালে কোটি \(y\) অঋণাত্মক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\([a, b]\) অন্তরালে কোনো সন্তত অপেক্ষক \(y = f(x)\)-এর কোটির গড় মান (average ordinate) হল:<br/>\[y_{\text{avg}} = \frac{1}{b - a} \int_a^b f(x) \, dx\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(f(x) = \sin x\), \(a = 0\) এবং \(b = \pi\) বসিয়ে পাই:<br/>\[y_{\text{avg}} = \frac{1}{\pi - 0} \int_0^{\pi} \sin x \, dx = \frac{1}{\pi} \left[ -\cos x \right]_0^{\pi}\]<br/>\[y_{\text{avg}} = \frac{1}{\pi} \left( -\cos \pi - (-\cos 0) \right) = \frac{1}{\pi} \left( -(-1) + 1 \right) = \frac{2}{\pi}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \([0, \pi]\) অন্তরালে কোটির সর্বোচ্চ মান \(1\) এবং সর্বনিম্ন মান \(0\), তাই গড় মান \(\frac{2}{\pi} \approx 0.637\) অবশ্যই \(0\) ও \(1\)-এর মধ্যবর্তী। অতএব, নির্ণেয় গড় মান হল \(\frac{2}{\pi}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{\pi}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{\pi}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4}{\pi}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q61 - Intercepted tangent length of astroid</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The portion of the tangent to the curve \(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\), \(a &gt; 0\) at any point of it, intercepted between the axes</p><hr/><p>\(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\), \(a &gt; 0\) বক্ররেখার উপরিস্থ কোন বিন্দুতে অঙ্কিত স্পর্শকের যে অংশ অক্ষদ্বয়ের মধ্যে ছেদিত হয়, সেটি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The curve is the astroid \(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\), where \(a &gt; 0\). Let \((x_1, y_1)\) be any point on this curve (with \(x_1 \neq 0, y_1 \neq 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We consider the tangent line at \((x_1, y_1)\) intersecting the \(x\)-axis at \((X, 0)\) and the \(y\)-axis at \((0, Y)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent is \(m = \left.\frac{dy}{dx}\right|_{(x_1, y_1)}\), the tangent equation is \(y - y_1 = m(x - x_1)\), and the length of the segment intercepted between the coordinate axes is \(L = \sqrt{X^2 + Y^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\) with respect to \(x\):<br/>\[\frac{2}{3}x^{-\frac{1}{3}} + \frac{2}{3}y^{-\frac{1}{3}}\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\left(\frac{y}{x}\right)^{\frac{1}{3}}\]<br/>At \((x_1, y_1)\), the equation of the tangent is:<br/>\[y - y_1 = -\left(\frac{y_1}{x_1}\right)^{\frac{1}{3}}(x - x_1)\]<br/>Dividing by \(y_1^{\frac{1}{3}}\) and rearranging:<br/>\[\frac{x}{x_1^{\frac{1}{3}}} + \frac{y}{y_1^{\frac{1}{3}}} = x_1^{\frac{2}{3}} + y_1^{\frac{2}{3}} = a^{\frac{2}{3}}\]<br/>Hence, the \(x\)-intercept is \(X = a^{\frac{2}{3}}x_1^{\frac{1}{3}}\) and the \(y\)-intercept is \(Y = a^{\frac{2}{3}}y_1^{\frac{1}{3}}\).<br/>The length of the tangent intercepted between the axes is:<br/>\[L = \sqrt{X^2 + Y^2} = \sqrt{a^{\frac{4}{3}}x_1^{\frac{2}{3}} + a^{\frac{4}{3}}y_1^{\frac{2}{3}}} = a^{\frac{2}{3}}\sqrt{x_1^{\frac{2}{3}} + y_1^{\frac{2}{3}}} = a^{\frac{2}{3}}\sqrt{a^{\frac{2}{3}}} = a\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(L = a\) is independent of the coordinates \((x_1, y_1)\) of the point of tangency, the intercepted portion of the tangent is constant.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত বক্ররেখাটি হল \(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\), যেখানে \(a &gt; 0\)। ধরি \((x_1, y_1)\) বক্ররেখাটির ওপর যেকোনো একটি বিন্দু (\(x_1 \neq 0, y_1 \neq 0\))।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \((x_1, y_1)\) বিন্দুতে অঙ্কিত স্পর্শকটি \(x\)-অক্ষকে \((X, 0)\) বিন্দুতে এবং \(y\)-অক্ষকে \((0, Y)\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>স্পর্শকের নতি \(m = \left.\frac{dy}{dx}\right|_{(x_1, y_1)}\), স্পর্শকের সমীকরণ \(y - y_1 = m(x - x_1)\) এবং অক্ষদ্বয়ের মধ্যে ছেদিত অংশের দৈর্ঘ্য \(L = \sqrt{X^2 + Y^2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\[\frac{2}{3}x^{-\frac{1}{3}} + \frac{2}{3}y^{-\frac{1}{3}}\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\left(\frac{y}{x}\right)^{\frac{1}{3}}\]<br/>\((x_1, y_1)\) বিন্দুতে স্পর্শকের সমীকরণ:<br/>\[y - y_1 = -\left(\frac{y_1}{x_1}\right)^{\frac{1}{3}}(x - x_1)\]<br/>\(y_1^{\frac{1}{3}}\) দিয়ে ভাগ করে ও সাজিয়ে পাই:<br/>\[\frac{x}{x_1^{\frac{1}{3}}} + \frac{y}{y_1^{\frac{1}{3}}} = x_1^{\frac{2}{3}} + y_1^{\frac{2}{3}} = a^{\frac{2}{3}}\]<br/>সুতরাং, \(x\)-ছেদিতাংশ \(X = a^{\frac{2}{3}}x_1^{\frac{1}{3}}\) এবং \(y\)-ছেদিতাংশ \(Y = a^{\frac{2}{3}}y_1^{\frac{1}{3}}\)।<br/>অক্ষদ্বয়ের মধ্যে ছেদিত স্পর্শকের অংশের দৈর্ঘ্য:<br/>\[L = \sqrt{X^2 + Y^2} = \sqrt{a^{\frac{4}{3}}x_1^{\frac{2}{3}} + a^{\frac{4}{3}}y_1^{\frac{2}{3}}} = a^{\frac{2}{3}}\sqrt{x_1^{\frac{2}{3}} + y_1^{\frac{2}{3}}} = a^{\frac{2}{3}}\sqrt{a^{\frac{2}{3}}} = a\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(L = a\) স্পর্শবিন্দুর স্থানাঙ্ক \((x_1, y_1)\)-এর ওপর নির্ভরশীল নয়, তাই অক্ষদ্বয়ের মধ্যে ছেদিত অংশটি সর্বদা ধ্রুবক।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>varies as abscissa</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>varies as ordinate</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is constant</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>varies as the product of abscissa and ordinate</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q62 - Volume of parallelopiped from cross products</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the volume of the parallelopiped with \(\vec{a} \times \vec{b}\), \(\vec{b} \times \vec{c}\) and \(\vec{c} \times \vec{a}\) as coterminous edges is \(9\) cu. units, then the volume of the parallelopiped with \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\), \((\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a})\) and \((\vec{c} \times \vec{a}) \times (\vec{a} \times \vec{b})\) as coterminous edges is</p><hr/><p>\(9\) ঘন একক আয়তন বিশিষ্ট একটি চতুস্থলকের সমপ্রান্তিক বাহুগুলি \(\vec{a} \times \vec{b}\), \(\vec{b} \times \vec{c}\) এবং \(\vec{c} \times \vec{a}\) । যে চতুস্থলকের সমপ্রান্তিক বাহুগুলি, \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\), \((\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a})\) এবং \((\vec{c} \times \vec{a}) \times (\vec{a} \times \vec{b})\) তার আয়তন হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(\vec{p} = \vec{a} \times \vec{b}\), \(\vec{q} = \vec{b} \times \vec{c}\), and \(\vec{r} = \vec{c} \times \vec{a}\). The volume of the parallelopiped with \(\vec{p}\), \(\vec{q}\), \(\vec{r}\) as coterminous edges is \(9\) cu. units.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Volume is a non-negative scalar given by the absolute value of the scalar triple product of the three coterminous edge vectors.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The volume of a parallelopiped with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(|[\vec{u} \ \vec{v} \ \vec{w}]|\). Also, for any three vectors \(\vec{p}, \vec{q}, \vec{r}\), the scalar triple product of their pairwise cross products satisfies:<br/>\[[\vec{p} \times \vec{q} \quad \vec{q} \times \vec{r} \quad \vec{r} \times \vec{p}] = [\vec{p} \ \vec{q} \ \vec{r}]^2\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the given volume of the first parallelopiped:<br/>\[|[\vec{p} \ \vec{q} \ \vec{r}]| = 9\]<br/>The volume \(V\) of the parallelopiped with coterminous edges \(\vec{p} \times \vec{q}\), \(\vec{q} \times \vec{r}\), and \(\vec{r} \times \vec{p}\) is:<br/>\[V = |[\vec{p} \times \vec{q} \quad \vec{q} \times \vec{r} \quad \vec{r} \times \vec{p}]|\]<br/>Using \((\vec{p} \times \vec{q}) \times (\vec{q} \times \vec{r}) = [\vec{p} \ \vec{q} \ \vec{r}]\vec{q} - [\vec{p} \ \vec{q} \ \vec{q}]\vec{r} = [\vec{p} \ \vec{q} \ \vec{r}]\vec{q}\), we get:<br/>\[[\vec{p} \times \vec{q} \quad \vec{q} \times \vec{r} \quad \vec{r} \times \vec{p}] = [\vec{p} \ \vec{q} \ \vec{r}] \left( \vec{q} \cdot (\vec{r} \times \vec{p}) \right) = [\vec{p} \ \vec{q} \ \vec{r}]^2\]<br/>Therefore,<br/>\[V = |[\vec{p} \ \vec{q} \ \vec{r}]|^2 = 9^2 = 81 \text{ cu. units}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(V\) equals the square of the given volume, giving \(9^2 = 81\). Hence, the required volume is \(81\) cu. units.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>ধরি \(\vec{p} = \vec{a} \times \vec{b}\), \(\vec{q} = \vec{b} \times \vec{c}\) এবং \(\vec{r} = \vec{c} \times \vec{a}\)। \(\vec{p}\), \(\vec{q}\), \(\vec{r}\) সমপ্রান্তিক বাহুবিশিষ্ট সামান্তরিক ঘনকের (parallelopiped) আয়তন \(9\) ঘন একক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>আয়তন একটি অঋণাত্মক স্কেলার রাশি, যা তিনটি সমপ্রান্তিক বাহু ভেক্টরের স্কেলার ত্রিগুণফলের পরম মানের সমান।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\vec{u}, \vec{v}, \vec{w}\) সমপ্রান্তিক বাহুবিশিষ্ট সামান্তরিক ঘনকের আয়তন \(|[\vec{u} \ \vec{v} \ \vec{w}]|\)। এছাড়াও যেকোনো তিনটি ভেক্টর \(\vec{p}, \vec{q}, \vec{r}\)-এর জন্য:<br/>\[[\vec{p} \times \vec{q} \quad \vec{q} \times \vec{r} \quad \vec{r} \times \vec{p}] = [\vec{p} \ \vec{q} \ \vec{r}]^2\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রথম সামান্তরিক ঘনকের প্রদত্ত আয়তন থেকে পাই:<br/>\[|[\vec{p} \ \vec{q} \ \vec{r}]| = 9\]<br/>এখন \(\vec{p} \times \vec{q}\), \(\vec{q} \times \vec{r}\) এবং \(\vec{r} \times \vec{p}\) সমপ্রান্তিক বাহুবিশিষ্ট সামান্তরিক ঘনকের আয়তন \(V\) হল:<br/>\[V = |[\vec{p} \times \vec{q} \quad \vec{q} \times \vec{r} \quad \vec{r} \times \vec{p}]|\]<br/>যেহেতু \((\vec{p} \times \vec{q}) \times (\vec{q} \times \vec{r}) = [\vec{p} \ \vec{q} \ \vec{r}]\vec{q} - [\vec{p} \ \vec{q} \ \vec{q}]\vec{r} = [\vec{p} \ \vec{q} \ \vec{r}]\vec{q}\), তাই:<br/>\[[\vec{p} \times \vec{q} \quad \vec{q} \times \vec{r} \quad \vec{r} \times \vec{p}] = [\vec{p} \ \vec{q} \ \vec{r}] \left( \vec{q} \cdot (\vec{r} \times \vec{p}) \right) = [\vec{p} \ \vec{q} \ \vec{r}]^2\]<br/>অতএব,<br/>\[V = |[\vec{p} \ \vec{q} \ \vec{r}]|^2 = 9^2 = 81 \text{ ঘন একক}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(V\)-এর মান প্রথম আয়তনের বর্গের সমান হওয়ায় \(9^2 = 81\)। অতএব, নির্ণেয় আয়তন \(81\) ঘন একক।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9\) cu. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(729\) cu. units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(81\) cu. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(243\) cu. units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q63 - Global maximum of periodic exponential function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given \(f(x) = e^{\sin x} + e^{\cos x}\). The global maximum value of \(f(x)\)</p><hr/><p>\(f(x) = e^{\sin x} + e^{\cos x}\) অপেক্ষকের global সর্বোচ্চ মান</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A continuous periodic function on \(\mathbb{R}\) with period \(T &gt; 0\) is bounded and attains its global maximum on \([0, T]\). By periodicity, if the global maximum is attained at some point \(x_0 \in [0, T]\), then it is also attained at \(x_0 + 2n\pi\) for every integer \(n \in \mathbb{Z}\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Here \(f(x) = e^{\sin x} + e^{\cos x}\) is continuous on \(\mathbb{R}\) and periodic with period \(2\pi\), because \(\sin(x + 2\pi) = \sin x\) and \(\cos(x + 2\pi) = \cos x\).</p>
+<p><strong>Step 3: Application</strong><br/>Differentiating \(f(x)\) gives \(f'(x) = e^{\sin x}\cos x - e^{\cos x}\sin x\). At \(x = \frac{\pi}{4} \in \left(0, \frac{\pi}{2}\right)\), \(\sin\frac{\pi}{4} = \cos\frac{\pi}{4} = \frac{1}{\sqrt{2}}\), so \(f'\left(\frac{\pi}{4}\right) = 0\), and \(f''\left(\frac{\pi}{4}\right) = e^{1/\sqrt{2}}(1 - \sqrt{2}) &lt; 0\). Checking the values over \([0, 2\pi]\), the global maximum value \(2e^{\frac{1}{\sqrt{2}}}\) is attained at \(x = \frac{\pi}{4}\). By \(2\pi\)-periodicity, \(f\left(\frac{\pi}{4} + 2n\pi\right) = 2e^{\frac{1}{\sqrt{2}}}\) for all \(n \in \mathbb{Z}\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the global maximum of \(f(x)\) exists at infinitely many points.</p><hr/><p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>\(\mathbb{R}\)-এর ওপর \(T &gt; 0\) পর্যায়বিশিষ্ট একটি সন্তত পর্যায়বৃত্ত অপেক্ষক সীমাবদ্ধ এবং \([0, T]\) অন্তরালে তার global সর্বোচ্চ মান অর্জন করে। পর্যায়বৃত্ততার কারণে, যদি \(x_0 \in [0, T]\) বিন্দুতে সর্বোচ্চ মান পাওয়া যায়, তবে প্রতিটি পূর্ণসংখ্যা \(n \in \mathbb{Z}\)-এর জন্য \(x_0 + 2n\pi\) বিন্দুতেও সেই একই সর্বোচ্চ মান পাওয়া যাবে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>এখানে \(f(x) = e^{\sin x} + e^{\cos x}\) অপেক্ষকটি \(\mathbb{R}\)-এর ওপর সন্তত এবং \(2\pi\) পর্যায়বিশিষ্ট, কারণ \(\sin(x + 2\pi) = \sin x\) এবং \(\cos(x + 2\pi) = \cos x\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>অবকলন করে পাই \(f'(x) = e^{\sin x}\cos x - e^{\cos x}\sin x\)। \(x = \frac{\pi}{4} \in \left(0, \frac{\pi}{2}\right)\) বিন্দুতে \(\sin\frac{\pi}{4} = \cos\frac{\pi}{4} = \frac{1}{\sqrt{2}}\), ফলে \(f'\left(\frac{\pi}{4}\right) = 0\) এবং \(f''\left(\frac{\pi}{4}\right) = e^{1/\sqrt{2}}(1 - \sqrt{2}) &lt; 0\)। \([0, 2\pi]\) অন্তরালে মান পরীক্ষা করলে দেখা যায় \(x = \frac{\pi}{4}\) বিন্দুতে global সর্বোচ্চ মান \(2e^{\frac{1}{\sqrt{2}}}\) পাওয়া যায়। \(2\pi\)-পর্যায়বৃত্ততার কারণে সকল \(n \in \mathbb{Z}\)-এর জন্য \(f\left(\frac{\pi}{4} + 2n\pi\right) = 2e^{\frac{1}{\sqrt{2}}}\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(f(x)\) অপেক্ষকের global সর্বোচ্চ মান অসীম সংখ্যক বিন্দুতে বিদ্যমান।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>exists at a point in \(\left(0, \frac{\pi}{2}\right)\) and its value is \(2e^{\frac{1}{\sqrt{2}}}\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>exists at infinitely many points.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>exists at \(x = 0\) only.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q64 - Quadratic equation without real roots and progressions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a quadratic equation \(ax^2 + 2bx + c = 0\) where \(a, b, c\) are positive real numbers. If the equation has no real root, then which of the following is true ?</p><hr/><p>\(a, b, c\)- ধনাত্মক বাস্তব সংখ্যা হলে \(ax^2 + 2bx + c = 0\) দ্বিঘাত সমীকরণটি বিবেচনা কর। সমীকরণটির বীজগুলি বাস্তব না হলে, নিম্নলিখিত বিবৃতিগুলির কোনটি সত্য :</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The quadratic equation is \(ax^2 + 2bx + c = 0\), where \(a, b, c &gt; 0\), and it has no real roots.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a quadratic equation with real coefficients to have no real roots, its discriminant must be strictly negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The discriminant condition is \(D = (2b)^2 - 4ac &lt; 0 \implies b^2 &lt; ac\). For positive numbers \(a, b, c\):<br/>- In A.P.: \(b = \frac{a+c}{2}\)<br/>- In G.P.: \(b^2 = ac\)<br/>- In H.P.: \(b = \frac{2ac}{a+c}\)<br/>Also, by the AM–GM–HM inequality for positive real numbers, \(\frac{a+c}{2} \ge \sqrt{ac} \ge \frac{2ac}{a+c}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(b^2 &lt; ac\) and \(a, b, c &gt; 0\), we have \(b &lt; \sqrt{ac}\).<br/>1. If \(a, b, c\) are in A.P., then \(b = \frac{a+c}{2} \ge \sqrt{ac}\), which contradicts \(b &lt; \sqrt{ac}\). So \(a, b, c\) cannot be in A.P.<br/>2. If \(a, b, c\) are in G.P., then \(b = \sqrt{ac}\), which also contradicts \(b &lt; \sqrt{ac}\). So \(a, b, c\) cannot be in G.P.<br/>3. If \(a, b, c\) are in H.P. with \(a \neq c\), then \(b = \frac{2ac}{a+c} &lt; \sqrt{ac}\), which satisfies \(b^2 &lt; ac\). So \(a, b, c\) can be in H.P.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For example, \(a = 1\), \(b = \frac{3}{2}\), \(c = 3\) are in H.P., and \(b^2 = \frac{9}{4} &lt; 3 = ac\), so \(x^2 + 3x + 3 = 0\) has no real roots. Thus, \(a, b, c\) cannot be in A.P. or G.P. but can be in H.P.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত দ্বিঘাত সমীকরণটি হল \(ax^2 + 2bx + c = 0\), যেখানে \(a, b, c &gt; 0\) এবং সমীকরণটির কোনো বাস্তব বীজ নেই।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বাস্তব সহগবিশিষ্ট দ্বিঘাত সমীকরণের কোনো বাস্তব বীজ না থাকার অর্থ হল তার নিরূপক (discriminant) শূন্য অপেক্ষা ছোট।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নিরূপকের শর্ত: \(D = (2b)^2 - 4ac &lt; 0 \implies b^2 &lt; ac\)। ধনাত্মক সংখ্যা \(a, b, c\)-এর জন্য:<br/>- সমান্তর প্রগতিতে (A.P.) থাকলে: \(b = \frac{a+c}{2}\)<br/>- গুণোত্তর প্রগতিতে (G.P.) থাকলে: \(b^2 = ac\)<br/>- বিপরীত প্রগতিতে (H.P.) থাকলে: \(b = \frac{2ac}{a+c}\)<br/>এছাড়াও AM–GM–HM অসমতা অনুযায়ী \(\frac{a+c}{2} \ge \sqrt{ac} \ge \frac{2ac}{a+c}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(b^2 &lt; ac\) এবং \(a, b, c &gt; 0\) থেকে পাই \(b &lt; \sqrt{ac}\)।<br/>১. যদি \(a, b, c\) A.P.-তে থাকে, তবে \(b = \frac{a+c}{2} \ge \sqrt{ac}\), যা \(b &lt; \sqrt{ac}\)-এর বিরোধী। তাই \(a, b, c\) A.P.-তে থাকতে পারে না।<br/>২. যদি \(a, b, c\) G.P.-তে থাকে, তবে \(b = \sqrt{ac}\), যা \(b &lt; \sqrt{ac}\)-এর বিরোধী। তাই \(a, b, c\) G.P.-তে থাকতে পারে না।<br/>৩. যদি \(a, b, c\) (\(a \neq c\)) H.P.-তে থাকে, তবে \(b = \frac{2ac}{a+c} &lt; \sqrt{ac}\), যা \(b^2 &lt; ac\) শর্তটি সিদ্ধ করে। তাই \(a, b, c\) H.P.-তে থাকতে পারে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উদাহরণস্বরূপ, \(a = 1\), \(b = \frac{3}{2}\), \(c = 3\) সংখ্যা তিনটি H.P.-তে আছে এবং \(b^2 = \frac{9}{4} &lt; 3 = ac\), ফলে \(x^2 + 3x + 3 = 0\)-এর কোনো বাস্তব বীজ নেই। অতএব, \(a, b, c\), A.P. বা G.P. তে থাকবে না কিন্তু H.P. তে থাকতে পারে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) cannot be in A.P. or H.P. but can be in G.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) cannot be in G.P. or H.P. but can be in A.P.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a, b, c\) cannot be in A.P. or G.P. but can be in H.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) cannot be in A.P., G.P. or H.P.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_Q65 - Minimum value using AM-GM inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a_1, a_2, a_3, \dots, a_n\) be positive real numbers. Then the minimum value of</p><p>\[\frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_n}{a_1} \text{ is}\]</p><hr/><p>মনে কর, \(a_1, a_2, a_3, \dots, a_n\) ধনাত্মক বাস্তব সংখ্যা। সেক্ষেত্রে \(\frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_n}{a_1}\) -এর সর্বনিম্ন মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(n\) positive real numbers \(a_1, a_2, \dots, a_n &gt; 0\), and we want the minimum value of the cyclic sum \(S = \frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_{n-1}}{a_n} + \frac{a_n}{a_1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since all \(a_i &gt; 0\), each of the \(n\) ratio terms \(\frac{a_1}{a_2}, \frac{a_2}{a_3}, \dots, \frac{a_n}{a_1}\) is strictly positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Arithmetic Mean–Geometric Mean (AM–GM) inequality, for any \(n\) positive real numbers \(x_1, x_2, \dots, x_n\):<br/>\[\frac{x_1 + x_2 + \dots + x_n}{n} \ge \left( x_1 x_2 \cdots x_n \right)^{\frac{1}{n}}\]<br/>with equality if and only if \(x_1 = x_2 = \dots = x_n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the AM–GM inequality to the \(n\) positive numbers \(\frac{a_1}{a_2}, \frac{a_2}{a_3}, \dots, \frac{a_n}{a_1}\):<br/>\[\frac{\frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_n}{a_1}}{n} \ge \left( \frac{a_1}{a_2} \cdot \frac{a_2}{a_3} \cdots \frac{a_{n-1}}{a_n} \cdot \frac{a_n}{a_1} \right)^{\frac{1}{n}}\]<br/>All numerators and denominators cancel in the product on the right-hand side:<br/>\[\frac{S}{n} \ge (1)^{\frac{1}{n}} = 1 \implies S \ge n\]<br/>Equality holds when \(\frac{a_1}{a_2} = \frac{a_2}{a_3} = \dots = \frac{a_n}{a_1} = 1\), i.e., when \(a_1 = a_2 = \dots = a_n\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Choosing \(a_1 = a_2 = \dots = a_n = 1\) gives \(S = 1 + 1 + \dots + 1 = n\), confirming that \(n\) is attained. Therefore, the minimum value is \(n\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত \(a_1, a_2, \dots, a_n &gt; 0\) হল \(n\)-টি ধনাত্মক বাস্তব সংখ্যা এবং আমাদের \(S = \frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_{n-1}}{a_n} + \frac{a_n}{a_1}\)-এর সর্বনিম্ন মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু প্রতিটি \(a_i &gt; 0\), তাই \(\frac{a_1}{a_2}, \frac{a_2}{a_3}, \dots, \frac{a_n}{a_1}\) এই \(n\)-টি অনুপাতের প্রতিটিই ধনাত্মক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমান্তর গড়–গুণোত্তর গড় (AM–GM) অসমতা অনুযায়ী, যেকোনো \(n\)-টি ধনাত্মক বাস্তব সংখ্যা \(x_1, x_2, \dots, x_n\)-এর জন্য:<br/>\[\frac{x_1 + x_2 + \dots + x_n}{n} \ge \left( x_1 x_2 \cdots x_n \right)^{\frac{1}{n}}\]<br/>এবং সমতা চিহ্ন প্রযোজ্য হয় যখন \(x_1 = x_2 = \dots = x_n\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(\frac{a_1}{a_2}, \frac{a_2}{a_3}, \dots, \frac{a_n}{a_1}\) এই \(n\)-টি ধনাত্মক সংখ্যার ওপর AM–GM অসমতা প্রয়োগ করে পাই:<br/>\[\frac{\frac{a_1}{a_2} + \frac{a_2}{a_3} + \dots + \frac{a_n}{a_1}}{n} \ge \left( \frac{a_1}{a_2} \cdot \frac{a_2}{a_3} \cdots \frac{a_{n-1}}{a_n} \cdot \frac{a_n}{a_1} \right)^{\frac{1}{n}}\]<br/>ডানপক্ষের গুণফলে সমস্ত লব ও হর পরস্পর কাটাকাটি হয়ে যায়:<br/>\[\frac{S}{n} \ge (1)^{\frac{1}{n}} = 1 \implies S \ge n\]<br/>সমতা চিহ্ন পাওয়া যায় যখন \(\frac{a_1}{a_2} = \frac{a_2}{a_3} = \dots = \frac{a_n}{a_1} = 1\), অর্থাৎ \(a_1 = a_2 = \dots = a_n\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a_1 = a_2 = \dots = a_n = 1\) নিলে \(S = 1 + 1 + \dots + 1 = n\) পাওয়া যায়, যা সর্বনিম্ন মান \(n\)-কে নিশ্চিত করে। অতএব, নির্ণেয় সর্বনিম্ন মান হল \(n\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(^nC_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

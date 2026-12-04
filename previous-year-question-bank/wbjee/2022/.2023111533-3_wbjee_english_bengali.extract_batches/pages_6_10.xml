@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q12 - Length of chord cut by line on parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A line passes through the point \((-1, 1)\) and makes an angle \(\sin^{-1}\left(\frac{3}{5}\right)\) in the positive direction of \(x\)-axis. If this line meets the curve \(x^2 = 4y - 9\) at \(A\) and \(B\), then \(|AB|\) is equal to</p>
+<hr/>
+<p>একটি সরলরেখা \((-1, 1)\) বিন্দুগামী এবং \(x\)-অক্ষের ধনাত্মক দিকের সঙ্গে \(\sin^{-1}\left(\frac{3}{5}\right)\) কোণ উৎপন্ন করে। যদি ঐ সরলরেখাটি বক্ররেখা \(x^2 = 4y - 9\)-কে \(A\) ও \(B\) বিন্দুতে ছেদ করে, তবে \(|AB|\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line passes through \(P(-1, 1)\) at an inclination \(\theta = \sin^{-1}\left(\frac{3}{5}\right)\) with the positive \(x\)-axis, and intersects the parabola \(x^2 = 4y - 9\) at points \(A\) and \(B\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\theta = \sin^{-1}\left(\frac{3}{5}\right) \in \left(0, \frac{\pi}{2}\right)\), we have \(\sin\theta = \frac{3}{5}\) and \(\cos\theta = \sqrt{1 - \left(\frac{3}{5}\right)^2} = \frac{4}{5}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The parametric form of a line through \((x_0, y_0)\) at angle \(\theta\) is \(x = x_0 + r\cos\theta\), \(y = y_0 + r\sin\theta\), where \(|r|\) is the distance from \((x_0, y_0)\). If \(r_1, r_2\) are the parameter values at \(A\) and \(B\), then \(|AB| = |r_1 - r_2|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = -1 + \frac{4}{5}r\) and \(y = 1 + \frac{3}{5}r\) into \(x^2 = 4y - 9\):
+\[\left(-1 + \frac{4}{5}r\right)^2 = 4\left(1 + \frac{3}{5}r\right) - 9\]
+\[1 - \frac{8}{5}r + \frac{16}{25}r^2 = \frac{12}{5}r - 5\]
+\[\frac{16}{25}r^2 - \frac{20}{5}r + 6 = 0 \implies \frac{16}{25}r^2 - 4r + 6 = 0\]
+Multiply by \(25\) and divide by \(2\):
+\[8r^2 - 50r + 75 = 0\]
+Using the difference of roots formula for \(ar^2 + br + c = 0\):
+\[|AB| = |r_1 - r_2| = \frac{\sqrt{b^2 - 4ac}}{|a|} = \frac{\sqrt{(-50)^2 - 4(8)(75)}}{8} = \frac{\sqrt{2500 - 2400}}{8} = \frac{10}{8} = \frac{5}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Factoring \(8r^2 - 50r + 75 = (4r - 15)(2r - 5) = 0\) gives \(r_1 = \frac{15}{4}\) and \(r_2 = \frac{5}{2}\), so \(|r_1 - r_2| = \left|\frac{15}{4} - \frac{10}{4}\right| = \frac{5}{4}\). Thus, \(|AB| = \frac{5}{4}\) unit.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সরলরেখাটি \(P(-1, 1)\) বিন্দুগামী, ধনাত্মক \(x\)-অক্ষের সাথে \(\theta = \sin^{-1}\left(\frac{3}{5}\right)\) কোণ উৎপন্ন করে, এবং \(x^2 = 4y - 9\) অধিবৃত্তকে \(A\) ও \(B\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(\theta = \sin^{-1}\left(\frac{3}{5}\right) \in \left(0, \frac{\pi}{2}\right)\), তাই \(\sin\theta = \frac{3}{5}\) এবং \(\cos\theta = \sqrt{1 - \left(\frac{3}{5}\right)^2} = \frac{4}{5}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((x_0, y_0)\) বিন্দুগামী এবং \(\theta\) কোণে নত সরলরেখার প্যারামেট্রিক সমীকরণ হলো \(x = x_0 + r\cos\theta\), \(y = y_0 + r\sin\theta\), যেখানে \(|r|\) হলো \((x_0, y_0)\) থেকে দূরত্ব। \(A\) ও \(B\) বিন্দুতে \(r\)-এর মান \(r_1, r_2\) হলে, \(|AB| = |r_1 - r_2|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = -1 + \frac{4}{5}r\) এবং \(y = 1 + \frac{3}{5}r\) মানগুলি \(x^2 = 4y - 9\) সমীকরণে বসিয়ে পাই:
+\[\left(-1 + \frac{4}{5}r\right)^2 = 4\left(1 + \frac{3}{5}r\right) - 9\]
+\[1 - \frac{8}{5}r + \frac{16}{25}r^2 = \frac{12}{5}r - 5\]
+\[\frac{16}{25}r^2 - \frac{20}{5}r + 6 = 0 \implies \frac{16}{25}r^2 - 4r + 6 = 0\]
+\(25\) দিয়ে গুণ এবং \(2\) দিয়ে ভাগ করে পাই:
+\[8r^2 - 50r + 75 = 0\]
+\(ar^2 + br + c = 0\) সমীকরণের বীজদ্বয়ের অন্তরের সূত্র ব্যবহার করে পাই:
+\[|AB| = |r_1 - r_2| = \frac{\sqrt{b^2 - 4ac}}{|a|} = \frac{\sqrt{(-50)^2 - 4(8)(75)}}{8} = \frac{\sqrt{2500 - 2400}}{8} = \frac{10}{8} = \frac{5}{4}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(8r^2 - 50r + 75 = (4r - 15)(2r - 5) = 0\) থেকে পাই \(r_1 = \frac{15}{4}\) এবং \(r_2 = \frac{5}{2}\), ফলে \(|r_1 - r_2| = \left|\frac{15}{4} - \frac{10}{4}\right| = \frac{5}{4}\)। সুতরাং, \(|AB| = \frac{5}{4}\) একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4}{5}\) unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{4}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{5}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{3}\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q13 - Equation of common chord of two circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two circles \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) and \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\) have a common chord \(PQ\). The equation of \(PQ\) is</p>
+<hr/>
+<p>দুটি বৃত্ত \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) ও \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\)-এর একটি সাধারণ জ্যা \(PQ\) আছে। তবে \(PQ\)-এর সমীকরণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two circles \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) (with \(p \neq 0\)) and \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\) intersecting at \(P\) and \(Q\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(S_1 = 0\) and \(S_2 = 0\) represent circles in the Cartesian plane, and \(P, Q\) are their two distinct points of intersection.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>To obtain the linear equation of the common chord (radical axis) of two circles, the coefficients of \(x^2\) and \(y^2\) in both equations must first be made equal before subtracting one equation from the other.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In \(S_1\), the coefficients of \(x^2\) and \(y^2\) are both \(p\), whereas in \(S_2\) they are both \(1\). Multiply \(S_2\) by \(p\):
+\[pS_2 = px^2 + py^2 + 2pgx + 2pfy + pd'\]
+Subtract \(pS_2\) from \(S_1\):
+\[S_1 - pS_2 = 2(g' - pg)x + 2(f' - pf)y + (d - pd') = 0\]
+This is a linear equation in \(x\) and \(y\), so it represents a straight line. Moreover, since both \(P\) and \(Q\) satisfy \(S_1 = 0\) and \(S_2 = 0\), they also satisfy \(S_1 - pS_2 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(p = 1\), the equation reduces to the standard form \(S_1 - S_2 = 0\). For general \(p \neq 0\), the equation of the common chord \(PQ\) is \(S_1 - pS_2 = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>দুটি বৃত্ত \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) (\(p \neq 0\)) এবং \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\) পরস্পরকে \(P\) ও \(Q\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(S_1 = 0\) এবং \(S_2 = 0\) কার্তেসীয় তলে দুটি বৃত্ত নির্দেশ করে এবং \(P, Q\) হলো তাদের দুটি ভিন্ন ছেদবিন্দু।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দুটি বৃত্তের সাধারণ জ্যা (বা মূলাক্ষ)-এর রৈখিক সমীকরণ পেতে হলে, একটি সমীকরণ থেকে অন্যটি বিয়োগ করার আগে উভয় সমীকরণে \(x^2\) এবং \(y^2\)-এর সহগ সমান করতে হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(S_1\)-এ \(x^2\) ও \(y^2\)-এর সহগ \(p\), যেখানে \(S_2\)-তে সহগ \(1\)। \(S_2\)-কে \(p\) দিয়ে গুণ করে পাই:
+\[pS_2 = px^2 + py^2 + 2pgx + 2pfy + pd'\]
+\(S_1\) থেকে \(pS_2\) বিয়োগ করে পাই:
+\[S_1 - pS_2 = 2(g' - pg)x + 2(f' - pf)y + (d - pd') = 0\]
+এটি \(x\) ও \(y\)-এর একটি একঘাত সমীকরণ, অর্থাৎ এটি একটি সরলরেখা নির্দেশ করে। তাছাড়া, যেহেতু \(P\) ও \(Q\) উভয় বিন্দুই \(S_1 = 0\) ও \(S_2 = 0\) সমীকরণকে সিদ্ধ করে, তাই তারা \(S_1 - pS_2 = 0\)-কেও সিদ্ধ করবে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(p = 1\) হলে সমীকরণটি প্রচলিত আকার \(S_1 - S_2 = 0\)-এ পরিণত হয়। সাধারণ \(p \neq 0\)-এর জন্য \(PQ\) সাধারণ জ্যা-এর সমীকরণ হলো \(S_1 - pS_2 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 - S_2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 + S_2 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(S_1 - pS_2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 + pS_2 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q14 - Locus of point with constant sum of distances</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the sum of the distances of a point from two perpendicular lines in a plane is \(1\) unit, then its locus is</p>
+<hr/>
+<p>একটি তলে দুটি পরস্পর লম্ব রেখা থেকে ঐ তলের একটি বিন্দুর লম্বদূরত্বের সমষ্টি হল \(1\) একক। সেক্ষেত্রে ঐ বিন্দুর সঞ্চারণপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point moves in a plane such that the sum of its perpendicular distances from two fixed perpendicular lines in the plane is \(1\) unit.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Choose the two perpendicular lines as the \(x\)-axis (\(y = 0\)) and the \(y\)-axis (\(x = 0\)) of a Cartesian coordinate system, and let the moving point be \(P(x, y)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance of \(P(x, y)\) from the \(y\)-axis is \(|x|\) and from the \(x\)-axis is \(|y|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>According to the given condition:
+\[|x| + |y| = 1\]
+Considering the four quadrants:<br/>
+- First quadrant (\(x \ge 0, y \ge 0\)): \(x + y = 1\) (segment joining \((1, 0)\) and \((0, 1)\)).<br/>
+- Second quadrant (\(x \le 0, y \ge 0\)): \(-x + y = 1\) (segment joining \((0, 1)\) and \((-1, 0)\)).<br/>
+- Third quadrant (\(x \le 0, y \le 0\)): \(-x - y = 1\) (segment joining \((-1, 0)\) and \((0, -1)\)).<br/>
+- Fourth quadrant (\(x \ge 0, y \le 0\)): \(x - y = 1\) (segment joining \((0, -1)\) and \((1, 0)\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each of the four segments has length \(\sqrt{1^2 + 1^2} = \sqrt{2}\), and adjacent segments meet at right angles at \((1, 0), (0, 1), (-1, 0), (0, -1)\). Therefore, the locus is a square.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>একটি সমতলে অবস্থিত দুটি পরস্পর লম্ব স্থির সরলরেখা থেকে একটি চলমান বিন্দুর লম্বদূরত্বের সমষ্টি সর্বদা \(1\) একক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরস্পর লম্ব সরলরেখা দুটিকে কার্তেসীয় স্থানাঙ্ক ব্যবস্থার \(x\)-অক্ষ (\(y = 0\)) ও \(y\)-অক্ষ (\(x = 0\)) হিসেবে ধরে নিই, এবং চলমান বিন্দুটিকে \(P(x, y)\) ধরি।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(P(x, y)\) বিন্দু থেকে \(y\)-অক্ষের লম্বদূরত্ব হলো \(|x|\) এবং \(x\)-অক্ষের লম্বদূরত্ব হলো \(|y|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত শর্তানুসারে:
+\[|x| + |y| = 1\]
+চারটি পাদে সমীকরণগুলি হলো:<br/>
+- প্রথম পাদ (\(x \ge 0, y \ge 0\)): \(x + y = 1\) (\((1, 0)\) ও \((0, 1)\) বিন্দুর সংযোজক রেখাংশ)।<br/>
+- দ্বিতীয় পাদ (\(x \le 0, y \ge 0\)): \(-x + y = 1\) (\((0, 1)\) ও \((-1, 0)\) বিন্দুর সংযোজক রেখাংশ)।<br/>
+- তৃতীয় পাদ (\(x \le 0, y \le 0\)): \(-x - y = 1\) (\((-1, 0)\) ও \((0, -1)\) বিন্দুর সংযোজক রেখাংশ)।<br/>
+- চতুর্থ পাদ (\(x \ge 0, y \le 0\)): \(x - y = 1\) (\((0, -1)\) ও \((1, 0)\) বিন্দুর সংযোজক রেখাংশ)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>চারটি রেখাংশের প্রতিটির দৈর্ঘ্য \(\sqrt{1^2 + 1^2} = \sqrt{2}\) এবং সন্নিহিত বাহুগুলি \((1, 0), (0, 1), (-1, 0), (0, -1)\) বিন্দুতে সমকোণে মিলিত হয়। অতএব, সঞ্চারণপথটি একটি বর্গক্ষেত্র।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a square</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two intersecting lines</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q15 - Locus of midpoint of chord to parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be a point on \((2, 0)\) and \(Q\) be a variable point on \((y - 6)^2 = 2(x - 4)\). Then the locus of mid-point of \(PQ\) is</p>
+<hr/>
+<p>মনে কর \(P\) বিন্দুটির অবস্থান \((2, 0)\) এবং চলমান \(Q\) বিন্দুটি \((y - 6)^2 = 2(x - 4)\)-এর উপরিস্থ। সেক্ষেত্রে \(PQ\)-এর মধ্যবিন্দুর সঞ্চারপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P = (2, 0)\) is a fixed point, and \(Q(x_1, y_1)\) is a variable point lying on the parabola \((y - 6)^2 = 2(x - 4)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the mid-point of \(PQ\) be \(M(h, k)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the mid-point formula, the coordinates of \(M(h, k)\) are \(h = \frac{2 + x_1}{2}\) and \(k = \frac{0 + y_1}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Express \(x_1\) and \(y_1\) in terms of \(h\) and \(k\):
+\[x_1 = 2h - 2, \qquad y_1 = 2k\]
+Since \(Q(x_1, y_1)\) lies on \((y - 6)^2 = 2(x - 4)\):
+\[(2k - 6)^2 = 2\big((2h - 2) - 4\big)\]
+\[4(k - 3)^2 = 2(2h - 6) = 4(h - 3)\]
+Dividing both sides by \(4\):
+\[(k - 3)^2 = h - 3\]
+\[k^2 - 6k + 9 = h - 3 \implies k^2 - h - 6k + 12 = 0\]
+Replacing \((h, k)\) with \((x, y)\):
+\[y^2 - x - 6y + 12 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For the vertex \(Q(4, 6)\) of the given parabola, the mid-point of \(PQ\) is \((3, 3)\), which satisfies \(3^2 - 3 - 6(3) + 12 = 9 - 3 - 18 + 12 = 0\). Thus, the required locus is \(y^2 - x - 6y + 12 = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(P = (2, 0)\) একটি স্থির বিন্দু এবং \(Q(x_1, y_1)\) হলো \((y - 6)^2 = 2(x - 4)\) অধিবৃত্তের উপর অবস্থিত একটি চলমান বিন্দু।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(PQ\)-এর মধ্যবিন্দু হলো \(M(h, k)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মধ্যবিন্দু সূত্র অনুসারে, \(M(h, k)\)-এর স্থানাঙ্ক হলো \(h = \frac{2 + x_1}{2}\) এবং \(k = \frac{0 + y_1}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x_1\) ও \(y_1\)-কে \(h\) ও \(k\)-এর মাধ্যমে প্রকাশ করে পাই:
+\[x_1 = 2h - 2, \qquad y_1 = 2k\]
+যেহেতু \(Q(x_1, y_1)\) বিন্দুটি \((y - 6)^2 = 2(x - 4)\) সমীকরণের উপর অবস্থিত, তাই:
+\[(2k - 6)^2 = 2\big((2h - 2) - 4\big)\]
+\[4(k - 3)^2 = 2(2h - 6) = 4(h - 3)\]
+উভয় পক্ষকে \(4\) দিয়ে ভাগ করে পাই:
+\[(k - 3)^2 = h - 3\]
+\[k^2 - 6k + 9 = h - 3 \implies k^2 - h - 6k + 12 = 0\]
+\((h, k)\)-এর স্থলে \((x, y)\) বসিয়ে পাই:
+\[y^2 - x - 6y + 12 = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রদত্ত অধিবৃত্তের শীর্ষবিন্দু \(Q(4, 6)\) নিলে \(PQ\)-এর মধ্যবিন্দু হয় \((3, 3)\), যা \(3^2 - 3 - 6(3) + 12 = 9 - 3 - 18 + 12 = 0\) সমীকরণকে সিদ্ধ করে। সুতরাং, নির্ণেয় সঞ্চারপথ হলো \(y^2 - x - 6y + 12 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 + x + 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 - x + 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 + x - 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y^2 - x - 6y + 12 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q16 - Projection of perpendicular chord on parabola axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(AB\) is a chord of a parabola \(y^2 = 4ax\), \((a > 0)\) with vertex \(A\). \(BC\) is drawn perpendicular to \(AB\) meeting the axis at \(C\). The projection of \(BC\) on the axis of the parabola is</p>
+<hr/>
+<p>অধিবৃত্ত \(y^2 = 4ax\), \((a > 0)\)-এর \(AB\) একটি জ্যা, অধিবৃত্তের শীর্ষবিন্দু হল \(A\)। \(BC\) রেখাটি \(AB\)-এর উপর লম্ব এবং অক্ষকে \(C\) বিন্দুতে ছেদ করে। অধিবৃত্তের অক্ষের উপর \(BC\)-এর প্রক্ষেপ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(y^2 = 4ax\) with \(a > 0\), vertex \(A(0, 0)\), and axis along the \(x\)-axis (\(y = 0\)). \(AB\) is a chord and \(BC \perp AB\) meets the \(x\)-axis at \(C\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the coordinates of \(B\) be \((at^2, 2at)\) with parameter \(t \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two perpendicular lines with slopes \(m_1\) and \(m_2\), \(m_1 m_2 = -1\). The projection of segment \(BC\) on the \(x\)-axis is \(|x_C - x_B|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The slope of \(AB\) is:
+\[m_{AB} = \frac{2at - 0}{at^2 - 0} = \frac{2}{t}\]
+Since \(BC \perp AB\), the slope of \(BC\) is:
+\[m_{BC} = -\frac{t}{2}\]
+The equation of line \(BC\) passing through \(B(at^2, 2at)\) is:
+\[y - 2at = -\frac{t}{2}(x - at^2)\]
+To find \(C(x_C, 0)\) on the axis \(y = 0\), set \(y = 0\):
+\[-2at = -\frac{t}{2}(x_C - at^2)\]
+Since \(t \neq 0\), divide by \(-\frac{t}{2}\):
+\[4a = x_C - at^2 \implies x_C = at^2 + 4a\]
+The projection of \(BC\) on the axis of the parabola is:
+\[|x_C - x_B| = |(at^2 + 4a) - at^2| = 4a\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The result \(4a\) is independent of the parameter \(t\) (the position of \(B\)) and has units of length, matching the latus rectum of the parabola. Thus, the projection is \(4a\) unit.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>অধিবৃত্তটির সমীকরণ \(y^2 = 4ax\) (\(a > 0\)), শীর্ষবিন্দু \(A(0, 0)\), এবং অক্ষ \(x\)-অক্ষ (\(y = 0\)) বরাবর অবস্থিত। \(AB\) একটি জ্যা এবং \(AB\)-এর উপর লম্ব \(BC\) রেখা অক্ষকে \(C\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(B\) বিন্দুর প্যারামেট্রিক স্থানাঙ্ক হলো \((at^2, 2at)\), যেখানে \(t \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(m_1\) ও \(m_2\) নতিবিশিষ্ট দুটি পরস্পর লম্ব সরলরেখার জন্য \(m_1 m_2 = -1\)। \(x\)-অক্ষের উপর \(BC\) রেখাংশের প্রক্ষেপ হলো \(|x_C - x_B|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(AB\) রেখার নতি:
+\[m_{AB} = \frac{2at - 0}{at^2 - 0} = \frac{2}{t}\]
+যেহেতু \(BC \perp AB\), তাই \(BC\) রেখার নতি:
+\[m_{BC} = -\frac{t}{2}\]
+\(B(at^2, 2at)\) বিন্দুগামী \(BC\) রেখার সমীকরণ:
+\[y - 2at = -\frac{t}{2}(x - at^2)\]
+অক্ষের (\(y = 0\)) উপর \(C(x_C, 0)\) বিন্দুটি নির্ণয় করতে \(y = 0\) বসিয়ে পাই:
+\[-2at = -\frac{t}{2}(x_C - at^2)\]
+যেহেতু \(t \neq 0\), তাই \(-\frac{t}{2}\) দিয়ে ভাগ করে পাই:
+\[4a = x_C - at^2 \implies x_C = at^2 + 4a\]
+অধিবৃত্তের অক্ষের উপর \(BC\)-এর প্রক্ষেপ:
+\[|x_C - x_B| = |(at^2 + 4a) - at^2| = 4a\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(4a\) মানটি \(t\)-এর উপর নির্ভরশীল নয় এবং এটি অধিবৃত্তের নাভিলম্বের দৈর্ঘ্যের সমান। সুতরাং, নির্ণেয় প্রক্ষেপ হলো \(4a\) একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2a\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8a\) unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4a\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q17 - Intersection of normals to hyperbola</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P(3\sec\theta, 2\tan\theta)\) and \(Q(3\sec\phi, 2\tan\phi)\) be two points on \(\frac{x^2}{9} - \frac{y^2}{4} = 1\) such that \(\theta + \phi = \frac{\pi}{2}\), \(0 &amp;lt; \theta, \phi &amp;lt; \frac{\pi}{2}\). Then the ordinate of the point of intersection of the normals at \(P\) and \(Q\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(P(3\sec\theta,2\tan\theta)\) ও \(Q(3\sec\phi,2\tan\phi)\), \(\frac{x^2}{9}-\frac{y^2}{4}=1\) অধিবৃত্তের দুটি বিন্দু, যেখানে \(\theta+\phi=\frac\pi2\), \(0&amp;lt;\theta,\phi&amp;lt;\frac\pi2\)। \(P\) ও \(Q\)-তে অভিলম্বদ্বয়ের ছেদবিন্দুর ক্রমিক কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Points \(P(3\sec\theta, 2\tan\theta)\) and \(Q(3\sec\phi, 2\tan\phi)\) lie on the hyperbola \(\frac{x^2}{9} - \frac{y^2}{4} = 1\), with \(\theta + \phi = \frac{\pi}{2}\) and \(0 &amp;lt; \theta, \phi &amp;lt; \frac{\pi}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Comparing with \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), we have \(a = 3\) and \(b = 2\). For distinct points \(P\) and \(Q\), \(\theta \neq \phi\), so \(\cos\theta \neq \sin\theta\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The equation of the normal to the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) at \((a\sec\alpha, b\tan\alpha)\) is:&lt;br/&gt;\(ax\cos\alpha + by\cot\alpha = a^2 + b^2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(a^2 + b^2 = 9 + 4 = 13\).&lt;br/&gt;The normal at \(P\) is:&lt;br/&gt;\(3x\cos\theta + 2y\cot\theta = 13\) ... (1)&lt;br/&gt;The normal at \(Q\) is:&lt;br/&gt;\(3x\cos\phi + 2y\cot\phi = 13\).&lt;br/&gt;Using \(\phi = \frac{\pi}{2} - \theta\), we have \(\cos\phi = \sin\theta\) and \(\cot\phi = \tan\theta\), so the normal at \(Q\) becomes:&lt;br/&gt;\(3x\sin\theta + 2y\tan\theta = 13\) ... (2)&lt;br/&gt;To find the ordinate \(y\) of the intersection point, eliminate \(x\) by multiplying equation (1) by \(\sin\theta\) and equation (2) by \(\cos\theta\):&lt;br/&gt;\(3x\sin\theta\cos\theta + 2y\cos\theta = 13\sin\theta\)&lt;br/&gt;\(3x\sin\theta\cos\theta + 2y\sin\theta = 13\cos\theta\)&lt;br/&gt;Subtracting the second equation from the first:&lt;br/&gt;\(2y(\cos\theta - \sin\theta) = 13(\sin\theta - \cos\theta) = -13(\cos\theta - \sin\theta)\).&lt;br/&gt;Since \(\cos\theta - \sin\theta \neq 0\), dividing both sides by \(\cos\theta - \sin\theta\) gives:&lt;br/&gt;\(2y = -13 \implies y = -\frac{13}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Taking the limit as \(\theta \to \frac{\pi}{4}\) also yields \(y = -\frac{13}{2}\) by symmetry. Thus, the ordinate of the point of intersection is \(-\frac{13}{2}\).&lt;/p&gt;
+    &lt;hr/&gt;&lt;p&gt;অধিবৃত্ত \(x^2/9-y^2/4=1\)-এ \((3\sec\alpha,2\tan\alpha)\) বিন্দুতে অভিলম্ব \(3x\cos\alpha+2y\cot\alpha=13\)। \(\phi=\pi/2-\theta\) হলে দুই অভিলম্ব \(3x\cos\theta+2y\cot\theta=13\) এবং \(3x\sin\theta+2y\tan\theta=13\)। প্রথমটিকে \(\sin\theta\), দ্বিতীয়টিকে \(\cos\theta\) দিয়ে গুণ করে বিয়োগ করলে \(2y(\cos\theta-\sin\theta)=-13(\cos\theta-\sin\theta)\)। পৃথক বিন্দুর জন্য \(\cos\theta\ne\sin\theta\), তাই ছেদবিন্দুর ক্রমাঙ্ক \(y=-13/2\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{13}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(-\frac{13}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{5}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(-\frac{5}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag><tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q18 - Plane through intersection parallel to x-axis</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The equation of the plane through the intersection of the planes \(x + y + z = 1\) and \(2x + 3y - z + 4 = 0\) and parallel to the \(x\)-axis is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(x+y+z=1\) ও \(2x+3y-z+4=0\) তলদ্বয়ের ছেদরেখাগামী এবং \(x\)-অক্ষের সমান্তরাল তলের সমীকরণ হল&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Two planes are given by \(P_1: x + y + z - 1 = 0\) and \(P_2: 2x + 3y - z + 4 = 0\). The required plane passes through their line of intersection and is parallel to the \(x\)-axis.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the equation of the required plane be \(P_1 + \lambda P_2 = 0\), where \(\lambda\) is a real scalar parameter.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The family of planes passing through the intersection of \(P_1 = 0\) and \(P_2 = 0\) is \(P_1 + \lambda P_2 = 0\). A plane \(Ax + By + Cz + D = 0\) is parallel to the \(x\)-axis (whose direction cosines are \((1, 0, 0)\)) if and only if its normal vector \((A, B, C)\) is perpendicular to \((1, 0, 0)\), meaning \(A = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Writing the family of planes:&lt;br/&gt;\((x + y + z - 1) + \lambda(2x + 3y - z + 4) = 0\)&lt;br/&gt;\((1 + 2\lambda)x + (1 + 3\lambda)y + (1 - \lambda)z + (-1 + 4\lambda) = 0\).&lt;br/&gt;Setting the coefficient of \(x\) to zero:&lt;br/&gt;\(1 + 2\lambda = 0 \implies \lambda = -\frac{1}{2}\).&lt;br/&gt;Substituting \(\lambda = -\frac{1}{2}\) back into the plane equation:&lt;br/&gt;\((1 - \frac{3}{2})y + (1 + \frac{1}{2})z + (-1 - 2) = 0\)&lt;br/&gt;\(-\frac{1}{2}y + \frac{3}{2}z - 3 = 0\).&lt;br/&gt;Multiplying both sides by \(-2\):&lt;br/&gt;\(y - 3z + 6 = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The equation \(y - 3z + 6 = 0\) has no \(x\) term, so it is parallel to the \(x\)-axis, and it equals \(-2P_1 + P_2 = 0\), confirming it passes through the intersection of \(P_1\) and \(P_2\). Thus, the required plane is \(y - 3z + 6 = 0\).&lt;/p&gt;
+    &lt;hr/&gt;&lt;p&gt;সমতল দুটি \(P_1=x+y+z-1=0\) এবং \(P_2=2x+3y-z+4=0\)। তাদের ছেদরেখাগামী সমতল \(P_1+\lambda P_2=0\)। \(x\)-অক্ষের সমান্তরাল হলে \(x\)-এর সহগ \(1+2\lambda=0\), অর্থাৎ \(\lambda=-1/2\)। বসিয়ে পাই \(y-3z+6=0\); এতে \(x\) নেই এবং এটি \(-2P_1+P_2=0\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(y + 3z + 6 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(y + 3z - 6 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(y - 3z + 6 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(y - 3z - 6 = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag><tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q19 - Intersection point of line and plane</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The line \(x - 2y + 4z + 4 = 0\), \(x + y + z - 8 = 0\) intersect the plane \(x - y + 2z + 1 = 0\) at the point&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(x-2y+4z+4=0\), \(x+y+z-8=0\) দ্বারা নির্দিষ্ট সরলরেখাটি \(x-y+2z+1=0\) তলকে কোন বিন্দুতে ছেদ করে?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The line is defined as the intersection of two planes \(x - 2y + 4z + 4 = 0\) and \(x + y + z - 8 = 0\). It intersects a third plane \(x - y + 2z + 1 = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The point of intersection \((x, y, z)\) must satisfy all three linear equations simultaneously.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We solve the system of three linear equations in three variables using elimination.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The three equations are:&lt;br/&gt;(1) \(x - 2y + 4z = -4\)&lt;br/&gt;(2) \(x + y + z = 8\)&lt;br/&gt;(3) \(x - y + 2z = -1\)&lt;br/&gt;Adding equations (2) and (3) to eliminate \(y\):&lt;br/&gt;\(2x + 3z = 7\) ... (4)&lt;br/&gt;Multiplying equation (2) by \(2\) and adding to equation (1):&lt;br/&gt;\((2x + 2y + 2z) + (x - 2y + 4z) = 16 - 4\)&lt;br/&gt;\(3x + 6z = 12 \implies x + 2z = 4 \implies x = 4 - 2z\) ... (5)&lt;br/&gt;Substituting \(x = 4 - 2z\) into equation (4):&lt;br/&gt;\(2(4 - 2z) + 3z = 7 \implies 8 - z = 7 \implies z = 1\).&lt;br/&gt;Then from equation (5):&lt;br/&gt;\(x = 4 - 2(1) = 2\).&lt;br/&gt;Substituting \(x = 2\) and \(z = 1\) into equation (2):&lt;br/&gt;\(2 + y + 1 = 8 \implies y = 5\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \((2, 5, 1)\) in all three equations:&lt;br/&gt;\(2 - 2(5) + 4(1) + 4 = 2 - 10 + 4 + 4 = 0\);&lt;br/&gt;\(2 + 5 + 1 - 8 = 0\);&lt;br/&gt;\(2 - 5 + 2(1) + 1 = 0\).&lt;br/&gt;Thus, the point of intersection is \((2, 5, 1)\).&lt;/p&gt;
+    &lt;hr/&gt;&lt;p&gt;ছেদবিন্দুতে \(x-2y+4z=-4\), \(x+y+z=8\), \(x-y+2z=-1\)। শেষ দুটি যোগে \(2x+3z=7\); প্রথমটির সঙ্গে দ্বিতীয়টির দ্বিগুণ যোগে \(x+2z=4\)। সমাধানে \(z=1,x=2,y=5\)। \((2,5,1)\) তিনটি সমতলের সমীকরণই পূরণ করে।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((-2, 5, 1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((2, -5, 1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((2, 5, -1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\((2, 5, 1)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag><tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q20 - Chord of ellipse subtending right angle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\(AB\) is a variable chord of the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\). If \(AB\) subtends a right angle at the origin \(O\), then \(\frac{1}{OA^2} + \frac{1}{OB^2}\) equals to&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(AB\), \(\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\) উপবৃত্তের একটি পরিবর্তনশীল জ্যা। \(AB\) মূলবিন্দু \(O\)-তে সমকোণ উৎপন্ন করলে \(\frac1{OA^2}+\frac1{OB^2}\)-এর মান কত?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(AB\) is a variable chord of the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) such that \(\angle AOB = 90^\circ\), where \(O(0, 0)\) is the origin.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Use polar coordinates centered at the origin \(O\). Let \(OA = r_1\) and \(OB = r_2\), and let \(OA\) make an angle \(\theta\) with the positive \(x\)-axis. Since \(OB \perp OA\), \(OB\) makes an angle \(\theta + \frac{\pi}{2}\) with the positive \(x\)-axis.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In polar form, \(x = r\cos\alpha\) and \(y = r\sin\alpha\). Since both \(A\) and \(B\) lie on the ellipse, their coordinates satisfy \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The coordinates of \(A\) are \((r_1\cos\theta, r_1\sin\theta)\). Substituting into the ellipse equation:&lt;br/&gt;\(\frac{r_1^2\cos^2\theta}{a^2} + \frac{r_1^2\sin^2\theta}{b^2} = 1 \implies \frac{1}{r_1^2} = \frac{\cos^2\theta}{a^2} + \frac{\sin^2\theta}{b^2}\).&lt;br/&gt;The coordinates of \(B\) are \(\left(r_2\cos\left(\theta + \frac{\pi}{2}\right), r_2\sin\left(\theta + \frac{\pi}{2}\right)\right) = (-r_2\sin\theta, r_2\cos\theta)\). Substituting into the ellipse equation:&lt;br/&gt;\(\frac{r_2^2\sin^2\theta}{a^2} + \frac{r_2^2\cos^2\theta}{b^2} = 1 \implies \frac{1}{r_2^2} = \frac{\sin^2\theta}{a^2} + \frac{\cos^2\theta}{b^2}\).&lt;br/&gt;Adding the two expressions:&lt;br/&gt;\(\frac{1}{OA^2} + \frac{1}{OB^2} = \frac{1}{r_1^2} + \frac{1}{r_2^2} = \frac{\cos^2\theta + \sin^2\theta}{a^2} + \frac{\sin^2\theta + \cos^2\theta}{b^2} = \frac{1}{a^2} + \frac{1}{b^2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the special case where \(OA\) is along the \(x\)-axis and \(OB\) is along the \(y\)-axis gives \(OA = a\) and \(OB = b\), so \(\frac{1}{OA^2} + \frac{1}{OB^2} = \frac{1}{a^2} + \frac{1}{b^2}\). Thus, the value is \(\frac{1}{a^2} + \frac{1}{b^2}\).&lt;/p&gt;
+    &lt;hr/&gt;&lt;p&gt;উপবৃত্তে \(OA=r_1\) ধনাত্মক \(x\)-অক্ষের সঙ্গে \(\theta\) কোণে এবং \(OB=r_2\) তার লম্ব। উপবৃত্তের সমীকরণে বসালে \(\displaystyle 1/r_1^2=\cos^2\theta/a^2+\sin^2\theta/b^2\) এবং \(\displaystyle 1/r_2^2=\sin^2\theta/a^2+\cos^2\theta/b^2\)। যোগ করলে \(\displaystyle 1/OA^2+1/OB^2=1/a^2+1/b^2\)। অক্ষ বরাবর \(OA=a,OB=b\) নিলেও একই ফল।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{1}{a^2} + \frac{1}{b^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{a^2} - \frac{1}{b^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a^2 + b^2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a^2 - b^2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag><tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q21 - Continuity of piecewise function at zero</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The values of \(a, b, c\) for which the function \(f(x) = \begin{cases} \frac{\sin(a+1)x + \sin x}{x}, &amp;amp; x &amp;lt; 0 \\ c, &amp;amp; x = 0 \\ \frac{(x+bx^2)^{1/2} - x^{1/2}}{bx^{1/2}}, &amp;amp; x &amp;gt; 0 \end{cases}\) is continuous at \(x = 0\), are&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(f(x)=\begin{cases}\frac{\sin(a+1)x+\sin x}{x},&amp;amp;x&amp;lt;0\\c,&amp;amp;x=0\\\frac{(x+bx^2)^{1/2}-x^{1/2}}{bx^{1/2}},&amp;amp;x&amp;gt;0\end{cases}\) অপেক্ষকটি \(x=0\)-এ অবিচ্ছিন্ন হওয়ার জন্য \(a,b,c\)-এর মানগুলি কী?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The piecewise function \(f(x)\) is defined for \(x &amp;lt; 0\), \(x = 0\), and \(x &amp;gt; 0\), and is given to be continuous at \(x = 0\). Notice that for \(x &amp;gt; 0\) to be well-defined in the denominator, \(b \neq 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x &amp;gt; 0\), \(x^{1/2} = \sqrt{x} &amp;gt; 0\), and \(b \in \mathbb{R} - \{0\}\) so that division by \(b\) is valid.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function \(f(x)\) is continuous at \(x = 0\) if and only if \(\lim_{x \to 0^-} f(x) = \lim_{x \to 0^+} f(x) = f(0)\). Also, \(\lim_{x \to 0} \frac{\sin(kx)}{x} = k\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Evaluating the left-hand limit:&lt;br/&gt;\(\lim_{x \to 0^-} f(x) = \lim_{x \to 0^-} \left(\frac{\sin(a+1)x}{x} + \frac{\sin x}{x}\right) = (a + 1) + 1 = a + 2\).&lt;br/&gt;Evaluating the right-hand limit:&lt;br/&gt;\(\lim_{x \to 0^+} f(x) = \lim_{x \to 0^+} \frac{(x + bx^2)^{1/2} - x^{1/2}}{bx^{1/2}} = \lim_{x \to 0^+} \frac{x^{1/2}(1 + bx)^{1/2} - x^{1/2}}{bx^{1/2}} = \lim_{x \to 0^+} \frac{\sqrt{1 + bx} - 1}{b} = \frac{\sqrt{1 + 0} - 1}{b} = 0\) (for any \(b \neq 0\)).&lt;br/&gt;The value of the function at \(x = 0\) is \(f(0) = c\).&lt;br/&gt;Equating the left-hand limit, right-hand limit, and \(f(0)\):&lt;br/&gt;\(a + 2 = 0 = c \implies a = -2, c = 0\), with \(b \in \mathbb{R} - \{0\}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(a = -2\), \(c = 0\), and any non-zero real \(b\), both one-sided limits equal \(0 = f(0)\). Thus, \(a = -2, b \in \mathbb{R} - \{0\}, c = 0\).&lt;/p&gt;
+    &lt;hr/&gt;&lt;p&gt;\(x=0\)-তে অবিচ্ছিন্নতার জন্য বাম সীমা, ডান সীমা ও \(f(0)=c\) সমান। বাম সীমা \(\lim_{x\to0^-}[\sin((a+1)x)/x+\sin x/x]=a+2\)। ডান দিকে \(b\ne0\) ধরে মূলের নিচে \(x\) বের করলে সীমা \(\displaystyle\lim_{x\to0^+}(\sqrt{1+bx}-1)/b=0\)। অতএব \(a+2=0=c\), অর্থাৎ \(a=-2,c=0\) এবং \(b\) যেকোনো অশূন্য বাস্তব সংখ্যা।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a = \frac{3}{2}, b = -\frac{3}{2}, c = \frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a = -\frac{3}{2}, c = \frac{3}{2}, b\) is arbitrary non-zero real number.&lt;/p&gt;&lt;p&gt;\(a=-\frac32\), \(c=\frac32\), এবং \(b\) যেকোনো অশূন্য বাস্তব সংখ্যা।&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a = -\frac{5}{2}, b = -\frac{3}{2}, c = \frac{3}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(a = -2, b \in \mathbb{R} - \{0\}, c = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag><tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q22 - Differentiability of polynomial in modulus</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f(x) = a_0 + a_1 |x| + a_2 |x|^2 + a_3 |x|^3\), where \(a_0, a_1, a_2, a_3\) are real constants. Then \(f(x)\) is differentiable at \(x = 0\)&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(f(x)=a_0+a_1|x|+a_2|x|^2+a_3|x|^3\), যেখানে \(a_0,a_1,a_2,a_3\) বাস্তব ধ্রুবক। \(f(x)\), \(x=0\)-এ অন্তরকলনযোগ্য&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(f(x) = a_0 + a_1 |x| + a_2 |x|^2 + a_3 |x|^3\), where \(a_0, a_1, a_2, a_3 \in \mathbb{R}\). We need the condition under which \(f(x)\) is differentiable at \(x = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x &amp;gt; 0\), \(|x| = x\), and for \(x &amp;lt; 0\), \(|x| = -x\). Note that \(f(0) = a_0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function \(f(x)\) is differentiable at \(x = 0\) if and only if the right-hand derivative \(f'(0^+) = \lim_{h \to 0^+} \frac{f(h) - f(0)}{h}\) and the left-hand derivative \(f'(0^-) = \lim_{h \to 0^-} \frac{f(h) - f(0)}{h}\) both exist finitely and are equal.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Computing the right-hand derivative at \(x = 0\):&lt;br/&gt;\(f'(0^+) = \lim_{h \to 0^+} \frac{(a_0 + a_1 h + a_2 h^2 + a_3 h^3) - a_0}{h} = \lim_{h \to 0^+} (a_1 + a_2 h + a_3 h^2) = a_1\).&lt;br/&gt;Computing the left-hand derivative at \(x = 0\):&lt;br/&gt;\(f'(0^-) = \lim_{h \to 0^-} \frac{(a_0 - a_1 h + a_2 h^2 - a_3 h^3) - a_0}{h} = \lim_{h \to 0^-} (-a_1 + a_2 h - a_3 h^2) = -a_1\).&lt;br/&gt;For differentiability at \(x = 0\), we require \(f'(0^+) = f'(0^-)\):&lt;br/&gt;\(a_1 = -a_1 \implies 2a_1 = 0 \implies a_1 = 0\).&lt;br/&gt;There is no restriction on \(a_0, a_2,\) or \(a_3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(|x|^2 = x^2\) and \(|x|^3\) are both differentiable at \(x = 0\) with derivative \(0\), only the \(|x|\) term can cause a sharp corner at \(x = 0\). Hence, \(f(x)\) is differentiable at \(x = 0\) only if \(a_1 = 0\).&lt;/p&gt;
+    &lt;hr/&gt;&lt;p&gt;\(f(x)=a_0+a_1|x|+a_2|x|^2+a_3|x|^3\), \(f(0)=a_0\)। অন্তরকলনের সংজ্ঞায় ডান দিকের অন্তরজ \(f'(0^+)=a_1\), বাম দিকের অন্তরজ \(f'(0^-)=-a_1\)। দুইটি সমান হওয়ার প্রয়োজন ও পর্যাপ্ত শর্ত \(a_1=0\); অন্য সহগগুলির উপর কোনো বিধিনিষেধ নেই। \(|x|^2\) এবং \(|x|^3\)-এর অন্তরজ শূন্যে শূন্য।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;whatever be \(a_0, a_1, a_2, a_3\).&lt;/p&gt;&lt;p&gt;\(a_0,a_1,a_2,a_3\)-এর যেকোনো মানে।&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;for no values of \(a_0, a_1, a_2, a_3\).&lt;/p&gt;&lt;p&gt;\(a_0,a_1,a_2,a_3\)-এর কোনো মানের জন্য নয়।&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;only if \(a_1 = 0\)&lt;/p&gt;&lt;p&gt;শুধুমাত্র \(a_1=0\) হলে।&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;only if \(a_1 = 0, a_3 = 0\)&lt;/p&gt;&lt;p&gt;শুধুমাত্র \(a_1=0\) ও \(a_3=0\) হলে।&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag><tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q23 - Second order derivative differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(y = e^{\tan^{-1} x}\) then&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(y=e^{\tan^{-1}x}\) হলে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the function \(y = e^{\tan^{-1} x}\), where \(y_1 = \frac{dy}{dx}\) and \(y_2 = \frac{d^2y}{dx^2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(y\) is twice differentiable for all \(x \in \mathbb{R}\) since \(\tan^{-1} x\) and the exponential function are smooth everywhere.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the chain rule, \(\frac{d}{dx}\left(e^{u(x)}\right) = e^{u(x)} u'(x)\), and \(\frac{d}{dx}(\tan^{-1} x) = \frac{1}{1 + x^2}\). Also apply the product rule for the second differentiation.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiating \(y = e^{\tan^{-1} x}\) with respect to \(x\):&lt;br/&gt;\(y_1 = e^{\tan^{-1} x} \cdot \frac{1}{1 + x^2} = \frac{y}{1 + x^2}\).&lt;br/&gt;Multiplying both sides by \((1 + x^2)\):&lt;br/&gt;\((1 + x^2)y_1 = y\).&lt;br/&gt;Differentiating both sides again with respect to \(x\):&lt;br/&gt;\((1 + x^2)y_2 + (2x)y_1 = y_1\)&lt;br/&gt;\((1 + x^2)y_2 + (2x - 1)y_1 = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), \(y(0) = 1\), \(y_1(0) = 1\), and \(y_2(0) = 1\), which gives \((1 + 0)(1) + (0 - 1)(1) = 0\). Thus, \((1 + x^2)y_2 + (2x - 1)y_1 = 0\).&lt;/p&gt;
+    &lt;hr/&gt;&lt;p&gt;\(y=e^{\tan^{-1}x}\) হলে চেইন সূত্রে \(y_1=y/(1+x^2)\), অর্থাৎ \((1+x^2)y_1=y\)। আবার অন্তরকলন করে \((1+x^2)y_2+2xy_1=y_1\), সুতরাং \((1+x^2)y_2+(2x-1)y_1=0\)। \(x=0\)-তে \(y=y_1=y_2=1\), যা সম্পর্কটি যাচাই করে।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\((1 + x^2)y_2 + (2x - 1)y_1 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((1 + x^2)y_2 + 2xy = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((1 - x^2)y_2 - y_1 = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((1 + x^2)y_2 + 3xy_1 + 4y = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag><tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_Q24 - Domain of logarithmic square root function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Domain of \(y = \sqrt{\log_{10} \frac{3x - x^2}{2}}\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(y=\sqrt{\log_{10}\frac{3x-x^2}{2}}\)-এর সংজ্ঞাক্ষেত্র হল&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the real domain of the function \(y = \sqrt{\log_{10} \frac{3x - x^2}{2}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(y\) to be a real-valued function, the expression inside the square root must be non-negative, and the argument of the logarithm must be strictly positive.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since the base of the logarithm is \(10 &amp;gt; 1\), \(\log_{10} u \ge 0 \iff u \ge 10^0 = 1\). Note that \(u \ge 1\) automatically ensures \(u &amp;gt; 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the square root condition:&lt;br/&gt;\(\log_{10} \left(\frac{3x - x^2}{2}\right) \ge 0\)&lt;br/&gt;\(\frac{3x - x^2}{2} \ge 10^0 = 1\)&lt;br/&gt;\(3x - x^2 \ge 2\)&lt;br/&gt;\(x^2 - 3x + 2 \le 0\)&lt;br/&gt;\((x - 1)(x - 2) \le 0\)&lt;br/&gt;Solving this quadratic inequality gives \(1 \le x \le 2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x \in [1, 2]\), \(\frac{3x - x^2}{2} \ge 1 &amp;gt; 0\), so the logarithm is well-defined and non-negative. At \(x = 1\) and \(x = 2\), \(\log_{10}(1) = 0\), so \(y = 0\). Thus, the domain is \(1 \leq x \leq 2\).&lt;/p&gt;
+    &lt;hr/&gt;&lt;p&gt;\(y=\sqrt{\log_{10}((3x-x^2)/2)}\) বাস্তব হতে বর্গমূলের ভিতরের রাশি অঋণাত্মক হতে হবে। ভিত্তি \(10&amp;gt;1\), তাই \(\log_{10}u\ge0\iff u\ge1\)। সুতরাং \((3x-x^2)/2\ge1\), অর্থাৎ \((x-1)(x-2)\le0\)। সংজ্ঞাক্ষেত্র \([1,2]\); দুই প্রান্তে লগারিদমের মান এবং \(y\) শূন্য।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x &amp;lt; 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2 &amp;lt; x\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(1 \leq x \leq 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2 &amp;lt; x &amp;lt; 3\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag><tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+</quiz>

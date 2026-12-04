@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q01 - Electric flux through five faces of cube</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider a region in free space bounded by the surfaces of an imaginary cube having sides of length 'a' as shown in the diagram. A charge +Q is placed at the centre 'O' of the cube. P is such a point outside the cube that the line OP perpendicularly intersects the surface ABCD at R and also \(OR = RP = a/2\). A charge +Q is placed at point P also. What is the total electric flux through the five faces of the cube other than ABCD ?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Imaginary cube with charge +Q at centre O and charge +Q at outside point P" /></p><hr/><p>শূন্য স্থানে 'a' দৈর্ঘ্যের বাহুবিশিষ্ট একটি কাল্পনিক ঘনকের পৃষ্ঠতল দ্বারা আবদ্ধ অঞ্চল কল্পনা করো। চিত্রানুযায়ী, ওই ঘনকের কেন্দ্র 'O'-তে +Q আধান রাখা আছে। ঘনকের বাইরে P এমন একটি বিন্দু যে OP রেখা ঘনকের ABCD পৃষ্ঠকে R বিন্দুতে ছেদ করে এবং \(OR = RP = a/2\)। P বিন্দুতেও একটি +Q আধান রাখা আছে। ঘনকের ABCD পৃষ্ঠ ছাড়া অন্য পাঁচটি পৃষ্ঠ হতে নির্গত মোট বৈদ্যুত ফ্লাক্স-এর পরিমাণ কত?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An imaginary cube of side length \(a\) is in free space. A charge \(+Q\) is placed at the centre \(O\) of the cube. Another charge \(+Q\) is placed at a point \(P\) outside the cube such that the line \(OP\) perpendicularly intersects the face \(ABCD\) at its centre \(R\), with \(OR = RP = \frac{a}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Outward electric flux from the closed surface of the cube is taken as positive, and inward electric flux is taken as negative. The medium is free space with electric permittivity \(\epsilon_0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law, the total outward electric flux through any closed surface is \(\Phi = \frac{q_{\text{enc}}}{\epsilon_0}\), where \(q_{\text{enc}}\) is the net charge enclosed inside the surface. By the principle of superposition, the total flux is the sum of the fluxes due to each charge individually.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, consider the charge \(+Q\) at the centre \(O\) of the cube. By Gauss's law, the total outward flux through all 6 faces of the cube is \(\frac{Q}{\epsilon_0}\). Since \(O\) is symmetrically located at the centre, the flux through each of the 6 faces is equal, i.e., \(\frac{Q}{6\epsilon_0}\). Hence, the outward flux through the 5 faces other than \(ABCD\) due to the charge at \(O\) is:<br/>\[\Phi_1 = \frac{5Q}{6\epsilon_0}\]<br/>Next, consider the charge \(+Q\) at point \(P\) outside the cube. Since \(P\) lies outside the closed cube, the net enclosed charge due to \(P\) is zero, so the total outward flux through all 6 faces due to \(P\) is zero:<br/>\[\Phi_{ABCD, P} + \Phi_{5\text{ faces}, P} = 0 \implies \Phi_{5\text{ faces}, P} = -\Phi_{ABCD, P}\]<br/>Because \(P\) is at a perpendicular distance \(\frac{a}{2}\) from the centre \(R\) of face \(ABCD\), it is symmetrically positioned with respect to face \(ABCD\) just like \(O\) is, except on the outside. Thus, the magnitude of flux passing through \(ABCD\) due to \(P\) is \(\frac{Q}{6\epsilon_0}\), and since the electric field lines from \(+Q\) at \(P\) enter the cube through \(ABCD\), the outward flux through \(ABCD\) due to \(P\) is \(\Phi_{ABCD, P} = -\frac{Q}{6\epsilon_0}\). Therefore, the outward flux through the remaining 5 faces due to \(P\) is:<br/>\[\Phi_{5\text{ faces}, P} = -\left(-\frac{Q}{6\epsilon_0}\right) = +\frac{Q}{6\epsilon_0}\]<br/>Adding the contributions from both charges:<br/>\[\Phi_{\text{total}} = \Phi_1 + \Phi_{5\text{ faces}, P} = \frac{5Q}{6\epsilon_0} + \frac{Q}{6\epsilon_0} = \frac{Q}{\epsilon_0}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both contributions to the outward flux through the five faces are positive and have dimensions of electric flux \(\frac{Q}{\epsilon_0}\). Thus, the total electric flux through the five faces of the cube other than \(ABCD\) is \(\frac{Q}{\epsilon_0}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>শূন্যস্থানে \(a\) বাহুবিশিষ্ট একটি কাল্পনিক ঘনক অবস্থিত। ঘনকের কেন্দ্র \(O\)-তে একটি \(+Q\) আধান রাখা আছে। ঘনকের বাইরে \(P\) বিন্দুতে আরেকটি \(+Q\) আধান রাখা আছে যেখানে \(OP\) রেখা \(ABCD\) তলকে লম্বভাবে \(R\) বিন্দুতে ছেদ করে এবং \(OR = RP = \frac{a}{2}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ঘনকের বদ্ধ পৃষ্ঠ থেকে বহির্মুখী তড়িৎ ফ্লাক্সকে ধনাত্মক এবং অন্তর্মুখী ফ্লাক্সকে ঋণাত্মক ধরা হয়েছে। মাধ্যমটি শূন্যস্থান যার তড়িৎ-ভেদ্যতা \(\epsilon_0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>গাউসের সূত্রানুসারে, কোনো বদ্ধ তলের মধ্য দিয়ে অতিক্রান্ত মোট বহির্মুখী তড়িৎ ফ্লাক্স \(\Phi = \frac{q_{\text{enc}}}{\epsilon_0}\), যেখানে \(q_{\text{enc}}\) হলো তলটির অভ্যন্তরে আবদ্ধ মোট আধান। উপরিপাতন নীতি অনুসারে, মোট ফ্লাক্স হলো প্রতিটি আধানের জন্য পৃথকভাবে উৎপন্ন ফ্লাক্সের যোগফল।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে, ঘনকের কেন্দ্র \(O\)-তে থাকা \(+Q\) আধানের কথা বিবেচনা করা যাক। গাউসের সূত্রানুসারে, ঘনকের ৬টি তল দিয়ে নির্গত মোট ফ্লাক্স \(\frac{Q}{\epsilon_0}\)। প্রতিসাম্যের কারণে প্রতিটি তল দিয়ে নির্গত ফ্লাক্স সমান, অর্থাৎ \(\frac{Q}{6\epsilon_0}\)। সুতরাং, \(O\) বিন্দুস্থ আধানের জন্য \(ABCD\) ছাড়া বাকি ৫টি তল দিয়ে নির্গত বহির্মুখী ফ্লাক্স:<br/>\[\Phi_1 = \frac{5Q}{6\epsilon_0}\]<br/>এবার, ঘনকের বাইরে \(P\) বিন্দুতে থাকা \(+Q\) আধানের কথা ধরা যাক। যেহেতু \(P\) বিন্দু ঘনকের বাইরে অবস্থিত, তাই ঘনকের অভ্যন্তরে এর জন্য কোনো আবদ্ধ আধান নেই এবং ৬টি তল দিয়ে মোট ফ্লাক্স শূন্য:<br/>\[\Phi_{ABCD, P} + \Phi_{5\text{ faces}, P} = 0 \implies \Phi_{5\text{ faces}, P} = -\Phi_{ABCD, P}\]<br/>\(ABCD\) তলের কেন্দ্র \(R\) থেকে \(P\) বিন্দুর লম্ব দূরত্ব \(\frac{a}{2}\), যা \(O\) বিন্দুর দূরত্বের সমান কিন্তু বিপরীত দিকে। তাই \(P\) আধানের জন্য \(ABCD\) তলের মধ্য দিয়ে অতিক্রান্ত ফ্লাক্সের মানও \(\frac{Q}{6\epsilon_0}\) হবে। যেহেতু বলরেখাগুলো \(ABCD\) তল দিয়ে ঘনকের ভেতরে প্রবেশ করে, তাই \(ABCD\) তল দিয়ে বহির্মুখী ফ্লাক্স \(\Phi_{ABCD, P} = -\frac{Q}{6\epsilon_0}\)। অতএব, বাকি ৫টি তল দিয়ে বহির্মুখী ফ্লাক্স:<br/>\[\Phi_{5\text{ faces}, P} = -\left(-\frac{Q}{6\epsilon_0}\right) = +\frac{Q}{6\epsilon_0}\]<br/>উভয় আধানের জন্য মোট ফ্লাক্স যোগ করে পাই:<br/>\[\Phi_{\text{total}} = \Phi_1 + \Phi_{5\text{ faces}, P} = \frac{5Q}{6\epsilon_0} + \frac{Q}{6\epsilon_0} = \frac{Q}{\epsilon_0}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উভয় অবদানই ধনাত্মক এবং ফ্লাক্সের মাত্রার সাথে সামঞ্জস্যপূর্ণ। সুতরাং, \(ABCD\) পৃষ্ঠ ছাড়া অন্য পাঁচটি পৃষ্ঠ দিয়ে নির্গত মোট বৈদ্যুতিক ফ্লাক্স \(\frac{Q}{\epsilon_0}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{Q}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5Q}{6\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{10Q}{6\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>zero</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q02 - Maximum electric field at regular hexagon centre</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Four equal charges of value +Q are placed at any four vertices of a regular hexagon of side 'a'. By suitably choosing the vertices, what can be the maximum possible magnitude of electric field at the centre of the hexagon?</p><hr/><p>'a' দৈর্ঘ্যের বাহু সম্পন্ন একটি সুষম ষড়ভুজের যে কোনো চার কোণে চারটি +Q আধান রাখা হ'ল। ওই চারটি কোণ ঠিক মতো পছন্দ করে ষড়ভুজের কেন্দ্রে সর্বাধিক কত তড়িৎক্ষেত্র পাওয়া যেতে পারে?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A regular hexagon has side length \(a\). Four equal positive charges, each of magnitude \(+Q\), are placed at any four of its six vertices.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In a regular hexagon, the distance from the centre to each vertex is equal to the side length \(a\). The electric field due to a positive charge \(+Q\) points radially away from the charge.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnitude of the electric field at distance \(a\) from a point charge \(+Q\) is \(E_0 = \frac{Q}{4\pi\epsilon_0 a^2}\). The net electric field at the centre is the vector sum of the electric fields due to the four charges. Two equal charges at opposite vertices produce equal and opposite electric fields at the centre, which cancel each other.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The six vertices of the regular hexagon form 3 pairs of diametrically opposite vertices, with adjacent vertices separated by an angle of \(60^\circ\) around the centre. When four vertices are occupied by charges \(+Q\) and two vertices are left empty, there are three possible arrangements:<br/>1. Two opposite vertices are left empty: The remaining four vertices form two pairs of opposite vertices, so their electric fields cancel completely, giving \(E_{\text{net}} = 0\).<br/>2. Two vertices separated by \(120^\circ\) (next-to-adjacent) are left empty: One pair of opposite vertices is occupied (which cancels out), and the remaining two occupied vertices are at \(120^\circ\) to each other. Their resultant magnitude is \(\sqrt{E_0^2 + E_0^2 + 2E_0^2\cos 120^\circ} = E_0\).<br/>3. Two adjacent vertices are left empty: One pair of opposite vertices is occupied (which cancels out), and the remaining two occupied vertices are adjacent to each other, separated by \(60^\circ\). The resultant electric field due to these two charges has magnitude:<br/>\[E_{\text{max}} = \sqrt{E_0^2 + E_0^2 + 2E_0^2\cos 60^\circ} = \sqrt{2E_0^2 + 2E_0^2\left(\frac{1}{2}\right)} = \sqrt{3}E_0 = \frac{\sqrt{3}Q}{4\pi\epsilon_0 a^2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Among all possible choices of four vertices, placing charges on four consecutive vertices leaves two adjacent vertices empty and maximizes the resultant field. Thus, the maximum possible magnitude of the electric field at the centre is \(\frac{\sqrt{3}Q}{4\pi\epsilon_0 a^2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি সুষম ষড়ভুজের প্রতিটি বাহুর দৈর্ঘ্য \(a\)। এর ছয়টি শীর্ষবিন্দুর যে কোনো চারটিতে চারটি সমান ধনাত্মক আধান \(+Q\) রাখা হয়েছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সুষম ষড়ভুজের কেন্দ্র থেকে প্রতিটি শীর্ষবিন্দুর দূরত্ব বাহুর দৈর্ঘ্য \(a\)-এর সমান। ধনাত্মক আধান \(+Q\)-এর জন্য তড়িৎক্ষেত্র আধান থেকে বাইরের দিকে ক্রিয়া করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(a\) দূরত্বে থাকা একটি বিন্দু আধান \(+Q\)-এর জন্য তড়িৎক্ষেত্রের প্রাবল্য \(E_0 = \frac{Q}{4\pi\epsilon_0 a^2}\)। কেন্দ্রে লব্ধি তড়িৎক্ষেত্র হলো চারটি আধানের জন্য উৎপন্ন তড়িৎক্ষেত্রের ভেক্টর যোগফল। বিপরীত শীর্ষবিন্দুতে থাকা দুটি সমান আধান কেন্দ্রে পরস্পর বিপরীতমুখী ও সমান তড়িৎক্ষেত্র সৃষ্টি করে, যা একে অপরকে প্রশমিত করে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সুষম ষড়ভুজের ছয়টি শীর্ষবিন্দু ৩টি বিপরীত জোড়া গঠন করে এবং পাশাপাশি দুটি শীর্ষবিন্দু কেন্দ্রে \(60^\circ\) কোণ উৎপন্ন করে। চারটি শীর্ষবিন্দুতে আধান রাখলে দুটি শীর্ষবিন্দু ফাঁকা থাকে, যার তিনটি বিন্যাস সম্ভব:<br/>১. দুটি বিপরীত শীর্ষবিন্দু ফাঁকা থাকলে: বাকি চারটি শীর্ষবিন্দু দুটি বিপরীত জোড়া গঠন করে এবং তাদের তড়িৎক্ষেত্র সম্পূর্ণরূপে প্রশমিত হয়ে \(E_{\text{net}} = 0\) হয়।<br/>২. \(120^\circ\) ব্যবধানে থাকা দুটি শীর্ষবিন্দু ফাঁকা থাকলে: একটি বিপরীত জোড়া প্রশমিত হয় এবং বাকি দুটি আধান \(120^\circ\) কোণে থাকে, ফলে লব্ধি ক্ষেত্র হয় \(E_0\)।<br/>৩. পাশাপাশি দুটি শীর্ষবিন্দু ফাঁকা থাকলে (অর্থাৎ পরপর চারটি শীর্ষবিন্দুতে আধান থাকলে): একটি বিপরীত জোড়া প্রশমিত হয় এবং বাকি দুটি আধান পাশাপাশি থাকায় কেন্দ্রে \(60^\circ\) কোণে তড়িৎক্ষেত্র সৃষ্টি করে। এদের লব্ধির মান:<br/>\[E_{\text{max}} = \sqrt{E_0^2 + E_0^2 + 2E_0^2\cos 60^\circ} = \sqrt{2E_0^2 + 2E_0^2\left(\frac{1}{2}\right)} = \sqrt{3}E_0 = \frac{\sqrt{3}Q}{4\pi\epsilon_0 a^2}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সম্ভাব্য সকল বিন্যাসের মধ্যে পাশাপাশি চারটি শীর্ষবিন্দুতে আধান রাখলে কেন্দ্রে সর্বাধিক তড়িৎক্ষেত্র পাওয়া যায়। সুতরাং, নির্ণেয় সর্বাধিক তড়িৎক্ষেত্রের মান \(\frac{\sqrt{3}Q}{4\pi\epsilon_0 a^2}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{Q}{4\pi\epsilon_0 a^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{2}Q}{4\pi\epsilon_0 a^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}Q}{4\pi\epsilon_0 a^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2Q}{4\pi\epsilon_0 a^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q03 - Time period of proton in uniform magnetic field</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A proton of mass 'm' moving with a speed \(v\) (\(\ll c\), velocity of light in vacuum) completes a circular orbit in time 'T' in a uniform magnetic field. If the speed of the proton is increased to \(\sqrt{2}v\), what will be time needed to complete the circular orbit?</p><hr/><p>'m' ভরের একটি প্রোটন, একটি সুষম চৌম্বক ক্ষেত্রের মধ্যে \(v\) (\(\ll c\), শূন্য স্থানে আলোর বেগ) বেগে 'T' সময়ে একটি বৃত্তাকার পথ অতিক্রম করে। প্রোটনটির বেগ যদি \(\sqrt{2}v\) করা হয় তবে ওই পথ অতিক্রম করতে তার কত সময় লাগবে?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A proton of mass \(m\) and charge \(e\) moves with non-relativistic speed \(v \ll c\) in a uniform magnetic field \(B\), completing a circular orbit in time \(T\). Its speed is then increased to \(\sqrt{2}v\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(v \ll c\), relativistic mass variation is negligible and the mass \(m\) remains constant. The motion is perpendicular to the uniform magnetic field \(B\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic Lorentz force provides the centripetal force for the circular orbit: \(qvB = \frac{mv^2}{r}\), which gives the radius \(r = \frac{mv}{qB}\). The time period \(T\) is the circumference divided by the speed: \(T = \frac{2\pi r}{v} = \frac{2\pi m}{qB}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the formula \(T = \frac{2\pi m}{qB}\), we see that the time period of revolution depends only on the mass \(m\), charge \(q\), and magnetic field \(B\). It is completely independent of the speed \(v\) of the particle (when speed increases to \(\sqrt{2}v\), the radius also increases by \(\sqrt{2}\), keeping the ratio \(\frac{r}{v}\) constant). Therefore, the new time period \(T'\) is equal to \(T\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because \(v \ll c\), \(m\) is constant, and \(T' = T\) is dimensionally and physically consistent. The time needed to complete the circular orbit remains \(T\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(m\) ভর ও \(e\) আধানবিশিষ্ট একটি প্রোটন একটি সুষম চৌম্বক ক্ষেত্র \(B\)-এর মধ্যে \(v \ll c\) বেগে \(T\) সময়ে একটি বৃত্তাকার পথ অতিক্রম করে। প্রোটনটির বেগ বাড়িয়ে \(\sqrt{2}v\) করা হলো।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(v \ll c\), তাই আপেক্ষিকতাবাদী ভর পরিবর্তন নগণ্য এবং ভর \(m\) ধ্রুবক থাকে। গতিপথটি সুষম চৌম্বক ক্ষেত্র \(B\)-এর সাথে লম্বভাবে অবস্থিত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>চৌম্বক লরেঞ্জ বল বৃত্তাকার গতির জন্য প্রয়োজনীয় অভিকেন্দ্র বল জোগান দেয়: \(qvB = \frac{mv^2}{r}\), যেখান থেকে ব্যাসার্ধ \(r = \frac{mv}{qB}\)। পর্যায়কাল \(T\) হলো পরিধি ও বেগের অনুপাত: \(T = \frac{2\pi r}{v} = \frac{2\pi m}{qB}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(T = \frac{2\pi m}{qB}\) সমীকরণ থেকে দেখা যায় যে, পর্যায়কাল কেবল কণার ভর \(m\), আধান \(q\) এবং চৌম্বক ক্ষেত্র \(B\)-এর ওপর নির্ভর করে; এটি কণার বেগ \(v\)-এর ওপর নির্ভরশীল নয়। বেগ \(\sqrt{2}v\) হলে বৃত্তাকার পথের ব্যাসার্ধও \(\sqrt{2}\) গুণ বৃদ্ধি পায়, ফলে \(\frac{r}{v}\) অনুপাতটি অপরিবর্তিত থাকে। অতএব, নতুন পর্যায়কাল \(T' = T\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(v \ll c\) হওয়ায় \(m\) ধ্রুবক থাকে, তাই বৃত্তাকার পথ অতিক্রম করতে প্রয়োজনীয় সময় অপরিবর্তিত থাকবে এবং তা \(T\) হবে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{2} T\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(T\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{T}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{T}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q04 - Magnetic field plot for hollow cylinder</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A uniform current is flowing along the length of an infinite, straight, thin, hollow cylinder of radius 'R'. The magnetic field 'B' produced at a perpendicular distance 'd' from the axis of the cylinder is plotted in a graph. Which of the following figures looks like the plot?</p><hr/><p>অসীম দৈর্ঘ্যের এবং 'R' ব্যাসার্ধের একটি সোজা, পাতলা, ফাঁপা বেলনের দৈর্ঘ্য বরাবর একটি সুষম স্থির তড়িৎ প্রবাহ হচ্ছে। বেলনের অক্ষ থেকে 'd' লম্ব-দূরত্বে উৎপন্ন চৌম্বকক্ষেত্র 'B'-এর মান লেখচিত্রের সাহায্যে দেখানো হ'লে সেটি নীচের কোনটির মতো হবে?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An infinite, straight, thin, hollow cylinder of radius \(R\) carries a uniform steady current \(I\) along its length. We need to determine the variation of the magnetic field magnitude \(B\) as a function of perpendicular distance \(d\) from the axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By cylindrical symmetry, the magnetic field lines are concentric circles around the axis of the cylinder, and \(B\) has the same magnitude at all points at a given perpendicular distance \(d\) from the axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Ampere's circuital law, \(\oint \vec{B} \cdot d\vec{l} = \mu_0 I_{\text{enc}}\), where \(I_{\text{enc}}\) is the net current enclosed by the Amperian loop.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Consider a circular Amperian loop of radius \(d\) concentric with the cylinder's axis:<br/>1. Inside the hollow cylinder (\(d &lt; R\)): Since the current flows only along the thin cylindrical surface at radius \(R\), the enclosed current is \(I_{\text{enc}} = 0\). Therefore:<br/>\[B(2\pi d) = \mu_0 (0) \implies B = 0 \quad \text{for } d &lt; R\]<br/>2. Outside the cylinder (\(d &gt; R\)): The Amperian loop encloses the entire current \(I\) flowing along the cylinder. Therefore:<br/>\[B(2\pi d) = \mu_0 I \implies B = \frac{\mu_0 I}{2\pi d} \quad \text{for } d &gt; R\]<br/>Thus, \(B = 0\) for \(0 \le d &lt; R\), jumps discontinuously to \(\frac{\mu_0 I}{2\pi R}\) at \(d = R\), and then decreases hyperbolically as \(\frac{1}{d}\) for \(d &gt; R\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>As \(d \to \infty\), \(B \to 0\), which matches the hyperbolic decay \(B \propto \frac{1}{d}\). Hence, the correct graph shows \(B = 0\) from \(d = 0\) to \(d = R\), a vertical jump at \(d = R\), and a smooth decreasing curve proportional to \(\frac{1}{d}\) for \(d &gt; R\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>অসীম দৈর্ঘ্যের ও \(R\) ব্যাসার্ধের একটি সোজা, পাতলা, ফাঁপা বেলনের দৈর্ঘ্য বরাবর একটি সুষম স্থির তড়িৎ প্রবাহ \(I\) হচ্ছে। বেলনের অক্ষ থেকে \(d\) লম্ব-দূরত্বে চৌম্বকক্ষেত্র \(B\)-এর মান কীভাবে পরিবর্তিত হয় তা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>চোঙাকৃতি প্রতিসাম্যের কারণে চৌম্বক বলরেখাগুলো বেলনের অক্ষকে কেন্দ্র করে সমকেন্দ্রিক বৃত্তাকার হয় এবং অক্ষ থেকে নির্দিষ্ট \(d\) দূরত্বে \(B\)-এর মান সর্বত্র সমান থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অ্যাম্পিয়ারের বদ্ধপথ সূত্রানুসারে, \(\oint \vec{B} \cdot d\vec{l} = \mu_0 I_{\text{enc}}\), যেখানে \(I_{\text{enc}}\) হলো অ্যাম্পিয়ারীয় বদ্ধপথ দ্বারা আবদ্ধ মোট তড়িৎ প্রবাহ।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বেলনের অক্ষের সাথে সমকেন্দ্রিক \(d\) ব্যাসার্ধের একটি বৃত্তাকার অ্যাম্পিয়ারীয় পথ কল্পনা করা যাক:<br/>১. বেলনের ভেতরে (\(d &lt; R\)): যেহেতু তড়িৎ প্রবাহ কেবল \(R\) ব্যাসার্ধের পাতলা পৃষ্ঠ বরাবর হয়, তাই ভেতরের কোনো বদ্ধপথে আবদ্ধ তড়িৎ প্রবাহ \(I_{\text{enc}} = 0\)। সুতরাং:<br/>\[B(2\pi d) = \mu_0 (0) \implies B = 0 \quad (d &lt; R)\] <br/>২. বেলনের বাইরে (\(d &gt; R\)): অ্যাম্পিয়ারীয় পথটি সম্পূর্ণ তড়িৎ প্রবাহ \(I\)-কে আবদ্ধ করে। সুতরাং:<br/>\[B(2\pi d) = \mu_0 I \implies B = \frac{\mu_0 I}{2\pi d} \quad (d &gt; R)\]<br/>অর্থাৎ, \(0 \le d &lt; R\) অঞ্চলে \(B = 0\), \(d = R\) বিন্দুতে \(B\)-এর মান হঠাৎ বেড়ে \(\frac{\mu_0 I}{2\pi R}\) হয় এবং \(d &gt; R\) অঞ্চলে \(\frac{1}{d}\) অনুযায়ী অধিবৃত্তাকারভাবে হ্রাস পায়।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(d \to \infty\) হলে \(B \to 0\) হয়, যা \(B \propto \frac{1}{d}\) সম্পর্কের সাথে সামঞ্জস্যপূর্ণ। সুতরাং, সঠিক লেখচিত্রটি \(d = 0\) থেকে \(d = R\) পর্যন্ত শূন্য মান, \(d = R\)-এ উল্লম্ব লাফ এবং \(d &gt; R\)-এর জন্য \(\frac{1}{d}\) অনুপাতে ক্রমহ্রাসমান বক্ররেখা প্রদর্শন করে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Graph showing B increasing linearly for d less than R and decreasing as 1/d for d greater than R" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Graph showing constant non-zero B for d less than R and decreasing as 1/d for d greater than R" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Graph showing B equals zero for d less than R, jumping at d equals R, and decreasing as 1/d for d greater than R" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Graph showing B equals zero for d less than R and constant non-zero for d greater than R" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_CATEGORYI_Q05 - Magnetic field at centre of circular loop</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A circular loop of radius 'r' of conducting wire connected with a voltage source of zero internal resistance produces a magnetic field 'B' at its centre. If instead, a circular loop of radius '2r', made of same material, having the same cross section is connected to the same voltage source, what will be the magnetic field at its centre?</p><hr/><p>পরিবাহী তার দিয়ে তৈরী 'r' ব্যাসার্ধের একটি বৃত্তাকার লুপ-কে আভ্যন্তরীণ-রোধবিহীন একটি বিভব উৎসের সঙ্গে যুক্ত করা হ'লে লুপটির কেন্দ্রে 'B' চৌম্বক ক্ষেত্র সৃষ্টি হয়। যদি তার পরিবর্তে একই রকম উপাদানের, সমান প্রচ্ছদের, '2r' ব্যাসার্ধের একটি লুপ ওই উৎসের সঙ্গে যুক্ত করা হত, তবে তার কেন্দ্রে কত চৌম্বক ক্ষেত্র সৃষ্টি হত?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>First circular loop has radius \(r_1 = r\) and produces magnetic field \(B_1 = B\) at its centre when connected to an ideal voltage source (zero internal resistance) of emf \(V\). Second circular loop has radius \(r_2 = 2r\), is made of the same material (same resistivity \(\rho\)), has the same cross-sectional area \(A\), and is connected to the same voltage source \(V\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The voltage source maintains a constant potential difference \(V\) across the loop because its internal resistance is zero. The wire obeys Ohm's law, and the leads connecting the loop to the source have negligible resistance and magnetic contribution.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Resistance of a wire of length \(L\) and cross-sectional area \(A\): \(R = \rho \frac{L}{A}\).<br/>2. Current from Ohm's law: \(I = \frac{V}{R}\).<br/>3. Magnetic field at the centre of a circular current-carrying loop of radius \(r\): \(B = \frac{\mu_0 I}{2r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the first loop of radius \(r_1 = r\), the circumference is \(L_1 = 2\pi r\), so its resistance is:<br/>\[R_1 = \rho \frac{2\pi r}{A}\]<br/>The current in the first loop is \(I_1 = \frac{V}{R_1}\), and the magnetic field at its centre is:<br/>\[B = \frac{\mu_0 I_1}{2r}\]<br/>For the second loop of radius \(r_2 = 2r\), the circumference is \(L_2 = 2\pi(2r) = 4\pi r = 2L_1\). Since \(\rho\) and \(A\) are unchanged, its resistance is:<br/>\[R_2 = \rho \frac{4\pi r}{A} = 2R_1\]<br/>Connected to the same voltage source \(V\), the current in the second loop becomes:<br/>\[I_2 = \frac{V}{R_2} = \frac{V}{2R_1} = \frac{I_1}{2}\]<br/>Substituting \(I_2\) and \(r_2\) into the magnetic field formula gives:<br/>\[B_2 = \frac{\mu_0 I_2}{2 r_2} = \frac{\mu_0 (I_1 / 2)}{2(2r)} = \frac{1}{4}\left(\frac{\mu_0 I_1}{2r}\right) = \frac{B}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Doubling the radius doubles the resistance (halving the current) and also doubles the distance from the wire to the centre (halving the field per unit current), giving an overall factor of \(\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}\). Thus, the magnetic field at the centre of the second loop is \(\frac{B}{4}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রথম বৃত্তাকার লুপের ব্যাসার্ধ \(r_1 = r\) এবং এটি অভ্যন্তরীণ রোধবিহীন \(V\) বিভব উৎসের সাথে যুক্ত থাকায় এর কেন্দ্রে \(B_1 = B\) চৌম্বক ক্ষেত্র উৎপন্ন হয়। দ্বিতীয় বৃত্তাকার লুপের ব্যাসার্ধ \(r_2 = 2r\), এটি একই উপাদানের (অর্থাৎ রোধাঙ্ক \(\rho\) সমান), সমান প্রস্থচ্ছেদের ক্ষেত্রফল \(A\) বিশিষ্ট এবং একই বিভব উৎস \(V\)-এর সাথে যুক্ত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>উৎসের অভ্যন্তরীণ রোধ শূন্য হওয়ায় লুপের দুই প্রান্তে বিভব পার্থক্য \(V\) ধ্রুবক থাকে। পরিবাহী তারটি ওহমের সূত্র মেনে চলে এবং সংযোগকারী তারের রোধ ও চৌম্বক ক্ষেত্রের অবদান নগণ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(L\) দৈর্ঘ্য ও \(A\) প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট তারের রোধ: \(R = \rho \frac{L}{A}\)।<br/>২. ওহমের সূত্র থেকে তড়িৎ প্রবাহ: \(I = \frac{V}{R}\)।<br/>৩. \(r\) ব্যাসার্ধের তড়িৎবাহী বৃত্তাকার লুপের কেন্দ্রে চৌম্বক ক্ষেত্র: \(B = \frac{\mu_0 I}{2r}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(r_1 = r\) ব্যাসার্ধের প্রথম লুপটির পরিধি \(L_1 = 2\pi r\), তাই এর রোধ:<br/>\[R_1 = \rho \frac{2\pi r}{A}\]<br/>প্রথম লুপে তড়িৎ প্রবাহ \(I_1 = \frac{V}{R_1}\) এবং কেন্দ্রে চৌম্বক ক্ষেত্র:<br/>\[B = \frac{\mu_0 I_1}{2r}\]<br/>\(r_2 = 2r\) ব্যাসার্ধের দ্বিতীয় লুপটির পরিধি \(L_2 = 2\pi(2r) = 4\pi r = 2L_1\)। যেহেতু \(\rho\) এবং \(A\) অপরিবর্তিত, তাই এর রোধ:<br/>\[R_2 = \rho \frac{4\pi r}{A} = 2R_1\]<br/>একই বিভব উৎস \(V\)-এর সাথে যুক্ত থাকায় দ্বিতীয় লুপে তড়িৎ প্রবাহ হবে:<br/>\[I_2 = \frac{V}{R_2} = \frac{V}{2R_1} = \frac{I_1}{2}\]<br/>চৌম্বক ক্ষেত্রের সূত্রে \(I_2\) ও \(r_2\)-এর মান বসিয়ে পাই:<br/>\[B_2 = \frac{\mu_0 I_2}{2 r_2} = \frac{\mu_0 (I_1 / 2)}{2(2r)} = \frac{1}{4}\left(\frac{\mu_0 I_1}{2r}\right) = \frac{B}{4}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>ব্যাসার্ধ দ্বিগুণ হলে রোধ দ্বিগুণ হয় (ফলে প্রবাহ অর্ধেক হয়) এবং তার থেকে কেন্দ্রের দূরত্বও দ্বিগুণ হয় (ফলে একক প্রবাহের জন্য ক্ষেত্র অর্ধেক হয়), যার সম্মিলিত প্রভাব \(\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}\)। সুতরাং, দ্বিতীয় লুপের কেন্দ্রে চৌম্বক ক্ষেত্রের মান \(\frac{B}{4}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{B}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{B}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(B\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

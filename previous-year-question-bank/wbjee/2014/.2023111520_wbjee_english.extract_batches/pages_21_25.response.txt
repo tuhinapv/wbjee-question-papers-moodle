@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q56 - Geometric figure of distinct complex roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the Argand plane, the distinct roots of \(1 + z + z^3 + z^4 = 0\) (\(z\) is a complex number) represent vertices of</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial equation \(1 + z + z^3 + z^4 = 0\), where \(z \in \mathbb{C}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We factor the polynomial to find all distinct roots in the Argand plane.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use algebraic factorization and polar representation of complex numbers \(z = r e^{i\theta}\). Three points on a circle of radius \(1\) centered at the origin form an equilateral triangle if their arguments are separated by \(\frac{2\pi}{3}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring by grouping:<br/>\[(1 + z) + z^3(1 + z) = 0 \implies (1 + z)(1 + z^3) = 0\]<br/>Using \(1 + z^3 = (1 + z)(1 - z + z^2)\):<br/>\[(1 + z)^2 (z^2 - z + 1) = 0\]<br/>Setting each factor to zero gives the distinct roots:<br/>1. From \(1 + z = 0\): \(z_1 = -1 = e^{i\pi}\).<br/>2. From \(z^2 - z + 1 = 0\): \(z = \frac{1 \pm \sqrt{1 - 4}}{2} = \frac{1 \pm i\sqrt{3}}{2}\), which are \(z_2 = e^{i\pi/3}\) and \(z_3 = e^{-i\pi/3}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All three distinct roots lie on the unit circle \(|z| = 1\) with arguments \(-\frac{\pi}{3}, \frac{\pi}{3}, \pi\), which are equally spaced by \(\frac{2\pi}{3}\). Therefore, they represent the vertices of an equilateral triangle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a square</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an equilateral triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a rhombus</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a rectangle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q57 - Cyclic trigonometric identity in a triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a \(\triangle ABC\), \(a, b, c\) are the sides of the triangle opposite to the angles \(A, B, C\) respectively. Then the value of \(a^3 \sin(B - C) + b^3 \sin(C - A) + c^3 \sin(A - B)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), \(a, b, c\) are the side lengths opposite to angles \(A, B, C\), and we need to evaluate \(E = a^3 \sin(B - C) + b^3 \sin(C - A) + c^3 \sin(A - B)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In any triangle, \(A + B + C = \pi\), so \(\sin A = \sin(\pi - (B + C)) = \sin(B + C)\), and similarly for \(B\) and \(C\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Sine Rule, \(\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R\), where \(R\) is the circumradius. Also, \(\sin(B + C)\sin(B - C) = \sin^2 B - \sin^2 C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the first term using \(a = 2R\sin A\) and \(\sin A = \sin(B + C)\):<br/>\[a^3 \sin(B - C) = 8R^3 \sin^3 A \sin(B - C) = 8R^3 \sin^2 A \sin(B + C)\sin(B - C)\]<br/>\[= 8R^3 \sin^2 A (\sin^2 B - \sin^2 C)\]<br/>Similarly, the other two terms become:<br/>\[b^3 \sin(C - A) = 8R^3 \sin^2 B (\sin^2 C - \sin^2 A)\]<br/>\[c^3 \sin(A - B) = 8R^3 \sin^2 C (\sin^2 A - \sin^2 B)\]<br/>Adding all three terms:<br/>\[E = 8R^3 \big[\sin^2 A(\sin^2 B - \sin^2 C) + \sin^2 B(\sin^2 C - \sin^2 A) + \sin^2 C(\sin^2 A - \sin^2 B)\big] = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For an equilateral triangle (\(a = b = c, A = B = C\)), each sine of angle difference is \(0\), giving \(E = 0\). Therefore, the value of the expression is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q58 - Recurrence relation for power sums of roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta\) be the roots of \(x^2 - x - 1 = 0\) and \(S_n = \alpha^n + \beta^n\), for all integers \(n \geq 1\). Then for every integer \(n \geq 2\),</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta\) are the roots of \(x^2 - x - 1 = 0\), and \(S_n = \alpha^n + \beta^n\) for all integers \(n \ge 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n\) is an integer with \(n \ge 2\), so \(n - 1 \ge 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(\alpha\) and \(\beta\) are roots of \(x^2 - x - 1 = 0\), they satisfy \(\alpha^2 = \alpha + 1\) and \(\beta^2 = \beta + 1\) (Newton's recurrence for power sums of roots).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying \(\alpha^2 = \alpha + 1\) by \(\alpha^{n-1}\) and \(\beta^2 = \beta + 1\) by \(\beta^{n-1}\):<br/>\[\alpha^{n+1} = \alpha^n + \alpha^{n-1}\]<br/>\[\beta^{n+1} = \beta^n + \beta^{n-1}\]<br/>Adding the two equations:<br/>\[\alpha^{n+1} + \beta^{n+1} = (\alpha^n + \beta^n) + (\alpha^{n-1} + \beta^{n-1})\]<br/>Substituting \(S_k = \alpha^k + \beta^k\):<br/>\[S_{n+1} = S_n + S_{n-1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing for \(n = 2\): \(S_1 = \alpha + \beta = 1\), \(S_2 = (\alpha+\beta)^2 - 2\alpha\beta = 1 - 2(-1) = 3\), and \(S_3 = S_1^3 - 3\alpha\beta S_1 = 1 + 3 = 4 = 3 + 1 = S_2 + S_1\). Therefore, \(S_n + S_{n-1} = S_{n+1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(S_n + S_{n-1} = S_{n+1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S_n - S_{n-1} = S_{n+1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S_{n-1} = S_{n+1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S_n + S_{n-1} = 2S_{n+1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q59 - Probability each die face appears twice in twelve rolls</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A fair six-faced die is rolled \(12\) times. The probability that each face turns up twice is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A fair \(6\)-faced die is rolled \(12\) times. We want the probability that each of the \(6\) faces appears exactly \(2\) times.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each roll is independent and has \(6\) equally likely outcomes \(\{1, 2, 3, 4, 5, 6\}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total number of equally likely outcomes in \(12\) rolls is \(6^{12}\). The number of permutations of \(n\) objects where there are \(k\) groups of identical objects of sizes \(n_1, n_2, \dots, n_k\) is \(\frac{n!}{n_1! n_2! \cdots n_k!}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The number of favourable sequences of \(12\) outcomes containing each of the numbers \(1, 2, 3, 4, 5, 6\) exactly twice is:<br/>\[\frac{12!}{2!\,2!\,2!\,2!\,2!\,2!} = \frac{12!}{(2!)^6} = \frac{12!}{2^6}\]<br/>Dividing by the total number of outcomes \(6^{12}\):<br/>\[P = \frac{12!}{2^6\,6^{12}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>By the multinomial distribution, \(P = \frac{12!}{(2!)^6} \left(\frac{1}{6}\right)^{12} = \frac{12!}{2^6 6^{12}}\). Therefore, the required probability is \(\frac{12!}{2^6 6^{12}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{12!}{6!6!6^{12}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2^{12}}{2^6 6^{12}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{12!}{2^6 6^{12}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{12!}{6^2 6^{12}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q60 - Symmetric expressions of quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\alpha, \beta\) are the roots of the quadratic equation \(x^2 + px + q = 0\), then the values of \(\alpha^3 + \beta^3\) and \(\alpha^4 + \alpha^2\beta^2 + \beta^4\) are respectively</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(\alpha, \beta\) are the roots of \(x^2 + px + q = 0\). We need to express \(\alpha^3 + \beta^3\) and \(\alpha^4 + \alpha^2\beta^2 + \beta^4\) in terms of \(p\) and \(q\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By Vieta's formulas, \(\alpha + \beta = -p\) and \(\alpha\beta = q\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the algebraic identities:<br/>1. \(\alpha^3 + \beta^3 = (\alpha + \beta)^3 - 3\alpha\beta(\alpha + \beta)\)<br/>2. \(\alpha^4 + \alpha^2\beta^2 + \beta^4 = (\alpha^2 + \beta^2)^2 - \alpha^2\beta^2 = (\alpha^2 + \alpha\beta + \beta^2)(\alpha^2 - \alpha\beta + \beta^2)\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first expression:<br/>\[\alpha^3 + \beta^3 = (-p)^3 - 3q(-p) = 3pq - p^3\]<br/>For the second expression, first compute \(\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta = p^2 - 2q\).<br/>Then:<br/>\[\alpha^2 + \alpha\beta + \beta^2 = (p^2 - 2q) + q = p^2 - q\]<br/>\[\alpha^2 - \alpha\beta + \beta^2 = (p^2 - 2q) - q = p^2 - 3q\]<br/>Multiplying these two factors:<br/>\[\alpha^4 + \alpha^2\beta^2 + \beta^4 = (p^2 - q)(p^2 - 3q)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(\alpha = 1, \beta = 2\) (\(p = -3, q = 2\)): \(\alpha^3 + \beta^3 = 9\) and \(3(-3)(2) - (-3)^3 = -18 + 27 = 9\); \(\alpha^4 + \alpha^2\beta^2 + \beta^4 = 1 + 4 + 16 = 21\) and \((9 - 2)(9 - 6) = 7 \times 3 = 21\). Therefore, the values are \(3pq - p^3\) and \((p^2 - q)(p^2 - 3q)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3pq - p^3\) and \(p^4 - 3p^2q + 3q^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-p(3q - p^2)\) and \((p^2 - q)(p^2 + 3q)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(pq - 4\) and \(p^4 - q^4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3pq - p^3\) and \((p^2 - q)(p^2 - 3q)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q61 - Initial value problem for linear differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The solution of the differential equation</p><p>\[\frac{dy}{dx} + \frac{y}{x \log_e x} = \frac{1}{x}\]</p><p>under the condition \(y = 1\) when \(x = e\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the first-order linear differential equation \(\frac{dy}{dx} + \frac{y}{x \log_e x} = \frac{1}{x}\) with the initial condition \(y(e) = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Near \(x = e\), \(x &gt; 1\) and \(\log_e x &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{I.F.} = e^{\int P(x)\,dx}\), and the general solution is \(y \cdot \text{I.F.} = \int Q(x) \cdot \text{I.F.}\,dx + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(P(x) = \frac{1}{x\log_e x}\) and \(Q(x) = \frac{1}{x}\).<br/>Computing the integrating factor:<br/>\[\text{I.F.} = e^{\int \frac{1}{x\log_e x}\,dx} = e^{\ln(\log_e x)} = \log_e x\]<br/>Multiplying the equation by \(\log_e x\) and integrating:<br/>\[y \log_e x = \int \frac{\log_e x}{x}\,dx + C = \frac{(\log_e x)^2}{2} + C\]<br/>Applying the initial condition \(y = 1\) when \(x = e\) (so \(\log_e e = 1\)):<br/>\[1 \cdot 1 = \frac{1^2}{2} + C \implies C = \frac{1}{2}\]<br/>Thus:<br/>\[y \log_e x = \frac{(\log_e x)^2}{2} + \frac{1}{2}\]<br/>Multiplying by \(2\) and dividing by \(\log_e x\):<br/>\[2y = \log_e x + \frac{1}{\log_e x}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = e\), \(2y = 1 + 1 = 2 \implies y = 1\), and differentiating confirms the differential equation. Therefore, the solution is \(2y = \log_e x + \frac{1}{\log_e x}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2y = \log_e x + \frac{1}{\log_e x}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y = \log_e x + \frac{2}{\log_e x}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y \log_e x = \log_e x + 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(y = \log_e x + e\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q62 - Definite integral of maximum of two functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \max\{x + |x|, x - [x]\}\), where \([x]\) denotes the greatest integer \(\leq x\). Then the value of \(\int_{-3}^3 f(x)\,dx\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \max\{x + |x|, x - [x]\}\), where \([x]\) is the greatest integer \(\le x\), and we need to evaluate \(\int_{-3}^3 f(x)\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Note that \(x - [x] = \{x\}\) is the fractional part of \(x\), which satisfies \(0 \le \{x\} &lt; 1\) for all \(x \in \mathbb{R}\) and is periodic with period \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We split the domain at \(x = 0\) to evaluate \(x + |x|\) and use the additivity of definite integrals and periodicity of \(\{x\}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: For \(x &lt; 0\), \(|x| = -x\), so \(x + |x| = 0\). Since \(x - [x] \ge 0\), we have \(f(x) = \max\{0, x - [x]\} = x - [x]\).<br/>Case 2: For \(x \ge 0\), \(|x| = x\), so \(x + |x| = 2x\).<br/>- For \(0 \le x &lt; 1\), \(x - [x] = x \le 2x\), so \(f(x) = 2x\).<br/>- For \(x \ge 1\), \(2x \ge 2 &gt; 1 &gt; x - [x]\), so \(f(x) = 2x\).<br/>Thus, \(f(x) = 2x\) for all \(x \ge 0\).<br/>Evaluating the integral:<br/>\[\int_{-3}^3 f(x)\,dx = \int_{-3}^0 (x - [x])\,dx + \int_0^3 2x\,dx\]<br/>Using the unit periodicity of \(x - [x]\):<br/>\[\int_{-3}^0 (x - [x])\,dx = 3\int_0^1 x\,dx = 3\left(\frac{1}{2}\right) = \frac{3}{2}\]<br/>And:<br/>\[\int_0^3 2x\,dx = \left[x^2\right]_0^3 = 9\]<br/>Adding both parts:<br/>\[\int_{-3}^3 f(x)\,dx = \frac{3}{2} + 9 = \frac{21}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both integrals are positive, and \(\frac{3}{2} + 9 = \frac{21}{2}\). Therefore, the value of the integral is \(21/2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>51/2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>21/2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q63 - Infinite intersection of nested complex disks</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X_n = \left\{z = x + iy : |z|^2 \leq \frac{1}{n}\right\}\) for all integers \(n \geq 1\). Then \(\bigcap_{n=1}^\infty X_n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a family of sets \(X_n = \left\{z = x + iy : |z|^2 \le \frac{1}{n}\right\}\) for all integers \(n \ge 1\), and we need to determine the nature of the infinite intersection \(\bigcap_{n=1}^\infty X_n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any complex number \(z = x + iy\), \(|z|^2 = x^2 + y^2 \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Archimedean property of real numbers, if a non-negative real number \(r\) satisfies \(0 \le r \le \frac{1}{n}\) for every positive integer \(n\), then \(r = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Suppose \(z \in \bigcap_{n=1}^\infty X_n\). Then \(z \in X_n\) for every integer \(n \ge 1\), which means:<br/>\[0 \le |z|^2 \le \frac{1}{n} \quad \text{for all } n \ge 1\]<br/>Taking \(n \to \infty\) (or applying the Archimedean property), we must have \(|z|^2 = 0\), which implies \(x^2 + y^2 = 0 \implies x = 0, y = 0 \implies z = 0\).<br/>Conversely, \(z = 0\) satisfies \(|0|^2 = 0 \le \frac{1}{n}\) for all \(n \ge 1\), so \(0 \in \bigcap_{n=1}^\infty X_n\).<br/>Hence, \(\bigcap_{n=1}^\infty X_n = \{0\}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the intersection contains exactly one element (\(z = 0\)), it is a singleton set.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a singleton set</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>not a finite set</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an empty set</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>a finite set with more than one element</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q64 - Limit of theta in Lagrange Mean Value Theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Applying Lagrange's Mean Value Theorem for a suitable function \(f(x)\) in \([0, h]\), we have \(f(h) = f(0) + hf'(\theta h)\), \(0 &lt; \theta &lt; 1\). Then for \(f(x) = \cos x\), the value of</p><p>\[\lim_{h \to 0^+} \theta\]</p><p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(h) = f(0) + hf'(\theta h)\) with \(0 &lt; \theta &lt; 1\) for \(f(x) = \cos x\), and we need to find \(\lim_{h \to 0^+} \theta\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(h \to 0^+\), since \(0 &lt; \theta &lt; 1\), we also have \(\theta h \to 0^+\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(f(x) = \cos x\), \(f'(x) = -\sin x\). We also use the half-angle identity \(1 - \cos h = 2\sin^2\left(\frac{h}{2}\right)\) and the standard limit \(\lim_{u \to 0} \frac{\sin u}{u} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(f(x) = \cos x\) and \(f'(x) = -\sin x\) into \(f(h) = f(0) + hf'(\theta h)\):<br/>\[\cos h = 1 - h\sin(\theta h)\]<br/>Rearranging:<br/>\[h\sin(\theta h) = 1 - \cos h = 2\sin^2\left(\frac{h}{2}\right)\]<br/>Dividing both sides by \(h^2\) (for \(h &gt; 0\)):<br/>\[\theta \cdot \frac{\sin(\theta h)}{\theta h} = \frac{1}{2} \left(\frac{\sin(h/2)}{h/2}\right)^2\]<br/>Taking the limit as \(h \to 0^+\):<br/>\[\lim_{h \to 0^+} \theta \cdot (1) = \frac{1}{2} (1)^2 \implies \lim_{h \to 0^+} \theta = \frac{1}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using Taylor series \(\cos h \approx 1 - \frac{h^2}{2}\) and \(\sin(\theta h) \approx \theta h\) gives \(1 - \frac{h^2}{2} \approx 1 - \theta h^2\), so \(\theta \to \frac{1}{2}\). Therefore, the limit is \(1/2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1/2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1/3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q65 - Equation of hyperbola from foci and latus rectum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation of hyperbola whose coordinates of the foci are \((\pm 8, 0)\) and the length of latus rectum is \(24\) units, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The foci of the hyperbola are at \((\pm 8, 0)\) and the length of its latus rectum is \(24\) units.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the foci lie on the \(x\)-axis symmetrically about the origin, the hyperbola has standard form \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) with \(a &gt; 0, b &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\):<br/>1. Foci are \((\pm c, 0)\) where \(c^2 = a^2 + b^2\).<br/>2. Length of the latus rectum is \(\frac{2b^2}{a}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the foci \((\pm 8, 0)\), we have \(c = 8\), so:<br/>\[a^2 + b^2 = 64 \quad \text{--- (1)}\]<br/>From the latus rectum:\<br/>\[\frac{2b^2}{a} = 24 \implies b^2 = 12a \quad \text{--- (2)}\]<br/>Substituting \(b^2 = 12a\) into equation (1):<br/>\[a^2 + 12a - 64 = 0 \implies (a + 16)(a - 4) = 0\]<br/>Since \(a &gt; 0\), we get \(a = 4\), so \(a^2 = 16\) and \(b^2 = 12(4) = 48\).<br/>Thus, the equation of the hyperbola is:<br/>\[\frac{x^2}{16} - \frac{y^2}{48} = 1 \implies 3x^2 - y^2 = 48\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(c^2 = 16 + 48 = 64 \implies c = 8\), and \(\frac{2b^2}{a} = \frac{96}{4} = 24\). Therefore, the equation of the hyperbola is \(3x^2 - y^2 = 48\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3x^2 - y^2 = 48\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4x^2 - y^2 = 48\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(x^2 - 3y^2 = 48\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(x^2 - 4y^2 = 48\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q66 - Bayes theorem for multiple choice guessing</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A student answers a multiple choice question with \(5\) alternatives, of which exactly one is correct. The probability that he knows the correct answer is \(p\), \(0 &lt; p &lt; 1\). If he does not know the correct answer, he randomly ticks one answer. Given that he has answered the question correctly, the probability that he did not tick the answer randomly, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A multiple-choice question has \(5\) options with \(1\) correct option. The probability that the student knows the answer is \(p\), and if he does not know it (probability \(1 - p\)), he guesses uniformly at random among the \(5\) options.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(K\) be the event that the student knows the answer, \(G\) be the event that he guesses randomly, and \(C\) be the event that he answers correctly.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Bayes' Theorem:<br/>\[P(K \mid C) = \frac{P(K) P(C \mid K)}{P(K) P(C \mid K) + P(G) P(C \mid G)}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>We have:<br/>\(P(K) = p\), \(P(G) = 1 - p\), \(P(C \mid K) = 1\), and \(P(C \mid G) = \frac{1}{5}\).<br/>Substituting into Bayes' formula:<br/>\[P(K \mid C) = \frac{p \cdot 1}{p \cdot 1 + (1 - p) \cdot \frac{1}{5}}\]<br/>Multiplying numerator and denominator by \(5\):<br/>\[P(K \mid C) = \frac{5p}{5p + 1 - p} = \frac{5p}{4p + 1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>As \(p \to 1\), the probability approaches \(1\), and as \(p \to 0\), it approaches \(0\). Therefore, the required probability is \(\frac{5p}{4p+1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3p}{4p+3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{5p}{3p+2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5p}{4p+1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{4p}{3p+1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q67 - Sign of sum of cosines of seventh roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\cos \frac{2\pi}{7} + \cos \frac{4\pi}{7} + \cos \frac{6\pi}{7}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to determine the value or sign of \(S = \cos \frac{2\pi}{7} + \cos \frac{4\pi}{7} + \cos \frac{6\pi}{7}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The angles are \(\frac{2\pi}{7}, \frac{4\pi}{7}, \frac{6\pi}{7}\), which are in arithmetic progression with common difference \(\frac{2\pi}{7}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of all \(7\)th roots of unity is zero: \(\sum_{k=0}^{6} e^{i 2k\pi/7} = 0\). Taking the real part gives \(\sum_{k=0}^{6} \cos\left(\frac{2k\pi}{7}\right) = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\cos\left(\frac{8\pi}{7}\right) = \cos\left(2\pi - \frac{6\pi}{7}\right) = \cos\left(\frac{6\pi}{7}\right)\), \(\cos\left(\frac{10\pi}{7}\right) = \cos\left(\frac{4\pi}{7}\right)\), and \(\cos\left(\frac{12\pi}{7}\right) = \cos\left(\frac{2\pi}{7}\right)\):<br/>\[1 + 2\left(\cos\frac{2\pi}{7} + \cos\frac{4\pi}{7} + \cos\frac{6\pi}{7}\right) = 0\]<br/>Solving for \(S\):<br/>\[1 + 2S = 0 \implies S = -\frac{1}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(S = -\frac{1}{2} &lt; 0\), the expression is a negative number.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>is equal to zero</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>lies between \(0\) and \(3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is a negative number</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>lies between \(3\) and \(6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q68 - Difference of two definite integrals via substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose \(M = \int_0^{\pi/2} \frac{\cos x}{x+2}\,dx\), \(N = \int_0^{\pi/4} \frac{\sin x \cos x}{(x+1)^2}\,dx\). Then the value of \((M - N)\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(M = \int_0^{\pi/2} \frac{\cos x}{x+2}\,dx\) and \(N = \int_0^{\pi/4} \frac{\sin x \cos x}{(x+1)^2}\,dx\), and we need to find \(M - N\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both integrands are continuous on their respective closed intervals, so both definite integrals exist.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the double-angle identity \(\sin x \cos x = \frac{1}{2}\sin(2x)\), substitution in definite integrals, and integration by parts \(\int u\,dv = uv - \int v\,du\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, rewrite \(N\) using \(\sin x \cos x = \frac{1}{2}\sin(2x)\):<br/>\[N = \int_0^{\pi/4} \frac{\sin(2x)}{2(x+1)^2}\,dx\]<br/>Substituting \(t = 2x\) (so \(x = \frac{t}{2}\) and \(dx = \frac{dt}{2}\); when \(x = 0, t = 0\) and when \(x = \frac{\pi}{4}, t = \frac{\pi}{2}\)):<br/>\[N = \int_0^{\pi/2} \frac{\sin t}{2\left(\frac{t}{2} + 1\right)^2} \cdot \frac{dt}{2} = \int_0^{\pi/2} \frac{\sin t}{(t + 2)^2}\,dt\]<br/>Next, integrate \(M\) by parts taking \(u = \frac{1}{x+2}\) and \(dv = \cos x\,dx\) (so \(du = -\frac{dx}{(x+2)^2}\) and \(v = \sin x\)):<br/>\[M = \left[\frac{\sin x}{x+2}\right]_0^{\pi/2} - \int_0^{\pi/2} \sin x \left(-\frac{1}{(x+2)^2}\right)\,dx\]<br/>\[M = \frac{\sin(\pi/2)}{\frac{\pi}{2} + 2} - 0 + \int_0^{\pi/2} \frac{\sin x}{(x+2)^2}\,dx = \frac{2}{\pi + 4} + N\]<br/>Subtracting \(N\) from both sides:<br/>\[M - N = \frac{2}{\pi + 4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(M &gt; 0\) and the boundary term \(\frac{2}{\pi + 4} &gt; 0\), the result is positive and matches the exact cancellation of the integral term. Therefore, \(M - N = \frac{2}{\pi + 4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3}{\pi+2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2}{\pi-4}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{4}{\pi-2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{\pi+4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

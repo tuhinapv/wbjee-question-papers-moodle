@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_MCQ_Q24 - Centre of mass of rod with variable density</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The variation of density of a solid cylindrical rod of cross sectional area \(\alpha\) and length \(L\) is \(\rho = \rho_0 \frac{x^2}{L^2}\), where \(x\) is the distance from one end of the rod. The position of its centre of mass from one end (\(x = 0\)) is</p><p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Solid cylindrical rod of length L and cross sectional area alpha with origin x = 0 at left end" /></p><hr/><p>একটি নিরেট চোঙাকৃতি দণ্ডের দৈর্ঘ্য \(L\) এবং প্রস্থচ্ছেদের ক্ষেত্রফল \(\alpha\)। দণ্ডের একটি প্রান্তবিন্দু (\(x = 0\)) থেকে '\(x\)' দূরত্বে গড় ঘনত্ব \(\rho = \rho_0 \frac{x^2}{L^2}\) হলে সেই প্রান্তবিন্দু (\(x = 0\)) থেকে ভরকেন্দ্রের দূরত্ব হবে—</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of the cylindrical rod \(= L\), uniform cross-sectional area \(= \alpha\), linear density variation \(\rho(x) = \rho_0 \frac{x^2}{L^2}\) where \(x\) is measured from the end \(x = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Consider an infinitesimal thin disc element of thickness \(dx\) at a distance \(x\) from \(x = 0\). By symmetry, the centre of mass lies along the axis of the rod.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Mass of element: \(dm = \rho(x)\,dV = \rho(x)\alpha\,dx\)<br/>Position of centre of mass: \(x_{\text{cm}} = \frac{\int_0^L x\,dm}{\int_0^L dm}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(dm = \rho_0 \frac{x^2}{L^2}\alpha\,dx\):<br/>\(\int_0^L dm = \frac{\rho_0 \alpha}{L^2}\int_0^L x^2\,dx = \frac{\rho_0 \alpha}{L^2}\left[\frac{x^3}{3}\right]_0^L = \frac{\rho_0 \alpha L}{3}\)<br/>\(\int_0^L x\,dm = \frac{\rho_0 \alpha}{L^2}\int_0^L x^3\,dx = \frac{\rho_0 \alpha}{L^2}\left[\frac{x^4}{4}\right]_0^L = \frac{\rho_0 \alpha L^2}{4}\)<br/>Therefore:<br/>\(x_{\text{cm}} = \frac{\rho_0 \alpha L^2 / 4}{\rho_0 \alpha L / 3} = \frac{3L}{4}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since density increases toward \(x = L\), the centre of mass must lie closer to \(x = L\) than to the midpoint \(L/2\), and indeed \(\frac{3L}{4} > \frac{L}{2}\). Thus, the position of the centre of mass from \(x = 0\) is \(\frac{3L}{4}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>চোঙাকৃতি দণ্ডের দৈর্ঘ্য \(= L\), সুষম প্রস্থচ্ছেদের ক্ষেত্রফল \(= \alpha\), এবং \(x = 0\) প্রান্ত থেকে \(x\) দূরত্বে ঘনত্ব \(\rho(x) = \rho_0 \frac{x^2}{L^2}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x = 0\) প্রান্ত থেকে \(x\) দূরত্বে \(dx\) বেধের একটি ক্ষুদ্র চাকতি কল্পনা করা হলো। প্রতিসাম্য অনুযায়ী ভরকেন্দ্র দণ্ডের অক্ষ বরাবর অবস্থিত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ক্ষুদ্র অংশের ভর: \(dm = \rho(x)\,dV = \rho(x)\alpha\,dx\)<br/>ভরকেন্দ্রের অবস্থান: \(x_{\text{cm}} = \frac{\int_0^L x\,dm}{\int_0^L dm}\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(dm = \rho_0 \frac{x^2}{L^2}\alpha\,dx\) বসিয়ে পাই:<br/>\(\int_0^L dm = \frac{\rho_0 \alpha}{L^2}\int_0^L x^2\,dx = \frac{\rho_0 \alpha}{L^2}\left[\frac{x^3}{3}\right]_0^L = \frac{\rho_0 \alpha L}{3}\)<br/>\(\int_0^L x\,dm = \frac{\rho_0 \alpha}{L^2}\int_0^L x^3\,dx = \frac{\rho_0 \alpha}{L^2}\left[\frac{x^4}{4}\right]_0^L = \frac{\rho_0 \alpha L^2}{4}\)<br/>সুতরাং:<br/>\(x_{\text{cm}} = \frac{\rho_0 \alpha L^2 / 4}{\rho_0 \alpha L / 3} = \frac{3L}{4}\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(x = L\)-এর দিকে ঘনত্ব বৃদ্ধি পায়, তাই ভরকেন্দ্র মধ্যবিন্দু \(L/2\) অপেক্ষা \(x = L\)-এর দিকে সরে থাকবে (\(\frac{3L}{4} > \frac{L}{2}\))। নির্ণেয় দূরত্ব হলো \(\frac{3L}{4}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2L}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{L}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{L}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3L}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_MCQ_Q25 - Hydrostatic equilibrium of three liquids in U-tube</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three different liquids are filled in a U-tube as shown in figure. Their densities are \(\rho_1, \rho_2\) and \(\rho_3\) respectively. From the figure we may conclude that</p><p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="U-tube containing three immiscible liquids of densities rho_1, rho_2, and rho_3" /></p><hr/><p>চিত্র অনুযায়ী একটি U-নল তিনটি ভিন্ন ভিন্ন ঘনত্বের তরল দ্বারা পূর্ণ আছে। তরলগুলির ঘনত্ব যথাক্রমে \(\rho_1, \rho_2\) এবং \(\rho_3\)। চিত্র অনুসারে নীচের কোনটি সঠিক?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the U-tube diagram, taking the dashed horizontal line passing through the interface between liquid \(\rho_2\) and liquid \(\rho_3\) in the right limb as the reference level:<br/>- Above this reference level in the left limb, there is a column of liquid \(\rho_3\) of height \(\frac{h}{2}\) and above it a column of liquid \(\rho_1\) of height \(h\).<br/>- Above this reference level in the right limb, there is a column of liquid \(\rho_2\) of height \(h\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The liquids are immiscible and in static equilibrium, and both limbs are open to the same atmospheric pressure \(P_{\text{atm}}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Pascal's law for a continuous stationary fluid of uniform density: pressures at the same horizontal level are equal, and hydrostatic pressure at depth \(d\) is \(P = P_{\text{atm}} + \rho g d\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating total pressure at the dashed horizontal level in the two limbs:<br/>\(P_{\text{atm}} + \rho_1 g h + \rho_3 g\left(\frac{h}{2}\right) = P_{\text{atm}} + \rho_2 g h\)<br/>Cancelling \(P_{\text{atm}}\) and dividing both sides by \(gh\):<br/>\(\rho_1 + \frac{\rho_3}{2} = \rho_2\)<br/>\(\frac{\rho_3}{2} = \rho_2 - \rho_1 \implies \rho_3 = 2(\rho_2 - \rho_1)\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since liquid \(\rho_3\) sits at the bottom, \(\rho_3 > 0\), which requires \(\rho_2 > \rho_1\) (consistent with the shorter column of \(\rho_2\) balancing \(\rho_1\) plus part of \(\rho_3\)). Thus, \(\rho_3 = 2(\rho_2 - \rho_1)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>U-নলের চিত্র অনুযায়ী, ডান বাহুতে \(\rho_2\) এবং \(\rho_3\) ঘনত্বের তরলদ্বয়ের সংযোগতল বরাবর অঙ্কিত অনুভূমিক ড্যাশ রেখাটিকে নির্দেশতল ধরলে:<br/>- বাম বাহুতে এই তলের উপরে \(\frac{h}{2}\) উচ্চতার \(\rho_3\) তরল এবং তার উপরে \(h\) উচ্চতার \(\rho_1\) তরল রয়েছে।<br/>- ডান বাহুতে এই তলের উপরে \(h\) উচ্চতার \(\rho_2\) তরল রয়েছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>তরলগুলি পরস্পর অমিশ্রণীয় ও স্থির সাম্যাবস্থায় আছে এবং উভয় বাহুই একই বায়ুমণ্ডলীয় চাপ \(P_{\text{atm}}\)-এ উন্মুক্ত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্যাসকেলের সূত্র অনুযায়ী, একই অবিচ্ছিন্ন স্থির তরলের সম-উচ্চতাবিশিষ্ট অনুভূমিক তলে চাপ সমান হয় এবং \(d\) গভীরতায় চাপ \(P = P_{\text{atm}} + \rho g d\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উভয় বাহুতে অনুভূমিক ড্যাশ তলে মোট চাপ সমান করে পাই:<br/>\(P_{\text{atm}} + \rho_1 g h + \rho_3 g\left(\frac{h}{2}\right) = P_{\text{atm}} + \rho_2 g h\)<br/>উভয় পক্ষ থেকে \(P_{\text{atm}}\) বাদ দিয়ে এবং \(gh\) দ্বারা ভাগ করে পাই:<br/>\(\rho_1 + \frac{\rho_3}{2} = \rho_2\)<br/>\(\frac{\rho_3}{2} = \rho_2 - \rho_1 \implies \rho_3 = 2(\rho_2 - \rho_1)\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\rho_3 > 0\), তাই \(\rho_2 > \rho_1\) হতে হবে, যা চিত্রের সাথে সামঞ্জস্যপূর্ণ। অতএব, সঠিক সম্পর্কটি হলো \(\rho_3 = 2(\rho_2 - \rho_1)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_3 = 4(\rho_2 - \rho_1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_3 = 4(\rho_1 - \rho_2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho_3 = 2(\rho_2 - \rho_1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_3 = \frac{\rho_1 + \rho_2}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_MCQ_Q26 - Work done from velocity-time graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The velocity-time graph for a body of mass \(10\text{ kg}\) is shown in the figure. Work done on the body in the first two seconds of motion is</p><p><img src="@@PLUGINFILE@@/img-24.jpeg" alt="Velocity-time graph decreasing linearly from 50 m/s at t = 0 to 0 at t = 10 s" /></p><hr/><p>\(10\text{ kg}\) ভর সম্পন্ন একটি বস্তুর গতিবেগ-সময় লেখচিত্রটি নীচের চিত্রটির অনুরূপ। প্রথম দুই সেকেন্ডে বস্তুর উপর কৃতকার্যের পরিমাণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the body, \(m = 10\text{ kg}\). From the linear \(v\)–\(t\) graph, initial velocity at \(t = 0\) is \(v_0 = 50\text{ m/s}\) and velocity at \(t = 10\text{ s}\) is \(v_{10} = 0\text{ m/s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the \(v\)–\(t\) graph is a straight line, the body undergoes constant deceleration.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Acceleration: \(a = \frac{v_{10} - v_0}{t_{10} - t_0}\)<br/>Velocity at time \(t\): \(v(t) = v_0 + at\)<br/>Work-energy theorem: \(W = \Delta K = \frac{1}{2}m\left(v_2^2 - v_0^2\right)\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate acceleration:<br/>\(a = \frac{0 - 50}{10 - 0} = -5\text{ m/s}^2\)<br/>Velocity at \(t = 2\text{ s}\):<br/>\(v_2 = 50 + (-5)(2) = 40\text{ m/s}\)<br/>Work done in the first \(2\text{ s}\):<br/>\(W = \frac{1}{2} \times 10 \times \left(40^2 - 50^2\right) = 5 \times (1600 - 2500) = 5 \times (-900) = -4500\text{ J}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the body slows down, its kinetic energy decreases, so the net work done on the body is negative. Thus, the work done is \(-4500\text{ J}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>বস্তুটির ভর, \(m = 10\text{ kg}\)। রৈখিক \(v\)–\(t\) লেখচিত্র থেকে, \(t = 0\) সময়ে প্রাথমিক বেগ \(v_0 = 50\text{ m/s}\) এবং \(t = 10\text{ s}\) সময়ে বেগ \(v_{10} = 0\text{ m/s}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(v\)–\(t\) লেখচিত্রটি একটি সরলরেখা, তাই বস্তুটি সমমন্দনে গতিশীল।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ত্বরণ: \(a = \frac{v_{10} - v_0}{t_{10} - t_0}\)<br/>\(t\) সময়ে বেগ: \(v(t) = v_0 + at\)<br/>কার্য-শক্তি উপপাদ্য: \(W = \Delta K = \frac{1}{2}m\left(v_2^2 - v_0^2\right)\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ত্বরণ নির্ণয় করি:<br/>\(a = \frac{0 - 50}{10 - 0} = -5\text{ m/s}^2\)<br/>\(t = 2\text{ s}\) সময়ে বেগ:<br/>\(v_2 = 50 + (-5)(2) = 40\text{ m/s}\)<br/>প্রথম \(2\text{ s}\)-এ কৃতকার্য:<br/>\(W = \frac{1}{2} \times 10 \times \left(40^2 - 50^2\right) = 5 \times (1600 - 2500) = 5 \times (-900) = -4500\text{ J}\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বস্তুটির বেগ হ্রাস পাওয়ায় গতিশক্তি কমে যায়, তাই কৃতকার্য ঋণাত্মক হবে। নির্ণেয় কৃতকার্য হলো \(-4500\text{ J}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-9300\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(12000\text{ J}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-4500\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-12000\text{ J}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_MCQ_Q27 - Ratio of forces on rough inclined plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The minimum force required to start pushing a body up a rough (having co-efficient of friction \(\mu\)) inclined plane is \(\vec{F}_1\) while the minimum force needed to prevent it from sliding is \(\vec{F}_2\). If the inclined plane makes an angle \(\theta\) with the horizontal such that \(\tan\theta = 2\mu\), then the ratio \(F_1/F_2\) is</p><hr/><p>একটি নততল বরাবর একটি বস্তুকে উপরে ওঠাতে গেলে \(\vec{F}_1\) বল প্রয়োগ করতে হয়। আবার ওই একই বস্তুকে নততল বরাবর পতন ঠেকাতে \(\vec{F}_2\) বল প্রয়োগ করতে হয়। যদি নততলের সঙ্গে বস্তুর ঘর্ষণ গুণাঙ্ক \(\mu\) হয় এবং নততলটি ভূমির সাথে \(\theta\) কোণ করে থাকে, তবে \(\vec{F}_1\) এবং \(\vec{F}_2\)-র অনুপাত (\(F_1/F_2\)) হবে (\(\tan\theta = 2\mu\) প্রদত্ত)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Inclination angle \(= \theta\), coefficient of friction \(= \mu\), relation \(\tan\theta = 2\mu\). Minimum force to push the body up is \(F_1\), and minimum force to prevent sliding down is \(F_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both forces \(\vec{F}_1\) and \(\vec{F}_2\) act parallel to the inclined plane, directed upward along the incline. Since \(\tan\theta = 2\mu > \mu\), the body tends to slide down on its own.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Normal reaction: \(N = mg\cos\theta\)<br/>Limiting friction: \(f_{\max} = \mu N = \mu mg\cos\theta\)<br/>- When on the verge of moving up, friction acts downward: \(F_1 = mg\sin\theta + \mu mg\cos\theta\)<br/>- When on the verge of sliding down, friction acts upward: \(F_2 = mg\sin\theta - \mu mg\cos\theta\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the ratio \(\frac{F_1}{F_2}\):<br/>\(\frac{F_1}{F_2} = \frac{mg\sin\theta + \mu mg\cos\theta}{mg\sin\theta - \mu mg\cos\theta} = \frac{\tan\theta + \mu}{\tan\theta - \mu}\)<br/>Substitute \(\tan\theta = 2\mu\):<br/>\(\frac{F_1}{F_2} = \frac{2\mu + \mu}{2\mu - \mu} = \frac{3\mu}{\mu} = 3\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(F_1 > F_2 > 0\), the ratio must be greater than \(1\). The value \(F_1 / F_2 = 3\) is consistent.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>নততলের নতি কোণ \(= \theta\), ঘর্ষণ গুণাঙ্ক \(= \mu\), প্রদত্ত সম্পর্ক \(\tan\theta = 2\mu\)। বস্তুটিকে উপরে ঠেলতে প্রয়োজনীয় ন্যূনতম বল \(F_1\) এবং নিচে পিছলে পড়া ঠেকাতে প্রয়োজনীয় ন্যূনতম বল \(F_2\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(F_1\) এবং \(F_2\) উভয় বলই নততল বরাবর উপরের দিকে ক্রিয়াশীল। যেহেতু \(\tan\theta = 2\mu > \mu\), তাই বস্তুটি নিজ থেকেই নিচে নামার প্রবণতা দেখায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>লম্ব প্রতিক্রিয়া: \(N = mg\cos\theta\)<br/>সীমাস্থ ঘর্ষণ: \(f_{\max} = \mu N = \mu mg\cos\theta\)<br/>- উপরে ওঠার উপক্রম হলে ঘর্ষণ নিচের দিকে ক্রিয়া করে: \(F_1 = mg\sin\theta + \mu mg\cos\theta\)<br/>- নিচে নামার উপক্রম হলে ঘর্ষণ উপরের দিকে ক্রিয়া করে: \(F_2 = mg\sin\theta - \mu mg\cos\theta\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\frac{F_1}{F_2}\) অনুপাত নিয়ে পাই:<br/>\(\frac{F_1}{F_2} = \frac{mg\sin\theta + \mu mg\cos\theta}{mg\sin\theta - \mu mg\cos\theta} = \frac{\tan\theta + \mu}{\tan\theta - \mu}\)<br/>\(\tan\theta = 2\mu\) বসিয়ে পাই:<br/>\(\frac{F_1}{F_2} = \frac{2\mu + \mu}{2\mu - \mu} = \frac{3\mu}{\mu} = 3\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(F_1 > F_2 > 0\), তাই অনুপাতটি \(1\)-এর চেয়ে বড় হবে। নির্ণেয় অনুপাত \(F_1 / F_2 = 3\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_MCQ_Q28 - Steady-state charges on parallel RC circuit capacitors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What are the charges stored in the \(1\text{ }\mu\text{F}\) and \(2\text{ }\mu\text{F}\) capacitors in the circuit as shown in figure once the current (\(I\)) become steady?</p><p><img src="@@PLUGINFILE@@/img-25.jpeg" alt="DC circuit with 6V battery, 1k ohm series resistor, and three parallel branches between A and B" /></p><hr/><p>প্রবাহমাত্রা (\(I\))-র স্থিতাবস্থায় চিত্রে প্রদর্শিত বর্তনীতে \(1\text{ }\mu\text{F}\) ও \(2\text{ }\mu\text{F}\) ধারকে সংরক্ষিত তড়িদাধানের মান কত হবে?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(6\text{ V}\) ideal battery is connected in series with a \(1\text{ k}\Omega\) resistor and a parallel network between nodes \(A\) and \(B\). The three parallel branches between \(A\) and \(B\) are: (i) \(4\text{ k}\Omega\) in series with \(1\text{ }\mu\text{F}\), (ii) \(2\text{ k}\Omega\) resistor alone, and (iii) \(4\text{ k}\Omega\) in series with \(2\text{ }\mu\text{F}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the DC steady state, fully charged capacitors act as open circuits, so zero current flows through the branches containing capacitors.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Steady current in resistive loop: \(I = \frac{V}{R_{\text{total}}}\)<br/>Potential difference across \(AB\): \(V_{AB} = I R_{AB}\)<br/>Charge stored on a capacitor: \(Q = C V_{AB}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since no current flows through the \(1\text{ }\mu\text{F}\) and \(2\text{ }\mu\text{F}\) branches in steady state, all current passes through the \(1\text{ k}\Omega\) and \(2\text{ k}\Omega\) resistors in series:<br/>\(I = \frac{6\text{ V}}{1\text{ k}\Omega + 2\text{ k}\Omega} = \frac{6}{3\text{ k}\Omega} = 2\text{ mA}\)<br/>Potential difference between \(A\) and \(B\):<br/>\(V_{AB} = 2\text{ mA} \times 2\text{ k}\Omega = 4\text{ V}\)<br/>Because there is no voltage drop across the \(4\text{ k}\Omega\) resistors in the open capacitor branches, the full \(4\text{ V}\) appears across each capacitor:<br/>\(Q_{1\mu\text{F}} = 1\text{ }\mu\text{F} \times 4\text{ V} = 4\text{ }\mu\text{C}\)<br/>\(Q_{2\mu\text{F}} = 2\text{ }\mu\text{F} \times 4\text{ V} = 8\text{ }\mu\text{C}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both capacitors are at the same potential difference \(4\text{ V}\), so the \(2\text{ }\mu\text{F}\) capacitor stores twice as much charge as the \(1\text{ }\mu\text{F}\) capacitor. Thus, the charges are \(4\text{ }\mu\text{C}\) and \(8\text{ }\mu\text{C}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি \(6\text{ V}\) ব্যাটারির সাথে \(1\text{ k}\Omega\) রোধ শ্রেণিতে এবং \(A\) ও \(B\) বিন্দুর মধ্যে তিনটি সমান্তরাল শাখা যুক্ত আছে: (i) \(4\text{ k}\Omega\) ও \(1\text{ }\mu\text{F}\) ধারক, (ii) কেবল \(2\text{ k}\Omega\) রোধ, এবং (iii) \(4\text{ k}\Omega\) ও \(2\text{ }\mu\text{F}\) ধারক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>স্থিতাবস্থায় (steady state) ধারক দুটি পূর্ণ আহিত হয়ে মুক্ত বর্তনীর ন্যায় আচরণ করে, ফলে ধারকযুক্ত শাখাগুলিতে কোনো তড়িৎ প্রবাহিত হয় না।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>স্থায়ী প্রবাহমাত্রা: \(I = \frac{V}{R_{\text{total}}}\)<br/>\(A\) ও \(B\)-এর মধ্যে বিভব পার্থক্য: \(V_{AB} = I R_{AB}\)<br/>ধারকে সঞ্চিত আধান: \(Q = C V_{AB}\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>স্থিতাবস্থায় সম্পূর্ণ প্রবাহমাত্রা \(1\text{ k}\Omega\) এবং \(2\text{ k}\Omega\) রোধের মধ্য দিয়ে শ্রেণিতে প্রবাহিত হয়:<br/>\(I = \frac{6\text{ V}}{1\text{ k}\Omega + 2\text{ k}\Omega} = \frac{6}{3\text{ k}\Omega} = 2\text{ mA}\)<br/>\(A\) ও \(B\)-এর মধ্যে বিভব পার্থক্য:<br/>\(V_{AB} = 2\text{ mA} \times 2\text{ k}\Omega = 4\text{ V}\)<br/>ধারকযুক্ত শাখাগুলিতে প্রবাহ শূন্য হওয়ায় \(4\text{ k}\Omega\) রোধে কোনো বিভব পতন ঘটে না; তাই প্রতিটি ধারকের দুপাশে বিভব পার্থক্য \(4\text{ V}\):<br/>\(Q_{1\mu\text{F}} = 1\text{ }\mu\text{F} \times 4\text{ V} = 4\text{ }\mu\text{C}\)<br/>\(Q_{2\mu\text{F}} = 2\text{ }\mu\text{F} \times 4\text{ V} = 8\text{ }\mu\text{C}\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উভয় ধারকের বিভব পার্থক্য \(4\text{ V}\) হওয়ায় \(2\text{ }\mu\text{F}\) ধারকের আধান \(1\text{ }\mu\text{F}\) ধারকের দ্বিগুণ হবে। নির্ণেয় আধান যথাক্রমে \(4\text{ }\mu\text{C}\) এবং \(8\text{ }\mu\text{C}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\text{ }\mu\text{C}\) and \(4\text{ }\mu\text{C}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4\text{ }\mu\text{C}\) and \(8\text{ }\mu\text{C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\text{ }\mu\text{C}\) and \(6\text{ }\mu\text{C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\text{ }\mu\text{C}\) and \(3\text{ }\mu\text{C}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_MCQ_Q29 - Velocity-time graph from acceleration-time pulse graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Acceleration-time (\(a - t\)) graph of a body is shown in the figure. Corresponding velocity-time (\(v - t\)) graph is</p><p><img src="@@PLUGINFILE@@/img-26.jpeg" alt="Acceleration-time graph showing two positive rectangular pulses separated by a zero-acceleration interval" /></p><hr/><p>একটি বস্তুর ত্বরণ-সময় (\(a - t\)) লেখটি চিত্রে দেখানো হল। সংশ্লিষ্ট বেগ-সময় (\(v - t\)) লেখটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The \(a\)–\(t\) graph has three intervals: (1) constant positive acceleration, (2) zero acceleration, and (3) constant positive acceleration again.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The body starts from rest (\(v = 0\) at \(t = 0\)) and velocity varies continuously with time since acceleration is finite.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Acceleration is the slope of the velocity-time graph: \(a = \frac{dv}{dt}\), and \(\Delta v = \int a\,dt\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. In the first interval, \(a\) is positive and constant, so \(v\) increases linearly with a constant positive slope.<br/>2. In the second interval, \(a = 0\), so \(\frac{dv}{dt} = 0\), meaning \(v\) remains constant (a horizontal line) at the value reached at the end of the first interval.<br/>3. In the third interval, \(a\) is again positive and constant, so \(v\) resumes increasing linearly with a positive slope.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The velocity-time graph must be continuous, rising linearly in the first interval, staying flat in the middle interval, and rising linearly again in the third interval.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(a\)–\(t\) লেখচিত্রে তিনটি পর্যায় রয়েছে: (১) ধ্রুবক ধনাত্মক ত্বরণ, (২) শূন্য ত্বরণ, এবং (৩) পুনরায় ধ্রুবক ধনাত্মক ত্বরণ।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বস্তুটি স্থির অবস্থা (\(t = 0\)-এ \(v = 0\)) থেকে যাত্রা শুরু করে এবং সসীম ত্বরণের কারণে বেগ সময়ের সাথে অবিচ্ছিন্নভাবে পরিবর্তিত হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ত্বরণ হলো বেগ-সময় লেখচিত্রের নতি: \(a = \frac{dv}{dt}\), এবং \(\Delta v = \int a\,dt\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. প্রথম পর্যায়ে \(a\) ধনাত্মক ও ধ্রুবক, তাই \(v\) ধনাত্মক নতিসহ রৈখিকভাবে বৃদ্ধি পায়।<br/>২. দ্বিতীয় পর্যায়ে \(a = 0\), অর্থাৎ \(\frac{dv}{dt} = 0\), ফলে \(v\) ধ্রুবক থাকে (অনুভূমিক সরলরেখা)।<br/>৩. তৃতীয় পর্যায়ে \(a\) পুনরায় ধনাত্মক ও ধ্রুবক, তাই \(v\) আবার ধনাত্মক নতিসহ রৈখিকভাবে বৃদ্ধি পায়।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সুতরাং, সঠিক \(v\)–\(t\) লেখচিত্রটি অবিচ্ছিন্ন হবে এবং প্রথম পর্যায়ে সরলরৈখিকভাবে বেড়ে মাঝের পর্যায়ে অনুভূমিক থাকবে ও শেষ পর্যায়ে পুনরায় সরলরৈখিকভাবে বাড়বে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-27.jpeg" alt="Trapezoidal v-t graph" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-28.jpeg" alt="Discontinuous sawtooth v-t graph" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-29.jpeg" alt="v-t graph rising linearly, staying flat, then rising linearly again" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-30.jpeg" alt="Linearly decreasing v-t graph" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT1_MCQ_Q30 - Total distance covered by bouncing ball</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ball falls from a height \(h\) upon a fixed horizontal floor. The co-efficient of restitution for the collision between the ball and the floor is '\(e\)'. The total distance covered by the ball before coming to rest is [neglect the air resistance]</p><hr/><p>একটি বল '\(h\)' উচ্চতা থেকে স্থির সমতল মেঝের উপর পড়ল। মেঝে এবং বলের মধ্যে সংঘাত গুণাঙ্ক '\(e\)' হলে, বলটি না থামা পর্যন্ত মোট দূরত্ব অতিক্রম করবে [বাতাসের বাধা অগ্রাহ্য করো]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial drop height \(= h\), coefficient of restitution \(= e\) (\(0 \le e &lt; 1\)), air resistance is neglected.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each bounce consists of an upward rise to height \(h_n\) followed by a downward fall of the same distance \(h_n\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>After the \(n\)-th rebound, speed is \(e^n\) times the initial impact speed, so the rebound height is \(h_n = e^{2n}h\).<br/>Sum of an infinite geometric series with \(|r| &lt; 1\): \(S_\infty = \frac{a}{1 - r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Total distance covered \(D\):<br/>\(D = h + 2h_1 + 2h_2 + 2h_3 + \dots\)<br/>\(D = h + 2e^2 h + 2e^4 h + 2e^6 h + \dots\)<br/>\(D = h + 2e^2 h\left(1 + e^2 + e^4 + \dots\right)\)<br/>Summing the infinite geometric series with first term \(1\) and common ratio \(e^2\):<br/>\(D = h + \frac{2e^2 h}{1 - e^2} = h\left(\frac{1 - e^2 + 2e^2}{1 - e^2}\right) = \frac{1 + e^2}{1 - e^2}h\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(e = 0\) (perfectly inelastic), \(D = h\); as \(e \to 1\), \(D \to \infty\). Both limits are physically exact. The total distance covered is \(\frac{1+e^2}{1-e^2}h\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রাথমিক উচ্চতা \(= h\), সংঘাত গুণাঙ্ক \(= e\) (\(0 \le e &lt; 1\)), বাতাসের বাধা নগণ্য।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিটি প্রতিফলনের পর বলটি \(h_n\) উচ্চতায় ওঠে এবং পুনরায় একই \(h_n\) দূরত্ব নিচে নামে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\)-তম প্রতিফলনের পর উচ্চতা: \(h_n = e^{2n}h\)।<br/>অসীম গুণোত্তর প্রগতির সমষ্টি (\(|r| &lt; 1\)): \(S_\infty = \frac{a}{1 - r}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অতিক্রান্ত মোট দূরত্ব \(D\):<br/>\(D = h + 2h_1 + 2h_2 + 2h_3 + \dots\)<br/>\(D = h + 2e^2 h + 2e^4 h + 2e^6 h + \dots\)<br/>\(D = h + 2e^2 h\left(1 + e^2 + e^4 + \dots\right)\)<br/>অসীম গুণোত্তর প্রগতির সূত্র প্রয়োগ করে পাই:<br/>\(D = h + \frac{2e^2 h}{1 - e^2} = h\left(\frac{1 - e^2 + 2e^2}{1 - e^2}\right) = \frac{1 + e^2}{1 - e^2}h\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(e = 0\) হলে \(D = h\) এবং \(e \to 1\) হলে \(D \to \infty\), যা ভৌতভাবে সঠিক। নির্ণেয় মোট দূরত্ব হলো \(\frac{1+e^2}{1-e^2}h\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1-e^2}{1+e^2}h\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1+e^2}{1-e^2}h\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1-2e^2}{1+e^2}h\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1+2e^2}{1-e^2}h\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT2_MCQ_Q31 - Wattage of lamp emitting photons per second</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(10^{20}\) photons of wavelength \(660\text{ nm}\) are emitted per second from a lamp. The wattage of the lamp is (Planck's constant \(= 6.6 \times 10^{-34}\text{ Js}\))</p><hr/><p>একটি বাতি প্রতি সেকেন্ডে \(660\text{ nm}\) তরঙ্গদৈর্ঘ্যের \(10^{20}\) টি ফোটন নির্গত করে। বাতিটির ওয়াটেজ হবে (প্ল্যাঙ্কের ধ্রুবক \(= 6.6 \times 10^{-34}\text{ Js}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of photons emitted per second, \(\frac{N}{t} = 10^{20}\text{ s}^{-1}\); wavelength, \(\lambda = 660\text{ nm} = 660 \times 10^{-9}\text{ m}\); Planck's constant, \(h = 6.6 \times 10^{-34}\text{ J}\cdot\text{s}\); speed of light, \(c = 3 \times 10^8\text{ m/s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All emitted photons are monochromatic with wavelength \(660\text{ nm}\), and the lamp wattage equals the total radiant energy emitted per second.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Energy of one photon: \(E = \frac{hc}{\lambda}\)<br/>Power (wattage): \(P = \left(\frac{N}{t}\right) \frac{hc}{\lambda}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given values:<br/>\(P = 10^{20} \times \frac{6.6 \times 10^{-34} \times 3 \times 10^8}{660 \times 10^{-9}}\)<br/>Simplify \(\frac{6.6}{660} = 10^{-2}\):<br/>\(P = 10^{20} \times 10^{-2} \times 3 \times 10^{-34 + 8 + 9} = 3 \times 10^{18 - 17} = 30\text{ W}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Energy per photon is \(\sim 3 \times 10^{-19}\text{ J}\), and multiplying by \(10^{20}\text{ s}^{-1}\) gives \(30\text{ J/s} = 30\text{ W}\). Thus, the wattage of the lamp is \(30\text{ W}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রতি সেকেন্ডে নির্গত ফোটনের সংখ্যা, \(\frac{N}{t} = 10^{20}\text{ s}^{-1}\); তরঙ্গদৈর্ঘ্য, \(\lambda = 660\text{ nm} = 660 \times 10^{-9}\text{ m}\); প্ল্যাঙ্কের ধ্রুবক, \(h = 6.6 \times 10^{-34}\text{ J}\cdot\text{s}\); আলোর বেগ, \(c = 3 \times 10^8\text{ m/s}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>নির্গত সকল ফোটনই \(660\text{ nm}\) তরঙ্গদৈর্ঘ্যের একবর্ণী এবং বাতিটির ক্ষমতা প্রতি সেকেন্ডে বিকিরিত মোট শক্তির সমান।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একটি ফোটনের শক্তি: \(E = \frac{hc}{\lambda}\)<br/>ক্ষমতা (ওয়াটেজ): \(P = \left(\frac{N}{t}\right) \frac{hc}{\lambda}\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত মানগুলি বসিয়ে পাই:<br/>\(P = 10^{20} \times \frac{6.6 \times 10^{-34} \times 3 \times 10^8}{660 \times 10^{-9}}\)<br/>\(\frac{6.6}{660} = 10^{-2}\) বসিয়ে সরল করলে:<br/>\(P = 10^{20} \times 10^{-2} \times 3 \times 10^{-34 + 8 + 9} = 3 \times 10^{18 - 17} = 30\text{ W}\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রতি ফোটনের শক্তি \(\sim 3 \times 10^{-19}\text{ J}\), যাকে \(10^{20}\text{ s}^{-1}\) দিয়ে গুণ করলে \(30\text{ W}\) পাওয়া যায়। বাতিটির ওয়াটেজ হলো \(30\text{ W}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(30\text{ W}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(60\text{ W}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(100\text{ W}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(500\text{ W}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT2_MCQ_Q32 - Rate of cooling versus body temperature graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Temperature of a body \(\theta\) is slightly more than the temperature of the surrounding \(\theta_0\). Its rate of cooling (\(R\)) versus temperature of the body (\(\theta\)) is plotted. Its shape would be</p><hr/><p>একটি বস্তুর তাপমাত্রা (\(\theta\)) যা তার পারিপার্শ্বিক তাপমাত্রা (\(\theta_0\)) অপেক্ষা সামান্য বেশি। উক্ত বস্তুর তাপমাত্রা (\(\theta\))-র সঙ্গে তাপমাত্রা হার (\(R\))-এর লেখচিত্রটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>When the temperature difference \(\theta - \theta_0\) between a body and its surroundings is small, cooling obeys Newton's law of cooling.</p>
+<p><strong>Step 2: Evaluation</strong><br/>According to Newton's law of cooling, the rate of cooling \(R = -\frac{d\theta}{dt}\) is directly proportional to the excess temperature \((\theta - \theta_0)\):<br/>\(R = k(\theta - \theta_0) = k\theta - k\theta_0\), where \(k\) is a positive constant.</p>
+<p><strong>Step 3: Application</strong><br/>Plotting \(R\) on the vertical axis against \(\theta\) on the horizontal axis yields a straight line with a constant positive slope \(k\) and a horizontal-axis intercept at \(\theta = \theta_0\) (where \(R = 0\)).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The graph is a straight line with positive slope starting at \(\theta = \theta_0\) on the temperature axis.</p>
+<hr/>
+<p><strong>ধাপ ১: মূল নীতি</strong><br/>কোনো বস্তু ও তার পারিপার্শ্বিকের তাপমাত্রার পার্থক্য \(\theta - \theta_0\) সামান্য হলে শীতলীকরণ নিউটনের শীতলীকরণ সূত্র মেনে চলে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>নিউটনের শীতলীকরণ সূত্র অনুযায়ী, শীতল হওয়ার হার \(R = -\frac{d\theta}{dt}\) অতিরিক্ত তাপমাত্রা \((\theta - \theta_0)\)-এর সাথে সমানুপাতিক:<br/>\(R = k(\theta - \theta_0) = k\theta - k\theta_0\), যেখানে \(k\) একটি ধনাত্মক ধ্রুবক।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>উল্লম্ব অক্ষে \(R\) এবং অনুভূমিক অক্ষে \(\theta\) স্থাপন করলে লেখচিত্রটি একটি ধনাত্মক নতি \(k\)-বিশিষ্ট সরলরেখা হবে, যা তাপমাত্রা অক্ষকে \(\theta = \theta_0\) বিন্দুতে (যেখানে \(R = 0\)) ছেদ করে।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং, লেখচিত্রটি তাপমাত্রা অক্ষের \(\theta = \theta_0\) বিন্দু থেকে শুরু হওয়া ধনাত্মক নতিযুক্ত একটি সরলরেখা হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-32.jpeg" alt="Horizontal line R versus theta" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-33.jpeg" alt="Straight line with positive slope starting at positive theta" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-34.jpeg" alt="Decreasing curve R versus theta" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-35.jpeg" alt="Straight line with negative slope R versus theta" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT2_MCQ_Q33 - Granite floating at interface of water and mercury</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A piece of granite floats at the interface of mercury and water contained in a beaker as in figure. If the densities of granite, water and mercury are \(\rho\), \(\rho_1\) and \(\rho_2\) respectively, the ratio of the volume of granite in water to the volume of granite in mercury is</p><p><img src="@@PLUGINFILE@@/img-36.jpeg" alt="Piece of granite floating at the interface between water above and mercury below" /></p><hr/><p>চিত্রে প্রদর্শিত বিকারে রাখা পারদ ও জলের মধ্যে এক টুকরো গ্রানাইট ভাসছে। যদি গ্রানাইট, জল এবং পারদের ঘনত্ব যথাক্রমে \(\rho\), \(\rho_1\) এবং \(\rho_2\) হয়, তাহলে জলে ডুবে থাকা গ্রানাইটের আয়তন ও পারদে ডুবে থাকা গ্রানাইটের আয়তনের অনুপাত হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Density of granite \(= \rho\), density of water \(= \rho_1\), density of mercury \(= \rho_2\) (with \(\rho_1 &lt; \rho &lt; \rho_2\)). Let \(V_1\) be the volume of granite submerged in water and \(V_2\) be the volume submerged in mercury.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The piece of granite is completely submerged across the two immiscible liquids and is in vertical static equilibrium.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Archimedes' principle: For floating equilibrium, total weight equals the sum of buoyant forces from both liquids:<br/>\((V_1 + V_2)\rho g = V_1 \rho_1 g + V_2 \rho_2 g\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Cancel \(g\) from both sides:<br/>\(V_1 \rho + V_2 \rho = V_1 \rho_1 + V_2 \rho_2\)<br/>Group terms in \(V_1\) and \(V_2\):<br/>\(V_1(\rho - \rho_1) = V_2(\rho_2 - \rho)\)<br/>Therefore, the ratio \(\frac{V_1}{V_2}\) is:<br/>\(\frac{V_1}{V_2} = \frac{\rho_2 - \rho}{\rho - \rho_1}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\rho_1 &lt; \rho &lt; \rho_2\), both numerator and denominator are positive. The ratio of the volume in water to that in mercury is \(\frac{\rho_2 - \rho}{\rho - \rho_1}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>গ্রানাইটের ঘনত্ব \(= \rho\), জলের ঘনত্ব \(= \rho_1\), পারদের ঘনত্ব \(= \rho_2\) (যেখানে \(\rho_1 &lt; \rho &lt; \rho_2\))। ধরি, জলে ডুবে থাকা আয়তন \(= V_1\) এবং পারদে ডুবে থাকা আয়তন \(= V_2\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>গ্রানাইটের টুকরোটি সম্পূর্ণরূপে দুটি তরলের মধ্যে নিমজ্জিত হয়ে স্থির সাম্যাবস্থায় ভাসছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>আর্কিমিডিসের নীতি অনুযায়ী, ভাসমান অবস্থায় বস্তুর মোট ওজন উভয় তরলের প্লবতা বলের সমষ্টির সমান:<br/>\((V_1 + V_2)\rho g = V_1 \rho_1 g + V_2 \rho_2 g\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উভয় পক্ষ থেকে \(g\) বাদ দিয়ে পাই:<br/>\(V_1 \rho + V_2 \rho = V_1 \rho_1 + V_2 \rho_2\)<br/>\(V_1\) এবং \(V_2\)-এর পদগুলি পৃথক করে পাই:<br/>\(V_1(\rho - \rho_1) = V_2(\rho_2 - \rho)\)<br/>সুতরাং, নির্ণেয় অনুপাত \(\frac{V_1}{V_2}\):<br/>\(\frac{V_1}{V_2} = \frac{\rho_2 - \rho}{\rho - \rho_1}\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\rho_1 &lt; \rho &lt; \rho_2\), তাই লব ও হর উভয়ই ধনাত্মক। নির্ণেয় অনুপাত হলো \(\frac{\rho_2 - \rho}{\rho - \rho_1}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\rho_2 - \rho}{\rho - \rho_1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho_2 + \rho}{\rho_1 + \rho}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho_1 \rho_2}{\rho}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho_1}{\rho_2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT2_MCQ_Q34 - Linear expansion coefficient of silver from apparent expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The apparent coefficient of expansion of a liquid, when heated in a copper vessel is \(C\) and when heated in silver vessel is \(S\). If \(A\) is linear coefficient of expansion of copper, then linear coefficient of expansion of silver is</p><hr/><p>একটি তামার পাত্রে উত্তপ্ত করলে একটি তরলের আপাত প্রসারণ গুণাঙ্ক হয় \(C\) এবং একটি রূপার পাত্রে তা হয় \(S\)। তামার দৈর্ঘ্য প্রসারণ গুণাঙ্ক যদি \(A\) হয়, তাহলে রূপার দৈর্ঘ্য প্রসারণ গুণাঙ্ক হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Apparent coefficient of volume expansion of the liquid in copper vessel \(= C\), and in silver vessel \(= S\). Linear coefficient of expansion of copper \(= A\). Let linear coefficient of expansion of silver be \(\alpha_{\text{Ag}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both copper and silver are isotropic solids, so their volume expansion coefficients are \(\gamma = 3\alpha\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Real coefficient of volume expansion of the liquid: \(\gamma_{\text{real}} = \gamma_{\text{apparent}} + \gamma_{\text{vessel}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the copper vessel: \(\gamma_{\text{real}} = C + 3A\)<br/>For the silver vessel: \(\gamma_{\text{real}} = S + 3\alpha_{\text{Ag}}\)<br/>Since the real expansion coefficient of the liquid is the same in both vessels:<br/>\(C + 3A = S + 3\alpha_{\text{Ag}}\)<br/>\(3\alpha_{\text{Ag}} = C + 3A - S \implies \alpha_{\text{Ag}} = \frac{C + 3A - S}{3}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(C = S\), then \(\alpha_{\text{Ag}} = A\), as expected. Thus, the linear coefficient of expansion of silver is \(\frac{C + 3A - S}{3}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>তামার পাত্রে তরলের আপাত আয়তন প্রসারণ গুণাঙ্ক \(= C\) এবং রূপার পাত্রে \(= S\)। তামার দৈর্ঘ্য প্রসারণ গুণাঙ্ক \(= A\)। ধরি, রূপার দৈর্ঘ্য প্রসারণ গুণাঙ্ক \(= \alpha_{\text{Ag}}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>তামা ও রূপা উভয়ই সমদৈশিক কঠিন পদার্থ, তাই এদের আয়তন প্রসারণ গুণাঙ্ক \(\gamma = 3\alpha\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>তরলের প্রকৃত আয়তন প্রসারণ গুণাঙ্ক: \(\gamma_{\text{real}} = \gamma_{\text{apparent}} + \gamma_{\text{vessel}}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>তামার পাত্রের ক্ষেত্রে: \(\gamma_{\text{real}} = C + 3A\)<br/>রূপার পাত্রের ক্ষেত্রে: \(\gamma_{\text{real}} = S + 3\alpha_{\text{Ag}}\)<br/>যেহেতু তরলের প্রকৃত প্রসারণ গুণাঙ্ক উভয় ক্ষেত্রেই সমান:<br/>\(C + 3A = S + 3\alpha_{\text{Ag}}\)<br/>\(3\alpha_{\text{Ag}} = C + 3A - S \implies \alpha_{\text{Ag}} = \frac{C + 3A - S}{3}\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(C = S\) হলে \(\alpha_{\text{Ag}} = A\) হয়, যা যুক্তিসঙ্গত। রূপার দৈর্ঘ্য প্রসারণ গুণাঙ্ক হলো \(\frac{C + 3A - S}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{C - S - 3A}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{C + 3A - S}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{S + 3A - C}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{C + S + 3A}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2025_CAT2_MCQ_Q35 - Separation between adjacent nodes in stationary wave</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation of a stationary wave along a stretched string is given by<br/>\[y = 5 \sin\frac{\pi x}{3} \cos 40\pi t\]<br/>Here \(x\) and \(y\) are in \(\text{cm}\) and \(t\) in second. The separation between two adjacent nodes is</p><hr/><p>একটি প্রসারিত তার বরাবর একটি স্থির তরঙ্গের সমীকরণ হল<br/>\[y = 5 \sin\frac{\pi x}{3} \cos 40\pi t\]<br/>যেখানে \(x\) এবং \(y\)-র একক \(\text{cm}\) এবং \(t\)-র একক সেকেন্ড। তারের উপর অবস্থিত দুটি পাশাপাশি নিস্পন্দ বিন্দুর মধ্যে দূরত্ব হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Stationary wave equation: \(y = 5\sin\left(\frac{\pi x}{3}\right)\cos(40\pi t)\), with \(x, y\) in \(\text{cm}\) and \(t\) in \(\text{s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard form of a stationary wave is \(y = A\sin(kx)\cos(\omega t)\), where \(k = \frac{2\pi}{\lambda}\) is the angular wave number.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Wave number: \(k = \frac{2\pi}{\lambda}\)<br/>Distance between two adjacent nodes: \(d = \frac{\lambda}{2}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Comparing the given equation with the standard form:<br/>\(k = \frac{\pi}{3}\text{ cm}^{-1}\)<br/>Find the wavelength \(\lambda\):<br/>\(\frac{2\pi}{\lambda} = \frac{\pi}{3} \implies \lambda = 6\text{ cm}\)<br/>Separation between two adjacent nodes:<br/>\(d = \frac{\lambda}{2} = \frac{6}{2} = 3\text{ cm}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\) and \(x = 3\text{ cm}\), \(\sin(\pi x / 3) = 0\), confirming adjacent nodes are at \(0\) and \(3\text{ cm}\). The separation is \(3\text{ cm}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>স্থির তরঙ্গের সমীকরণ: \(y = 5\sin\left(\frac{\pi x}{3}\right)\cos(40\pi t)\), যেখানে \(x, y\)-এর একক \(\text{cm}\) এবং \(t\)-এর একক \(\text{s}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>স্থির তরঙ্গের আদর্শ সমীকরণ হলো \(y = A\sin(kx)\cos(\omega t)\), যেখানে \(k = \frac{2\pi}{\lambda}\) হলো কৌণিক তরঙ্গ সংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>তরঙ্গ সংখ্যা: \(k = \frac{2\pi}{\lambda}\)<br/>দুটি পাশাপাশি নিস্পন্দ বিন্দুর দূরত্ব: \(d = \frac{\lambda}{2}\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণকে আদর্শ সমীকরণের সাথে তুলনা করে পাই:<br/>\(k = \frac{\pi}{3}\text{ cm}^{-1}\)<br/>তরঙ্গদৈর্ঘ্য \(\lambda\) নির্ণয় করি:<br/>\(\frac{2\pi}{\lambda} = \frac{\pi}{3} \implies \lambda = 6\text{ cm}\)<br/>পাশাপাশি দুটি নিস্পন্দ বিন্দুর দূরত্ব:<br/>\(d = \frac{\lambda}{2} = \frac{6}{2} = 3\text{ cm}\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 0\) এবং \(x = 3\text{ cm}\)-এ \(\sin(\pi x / 3) = 0\) হয়। অতএব, দুটি পাশাপাশি নিস্পন্দ বিন্দুর মধ্যে দূরত্ব হলো \(3\text{ cm}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1.5\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(14\text{ cm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

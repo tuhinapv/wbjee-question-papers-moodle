@@ -1,0 +1,849 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q31 - Determinant of logarithmic entries</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(x, y\) and \(z\) be greater than \(1\), then the value of \(\begin{vmatrix} 1 &amp; \log_x y &amp; \log_x z \\ \log_y x &amp; 1 &amp; \log_y z \\ \log_z x &amp; \log_z y &amp; 1 \end{vmatrix}\) is</p><hr/><p>যদি \(x, y\) এবং \(z, 1\)-এর চেয়ে বড় হয় তবে \(\begin{vmatrix} 1 &amp; \log_x y &amp; \log_x z \\ \log_y x &amp; 1 &amp; \log_y z \\ \log_z x &amp; \log_z y &amp; 1 \end{vmatrix}\) এর মান হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(x &gt; 1, y &gt; 1, z &gt; 1\), and we need to evaluate the \(3 \times 3\) determinant:<br/>\(\Delta = \begin{vmatrix} 1 &amp; \log_x y &amp; \log_x z \\ \log_y x &amp; 1 &amp; \log_y z \\ \log_z x &amp; \log_z y &amp; 1 \end{vmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x, y, z &gt; 1\), the natural logarithms \(\ln x, \ln y, \ln z\) are all strictly positive and non-zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Change of base formula: \(\log_a b = \frac{\ln b}{\ln a}\).<br/>2. If two rows (or columns) of a determinant are identical, then the value of the determinant is \(0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the change-of-base formula to convert all entries to natural logarithms:<br/>\(\Delta = \begin{vmatrix} \frac{\ln x}{\ln x} &amp; \frac{\ln y}{\ln x} &amp; \frac{\ln z}{\ln x} \\ \frac{\ln x}{\ln y} &amp; \frac{\ln y}{\ln y} &amp; \frac{\ln z}{\ln y} \\ \frac{\ln x}{\ln z} &amp; \frac{\ln y}{\ln z} &amp; \frac{\ln z}{\ln z} \end{vmatrix}\).<br/>Factoring out \(\frac{1}{\ln x}\), \(\frac{1}{\ln y}\), and \(\frac{1}{\ln z}\) from the first, second, and third rows respectively:<br/>\(\Delta = \frac{1}{\ln x \cdot \ln y \cdot \ln z} \begin{vmatrix} \ln x &amp; \ln y &amp; \ln z \\ \ln x &amp; \ln y &amp; \ln z \\ \ln x &amp; \ln y &amp; \ln z \end{vmatrix}\).<br/>Since all three rows are identical, the determinant is \(0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(x = 2, y = 4, z = 8\) gives rows \((1, 2, 3)\), \((\frac{1}{2}, 1, \frac{3}{2})\), and \((\frac{1}{3}, \frac{2}{3}, 1)\), which are proportional, so \(\Delta = 0\). Thus, the value of the determinant is \(0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>এখানে \(x &gt; 1, y &gt; 1, z &gt; 1\) প্রদত্ত এবং আমাদের \(\Delta = \begin{vmatrix} 1 &amp; \log_x y &amp; \log_x z \\ \log_y x &amp; 1 &amp; \log_y z \\ \log_z x &amp; \log_z y &amp; 1 \end{vmatrix}\) নির্ণায়কটির মান বের করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(x, y, z &gt; 1\), তাই \(\ln x, \ln y, \ln z\) প্রত্যেকেই ধনাত্মক ও অশূন্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. নিধান পরিবর্তন সূত্র: \(\log_a b = \frac{\ln b}{\ln a}\)।<br/>২. কোনো নির্ণায়কের দুটি সারি (বা স্তম্ভ) অভিন্ন হলে তার মান \(0\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>স্বাভাবিক লগারিদমে নিধান পরিবর্তন করে পাই:<br/>\(\Delta = \begin{vmatrix} \frac{\ln x}{\ln x} &amp; \frac{\ln y}{\ln x} &amp; \frac{\ln z}{\ln x} \\ \frac{\ln x}{\ln y} &amp; \frac{\ln y}{\ln y} &amp; \frac{\ln z}{\ln y} \\ \frac{\ln x}{\ln z} &amp; \frac{\ln y}{\ln z} &amp; \frac{\ln z}{\ln z} \end{vmatrix}\)।<br/>প্রথম, দ্বিতীয় ও তৃতীয় সারি থেকে যথাক্রমে \(\frac{1}{\ln x}\), \(\frac{1}{\ln y}\) ও \(\frac{1}{\ln z}\) কমন নিয়ে পাই:<br/>\(\Delta = \frac{1}{\ln x \cdot \ln y \cdot \ln z} \begin{vmatrix} \ln x &amp; \ln y &amp; \ln z \\ \ln x &amp; \ln y &amp; \ln z \\ \ln x &amp; \ln y &amp; \ln z \end{vmatrix}\)।<br/>যেহেতু তিনটি সারিই অভিন্ন, তাই নির্ণায়কটির মান \(0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 2, y = 4, z = 8\) বসালে সারিগুলি সমানুপাতিক হয়, ফলে \(\Delta = 0\)। অতএব, নির্ণেয় মান হলো \(0\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log x \cdot \log y \cdot \log z\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log x + \log y + \log z\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 - \{(\log x) \cdot (\log y) \cdot (\log z)\}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q32 - Determinant of matrix from adjoint determinant</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(A\) be a \(3 \times 3\) matrix and \(B\) be its adjoint matrix. If \(|B| = 64\), then \(|A| =\)</p><hr/><p>\(A\) একটি \(3 \times 3\) ম্যাট্রিক্স এবং \(B\) হল \(A\) এর সংলগ্ন (adjoint)। যদি \(|B| = 64\) হয় তবে \(|A|\) এর মান হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) is a square matrix of order \(n = 3\), \(B = \operatorname{adj}(A)\), and \(|B| = 64\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(|A|\) is a real (or complex) scalar whose square equals \(64\), so both positive and negative roots are possible.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any \(n \times n\) matrix \(A\), the determinant of its adjoint matrix satisfies \(|\operatorname{adj}(A)| = |A|^{n - 1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(n = 3\) and \(B = \operatorname{adj}(A)\), so:<br/>\(|\operatorname{adj}(A)| = |A|^{3 - 1} = |A|^2\).<br/>Given \(|B| = 64\):<br/>\(|A|^2 = 64\).<br/>Taking the square root on both sides:<br/>\(|A| = \pm 8\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For example, if \(A = 2I_3\), then \(|A| = 8\) and \(B = 4I_3\) with \(|B| = 64\); if \(A = \operatorname{diag}(-2, 2, 2)\), then \(|A| = -8\) and \(|B| = 64\). Thus, \(|A| = \pm 8\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(A\) একটি \(3 \times 3\) ক্রমের ম্যাট্রিক্স (\(n = 3\)), \(B = \operatorname{adj}(A)\) এবং \(|B| = 64\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(|A|^2 = 64\) হওয়ায় ধনাত্মক ও ঋণাত্মক উভয় মানই সম্ভব।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো \(n \times n\) ম্যাট্রিক্স \(A\)-এর সংলগ্ন ম্যাট্রিক্সের নির্ণায়ক হলো \(|\operatorname{adj}(A)| = |A|^{n - 1}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>এখানে \(n = 3\) এবং \(B = \operatorname{adj}(A)\) হওয়ায়:<br/>\(|\operatorname{adj}(A)| = |A|^{3 - 1} = |A|^2\)।<br/>শর্তানুসারে \(|B| = 64\), অর্থাৎ:<br/>\(|A|^2 = 64 \implies |A| = \pm 8\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A = 2I_3\) হলে \(|A| = 8\) ও \(|B| = 64\), এবং \(A = \operatorname{diag}(-2, 2, 2)\) হলে \(|A| = -8\) ও \(|B| = 64\)। অতএব, \(|A| = \pm 8\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm 12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q33 - Product of rotation matrix power and vector</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(Q = \begin{pmatrix} \cos\frac{\pi}{4} &amp; -\sin\frac{\pi}{4} \\ \sin\frac{\pi}{4} &amp; \cos\frac{\pi}{4} \end{pmatrix}\) and \(x = \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix}\), then \(Q^3 x\) is equal to</p><hr/><p>যদি \(Q = \begin{pmatrix} \cos\frac{\pi}{4} &amp; -\sin\frac{\pi}{4} \\ \sin\frac{\pi}{4} &amp; \cos\frac{\pi}{4} \end{pmatrix}\) এবং \(x = \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix}\) তবে \(Q^3 x\) এর মান হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(2 \times 2\) matrix \(Q = \begin{pmatrix} \cos\frac{\pi}{4} &amp; -\sin\frac{\pi}{4} \\ \sin\frac{\pi}{4} &amp; \cos\frac{\pi}{4} \end{pmatrix}\) and the column vector \(x = \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(Q\) is the standard counterclockwise rotation matrix \(R(\theta)\) with \(\theta = \frac{\pi}{4}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For rotation matrices \(R(\theta) = \begin{pmatrix} \cos\theta &amp; -\sin\theta \\ \sin\theta &amp; \cos\theta \end{pmatrix}\), we have \([R(\theta)]^n = R(n\theta)\).<br/>2. \(R(\alpha)\begin{pmatrix} \cos\beta \\ \sin\beta \end{pmatrix} = \begin{pmatrix} \cos(\alpha + \beta) \\ \sin(\alpha + \beta) \end{pmatrix}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Raising \(Q = R\left(\frac{\pi}{4}\right)\) to the power \(3\):<br/>\(Q^3 = R\left(\frac{3\pi}{4}\right) = \begin{pmatrix} \cos\frac{3\pi}{4} &amp; -\sin\frac{3\pi}{4} \\ \sin\frac{3\pi}{4} &amp; \cos\frac{3\pi}{4} \end{pmatrix} = \begin{pmatrix} -\frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \end{pmatrix}\).<br/>Multiplying \(Q^3\) by \(x\):<br/>\(Q^3 x = \begin{pmatrix} -\frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \end{pmatrix} \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix} = \begin{pmatrix} -\frac{1}{2} - \frac{1}{2} \\ \frac{1}{2} - \frac{1}{2} \end{pmatrix} = \begin{pmatrix} -1 \\ 0 \end{pmatrix}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, \(x = \begin{pmatrix} \cos\frac{\pi}{4} \\ \sin\frac{\pi}{4} \end{pmatrix}\) is rotated counterclockwise by \(3 \times \frac{\pi}{4} = \frac{3\pi}{4}\), landing at angle \(\frac{\pi}{4} + \frac{3\pi}{4} = \pi\), which corresponds to \(\begin{pmatrix} \cos\pi \\ \sin\pi \end{pmatrix} = \begin{pmatrix} -1 \\ 0 \end{pmatrix}\). Hence, \(Q^3 x = \begin{pmatrix} -1 \\ 0 \end{pmatrix}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত ম্যাট্রিক্সটি হলো \(Q = \begin{pmatrix} \cos\frac{\pi}{4} &amp; -\sin\frac{\pi}{4} \\ \sin\frac{\pi}{4} &amp; \cos\frac{\pi}{4} \end{pmatrix}\) এবং ভেক্টর \(x = \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(Q\) হলো \(\theta = \frac{\pi}{4}\) কোণের ঘড়ির কাঁটার বিপরীত দিকে আবর্তন ম্যাট্রিক্স \(R(\theta)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. আবর্তন ম্যাট্রিক্স \(R(\theta) = \begin{pmatrix} \cos\theta &amp; -\sin\theta \\ \sin\theta &amp; \cos\theta \end{pmatrix}\)-এর জন্য \([R(\theta)]^n = R(n\theta)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(Q^3 = R\left(\frac{3\pi}{4}\right) = \begin{pmatrix} \cos\frac{3\pi}{4} &amp; -\sin\frac{3\pi}{4} \\ \sin\frac{3\pi}{4} &amp; \cos\frac{3\pi}{4} \end{pmatrix} = \begin{pmatrix} -\frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \end{pmatrix}\)।<br/>\(Q^3\) এবং \(x\) গুণ করে পাই:<br/>\(Q^3 x = \begin{pmatrix} -\frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \end{pmatrix} \begin{pmatrix} \frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix} = \begin{pmatrix} -\frac{1}{2} - \frac{1}{2} \\ \frac{1}{2} - \frac{1}{2} \end{pmatrix} = \begin{pmatrix} -1 \\ 0 \end{pmatrix}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>জ্যামিতিকভাবে \(x\) ভেক্টরটি \(\frac{\pi}{4}\) কোণে অবস্থিত এবং \(\frac{3\pi}{4}\) কোণে আবর্তিত হয়ে \(\pi\) কোণে অর্থাৎ \(\begin{pmatrix} -1 \\ 0 \end{pmatrix}\) অবস্থানে পৌঁছায়। অতএব, \(Q^3 x = \begin{pmatrix} -1 \\ 0 \end{pmatrix}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 0 \\ 1 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{pmatrix} -1 \\ 0 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} -\frac{1}{\sqrt{2}} \\ -\frac{1}{\sqrt{2}} \end{pmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q34 - Equivalence relation on integers modulo three</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(R\) be a relation defined on the set \(\mathbb{Z}\) of all integers and \(xRy\) when \(x + 2y\) is divisible by \(3\). Then</p><hr/><p>পূর্ণসংখ্যার সেট \(\mathbb{Z}\)-এর উপর \(R\) একটি সম্বন্ধ। \(xRy\) যখন \(x + 2y\), \(3\) দ্বারা বিভাজ্য। তাহলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(R\) on a set \(\mathbb{Z}\) is an equivalence relation if and only if it is reflexive, symmetric, and transitive.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Notice that \(x + 2y = (x - y) + 3y\). Since \(3y\) is always divisible by \(3\), \(x + 2y\) is divisible by \(3\) if and only if \(x - y\) is divisible by \(3\).</p>
+<p><strong>Step 3: Application</strong><br/>1. <strong>Reflexivity:</strong> For any \(x \in \mathbb{Z}\), \(x + 2x = 3x\), which is divisible by \(3\). Hence \(xRx\).<br/>2. <strong>Symmetry:</strong> If \(xRy\), then \(3 \mid (x + 2y)\), so \(3 \mid (x - y)\), which implies \(3 \mid (y - x)\), and hence \(3 \mid (y - x + 3x) = y + 2x\). Thus \(yRx\).<br/>3. <strong>Transitivity:</strong> If \(xRy\) and \(yRz\), then \(3 \mid (x + 2y)\) and \(3 \mid (y + 2z)\). Adding them gives \(3 \mid (x + 3y + 2z)\), and subtracting \(3y\) gives \(3 \mid (x + 2z)\). Thus \(xRz\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Since \(R\) is reflexive, symmetric, and transitive, \(R\) is an equivalence relation.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\(\mathbb{Z}\) সেটের উপর সংজ্ঞাত কোনো সম্বন্ধ \(R\) সমতুল্যতা সম্বন্ধ (equivalence relation) হবে যদি ও কেবল যদি তা স্বসম, প্রতিসম এবং সংক্রামী হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>লক্ষ্যণীয় যে \(x + 2y = (x - y) + 3y\)। যেহেতু \(3y\) সর্বদা \(3\) দ্বারা বিভাজ্য, তাই \(x + 2y\), \(3\) দ্বারা বিভাজ্য হবে যদি ও কেবল যদি \(x - y\), \(3\) দ্বারা বিভাজ্য হয়।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>১. <strong>স্বসম (Reflexive):</strong> সকল \(x \in \mathbb{Z}\)-এর জন্য \(x + 2x = 3x\), যা \(3\) দ্বারা বিভাজ্য। সুতরাং \(xRx\)।<br/>২. <strong>প্রতিসম (Symmetric):</strong> \(xRy\) হলে \(3 \mid (x + 2y) \implies 3 \mid (x - y) \implies 3 \mid (y - x) \implies 3 \mid (y + 2x)\), অর্থাৎ \(yRx\)।<br/>৩. <strong>সংক্রামী (Transitive):</strong> \(xRy\) এবং \(yRz\) হলে \(3 \mid (x + 2y)\) এবং \(3 \mid (y + 2z)\)। যোগ করে পাই \(3 \mid (x + 3y + 2z)\), যেখান থেকে \(3y\) বিয়োগ করলে \(3 \mid (x + 2z)\), অর্থাৎ \(xRz\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>যেহেতু \(R\) স্বসম, প্রতিসম ও সংক্রামী, তাই \(R\) একটি সমতুল্যতা সম্বন্ধ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R\) is not transitive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R\) is symmetric only</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(R\) is an equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R\) is not an equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q35 - Subset relation between two sets of multiples of 16</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(A = \{5^n - 4n - 1 : n \in \mathbb{N}\}\) and \(B = \{16(n - 1) : n \in \mathbb{N}\}\), then</p><hr/><p>\(A = \{5^n - 4n - 1 : n \in \mathbb{N}\}\) এবং \(B = \{16(n - 1) : n \in \mathbb{N}\}\) হলে,</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two sets \(A = \{5^n - 4n - 1 : n \in \mathbb{N}\}\) and \(B = \{16(n - 1) : n \in \mathbb{N}\}\), where \(\mathbb{N} = \{1, 2, 3, \dots\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the binomial expansion of \((1 + 4)^n\) for \(n \ge 2\) and verify \(n = 1\) directly.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Binomial theorem: \((1 + x)^n = 1 + nx + {}^nC_2 x^2 + {}^nC_3 x^3 + \dots + {}^nC_n x^n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(n = 1\): \(5^1 - 4(1) - 1 = 0\), which belongs to \(B\) (since \(16(1 - 1) = 0\)).<br/>For \(n \ge 2\), expanding \(5^n = (1 + 4)^n\):<br/>\(5^n = 1 + 4n + {}^nC_2 \cdot 4^2 + {}^nC_3 \cdot 4^3 + \dots + 4^n\).<br/>Subtracting \(4n + 1\) from both sides:<br/>\(5^n - 4n - 1 = 16\left({}^nC_2 + {}^nC_3 \cdot 4 + \dots + 4^{n-2}\right)\).<br/>Since \({}^nC_2 + {}^nC_3 \cdot 4 + \dots + 4^{n-2}\) is a positive integer, every element of \(A\) is a non-negative multiple of \(16\).<br/>Meanwhile, \(B = \{0, 16, 32, 48, \dots\}\) is the set of all non-negative multiples of \(16\).<br/>Hence, every element of \(A\) is in \(B\), so \(A \subseteq B\). However, \(32 \in B\) while \(32 \notin A\) (for \(n = 1, 2, 3\), elements of \(A\) are \(0, 16, 112\)), so \(A \neq B\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Listing the first few elements: \(A = \{0, 16, 112, 544, \dots\}\) and \(B = \{0, 16, 32, 48, \dots\}\). Clearly, \(A \subseteq B\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত সেট দুটি হলো \(A = \{5^n - 4n - 1 : n \in \mathbb{N}\}\) এবং \(B = \{16(n - 1) : n \in \mathbb{N}\}\), যেখানে \(\mathbb{N} = \{1, 2, 3, \dots\}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(n \ge 2\)-এর জন্য \((1 + 4)^n\)-এর দ্বিপদ বিস্তৃতি ব্যবহার করা হলো এবং \(n = 1\) আলাদাভাবে যাচাই করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দ্বিপদ উপপাদ্য: \((1 + x)^n = 1 + nx + {}^nC_2 x^2 + {}^nC_3 x^3 + \dots + {}^nC_n x^n\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(n = 1\)-এর জন্য \(5^1 - 4(1) - 1 = 0\), যা \(B\)-তে আছে।<br/>\(n \ge 2\)-এর জন্য \(5^n = (1 + 4)^n\) বিস্তৃত করে পাই:<br/>\(5^n - 4n - 1 = 16\left({}^nC_2 + {}^nC_3 \cdot 4 + \dots + 4^{n-2}\right)\)।<br/>যেহেতু বন্ধনীর ভেতরের রাশিটি একটি ধনাত্মক পূর্ণসংখ্যা, তাই \(A\)-এর প্রতিটি উপাদান \(16\)-এর অঋণাত্মক গুণিতক।<br/>অপরদিকে \(B = \{0, 16, 32, 48, \dots\}\) হলো \(16\)-এর সকল অঋণাত্মক গুণিতকের সেট।<br/>সুতরাং \(A \subseteq B\), কিন্তু \(32 \in B\) অথচ \(32 \notin A\), তাই \(A \neq B\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A = \{0, 16, 112, \dots\}\) এবং \(B = \{0, 16, 32, 48, \dots\}\)। অতএব, \(A \subseteq B\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A \cap B = \phi\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A \subseteq B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(B \subseteq A\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:sets</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q36 - Injectivity and surjectivity of polynomial function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the function \(f : \mathbb{R} \rightarrow \mathbb{R}\) is defined by \(f(x) = (x^2 + 1)^{35}\) \(\forall x \in \mathbb{R}\), then \(f\) is</p><hr/><p>যদি \(f : \mathbb{R} \rightarrow \mathbb{R}\) অপেক্ষকটি সংজ্ঞাত হয় \(f(x) = (x^2 + 1)^{35}\) \(\forall x \in \mathbb{R}\), তবে অপেক্ষকটি হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : \mathbb{R} \to \mathbb{R}\) is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if its range equals the codomain \(\mathbb{R}\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. <strong>Injectivity:</strong> Since \(f(-x) = ((-x)^2 + 1)^{35} = (x^2 + 1)^{35} = f(x)\), \(f\) is an even function. For example, \(f(-1) = 2^{35} = f(1)\) while \(-1 \neq 1\). Hence \(f\) is not one-one.<br/>2. <strong>Surjectivity:</strong> For all \(x \in \mathbb{R}\), \(x^2 \ge 0 \implies x^2 + 1 \ge 1 \implies (x^2 + 1)^{35} \ge 1\). Thus the range of \(f\) is \([1, \infty)\), which is a proper subset of the codomain \(\mathbb{R}\). Elements less than \(1\) (such as \(0\) or \(-1\)) have no pre-image. Hence \(f\) is not onto.</p>
+<p><strong>Step 3: Application</strong><br/>Both injectivity and surjectivity fail for \(f(x) = (x^2 + 1)^{35}\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The function \(f\) is neither one-one nor onto.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) অপেক্ষকটি একেক (one-one) হবে যদি \(f(x_1) = f(x_2) \implies x_1 = x_2\) হয়, এবং উপরিচিত্রণ (onto) হবে যদি এর পাল্লা (range) সহ-অঞ্চল \(\mathbb{R}\)-এর সমান হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>১. <strong>একেক ধর্ম:</strong> যেহেতু \(f(-x) = ((-x)^2 + 1)^{35} = (x^2 + 1)^{35} = f(x)\), অর্থাৎ \(f(-1) = 2^{35} = f(1)\) কিন্তু \(-1 \neq 1\), তাই \(f\) একেক নয়।<br/>২. <strong>উপরিচিত্রণ ধর্ম:</strong> সকল \(x \in \mathbb{R}\)-এর জন্য \(x^2 + 1 \ge 1 \implies (x^2 + 1)^{35} \ge 1\)। সুতরাং \(f\)-এর পাল্লা হলো \([1, \infty)\), যা \(\mathbb{R}\)-এর সমান নয় (যেমন \(0\)-এর কোনো প্রাক্-বিম্ব নেই)। তাই \(f\) উপরিচিত্রণ নয়।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(f(x) = (x^2 + 1)^{35}\) অপেক্ষকটি একেক বা উপরিচিত্রণ কোনটিই নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অপেক্ষকটি একেক (one-one) নয় এবং উপরিচিত্রণ (onto) নয়।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>one-one but not onto</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>onto but not one-one</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>neither one-one nor onto</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>both one-one and onto</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q37 - Standard deviation under scalar multiplication</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Standard Deviation of \(n\) observations \(a_1, a_2, a_3, \dots, a_n\) is \(\sigma\). Then the standard deviation of the observations \(\lambda a_1, \lambda a_2, \dots, \lambda a_n\) is</p><hr/><p>\(a_1, a_2, a_3, \dots, a_n\) এর সমক বিচ্যুতি \(\sigma\) হলে \(\lambda a_1, \lambda a_2, \dots, \lambda a_n\) এর সমক বিচ্যুতি হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The standard deviation of \(n\) observations \(a_1, a_2, \dots, a_n\) is \(\sigma \ge 0\). Each observation is multiplied by a real constant \(\lambda\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard deviation is always non-negative, and \(\lambda\) can be positive, negative, or zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Mean of \(a_i\): \(\bar{a} = \frac{1}{n}\sum_{i=1}^{n} a_i\).<br/>2. Standard deviation: \(\sigma = \sqrt{\frac{1}{n}\sum_{i=1}^{n} (a_i - \bar{a})^2}\).<br/>3. For any real number \(\lambda\), \(\sqrt{\lambda^2} = |\lambda|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The mean of the scaled observations \(\lambda a_i\) is:<br/>\(\bar{b} = \frac{1}{n}\sum_{i=1}^{n} (\lambda a_i) = \lambda \bar{a}\).<br/>The standard deviation \(\sigma'\) of the scaled observations is:<br/>\(\sigma' = \sqrt{\frac{1}{n}\sum_{i=1}^{n} (\lambda a_i - \lambda \bar{a})^2} = \sqrt{\lambda^2 \cdot \frac{1}{n}\sum_{i=1}^{n} (a_i - \bar{a})^2} = \sqrt{\lambda^2}\,\sigma = |\lambda|\sigma\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since standard deviation cannot be negative, even when \(\lambda &lt; 0\), \(\sigma' = |\lambda|\sigma \ge 0\). Thus, the standard deviation of the new observations is \(|\lambda|\sigma\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(n\)টি রাশি \(a_1, a_2, \dots, a_n\)-এর সমক বিচ্যুতি \(\sigma \ge 0\)। প্রতিটি রাশিকে একটি বাস্তব ধ্রুবক \(\lambda\) দিয়ে গুণ করা হয়েছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমক বিচ্যুতি সর্বদা অঋণাত্মক এবং \(\lambda\) ধনাত্মক, ঋণাত্মক বা শূন্য হতে পারে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. যৌগিক গড়: \(\bar{a} = \frac{1}{n}\sum_{i=1}^{n} a_i\)।<br/>২. সমক বিচ্যুতি: \(\sigma = \sqrt{\frac{1}{n}\sum_{i=1}^{n} (a_i - \bar{a})^2}\)।<br/>৩. যেকোনো বাস্তব \(\lambda\)-এর জন্য \(\sqrt{\lambda^2} = |\lambda|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>নতুন রাশিগুলির গড় হলো \(\bar{b} = \lambda\bar{a}\)।<br/>অতএব নতুন সমক বিচ্যুতি:<br/>\(\sigma' = \sqrt{\frac{1}{n}\sum_{i=1}^{n} (\lambda a_i - \lambda \bar{a})^2} = \sqrt{\lambda^2 \cdot \frac{1}{n}\sum_{i=1}^{n} (a_i - \bar{a})^2} = |\lambda|\sigma\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমক বিচ্যুতি কখনোই ঋণাত্মক হতে পারে না বলে \(\lambda &lt; 0\) হলেও তা \(|\lambda|\sigma\) হবে। অতএব, নির্ণেয় সমক বিচ্যুতি \(|\lambda|\sigma\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\lambda\sigma\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\lambda\sigma\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(|\lambda|\sigma\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\lambda^n \sigma\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:statistics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q38 - Independence of two events from probabilities</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(A\) and \(B\) be two events such that \(P(A \cap B) = \frac{1}{6}\), \(P(A \cup B) = \frac{31}{45}\) and \(P(\bar{B}) = \frac{7}{10}\), then</p><hr/><p>ধরা যাক \(A\) ও \(B\) এমন দুটি ঘটনা যে \(P(A \cap B) = \frac{1}{6}\), \(P(A \cup B) = \frac{31}{45}\) এবং \(P(\bar{B}) = \frac{7}{10}\) তাহলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(P(A \cap B) = \frac{1}{6}\), \(P(A \cup B) = \frac{31}{45}\), and \(P(\bar{B}) = \frac{7}{10}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(A\) and \(B\) are events in a probability space with \(0 \le P(A), P(B) \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Complement rule: \(P(B) = 1 - P(\bar{B})\).<br/>2. Addition rule: \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\).<br/>3. Definition of independence: \(A\) and \(B\) are independent if \(P(A \cap B) = P(A)P(B)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find \(P(B)\):<br/>\(P(B) = 1 - \frac{7}{10} = \frac{3}{10}\).<br/>Using the addition rule to find \(P(A)\):<br/>\(\frac{31}{45} = P(A) + \frac{3}{10} - \frac{1}{6}\)<br/>Note that \(\frac{3}{10} - \frac{1}{6} = \frac{9 - 5}{30} = \frac{4}{30} = \frac{2}{15} = \frac{6}{45}\).<br/>Thus:<br/>\(P(A) = \frac{31}{45} - \frac{6}{45} = \frac{25}{45} = \frac{5}{9}\).<br/>Now check the product \(P(A)P(B)\):<br/>\(P(A)P(B) = \frac{5}{9} \times \frac{3}{10} = \frac{15}{90} = \frac{1}{6} = P(A \cap B)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Also, \(P(A|B) = P(A) = \frac{5}{9} &gt; \frac{1}{6}\) and \(P(B|A) = P(B) = \frac{3}{10} &gt; \frac{1}{6}\), and \(P(A \cap B) \neq 0\) so they are not mutually exclusive. Therefore, \(A\) and \(B\) are independent.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত তথ্য হলো \(P(A \cap B) = \frac{1}{6}\), \(P(A \cup B) = \frac{31}{45}\) এবং \(P(\bar{B}) = \frac{7}{10}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(A\) ও \(B\) একটি সম্ভাবনা ক্ষেত্রের দুটি ঘটনা, যেখানে \(0 \le P(A), P(B) \le 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. পূরক ঘটনার সূত্র: \(P(B) = 1 - P(\bar{B})\)।<br/>২. যোগের সূত্র: \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)।<br/>৩. স্বতন্ত্র ঘটনার শর্ত: \(P(A \cap B) = P(A)P(B)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(P(B) = 1 - \frac{7}{10} = \frac{3}{10}\)।<br/>যোগের সূত্র ব্যবহার করে পাই:<br/>\(\frac{31}{45} = P(A) + \frac{3}{10} - \frac{1}{6}\)<br/>যেহেতু \(\frac{3}{10} - \frac{1}{6} = \frac{2}{15} = \frac{6}{45}\), তাই:<br/>\(P(A) = \frac{31}{45} - \frac{6}{45} = \frac{25}{45} = \frac{5}{9}\)।<br/>এখন, \(P(A)P(B) = \frac{5}{9} \times \frac{3}{10} = \frac{1}{6} = P(A \cap B)\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(P(A \cap B) = P(A)P(B)\) সিদ্ধ হওয়ায় \(A\) এবং \(B\) স্বতন্ত্র ঘটনা।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A\) and \(B\) are independent</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A\) and \(B\) are mutually exclusive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P\left(\frac{A}{B}\right) &lt; \frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P\left(\frac{B}{A}\right) &lt; \frac{1}{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q39 - Trigonometric value using double angle formula</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The value of \(\cos 15^\circ \cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\) is</p><hr/><p>\(\cos 15^\circ \cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\) এর মান হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the trigonometric expression \(\cos 15^\circ \cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All angles are in degrees, and \(2 \times 7\frac{1}{2}^\circ = 15^\circ\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Double-angle identity for sine: \(\sin(2\theta) = 2\sin\theta\cos\theta\), or \(\sin\theta\cos\theta = \frac{1}{2}\sin(2\theta)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying \(\sin\theta\cos\theta = \frac{1}{2}\sin(2\theta)\) with \(\theta = 7\frac{1}{2}^\circ\):<br/>\(\cos 15^\circ \left(\cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\right) = \cos 15^\circ \left(\frac{1}{2}\sin 15^\circ\right) = \frac{1}{2}\sin 15^\circ \cos 15^\circ\).<br/>Applying the same identity again with \(\theta = 15^\circ\):<br/>\(= \frac{1}{2}\left(\frac{1}{2}\sin 30^\circ\right) = \frac{1}{4}\sin 30^\circ\).<br/>Since \(\sin 30^\circ = \frac{1}{2}\):<br/>\(= \frac{1}{4} \cdot \frac{1}{2} = \frac{1}{8}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All factors are positive in the first quadrant, and \(\frac{1}{8} = 0.125\). Thus, the value of the expression is \(\frac{1}{8}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(\cos 15^\circ \cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\) রাশিটির মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সব কোণ ডিগ্রিতে পরিমাপ করা হয়েছে এবং \(2 \times 7\frac{1}{2}^\circ = 15^\circ\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>গুণিতক কোণের সূত্র: \(\sin(2\theta) = 2\sin\theta\cos\theta\), অর্থাৎ \(\sin\theta\cos\theta = \frac{1}{2}\sin(2\theta)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(\theta = 7\frac{1}{2}^\circ\)-এর জন্য সূত্র প্রয়োগ করে পাই:<br/>\(\cos 15^\circ \left(\cos 7\frac{1}{2}^\circ \sin 7\frac{1}{2}^\circ\right) = \frac{1}{2}\cos 15^\circ \sin 15^\circ\)।<br/>পুনরায় \(\theta = 15^\circ\)-এর জন্য সূত্র প্রয়োগ করে পাই:<br/>\(= \frac{1}{2}\left(\frac{1}{2}\sin 30^\circ\right) = \frac{1}{4}\sin 30^\circ = \frac{1}{4} \cdot \frac{1}{2} = \frac{1}{8}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রথম পাদে সব ত্রিকোণমিতিক অনুপাত ধনাত্মক, এবং নির্ণেয় মান হলো \(\frac{1}{8}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{8}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{16}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q40 - Interval of smallest positive root of tan x equals x</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The smallest positive root of the equation \(\tan x - x = 0\) lies in</p><hr/><p>\(\tan x - x = 0\) সমীকরণের সর্বনিম্ন ধনাত্মক বীজটি যে অন্তরালে থাকবে সেটি হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We consider the equation \(\tan x - x = 0\), i.e., \(\tan x = x\), for \(x &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We examine the open intervals \(\left(0, \frac{\pi}{2}\right)\), \(\left(\frac{\pi}{2}, \pi\right)\), and \(\left(\pi, \frac{3\pi}{2}\right)\) where \(\tan x\) is continuous.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x \in \left(0, \frac{\pi}{2}\right)\), \(\tan x &gt; x\).<br/>2. Intermediate Value Theorem (IVT): if \(g(x)\) is continuous on \([a, b]\) and takes opposite signs, it has a root in \((a, b)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>- On \(\left(0, \frac{\pi}{2}\right)\): since \(\frac{d}{dx}(\tan x - x) = \sec^2 x - 1 = \tan^2 x &gt; 0\) and \(\tan 0 - 0 = 0\), we have \(\tan x - x &gt; 0\) throughout \(\left(0, \frac{\pi}{2}\right)\). So there is no root here.<br/>- On \(\left(\frac{\pi}{2}, \pi\right)\): \(\tan x &lt; 0\) while \(x &gt; 0\), so \(\tan x - x &lt; 0\). Thus there is no root here (and at \(x = \pi\), \(\tan\pi - \pi = -\pi \neq 0\)).<br/>- On \(\left(\pi, \frac{3\pi}{2}\right)\): \(g(x) = \tan x - x\) is continuous, \(g(\pi) = -\pi &lt; 0\), and as \(x \to \left(\frac{3\pi}{2}\right)^-\), \(\tan x - x \to +\infty\). By the Intermediate Value Theorem, there exists a root in \(\left(\pi, \frac{3\pi}{2}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(g'(x) = \tan^2 x &gt; 0\) on \(\left(\pi, \frac{3\pi}{2}\right)\), this root is unique in the interval (approximately \(x \approx 4.4934\)). Hence, the smallest positive root lies in \(\left(\pi, \frac{3\pi}{2}\right)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(x &gt; 0\)-এর জন্য \(\tan x - x = 0\) অর্থাৎ \(\tan x = x\) সমীকরণটি বিবেচনা করা হয়েছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\tan x\) যে অন্তরালগুলিতে সন্তত, যেমন \(\left(0, \frac{\pi}{2}\right)\), \(\left(\frac{\pi}{2}, \pi\right)\) এবং \(\left(\pi, \frac{3\pi}{2}\right)\), সেগুলিতে অপেক্ষকটির চিহ্ন পরীক্ষা করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x \in \left(0, \frac{\pi}{2}\right)\)-এর জন্য \(\tan x &gt; x\)।<br/>২. মধ্যবর্তী মান উপপাদ্য (IVT): কোনো সন্তত অপেক্ষক অন্তরালের দুই প্রান্তে বিপরীত চিহ্নযুক্ত হলে অন্তরালটির মধ্যে অন্তত একটি বীজ থাকে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>- \(\left(0, \frac{\pi}{2}\right)\) অন্তরালে: \(\tan x &gt; x\) হওয়ায় কোনো বীজ নেই।<br/>- \(\left(\frac{\pi}{2}, \pi\right)\) অন্তরালে: \(\tan x &lt; 0\) এবং \(x &gt; 0\), তাই \(\tan x - x &lt; 0\), ফলে কোনো বীজ নেই।<br/>- \(\left(\pi, \frac{3\pi}{2}\right)\) অন্তরালে: \(g(x) = \tan x - x\) সন্তত, \(g(\pi) = -\pi &lt; 0\) এবং \(x \to \left(\frac{3\pi}{2}\right)^-\) হলে \(g(x) \to +\infty\)। সুতরাং মধ্যবর্তী মান উপপাদ্য অনুযায়ী \(\left(\pi, \frac{3\pi}{2}\right)\) অন্তরালে একটি বীজ রয়েছে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\left(\pi, \frac{3\pi}{2}\right)\)-তে সর্বনিম্ন ধনাত্মক বীজটি অবস্থিত (প্রায় \(4.4934\))। অতএব, নির্ণেয় অন্তরালটি হলো \(\left(\pi, \frac{3\pi}{2}\right)\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(0, \frac{\pi}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{\pi}{2}, \pi\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\pi, \frac{3\pi}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{3\pi}{2}, 2\pi\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q41 - Circumradius of pedal triangle in terms of R</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If in a triangle \(ABC\), \(AD\), \(BE\) and \(CF\) are the altitudes and \(R\) is the circumradius, then the radius of the circumcircle of \(\triangle DEF\) is</p><hr/><p>\(\triangle ABC\) এর \(AD\), \(BE\) ও \(CF\) তিনটি উন্নতি, \(R\) উহার পরিব্যাসার্থ হলে \(\triangle DEF\) এর পরিব্যাসার্থ হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), \(AD\), \(BE\), and \(CF\) are the three altitudes (feet \(D, E, F\) on \(BC, CA, AB\) respectively), and \(R\) is the circumradius of \(\triangle ABC\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\triangle DEF\) is the pedal (orthic) triangle of \(\triangle ABC\), assumed non-right-angled so that \(D, E, F\) are distinct.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Nine-point circle theorem: the circumcircle of the pedal triangle \(\triangle DEF\) (which passes through the feet of the three altitudes \(D, E, F\)) is the nine-point circle of \(\triangle ABC\).<br/>2. The radius of the nine-point circle of a triangle with circumradius \(R\) is \(\frac{R}{2}\).<br/>(Alternatively, using side lengths and angles: \(EF = a\cos A = 2R\sin A\cos A = R\sin 2A\), and \(\angle EDF = 180^\circ - 2A\), so by the Sine Rule in \(\triangle DEF\), \(2R_{\triangle DEF} = \frac{EF}{\sin(180^\circ - 2A)} = \frac{R\sin 2A}{\sin 2A} = R \implies R_{\triangle DEF} = \frac{R}{2}\).)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the Sine Rule in \(\triangle DEF\) (for an acute triangle):<br/>Side \(EF = R\sin 2A\) and opposite angle \(\angle EDF = \pi - 2A\).<br/>Thus, the circumradius \(R'\) of \(\triangle DEF\) is:<br/>\(R' = \frac{EF}{2\sin(\angle EDF)} = \frac{R\sin 2A}{2\sin(\pi - 2A)} = \frac{R\sin 2A}{2\sin 2A} = \frac{R}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For an equilateral triangle of side \(a\), \(R = \frac{a}{\sqrt{3}}\), and \(\triangle DEF\) is an equilateral triangle of side \(\frac{a}{2}\), whose circumradius is \(\frac{a/2}{\sqrt{3}} = \frac{R}{2}\). Hence, the circumradius of \(\triangle DEF\) is \(\frac{R}{2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(\triangle ABC\)-এর তিনটি উন্নতি হলো \(AD, BE, CF\) এবং পরিব্যাসার্থ \(R\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\triangle DEF\) হলো \(\triangle ABC\)-এর পাদত্রিভুজ (pedal triangle)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. নববিন্দু বৃত্ত উপপাদ্য অনুযায়ী, উন্নতি তিনটির পাদবিন্দু \(D, E, F\) দিয়ে অতিক্রান্ত বৃত্তটি হলো \(\triangle ABC\)-এর নববিন্দু বৃত্ত, যার ব্যাসার্ধ \(\frac{R}{2}\)।<br/>২. সাইন সূত্র: \(\triangle DEF\)-এ \(EF = R\sin 2A\) এবং \(\angle EDF = \pi - 2A\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\triangle DEF\)-এ সাইন সূত্র প্রয়োগ করে এর পরিব্যাসার্থ \(R'\) নির্ণয় করলে:<br/>\(R' = \frac{EF}{2\sin(\angle EDF)} = \frac{R\sin 2A}{2\sin(\pi - 2A)} = \frac{R\sin 2A}{2\sin 2A} = \frac{R}{2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমবাহু ত্রিভুজের ক্ষেত্রে \(D, E, F\) বাহুগুলির মধ্যবিন্দু হওয়ায় \(\triangle DEF\)-এর বাহুর দৈর্ঘ্য অর্ধেক এবং পরিব্যাসার্থ \(\frac{R}{2}\)। অতএব, \(\triangle DEF\)-এর পরিব্যাসার্থ \(\frac{R}{2}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{R}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2R}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}R\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>None of these</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q42 - Collinearity of four given points</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The points \((-a, -b)\), \((a, b)\), \((0, 0)\) and \((a^2, ab)\), \(a \neq 0\), \(b \neq 0\) are always</p><hr/><p>\((-a, -b)\), \((a, b)\), \((0, 0)\) এবং \((a^2, ab)\), \(a \neq 0\), \(b \neq 0\) বিন্দু চারটি সর্বদা</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given four points: \(P_1(-a, -b)\), \(P_2(a, b)\), \(O(0, 0)\), and \(P_3(a^2, ab)\), with \(a \neq 0\) and \(b \neq 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a \neq 0\), all slopes with respect to the origin \(O(0, 0)\) are finite and well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Points \((x_1, y_1), (x_2, y_2), \dots\) are collinear if they all satisfy the same linear equation \(Ax + By + C = 0\), or equivalently if the slopes of the segments joining them to a common point are equal.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the equation of the line passing through \(O(0, 0)\) and \(P_2(a, b)\):<br/>\(\frac{y - 0}{x - 0} = \frac{b - 0}{a - 0} \implies bx - ay = 0\).<br/>Check if the other two points satisfy \(bx - ay = 0\):<br/>- For \(P_1(-a, -b)\): \(b(-a) - a(-b) = -ab + ab = 0\).<br/>- For \(P_3(a^2, ab)\): \(b(a^2) - a(ab) = a^2 b - a^2 b = 0\).<br/>Since all four points satisfy \(bx - ay = 0\), they all lie on the same straight line.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because all four points lie on the line \(y = \frac{b}{a}x\), they are always collinear.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত চারটি বিন্দু হলো \(P_1(-a, -b)\), \(P_2(a, b)\), \(O(0, 0)\) এবং \(P_3(a^2, ab)\), যেখানে \(a \neq 0, b \neq 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(a \neq 0\), তাই মূলবিন্দু \(O(0, 0)\)-এর সাপেক্ষে প্রতিটি বিন্দুর প্রবণতা (slope) সসীম ও সংজ্ঞাত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একাধিক বিন্দু সমরেখ হবে যদি তারা সকলেই একই একঘাত সমীকরণ \(Ax + By + C = 0\)-কে সিদ্ধ করে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(O(0, 0)\) এবং \(P_2(a, b)\) বিন্দুগামী সরলরেখার সমীকরণ হলো:<br/>\(bx - ay = 0\)।<br/>বাকি বিন্দু দুটি বসিয়ে পরীক্ষা করে পাই:<br/>- \(P_1(-a, -b)\)-এর জন্য: \(b(-a) - a(-b) = 0\)।<br/>- \(P_3(a^2, ab)\)-এর জন্য: \(b(a^2) - a(ab) = 0\)।<br/>সুতরাং চারটি বিন্দুই \(bx - ay = 0\) সরলরেখার উপর অবস্থিত।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>চারটি বিন্দুই একই সরলরেখায় অবস্থিত হওয়ায় তারা সর্বদা সমরেখ।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>collinear</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>vertices of a parallelogram</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>vertices of a rectangle</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>lie on a circle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q43 - Locus of midpoint of feet of perpendiculars</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The line \(AB\) cuts off equal intercepts \(2a\) from the axes. From any point \(P\) on the line \(AB\) perpendiculars \(PR\) and \(PS\) are drawn on the axes. Locus of mid-point of \(RS\) is</p><hr/><p>\(AB\) একটি সরলরেখা অক্ষদ্বয় থেকে সমান অংশ \(2a\) ছেদ করে। \(AB\) সরলরেখার উপরিস্থ যে কোন বিন্দু \(P\) থেকে অক্ষদ্বয়ের উপর \(PR\) ও \(PS\) লম্ব টানা হল। \(RS\)-এর মধ্যবিন্দুর সঞ্চারণপথ হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(AB\) cuts off equal intercepts \(2a\) on both coordinate axes. Point \(P\) lies on line \(AB\), and \(PR, PS\) are perpendiculars from \(P\) to the \(x\)-axis and \(y\)-axis respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the coordinates of \(P\) be \((\alpha, \beta)\), and let the mid-point of \(RS\) be \(M(h, k)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Intercept form of a line: \(\frac{x}{p} + \frac{y}{q} = 1\).<br/>2. Mid-point formula: the mid-point of \((x_1, y_1)\) and \((x_2, y_2)\) is \(\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of line \(AB\) with equal intercepts \(2a\) is:<br/>\(\frac{x}{2a} + \frac{y}{2a} = 1 \implies x + y = 2a\).<br/>Since \(P(\alpha, \beta)\) lies on \(AB\), we have \(\alpha + \beta = 2a\).<br/>The feet of the perpendiculars from \(P(\alpha, \beta)\) on the \(x\)-axis and \(y\)-axis are \(R(\alpha, 0)\) and \(S(0, \beta)\).<br/>The mid-point \(M(h, k)\) of \(RS\) satisfies:<br/>\(h = \frac{\alpha + 0}{2} = \frac{\alpha}{2} \implies \alpha = 2h\),<br/>\(k = \frac{0 + \beta}{2} = \frac{\beta}{2} \implies \beta = 2k\).<br/>Substituting \(\alpha = 2h\) and \(\beta = 2k\) into \(\alpha + \beta = 2a\):<br/>\(2h + 2k = 2a \implies h + k = a\).<br/>Replacing \((h, k)\) with \((x, y)\), the required locus is \(x + y = a\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(P = (2a, 0)\), \(R = (2a, 0), S = (0, 0)\), and the mid-point is \((a, 0)\), which satisfies \(x + y = a\). Thus, the locus is \(x + y = a\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(AB\) সরলরেখাটি অক্ষদ্বয় থেকে সমান \(2a\) অংশ ছেদ করে। \(AB\) সরলরেখার উপর যেকোনো বিন্দু \(P\) থেকে অক্ষদ্বয়ের উপর \(PR\) এবং \(PS\) লম্ব টানা হয়েছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(P\) বিন্দুর স্থানাঙ্ক \((\alpha, \beta)\) এবং \(RS\)-এর মধ্যবিন্দু \(M(h, k)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. ছেদিতাংশ আকারে সরলরেখার সমীকরণ: \(\frac{x}{p} + \frac{y}{q} = 1\)।<br/>২. মধ্যবিন্দুর স্থানাঙ্ক: \(\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(AB\) সরলরেখার সমীকরণ হলো \(\frac{x}{2a} + \frac{y}{2a} = 1 \implies x + y = 2a\)।<br/>যেহেতু \(P(\alpha, \beta)\) এই রেখার উপর অবস্থিত, তাই \(\alpha + \beta = 2a\)।<br/>\(R\) ও \(S\) বিন্দুর স্থানাঙ্ক যথাক্রমে \((\alpha, 0)\) এবং \((0, \beta)\)।<br/>\(RS\)-এর মধ্যবিন্দু \((h, k)\) হলে, \(h = \frac{\alpha}{2} \implies \alpha = 2h\) এবং \(k = \frac{\beta}{2} \implies \beta = 2k\)।<br/>\(\alpha + \beta = 2a\)-তে মান বসিয়ে পাই:<br/>\(2h + 2k = 2a \implies h + k = a\)।<br/>অতএব, নির্ণেয় সঞ্চারপথ হলো \(x + y = a\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(P = (2a, 0)\) হলে \(RS\)-এর মধ্যবিন্দু \((a, 0)\), যা \(x + y = a\) সমীকরণকে সিদ্ধ করে। অতএব, সঞ্চারপথটি হলো \(x + y = a\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x - y = \frac{a}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x + y = a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 = 4a^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 - y^2 = 2a^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q44 - Area of triangle formed by three lines</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>\(x + 8y - 22 = 0\), \(5x + 2y - 34 = 0\), \(2x - 3y + 13 = 0\) are the three sides of a triangle. The area of the triangle is</p><hr/><p>একটি ত্রিভুজের তিনটি বাহুর সমীকরণ হল \(x + 8y - 22 = 0\), \(5x + 2y - 34 = 0\), \(2x - 3y + 13 = 0\) ত্রিভুজটির ক্ষেত্রফল হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The three sides of the triangle are:<br/>\(L_1: x + 8y - 22 = 0\)<br/>\(L_2: 5x + 2y - 34 = 0\)<br/>\(L_3: 2x - 3y + 13 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Area of a triangle is positive, so we take the absolute value of the determinant formula.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area of a triangle with vertices \((x_1, y_1), (x_2, y_2), (x_3, y_3)\):<br/>\(\Delta = \frac{1}{2}\left|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\right|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the three vertices by solving pairs of equations:<br/>1. Intersection of \(L_1\) and \(L_2\):<br/>From \(L_1\), \(x = 22 - 8y\). Substituting into \(L_2\): \(5(22 - 8y) + 2y - 34 = 0 \implies 76 - 38y = 0 \implies y = 2\), and \(x = 6\). So \(A = (6, 2)\).<br/>2. Intersection of \(L_1\) and \(L_3\):<br/>Substituting \(x = 22 - 8y\) into \(L_3\): \(2(22 - 8y) - 3y + 13 = 0 \implies 57 - 19y = 0 \implies y = 3\), and \(x = -2\). So \(B = (-2, 3)\).<br/>3. Intersection of \(L_2\) and \(L_3\):<br/>Multiplying \(L_2\) by \(3\) and \(L_3\) by \(2\) and adding: \((15x + 6y - 102) + (4x - 6y + 26) = 0 \implies 19x - 76 = 0 \implies x = 4\), and \(y = 7\). So \(C = (4, 7)\).<br/>Computing the area of \(\triangle ABC\):<br/>\(\Delta = \frac{1}{2}\left|6(3 - 7) + (-2)(7 - 2) + 4(2 - 3)\right| = \frac{1}{2}\left|-24 - 10 - 4\right| = \frac{38}{2} = 19\) sq. units.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each vertex satisfies its two defining line equations. Hence, the area of the triangle is \(19\) square units.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>ত্রিভুজটির তিনটি বাহুর সমীকরণ হলো \(L_1: x + 8y - 22 = 0\), \(L_2: 5x + 2y - 34 = 0\) এবং \(L_3: 2x - 3y + 13 = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ক্ষেত্রফল ধনাত্মক হওয়ায় নির্ণায়ক সূত্রের পরম মান নেওয়া হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((x_1, y_1), (x_2, y_2), (x_3, y_3)\) শীর্ষবিন্দু বিশিষ্ট ত্রিভুজের ক্ষেত্রফল:<br/>\(\Delta = \frac{1}{2}\left|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\right|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমীকরণগুলি সমাধান করে শীর্ষবিন্দু তিনটি নির্ণয় করে পাই:<br/>১. \(L_1\) ও \(L_2\)-এর ছেদবিন্দু: \(A(6, 2)\)।<br/>২. \(L_1\) ও \(L_3\)-এর ছেদবিন্দু: \(B(-2, 3)\)।<br/>৩. \(L_2\) ও \(L_3\)-এর ছেদবিন্দু: \(C(4, 7)\)।<br/>অতএব, \(\triangle ABC\)-এর ক্ষেত্রফল:<br/>\(\Delta = \frac{1}{2}\left|6(3 - 7) + (-2)(7 - 2) + 4(2 - 3)\right| = \frac{1}{2}\left|-24 - 10 - 4\right| = \frac{38}{2} = 19\) বর্গ একক।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রতিটি শীর্ষবিন্দু সংশ্লিষ্ট দুটি সরলরেখার সমীকরণকে সিদ্ধ করে। অতএব, ত্রিভুজটির ক্ষেত্রফল \(19\) বর্গ একক।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>36 square unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>19 square unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>42 square unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>72 square unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q45 - Point lying on line through symmetric points</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The line through the points \((a, b)\) and \((-a, -b)\) passes through the point&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\((a, b)\) এবং \((-a, -b)\) বিন্দুগামী সরলরেখাটি যে বিন্দু দিয়ে যাবে, তা হবে&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;The line satisfies \(ay=bx\). Option C, \((a^2,ab)\), lies on the line. However, D, \((a,b)\), is also a defining point on the line; the printed single-choice question therefore has an additional mathematically valid option. This quiz currently scores only C as correct.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;সরলরেখাটির সমীকরণ \(ay=bx\)। এই কুইজে C-কে সঠিক ধরা হয়েছে। তবে D-ও সরলরেখার একটি নির্ধারক বিন্দু; ফলে মুদ্রিত একক-উত্তরের প্রশ্নে দুটি বিকল্পই গাণিতিকভাবে সঠিক। বর্তমানে একটি বিকল্পেই নম্বর দেওয়া হয়।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((1, 1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((3a, -2b)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\((a^2, ab)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\((a, b)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q46 - Locus of intersection of lines with parameter K</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The locus of the point of intersection of the straight lines \(\frac{x}{a} + \frac{y}{b} = K\) and \(\frac{x}{a} - \frac{y}{b} = \frac{1}{K}\), where \(K\) is a non-zero real variable, is given by</p><hr/><p>শূন্য নয় এমন বাস্তব সংখ্যা \(K\) হলে \(\frac{x}{a} + \frac{y}{b} = K\) এবং \(\frac{x}{a} - \frac{y}{b} = \frac{1}{K}\) সরলরেখাদ্বয়ের ছেদবিন্দুর সঞ্চারণপথ হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two families of straight lines \(\frac{x}{a} + \frac{y}{b} = K\) and \(\frac{x}{a} - \frac{y}{b} = \frac{1}{K}\), where \(K \in \mathbb{R} \setminus \{0\}\) is a parameter, and \(a, b \neq 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \((h, k)\) be the coordinates of the point of intersection for a given \(K \neq 0\). To find the locus, we eliminate the parameter \(K\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The standard equation of a hyperbola centered at the origin is \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \((h, k)\) lies on both lines:<br/>\(\frac{h}{a} + \frac{k}{b} = K\) and \(\frac{h}{a} - \frac{k}{b} = \frac{1}{K}\).<br/>Multiplying the two equations together eliminates \(K\):<br/>\(\left(\frac{h}{a} + \frac{k}{b}\right)\left(\frac{h}{a} - \frac{k}{b}\right) = K \cdot \frac{1}{K} = 1\)<br/>\(\frac{h^2}{a^2} - \frac{k^2}{b^2} = 1\).<br/>Replacing \((h, k)\) with \((x, y)\), the equation of the locus is:<br/>\(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The equation \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) represents a hyperbola. Note that as \(K\) ranges over all non-zero real numbers, every point on this hyperbola is obtained. Thus, the locus is a hyperbola.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত সরলরেখা দুটি হলো \(\frac{x}{a} + \frac{y}{b} = K\) এবং \(\frac{x}{a} - \frac{y}{b} = \frac{1}{K}\), যেখানে \(K\) একটি অশূন্য বাস্তব চলরাশি এবং \(a, b \neq 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি ছেদবিন্দুটির স্থানাঙ্ক \((h, k)\)। সঞ্চারপথ নির্ণয়ের জন্য \(K\)-কে অপনয়ন করতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মূলবিন্দুতে কেন্দ্রবিশিষ্ট পরাবৃত্তের (hyperbola) আদর্শ সমীকরণ হলো \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \((h, k)\) উভয় রেখার উপর অবস্থিত:<br/>\(\frac{h}{a} + \frac{k}{b} = K\) এবং \(\frac{h}{a} - \frac{k}{b} = \frac{1}{K}\)।<br/>সমীকরণ দুটি গুণ করে পাই:<br/>\(\left(\frac{h}{a} + \frac{k}{b}\right)\left(\frac{h}{a} - \frac{k}{b}\right) = K \cdot \frac{1}{K} = 1\)<br/>\(\frac{h^2}{a^2} - \frac{k^2}{b^2} = 1\)।<br/>\((h, k)\)-এর স্থলে \((x, y)\) বসিয়ে সঞ্চারপথের সমীকরণ পাই:<br/>\(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) একটি পরাবৃত্তের (hyperbola) সমীকরণ। অতএব, নির্ণেয় সঞ্চারপথটি হলো একটি পরাবৃত্ত (hyperbola)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q47 - Tangent to circle parallel to given line</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The equation of a line parallel to the line \(3x + 4y = 0\) and touching the circle \(x^2 + y^2 = 9\) in the first quadrant is</p><hr/><p>\(3x + 4y = 0\) সরলরেখার সঙ্গে সমান্তরাল একটি সরলরেখা \(x^2 + y^2 = 9\) বৃত্তকে প্রথম পাদে স্পর্শ করেছে। সেই সরলরেখাটির সমীকরণ হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The tangent line is parallel to \(3x + 4y = 0\) and touches the circle \(x^2 + y^2 = 9\) at a point in the first quadrant.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any line parallel to \(3x + 4y = 0\) has the form \(3x + 4y = c\). Since the point of tangency \((x_0, y_0)\) is in the first quadrant (\(x_0 &gt; 0, y_0 &gt; 0\)), we must have \(c = 3x_0 + 4y_0 &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A line \(ax + by - c = 0\) is tangent to a circle with center \((0, 0)\) and radius \(r\) if the perpendicular distance from the center to the line equals \(r\): \(\frac{|c|}{\sqrt{a^2 + b^2}} = r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The circle \(x^2 + y^2 = 9\) has center \((0, 0)\) and radius \(r = 3\).<br/>Applying the tangency condition to \(3x + 4y - c = 0\):<br/>\(\frac{|c|}{\sqrt{3^2 + 4^2}} = 3 \implies \frac{|c|}{5} = 3 \implies |c| = 15 \implies c = \pm 15\).<br/>Since the line touches the circle in the first quadrant, \(c &gt; 0\), so \(c = 15\).<br/>Thus, the required equation is \(3x + 4y = 15\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The point of tangency is \(\left(\frac{9}{5}, \frac{12}{5}\right)\), which indeed lies in the first quadrant and satisfies both \(x^2 + y^2 = \frac{81 + 144}{25} = 9\) and \(3x + 4y = \frac{27 + 48}{5} = 15\). Hence, the equation is \(3x + 4y = 15\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>স্পর্শক সরলরেখাটি \(3x + 4y = 0\) রেখার সমান্তরাল এবং \(x^2 + y^2 = 9\) বৃত্তকে প্রথম পাদে স্পর্শ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(3x + 4y = 0\)-এর সমান্তরাল যেকোনো সরলরেখার সমীকরণ \(3x + 4y = c\)। যেহেতু স্পর্শবিন্দু \((x_0, y_0)\) প্রথম পাদে অবস্থিত (\(x_0 &gt; 0, y_0 &gt; 0\)), তাই \(c = 3x_0 + 4y_0 &gt; 0\) হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মূলবিন্দু \((0, 0)\) কেন্দ্র ও \(r\) ব্যাসার্ধবিশিষ্ট বৃত্তের স্পর্শক \(ax + by - c = 0\) হওয়ার শর্ত হলো কেন্দ্র থেকে রেখার লম্ব দূরত্ব \(\frac{|c|}{\sqrt{a^2 + b^2}} = r\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বৃত্তটির কেন্দ্র \((0, 0)\) এবং ব্যাসার্ধ \(r = 3\)।<br/>স্পর্শক হওয়ার শর্ত প্রয়োগ করে পাই:<br/>\(\frac{|c|}{\sqrt{3^2 + 4^2}} = 3 \implies \frac{|c|}{5} = 3 \implies |c| = 15 \implies c = \pm 15\)।<br/>যেহেতু স্পর্শবিন্দুটি প্রথম পাদে অবস্থিত, তাই \(c = 15\)।<br/>সুতরাং, নির্ণেয় সরলরেখার সমীকরণ \(3x + 4y = 15\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>স্পর্শবিন্দুটি হলো \(\left(\frac{9}{5}, \frac{12}{5}\right)\), যা প্রথম পাদে অবস্থিত। অতএব, সরলরেখাটির সমীকরণ \(3x + 4y = 15\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3x + 4y = 15\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 4y = 45\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 4y = 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 4y = 27\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q48 - Difference of x-coordinates of line-parabola intersections</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A line passing through the point of intersection of \(x + y = 4\) and \(x - y = 2\) makes an angle \(\tan^{-1}\left(\frac{3}{4}\right)\) with the \(x\)-axis. It intersects the parabola \(y^2 = 4(x - 3)\) at points \((x_1, y_1)\) and \((x_2, y_2)\) respectively. Then \(|x_1 - x_2|\) is equal to</p><hr/><p>দুটি সরলরেখা \(x + y = 4\) এবং \(x - y = 2\) এর ছেদ বিন্দুর ভিতর দিয়ে প্রসারিত রেখাটির নতি কোণ যদি \(\tan^{-1}\left(\frac{3}{4}\right)\) হয় এবং যদি এটি অধিবৃত্ত \(y^2 = 4(x - 3)\) কে দুটি বিন্দু \((x_1, y_1)\) এবং \((x_2, y_2)\) তে ছেদ করে তাহলে \(|x_1 - x_2|\) মান হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line passes through the intersection of \(x + y = 4\) and \(x - y = 2\), has inclination \(\theta = \tan^{-1}\left(\frac{3}{4}\right)\) with the \(x\)-axis, and intersects the parabola \(y^2 = 4(x - 3)\) at \((x_1, y_1)\) and \((x_2, y_2)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The slope of the line is \(m = \tan\theta = \frac{3}{4}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Point-slope form of a line: \(y - y_0 = m(x - x_0)\).<br/>2. For a quadratic equation \(ax^2 + bx + c = 0\) with roots \(x_1, x_2\), the absolute difference of roots is \(|x_1 - x_2| = \frac{\sqrt{b^2 - 4ac}}{|a|}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the intersection of \(x + y = 4\) and \(x - y = 2\):<br/>Adding the two equations: \(2x = 6 \implies x = 3\), and \(y = 4 - 3 = 1\). So the line passes through \((3, 1)\).<br/>Equation of the line with slope \(m = \frac{3}{4}\) through \((3, 1)\):<br/>\(y - 1 = \frac{3}{4}(x - 3) \implies y = \frac{3}{4}x - \frac{5}{4} = \frac{3x - 5}{4}\).<br/>Substituting \(y = \frac{3x - 5}{4}\) into the parabola \(y^2 = 4(x - 3)\):<br/>\(\left(\frac{3x - 5}{4}\right)^2 = 4(x - 3)\)<br/>\((3x - 5)^2 = 64(x - 3)\)<br/>\(9x^2 - 30x + 25 = 64x - 192\)<br/>\(9x^2 - 94x + 217 = 0\).<br/>The roots of this quadratic are \(x_1\) and \(x_2\). Therefore:<br/>\(|x_1 - x_2| = \frac{\sqrt{(-94)^2 - 4(9)(217)}}{9} = \frac{\sqrt{8836 - 7812}}{9} = \frac{\sqrt{1024}}{9} = \frac{32}{9}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(32^2 = 1024\), and the discriminant is positive, confirming two distinct real intersection points. Thus, \(|x_1 - x_2| = \frac{32}{9}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সরলরেখাটি \(x + y = 4\) এবং \(x - y = 2\)-এর ছেদবিন্দুগামী, এর নতি কোণ \(\theta = \tan^{-1}\left(\frac{3}{4}\right)\) এবং এটি \(y^2 = 4(x - 3)\) অধিবৃত্তকে \((x_1, y_1)\) ও \((x_2, y_2)\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সরলরেখাটির প্রবণতা হলো \(m = \tan\theta = \frac{3}{4}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. বিন্দু-প্রবণতা আকার: \(y - y_0 = m(x - x_0)\)।<br/>২. \(ax^2 + bx + c = 0\) দ্বিঘাত সমীকরণের বীজদ্বয় \(x_1, x_2\) হলে, \(|x_1 - x_2| = \frac{\sqrt{b^2 - 4ac}}{|a|}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x + y = 4\) এবং \(x - y = 2\) সমাধান করে ছেদবিন্দু পাওয়া যায় \((3, 1)\)।<br/>\((3, 1)\) বিন্দুগামী ও \(\frac{3}{4}\) প্রবণতাবিশিষ্ট সরলরেখার সমীকরণ:<br/>\(y - 1 = \frac{3}{4}(x - 3) \implies y = \frac{3x - 5}{4}\)।<br/>\(y^2 = 4(x - 3)\)-এ মান বসিয়ে পাই:<br/>\(\frac{(3x - 5)^2}{16} = 4(x - 3) \implies 9x^2 - 30x + 25 = 64x - 192 \implies 9x^2 - 94x + 217 = 0\)।<br/>অতএব:<br/>\(|x_1 - x_2| = \frac{\sqrt{(-94)^2 - 4(9)(217)}}{9} = \frac{\sqrt{8836 - 7812}}{9} = \frac{\sqrt{1024}}{9} = \frac{32}{9}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(32^2 = 1024\) এবং নিরূপক ধনাত্মক হওয়ায় দুটি বাস্তব ছেদবিন্দু বিদ্যমান। অতএব, \(|x_1 - x_2| = \frac{32}{9}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{16}{9}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{32}{9}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{40}{9}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{80}{9}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q49 - Equation of auxiliary circle of an ellipse</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The equation of auxiliary circle of the ellipse \(16x^2 + 25y^2 + 32x - 100y = 284\) is</p><hr/><p>\(16x^2 + 25y^2 + 32x - 100y = 284\) উপবৃত্তের সহায়ক বৃত্তের সমীকরণ হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the ellipse is \(16x^2 + 25y^2 + 32x - 100y = 284\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We complete the square in \(x\) and \(y\) to rewrite the ellipse in standard form \(\frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The auxiliary circle of an ellipse centered at \((h, k)\) with semi-major axis \(a\) (where \(a &gt; b\)) is the circle with center \((h, k)\) and radius \(a\): \((x - h)^2 + (y - k)^2 = a^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Grouping \(x\) and \(y\) terms and completing the square:<br/>\(16(x^2 + 2x) + 25(y^2 - 4y) = 284\)<br/>\(16(x^2 + 2x + 1) + 25(y^2 - 4y + 4) = 284 + 16 + 100\)<br/>\(16(x + 1)^2 + 25(y - 2)^2 = 400\).<br/>Dividing by \(400\):<br/>\(\frac{(x + 1)^2}{25} + \frac{(y - 2)^2}{16} = 1\).<br/>Here, the center is \((-1, 2)\) and \(a^2 = 25 &gt; b^2 = 16\), so the semi-major axis is \(a = 5\).<br/>Thus, the equation of the auxiliary circle is:<br/>\((x + 1)^2 + (y - 2)^2 = 25\).<br/>Expanding:<br/>\(x^2 + 2x + 1 + y^2 - 4y + 4 = 25\)<br/>\(x^2 + y^2 + 2x - 4y - 20 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The circle \(x^2 + y^2 + 2x - 4y - 20 = 0\) has center \((-1, 2)\) and radius \(\sqrt{(-1)^2 + 2^2 - (-20)} = \sqrt{25} = 5 = a\). Thus, the auxiliary circle is \(x^2 + y^2 + 2x - 4y - 20 = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>উপবৃত্তটির সমীকরণ হলো \(16x^2 + 25y^2 + 32x - 100y = 284\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x\) ও \(y\)-এর পূর্ণবর্গ করে উপবৃত্তটিকে \(\frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1\) আদর্শ আকারে প্রকাশ করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((h, k)\) কেন্দ্র ও \(a\) অর্ধ-পরাক্ষবিশিষ্ট (\(a &gt; b\)) উপবৃত্তের সহায়ক বৃত্তের সমীকরণ হলো \((x - h)^2 + (y - k)^2 = a^2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>পূর্ণবর্গ করে পাই:<br/>\(16(x^2 + 2x + 1) + 25(y^2 - 4y + 4) = 284 + 16 + 100\)<br/>\(16(x + 1)^2 + 25(y - 2)^2 = 400\)<br/>\(\frac{(x + 1)^2}{25} + \frac{(y - 2)^2}{16} = 1\)।<br/>এখানে কেন্দ্র \((-1, 2)\) এবং \(a^2 = 25 &gt; b^2 = 16\)।<br/>সুতরাং সহায়ক বৃত্তের সমীকরণ:<br/>\((x + 1)^2 + (y - 2)^2 = 25\)<br/>\(x^2 + y^2 + 2x - 4y - 20 = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x^2 + y^2 + 2x - 4y - 20 = 0\) বৃত্তটির কেন্দ্র \((-1, 2)\) এবং ব্যাসার্ধ \(5 = a\)। অতএব, নির্ণেয় সহায়ক বৃত্তের সমীকরণ \(x^2 + y^2 + 2x - 4y - 20 = 0\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 2x - 4y - 20 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 2x - 4y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((x + 1)^2 + (y - 2)^2 = 400\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((x + 1)^2 + (y - 2)^2 = 225\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q50 - Eccentricity of hyperbola with equilateral double ordinate</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(PQ\) is a double ordinate of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) such that \(\triangle OPQ\) is equilateral, \(O\) being the centre, then the eccentricity \(e\) satisfies</p><hr/><p>\(O\) কেন্দ্রীয় পরাবৃত্ত \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) এর \(PQ\) একটি দ্বিগুণ কোটি। \(\triangle OPQ\) একটি সমবাহু ত্রিভুজ হলে উহার উৎকেন্দ্রতা \(e\) এর জন্য নীচের কোনটি সত্য?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(PQ\) is a double ordinate of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) with center \(O(0, 0)\), and \(\triangle OPQ\) is an equilateral triangle.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Without loss of generality, let \(P = (a\sec\theta, b\tan\theta)\) and \(Q = (a\sec\theta, -b\tan\theta)\) lie on the right branch, with \(0 &lt; \theta &lt; \frac{\pi}{2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. In an equilateral triangle \(OPQ\) symmetric about the \(x\)-axis, \(OP\) makes an angle of \(30^\circ\) with the \(x\)-axis.<br/>2. Eccentricity of a hyperbola: \(e^2 = 1 + \frac{b^2}{a^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(OP\) makes an angle of \(30^\circ\) with the \(x\)-axis:<br/>\(\frac{b\tan\theta}{a\sec\theta} = \tan 30^\circ = \frac{1}{\sqrt{3}}\)<br/>\(\frac{b}{a}\sin\theta = \frac{1}{\sqrt{3}} \implies \sin\theta = \frac{a}{b\sqrt{3}}\).<br/>Because \(0 &lt; \theta &lt; \frac{\pi}{2}\), we must have \(0 &lt; \sin\theta &lt; 1\):<br/>\(\frac{a}{b\sqrt{3}} &lt; 1 \implies \frac{b}{a} &gt; \frac{1}{\sqrt{3}} \implies \frac{b^2}{a^2} &gt; \frac{1}{3}\).<br/>Using \(e^2 = 1 + \frac{b^2}{a^2}\):<br/>\(e^2 &gt; 1 + \frac{1}{3} = \frac{4}{3}\).<br/>Since \(e &gt; 1\) for a hyperbola, taking square roots yields:<br/>\(e &gt; \frac{2}{\sqrt{3}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, the asymptotes \(y = \pm \frac{b}{a}x\) must have slope greater than \(\tan 30^\circ = \frac{1}{\sqrt{3}}\) so that the ray \(y = \frac{1}{\sqrt{3}}x\) intersects the hyperbola. This requires \(\frac{b}{a} &gt; \frac{1}{\sqrt{3}}\), i.e., \(e &gt; \frac{2}{\sqrt{3}}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(O(0, 0)\) কেন্দ্রবিশিষ্ট \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) পরাবৃত্তের (hyperbola) \(PQ\) একটি দ্বিগুণ কোটি এবং \(\triangle OPQ\) একটি সমবাহু ত্রিভুজ।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(P(a\sec\theta, b\tan\theta)\) এবং \(Q(a\sec\theta, -b\tan\theta)\) পরাবৃত্তের ডান শাখায় অবস্থিত, যেখানে \(0 &lt; \theta &lt; \frac{\pi}{2}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x\)-অক্ষের সাপেক্ষে প্রতিসম সমবাহু \(\triangle OPQ\)-এ \(OP\) বাহুটি \(x\)-অক্ষের সাথে \(30^\circ\) কোণ উৎপন্ন করে।<br/>২. পরাবৃত্তের উৎকেন্দ্রতা: \(e^2 = 1 + \frac{b^2}{a^2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(OP\) বাহু \(x\)-অক্ষের সাথে \(30^\circ\) কোণ করায়:<br/>\(\frac{b\tan\theta}{a\sec\theta} = \tan 30^\circ = \frac{1}{\sqrt{3}} \implies \frac{b}{a}\sin\theta = \frac{1}{\sqrt{3}} \implies \sin\theta = \frac{a}{b\sqrt{3}}\)।<br/>যেহেতু \(0 &lt; \sin\theta &lt; 1\), তাই:<br/>\(\frac{a}{b\sqrt{3}} &lt; 1 \implies \frac{b^2}{a^2} &gt; \frac{1}{3}\)।<br/>অতএব:<br/>\(e^2 = 1 + \frac{b^2}{a^2} &gt; 1 + \frac{1}{3} = \frac{4}{3} \implies e &gt; \frac{2}{\sqrt{3}}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>জ্যামিতিকভাবেও \(y = \frac{1}{\sqrt{3}}x\) রশ্মি পরাবৃত্তকে ছেদ করতে হলে অসীমতটের নতি \(\frac{b}{a} &gt; \frac{1}{\sqrt{3}}\) হতে হবে। অতএব, \(e &gt; \frac{2}{\sqrt{3}}\) সত্য।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 &lt; e &lt; \frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e = \frac{2}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e = \frac{\sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e &gt; \frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

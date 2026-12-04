@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q11 - Conditional probability without replacement</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two integers \(r\) and \(s\) are drawn one at a time without replacement from the set \(\{1, 2, \dots, n\}\). Then \(P(r \le k \mid s \le k) =\) (\(k\) is an integer \(< n\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two integers \(r\) and \(s\) are drawn one after another without replacement from the set \(S = \{1, 2, \dots, n\}\), where \(k\) is an integer satisfying \(1 \le k < n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each ordered pair \((r, s)\) with \(r \neq s\) from \(S\) is equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The conditional probability is defined by \(P(A \mid B) = \frac{P(A \cap B)}{P(B)} = \frac{n(A \cap B)}{n(B)}\) for equally likely outcomes.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(A\) be the event \(r \le k\) and \(B\) be the event \(s \le k\).<br/>- For event \(B\) (\(s \le k\)): there are \(k\) choices for \(s\) from \(\{1, 2, \dots, k\}\), and for each choice, \(r\) can be any of the remaining \(n - 1\) elements of \(S\). Thus, \(n(B) = k(n - 1)\).<br/>- For event \(A \cap B\) (\(r \le k\) and \(s \le k\)): there are \(k\) choices for \(s\) and \(k - 1\) remaining choices for \(r\) in \(\{1, 2, \dots, k\}\). Thus, \(n(A \cap B) = k(k - 1)\).<br/>Therefore:<br/>\[P(r \le k \mid s \le k) = \frac{k(k - 1)}{k(n - 1)} = \frac{k - 1}{n - 1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(k = 1\), then \(s = 1\), so \(r\) cannot be \(\le 1\) (since draws are without replacement), giving probability \(0\); the formula \(\frac{1 - 1}{n - 1} = 0\) matches. Thus, the required probability is \(\frac{k - 1}{n - 1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{k}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{k}{n - 1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{k - 1}{n}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{k - 1}{n - 1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q12 - Biased coin tossed until first head</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A biased coin with probability \(p\) (\(0 < p < 1\)) of getting head is tossed until a head appears for the first time. If the probability that the number of tosses required is even is \(\frac{2}{5}\), then \(p =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A coin with probability of head \(p\) (\(0 < p < 1\)) is tossed repeatedly until the first head appears. The probability that an even number of tosses is required is \(\frac{2}{5}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Tosses are independent, and the probability of getting a tail on any toss is \(q = 1 - p\), with \(0 < q < 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of an infinite geometric series with first term \(a\) and common ratio \(r\) (\(|r| < 1\)) is \(\frac{a}{1 - r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The first head appears on an even-numbered toss (\(2, 4, 6, \dots\)) with probability:<br/>\[P(\text{even}) = qp + q^3 p + q^5 p + \dots = \frac{qp}{1 - q^2}\]<br/>Since \(p = 1 - q\) and \(1 - q^2 = (1 - q)(1 + q)\), this simplifies to:<br/>\[P(\text{even}) = \frac{q(1 - q)}{(1 - q)(1 + q)} = \frac{q}{1 + q}\]<br/>Setting this equal to \(\frac{2}{5}\):<br/>\[\frac{q}{1 + q} = \frac{2}{5} \implies 5q = 2 + 2q \implies 3q = 2 \implies q = \frac{2}{3}\]<br/>Hence:<br/>\[p = 1 - q = 1 - \frac{2}{3} = \frac{1}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(p = \frac{1}{3}\) and \(q = \frac{2}{3}\), \(P(\text{even}) = \frac{2/3}{1 + 2/3} = \frac{2}{5}\), which matches the given condition. Thus, \(p = \frac{1}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q13 - Independence of trigonometric expression from angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The expression \(\cos^2 \phi + \cos^2 (\theta + \phi) - 2 \cos \theta \cos \phi \cos(\theta + \phi)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the trigonometric expression \(E = \cos^2 \phi + \cos^2 (\theta + \phi) - 2 \cos \theta \cos \phi \cos(\theta + \phi)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard trigonometric identities hold for all real values of \(\theta\) and \(\phi\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos(\theta + \phi) = \cos\theta\cos\phi - \sin\theta\sin\phi\)<br/>2. \(\cos(\theta - \phi) = \cos\theta\cos\phi + \sin\theta\sin\phi\)<br/>3. \(\cos(\theta + \phi)\cos(\theta - \phi) = \cos^2\theta - \sin^2\phi\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Factor \(\cos(\theta + \phi)\) from the last two terms of \(E\):<br/>\[E = \cos^2\phi + \cos(\theta + \phi)\big[\cos(\theta + \phi) - 2\cos\theta\cos\phi\big]\]<br/>Since \(\cos(\theta + \phi) - 2\cos\theta\cos\phi = (\cos\theta\cos\phi - \sin\theta\sin\phi) - 2\cos\theta\cos\phi = -(\cos\theta\cos\phi + \sin\theta\sin\phi) = -\cos(\theta - \phi)\), we obtain:<br/>\[E = \cos^2\phi - \cos(\theta + \phi)\cos(\theta - \phi)\]<br/>Using \(\cos(\theta + \phi)\cos(\theta - \phi) = \cos^2\theta - \sin^2\phi\):<br/>\[E = \cos^2\phi - (\cos^2\theta - \sin^2\phi) = (\cos^2\phi + \sin^2\phi) - \cos^2\theta = 1 - \cos^2\theta = \sin^2\theta\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(\phi = 0\) gives \(\cos^2 0 + \cos^2\theta - 2\cos^2\theta = 1 - \cos^2\theta = \sin^2\theta\), and testing \(\phi = \frac{\pi}{2}\) gives \(0 + \sin^2\theta - 0 = \sin^2\theta\). Since \(E = \sin^2\theta\), the expression depends only on \(\theta\) and is independent of \(\phi\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>independent of \(\theta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>independent of \(\phi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>independent of \(\theta\) and \(\phi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>dependent on \(\theta\) and \(\phi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:trigonometric-functions</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q14 - Probability of adjacent squares on chessboard</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two smallest squares are chosen one by one on a chess board. The probability that they have a side in common is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A standard chessboard consists of \(8 \times 8 = 64\) smallest (unit) squares. Two squares are chosen one by one without replacement.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All pairs of distinct unit squares are equally likely to be chosen. Two squares have a side in common if they are horizontally or vertically adjacent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The probability of an event is the ratio of the number of favourable outcomes to the total number of equally likely outcomes.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The total number of unordered pairs of distinct unit squares on the \(8 \times 8\) chessboard is:<br/>\[\binom{64}{2} = \frac{64 \times 63}{2} = 2016\]<br/>Next, count the pairs of squares that share a common side:<br/>- In each of the \(8\) rows, there are \(7\) pairs of horizontally adjacent squares, giving \(8 \times 7 = 56\) pairs.<br/>- In each of the \(8\) columns, there are \(7\) pairs of vertically adjacent squares, giving \(8 \times 7 = 56\) pairs.<br/>Total number of favourable pairs \(= 56 + 56 = 112\).<br/>Therefore, the required probability is:<br/>\frac{112}{2016} = \frac{112}{32 \times 63} = \frac{7}{2 \times 63} = \frac{1}{18}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If counted as ordered pairs, there are \(64 \times 63\) total outcomes and \(2 \times 112\) favourable outcomes, yielding the same ratio \(\frac{224}{4032} = \frac{1}{18}\). Thus, the probability is \(\frac{1}{18}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{9}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{7}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{18}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{18}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q15 - Cartesian form of polar curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(r \cos \theta = 2a \sin^2 \theta\) represents the curve</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polar equation \(r \cos \theta = 2a \sin^2 \theta\) and need to express it in Cartesian coordinates \((x, y)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The standard transformation between polar coordinates \((r, \theta)\) and Cartesian coordinates \((x, y)\) is used.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(x = r \cos \theta\), \(y = r \sin \theta\), and \(r^2 = x^2 + y^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply both sides of the given equation \(r \cos \theta = 2a \sin^2 \theta\) by \(r^2\):<br/>\[r^2 (r \cos \theta) = 2a (r \sin \theta)^2\]<br/>Substitute \(r^2 = x^2 + y^2\), \(r \cos \theta = x\), and \(r \sin \theta = y\):<br/>\[(x^2 + y^2) x = 2a y^2\]<br/>Expand and rearrange terms:<br/>\[x^3 + x y^2 = 2a y^2 \implies x^3 = y^2(2a - x)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = 0\), \(r = 0\) gives \((x, y) = (0, 0)\), which satisfies \(x^3 = y^2(2a - x)\). At \(\theta = \frac{\pi}{4}\), \(r \frac{1}{\sqrt{2}} = 2a \cdot \frac{1}{2} \implies r = a\sqrt{2}\), giving \(x = a, y = a\), which satisfies \(a^3 = a^2(2a - a)\). Thus, the curve is \(x^3 = y^2(2a - x)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^3 = y^2(2a + x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 = y^2(2a + x)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^3 = y^2(2a - x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^3 = y^2(a + x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q16 - Line segment bisected at given midpoint</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((1, 5)\) be the midpoint of the segment of a line between the line \(5x - y - 4 = 0\) and \(3x + 4y - 4 = 0\), then the equation of the line will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A line segment has its endpoints on \(5x - y - 4 = 0\) and \(3x + 4y - 4 = 0\), and its midpoint is \((1, 5)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P(x_1, y_1)\) be the endpoint on \(5x - y - 4 = 0\) and \(Q(x_2, y_2)\) be the endpoint on \(3x + 4y - 4 = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The midpoint of \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) is \(\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)\). The equation of a line passing through \((x_0, y_0)\) and \((x_1, y_1)\) is \(y - y_0 = \frac{y_1 - y_0}{x_1 - x_0}(x - x_0)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \((1, 5)\) is the midpoint of \(PQ\), we have \(x_2 = 2 - x_1\) and \(y_2 = 10 - y_1\).<br/>Because \(P(x_1, y_1)\) lies on \(5x - y - 4 = 0\):<br/>\[y_1 = 5x_1 - 4\]<br/>Because \(Q(2 - x_1, 10 - y_1)\) lies on \(3x + 4y - 4 = 0\):<br/>\[3(2 - x_1) + 4(10 - y_1) - 4 = 0 \implies 3x_1 + 4y_1 = 42\]<br/>Substituting \(y_1 = 5x_1 - 4\) into \(3x_1 + 4y_1 = 42\):<br/>\[3x_1 + 4(5x_1 - 4) = 42 \implies 23x_1 = 58 \implies x_1 = \frac{58}{23}\]<br/>Then:<br/>\[y_1 = 5\left(\frac{58}{23}\right) - 4 = \frac{290 - 92}{23} = \frac{198}{23}\]<br/>The slope of the line passing through \((1, 5)\) and \(\left(\frac{58}{23}, \frac{198}{23}\right)\) is:<br/>\[m = \frac{\frac{198}{23} - 5}{\frac{58}{23} - 1} = \frac{198 - 115}{58 - 23} = \frac{83}{35}\]<br/>Using point-slope form at \((1, 5)\):<br/>\[y - 5 = \frac{83}{35}(x - 1) \implies 35y - 175 = 83x - 83 \implies 83x - 35y + 92 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \((1, 5)\): \(83(1) - 35(5) + 92 = 83 - 175 + 92 = 0\). Thus, the equation of the line is \(83x - 35y + 92 = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(83x + 35y - 92 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(83x - 35y + 92 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(83x - 35y - 92 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(83x + 35y + 92 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q17 - Midpoint of BC using centroid and medians</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In \(\triangle ABC\), co-ordinates of \(A\) are \((1, 2)\) and the equation of the medians through \(B\) and \(C\) are \(x + y = 5\) and \(x = 4\) respectively. Then the midpoint of \(BC\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), vertex \(A\) is \((1, 2)\). The medians through \(B\) and \(C\) have equations \(x + y = 5\) and \(x = 4\), respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(G\) be the centroid of \(\triangle ABC\) and \(D(x_D, y_D)\) be the midpoint of side \(BC\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>All three medians of a triangle intersect at the centroid \(G\). Furthermore, \(G\) divides the median \(AD\) from vertex \(A\) to midpoint \(D\) in the internal ratio \(2 : 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the centroid \(G\) by solving the equations of the two given medians:<br/>\[x = 4, \quad x + y = 5 \implies y = 5 - 4 = 1\]<br/>Thus, \(G = (4, 1)\).<br/>Since \(G(4, 1)\) divides the segment joining \(A(1, 2)\) and \(D(x_D, y_D)\) in the ratio \(2 : 1\):<br/>\[4 = \frac{2x_D + 1}{2 + 1} \implies 2x_D + 1 = 12 \implies x_D = \frac{11}{2}\]<br/>\[1 = \frac{2y_D + 2}{2 + 1} \implies 2y_D + 2 = 3 \implies y_D = \frac{1}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the section formula with \(A(1, 2)\) and \(D\left(\frac{11}{2}, \frac{1}{2}\right)\): \(\left(\frac{2(11/2) + 1}{3}, \frac{2(1/2) + 2}{3}\right) = (4, 1) = G\). Thus, the midpoint of \(BC\) is \(\left(\frac{11}{2}, \frac{1}{2}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(5, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{11}{2}, 1\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(11, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{11}{2}, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q18 - Product of tangents from tangent sum equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(0 < \theta < \frac{\pi}{2}\) and \(\tan 3\theta \neq 0\), then \(\tan \theta + \tan 2\theta + \tan 3\theta = 0\) if \(\tan \theta \cdot \tan 2\theta = k\) where \(k =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 < \theta < \frac{\pi}{2}\), \(\tan 3\theta \neq 0\), and \(\tan \theta + \tan 2\theta + \tan 3\theta = 0\), with \(\tan \theta \cdot \tan 2\theta = k\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 < \theta < \frac{\pi}{2}\) and \(\tan \theta, \tan 2\theta, \tan 3\theta\) appear in the equation, we assume \(\theta, 2\theta, 3\theta\) are not odd multiples of \(\frac{\pi}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The tangent addition formula gives \(\tan(\theta + 2\theta) = \tan 3\theta = \frac{\tan \theta + \tan 2\theta}{1 - \tan \theta \tan 2\theta}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the tangent addition identity:<br/>\[\tan \theta + \tan 2\theta = \tan 3\theta (1 - \tan \theta \tan 2\theta)\]<br/>Substitute this into \(\tan \theta + \tan 2\theta + \tan 3\theta = 0\):<br/>\[\tan 3\theta (1 - \tan \theta \tan 2\theta) + \tan 3\theta = 0\]<br/>\[\tan 3\theta (2 - \tan \theta \tan 2\theta) = 0\]<br/>Since \(\tan 3\theta \neq 0\), we must have:<br/>\[2 - \tan \theta \tan 2\theta = 0 \implies \tan \theta \cdot \tan 2\theta = 2\]<br/>Hence \(k = 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(\tan \theta \tan 2\theta = 2\), then \(\tan 3\theta = \frac{\tan\theta + \tan 2\theta}{1 - 2} = -(\tan\theta + \tan 2\theta)\), so \(\tan\theta + \tan 2\theta + \tan 3\theta = 0\). Thus, \(k = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q19 - Locus of point dividing sliding segment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A line of fixed length \(a + b\), \(a \neq b\) moves so that its ends are always on two fixed perpendicular straight lines. The locus of a point which divides the line into two parts of length \(a\) and \(b\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A line segment \(AB\) of fixed length \(a + b\) (with \(a \neq b\)) moves with its endpoints \(A\) and \(B\) on two fixed perpendicular lines. A point \(P\) on \(AB\) divides it into segments \(AP = a\) and \(PB = b\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Choose the two fixed perpendicular lines as the \(x\)-axis and \(y\)-axis, so \(A\) lies on the \(x\)-axis and \(B\) lies on the \(y\)-axis. Let \(\theta\) be the angle that \(AB\) makes with the positive \(x\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The standard equation of an ellipse centered at the origin with semi-axes \(a\) and \(b\) (\(a \neq b\)) is \(\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let the coordinates of \(P\) be \((x, y)\). From the right triangles formed by dropping perpendiculars from \(P\) to the axes:<br/>\[x = PB \cos\theta = b \cos\theta, \quad y = AP \sin\theta = a \sin\theta\]<br/>Eliminating the parameter \(\theta\) using \(\cos^2\theta + \sin^2\theta = 1\):<br/>\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1\]<br/>Since \(a \neq b\) and \(a, b > 0\), this equation represents an ellipse.</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(a = b\), the locus would be a circle \(x^2 + y^2 = a^2\); since \(a \neq b\), it is an ellipse. Therefore, the locus is an ellipse.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q20 - Locus of minor axis end of ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>With origin as a focus and \(x = 4\) as corresponding directrix, a family of ellipse are drawn. Then the locus of an end of minor axis is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A family of ellipses has a focus at the origin \((0, 0)\) and the corresponding directrix \(x = 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the directrix \(x = 4\) is vertical, the major axis lies along the \(x\)-axis. Let the center of an ellipse be \((h, 0)\), semi-major axis \(a\), semi-minor axis \(b\), and eccentricity \(e\) (\(0 < e < 1\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an ellipse with center \((h, 0)\), the focus corresponding to the directrix \(x = h + \frac{a}{e}\) is \((h + ae, 0)\), and the semi-minor axis satisfies \(b^2 = a^2(1 - e^2)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the focus is at \((0, 0)\) and the directrix is \(x = 4 > 0\), the center lies to the left of the focus:<br/>\[h + ae = 0 \implies h = -ae\]<br/>\[h + \frac{a}{e} = 4 \implies -ae + \frac{a}{e} = 4 \implies \frac{a(1 - e^2)}{e} = 4\]<br/>Let \((x, y) = (h, \pm b)\) be an end of the minor axis. Then:<br/>\[x = -ae, \quad y^2 = b^2 = a^2(1 - e^2)\]<br/>From \(\frac{a(1 - e^2)}{e} = 4\), multiplying by \(ae\) gives:<br/>\[a^2(1 - e^2) = 4ae\]<br/>Substituting \(y^2 = a^2(1 - e^2)\) and \(ae = -x\):<br/>\[y^2 = -4x\]<br/>This is the standard equation of a parabola.</p><p><strong>Step 5: Check and Final Answer</strong><br/>As \(e\) varies in \((0, 1)\), \(x = -ae < 0\) and \(y^2 = -4x\) traces the parabola opening to the left with vertex at the origin. Thus, the locus is a parabola.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q21 - Radius of circle with perpendicular chords</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Chords \(AB\) &amp; \(CD\) of a circle intersect at right angle at the point \(P\). If the length of \(AP, PB, CP, PD\) are \(2, 6, 3, 4\) units respectively, then the radius of the circle is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two chords \(AB\) and \(CD\) of a circle intersect perpendicularly at \(P\), with segment lengths \(AP = 2\), \(PB = 6\), \(CP = 3\), and \(PD = 4\) units.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Place \(P\) at the origin \((0, 0)\), chord \(AB\) along the \(x\)-axis, and chord \(CD\) along the \(y\)-axis, so \(A(-2, 0)\), \(B(6, 0)\), \(C(0, 3)\), and \(D(0, -4)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The center \(O(h, k)\) of the circle lies on the perpendicular bisector of each chord. The radius \(R\) is the distance from \(O\) to any point on the circle.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The midpoint of \(AB\) is \(\left(\frac{-2 + 6}{2}, 0\right) = (2, 0)\), so \(h = 2\).<br/>The midpoint of \(CD\) is \(\left(0, \frac{3 - 4}{2}\right) = \left(0, -\frac{1}{2}\right)\), so \(k = -\frac{1}{2}\).<br/>Thus, the center is \(O\left(2, -\frac{1}{2}\right)\). The radius \(R\) is the distance \(OA\):<br/>\[R^2 = (2 - (-2))^2 + \left(-\frac{1}{2} - 0\right)^2 = 4^2 + \frac{1}{4} = 16 + \frac{1}{4} = \frac{65}{4}\]<br/>Taking the positive square root:<br/>\[R = \frac{\sqrt{65}}{2} \text{ units}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using the general formula for perpendicular intersecting chords, \(R^2 = \frac{AP^2 + PB^2 + CP^2 + PD^2}{4} = \frac{4 + 36 + 9 + 16}{4} = \frac{65}{4}\), which confirms \(R = \frac{\sqrt{65}}{2}\) units.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\) units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{65}}{2}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{67}}{2}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{66}}{2}\) units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q22 - Plane rotated by 90 degrees about intersection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The plane \(2x - y + 3z + 5 = 0\) is rotated through \(90^\circ\) about its line of intersection with the plane \(x + y + z = 1\). The equation of the plane in new position is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The plane \(P_1: 2x - y + 3z + 5 = 0\) is rotated by \(90^\circ\) about its line of intersection with the plane \(P_2: x + y + z - 1 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The rotated plane passes through the line of intersection of \(P_1\) and \(P_2\) and is perpendicular to \(P_1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Any plane passing through the intersection of \(P_1 = 0\) and \(P_2 = 0\) has the form \(P_1 + \lambda P_2 = 0\) for some scalar \(\lambda\). Two planes \(a_1 x + b_1 y + c_1 z + d_1 = 0\) and \(a_2 x + b_2 y + c_2 z + d_2 = 0\) are perpendicular if \(a_1 a_2 + b_1 b_2 + c_1 c_2 = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of the rotated plane is:<br/>\[(2x - y + 3z + 5) + \lambda(x + y + z - 1) = 0\]<br/>\[(2 + \lambda)x + (-1 + \lambda)y + (3 + \lambda)z + (5 - \lambda) = 0\]<br/>Since this plane is perpendicular to \(2x - y + 3z + 5 = 0\):<br/>\[2(2 + \lambda) + (-1)(-1 + \lambda) + 3(3 + \lambda) = 0\]<br/>\[4 + 2\lambda + 1 - \lambda + 9 + 3\lambda = 0 \implies 4\lambda + 14 = 0 \implies \lambda = -\frac{7}{2}\]<br/>Substituting \(\lambda = -\frac{7}{2}\) back into the plane equation:<br/>\[\left(2 - \frac{7}{2}\right)x + \left(-1 - \frac{7}{2}\right)y + \left(3 - \frac{7}{2}\right)z + \left(5 + \frac{7}{2}\right) = 0\]<br/>\[-\frac{3}{2}x - \frac{9}{2}y - \frac{1}{2}z + \frac{17}{2} = 0\]<br/>Multiplying through by \(-2\) gives:<br/>\[3x + 9y + z = 17\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking perpendicularity of \(3x + 9y + z = 17\) and \(2x - y + 3z + 5 = 0\): \(3(2) + 9(-1) + 1(3) = 6 - 9 + 3 = 0\). Thus, the equation of the plane in the new position is \(3x + 9y + z = 17\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 9y + z + 17 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3x + 9y + z = 17\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x - 9y - z = 17\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 9y - z = 17\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q23 - Angle between two lines from direction ratios</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the relation between the direction ratios of two lines in \(\mathbb{R}^3\) are given by</p><p>\[l + m + n = 0, \quad 2lm + 2mn - ln = 0\]</p><p>then the angle between the lines is (\(l, m, n\) have their usual meaning)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The direction ratios \((l, m, n)\) of two lines in \(\mathbb{R}^3\) satisfy \(l + m + n = 0\) and \(2lm + 2mn - ln = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the two sets of direction ratios obtained from the system be \(\vec{d}_1 = (l_1, m_1, n_1)\) and \(\vec{d}_2 = (l_2, m_2, n_2)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angle \(\theta\) between two directed lines with direction ratio vectors \(\vec{d}_1\) and \(\vec{d}_2\) satisfies \(\cos\theta = \frac{\vec{d}_1 \cdot \vec{d}_2}{\|\vec{d}_1\| \|\vec{d}_2\|}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(l + m + n = 0\), express \(m = -(l + n)\) and substitute into \(2m(l + n) - ln = 0\):<br/>\[-2(l + n)^2 - ln = 0 \implies 2l^2 + 5ln + 2n^2 = 0\]<br/>Factoring the quadratic:<br/>\[(2l + n)(l + 2n) = 0\]<br/>- Case 1: \(n = -2l\), which gives \(m = -(l - 2l) = l\). Taking \(l = 1\) gives \(\vec{d}_1 = (1, 1, -2)\).<br/>- Case 2: \(l = -2n\), which gives \(m = -(-2n + n) = n\). Taking \(n = 1\) gives \(\vec{d}_2 = (-2, 1, 1)\).<br/>Now compute \(\cos\theta\):<br/>\[\cos\theta = \frac{(1)(-2) + (1)(1) + (-2)(1)}{\sqrt{1^2 + 1^2 + (-2)^2}\sqrt{(-2)^2 + 1^2 + 1^2}} = \frac{-2 + 1 - 2}{\sqrt{6}\sqrt{6}} = \frac{-3}{6} = -\frac{1}{2}\]<br/>Therefore, \(\theta = \frac{2\pi}{3}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \((1, 1, -2)\) and \((-2, 1, 1)\) satisfy \(l + m + n = 0\) and \(2lm + 2mn - ln = 0\). Thus, the angle between the lines is \(\frac{2\pi}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q24 - Side of equilateral triangle inscribed in parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\triangle OAB\) is an equilateral triangle inscribed in the parabola \(y^2 = 4ax, a > 0\) with \(O\) as the vertex, then the length of the side of \(\triangle OAB\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An equilateral triangle \(\triangle OAB\) is inscribed in the parabola \(y^2 = 4ax\) (\(a > 0\)), with \(O(0, 0)\) at the vertex of the parabola.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the side length of \(\triangle OAB\) be \(s > 0\). Since the parabola is symmetric about the \(x\)-axis and \(O\) is the vertex, \(A\) and \(B\) are symmetric about the \(x\)-axis, with \(A\) in the first quadrant and \(B\) in the fourth quadrant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In an equilateral triangle symmetric about the \(x\)-axis, the side \(OA\) makes an angle of \(30^\circ\) with the positive \(x\)-axis, so the coordinates of \(A\) are \((s\cos 30^\circ, s\sin 30^\circ)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The coordinates of \(A\) are:<br/>\[x = s\cos 30^\circ = \frac{s\sqrt{3}}{2}, \quad y = s\sin 30^\circ = \frac{s}{2}\]<br/>Since \(A\) lies on the parabola \(y^2 = 4ax\):<br/>\[\left(\frac{s}{2}\right)^2 = 4a\left(\frac{s\sqrt{3}}{2}\right)\]<br/>\[\frac{s^2}{4} = 2\sqrt{3}\,as\]<br/>Since \(s > 0\), dividing both sides by \(s\) gives:<br/>\[s = 8a\sqrt{3} \text{ units}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(s = 8a\sqrt{3}\), \(A = (12a, 4a\sqrt{3})\) and \(B = (12a, -4a\sqrt{3})\). Then \(AB = 8a\sqrt{3}\) and \(y^2 = 48a^2 = 4a(12a) = 4ax\), confirming \(A\) and \(B\) lie on the parabola. Thus, the side length is \(8a\sqrt{3}\) units.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8a\sqrt{3}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8a\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4a\sqrt{3}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4a\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q25 - Second-order differential relation for rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(U_n\) (\(n = 1, 2\)) denotes the \(n^{\text{th}}\) derivative (\(n = 1, 2\)) of \(U(x) = \frac{Lx + M}{x^2 - 2Bx + C}\) (\(L, M, B, C\) are constants), then \(PU_2 + QU_1 + RU = 0\), holds for</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(U(x) = \frac{Lx + M}{x^2 - 2Bx + C}\), where \(L, M, B, C\) are constants, and \(U_1, U_2\) denote the first and second derivatives of \(U(x)\) with respect to \(x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x^2 - 2Bx + C \neq 0\) so that \(U(x)\) is twice differentiable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Clearing the denominator before differentiating avoids complicated quotient rule expressions. The product rule \(\frac{d}{dx}(fg) = f'g + fg'\) is applied twice.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply both sides by \(x^2 - 2Bx + C\):<br/>\[(x^2 - 2Bx + C) U = Lx + M\]<br/>Differentiate both sides with respect to \(x\):<br/>\[(x^2 - 2Bx + C) U_1 + (2x - 2B) U = L\]<br/>Differentiate again with respect to \(x\) (since \(L\) is a constant, its derivative is \(0\)):<br/>\[(x^2 - 2Bx + C) U_2 + (2x - 2B) U_1 + (2x - 2B) U_1 + 2U = 0\]<br/>Combine like terms:<br/>\[(x^2 - 2Bx + C) U_2 + 4(x - B) U_1 + 2U = 0\]<br/>Comparing with \(PU_2 + QU_1 + RU = 0\) gives \(P = x^2 - 2Bx + C\), \(Q = 4(x - B)\), and \(R = 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(L = 0, M = 1, B = 0, C = 0\) gives \(U = x^{-2}\), \(U_1 = -2x^{-3}\), \(U_2 = 6x^{-4}\). Then \(x^2(6x^{-4}) + 4x(-2x^{-3}) + 2(x^{-2}) = (6 - 8 + 2)x^{-2} = 0\). Thus, \(P = x^2 - 2Bx + C, Q = 4(x - B), R = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P = x^2 - 2B, Q = 2x, R = 3x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P = x^2 - 2Bx + C, Q = 4(x - B), R = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P = 2x, Q = 2B, R = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P = x^2, Q = x, R = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:differentiation</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q26 - Product of iterated rational function values</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For every real number \(x \neq -1\), let \(f(x) = \frac{x}{x + 1}\). Write \(f_1(x) = f(x)\) &amp; for \(n \ge 2\), \(f_n(x) = f(f_{n-1}(x))\). Then \(f_1(-2) \cdot f_2(-2) \dots f_n(-2)\) must be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \frac{x}{x + 1}\) for \(x \neq -1\), with \(f_1(x) = f(x)\) and \(f_n(x) = f(f_{n-1}(x))\) for \(n \ge 2\). We need the product \(\prod_{k=1}^{n} f_k(-2)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(n \ge 1\) is a positive integer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Function composition \(f_n(x) = f(f_{n-1}(x))\) can be found in closed form by computing the first few terms and proving the pattern by induction.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the first few iterates:<br/>\[f_1(x) = \frac{x}{x + 1}\]<br/>\[f_2(x) = f(f_1(x)) = \frac{\frac{x}{x+1}}{\frac{x}{x+1} + 1} = \frac{x}{2x + 1}\]<br/>Assuming \(f_{k-1}(x) = \frac{x}{(k - 1)x + 1}\), we get:<br/>\[f_k(x) = \frac{\frac{x}{(k-1)x + 1}}{\frac{x}{(k-1)x + 1} + 1} = \frac{x}{kx + 1}\]<br/>Evaluating at \(x = -2\) for each \(k = 1, 2, \dots, n\):<br/>\[f_k(-2) = \frac{-2}{-2k + 1} = \frac{2}{2k - 1}\]<br/>Multiplying these values from \(k = 1\) to \(n\):<br/>\[f_1(-2) \cdot f_2(-2) \cdots f_n(-2) = \frac{2}{1} \cdot \frac{2}{3} \cdot \frac{2}{5} \cdots \frac{2}{2n - 1} = \frac{2^n}{1 \cdot 3 \cdot 5 \cdots (2n - 1)}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(f_1(-2) = \frac{-2}{-2+1} = 2\), and the formula gives \(\frac{2^1}{1} = 2\). For \(n = 2\), \(f_2(-2) = f(2) = \frac{2}{3}\), so the product is \(2 \cdot \frac{2}{3} = \frac{4}{3}\), and the formula gives \(\frac{2^2}{1 \cdot 3} = \frac{4}{3}\). Thus, the product is \(\frac{2^n}{1 \cdot 3 \cdot 5 \dots (2n - 1)}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2^n}{1 \cdot 3 \cdot 5 \dots (2n - 1)}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2} \binom{2n}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\binom{2n}{n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

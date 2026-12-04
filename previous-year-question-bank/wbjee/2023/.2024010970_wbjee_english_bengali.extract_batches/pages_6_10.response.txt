@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q08 - Electric field at centre of semicircular rod</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin glass rod is bent in a semicircle of radius \(R\). A charge is non-uniformly distributed along the rod with a linear charge density \(\lambda = \lambda_0 \sin \theta\) (\(\lambda_0\) is a positive constant). The electric field at the centre \(P\) of the semicircle is,</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" /></p><hr/><p>একটি সরু কাঁচের দণ্ডকে \(R\) ব্যাসার্ধের অর্ধবৃত্তাকারে বাঁকানো হ'ল। দণ্ডটিতে অসম বিস্তৃত আধান যুক্ত আছে যার রৈখিক ঘনত্ব হ'ল \(\lambda = \lambda_0 \sin \theta\) (\(\lambda_0\) একটি ধনাত্মক ধ্রুবক)। সেক্ষেত্রে অর্ধবৃত্তের কেন্দ্র \(P\)-তে তড়িৎ ক্ষেত্রের মান হবে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the semicircular glass rod: \(R\).<br/>Linear charge density along the rod: \(\lambda = \lambda_0 \sin\theta\), where \(\lambda_0 > 0\) is a constant and \(\theta\) is measured counter-clockwise from the positive \(x\)-axis from \(-\frac{\pi}{2}\) to \(+\frac{\pi}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The centre \(P\) of the semicircle is at the origin \((0,0)\). For \(\theta \in (0, \frac{\pi}{2})\), \(\sin\theta > 0\), so the upper quadrant carries positive charge; for \(\theta \in (-\frac{\pi}{2}, 0)\), \(\sin\theta < 0\), so the lower quadrant carries negative charge.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The elementary electric field at the origin due to an infinitesimal charge \(dq = \lambda R\, d\theta\) at angle \(\theta\) is:<br/>\(d\vec{E} = \frac{1}{4\pi\varepsilon_0} \frac{dq}{R^2} (-\cos\theta\,\hat{i} - \sin\theta\,\hat{j})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(dq = \lambda_0 R \sin\theta\, d\theta\):<br/>\(d\vec{E} = \frac{\lambda_0}{4\pi\varepsilon_0 R} \sin\theta (-\cos\theta\,\hat{i} - \sin\theta\,\hat{j})\, d\theta\).<br/>Integrating over the semicircle from \(\theta = -\frac{\pi}{2}\) to \(\theta = \frac{\pi}{2}\):<br/>\(E_x = -\frac{\lambda_0}{4\pi\varepsilon_0 R} \int_{-\pi/2}^{\pi/2} \sin\theta \cos\theta\, d\theta = 0\) (since \(\sin\theta\cos\theta\) is an odd function).<br/>\(E_y = -\frac{\lambda_0}{4\pi\varepsilon_0 R} \int_{-\pi/2}^{\pi/2} \sin^2\theta\, d\theta = -\frac{\lambda_0}{4\pi\varepsilon_0 R} \left(\frac{\pi}{2}\right) = -\frac{\lambda_0}{8\varepsilon_0 R}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>By symmetry, the horizontal components from the upper and lower halves cancel out, while the vertical components both point downward along \(-\hat{j}\). Matching the given choices for the \(-\hat{j}\) direction, the electric field at \(P\) is \(-\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{j}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>অর্ধবৃত্তাকার কাঁচের দণ্ডের ব্যাসার্ধ: \(R\)।<br/>দণ্ডটির রৈখিক আধান ঘনত্ব: \(\lambda = \lambda_0 \sin\theta\), যেখানে \(\lambda_0 > 0\) একটি ধ্রুবক এবং \(\theta\) কোণটি ধনাত্মক \(x\)-অক্ষ থেকে ঘড়ির কাঁটার বিপরীত দিকে \(-\frac{\pi}{2}\) থেকে \(+\frac{\pi}{2}\) পর্যন্ত পরিমাপ করা হয়েছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>অর্ধবৃত্তের কেন্দ্র \(P\) মূলবিন্দু \((0,0)\)-তে অবস্থিত। \(\theta \in (0, \frac{\pi}{2})\) অংশে \(\sin\theta > 0\) হওয়ায় উপরের পাদটি ধনাত্মক আধানযুক্ত এবং \(\theta \in (-\frac{\pi}{2}, 0)\) অংশে \(\sin\theta < 0\) হওয়ায় নিচের পাদটি ঋণাত্মক আধানযুক্ত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\theta\) কোণে অবস্থিত ক্ষুদ্র আধান \(dq = \lambda R\, d\theta\)-এর জন্য মূলবিন্দুতে সৃষ্ট ক্ষুদ্র তড়িৎক্ষেত্র:<br/>\(d\vec{E} = \frac{1}{4\pi\varepsilon_0} \frac{dq}{R^2} (-\cos\theta\,\hat{i} - \sin\theta\,\hat{j})\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(dq = \lambda_0 R \sin\theta\, d\theta\) বসিয়ে পাই:<br/>\(d\vec{E} = \frac{\lambda_0}{4\pi\varepsilon_0 R} \sin\theta (-\cos\theta\,\hat{i} - \sin\theta\,\hat{j})\, d\theta\)।<br/>\(\theta = -\frac{\pi}{2}\) থেকে \(\theta = \frac{\pi}{2}\) সীমায় সমাকলন করে পাই:<br/>\(E_x = -\frac{\lambda_0}{4\pi\varepsilon_0 R} \int_{-\pi/2}^{\pi/2} \sin\theta \cos\theta\, d\theta = 0\) (যেহেতু \(\sin\theta\cos\theta\) একটি অযুগ্ম অপেক্ষক)।<br/>\(E_y = -\frac{\lambda_0}{4\pi\varepsilon_0 R} \int_{-\pi/2}^{\pi/2} \sin^2\theta\, d\theta = -\frac{\lambda_0}{4\pi\varepsilon_0 R} \left(\frac{\pi}{2}\right) = -\frac{\lambda_0}{8\varepsilon_0 R}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রতিসাম্যের কারণে অনুভূমিক উপাংশগুলি পরস্পরকে প্রশমিত করে এবং উল্লম্ব উপাংশগুলি উভয়েই নিচের দিকে (\(-\hat{j}\) অভিমুখে) ক্রিয়া করে। প্রদত্ত রাশিগুলির মধ্যে \(-\hat{j}\) অভিমুখ অনুসারে \(P\) বিন্দুতে তড়িৎক্ষেত্র হল \(-\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{j}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{i}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{i}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q09 - Force and torque on dipole near charged cylinder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a positively charged infinite cylinder with uniform volume charge density \(\rho > 0\). An electric dipole consisting of \(+Q\) and \(-Q\) charges attached to opposite ends of a massless rod is oriented as shown in the figure. At the instant as shown in the figure, the dipole will experience,</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" /></p><hr/><p>মনে কর ধনাত্মক আধানযুক্ত একটি অতি দীর্ঘ চোঙের আয়তনিক আধান ঘনত্ব \(\rho > 0\) । আবার একটি ভরহীন দণ্ডের দুই প্রান্তে \(+Q\) ও \(-Q\) আধান যুক্ত একটি তড়িৎ দ্বিমেরু চিত্রে প্রদর্শিত অভিমুখে রাখা আছে। চিত্রে প্রদর্শিত মুহূর্তে তড়িৎ দ্বিমেরুটির উপর ক্রিয়া করবে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An infinite cylinder has a uniform positive volume charge density \(\rho > 0\). An electric dipole with charges \(+Q\) and \(-Q\) is placed to the right of the cylinder, with \(+Q\) closer to the cylinder (upper left) and \(-Q\) farther from the cylinder (lower right).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Outside the positively charged infinite cylinder, the electric field \(\vec{E}\) is directed radially outward (to the right at the dipole's location) and its magnitude decreases with radial distance \(r\) from the cylinder's axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Electric field outside an infinite uniformly charged cylinder of radius \(R_0\): \(E(r) = \frac{\rho R_0^2}{2\varepsilon_0 r} \propto \frac{1}{r}\).<br/>2. Electrostatic force on charge \(q\): \(\vec{F} = q\vec{E}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(r_1\) and \(r_2\) be the radial distances of \(+Q\) and \(-Q\) from the cylinder axis, with \(r_1 < r_2\).<br/>Since \(E(r)\) decreases with \(r\), \(E(r_1) > E(r_2)\).<br/>Force on \(+Q\): \(\vec{F}_+ = +Q E(r_1)\) directed to the right.<br/>Force on \(-Q\): \(\vec{F}_- = -Q E(r_2)\) directed to the left.<br/>Because \(|\vec{F}_+| > |\vec{F}_-|\), the net force \(\vec{F}_{\text{net}} = \vec{F}_+ + \vec{F}_-\) is directed to the right.<br/>Considering torque about the centre of the dipole: \(\vec{F}_+\) pulls the upper-left end (\(+Q\)) to the right, and \(\vec{F}_-\) pulls the lower-right end (\(-Q\)) to the left. Both forces produce a clockwise rotation.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The dipole experiences both a net rightward force due to field non-uniformity and a clockwise torque tending to align the dipole moment with the field. Therefore, the dipole experiences a force to the right and a clockwise torque.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>একটি অতি দীর্ঘ চোঙে সুষম ধনাত্মক আয়তনিক আধান ঘনত্ব \(\rho > 0\) রয়েছে। চোঙটির ডানদিকে \(+Q\) ও \(-Q\) আধান বিশিষ্ট একটি তড়িৎ দ্বিমেরু এমনভাবে রাখা আছে যে \(+Q\) আধানটি চোঙের কাছে (উপরে বামদিকে) এবং \(-Q\) আধানটি দূরে (নিচে ডানদিকে) অবস্থিত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধনাত্মক আধানযুক্ত অতি দীর্ঘ চোঙের বাইরে তড়িৎক্ষেত্র \(\vec{E}\) ব্যাসার্ধ বরাবর বাইরের দিকে (দ্বিমেরুটির অবস্থানে ডানদিকে) ক্রিয়া করে এবং চোঙের অক্ষ থেকে দূরত্ব \(r\) বৃদ্ধির সাথে সাথে এর মান হ্রাস পায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(R_0\) ব্যাসার্ধের সুষম আহিত অসীম চোঙের বাইরে তড়িৎক্ষেত্র: \(E(r) = \frac{\rho R_0^2}{2\varepsilon_0 r} \propto \frac{1}{r}\)।<br/>২. \(q\) আধানের উপর স্থিরতড়িৎ বল: \(\vec{F} = q\vec{E}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>ধরা যাক চোঙের অক্ষ থেকে \(+Q\) ও \(-Q\) আধানের দূরত্ব যথাক্রমে \(r_1\) ও \(r_2\), যেখানে \(r_1 < r_2\)।<br/>যেহেতু \(r\) বাড়লে \(E(r)\) কমে, তাই \(E(r_1) > E(r_2)\)।<br/>\(+Q\) আধানের উপর বল: \(\vec{F}_+ = +Q E(r_1)\) ডানদিকে।<br/>\(-Q\) আধানের উপর বল: \(\vec{F}_- = -Q E(r_2)\) বামদিকে।<br/>যেহেতু \(|\vec{F}_+| > |\vec{F}_-|\), তাই লব্ধি বল \(\vec{F}_{\text{net}} = \vec{F}_+ + \vec{F}_-\) ডানদিকে ক্রিয়া করে।<br/>দ্বিমেরুটির কেন্দ্রের সাপেক্ষে ভ্রামক বিবেচনা করলে দেখা যায়, \(\vec{F}_+\) উপরের-বাম প্রান্তকে (\(+Q\)) ডানদিকে টানে এবং \(\vec{F}_-\) নিচের-ডান প্রান্তকে (\(-Q\)) বামদিকে টানে। উভয় বলই দ্বিমেরুটিকে ঘড়ির কাঁটার দিকে ঘোরানোর চেষ্টা করে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অসম তড়িৎক্ষেত্রের কারণে দ্বিমেরুটি ডানদিকে লব্ধি বল অনুভব করে এবং ঘড়ির কাঁটার অভিমুখে ভ্রামক অনুভব করে। সুতরাং, সঠিক উত্তর হল ডান অভিমুখে একটি বল ও ঘড়ির কাঁটার অভিমুখে একটি ভ্রামক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a force to the left and no torque.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a force to the right and a clockwise torque.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a force to the right and a counter clockwise torque.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no force but only a clockwise torque.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q10 - Charge distribution on two parallel conducting plates</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(12\ \mu\text{C}\) and \(6\ \mu\text{C}\) charges are given to the two conducting plates having same cross-sectional area and placed face to face close to each other as shown in the figure. The resulting charge distribution in \(\mu\text{C}\) on surfaces A, B, C and D are respectively,</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" /></p><hr/><p>চিত্রে প্রদর্শিত একই প্রস্থচ্ছেদ যুক্ত দুটি পরিবাহী পাতকে যথাক্রমে \(12\ \mu\text{C}\) ও \(6\ \mu\text{C}\) আধান দেওয়া হ'ল এবং খুব কাছাকাছি মুখোমুখি রাখা হ'ল। সেক্ষেত্রে A, B, C ও D পৃষ্ঠে বর্ণিত আধানের মান (\(\mu\text{C}\) এককে) হবে যথাক্রমে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two parallel conducting plates of equal cross-sectional area are placed close to each other. The left plate has total charge \(Q_1 = 12\ \mu\text{C}\) (with outer surface A and inner surface B). The right plate has total charge \(Q_2 = 6\ \mu\text{C}\) (with inner surface C and outer surface D).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Under electrostatic equilibrium, the electric field inside the bulk of each conducting plate is zero, and charges reside only on the four surfaces A, B, C, and D.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Outer surfaces of a system of parallel conducting plates carry equal charges: \(q_A = q_D = \frac{Q_1 + Q_2}{2}\).<br/>2. Facing inner surfaces carry equal and opposite charges: \(q_B = -q_C\).<br/>3. Charge conservation on each plate: \(q_A + q_B = Q_1\) and \(q_C + q_D = Q_2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the charge on the outer surfaces A and D:<br/>\(q_A = q_D = \frac{12\ \mu\text{C} + 6\ \mu\text{C}}{2} = \frac{18\ \mu\text{C}}{2} = 9\ \mu\text{C}\).<br/>Find the charge on inner surface B:<br/>\(q_B = Q_1 - q_A = 12\ \mu\text{C} - 9\ \mu\text{C} = 3\ \mu\text{C}\).<br/>Find the charge on inner surface C:<br/>\(q_C = -q_B = -3\ \mu\text{C}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking total charge on the right plate: \(q_C + q_D = -3\ \mu\text{C} + 9\ \mu\text{C} = 6\ \mu\text{C}\), which matches \(Q_2\). Thus, the charges on surfaces A, B, C, and D are \(9, 3, -3, 9\ \mu\text{C}\) respectively.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সমান প্রস্থচ্ছেদ বিশিষ্ট দুটি পরিবাহী পাতকে খুব কাছাকাছি মুখোমুখি রাখা হয়েছে। বাম দিকের পাতটিতে মোট আধান \(Q_1 = 12\ \mu\text{C}\) (বাইরের পৃষ্ঠ A এবং ভেতরের পৃষ্ঠ B)। ডান দিকের পাতটিতে মোট আধান \(Q_2 = 6\ \mu\text{C}\) (ভেতরের পৃষ্ঠ C এবং বাইরের পৃষ্ঠ D)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>স্থিরতড়িৎ সাম্যাবস্থায় প্রতিটি পরিবাহী পাতের অভ্যন্তরে তড়িৎক্ষেত্র শূন্য হয় এবং সমস্ত আধান A, B, C ও D পৃষ্ঠে অবস্থান করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. সমান্তরাল পরিবাহী পাতের ব্যবস্থায় বাইরের দুই পৃষ্ঠে সমান আধান থাকে: \(q_A = q_D = \frac{Q_1 + Q_2}{2}\)।<br/>২. মুখোমুখি অবস্থিত ভেতরের পৃষ্ঠ দুটিতে সমান ও বিপরীত আধান থাকে: \(q_B = -q_C\)।<br/>৩. প্রতিটি পাতে আধানের সংরক্ষণ নীতি: \(q_A + q_B = Q_1\) এবং \(q_C + q_D = Q_2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>বাইরের পৃষ্ঠ A ও D-তে আধানের মান:<br/>\(q_A = q_D = \frac{12\ \mu\text{C} + 6\ \mu\text{C}}{2} = \frac{18\ \mu\text{C}}{2} = 9\ \mu\text{C}\)।<br/>ভেতরের পৃষ্ঠ B-তে আধানের মান:<br/>\(q_B = Q_1 - q_A = 12\ \mu\text{C} - 9\ \mu\text{C} = 3\ \mu\text{C}\)।<br/>ভেতরের পৃষ্ঠ C-তে আধানের মান:<br/>\(q_C = -q_B = -3\ \mu\text{C}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>ডান দিকের পাতের মোট আধান যাচাই করে পাই: \(q_C + q_D = -3\ \mu\text{C} + 9\ \mu\text{C} = 6\ \mu\text{C}\), যা প্রদত্ত \(Q_2\)-এর সমান। সুতরাং, A, B, C ও D পৃষ্ঠে আধানের মান যথাক্রমে \(9, 3, -3, 9\ \mu\text{C}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9, 3, -3, 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3, 9, -9, 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6, 6, -6, 12\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6, 6, 3, 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q11 - Magnetic force on sinusoidal current-carrying wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A wire carrying a steady current \(I\) is kept in the \(x\)-\(y\) plane along the curve \(y = A \sin\left(\frac{2\pi}{\lambda}x\right)\). A magnetic field \(B\) exists in the \(z\)-direction. The magnitude of the magnetic force in the portion of the wire between \(x = 0\) and \(x = \lambda\) is</p><hr/><p>স্থির তড়িৎপ্রবাহ \(I\) যুক্ত একটি সরু তারকে \(x\)-\(y\) তলে \(y = A \sin\left(\frac{2\pi}{\lambda}x\right)\) বক্ররেখা বরাবর রাখা হ'ল। ঐ স্থানে \(z\)-অক্ষ অভিমুখে একটি চৌম্বক ক্ষেত্র \(B\) ক্রিয়া করে। তাহলে তারটির \(x = 0\) ও \(x = \lambda\) -এর মধ্যবর্তী অংশের উপর যে চৌম্বক বল ক্রিয়া করে তার মান হ'ল,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A wire carrying steady current \(I\) lies in the \(x\)-\(y\) plane along \(y = A \sin\left(\frac{2\pi}{\lambda}x\right)\) from \(x = 0\) to \(x = \lambda\). A uniform magnetic field \(\vec{B} = B\hat{k}\) acts along the \(z\)-direction.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume the magnetic field \(\vec{B}\) is spatially uniform over the region of the wire.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic force on a curved current-carrying wire in a uniform magnetic field depends only on the displacement vector \(\vec{L}\) joining its initial and final points:<br/>\(\vec{F} = I \int d\vec{l} \times \vec{B} = I (\vec{L} \times \vec{B})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the coordinates of the endpoints:<br/>At \(x = 0\): \(y = A \sin(0) = 0\), so the starting point is \((0, 0, 0)\).<br/>At \(x = \lambda\): \(y = A \sin\left(\frac{2\pi}{\lambda}\cdot \lambda\right) = A \sin(2\pi) = 0\), so the ending point is \((\lambda, 0, 0)\).<br/>Thus, the effective displacement vector is:<br/>\(\vec{L} = \lambda \hat{i}\).<br/>Compute the magnetic force:<br/>\(\vec{F} = I (\lambda \hat{i} \times B \hat{k}) = -I\lambda B \hat{j}\).<br/>Taking the magnitude:<br/>\(|\vec{F}| = I\lambda B\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The magnitude \(I\lambda B\) has dimensions of force (\(\text{A}\cdot\text{m}\cdot\text{T} = \text{N}\)) and is independent of the amplitude \(A\). Hence, the magnitude of the magnetic force is \(I\lambda B\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(I\) স্থির প্রবাহমাত্রা বিশিষ্ট একটি তার \(x\)-\(y\) তলে \(y = A \sin\left(\frac{2\pi}{\lambda}x\right)\) বক্ররেখা বরাবর \(x = 0\) থেকে \(x = \lambda\) পর্যন্ত বিস্তৃত। \(z\)-অক্ষ অভিমুখে একটি সুষম চৌম্বক ক্ষেত্র \(\vec{B} = B\hat{k}\) ক্রিয়াশীল।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরা যাক তারটির অবস্থান অঞ্চলে চৌম্বক ক্ষেত্র \(\vec{B}\) স্থানিকভাবে সুষম।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সুষম চৌম্বক ক্ষেত্রে কোনো বক্র তড়িৎবাহী তারের উপর প্রযুক্ত চৌম্বক বল কেবল তারটির প্রারম্ভিক ও অন্তিম বিন্দুর সংযোজক সরণ ভেক্টর \(\vec{L}\)-এর উপর নির্ভর করে:<br/>\(\vec{F} = I \int d\vec{l} \times \vec{B} = I (\vec{L} \times \vec{B})\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>তারটির প্রান্তবিন্দুগুলির স্থানাঙ্ক নির্ণয় করে পাই:<br/>\(x = 0\) বিন্দুতে \(y = A \sin(0) = 0\), অর্থাৎ প্রারম্ভিক বিন্দু \((0, 0, 0)\) ।<br/>\(x = \lambda\) বিন্দুতে \(y = A \sin\left(\frac{2\pi}{\lambda}\cdot \lambda\right) = A \sin(2\pi) = 0\), অর্থাৎ অন্তিম বিন্দু \((\lambda, 0, 0)\) ।<br/>সুতরাং, কার্যকরী সরণ ভেক্টর:<br/>\(\vec{L} = \lambda \hat{i}\)।<br/>চৌম্বক বল নির্ণয় করে পাই:<br/>\(\vec{F} = I (\lambda \hat{i} \times B \hat{k}) = -I\lambda B \hat{j}\)।<br/>বলের পরম মান:<br/>\(|\vec{F}| = I\lambda B\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(I\lambda B\) রাশিটির মাত্রা বলের মাত্রার সমান এবং এটি বিস্তার \(A\)-এর উপর নির্ভরশীল নয়। অতএব, চৌম্বক বলের মান হল \(I\lambda B\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2I\lambda B\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I\lambda B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I\lambda B/2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q12 - x-component of electric field from equipotential lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The figure represents two equipotential lines in \(x\)-\(y\) plane for an electric field. The \(x\)-component \(E_x\) of the electric field in space between these equipotential lines is,</p><p><img src="@@PLUGINFILE@@/img-11.jpeg" /></p><hr/><p>\(x\)-\(y\) তলে একটি তড়িৎক্ষেত্রের মধ্যে দুটি সমবিভব রেখা চিত্রে দেখানো হয়েছে। ঐ দুটি রেখার মধ্যবর্তী স্থানে তড়িৎক্ষেত্রের \(x\)-উপাংশ \(E_x\)-এর মান হ'ল,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the \(x\)-\(y\) graph, two parallel equipotential lines are shown:<br/>- The \(2\text{ V}\) equipotential line intersects the \(x\)-axis (\(y = 0\)) at \(x_1 = 2\text{ cm} = 0.02\text{ m}\).<br/>- The \(4\text{ V}\) equipotential line intersects the \(x\)-axis (\(y = 0\)) at \(x_2 = 4\text{ cm} = 0.04\text{ m}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the equipotential lines are parallel straight lines, the electric field in the region between them is uniform. Positive \(x\) is directed to the right.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \(x\)-component of the electric field is the negative partial derivative of electric potential with respect to \(x\):<br/>\(E_x = -\frac{\partial V}{\partial x} = -\left(\frac{\Delta V}{\Delta x}\right)_{y=\text{const}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating along the \(x\)-axis (\(y = 0\)) between the two equipotential lines:<br/>\(\Delta V = V_2 - V_1 = 4\text{ V} - 2\text{ V} = 2\text{ V}\).<br/>\(\Delta x = x_2 - x_1 = 0.04\text{ m} - 0.02\text{ m} = 0.02\text{ m}\).<br/>Substituting into the formula:<br/>\(E_x = -\frac{2\text{ V}}{0.02\text{ m}} = -100\text{ V/m}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Potential increases as \(x\) increases (from \(2\text{ V}\) at \(x = 2\text{ cm}\) to \(4\text{ V}\) at \(x = 4\text{ cm}\)). Since the electric field points in the direction of decreasing potential, \(E_x\) must be negative. Thus, \(E_x = -100\text{ V/m}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(x\)-\(y\) লেখচিত্র থেকে দুটি সমান্তরাল সমবিভব রেখা দেখা যাচ্ছে:<br/>- \(2\text{ V}\) সমবিভব রেখাটি \(x\)-অক্ষকে (\(y = 0\)) \(x_1 = 2\text{ cm} = 0.02\text{ m}\) বিন্দুতে ছেদ করে।<br/>- \(4\text{ V}\) সমবিভব রেখাটি \(x\)-অক্ষকে (\(y = 0\)) \(x_2 = 4\text{ cm} = 0.04\text{ m}\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু সমবিভব রেখা দুটি সমান্তরাল সরলরেখা, তাই এদের মধ্যবর্তী স্থানে তড়িৎক্ষেত্রটি সুষম। ডানদিকে ধনাত্মক \(x\)-অক্ষ ধরা হয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>তড়িৎক্ষেত্রের \(x\)-উপাংশ হল \(x\)-এর সাপেক্ষে তড়িৎ বিভবের পরিবর্তনের ঋণাত্মক হার:<br/>\(E_x = -\frac{\partial V}{\partial x} = -\left(\frac{\Delta V}{\Delta x}\right)_{y=\text{ধ্রুবক}}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(x\)-অক্ষ বরাবর (\(y = 0\)) দুটি সমবিভব রেখার মধ্যে মান বসিয়ে পাই:<br/>\(\Delta V = V_2 - V_1 = 4\text{ V} - 2\text{ V} = 2\text{ V}\)।<br/>\(\Delta x = x_2 - x_1 = 0.04\text{ m} - 0.02\text{ m} = 0.02\text{ m}\)।<br/>সূত্রে বসিয়ে পাই:<br/>\(E_x = -\frac{2\text{ V}}{0.02\text{ m}} = -100\text{ V/m}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x\) বৃদ্ধির সাথে সাথে বিভব বৃদ্ধি পাচ্ছে (\(x = 2\text{ cm}\)-এ \(2\text{ V}\) থেকে \(x = 4\text{ cm}\)-এ \(4\text{ V}\))। যেহেতু তড়িৎক্ষেত্র বিভব হ্রাসের দিকে ক্রিয়া করে, তাই \(E_x\) অবশ্যই ঋণাত্মক হবে। সুতরাং, \(E_x = -100\text{ V/m}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(100\text{ V/m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-100\text{ V/m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(200\text{ V/m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-200\text{ V/m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q13 - Work done moving charge in electric dipole field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An electric dipole of dipole moment \(\vec{p}\) is placed at the origin of the co-ordinate system along the \(z\)-axis. The amount of work required to move a charge '\(q\)' from the point \((a, 0, 0)\) to the point \((0, 0, a)\) is,</p><hr/><p>\(\vec{p}\) দ্বিমেরু ভ্রামকের একটি তড়িৎ-দ্বিমেরু কার্টেজীয় নির্দেশতন্ত্রের মূলবিন্দুতে রাখা আছে। দ্বিমেরুটির অভিমুখ \(z\)-অক্ষ বরাবর। তাহলে একটি '\(q\)' আধানকে \((a, 0, 0)\) বিন্দু থেকে \((0, 0, a)\) বিন্দুতে নিয়ে যেতে প্রয়োজনীয় কৃতকার্য হ'ল,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Electric dipole moment: \(\vec{p} = p\hat{k}\), located at the origin \((0,0,0)\).<br/>Initial position of charge \(q\): \(A = (a, 0, 0)\).<br/>Final position of charge \(q\): \(B = (0, 0, a)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a\) is much larger than the dipole length (ideal point dipole approximation), and the charge \(q\) is moved quasi-statically by an external agent.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Electrostatic potential due to an electric dipole at position \(\vec{r}\): \(V(\vec{r}) = \frac{1}{4\pi\varepsilon_0} \frac{\vec{p} \cdot \vec{r}}{r^3}\).<br/>2. Work required by an external agent to move charge \(q\) from \(A\) to \(B\): \(W = q(V_B - V_A)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At point \(A = (a, 0, 0)\), \(\vec{r}_A = a\hat{i}\), which is perpendicular to \(\vec{p} = p\hat{k}\):<br/>\(V_A = \frac{1}{4\pi\varepsilon_0} \frac{p\hat{k} \cdot (a\hat{i})}{a^3} = 0\).<br/>At point \(B = (0, 0, a)\), \(\vec{r}_B = a\hat{k}\), which is parallel to \(\vec{p}\):<br/>\(V_B = \frac{1}{4\pi\varepsilon_0} \frac{p\hat{k} \cdot (a\hat{k})}{a^3} = \frac{pa}{4\pi\varepsilon_0 a^3} = \frac{p}{4\pi\varepsilon_0 a^2}\).<br/>Work required:<br/>\(W = q(V_B - V_A) = q\left(\frac{p}{4\pi\varepsilon_0 a^2} - 0\right) = \frac{pq}{4\pi\varepsilon_0 a^2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Dimensionally, \(\frac{pq}{4\pi\varepsilon_0 a^2}\) has units of \(\frac{(\text{C}\cdot\text{m})\cdot\text{C}}{(\text{C}^2/\text{N}\cdot\text{m}^2)\cdot\text{m}^2} = \text{N}\cdot\text{m} = \text{J}\), which is work/energy. Thus, the required work is \(\frac{pq}{4\pi\varepsilon_0 a^2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>মূলবিন্দু \((0,0,0)\)-তে \(z\)-অক্ষ বরাবর অবস্থিত তড়িৎ দ্বিমেরু ভ্রামক: \(\vec{p} = p\hat{k}\)।<br/>\(q\) আধানের প্রারম্ভিক অবস্থান: \(A = (a, 0, 0)\) এবং অন্তিম অবস্থান: \(B = (0, 0, a)\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরা যাক \(a\)-এর মান দ্বিমেরুর দৈর্ঘ্যের তুলনায় অনেক বড় (বিন্দু দ্বিমেরু অনুমান) এবং আধানটিকে ধীরে ধীরে নিয়ে যাওয়া হচ্ছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\vec{r}\) অবস্থানে তড়িৎ দ্বিমেরুর জন্য বিভব: \(V(\vec{r}) = \frac{1}{4\pi\varepsilon_0} \frac{\vec{p} \cdot \vec{r}}{r^3}\)।<br/>২. \(q\) আধানকে \(A\) থেকে \(B\)-তে নিয়ে যেতে কৃতকার্য: \(W = q(V_B - V_A)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(A = (a, 0, 0)\) বিন্দুতে \(\vec{r}_A = a\hat{i}\), যা \(\vec{p} = p\hat{k}\)-এর সাথে লম্ব:<br/>\(V_A = \frac{1}{4\pi\varepsilon_0} \frac{p\hat{k} \cdot (a\hat{i})}{a^3} = 0\)।<br/>\(B = (0, 0, a)\) বিন্দুতে \(\vec{r}_B = a\hat{k}\), যা \(\vec{p}\)-এর সমান্তরাল:<br/>\(V_B = \frac{1}{4\pi\varepsilon_0} \frac{p\hat{k} \cdot (a\hat{k})}{a^3} = \frac{pa}{4\pi\varepsilon_0 a^3} = \frac{p}{4\pi\varepsilon_0 a^2}\)।<br/>প্রয়োজনীয় কৃতকার্য:<br/>\(W = q(V_B - V_A) = q\left(\frac{p}{4\pi\varepsilon_0 a^2} - 0\right) = \frac{pq}{4\pi\varepsilon_0 a^2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>মাত্রাগতভাবে \(\frac{pq}{4\pi\varepsilon_0 a^2}\)-এর একক জুল (\(\text{J}\)), যা কার্যের একক। সুতরাং, প্রয়োজনীয় কৃতকার্য হল \(\frac{pq}{4\pi\varepsilon_0 a^2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{pq}{4\pi\epsilon_0 a}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{-pq}{4\pi\epsilon_0 a^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{pq}{4\pi\epsilon_0 a^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q14 - Direction of magnetic field in electromagnetic wave</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The electric field of a plane electromagnetic wave of wave number \(k\) and angular frequency \(\omega\) is given by \(\vec{E} = E_0(\hat{i} + \hat{j}) \sin(kz - \omega t)\). Which of the following gives the direction of the associated magnetic field \(\vec{B}\) ?</p><hr/><p>তরঙ্গ সংখ্যা \(k\) ও \(\omega\) কৌণিক কম্পাঙ্কের একটি সমতল তড়িৎ চৌম্বকীয় তরঙ্গের তড়িৎক্ষেত্র \(\vec{E} = E_0(\hat{i} + \hat{j}) \sin(kz - \omega t)\) । তাহলে নিচের কোনটি আনুসঙ্গিক চৌম্বকক্ষেত্র \(\vec{B}\)-এর দিক নির্দেশ করে ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Electric field of the plane electromagnetic wave: \(\vec{E} = E_0(\hat{i} + \hat{j}) \sin(kz - \omega t)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The wave propagates in vacuum or an isotropic medium. From the phase \((kz - \omega t)\), the wave propagation vector is along the positive \(z\)-direction, \(\hat{c} = \hat{k}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In a plane electromagnetic wave, \(\vec{E}\), \(\vec{B}\), and the propagation unit vector \(\hat{c}\) are mutually perpendicular and satisfy:<br/>\(\hat{B} = \hat{c} \times \hat{E}\), or equivalently \(\vec{E} \times \vec{B}\) points along \(\hat{c}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(\hat{c} = \hat{k}\) and the direction of \(\vec{E}\) (for \(\sin(kz - \omega t) > 0\)) is along \((\hat{i} + \hat{j})\).<br/>Taking the cross product \(\hat{k} \times (\hat{i} + \hat{j})\):<br/>\(\hat{k} \times \hat{i} + \hat{k} \times \hat{j} = \hat{j} - \hat{i} = -\hat{i} + \hat{j}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(\vec{E} \times \vec{B}\): \((\hat{i} + \hat{j}) \times (-\hat{i} + \hat{j}) = \hat{i} \times \hat{j} - \hat{j} \times \hat{i} = \hat{k} + \hat{k} = 2\hat{k}\), which is indeed along the propagation direction \(+\hat{k}\). Also, \((\hat{i} + \hat{j}) \cdot (-\hat{i} + \hat{j}) = -1 + 1 = 0\). Thus, the direction of \(\vec{B}\) is given by \(-\hat{i} + \hat{j}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সমতল তড়িৎচৌম্বকীয় তরঙ্গের তড়িৎক্ষেত্র: \(\vec{E} = E_0(\hat{i} + \hat{j}) \sin(kz - \omega t)\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>দশা \((kz - \omega t)\) থেকে বোঝা যায় তরঙ্গটি ধনাত্মক \(z\)-অক্ষ বরাবর (\(\hat{c} = \hat{k}\)) অগ্রসর হচ্ছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একটি সমতল তড়িৎচৌম্বকীয় তরঙ্গে \(\vec{E}\), \(\vec{B}\) এবং তরঙ্গের গতির একক ভেক্টর \(\hat{c}\) পরস্পর লম্ব এবং নিম্নলিখিত সম্পর্ক মেনে চলে:<br/>\(\hat{B} = \hat{c} \times \hat{E}\), অর্থাৎ \(\vec{E} \times \vec{B}\)-এর অভিমুখ \(\hat{c}\) বরাবর হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>এখানে \(\hat{c} = \hat{k}\) এবং \(\vec{E}\)-এর দিক হল \((\hat{i} + \hat{j})\)।<br/>ক্রস গুণফল \(\hat{k} \times (\hat{i} + \hat{j})\) নির্ণয় করে পাই:<br/>\(\hat{k} \times \hat{i} + \hat{k} \times \hat{j} = \hat{j} - \hat{i} = -\hat{i} + \hat{j}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যাচাই করে পাই: \((\hat{i} + \hat{j}) \times (-\hat{i} + \hat{j}) = \hat{i} \times \hat{j} - \hat{j} \times \hat{i} = 2\hat{k}\), যা তরঙ্গের গতির দিক \(+\hat{k}\) বরাবর। এছাড়া \((\hat{i} + \hat{j}) \cdot (-\hat{i} + \hat{j}) = 0\)। সুতরাং, \(\vec{B}\)-এর দিক নির্দেশ করে \(-\hat{i} + \hat{j}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{k}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\hat{i} + \hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\hat{i} - \hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{i} - \hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q15 - Trajectory and time of charged particle in magnetic field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charged particle in a uniform magnetic field \(\vec{B} = B_0\hat{k}\) starts moving from the origin with velocity \(v = 3\hat{i} + 4\hat{k}\text{ m/s}\). The trajectory of the particle and the time \(t\) at which it reaches \(2\text{ m}\) above \(x\)-\(y\) plane are,</p><hr/><p>সুষম তড়িৎক্ষেত্র \(\vec{B} = B_0\hat{k}\) -এর মধ্যে একটি আহিত কণা মূলবিন্দু থেকে \(v = 3\hat{i} + 4\hat{k}\text{ m/s}\) বেগে চলতে শুরু করে। কণাটির গমনপথ ও যে সময় \(t\)-তে কণাটি \(x\)-\(y\)-তলের \(2\text{ m}\) উচ্চতায় পৌঁছবে তা হ'ল,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Uniform magnetic field: \(\vec{B} = B_0\hat{k}\).<br/>Initial position: \((0, 0, 0)\).<br/>Initial velocity: \(\vec{v} = 3\hat{i} + 4\hat{k}\text{ m/s}\).<br/>Target height above the \(x\)-\(y\) plane: \(z = 2\text{ m}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Only the magnetic Lorentz force acts on the charged particle; gravity and electric fields are absent.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic Lorentz force: \(\vec{F} = q(\vec{v} \times \vec{B})\).<br/>When \(\vec{v}\) has both a perpendicular component \(v_\perp\) and a parallel component \(v_\parallel\) with respect to a uniform \(\vec{B}\), the particle executes uniform circular motion in the plane perpendicular to \(\vec{B}\) while moving with constant velocity \(v_\parallel\) along \(\vec{B}\), resulting in a helical path.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here, \(v_\perp = 3\text{ m/s}\) (along \(\hat{i}\)) and \(v_\parallel = v_z = 4\text{ m/s}\) (along \(\hat{k}\)).<br/>Since both \(v_\perp \neq 0\) and \(v_\parallel \neq 0\), the trajectory is a helical path.<br/>Because \(\vec{B}\) is along \(\hat{k}\), the magnetic force \(\vec{F} = q(\vec{v} \times B_0\hat{k})\) has zero \(z\)-component, so \(v_z = 4\text{ m/s}\) remains constant.<br/>Time taken to reach \(z = 2\text{ m}\):<br/>\(t = \frac{z}{v_z} = \frac{2\text{ m}}{4\text{ m/s}} = \frac{1}{2}\text{ sec}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The \(z\)-motion is unaccelerated, so \(z(t) = 4t\), giving \(t = 0.5\text{ s}\) at \(z = 2\text{ m}\). Thus, the trajectory is a helical path and the time is \(\frac{1}{2}\text{ sec}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সুষম চৌম্বক ক্ষেত্র: \(\vec{B} = B_0\hat{k}\)।<br/>প্রারম্ভিক অবস্থান: \((0, 0, 0)\) এবং প্রারম্ভিক বেগ: \(\vec{v} = 3\hat{i} + 4\hat{k}\text{ m/s}\)।<br/>\(x\)-\(y\) তল থেকে লক্ষ্য উচ্চতা: \(z = 2\text{ m}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>কণাটির উপর কেবল চৌম্বক লরেঞ্জ বল ক্রিয়াশীল; অভিকর্ষ ও তড়িৎক্ষেত্র অনুপস্থিত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>চৌম্বক লরেঞ্জ বল: \(\vec{F} = q(\vec{v} \times \vec{B})\)।<br/>সুষম চৌম্বক ক্ষেত্রের সাথে বেগের লম্ব উপাংশ \(v_\perp\) এবং সমান্তরাল উপাংশ \(v_\parallel\) উভয়ই থাকলে কণাটি \(\vec{B}\)-এর লম্ব তলে বৃত্তাকার পথে ঘুরতে ঘুরতে \(\vec{B}\)-এর অভিমুখে \(v_\parallel\) সমবেগে এগিয়ে যায়, ফলে পথটি কুণ্ডলায়িত (helical) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>এখানে \(v_\perp = 3\text{ m/s}\) এবং \(v_\parallel = v_z = 4\text{ m/s}\)।<br/>যেহেতু \(v_\perp \neq 0\) এবং \(v_\parallel \neq 0\), তাই কণাটির গমনপথ কুণ্ডলায়িত।<br/>\(\vec{B}\) \(\hat{k}\) অভিমুখে হওয়ায় চৌম্বক বলের \(z\)-উপাংশ শূন্য, অর্থাৎ \(v_z = 4\text{ m/s}\) ধ্রুবক থাকে।<br/>\(z = 2\text{ m}\) উচ্চতায় পৌঁছাতে প্রয়োজনীয় সময়:<br/>\(t = \frac{z}{v_z} = \frac{2\text{ m}}{4\text{ m/s}} = \frac{1}{2}\text{ সেকেন্ড}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(z\)-অক্ষ বরাবর কোনো ত্বরণ না থাকায় \(z = 4t\), অর্থাৎ \(z = 2\text{ m}\) হলে \(t = \frac{1}{2}\text{ সেকেন্ড}\)। সুতরাং, উত্তর হল কুণ্ডলায়িত পথ এবং \(\frac{1}{2}\text{ sec}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Circular path, \(\frac{1}{2}\text{ sec.}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Helical path, \(\frac{1}{2}\text{ sec.}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Circular path, \(\frac{2}{3}\text{ sec.}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Helical path, \(\frac{2}{3}\text{ sec.}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q16 - Resistance of voltmeter in series-parallel circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In an experiment on a circuit as shown in the figure, the voltmeter shows \(8\text{ V}\) reading. The resistance of the voltmeter is,</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" /></p><hr/><p>চিত্রে প্রদর্শিত বর্তনীর পরীক্ষায় ভোল্টমিটার \(8\text{ V}\) পাঠ দেয়। তাহলে ভোল্টমিটারের রোধ কত?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Battery EMF: \(E = 10\text{ V}\) (ideal battery with negligible internal resistance).<br/>Two resistors in series: \(R_1 = 160\ \Omega\) and \(R_2 = 20\ \Omega\).<br/>The voltmeter is connected in parallel across \(R_1 = 160\ \Omega\) and reads \(V_1 = 8\text{ V}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Connecting wires have zero resistance, and the voltmeter has a finite internal resistance \(R_V\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Kirchhoff's Voltage Law (KVL): \(E = V_1 + V_2\).<br/>2. Ohm's Law: \(I = \frac{V}{R}\).<br/>3. Kirchhoff's Current Law (KCL): \(I = I_{R_1} + I_V\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Potential difference across the \(20\ \Omega\) resistor:<br/>\(V_2 = E - V_1 = 10\text{ V} - 8\text{ V} = 2\text{ V}\).<br/>Total current flowing through the \(20\ \Omega\) resistor:<br/>\(I = \frac{V_2}{R_2} = \frac{2\text{ V}}{20\ \Omega} = 0.1\text{ A}\).<br/>Current flowing through the \(160\ \Omega\) resistor:<br/>\(I_{R_1} = \frac{V_1}{R_1} = \frac{8\text{ V}}{160\ \Omega} = 0.05\text{ A}\).<br/>Current flowing through the voltmeter:<br/>\(I_V = I - I_{R_1} = 0.1\text{ A} - 0.05\text{ A} = 0.05\text{ A}\).<br/>Resistance of the voltmeter:<br/>\(R_V = \frac{V_1}{I_V} = \frac{8\text{ V}}{0.05\text{ A}} = 160\ \Omega\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking equivalent resistance of \(160\ \Omega \parallel 160\ \Omega\): \(R_{eq} = 80\ \Omega\). Using voltage division with \(20\ \Omega\): \(V_1 = 10 \times \frac{80}{80 + 20} = 8\text{ V}\), which matches the given reading. Thus, the resistance of the voltmeter is \(160\ \Omega\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>ব্যাটারির তড়িচ্চালক বল: \(E = 10\text{ V}\)।<br/>শ্রেণী সমবায়ে যুক্ত দুটি রোধ: \(R_1 = 160\ \Omega\) এবং \(R_2 = 20\ \Omega\)।<br/>\(160\ \Omega\) রোধের সাথে সমান্তরাল সমবায়ে যুক্ত ভোল্টমিটারের পাঠ \(V_1 = 8\text{ V}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সংযোগকারী তারের রোধ শূন্য এবং ভোল্টমিটারের অভ্যন্তরীণ রোধ \(R_V\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. কার্শফের বিভব সূত্র: \(E = V_1 + V_2\)।<br/>২. ওহমের সূত্র: \(I = \frac{V}{R}\)।<br/>৩. কার্শফের প্রবাহ সূত্র: \(I = I_{R_1} + I_V\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(20\ \Omega\) রোধের দুই প্রান্তের বিভব প্রভেদ:<br/>\(V_2 = E - V_1 = 10\text{ V} - 8\text{ V} = 2\text{ V}\)।<br/>\(20\ \Omega\) রোধের মধ্য দিয়ে প্রবাহিত মোট তড়িৎপ্রবাহ:<br/>\(I = \frac{V_2}{R_2} = \frac{2\text{ V}}{20\ \Omega} = 0.1\text{ A}\)।<br/>\(160\ \Omega\) রোধের মধ্য দিয়ে প্রবাহিত তড়িৎ:<br/>\(I_{R_1} = \frac{V_1}{R_1} = \frac{8\text{ V}}{160\ \Omega} = 0.05\text{ A}\)।<br/>ভোল্টমিটারের মধ্য দিয়ে প্রবাহিত তড়িৎ:<br/>\(I_V = I - I_{R_1} = 0.1\text{ A} - 0.05\text{ A} = 0.05\text{ A}\)।<br/>ভোল্টমিটারের রোধ:<br/>\(R_V = \frac{V_1}{I_V} = \frac{8\text{ V}}{0.05\text{ A}} = 160\ \Omega\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(160\ \Omega\) এবং \(160\ \Omega\)-এর সমান্তরাল তুল্য রোধ \(80\ \Omega\)। বিভব বিভাজন অনুযায়ী \(V_1 = 10 \times \frac{80}{80 + 20} = 8\text{ V}\), যা প্রদত্ত পাঠের সাথে মিলে যায়। সুতরাং, ভোল্টমিটারের রোধ হল \(160\ \Omega\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(20\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(320\ \Omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(160\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1.44\text{ k}\Omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q17 - Maximum visibility in two-source interference pattern</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An interference pattern is obtained with two coherent sources of intensity ratio \(n:1\). The ratio \(\frac{I_{\text{Max}} - I_{\text{Min}}}{I_{\text{Max}} + I_{\text{Min}}}\) will be maximum if</p><hr/><p>প্রাবল্যের অনুপাত \(n:1\) বিশিষ্ট দুটি সুসংগত উৎস দ্বারা একটি ব্যাতিচার পটি গঠিত হ'ল। সেক্ষেত্রে \(\frac{I_{\text{Max}} - I_{\text{Min}}}{I_{\text{Max}} + I_{\text{Min}}}\) অনুপাতটি সর্বোচ্চ হবে যখন,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two coherent sources have intensity ratio \(\frac{I_1}{I_2} = \frac{n}{1}\), where \(n > 0\). We need to maximize the fringe visibility \(V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(I_2 = I_0\) and \(I_1 = n I_0\), with \(I_0 > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two coherent waves of intensities \(I_1\) and \(I_2\):<br/>\(I_{\max} = (\sqrt{I_1} + \sqrt{I_2})^2\) and \(I_{\min} = (\sqrt{I_1} - \sqrt{I_2})^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(I_1 = nI_0\) and \(I_2 = I_0\):<br/>\(I_{\max} = I_0(\sqrt{n} + 1)^2 = I_0(n + 1 + 2\sqrt{n})\).<br/>\(I_{\min} = I_0(\sqrt{n} - 1)^2 = I_0(n + 1 - 2\sqrt{n})\).<br/>Compute the numerator and denominator:<br/>\(I_{\max} - I_{\min} = 4\sqrt{n}\, I_0\).<br/>\(I_{\max} + I_{\min} = 2(n + 1) I_0\).<br/>Therefore:<br/>\(\frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \frac{4\sqrt{n}}{2(n+1)} = \frac{2\sqrt{n}}{n + 1}\).<br/>By the AM-GM inequality, for \(n > 0\):<br/>\(\frac{n + 1}{2} \ge \sqrt{n} \implies \frac{2\sqrt{n}}{n + 1} \le 1\).<br/>Equality (maximum value \(1\)) holds when \(n = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(n = 1\), the two sources have equal intensity, giving \(I_{\min} = 0\) and maximum contrast \(\frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = 1\). Thus, the ratio is maximum for \(n = 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>দুটি সুসংগত উৎসের প্রাবল্যের অনুপাত \(\frac{I_1}{I_2} = \frac{n}{1}\), যেখানে \(n > 0\)। আমাদের \(\frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}\) অনুপাতটির সর্বোচ্চ মানের জন্য \(n\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরা যাক \(I_2 = I_0\) এবং \(I_1 = n I_0\), যেখানে \(I_0 > 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(I_1\) এবং \(I_2\) প্রাবল্যের দুটি সুসংগত তরঙ্গের ব্যতিচারের ক্ষেত্রে:<br/>\(I_{\max} = (\sqrt{I_1} + \sqrt{I_2})^2\) এবং \(I_{\min} = (\sqrt{I_1} - \sqrt{I_2})^2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(I_1 = nI_0\) এবং \(I_2 = I_0\) বসিয়ে পাই:<br/>\(I_{\max} = I_0(\sqrt{n} + 1)^2 = I_0(n + 1 + 2\sqrt{n})\)।<br/>\(I_{\min} = I_0(\sqrt{n} - 1)^2 = I_0(n + 1 - 2\sqrt{n})\)।<br/>সুতরাং,<br/>\(I_{\max} - I_{\min} = 4\sqrt{n}\, I_0\) এবং \(I_{\max} + I_{\min} = 2(n + 1) I_0\)।<br/>অতএব,<br/>\(\frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \frac{4\sqrt{n}}{2(n+1)} = \frac{2\sqrt{n}}{n + 1}\)।<br/>গাণিতিক ও গুণোত্তর গড়ের অসমতা (AM-GM) অনুযায়ী \(n > 0\)-এর জন্য:<br/>\(\frac{n + 1}{2} \ge \sqrt{n} \implies \frac{2\sqrt{n}}{n + 1} \le 1\)।<br/>সমান চিহ্ন (সর্বোচ্চ মান \(1\)) তখনই হয় যখন \(n = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\) হলে দুটি উৎসের প্রাবল্য সমান হয়, ফলে \(I_{\min} = 0\) হয় এবং অনুপাতটি সর্বোচ্চ মান \(1\) লাভ করে। সুতরাং, সঠিক উত্তর হল \(n = 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(n = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n = 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q18 - Current in wire inducing clockwise current in coil</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A circular coil is placed near a current carrying conductor, both lying on the plane of the paper. The current is flowing through the conductor in such a way that the induced current in the loop is clockwise as shown in the figure. The current in the wire is,</p><p><img src="@@PLUGINFILE@@/img-13.jpeg" /></p><hr/><p>একটি বৃত্তাকার কুণ্ডলীকে একটি তড়িৎবাহী পরিবাহীর কাছে রাখা হ'ল; উভয়েই কাগজের তলে অবস্থিত। পরিবাহীর মধ্য দিয়ে তড়িৎ এমন ভাবে প্রবাহিত হচ্ছে যে কুণ্ডলীতে আবিষ্ট তড়িৎ প্রবাহের অভিমুখ ঘড়ির কাঁটার দিকে (চিত্রে প্রদর্শিত)। সেক্ষেত্রে পরিবাহীর মধ্যে তড়িৎপ্রবাহ</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to Faraday's law of electromagnetic induction, an induced current is produced in a closed loop only when the magnetic flux linked with it changes with time. According to Lenz's law, the induced current opposes the change in magnetic flux that produces it.</p>
+<p><strong>Step 2: Evaluation of Induced Field</strong><br/>Since the induced current in the circular coil is clockwise, by the right-hand thumb rule, the magnetic field produced by the induced current inside the loop points into the plane of the paper.</p>
+<p><strong>Step 3: Application to the Straight Wire</strong><br/>A steady current cannot induce any current in the stationary coil because the magnetic flux would remain constant; hence the current in the wire must be time-dependent. The coil lies to the left of the straight wire. By the right-hand thumb rule, an upward current in the wire produces a magnetic field pointing out of the plane of the paper at the coil. If this upward current increases with time, the outward magnetic flux through the coil increases, so the coil induces a clockwise current (producing an inward magnetic field) to oppose this increase.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the current in the wire is time dependent and upward.</p><hr/><p><strong>ধাপ ১: মূল নীতি</strong><br/>ফ্যারাডের তড়িৎচৌম্বকীয় আবেশের সূত্র অনুযায়ী, কোনো বদ্ধ কুণ্ডলীর সাথে জড়িত চৌম্বক ফ্লাক্স সময়ের সাথে পরিবর্তিত হলেই কুণ্ডলীতে তড়িৎপ্রবাহ আবিষ্ট হয়। লেঞ্জের সূত্র অনুযায়ী, আবিষ্ট তড়িৎপ্রবাহ সর্বদা সেই কারণকে বাধা দেয় যার ফলে এর সৃষ্টি হয়।</p>
+<p><strong>ধাপ ২: আবিষ্ট চৌম্বক ক্ষেত্রের দিক নির্ণয়</strong><br/>যেহেতু বৃত্তাকার কুণ্ডলীতে আবিষ্ট প্রবাহের অভিমুখ ঘড়ির কাঁটার দিকে, তাই ডানহস্তের নিয়ম অনুযায়ী কুণ্ডলীর অভ্যন্তরে আবিষ্ট চৌম্বক ক্ষেত্র কাগজের তলের লম্বভাবে ভেতরের দিকে ক্রিয়া করে।</p>
+<p><strong>ধাপ ৩: সোজা পরিবাহীর প্রবাহে প্রয়োগ</strong><br/>স্থির প্রবাহের জন্য চৌম্বক ফ্লাক্স অপরিবর্তিত থাকায় কোনো প্রবাহ আবিষ্ট হতে পারে না; তাই পরিবাহীর প্রবাহ অবশ্যই সময়ের সাথে পরিবর্তনশীল। কুণ্ডলীটি পরিবাহীর বামদিকে অবস্থিত। পরিবাহীতে ঊর্ধ্বমুখী প্রবাহ থাকলে কুণ্ডলীর অবস্থানে কাগজের তলের বাইরের দিকে চৌম্বক ক্ষেত্র সৃষ্টি হয়। এই ঊর্ধ্বমুখী প্রবাহ সময়ের সাথে বৃদ্ধি পেলে বাইরের দিকের ফ্লাক্স বৃদ্ধি পায়, যাকে বাধা দিতে কুণ্ডলীতে ঘড়ির কাঁটার দিকে প্রবাহ (ভেতরের দিকের চৌম্বক ক্ষেত্র) আবিষ্ট হয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, পরিবাহীর মধ্যে তড়িৎপ্রবাহ সময়ের সাথে পরিবর্তনশীল ও ঊর্ধ্বমুখী।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>time dependent and downward.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>steady and upward.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>time dependent and upward.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>An alternating current.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q19 - Final image position and magnification for three lenses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three identical convex lenses each of focal length \(f\) are placed in a straight line separated by a distance \(f\) from each other. An object is located at \(f/2\) in front of the leftmost lens. Then,</p><p><img src="@@PLUGINFILE@@/img-14.jpeg" /></p><hr/><p>\(f\) ফোকাস দৈর্ঘ্যের তিনটি অভিন্ন উত্তল লেন্সকে একটি সরল রেখায় একে অপর থেকে \(f\) দূরত্বে স্থাপন করা হ'ল। বাঁ দিকের প্রথম লেন্সটির সামনে \(f/2\) দূরত্বে একটি বস্তু রাখা হ'ল। সেক্ষেত্রে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three identical thin convex lenses \(L_1\), \(L_2\), and \(L_3\) each have focal length \(+f\).<br/>Separation between \(L_1\) and \(L_2\) is \(f\), and between \(L_2\) and \(L_3\) is \(f\).<br/>Object distance in front of \(L_1\) is \(f/2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the standard Cartesian sign convention where light travels from left to right: distances measured in the direction of incident light are positive, and opposite to it are negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Thin lens formula: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\).<br/>Lateral magnification for a single lens: \(m = \frac{v}{u}\).<br/>Total magnification for a system of lenses: \(m_{\text{total}} = m_1 \cdot m_2 \cdot m_3\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the first lens \(L_1\): \(u_1 = -\frac{f}{2}\).<br/>\(\frac{1}{v_1} = \frac{1}{f} + \frac{1}{u_1} = \frac{1}{f} - \frac{2}{f} = -\frac{1}{f} \implies v_1 = -f\).<br/>\(m_1 = \frac{v_1}{u_1} = \frac{-f}{-f/2} = +2\).<br/>For the second lens \(L_2\): the image from \(L_1\) is at distance \(f\) in front of \(L_1\), so its distance in front of \(L_2\) is \(f + f = 2f\), giving \(u_2 = -2f\).<br/>\(\frac{1}{v_2} = \frac{1}{f} + \frac{1}{u_2} = \frac{1}{f} - \frac{1}{2f} = \frac{1}{2f} \implies v_2 = +2f\).<br/>\(m_2 = \frac{v_2}{u_2} = \frac{2f}{-2f} = -1\).<br/>For the third lens \(L_3\): the image from \(L_2\) forms at \(2f\) behind \(L_2\), which is at \(2f - f = f\) behind \(L_3\) (acting as a virtual object), so \(u_3 = +f\).<br/>\(\frac{1}{v_3} = \frac{1}{f} + \frac{1}{u_3} = \frac{1}{f} + \frac{1}{f} = \frac{2}{f} \implies v_3 = +\frac{f}{2}\).<br/>\(m_3 = \frac{v_3}{u_3} = \frac{f/2}{f} = +\frac{1}{2}\).<br/>Total magnification: \(m_{\text{total}} = (+2)(-1)\left(+\frac{1}{2}\right) = -1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(v_3 = +f/2\), the final real image is formed at a distance \(f/2\) behind the rightmost lens, with a total magnification of \(-1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>তিনটি অভিন্ন পাতলা উত্তল লেন্স \(L_1\), \(L_2\) এবং \(L_3\)-এর প্রত্যেকের ফোকাস দৈর্ঘ্য \(+f\)।<br/>\(L_1\) ও \(L_2\)-এর মধ্যবর্তী দূরত্ব \(f\) এবং \(L_2\) ও \(L_3\)-এর মধ্যবর্তী দূরত্ব \(f\)।<br/>বামদিকের প্রথম লেন্স \(L_1\)-এর সামনে বস্তুর দূরত্ব \(f/2\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রচলিত কার্টেজীয় চিহ্ন প্রথা অনুযায়ী আলোকরশ্মির গতির অভিমুখে (বাম থেকে ডানে) দূরত্ব ধনাত্মক এবং বিপরীত দিকে ঋণাত্মক ধরা হয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পাতলা লেন্সের সূত্র: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\)।<br/>রৈখিক বিবর্ধন: \(m = \frac{v}{u}\) এবং মোট বিবর্ধন \(m_{\text{total}} = m_1 \cdot m_2 \cdot m_3\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রথম লেন্স \(L_1\)-এর জন্য: \(u_1 = -\frac{f}{2}\)।<br/>\(\frac{1}{v_1} = \frac{1}{f} - \frac{2}{f} = -\frac{1}{f} \implies v_1 = -f\)।<br/>\(m_1 = \frac{-f}{-f/2} = +2\)।<br/>দ্বিতীয় লেন্স \(L_2\)-এর জন্য: \(L_1\) থেকে গঠিত প্রতিবিম্বটি \(L_2\)-এর সামনে \(f + f = 2f\) দূরত্বে অবস্থিত, অর্থাৎ \(u_2 = -2f\)।<br/>\(\frac{1}{v_2} = \frac{1}{f} - \frac{1}{2f} = \frac{1}{2f} \implies v_2 = +2f\)।<br/>\(m_2 = \frac{2f}{-2f} = -1\)।<br/>তৃতীয় লেন্স \(L_3\)-এর জন্য: \(L_2\) থেকে গঠিত প্রতিবিম্বটি \(L_3\)-এর পিছনে \(2f - f = f\) দূরত্বে অবস্থিত (অসদ্ বস্তু), অর্থাৎ \(u_3 = +f\)।<br/>\(\frac{1}{v_3} = \frac{1}{f} + \frac{1}{f} = \frac{2}{f} \implies v_3 = +\frac{f}{2}\)।<br/>\(m_3 = \frac{f/2}{f} = +\frac{1}{2}\)।<br/>মোট বিবর্ধন: \(m_{\text{total}} = (+2)(-1)\left(+\frac{1}{2}\right) = -1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(v_3 = +f/2\), তাই অন্তিম প্রতিবিম্বটি ডানদিকের শেষ লেন্সের পিছনে \(f/2\) দূরত্বে সৃষ্টি হবে এবং বিবর্ধন হবে \(-1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Final image will be at \(f/2\) behind the rightmost lens and its magnification will be \(-1\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Final image will be at \(f/2\) behind the rightmost lens and its magnification will be \(+1\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Final image will be at \(f\) behind the rightmost lens and its magnification will be \(-1\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Final image will be at \(f\) behind the rightmost lens and its magnification will be \(+1\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_Q20 - Ratio of light velocities from refraction graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ray of monochromatic light is incident on the plane surface of separation between two media \(X\) and \(Y\) with angle of incidence '\(i\)' in medium \(X\) and angle of refraction '\(r\)' in medium \(Y\). The given graph shows the relation between \(\sin i\) and \(\sin r\). If \(V_X\) and \(V_Y\) are the velocities of the ray in media \(X\) and \(Y\) respectively, then which of the following is true?</p><p><img src="@@PLUGINFILE@@/img-15.jpeg" /></p><hr/><p>একটি একবর্ণী আলোর রশ্মি \(X\) ও \(Y\) দুটি মাধ্যমের সমতল বিচ্ছেদ তলের উপর আপতিত হ'ল, যেখানে \(X\) মাধ্যমে আপতন কোণ '\(i\)' ও \(Y\) মাধ্যমে প্রতিসরণ কোণ '\(r\)'। \(\sin i\) ও \(\sin r\)-এর মধ্যে সম্পর্ক চিত্রে দেখানো হয়েছে। যদি \(V_X\) ও \(V_Y\) যথাক্রমে \(X\) ও \(Y\) মাধ্যমে রশ্মিটির বেগ হয় তবে নিচের কোন উক্তিটি সঠিক?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Light is incident from medium \(X\) at angle \(i\) and refracted into medium \(Y\) at angle \(r\).<br/>In the graph, \(\sin r\) is plotted on the vertical axis against \(\sin i\) on the horizontal axis, forming a straight line at an angle of \(30^\circ\) with the horizontal \(\sin i\) axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both media are homogeneous and isotropic, and the frequency of monochromatic light remains unchanged during refraction across the boundary.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Snell's Law of refraction:<br/>\(\frac{\sin i}{\sin r} = \frac{V_X}{V_Y}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the slope of the \(\sin r\) versus \(\sin i\) graph:<br/>\(\frac{\sin r}{\sin i} = \tan 30^\circ = \frac{1}{\sqrt{3}}\).<br/>Taking the reciprocal and applying Snell's Law:<br/>\(\frac{V_X}{V_Y} = \frac{\sin i}{\sin r} = \frac{1}{\tan 30^\circ} = \sqrt{3}\).<br/>Therefore:<br/>\(V_X = \sqrt{3}\, V_Y\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(V_X > V_Y\), medium \(X\) is optically rarer than medium \(Y\), so total internal reflection cannot occur when light is incident from \(X\) into \(Y\), and the frequency remains identical in both media. Hence, \(V_X = \sqrt{3} V_Y\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আলোকরশ্মি \(X\) মাধ্যমে \(i\) আপতন কোণে আপতিত হয়ে \(Y\) মাধ্যমে \(r\) প্রতিসরণ কোণে প্রতিসৃত হয়।<br/>লেখচিত্রে অনুভূমিক অক্ষে \(\sin i\) এবং উল্লম্ব অক্ষে \(\sin r\) স্থাপন করা হয়েছে, যেখানে সরলরেখাটি \(\sin i\) অক্ষের সাথে \(30^\circ\) কোণ উৎপন্ন করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>উভয় মাধ্যমই সমসত্ত্ব ও সমদৈশিক এবং প্রতিসরণের সময় একবর্ণী আলোর কম্পাঙ্ক অপরিবর্তিত থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>স্নেলের প্রতিসরণ সূত্র অনুযায়ী:<br/>\(\frac{\sin i}{\sin r} = \frac{V_X}{V_Y}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(\sin r\) বনাম \(\sin i\) লেখচিত্রের নতি থেকে পাই:<br/>\(\frac{\sin r}{\sin i} = \tan 30^\circ = \frac{1}{\sqrt{3}}\)।<br/>অনোন্যক নিয়ে এবং স্নেলের সূত্র প্রয়োগ করে পাই:<br/>\(\frac{V_X}{V_Y} = \frac{\sin i}{\sin r} = \frac{1}{\tan 30^\circ} = \sqrt{3}\)।<br/>সুতরাং,<br/>\(V_X = \sqrt{3}\, V_Y\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(V_X > V_Y\), তাই \(X\) মাধ্যমটি \(Y\)-এর চেয়ে আলোকীয়ভাবে লঘুতর মাধ্যম; ফলে \(X\) থেকে \(Y\)-তে যাওয়ার সময় অভ্যন্তরীণ পূর্ণ প্রতিফলন সম্ভব নয় এবং কম্পাঙ্ক একই থাকে। অতএব, সঠিক সম্পর্কটি হল \(V_X = \sqrt{3} V_Y\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(V_X = \frac{1}{\sqrt{3}} V_Y\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(V_X = \sqrt{3} V_Y\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Total internal reflection can happen when the light is incident in medium \(X\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v_X = \sqrt{3} v_Y\), where \(v_X\) and \(v_Y\) are frequencies of the light in medium \(X\) and \(Y\) respectively.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

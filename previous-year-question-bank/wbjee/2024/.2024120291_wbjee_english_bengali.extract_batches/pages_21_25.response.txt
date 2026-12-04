@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_MCQ_Q58 - Limit of sum of kth powers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\[\lim_{n \to \infty} \frac{1}{n^{k+1}} [2^k + 4^k + 6^k + \dots + (2n)^k] =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(L = \lim_{n \to \infty} \frac{1}{n^{k+1}} \left[2^k + 4^k + 6^k + \dots + (2n)^k\right]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(k > -1\) so that \(\int_0^1 x^k \, dx\) converges.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Riemann sum formula: \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} f\left(\frac{r}{n}\right) = \int_0^1 f(x) \, dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring out \(2^k\):
+\[L = \lim_{n \to \infty} \frac{2^k}{n^{k+1}} \sum_{r=1}^{n} r^k = 2^k \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \left(\frac{r}{n}\right)^k = 2^k \int_0^1 x^k \, dx = 2^k \left[\frac{x^{k+1}}{k+1}\right]_0^1 = \frac{2^k}{k+1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(k = 1\), \(\lim_{n\to\infty} \frac{n(n+1)}{n^2} = 1 = \frac{2^1}{1+1}\). Thus, the limit is \(\frac{2^k}{k+1}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(L = \lim_{n \to \infty} \frac{1}{n^{k+1}} \left[2^k + 4^k + 6^k + \dots + (2n)^k\right]\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(k > -1\), যাতে \(\int_0^1 x^k \, dx\) অভিসারী হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নির্দিষ্ট সমাকলনের সংজ্ঞা: \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} f\left(\frac{r}{n}\right) = \int_0^1 f(x) \, dx\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2^k\) সাধারণ নিয়ে পাই:
+\[L = 2^k \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \left(\frac{r}{n}\right)^k = 2^k \int_0^1 x^k \, dx = 2^k \left[\frac{x^{k+1}}{k+1}\right]_0^1 = \frac{2^k}{k+1}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(k = 1\)-এর জন্য মান \(1\), যা সূত্রের সাথে মেলে। অতএব, নির্ণেয় মান হলো \(\frac{2^k}{k+1}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^k}{k}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^{k+1}}{k+1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2^k}{k+1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^k}{k-1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_MCQ_Q59 - Second derivative of inverse tangent sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = \tan^{-1} \left[ \frac{\log_e \left( \frac{e}{x^2} \right)}{\log_e (ex^2)} \right] + \tan^{-1} \left[ \frac{3 + 2 \log_e x}{1 - 6 \cdot \log_e x} \right]\), then \(\frac{d^2y}{dx^2} =\)</p><hr/><p>যদি \(y = \tan^{-1} \left[ \frac{\log_e \left( \frac{e}{x^2} \right)}{\log_e (ex^2)} \right] + \tan^{-1} \left[ \frac{3 + 2 \log_e x}{1 - 6 \cdot \log_e x} \right]\) হয়, তবে \(\frac{d^2y}{dx^2} =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(y = \tan^{-1} \left[ \frac{\log_e \left( \frac{e}{x^2} \right)}{\log_e (ex^2)} \right] + \tan^{-1} \left[ \frac{3 + 2 \log_e x}{1 - 6 \log_e x} \right]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x > 0\) with non-zero denominators in both arguments.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\tan^{-1}\left(\frac{u - v}{1 + uv}\right) = \tan^{-1} u - \tan^{-1} v + k_1\pi\) and \(\tan^{-1}\left(\frac{u + v}{1 - uv}\right) = \tan^{-1} u + \tan^{-1} v + k_2\pi\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(t = \log_e x\). Then:
+\[\frac{\log_e(e/x^2)}{\log_e(ex^2)} = \frac{1 - 2t}{1 + 1 \cdot 2t}, \quad \frac{3 + 2t}{1 - 6t} = \frac{3 + 2t}{1 - 3 \cdot 2t}\]
+Hence, up to a piecewise constant \(C\):
+\[y = \left(\tan^{-1}(1) - \tan^{-1}(2t)\right) + \left(\tan^{-1}(3) + \tan^{-1}(2t)\right) + C = \frac{\pi}{4} + \tan^{-1}(3) + C\]
+Differentiating twice with respect to \(x\):
+\[\frac{dy}{dx} = 0 \implies \frac{d^2 y}{dx^2} = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(y\) is locally constant on its domain, \(\frac{d^2 y}{dx^2} = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(y = \tan^{-1} \left[ \frac{\log_e \left( \frac{e}{x^2} \right)}{\log_e (ex^2)} \right] + \tan^{-1} \left[ \frac{3 + 2 \log_e x}{1 - 6 \log_e x} \right]\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x > 0\) এবং উভয় ভগ্নাংশের হর অশূন্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\tan^{-1}\left(\frac{u - v}{1 + uv}\right) = \tan^{-1} u - \tan^{-1} v + k_1\pi\) এবং \(\tan^{-1}\left(\frac{u + v}{1 - uv}\right) = \tan^{-1} u + \tan^{-1} v + k_2\pi\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(t = \log_e x\)। তবে:
+\[y = \left(\tan^{-1}(1) - \tan^{-1}(2t)\right) + \left(\tan^{-1}(3) + \tan^{-1}(2t)\right) + C = \frac{\pi}{4} + \tan^{-1}(3) + C\]
+\(x\)-এর সাপেক্ষে পরপর দুবার অবকলন করে পাই:
+\[\frac{dy}{dx} = 0 \implies \frac{d^2 y}{dx^2} = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(\frac{d^2y}{dx^2} = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:differentiation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_MCQ_Q60 - Local maxima of polynomial with 101 roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f(x) = x(x - 1)(x - 2) \dots (x - 100)\). Which one of the following is correct?</p><hr/><p>\(f(x) = x(x - 1)(x - 2) \dots (x - 100)\) অপেক্ষকটি বিবেচনা কর।</p>
+<p>নিম্নের কোনটি সত্য?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By Rolle's Theorem, a polynomial of degree \(n\) with \(n\) distinct real roots has \(n - 1\) distinct turning points (one in each interval between consecutive roots), alternating between local maxima and local minima.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Here \(f(x)\) has degree \(101\) and \(101\) distinct real roots at \(x = 0, 1, 2, \dots, 100\). Thus, \(f'(x)\) has \(100\) distinct roots, one in each interval \((k, k + 1)\) for \(k = 0, 1, \dots, 99\).</p>
+<p><strong>Step 3: Application</strong><br/>On \((0, 1)\), \(x > 0\) and the remaining \(100\) factors are negative, so \(f(x) > 0\) with \(f(0) = f(1) = 0\), giving a local maximum. On \((1, 2)\), \(f(x) < 0\), giving a local minimum. Alternating across the \(100\) intervals yields \(50\) local maxima (in \((0,1), (2,3), \dots, (98,99)\)) and \(50\) local minima.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, this function has \(50\) local maxima.</p><hr/><p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>রোল-এর উপপাদ্য অনুসারে, \(n\)টি ভিন্ন বাস্তব বীজবিশিষ্ট \(n\) ঘাতের বহুপদী অপেক্ষকের পরপর দুটি বীজের মধ্যবর্তী প্রতিটি অন্তরালে একটি করে চরম বিন্দু থাকে যা পর্যায়ক্রমে স্থানীয় সর্বোচ্চ ও সর্বনিম্ন মান দেয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(f(x)\)-এর ঘাত \(101\) এবং এর \(101\)টি ভিন্ন বাস্তব বীজ \(0, 1, \dots, 100\)। তাই \((0,1), (1,2), \dots, (99,100)\) এই \(100\)টি অন্তরালের প্রতিটিতে একটি করে চরম বিন্দু আছে।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\((0,1)\) অন্তরালে \(100\)টি উৎপাদক ঋণাত্মক ও \(1\)টি ধনাত্মক হওয়ায় \(f(x) > 0\), যা স্থানীয় সর্বোচ্চ মান দেয়। \((1,2)\)-এ \(f(x) < 0\), যা স্থানীয় সর্বনিম্ন মান দেয়। এভাবে পর্যায়ক্রমে \(50\)টি স্থানীয় সর্বোচ্চ এবং \(50\)টি স্থানীয় সর্বনিম্ন মান পাওয়া যায়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, অপেক্ষকটির \(50\)টি স্থানীয় সর্বোচ্চ মান আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>This function has 100 local maxima</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This function has 50 local maxima</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>This function has 51 local maxima</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Local minima do not exist for this function</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_MCQ_Q61 - Inequality for definite integral using Jordan inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I(R) = \int_0^R e^{-R \sin x} \, dx, R > 0\), then,</p><hr/><p>ধরি, \(I(R) = \int_0^R e^{-R \sin x} \, dx, R > 0\). সেক্ষেত্রে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I(R) = \int_0^R e^{-R \sin x} \, dx\) with \(R > 0\) (in the standard form of this bound, integrated over \(\left(0, \frac{\pi}{2}\right)\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in \left(0, \frac{\pi}{2}\right)\), \(\sin x\) is concave and \(e^{-u}\) is strictly decreasing.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Jordan's inequality: \(\sin x > \frac{2x}{\pi}\) for \(x \in \left(0, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(R > 0\):
+\[-R \sin x < -\frac{2R}{\pi} x \implies e^{-R \sin x} < e^{-\frac{2R}{\pi} x}\]
+Integrating from \(0\) to \(\frac{\pi}{2}\):
+\[\int_0^{\pi/2} e^{-R \sin x} \, dx < \int_0^{\pi/2} e^{-\frac{2R}{\pi} x} \, dx = \left[ -\frac{\pi}{2R} e^{-\frac{2R}{\pi} x} \right]_0^{\pi/2} = \frac{\pi}{2R} \left(1 - e^{-R}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(I(R) < \frac{\pi}{2R} \left(1 - e^{-R}\right)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(I(R) = \int_0^R e^{-R \sin x} \, dx\), যেখানে \(R > 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x \in \left(0, \frac{\pi}{2}\right)\)-তে \(\sin x\) অবতল এবং \(e^{-u}\) ক্রমহ্রাসমান।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>জর্ডানের অসমতা: \(x \in \left(0, \frac{\pi}{2}\right)\)-এর জন্য \(\sin x > \frac{2x}{\pi}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(R > 0\) হওয়ায়:
+\[-R \sin x < -\frac{2R}{\pi} x \implies e^{-R \sin x} < e^{-\frac{2R}{\pi} x}\]
+\(0\) থেকে \(\frac{\pi}{2}\) পর্যন্ত সমাকলন করে পাই:
+\[\int_0^{\pi/2} e^{-R \sin x} \, dx < \int_0^{\pi/2} e^{-\frac{2R}{\pi} x} \, dx = \frac{\pi}{2R} \left(1 - e^{-R}\right)\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(I(R) < \frac{\pi}{2R} \left(1 - e^{-R}\right)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(R) > \frac{\pi}{2R} (1 - e^{-R})\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I(R) < \frac{\pi}{2R} (1 - e^{-R})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(R) = \frac{\pi}{2R} (1 - e^{-R})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(R)\) and \(\frac{\pi}{2R} (1 - e^{-R})\) are not comparable</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_MCQ_Q62 - Eccentricity of conic from vector locus</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a plane \(\vec{a}\) and \(\vec{b}\) are the position vectors of two points \(A\) and \(B\) respectively. A point \(P\) with position vector \(\vec{r}\) moves on that plane in such a way that \(|\vec{r} - \vec{a}| \sim |\vec{r} - \vec{b}| = c\) (real constant). The locus of \(P\) is a conic section whose eccentricity is</p><hr/><p>তলে \(A\) ও \(B\) বিন্দুর অবস্থান ভেক্টর যথাক্রমে \(\vec{a}\) ও \(\vec{b}\) । একটি বিন্দু \(P\)-এর অবস্থান ভেক্টর হয় \(\vec{r}\) । \(P\)-বিন্দুটি তলে এভাবে গতিশীল যে \(|\vec{r} - \vec{a}| \sim |\vec{r} - \vec{b}| = c\) (বাস্তব ধ্রুবক পদ) । সেক্ষেত্রে \(P\)-এর সঞ্চারপথ একটি কণিক যার উৎকেন্দ্রতা</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) and \(B\) have position vectors \(\vec{a}\) and \(\vec{b}\), and \(P\) has position vector \(\vec{r}\) satisfying \(\left| |\vec{r} - \vec{a}| - |\vec{r} - \vec{b}| \right| = c\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a non-degenerate hyperbola, \(0 < c < |\vec{a} - \vec{b}|\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a hyperbola with foci \(A\) and \(B\), \(|PA - PB| = 2a'\) (transverse axis length) and the distance between foci is \(AB = 2a'e = |\vec{a} - \vec{b}|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(2a' = c\) and \(2a'e = |\vec{a} - \vec{b}|\). Dividing gives:
+\[e = \frac{|\vec{a} - \vec{b}|}{c}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(c < |\vec{a} - \vec{b}|\), \(e > 1\), confirming a hyperbola. Thus, the eccentricity is \(\frac{|\vec{a} - \vec{b}|}{c}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(A\) ও \(B\)-এর অবস্থান ভেক্টর \(\vec{a}, \vec{b}\) এবং \(P\)-এর অবস্থান ভেক্টর \(\vec{r}\) যেন \(|PA - PB| = c\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরাবৃত্তের জন্য \(0 < c < |\vec{a} - \vec{b}|\) হতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পরাবৃত্তের নাভিদ্বয় \(A\) ও \(B\) হলে \(|PA - PB| = 2a'\) এবং \(AB = 2a'e = |\vec{a} - \vec{b}|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2a' = c\) ও \(2a'e = |\vec{a} - \vec{b}|\) থেকে পাই:
+\[e = \frac{|\vec{a} - \vec{b}|}{c}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, উৎকেন্দ্রতা হলো \(\frac{|\vec{a} - \vec{b}|}{c}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{|\vec{a} - \vec{b}|}{c}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{|\vec{a} + \vec{b}|}{c}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{|\vec{a} - \vec{b}|}{2c}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{|\vec{a} + \vec{b}|}{2c}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:hyperbola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_MCQ_Q63 - Distributing 5 distinct balls into 3 boxes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Five balls of different colours are to be placed in three boxes of different sizes. The number of ways in which we can place the balls in the boxes so that no box remains empty is</p><hr/><p>পাঁচটি বিভিন্ন রঙের বল তিনটি বিভিন্ন আকারের বাক্সে রাখতে হবে। কোন বাক্স খালি না রেখে পাঁচটি বল তিনটি বাক্সে যতরকম ভাবে রাখা যায় তার সংখ্যা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n = 5\) distinct balls and \(r = 3\) distinct boxes with no box empty.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Every box must contain at least \(1\) ball.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Principle of Inclusion–Exclusion for onto mappings: \(r^n - \binom{r}{1}(r-1)^n + \binom{r}{2}(r-2)^n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\[3^5 - \binom{3}{1} 2^5 + \binom{3}{2} 1^5 = 243 - 3(32) + 3(1) = 150\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>By partition cases \((3,1,1)\) and \((2,2,1)\): \(60 + 90 = 150\). Thus, the number of ways is \(150\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(5\)টি ভিন্ন বল \(3\)টি ভিন্ন বাক্সে এমনভাবে রাখতে হবে যেন কোনো বাক্স খালি না থাকে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিটি বাক্সে অন্তত \(1\)টি বল থাকবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অন্তর্ভুক্তি-বর্জন নীতি: \(r^n - \binom{r}{1}(r-1)^n + \binom{r}{2}(r-2)^n\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\[3^5 - 3 \cdot 2^5 + 3 \cdot 1^5 = 243 - 96 + 3 = 150\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, নির্ণেয় উপায় সংখ্যা \(150\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(160\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(140\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(180\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(150\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_MCQ_Q64 - Solving matrix equation AX equals B</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 1 &amp; -1 &amp; 0 \\ 0 &amp; 1 &amp; -1 \\ 1 &amp; 1 &amp; 1 \end{pmatrix}\), \(B = \begin{pmatrix} 2 \\ 1 \\ 7 \end{pmatrix}\). Then for the validity of the result \(AX = B\), \(X\) is</p><hr/><p>মনে কর, \(A = \begin{pmatrix} 1 &amp; -1 &amp; 0 \\ 0 &amp; 1 &amp; -1 \\ 1 &amp; 1 &amp; 1 \end{pmatrix}\), \(B = \begin{pmatrix} 2 \\ 1 \\ 7 \end{pmatrix}\)। \(AX = B\) সমীকরণটির বৈধতার জন্য \(X\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = \begin{pmatrix} 1 & -1 & 0 \\ 0 & 1 & -1 \\ 1 & 1 & 1 \end{pmatrix}\), \(B = \begin{pmatrix} 2 \\ 1 \\ 7 \end{pmatrix}\), and \(AX = B\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(X = \begin{pmatrix} x \\ y \\ z \end{pmatrix}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Matrix multiplication \(AX = B\) yields a system of three linear equations.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\(x - y = 2 \implies x = y + 2\), and \(y - z = 1 \implies z = y - 1\). Substituting into \(x + y + z = 7\):
+\[(y + 2) + y + (y - 1) = 7 \implies 3y + 1 = 7 \implies y = 2\]
+Hence \(x = 4\) and \(z = 1\), giving \(X = \begin{pmatrix} 4 \\ 2 \\ 1 \end{pmatrix}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(4 - 2 = 2\), \(2 - 1 = 1\), and \(4 + 2 + 1 = 7\). Thus, \(X = \begin{pmatrix} 4 \\ 2 \\ 1 \end{pmatrix}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(A = \begin{pmatrix} 1 & -1 & 0 \\ 0 & 1 & -1 \\ 1 & 1 & 1 \end{pmatrix}\), \(B = \begin{pmatrix} 2 \\ 1 \\ 7 \end{pmatrix}\) এবং \(AX = B\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(X = \begin{pmatrix} x \\ y \\ z \end{pmatrix}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ম্যাট্রিক্স গুণন থেকে তিনটি রৈখিক সমীকরণ পাওয়া যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = y + 2\) এবং \(z = y - 1\) সমীকরণ \(x + y + z = 7\)-এ বসিয়ে পাই \(3y + 1 = 7 \implies y = 2\)। ফলে \(x = 4\) ও \(z = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(X = \begin{pmatrix} 4 \\ 2 \\ 1 \end{pmatrix}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} -1 \\ 1 \\ 7 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 \\ 2 \\ 4 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 3 \\ 1 \\ -1 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 4 \\ 2 \\ 1 \end{pmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_MCQ_Q65 - Telescoping sum of secant products in AP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\alpha_1, \alpha_2, \dots, \alpha_n\) are in A.P. with common difference \(\theta\), then the sum of the series</p>
+\[\sec \alpha_1 \sec \alpha_2 + \sec \alpha_2 \sec \alpha_3 + \dots + \sec \alpha_{n-1} \sec \alpha_n = k(\tan \alpha_n - \tan \alpha_1)\]
+<p>where \(k =\)</p><hr/><p>\(\alpha_1, \alpha_2, \dots, \alpha_n\) A.P.-তে আছে, যাদের সাধারণ অন্তর হল \(\theta\)। সেক্ষেত্রে</p>
+\[\sec \alpha_1 \sec \alpha_2 + \sec \alpha_2 \sec \alpha_3 + \dots + \sec \alpha_{n-1} \sec \alpha_n = k(\tan \alpha_n - \tan \alpha_1)\]
+<p>হলে \(k =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha_1, \alpha_2, \dots, \alpha_n\) are in A.P. with common difference \(\theta = \alpha_{r+1} - \alpha_r\), and \(S = \sum_{r=1}^{n-1} \sec\alpha_r \sec\alpha_{r+1} = k(\tan\alpha_n - \tan\alpha_1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\sin\theta \neq 0\) and \(\cos\alpha_r \neq 0\) for all \(r\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\sin(\alpha_{r+1} - \alpha_r) = \sin\alpha_{r+1}\cos\alpha_r - \cos\alpha_{r+1}\sin\alpha_r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying and dividing the \(r^{\text{th}}\) term by \(\sin\theta = \sin(\alpha_{r+1} - \alpha_r)\):
+\[\sec\alpha_r \sec\alpha_{r+1} = \frac{1}{\sin\theta} \cdot \frac{\sin(\alpha_{r+1} - \alpha_r)}{\cos\alpha_r \cos\alpha_{r+1}} = \frac{1}{\sin\theta} \left(\tan\alpha_{r+1} - \tan\alpha_r\right)\]
+Summing from \(r = 1\) to \(n - 1\), the series telescopes:
+\[S = \frac{1}{\sin\theta} \sum_{r=1}^{n-1} (\tan\alpha_{r+1} - \tan\alpha_r) = \csc\theta (\tan\alpha_n - \tan\alpha_1)\]
+Comparing with \(k(\tan\alpha_n - \tan\alpha_1)\), we get \(k = \csc\theta\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\), \(\sec\alpha_1 \sec\alpha_2 = \frac{\sin(\alpha_2 - \alpha_1)}{\sin\theta \cos\alpha_1 \cos\alpha_2} = \csc\theta(\tan\alpha_2 - \tan\alpha_1)\). Thus, \(k = \csc\theta\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\alpha_1, \alpha_2, \dots, \alpha_n\) সমান্তর প্রগতিতে আছে যার সাধারণ অন্তর \(\theta = \alpha_{r+1} - \alpha_r\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(\sin\theta \neq 0\) এবং সকল \(r\)-এর জন্য \(\cos\alpha_r \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\sin(\alpha_{r+1} - \alpha_r) = \sin\alpha_{r+1}\cos\alpha_r - \cos\alpha_{r+1}\sin\alpha_r\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সাধারণ পদটিকে \(\sin\theta = \sin(\alpha_{r+1} - \alpha_r)\) দ্বারা গুণ ও ভাগ করে পাই:
+\[\sec\alpha_r \sec\alpha_{r+1} = \frac{1}{\sin\theta} (\tan\alpha_{r+1} - \tan\alpha_r)\]
+\(r = 1\) থেকে \(n - 1\) পর্যন্ত যোগ করলে মধ্যবর্তী পদগুলি কেটে যায়:
+\[S = \csc\theta (\tan\alpha_n - \tan\alpha_1)\]
+সুতরাং, \(k = \csc\theta\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 2\) বসিয়ে যাচাই করলে পাই \(k = \csc\theta\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sin \theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos \theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sec \theta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\csc \theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_MCQ_Q66 - Injectivity and surjectivity of cosh-like function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f : \mathbb{R} \rightarrow \mathbb{R}\) defined by \(f(x) = e^x + e^{-x}\) is :</p><hr/><p>\(f(x) = e^x + e^{-x}\) দ্বারা সংজ্ঞাত \(f : \mathbb{R} \rightarrow \mathbb{R}\) চিত্রণটি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : \mathbb{R} \to \mathbb{R}\) is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), onto (surjective) if its range equals \(\mathbb{R}\), and bijective if it is both one-one and onto.</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. <strong>Injectivity:</strong> For any \(x \neq 0\), \(f(-x) = e^{-x} + e^x = f(x)\), so \(f\) is an even function and not one-one (for example, \(f(1) = f(-1) = e + e^{-1}\)).<br/>
+2. <strong>Surjectivity:</strong> By the AM–GM inequality, for all \(x \in \mathbb{R}\), \(e^x + e^{-x} \ge 2\sqrt{e^x \cdot e^{-x}} = 2\). Thus, the range of \(f\) is \([2, \infty) \neq \mathbb{R}\), so \(f\) is not onto.</p>
+<p><strong>Step 3: Application</strong><br/>Since \(f\) is neither one-one nor onto, it is not bijective.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f\) is not bijective.</p><hr/><p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>একটি অপেক্ষক \(f : \mathbb{R} \to \mathbb{R}\) একেক হবে যদি \(f(x_1) = f(x_2) \implies x_1 = x_2\) হয়, উপরিচিত্রণ হবে যদি পাল্লা \(\mathbb{R}\) হয়, এবং উভয় শর্ত সিদ্ধ হলে তবেই বাইজেক্টিভ হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>১. <strong>একেক:</strong> যেহেতু \(f(-x) = e^{-x} + e^x = f(x)\), তাই \(f\) একটি যুগ্ম অপেক্ষক (\(f(1) = f(-1)\)), ফলে এটি একেক নয়।<br/>
+২. <strong>উপরিচিত্রণ:</strong> AM–GM অসমতা অনুসারে, \(e^x + e^{-x} \ge 2\), অর্থাৎ পাল্লা \([2, \infty) \neq \mathbb{R}\), তাই এটি উপরিচিত্রণ নয়।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>যেহেতু \(f\) একেক বা উপরিচিত্রণ কোনোটিই নয়, তাই এটি একেক ও উপরিচিত্রণ নয় (not bijective)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, চিত্রণটি একেক ও উপরিচিত্রণ নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>one-one</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>onto</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bijective</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>not bijective</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_MCQ_Q67 - Vanishing determinant with parameter x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a_i, b_i, c_i \in \mathbb{R}\) (\(i = 1, 2, 3\)) and \(x \in \mathbb{R}\) and \(\begin{vmatrix} a_1 + b_1x &amp; a_1x + b_1 &amp; c_1 \\ a_2 + b_2x &amp; a_2x + b_2 &amp; c_2 \\ a_3 + b_3x &amp; a_3x + b_3 &amp; c_3 \end{vmatrix} = 0\), then</p><hr/><p>যদি \(a_i, b_i, c_i \in \mathbb{R}\) (\(i = 1, 2, 3\)) এবং \(x \in \mathbb{R}\) হয়, তবে \(\begin{vmatrix} a_1 + b_1x &amp; a_1x + b_1 &amp; c_1 \\ a_2 + b_2x &amp; a_2x + b_2 &amp; c_2 \\ a_3 + b_3x &amp; a_3x + b_3 &amp; c_3 \end{vmatrix} = 0\) হবে, যদি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\Delta = \begin{vmatrix} a_1 + b_1 x & a_1 x + b_1 & c_1 \\ a_2 + b_2 x & a_2 x + b_2 & c_2 \\ a_3 + b_3 x & a_3 x + b_3 & c_3 \end{vmatrix} = 0\) with \(a_i, b_i, c_i, x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Elementary column operations \(C_k \to C_k - \lambda C_j\) (\(k \neq j\)) preserve the value of the determinant.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A scalar factor common to all entries of a column can be factored out of the determinant.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the column operation \(C_1 \to C_1 - x C_2\):
+\[(a_i + b_i x) - x(a_i x + b_i) = a_i(1 - x^2)\]
+Factoring \((1 - x^2)\) out of the first column:
+\[\Delta = (1 - x^2) \begin{vmatrix} a_1 & a_1 x + b_1 & c_1 \\ a_2 & a_2 x + b_2 & c_2 \\ a_3 & a_3 x + b_3 & c_3 \end{vmatrix}\]
+Next, apply \(C_2 \to C_2 - x C_1\):
+\[\Delta = (1 - x^2) \begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\]
+This holds whenever \(1 - x^2 = 0\) (i.e., \(x = 1\) or \(x = -1\)), or \(\begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(x = 2\) gives \(1 - x^2 = -3 \neq 0\), which does not force \(\Delta = 0\). Thus, the correct conditions are \(x = 1\), \(x = -1\), and \(\begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\Delta = \begin{vmatrix} a_1 + b_1 x & a_1 x + b_1 & c_1 \\ a_2 + b_2 x & a_2 x + b_2 & c_2 \\ a_3 + b_3 x & a_3 x + b_3 & c_3 \end{vmatrix} = 0\), যেখানে \(a_i, b_i, c_i, x \in \mathbb{R}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>স্তম্ভ প্রক্রিয়া \(C_k \to C_k - \lambda C_j\) নির্ণায়কের মান অপরিবর্তিত রাখে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো একটি স্তম্ভের সাধারণ গুণনীয়ক নির্ণায়কের বাইরে আনা যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(C_1 \to C_1 - x C_2\) প্রয়োগ করে \((1 - x^2)\) সাধারণ নিয়ে এবং তারপর \(C_2 \to C_2 - x C_1\) প্রয়োগ করে পাই:
+\[\Delta = (1 - x^2) \begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\]
+সুতরাং \(x = 1\), \(x = -1\) অথবা \(\begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\) হলে \(\Delta = 0\) হবে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 2\) হলে \(1 - x^2 = -3 \neq 0\)। অতএব, সঠিক শর্তগুলি হলো \(x = 1\), \(x = -1\), এবং \(\begin{vmatrix} a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \\ a_3 & b_3 & c_3 \end{vmatrix} = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(x = 1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(x = -1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\begin{vmatrix} a_1 &amp; b_1 &amp; c_1 \\ a_2 &amp; b_2 &amp; c_2 \\ a_3 &amp; b_3 &amp; c_3 \end{vmatrix} = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x = 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

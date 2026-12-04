@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q42 - Venn diagram problem with three sets</text></name>
+    <questiontext format="html"><text><![CDATA[<p>There is a group of \(265\) persons who like either singing or dancing or painting. In this group \(200\) like singing, \(110\) like dancing and \(55\) like painting. If \(60\) persons like both singing and dancing, \(30\) like both singing and painting and \(10\) like all three activities, then the number of persons who like <em>only</em> dancing and painting is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(S, D, P\) denote the sets of persons who like singing, dancing, and painting, respectively. We are given:<br/>\(n(S \cup D \cup P) = 265\), \(n(S) = 200\), \(n(D) = 110\), \(n(P) = 55\), \(n(S \cap D) = 60\), \(n(S \cap P) = 30\), and \(n(S \cap D \cap P) = 10\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Every person in the group likes at least one of the three activities.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Principle of Inclusion-Exclusion for three sets:<br/>\[n(S \cup D \cup P) = n(S) + n(D) + n(P) - n(S \cap D) - n(S \cap P) - n(D \cap P) + n(S \cap D \cap P)\]<br/>The number of persons who like <em>only</em> dancing and painting is \(n(D \cap P) - n(S \cap D \cap P)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the given values into the inclusion-exclusion formula:<br/>\[265 = 200 + 110 + 55 - 60 - 30 - n(D \cap P) + 10\]<br/>\[265 = 285 - n(D \cap P) \implies n(D \cap P) = 285 - 265 = 20\]<br/>Subtracting those who like all three activities:<br/>\[n(\text{only } D \text{ and } P) = n(D \cap P) - n(S \cap D \cap P) = 20 - 10 = 10\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the disjoint regions: only \(S = 200 - 50 - 20 - 10 = 120\), only \(D = 110 - 50 - 10 - 10 = 40\), only \(P = 55 - 20 - 10 - 10 = 15\). Total \(= 120 + 40 + 15 + 50 + 20 + 10 + 10 = 265\). Therefore, the number of persons who like only dancing and painting is \(10\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>10</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>20</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>30</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>40</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sets-and-relations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q43 - Range of composite sine and radical function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The range of the function \(y = 3 \sin \left( \sqrt{\frac{\pi^2}{16} - x^2} \right)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the real-valued function \(y = 3 \sin \left( \sqrt{\frac{\pi^2}{16} - x^2} \right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the square root to be real, we must have \(\frac{\pi^2}{16} - x^2 \ge 0\), which gives the domain \(x \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\). The principal square root is non-negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>On the interval \(\left[0, \frac{\pi}{4}\right]\), the function \(\sin\theta\) is continuous and strictly increasing, taking values from \(\sin(0) = 0\) to \(\sin\left(\frac{\pi}{4}\right) = \frac{1}{\sqrt{2}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(\theta = \sqrt{\frac{\pi^2}{16} - x^2}\). As \(x\) varies over \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\):<br/>- Minimum of \(\theta\) is \(0\) (attained at \(x = \pm \frac{\pi}{4}\)).<br/>- Maximum of \(\theta\) is \(\sqrt{\frac{\pi^2}{16}} = \frac{\pi}{4}\) (attained at \(x = 0\)).<br/>Since \(\theta\) takes all values in \(\left[0, \frac{\pi}{4}\right]\) and \(\sin\theta\) is strictly increasing on this interval:<br/>\[0 \le \sin\theta \le \frac{1}{\sqrt{2}}\]<br/>Multiplying by \(3\):<br/>\[0 \le y \le \frac{3}{\sqrt{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \pm\frac{\pi}{4}\), \(y = 0\), and at \(x = 0\), \(y = 3\sin(\pi/4) = \frac{3}{\sqrt{2}}\). By continuity, all intermediate values are attained. Therefore, the range is \([0, 3/\sqrt{2}]\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([0, \sqrt{3/2}]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([0, 1]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([0, 3/\sqrt{2}]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([0, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q44 - Limit of definite integral using L'Hopital rule</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lim_{x \to 0} \frac{\int_0^{x^2} \cos(t^2)\,dt}{x \sin x}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit \(L = \lim_{x \to 0} \frac{\int_0^{x^2} \cos(t^2)\,dt}{x \sin x}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0\), both the numerator \(\int_0^{x^2} \cos(t^2)\,dt\) and the denominator \(x \sin x\) approach \(0\), yielding an indeterminate form \(\frac{0}{0}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We apply L'Hôpital's rule together with the Leibniz integral rule:<br/>\[\frac{d}{dx}\left(\int_0^{g(x)} h(t)\,dt\right) = h(g(x))\,g'(x)\]<br/>We also use the standard limit \(\lim_{x \to 0} \frac{\sin x}{x} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating the numerator with respect to \(x\):<br/>\[\frac{d}{dx}\int_0^{x^2} \cos(t^2)\,dt = \cos\left((x^2)^2\right) \cdot 2x = 2x\cos(x^4)\]<br/>Differentiating the denominator with respect to \(x\):<br/>\[\frac{d}{dx}(x\sin x) = \sin x + x\cos x\]<br/>Applying L'Hôpital's rule:<br/>\[L = \lim_{x \to 0} \frac{2x\cos(x^4)}{\sin x + x\cos x} = \lim_{x \to 0} \frac{2\cos(x^4)}{\frac{\sin x}{x} + \cos x}\]<br/>Evaluating as \(x \to 0\):<br/>\[L = \frac{2\cos(0)}{1 + \cos(0)} = \frac{2}{1 + 1} = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Near \(t = 0\), \(\cos(t^2) \approx 1\), so \(\int_0^{x^2} \cos(t^2)\,dt \approx x^2\), while \(x\sin x \approx x^2\), giving a ratio of \(1\). Therefore, the value of the limit is \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>-1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\log_e 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q45 - Limit involving derivative of differentiable function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) be a differentiable function and \(f'(4) = 5\). Then \(\lim_{x \to 2} \frac{f(4) - f(x^2)}{x - 2}\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(f(x)\) is differentiable and \(f'(4) = 5\). We need to evaluate \(\lim_{x \to 2} \frac{f(4) - f(x^2)}{x - 2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 2\), \(x^2 \to 4\), so the expression has the indeterminate form \(\frac{0}{0}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the definition of the derivative at \(u = 4\):<br/>\[f'(4) = \lim_{u \to 4} \frac{f(u) - f(4)}{u - 4}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying numerator and denominator by \(x + 2\) (for \(x \neq 2\)):<br/>\[\lim_{x \to 2} \frac{f(4) - f(x^2)}{x - 2} = -\lim_{x \to 2} \frac{f(x^2) - f(4)}{x^2 - 4} \cdot (x + 2)\]<br/>Substituting \(u = x^2\) (so \(u \to 4\) as \(x \to 2\)):<br/>\[= -\left(\lim_{u \to 4} \frac{f(u) - f(4)}{u - 4}\right) \cdot \lim_{x \to 2} (x + 2)\]<br/>\[= -f'(4) \cdot (2 + 2) = -5 \times 4 = -20\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Applying L'Hôpital's rule directly gives \(\lim_{x \to 2} \frac{-2x f'(x^2)}{1} = -4 f'(4) = -20\). Therefore, the limit equals \(-20\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>20</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>-20</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q46 - Infinite series of sines with factorial angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The sum of the series</p><p>\[\sum_{n=1}^{\infty} \sin\left(\frac{n!\pi}{720}\right)\]</p><p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the sum of the infinite series \(S = \sum_{n=1}^{\infty} \sin\left(\frac{n!\pi}{720}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n!\) denotes the factorial of the positive integer \(n\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any integer \(k \in \mathbb{Z}\), \(\sin(k\pi) = 0\). Also, \(6! = 720\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For every \(n \ge 6\), \(n!\) is an integer multiple of \(6! = 720\), so \(\frac{n!}{720} = k \in \mathbb{Z}\). Hence:<br/>\[\sin\left(\frac{n!\pi}{720}\right) = \sin(k\pi) = 0 \quad \text{for all } n \ge 6\]<br/>Thus, the infinite sum reduces to the first five terms (\(n = 1, 2, 3, 4, 5\)):<br/>- For \(n = 1\): \(\sin\left(\frac{1\pi}{720}\right) = \sin\left(\frac{\pi}{720}\right)\)<br/>- For \(n = 2\): \(\sin\left(\frac{2\pi}{720}\right) = \sin\left(\frac{\pi}{360}\right)\)<br/>- For \(n = 3\): \(\sin\left(\frac{6\pi}{720}\right) = \sin\left(\frac{\pi}{120}\right)\)<br/>- For \(n = 4\): \(\sin\left(\frac{24\pi}{720}\right) = \sin\left(\frac{\pi}{30}\right)\)<br/>- For \(n = 5\): \(\sin\left(\frac{120\pi}{720}\right) = \sin\left(\frac{\pi}{6}\right)\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Adding these five non-zero terms in descending order of angle gives \(\sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{720}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sin\left(\frac{\pi}{180}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{540}\right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{720}\right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sin\left(\frac{\pi}{180}\right) + \sin\left(\frac{\pi}{360}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q47 - Permutation matrices from 3x3 identity matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I\) denote the \(3 \times 3\) identity matrix and \(P\) be a matrix obtained by rearranging the columns of \(I\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I\) is the \(3 \times 3\) identity matrix, and \(P\) is any matrix formed by permuting (rearranging) the \(3\) columns of \(I\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The three columns of \(I\) are the distinct standard basis vectors \(e_1, e_2, e_3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The number of permutations of \(3\) distinct objects is \(3! = 6\).<br/>2. Interchanging any two columns of a square matrix multiplies its determinant by \(-1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the \(3\) columns of \(I\) are distinct, there are \(3! = 6\) distinct matrices \(P\) that can be formed by rearranging them.<br/>Starting from \(\det(I) = 1\), an even number of column swaps gives \(\det(P) = +1\), while an odd number of column swaps gives \(\det(P) = -1\).<br/>Hence, \(\det(P) = \pm 1\) across the \(6\) choices.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\det(P) = \pm 1 \neq 0\), every such matrix \(P\) is invertible, and \(P^{-1} = P^T\), which equals \(I\) only when \(P = I\). Therefore, there are six distinct choices for \(P\) and \(\det(P) = \pm 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>there are six distinct choices for \(P\) and \(\det(P) = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there are six distinct choices for \(P\) and \(\det(P) = \pm 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>there are more than one choices for \(P\) and some of them are not invertible</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>there are more than one choices for \(P\) and \(P^{-1} = I\) in each choice</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q48 - Coefficient of x cubed in infinite series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The coefficient of \(x^3\) in the infinite series expansion of \(\frac{2}{(1-x)(2-x)}\), for \(|x| &lt; 1\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the coefficient of \(x^3\) in the power series expansion of \(f(x) = \frac{2}{(1-x)(2-x)}\) for \(|x| &lt; 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(|x| &lt; 1\), we also have \(\left|\frac{x}{2}\right| &lt; \frac{1}{2} &lt; 1\), so both geometric series expansions converge.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use partial fraction decomposition and the geometric series:<br/>\[\frac{1}{1 - r} = \sum_{n=0}^{\infty} r^n \quad \text{for } |r| &lt; 1\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Decomposing into partial fractions:<br/>\[\frac{2}{(1-x)(2-x)} = \frac{2}{1-x} - \frac{2}{2-x} = \frac{2}{1-x} - \frac{1}{1 - \frac{x}{2}}\]<br/>Expanding each term as a geometric series:<br/>\[= 2\sum_{n=0}^{\infty} x^n - \sum_{n=0}^{\infty} \left(\frac{x}{2}\right)^n\]<br/>Extracting the coefficient of \(x^3\) (setting \(n = 3\)):<br/>\[\text{Coefficient of } x^3 = 2 - \frac{1}{2^3} = 2 - \frac{1}{8} = \frac{15}{8}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking partial fraction recombination: \(\frac{2}{1-x} - \frac{2}{2-x} = \frac{4-2x - 2+2x}{(1-x)(2-x)} = \frac{2}{(1-x)(2-x)}\). Therefore, the coefficient of \(x^3\) is \(15/8\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>-1/16</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>15/8</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>-1/8</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>15/16</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q49 - Number of real solutions of exponential power series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For every real number \(x\), let \(f(x) = \frac{x}{1!} + \frac{3}{2!}x^2 + \frac{7}{3!}x^3 + \frac{15}{4!}x^4 + \dots\). Then the equation \(f(x) = 0\) has</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \frac{x}{1!} + \frac{3}{2!}x^2 + \frac{7}{3!}x^3 + \frac{15}{4!}x^4 + \dots\) for all \(x \in \mathbb{R}\), and we need the number of real solutions of \(f(x) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The coefficients follow the pattern \(1 = 2^1 - 1\), \(3 = 2^2 - 1\), \(7 = 2^3 - 1\), \(15 = 2^4 - 1\), so the \(n\)-th term is \(\frac{2^n - 1}{n!} x^n\) for \(n \ge 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the Maclaurin series for the exponential function:<br/>\[e^u = 1 + \sum_{n=1}^{\infty} \frac{u^n}{n!} \implies \sum_{n=1}^{\infty} \frac{u^n}{n!} = e^u - 1\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting \(f(x)\) in summation form:<br/>\[f(x) = \sum_{n=1}^{\infty} \frac{2^n - 1}{n!} x^n = \sum_{n=1}^{\infty} \frac{(2x)^n}{n!} - \sum_{n=1}^{\infty} \frac{x^n}{n!}\]<br/>\[f(x) = (e^{2x} - 1) - (e^x - 1) = e^{2x} - e^x = e^x(e^x - 1)\]<br/>Setting \(f(x) = 0\):<br/>\[e^x(e^x - 1) = 0\]<br/>Since \(e^x &gt; 0\) for all \(x \in \mathbb{R}\), this holds if and only if:<br/>\[e^x - 1 = 0 \implies e^x = 1 \implies x = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(x &gt; 0\), \(f(x) &gt; 0\), and for \(x &lt; 0\), \(e^x - 1 &lt; 0\) so \(f(x) &lt; 0\). Thus \(x = 0\) is the unique root. Therefore, the equation \(f(x) = 0\) has exactly one real solution.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>no real solution</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>exactly one real solution</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>exactly two real solutions</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>infinite number of real solutions</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q50 - Bounds for sum of an infinite factorial series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) denote the sum of the infinite series \(1 + \frac{8}{2!} + \frac{21}{3!} + \frac{40}{4!} + \frac{65}{5!} + \dots\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the infinite series \(S = 1 + \frac{8}{2!} + \frac{21}{3!} + \frac{40}{4!} + \frac{65}{5!} + \dots\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(a_n\) denote the numerator of the \(n\)-th term (for \(n \ge 1\)): \(a_1 = 1, a_2 = 8, a_3 = 21, a_4 = 40, a_5 = 65\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since the second differences of \(a_n\) are constant (\(7, 13, 19, 25\) have common difference \(6\)), \(a_n\) is a quadratic polynomial in \(n\). We also use \(e = \sum_{k=0}^{\infty} \frac{1}{k!} \approx 2.718\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Finding the quadratic formula for \(a_n = 3n^2 + bn + c\):<br/>From \(a_1 = 1 \implies b + c = -2\) and \(a_2 = 8 \implies 2b + c = -4\), we get \(b = -2, c = 0\), so:<br/>\[a_n = 3n^2 - 2n = 3n(n - 1) + n\]<br/>Thus, the \(n\)-th term of \(S\) is:<br/>\[T_n = \frac{3n(n - 1) + n}{n!} = \frac{3}{(n - 2)!} + \frac{1}{(n - 1)!} \quad (\text{with the first part zero for } n = 1)\]<br/>Summing from \(n = 1\) to \(\infty\):<br/>\[S = \sum_{n=2}^{\infty} \frac{3}{(n - 2)!} + \sum_{n=1}^{\infty} \frac{1}{(n - 1)!} = 3e + e = 4e\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(2.7 &lt; e &lt; 2.8\), we have \(10.8 &lt; 4e &lt; 11.2\), which strictly satisfies \(8 &lt; S &lt; 12\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S &lt; 8\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S &gt; 12\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8 &lt; S &lt; 12\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S = 8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q51 - Limit of greatest integer sequence</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \([x]\) denote the greatest integer less than or equal to \(x\) for any real number \(x\). Then \(\lim_{n \to \infty} \frac{[n\sqrt{2}]}{n}\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\lim_{n \to \infty} \frac{[n\sqrt{2}]}{n}\), where \([x]\) is the greatest integer function.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n\) is a positive integer tending to \(\infty\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By definition of the greatest integer function, for any real number \(u\):<br/>\[u - 1 &lt; [u] \le u\]<br/>We apply the Squeeze Theorem for sequences.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the inequality to \(u = n\sqrt{2}\):<br/>\[n\sqrt{2} - 1 &lt; [n\sqrt{2}] \le n\sqrt{2}\]<br/>Dividing throughout by \(n &gt; 0\):<br/>\[\sqrt{2} - \frac{1}{n} &lt; \frac{[n\sqrt{2}]}{n} \le \sqrt{2}\]<br/>Taking the limit as \(n \to \infty\):<br/>\[\lim_{n \to \infty} \left(\sqrt{2} - \frac{1}{n}\right) = \sqrt{2} \quad \text{and} \quad \lim_{n \to \infty} \sqrt{2} = \sqrt{2}\]<br/>By the Squeeze Theorem:<br/>\[\lim_{n \to \infty} \frac{[n\sqrt{2}]}{n} = \sqrt{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the fractional part \(\{n\sqrt{2}\} \in [0, 1)\), \(\frac{[n\sqrt{2}]}{n} = \sqrt{2} - \frac{\{n\sqrt{2}\}}{n} \to \sqrt{2}\). Therefore, the limit is \(\sqrt{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q52 - Derivative at zero of product with continuous derivative</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose that \(f(x)\) is a differentiable function such that \(f'(x)\) is continuous, \(f'(0) = 1\) and \(f''(0)\) does not exist. Let \(g(x) = xf'(x)\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(f(x)\) is differentiable, \(f'(x)\) is continuous, \(f'(0) = 1\), \(f''(0)\) does not exist, and \(g(x) = xf'(x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f''(0)\) does not exist, we cannot apply the product rule at \(x = 0\); instead, we must use the first-principles definition of the derivative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The derivative of \(g(x)\) at \(x = 0\) is defined as:<br/>\[g'(0) = \lim_{h \to 0} \frac{g(h) - g(0)}{h}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(g(0)\):<br/>\[g(0) = 0 \cdot f'(0) = 0\]<br/>Substituting \(g(h) = hf'(h)\) and \(g(0) = 0\) into the limit definition:<br/>\[g'(0) = \lim_{h \to 0} \frac{hf'(h) - 0}{h} = \lim_{h \to 0} f'(h)\]<br/>Since \(f'(x)\) is given to be continuous at \(x = 0\):<br/>\[\lim_{h \to 0} f'(h) = f'(0) = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Even though \(f''(0)\) does not exist, the factor \(x\) in \(g(x) = xf'(x)\) cancels the \(h\) in the denominator of the difference quotient. Therefore, \(g'(0) = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(g'(0)\) does not exist</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(g'(0) = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g'(0) = 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(g'(0) = 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q53 - Product of vertices of inscribed equilateral triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z_1\) be a fixed point on the circle of radius \(1\) centered at the origin in the Argand plane and \(z_1 \neq \pm 1\). Consider an equilateral triangle inscribed in the circle with \(z_1, z_2, z_3\) as the vertices taken in the counter clockwise direction. Then \(z_1z_2z_3\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z_1, z_2, z_3\) are the vertices (in counterclockwise order) of an equilateral triangle inscribed in the unit circle \(|z| = 1\) centered at the origin.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the circumcentre of the equilateral triangle is the origin \(0\), the central angle between consecutive vertices taken counterclockwise is \(\frac{2\pi}{3}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rotating a complex number \(z\) counterclockwise about the origin by an angle \(\theta\) multiplies it by \(e^{i\theta}\). Let \(\omega = e^{i 2\pi/3}\), which satisfies \(\omega^3 = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rotating \(z_1\) counterclockwise by \(\frac{2\pi}{3}\) and \(\frac{4\pi}{3}\) gives:<br/>\[z_2 = z_1 \omega \quad \text{and} \quad z_3 = z_1 \omega^2\]<br/>Multiplying the three vertices together:<br/>\[z_1 z_2 z_3 = z_1 (z_1 \omega) (z_1 \omega^2) = z_1^3 \omega^3\]<br/>Since \(\omega^3 = 1\):<br/>\[z_1 z_2 z_3 = z_1^3\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(z_1, z_2, z_3\) are the three roots of \(z^3 - z_1^3 = 0\), whose product of roots is \(-(-z_1^3) = z_1^3\). Therefore, \(z_1 z_2 z_3 = z_1^3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(z_1^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(z_1^3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(z_1^4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(z_1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q54 - Image of equilateral triangle under complex linear map</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose that \(z_1, z_2, z_3\) are three vertices of an equilateral triangle in the Argand plane. Let \(\alpha = \frac{1}{2}(\sqrt{3} + i)\) and \(\beta\) be a non-zero complex number. The points \(\alpha z_1 + \beta, \alpha z_2 + \beta, \alpha z_3 + \beta\) will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z_1, z_2, z_3\) are the vertices of an equilateral triangle in the Argand plane. We are given \(\alpha = \frac{1}{2}(\sqrt{3} + i)\) and \(\beta \neq 0\), and we consider the transformed points \(w_k = \alpha z_k + \beta\) for \(k = 1, 2, 3\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(z_1, z_2, z_3\) form an equilateral triangle, all three side lengths are equal and positive: \(|z_1 - z_2| = |z_2 - z_3| = |z_3 - z_1| &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any two complex numbers \(u, v\), \(|uv| = |u||v|\). A triangle is equilateral if all three of its sides have equal positive length.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the modulus of \(\alpha\):<br/>\[|\alpha| = \sqrt{\left(\frac{\sqrt{3}}{2}\right)^2 + \left(\frac{1}{2}\right)^2} = \sqrt{\frac{3}{4} + \frac{1}{4}} = 1\]<br/>Computing the distances between the transformed points \(w_1, w_2, w_3\):<br/>\[|w_1 - w_2| = |(\alpha z_1 + \beta) - (\alpha z_2 + \beta)| = |\alpha(z_1 - z_2)| = |\alpha||z_1 - z_2| = |z_1 - z_2|\]<br/>Similarly, \(|w_2 - w_3| = |z_2 - z_3|\) and \(|w_3 - w_1| = |z_3 - z_1|\).<br/>Since \(|z_1 - z_2| = |z_2 - z_3| = |z_3 - z_1| &gt; 0\), we have:<br/>\[|w_1 - w_2| = |w_2 - w_3| = |w_3 - w_1| &gt; 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, \(w = \alpha z + \beta\) is a rigid motion (rotation by \(\frac{\pi}{6}\) followed by translation by \(\beta\)), which preserves all distances and angles. Therefore, the transformed points are the vertices of an equilateral triangle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>the vertices of an equilateral triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>the vertices of an isosceles triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>collinear</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>the vertices of a scalene triangle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q55 - Second order differential equation of implicit curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The curve \(y = (\cos x + y)^{1/2}\) satisfies the differential equation</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the curve \(y = (\cos x + y)^{1/2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Squaring both sides gives \(y^2 = \cos x + y\), where \(y \ge 0\) and \(\cos x + y \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We apply implicit differentiation twice with respect to \(x\), using the chain rule and product rule.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y^2 = \cos x + y\) with respect to \(x\):<br/>\[2y\frac{dy}{dx} = -\sin x + \frac{dy}{dx}\]<br/>Grouping the \(\frac{dy}{dx}\) terms:<br/>\[(2y - 1)\frac{dy}{dx} = -\sin x\]<br/>Differentiating both sides again with respect to \(x\) using the product rule on the left-hand side:<br/>\[(2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 = -\cos x\]<br/>Adding \(\cos x\) to both sides:<br/>\[(2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All signs and coefficients match the direct differentiation of \((2y-1)y' = -\sin x\). Therefore, the curve satisfies \((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} - 2y\left(\frac{dy}{dx}\right)^2 + \cos x = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((2y - 1)\frac{d^2y}{dx^2} - 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((2y - 1)\frac{d^2y}{dx^2} - \left(\frac{dy}{dx}\right)^2 + \cos x = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

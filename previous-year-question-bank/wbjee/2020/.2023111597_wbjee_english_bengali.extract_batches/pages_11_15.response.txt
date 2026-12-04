@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q24 - Existence of root of second derivative</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be twice continuously differentiable (or \(f''\) exists and is continuous) such that \(f(0) = f(1) = f'(0) = 0\). Then</p><hr/><p>মনে কর \(f : \mathbb{R} \rightarrow \mathbb{R}\) দ্বিবিধ সন্তত অবকলসহগ বিশিষ্ট অপেক্ষক (অথবা \(f''\)-এর অস্তিত্ব আছে ও সন্তত) এরূপ যে \(f(0) = f(1) = f'(0) = 0\) । সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's theorem states that if a function \(g\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(g(a) = g(b)\), then there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Since \(f\) is twice continuously differentiable on \(\mathbb{R}\), both \(f\) and \(f'\) are continuous and differentiable everywhere on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Application</strong><br/>Applying Rolle's theorem to \(f\) on \([0, 1]\), since \(f(0) = f(1) = 0\), there exists \(c_1 \in (0, 1)\) such that \(f'(c_1) = 0\).<br/>Now, we have \(f'(0) = 0\) and \(f'(c_1) = 0\). Applying Rolle's theorem to \(f'\) on \([0, c_1]\), there exists \(c \in (0, c_1) \subset \mathbb{R}\) such that \(f''(c) = 0\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f''(c) = 0\) for some \(c \in \mathbb{R}\).</p><hr/><p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>রোলের উপপাদ্য অনুযায়ী, যদি কোনো অপেক্ষক \(g\) বদ্ধ অন্তরাল \([a, b]\)-তে সন্তত এবং মুক্ত অন্তরাল \((a, b)\)-তে অবকলনযোগ্য হয় এবং \(g(a) = g(b)\) হয়, তবে অন্তত একটি \(c \in (a, b)\) থাকবে যার জন্য \(g'(c) = 0\)।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>যেহেতু \(f\) সর্বত্র দ্বিবিধ অবকলনযোগ্য, তাই \(f\) এবং \(f'\) উভয়ই \(\mathbb{R}\)-এ সন্তত ও অবকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\([0, 1]\) অন্তরালে \(f(0) = f(1) = 0\) হওয়ায় রোলের উপপাদ্য অনুসারে একটি \(c_1 \in (0, 1)\) বিদ্যমান যাতে \(f'(c_1) = 0\) হয়।<br/>আবার \(f'(0) = 0\) এবং \(f'(c_1) = 0\) হওয়ায় \([0, c_1]\) অন্তরালে \(f'\)-এর ওপর রোলের উপপাদ্য প্রয়োগ করে পাই যে একটি \(c \in (0, c_1) \subset \mathbb{R}\) বিদ্যমান যাতে \(f''(c) = 0\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং, \(c \in \mathbb{R}\)-এর অস্তিত্ব আছে যার জন্য \(f''(c) = 0\) হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f''(c) = 0\) for some \(c \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>there is no point for which \(f''(x) = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at all points \(f''(x) &gt; 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at all points \(f''(x) &lt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q25 - Number of real roots of odd-degree polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x^{13} + x^{11} + x^9 + x^7 + x^5 + x^3 + x + 12\). Then</p><hr/><p>মনে কর \(f(x) = x^{13} + x^{11} + x^9 + x^7 + x^5 + x^3 + x + 12\) । সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A continuous and strictly increasing function on \(\mathbb{R}\) that takes both negative and positive values crosses the \(x\)-axis at most once and at least once, so it has a unique real root.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Differentiating \(f(x) = x^{13} + x^{11} + x^9 + x^7 + x^5 + x^3 + x + 12\) with respect to \(x\) gives:<br/>\(f'(x) = 13x^{12} + 11x^{10} + 9x^8 + 7x^6 + 5x^4 + 3x^2 + 1\).</p>
+<p><strong>Step 3: Application</strong><br/>Since every power of \(x\) in \(f'(x)\) is even and has a positive coefficient, \(f'(x) \ge 1 &gt; 0\) for all \(x \in \mathbb{R}\). Thus \(f(x)\) is strictly increasing on \(\mathbb{R}\). Moreover, since \(f(x)\) is an odd-degree polynomial with positive leading coefficient, \(\lim_{x \to -\infty} f(x) = -\infty\) and \(\lim_{x \to +\infty} f(x) = +\infty\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>By the Intermediate Value Theorem and strict monotonicity, \(f(x)\) has exactly one real root.</p><hr/><p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\(\mathbb{R}\)-এ সংজ্ঞাত কোনো সন্তত ও যথার্থ ক্রমবর্ধমান অপেক্ষক ধনাত্মক ও ঋণাত্মক উভয় মান গ্রহণ করলে তার ঠিক একটিই বাস্তব বীজ থাকে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(f(x)\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(f'(x) = 13x^{12} + 11x^{10} + 9x^8 + 7x^6 + 5x^4 + 3x^2 + 1\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>যেহেতু \(f'(x)\)-এর প্রতিটি পদ অঋণাত্মক এবং ধ্রুবক পদ \(1\), তাই সকল \(x \in \mathbb{R}\)-এর জন্য \(f'(x) \ge 1 &gt; 0\)। অর্থাৎ \(f(x)\) একটি যথার্থ ক্রমবর্ধমান অপেক্ষক। আবার বিজোড় ঘাতের বহুপদী হওয়ায় \(\lim_{x \to -\infty} f(x) = -\infty\) এবং \(\lim_{x \to +\infty} f(x) = +\infty\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(f(x)\)-এর ঠিক একটি বাস্তব বীজ থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) has 13 non-zero real roots.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x)\) has exactly one real root.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) has exactly one pair of imaginary roots.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) has no real root.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q26 - Second-order differential equation from inverse cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\cos^{-1}\left(\frac{y}{b}\right) = \log\left(\frac{x}{n}\right)^n\). Then</p><p>(Here \(y_2 \equiv \frac{d^2y}{dx^2}, y_1 \equiv \frac{dy}{dx}\))</p><hr/><p>মনে কর \(\cos^{-1}\left(\frac{y}{b}\right) = \log\left(\frac{x}{n}\right)^n\) । সেক্ষেত্রে</p><p>(এখানে \(y_2 \equiv \frac{d^2y}{dx^2}, y_1 \equiv \frac{dy}{dx}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\cos^{-1}\left(\frac{y}{b}\right) = \log\left(\frac{x}{n}\right)^n\), with \(y_1 = \frac{dy}{dx}\) and \(y_2 = \frac{d^2y}{dx^2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x &gt; 0\), \(b \neq 0\), and \(|y| &lt; |b|\) so that the inverse cosine and logarithm are differentiable.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\log\left(\frac{x}{n}\right)^n = n\log\left(\frac{x}{n}\right)\), \(\frac{d}{dx}\cos^{-1}(u) = -\frac{1}{\sqrt{1 - u^2}}\frac{du}{dx}\), and \(\frac{d}{dx}\log\left(\frac{x}{n}\right) = \frac{1}{x}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(\cos^{-1}\left(\frac{y}{b}\right) = n\log\left(\frac{x}{n}\right)\) with respect to \(x\):<br/>\(-\frac{1}{\sqrt{1 - (y/b)^2}} \cdot \frac{y_1}{b} = \frac{n}{x} \implies -\frac{y_1}{\sqrt{b^2 - y^2}} = \frac{n}{x}\).<br/>Cross-multiplying and squaring both sides:<br/>\(x y_1 = -n\sqrt{b^2 - y^2} \implies x^2 y_1^2 = n^2(b^2 - y^2)\).<br/>Differentiating again with respect to \(x\):<br/>\(2x y_1^2 + x^2(2y_1 y_2) = -2n^2 y y_1\).<br/>Dividing through by \(2y_1\) (assuming \(y_1 \neq 0\)):<br/>\(x^2 y_2 + x y_1 + n^2 y = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(b\) is eliminated in the final differential equation, as expected. Hence, \(x^2 y_2 + x y_1 + n^2 y = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>দেওয়া আছে \(\cos^{-1}\left(\frac{y}{b}\right) = \log\left(\frac{x}{n}\right)^n\), যেখানে \(y_1 = \frac{dy}{dx}\) এবং \(y_2 = \frac{d^2y}{dx^2}\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(x &gt; 0, b \neq 0\) এবং \(|y| &lt; |b|\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(\log\left(\frac{x}{n}\right)^n = n\log\left(\frac{x}{n}\right)\) এবং \(\frac{d}{dx}\cos^{-1}(u) = -\frac{1}{\sqrt{1 - u^2}}\frac{du}{dx}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(-\frac{y_1}{\sqrt{b^2 - y^2}} = \frac{n}{x} \implies x y_1 = -n\sqrt{b^2 - y^2}\)।<br/>উভয় পক্ষ বর্গ করে পাই:<br/>\(x^2 y_1^2 = n^2(b^2 - y^2)\)।<br/>পুনরায় \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(2x y_1^2 + 2x^2 y_1 y_2 = -2n^2 y y_1\)।<br/>উভয় পক্ষকে \(2y_1\) দ্বারা ভাগ করে পাই:<br/>\(x^2 y_2 + x y_1 + n^2 y = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সুতরাং, \(x^2 y_2 + x y_1 + n^2 y = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2y_2 + xy_1 + n^2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(xy_2 - xy_1 + 2n^2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2y_2 + 3xy_1 - n^2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(xy_2 + 5xy_1 - 3y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q27 - Monotonicity of symmetric function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\varphi(x) = f(x) + f(1-x)\) and \(f''(x) &lt; 0\) in \([0, 1]\), then</p><hr/><p>মনে কর \(\varphi(x) = f(x) + f(1-x)\) ও \([0, 1]\) অন্তরালে \(f''(x) &lt; 0\) ।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A differentiable function \(\varphi(x)\) is monotonic increasing on an interval if \(\varphi'(x) \ge 0\) there, and monotonic decreasing if \(\varphi'(x) \le 0\) there.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Differentiating \(\varphi(x) = f(x) + f(1 - x)\) gives:<br/>\(\varphi'(x) = f'(x) - f'(1 - x)\).<br/>Since \(f''(x) &lt; 0\) on \([0, 1]\), the first derivative \(f'(x)\) is strictly decreasing on \([0, 1]\).</p>
+<p><strong>Step 3: Application</strong><br/>For \(x \in \left[0, \frac{1}{2}\right]\), we have \(x \le 1 - x\). Because \(f'\) is decreasing, \(f'(x) \ge f'(1 - x)\), which implies \(\varphi'(x) = f'(x) - f'(1 - x) \ge 0\). Thus \(\varphi\) is monotonic increasing on \(\left[0, \frac{1}{2}\right]\).<br/>For \(x \in \left[\frac{1}{2}, 1\right]\), we have \(x \ge 1 - x\), so \(f'(x) \le f'(1 - x)\), which implies \(\varphi'(x) \le 0\). Thus \(\varphi\) is monotonic decreasing on \(\left[\frac{1}{2}, 1\right]\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(\varphi\) is monotonic increasing in \(\left[0, \frac{1}{2}\right]\) and monotonic decreasing in \(\left[\frac{1}{2}, 1\right]\).</p><hr/><p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>কোনো অন্তরালে \(\varphi'(x) \ge 0\) হলে \(\varphi(x)\) ক্রমবর্ধমান এবং \(\varphi'(x) \le 0\) হলে \(\varphi(x)\) ক্রমহ্রাসমান হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(\varphi(x) = f(x) + f(1 - x)\)-কে অবকলন করে পাই \(\varphi'(x) = f'(x) - f'(1 - x)\)। যেহেতু \([0, 1]\)-এ \(f''(x) &lt; 0\), তাই \(f'(x)\) একটি ক্রমহ্রাসমান অপেক্ষক।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(x \in \left[0, \frac{1}{2}\right]\) হলে \(x \le 1 - x\), ফলে \(f'(x) \ge f'(1 - x)\), অর্থাৎ \(\varphi'(x) \ge 0\)। সুতরাং \(\varphi\) এই অন্তরালে ক্রমবর্ধমান।<br/>\(x \in \left[\frac{1}{2}, 1\right]\) হলে \(x \ge 1 - x\), ফলে \(f'(x) \le f'(1 - x)\), অর্থাৎ \(\varphi'(x) \le 0\)। সুতরাং \(\varphi\) এই অন্তরালে ক্রমহ্রাসমান।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং \(\varphi\), \(\left[0, \frac{1}{2}\right]\)-এ ক্রমবর্ধমান এবং \(\left[\frac{1}{2}, 1\right]\)-এ ক্রমহ্রাসমান।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\varphi\) is monotonic increasing in \(\left[0, \frac{1}{2}\right]\) and monotonic decreasing in \(\left[\frac{1}{2}, 1\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\varphi\) is monotonic increasing in \(\left[\frac{1}{2}, 1\right]\) and monotonic decreasing in \(\left[0, \frac{1}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\varphi\) is neither increasing nor decreasing in any sub interval of \([0, 1]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\varphi\) is increasing in \([0, 1]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q28 - Indefinite integral using product substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\int \frac{f(x)\varphi'(x)+\varphi(x)f'(x)}{(f(x)\varphi(x)+1)\sqrt{f(x)\varphi(x)-1}}\,dx=\)</p><p>Where \(c\) is the constant of integration.</p><hr/><p>\(\int \frac{f(x)\varphi'(x)+\varphi(x)f'(x)}{(f(x)\varphi(x)+1)\sqrt{f(x)\varphi(x)-1}}\,dx=\)</p><p>(যেখানে \(c\) সমাকলন ধ্রুবক)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the indefinite integral \(I = \int \frac{f(x)\varphi'(x) + \varphi(x)f'(x)}{(f(x)\varphi(x) + 1)\sqrt{f(x)\varphi(x) - 1}}\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(f(x)\varphi(x) &gt; 1\) so that the square root in the denominator is real and positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the product rule, \(\frac{d}{dx}[f(x)\varphi(x)] = f(x)\varphi'(x) + \varphi(x)f'(x)\). Also, \(\int \frac{du}{u^2 + a^2} = \frac{1}{a}\tan^{-1}\left(\frac{u}{a}\right) + c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(t = f(x)\varphi(x)\), so \(dt = [f(x)\varphi'(x) + \varphi(x)f'(x)]\,dx\).<br/>Then \(I = \int \frac{dt}{(t + 1)\sqrt{t - 1}}\).<br/>Next, substitute \(u = \sqrt{t - 1}\), so \(t - 1 = u^2 \implies dt = 2u\,du\) and \(t + 1 = u^2 + 2\).<br/>\(I = \int \frac{2u\,du}{(u^2 + 2)u} = 2\int \frac{du}{u^2 + (\sqrt{2})^2} = \frac{2}{\sqrt{2}}\tan^{-1}\left(\frac{u}{\sqrt{2}}\right) + c = \sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x) - 1}{2}} + c\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\sqrt{2}\tan^{-1}\sqrt{\frac{t - 1}{2}}\) with respect to \(t\) gives \(\frac{\sqrt{2}}{1 + \frac{t-1}{2}} \cdot \frac{1}{2\sqrt{2}\sqrt{t-1}} = \frac{1}{(t+1)\sqrt{t-1}}\), confirming the result \(\sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x)-1}{2}} + c\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>অনির্দিষ্ট সমাকল \(I = \int \frac{f(x)\varphi'(x)+\varphi(x)f'(x)}{(f(x)\varphi(x)+1)\sqrt{f(x)\varphi(x)-1}}\,dx\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(f(x)\varphi(x) &gt; 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>গুণের সূত্রানুসারে \(\frac{d}{dx}[f(x)\varphi(x)] = f(x)\varphi'(x) + \varphi(x)f'(x)\) এবং \(\int \frac{du}{u^2 + a^2} = \frac{1}{a}\tan^{-1}\left(\frac{u}{a}\right) + c\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(t = f(x)\varphi(x)\), তবে \(dt = [f(x)\varphi'(x) + \varphi(x)f'(x)]\,dx\)।<br/>তাহলে \(I = \int \frac{dt}{(t + 1)\sqrt{t - 1}}\)।<br/>এবার \(u = \sqrt{t - 1}\) ধরলে \(t = u^2 + 1\) এবং \(dt = 2u\,du\) হয়:<br/>\(I = \int \frac{2u\,du}{(u^2 + 2)u} = 2\int \frac{du}{u^2 + (\sqrt{2})^2} = \sqrt{2}\tan^{-1}\left(\frac{u}{\sqrt{2}}\right) + c = \sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x)-1}{2}} + c\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>নির্ণেয় সমাকলটির মান \(\sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x)-1}{2}} + c\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sin^{-1}\sqrt{\frac{f(x)}{\varphi(x)}}+c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos^{-1}\sqrt{(f(x))^2-(\varphi(x))^2}+c\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x)-1}{2}}+c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{2}\tan^{-1}\sqrt{\frac{f(x)\varphi(x)+1}{2}}+c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q29 - Sum of definite integrals of odd function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\sum_{n=1}^{10}\int_{-2n-1}^{-2n}\sin^{27}x\,dx+\sum_{n=1}^{10}\int_{2n}^{2n+1}\sin^{27}x\,dx\) is equal to</p><hr/><p>\(\sum_{n=1}^{10}\int_{-2n-1}^{-2n}\sin^{27}x\,dx+\sum_{n=1}^{10}\int_{2n}^{2n+1}\sin^{27}x\,dx\) এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are asked to evaluate \(S = \sum_{n=1}^{10}\int_{-2n-1}^{-2n}\sin^{27}x\,dx + \sum_{n=1}^{10}\int_{2n}^{2n+1}\sin^{27}x\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(g(x) = \sin^{27}x\). Since \(\sin(-x) = -\sin x\) and \(27\) is an odd integer, \(g(-x) = (-1)^{27}\sin^{27}x = -g(x)\); hence \(g(x)\) is an odd function.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an odd function \(g(x)\), substituting \(t = -x\) gives \(\int_{-b}^{-a} g(x)\,dx = \int_{b}^{a} g(-t)(-dt) = -\int_{a}^{b} g(t)\,dt\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For each \(n \in \{1, 2, \dots, 10\}\), substituting \(x = -t\) in the first integral:<br/>\(\int_{-2n-1}^{-2n} \sin^{27}x\,dx = \int_{2n+1}^{2n} \sin^{27}(-t)(-dt) = -\int_{2n}^{2n+1} \sin^{27}t\,dt\).<br/>Adding this to the corresponding term in the second sum:<br/>\(\int_{-2n-1}^{-2n}\sin^{27}x\,dx + \int_{2n}^{2n+1}\sin^{27}x\,dx = -\int_{2n}^{2n+1}\sin^{27}x\,dx + \int_{2n}^{2n+1}\sin^{27}x\,dx = 0\).<br/>Summing over \(n = 1\) to \(10\) gives \(S = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Every pair of symmetric intervals \([-2n-1, -2n]\) and \([2n, 2n+1]\) cancels out exactly because \(\sin^{27}x\) is odd. Thus, the total value is \(0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(S = \sum_{n=1}^{10}\int_{-2n-1}^{-2n}\sin^{27}x\,dx + \sum_{n=1}^{10}\int_{2n}^{2n+1}\sin^{27}x\,dx\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(g(x) = \sin^{27}x\) একটি অযুগ্ম অপেক্ষক, কারণ \(g(-x) = -\sin^{27}x = -g(x)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(g(x)\) অযুগ্ম হলে \(\int_{-b}^{-a} g(x)\,dx = -\int_{a}^{b} g(x)\,dx\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রতিটি \(n\)-এর জন্য \(x = -t\) প্রতিস্থাপন করে পাই:<br/>\(\int_{-2n-1}^{-2n}\sin^{27}x\,dx = -\int_{2n}^{2n+1}\sin^{27}x\,dx\)।<br/>সুতরাং,\(\sum_{n=1}^{10}\left(\int_{-2n-1}^{-2n}\sin^{27}x\,dx + \int_{2n}^{2n+1}\sin^{27}x\,dx\right) = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>নির্ণেয় মান হবে \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>27</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>54</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-54</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q30 - Definite integral of greatest integer of x squared</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\int_{0}^{2}[x^2]\,dx\) is equal to</p><hr/><p>\(\int_{0}^{2}[x^2]\,dx\) এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\int_{0}^{2}[x^2]\,dx\), where \([\,\cdot\,]\) denotes the greatest integer function (floor function).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in [0, 2]\), \(x^2\) increases from \(0\) to \(4\), taking integer values at \(x = 0, 1, \sqrt{2}, \sqrt{3}, 2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Split the definite integral at the points of discontinuity of \([x^2]\):<br/>\([x^2] = 0\) on \([0, 1)\), \([x^2] = 1\) on \([1, \sqrt{2})\), \([x^2] = 2\) on \([\sqrt{2}, \sqrt{3})\), and \([x^2] = 3\) on \([\sqrt{3}, 2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\(\int_{0}^{2}[x^2]\,dx = \int_{0}^{1} 0\,dx + \int_{1}^{\sqrt{2}} 1\,dx + \int_{\sqrt{2}}^{\sqrt{3}} 2\,dx + \int_{\sqrt{3}}^{2} 3\,dx\)<br/>\(= 0 + (\sqrt{2} - 1) + 2(\sqrt{3} - \sqrt{2}) + 3(2 - \sqrt{3})\)<br/>\(= \sqrt{2} - 1 + 2\sqrt{3} - 2\sqrt{2} + 6 - 3\sqrt{3}\)<br/>\(= 5 - \sqrt{2} - \sqrt{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(5 - \sqrt{2} - \sqrt{3} \approx 5 - 1.414 - 1.732 = 1.854\), which lies strictly between \(0\) and \(\int_0^2 x^2\,dx = \frac{8}{3} \approx 2.667\). Hence, the value is \(5 - \sqrt{2} - \sqrt{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(\int_{0}^{2}[x^2]\,dx\)-এর মান নির্ণয় করতে হবে, যেখানে \([\,\cdot\,]\) হলো বৃহত্তম অখণ্ড সংখ্যা অপেক্ষক।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(x \in [0, 2]\) অন্তরালে \(x^2\)-এর মান \(0\) থেকে \(4\) পর্যন্ত হয়, এবং অখণ্ড মানগুলি \(x = 0, 1, \sqrt{2}, \sqrt{3}, 2\) বিন্দুতে পরিবর্তিত হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\([0, 1)\)-এ \([x^2] = 0\), \([1, \sqrt{2})\)-এ \([x^2] = 1\), \([\sqrt{2}, \sqrt{3})\)-এ \([x^2] = 2\), এবং \([\sqrt{3}, 2)\)-এ \([x^2] = 3\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\int_{0}^{2}[x^2]\,dx = \int_{0}^{1} 0\,dx + \int_{1}^{\sqrt{2}} 1\,dx + \int_{\sqrt{2}}^{\sqrt{3}} 2\,dx + \int_{\sqrt{3}}^{2} 3\,dx\)<br/>\(= (\sqrt{2} - 1) + 2(\sqrt{3} - \sqrt{2}) + 3(2 - \sqrt{3})\)<br/>\(= 5 - \sqrt{2} - \sqrt{3}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>নির্ণেয় মান হলো \(5 - \sqrt{2} - \sqrt{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5-\sqrt{2}-\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3-\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8/3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q31 - Tangent and normal to semicubical parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the tangent to the curve \(y^2=x^3\) at \((m^2, m^3)\) is also a normal to the curve at \((M^2, M^3)\), then the value of \(mM\) is</p><hr/><p>বক্ররেখা \(y^2=x^3\) -এর \((m^2, m^3)\) বিন্দুতে অঙ্কিত স্পর্শকটি ঐ বক্ররেখার \((M^2, M^3)\) বিন্দুতে অভিলম্ব। সেক্ষেত্রে \(mM\) এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The curve is \(y^2 = x^3\). The tangent at \((m^2, m^3)\) is also the normal to the curve at \((M^2, M^3)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(m \neq 0\) and \(M \neq 0\) since the curve has a cusp at the origin \((0, 0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent at \((x, y)\) is \(\frac{dy}{dx}\), and the slope of the normal at \((x, y)\) is \(-\frac{dx}{dy}\). Since the tangent at \((m^2, m^3)\) and the normal at \((M^2, M^3)\) are the same line, their slopes are equal.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y^2 = x^3\) with respect to \(x\):<br/>\(2y\frac{dy}{dx} = 3x^2 \implies \frac{dy}{dx} = \frac{3x^2}{2y}\).<br/>Slope of the tangent at \((m^2, m^3)\):<br/>\(m_T = \frac{3(m^2)^2}{2m^3} = \frac{3m}{2}\).<br/>Slope of the normal at \((M^2, M^3)\):<br/>\(m_N = -\frac{2M^3}{3(M^2)^2} = -\frac{2}{3M}\).<br/>Equating the two slopes:<br/>\(\frac{3m}{2} = -\frac{2}{3M} \implies 9mM = -4 \implies mM = -\frac{4}{9}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(mM = -\frac{4}{9}\) is negative, meaning \(m\) and \(M\) have opposite signs (so the two points lie on opposite branches of \(y^2 = x^3\)), which is geometrically consistent. Thus, \(mM = -\frac{4}{9}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(y^2 = x^3\) বক্ররেখার \((m^2, m^3)\) বিন্দুতে অঙ্কিত স্পর্শকটি \((M^2, M^3)\) বিন্দুতে অভিলম্ব।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(m \neq 0\) এবং \(M \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>স্পর্শকের নতি \(\frac{dy}{dx}\) এবং অভিলম্বের নতি \(-\frac{dx}{dy}\)। যেহেতু দুটি একই সরলরেখা, তাই এদের নতি সমান হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2y\frac{dy}{dx} = 3x^2 \implies \frac{dy}{dx} = \frac{3x^2}{2y}\)।<br/>\((m^2, m^3)\) বিন্দুতে স্পর্শকের নতি \(m_T = \frac{3m^4}{2m^3} = \frac{3m}{2}\)।<br/>\((M^2, M^3)\) বিন্দুতে অভিলম্বের নতি \(m_N = -\frac{2M^3}{3M^4} = -\frac{2}{3M}\)।<br/>শর্তানুসারে, \(\frac{3m}{2} = -\frac{2}{3M} \implies mM = -\frac{4}{9}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(mM\)-এর মান হলো \(-\frac{4}{9}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{9}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{2}{9}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{4}{9}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q32 - Arc length of quarter circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x^2 + y^2 = a^2\), then \(\int_0^a \sqrt{1 + \left(\frac{dy}{dx}\right)^2} \, dx =\)</p><hr/><p>যদি \(x^2 + y^2 = a^2\) হয়, সেক্ষেত্রে \(\int_0^a \sqrt{1 + \left(\frac{dy}{dx}\right)^2} \, dx =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Given \(x^2 + y^2 = a^2\), we must evaluate \(I = \int_0^a \sqrt{1 + \left(\frac{dy}{dx}\right)^2}\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a &gt; 0\) (and \(y \neq 0\) on \((0, a)\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The integral represents the arc length of a quarter of the circle of radius \(a\). Also, \(\int_0^a \frac{dx}{\sqrt{a^2 - x^2}} = \left[\sin^{-1}\left(\frac{x}{a}\right)\right]_0^a = \frac{\pi}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(x^2 + y^2 = a^2\) with respect to \(x\):<br/>\(2x + 2y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{y}\).<br/>Then:<br/>\(1 + \left(\frac{dy}{dx}\right)^2 = 1 + \frac{x^2}{y^2} = \frac{x^2 + y^2}{y^2} = \frac{a^2}{a^2 - x^2}\).<br/>Taking the positive square root for \(a &gt; 0\):<br/>\(\sqrt{1 + \left(\frac{dy}{dx}\right)^2} = \frac{a}{\sqrt{a^2 - x^2}}\).<br/>Integrating from \(0\) to \(a\):<br/>\(I = \int_0^a \frac{a}{\sqrt{a^2 - x^2}}\,dx = a\left[\sin^{-1}\left(\frac{x}{a}\right)\right]_0^a = a\left(\frac{\pi}{2} - 0\right) = \frac{1}{2}\pi a\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The circumference of a circle of radius \(a\) is \(2\pi a\), so one-quarter of the circumference is \(\frac{2\pi a}{4} = \frac{1}{2}\pi a\). Hence, the integral equals \(\frac{1}{2}\pi a\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(x^2 + y^2 = a^2\) হলে \(\int_0^a \sqrt{1 + \left(\frac{dy}{dx}\right)^2}\,dx\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(a &gt; 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(\int_0^a \frac{dx}{\sqrt{a^2 - x^2}} = \left[\sin^{-1}\left(\frac{x}{a}\right)\right]_0^a = \frac{\pi}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x^2 + y^2 = a^2\) থেকে \(\frac{dy}{dx} = -\frac{x}{y}\)।<br/>সুতরাং \(1 + \left(\frac{dy}{dx}\right)^2 = 1 + \frac{x^2}{y^2} = \frac{a^2}{a^2 - x^2}\)।<br/>অতএব,<br/>\(\int_0^a \frac{a}{\sqrt{a^2 - x^2}}\,dx = a\left[\sin^{-1}\left(\frac{x}{a}\right)\right]_0^a = \frac{1}{2}\pi a\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>নির্ণেয় মান হবে \(\frac{1}{2}\pi a\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\pi a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi a\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\pi a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\pi a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q33 - Limit of Riemann sum on unit interval</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\), be a continuous function in \([0, 1]\), then \(\lim_{n \rightarrow \infty} \sum_{j=0}^n \frac{1}{n} f\left(\frac{j}{n}\right)\) is</p><hr/><p>যদি \(f\), \([0, 1]\) -এ সন্তত অপেক্ষক হয়, তবে \(\lim_{n \rightarrow \infty} \sum_{j=0}^n \frac{1}{n} f\left(\frac{j}{n}\right)\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For a continuous function \(f\) on \([0, 1]\), the definite integral \(\int_0^1 f(x)\,dx\) is the limit of its Riemann sums as the partition width \(\frac{1}{n} \to 0\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>We can separate the \(j = 0\) term from the sum:<br/>\(\sum_{j=0}^n \frac{1}{n} f\left(\frac{j}{n}\right) = \frac{1}{n}f(0) + \sum_{j=1}^n \frac{1}{n} f\left(\frac{j}{n}\right)\).</p>
+<p><strong>Step 3: Application</strong><br/>As \(n \to \infty\), \(\frac{1}{n}f(0) \to 0\) (since \(f(0)\) is finite), and the right-endpoint Riemann sum \(\sum_{j=1}^n \frac{1}{n} f\left(\frac{j}{n}\right)\) converges to \(\int_0^1 f(x)\,dx\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(\lim_{n \to \infty} \sum_{j=0}^n \frac{1}{n} f\left(\frac{j}{n}\right) = \int_0^1 f(x)\,dx\).</p><hr/><p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\([0, 1]\) অন্তরালে \(f\) সন্তত হলে, নির্দিষ্ট সমাকলের সংজ্ঞানুসারে রিম্যান সমষ্টির সীমা \(\int_0^1 f(x)\,dx\)-এর সমান হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(j = 0\) পদটি আলাদা করলে পাই:<br/>\(\sum_{j=0}^n \frac{1}{n} f\left(\frac{j}{n}\right) = \frac{1}{n}f(0) + \sum_{j=1}^n \frac{1}{n} f\left(\frac{j}{n}\right)\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(n \to \infty\) হলে \(\frac{1}{n}f(0) \to 0\) এবং \(\sum_{j=1}^n \frac{1}{n} f\left(\frac{j}{n}\right) \to \int_0^1 f(x)\,dx\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং নির্ণেয় সীমাটি হলো \(\int_0^1 f(x)\,dx\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2} \int_0^1 f(x) \, dx\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\int_1^1 f(x) \, dx\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\int_0^1 f(x) \, dx\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\int_0^1 f(x) \, dx\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q34 - Solution of first-order linear differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a differentiable function with \(\lim_{x \rightarrow \infty} f(x) = 0\). If \(y' + yf'(x) - f(x)f'(x) = 0\), \(\lim_{x \rightarrow \infty} y(x) = 0\), then (where \(y' \equiv \frac{dy}{dx}\))</p><hr/><p>মনে কর \(f\) অবকল অপেক্ষক এবং \(\lim_{x \rightarrow \infty} f(x) = 0\) । যদি \(y' + yf'(x) - f(x)f'(x) = 0\), \(\lim_{x \rightarrow \infty} y(x) = 0\) হয়, তবে (যেখানে \(y' \equiv \frac{dy}{dx}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the first-order differential equation \(y' + y f'(x) = f(x) f'(x)\) with boundary conditions \(\lim_{x \to \infty} f(x) = 0\) and \(\lim_{x \to \infty} y(x) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Treat \(y' + P(x)y = Q(x)\) as a linear first-order differential equation with \(P(x) = f'(x)\) and \(Q(x) = f(x)f'(x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The integrating factor is \(\text{IF} = e^{\int P(x)\,dx} = e^{\int f'(x)\,dx} = e^{f(x)}\), and the general solution is \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\). Also, \(\int u e^u\,du = (u - 1)e^u + C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying by \(e^{f(x)}\):<br/>\(\frac{d}{dx}\left(y e^{f(x)}\right) = f(x) f'(x) e^{f(x)}\).<br/>Integrating both sides with respect to \(x\) (using \(u = f(x)\), \(du = f'(x)\,dx\)):<br/>\(y e^{f(x)} = \int u e^u\,du = (f(x) - 1)e^{f(x)} + C\).<br/>Dividing by \(e^{f(x)}\):<br/>\(y = f(x) - 1 + C e^{-f(x)}\).<br/>Taking the limit as \(x \to \infty\), using \(\lim_{x \to \infty} f(x) = 0\) and \(\lim_{x \to \infty} y(x) = 0\):<br/>\(0 = 0 - 1 + C e^0 \implies C = 1\).<br/>Substituting \(C = 1\) back gives:<br/>\(y = f(x) - 1 + e^{-f(x)} \implies y + 1 = e^{-f(x)} + f(x)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(y + 1 = e^{-f(x)} + f(x)\) gives \(y' = -f'(x)e^{-f(x)} + f'(x) = -f'(x)(y + 1 - f(x)) + f'(x) = -yf'(x) + f(x)f'(x)\), satisfying the differential equation. Thus, \(y + 1 = e^{-f(x)} + f(x)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>প্রদত্ত অবকল সমীকরণ \(y' + y f'(x) = f(x) f'(x)\), যেখানে \(\lim_{x \to \infty} f(x) = 0\) এবং \(\lim_{x \to \infty} y(x) = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>সমীকরণটি \(y' + P(x)y = Q(x)\) আকারের রৈখিক অবকল সমীকরণ, যেখানে \(P(x) = f'(x)\) এবং \(Q(x) = f(x)f'(x)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>সমাকলন গুণক \(\text{IF} = e^{\int f'(x)\,dx} = e^{f(x)}\) এবং \(\int u e^u\,du = (u - 1)e^u + C\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(e^{f(x)}\) দ্বারা গুণ ও সমাকলন করে পাই:<br/>\(y e^{f(x)} = \int f(x)f'(x)e^{f(x)}\,dx = (f(x) - 1)e^{f(x)} + C\)<br/>\(\implies y = f(x) - 1 + C e^{-f(x)}\)।<br/>\(x \to \infty\) সীমা বসিয়ে পাই \(0 = 0 - 1 + C \implies C = 1\)।<br/>অতএব, \(y + 1 = e^{-f(x)} + f(x)\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>নির্ণেয় সম্পর্কটি হলো \(y + 1 = e^{-f(x)} + f(x)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + 1 = e^{f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y - 1 = e^{f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y + 1 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y - 1 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q35 - Homogeneous differential equation with initial condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x \sin \left( \frac{y}{x} \right) \text{d}y = \left[ y \sin \left( \frac{y}{x} \right) - x \right] \text{d}x, x &gt; 0\) and \(y(1) = \frac{\pi}{2}\) then the value of \(\cos \left( \frac{y}{x} \right)\) is</p><hr/><p>যদি \(x \sin \left( \frac{y}{x} \right) \text{d}y = \left[ y \sin \left( \frac{y}{x} \right) - x \right] \text{d}x, x &gt; 0\) এবং \(y(1) = \frac{\pi}{2}\) হয়, তবে \(\cos \left( \frac{y}{x} \right)\) -এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the homogeneous differential equation \(x\sin\left(\frac{y}{x}\right)\,dy = \left[y\sin\left(\frac{y}{x}\right) - x\right]\,dx\) for \(x &gt; 0\), with \(y(1) = \frac{\pi}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Substitute \(y = vx\), so \(\frac{y}{x} = v\) and \(dy = v\,dx + x\,dv\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Separating variables after substituting \(y = vx\) reduces a homogeneous equation to standard integrals: \(\int \sin v\,dv = -\cos v + C\) and \(\int \frac{dx}{x} = \log x + C\) (for \(x &gt; 0\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(y = vx\) and \(dy = v\,dx + x\,dv\):<br/>\(x\sin v (v\,dx + x\,dv) = (vx\sin v - x)\,dx\)<br/>\(\implies xv\sin v\,dx + x^2\sin v\,dv = xv\sin v\,dx - x\,dx\)<br/>\(\implies x^2\sin v\,dv = -x\,dx\)<br/>Dividing by \(x^2\) (since \(x &gt; 0\)):<br/>\(\sin v\,dv = -\frac{dx}{x}\).<br/>Integrating both sides:<br/>\(-\cos v = -\log x + C \implies \cos\left(\frac{y}{x}\right) = \log x - C\).<br/>Using the initial condition \(y(1) = \frac{\pi}{2}\):<br/>\(\cos\left(\frac{\pi}{2}\right) = \log 1 - C \implies 0 = 0 - C \implies C = 0\).<br/>Therefore, \(\cos\left(\frac{y}{x}\right) = \log x\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 1, y = \frac{\pi}{2}\), \(\cos\left(\frac{\pi}{2}\right) = 0 = \log 1\). Thus, \(\cos\left(\frac{y}{x}\right) = \log x\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>প্রদত্ত সমমাত্রিক অবকল সমীকরণ \(x\sin\left(\frac{y}{x}\right)\,dy = \left[y\sin\left(\frac{y}{x}\right) - x\right]\,dx\) (\(x &gt; 0\)) এবং \(y(1) = \frac{\pi}{2}\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(y = vx\), অর্থাৎ \(dy = v\,dx + x\,dv\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>চলরাশি পৃথক করে সমাকলন: \(\int \sin v\,dv = -\cos v + C\) এবং \(\int \frac{dx}{x} = \log x + C\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x\sin v (v\,dx + x\,dv) = (vx\sin v - x)\,dx \implies x^2\sin v\,dv = -x\,dx \implies \sin v\,dv = -\frac{dx}{x}\)।<br/>সমাকলন করে পাই:<br/>\(-\cos v = -\log x + C \implies \cos\left(\frac{y}{x}\right) = \log x - C\)।<br/>\(x = 1, y = \frac{\pi}{2}\) বসিয়ে পাই \(0 = 0 - C \implies C = 0\)।<br/>সুতরাং \(\cos\left(\frac{y}{x}\right) = \log x\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(\cos\left(\frac{y}{x}\right)\)-এর মান হবে \(\log x\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\log x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q36 - Extremum of absolute value function at origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = 1 - \sqrt{(x^2)}\) where the square root is to be taken positive, then</p><hr/><p>দেওয়া আছে \(f(x) = 1 - \sqrt{(x^2)}\), যেখানে বর্গমূলটি ধনাত্মক হিসাবে নেওয়া হচ্ছে। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For any real number \(x\), the principal (non-negative) square root of \(x^2\) is \(\sqrt{x^2} = |x|\). A function \(f\) has a maximum at \(x = c\) if \(f(x) \le f(c)\) for all \(x\) in a neighbourhood of \(c\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Rewriting the function, \(f(x) = 1 - |x|\). Note that \(f'(0)\) does not exist because the left-hand derivative at \(0\) is \(+1\) while the right-hand derivative at \(0\) is \(-1\).</p>
+<p><strong>Step 3: Application</strong><br/>Since \(|x| \ge 0\) for all \(x \in \mathbb{R}\), we have \(f(x) = 1 - |x| \le 1 = f(0)\) for all \(x \in \mathbb{R}\), with strict inequality for \(x \neq 0\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f\) has a maximum at \(x = 0\).</p><hr/><p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>যেকোনো বাস্তব সংখ্যা \(x\)-এর জন্য \(\sqrt{x^2} = |x|\)। কোনো বিন্দু \(c\)-এর প্রতিবেশে \(f(x) \le f(c)\) হলে \(x = c\) বিন্দুতে \(f\)-এর চরম মান থাকে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(f(x) = 1 - |x|\)। এখানে \(x = 0\) বিন্দুতে বাম ও ডান অন্তরকলজ যথাক্রমে \(+1\) ও \(-1\) হওয়ায় \(f'(0)\)-এর অস্তিত্ব নেই।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>যেহেতু সকল \(x \in \mathbb{R}\)-এর জন্য \(|x| \ge 0\), তাই \(f(x) = 1 - |x| \le 1 = f(0)\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং \(x = 0\) বিন্দুতে \(f(x)\)-এর চরম মান আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has no extrema at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has minima at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) has maxima at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'\) exists at \(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q37 - Local extrema of cubic polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the function \(f(x) = 2x^3 - 9ax^2 + 12a^2x + 1\) [\(a &gt; 0\)] attains its maximum and minimum at \(p\) and \(q\) respectively such that \(p^2 = q\), then \(a\) is equal to</p><hr/><p>যদি অপেক্ষক \(f(x) = 2x^3 - 9ax^2 + 12a^2x + 1\) [\(a &gt; 0\)], যথাক্রমে \(p\) ও \(q\) বিন্দুতে সর্বোচ্চ ও সর্বনিম্ন মান পরিগ্রহ করে এবং \(p^2 = q\) হয়, তবে \(a\) -র মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = 2x^3 - 9ax^2 + 12a^2x + 1\) with \(a &gt; 0\). It attains its local maximum at \(x = p\) and local minimum at \(x = q\), satisfying \(p^2 = q\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a &gt; 0\), we use the first and second derivative tests to distinguish the local maximum from the local minimum.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Critical points satisfy \(f'(x) = 0\). A critical point \(x_0\) is a local maximum if \(f''(x_0) &lt; 0\) and a local minimum if \(f''(x_0) &gt; 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\):<br/>\(f'(x) = 6x^2 - 18ax + 12a^2 = 6(x^2 - 3ax + 2a^2) = 6(x - a)(x - 2a)\).<br/>Setting \(f'(x) = 0\) gives \(x = a\) and \(x = 2a\).<br/>Computing the second derivative:<br/>\(f''(x) = 12x - 18a\).<br/>At \(x = a\): \(f''(a) = 12a - 18a = -6a &lt; 0\) (since \(a &gt; 0\)), so \(p = a\) is the point of local maximum.<br/>At \(x = 2a\): \(f''(2a) = 24a - 18a = 6a &gt; 0\), so \(q = 2a\) is the point of local minimum.<br/>Using \(p^2 = q\):<br/>\(a^2 = 2a \implies a(a - 2) = 0\).<br/>Since \(a &gt; 0\), we get \(a = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 2\), \(p = 2\) and \(q = 4\), satisfying \(2^2 = 4\). Hence, \(a = 2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(f(x) = 2x^3 - 9ax^2 + 12a^2x + 1\) (\(a &gt; 0\)) অপেক্ষকটি যথাক্রমে \(p\) ও \(q\) বিন্দুতে সর্বোচ্চ ও সর্বনিম্ন মান লাভ করে এবং \(p^2 = q\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(a &gt; 0\) ধরে প্রথম ও দ্বিতীয় অন্তরকলজ পরীক্ষা ব্যবহার করি।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>চরম ও অবম মানের বিন্দুতে \(f'(x) = 0\) হয়; \(f''(x) &lt; 0\) হলে সর্বোচ্চ এবং \(f''(x) &gt; 0\) হলে সর্বনিম্ন মান পাওয়া যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(f'(x) = 6x^2 - 18ax + 12a^2 = 6(x - a)(x - 2a)\)।<br/>\(f'(x) = 0 \implies x = a, 2a\)।<br/>\(f''(x) = 12x - 18a\)।<br/>\(f''(a) = -6a &lt; 0\) হওয়ায় \(p = a\) (সর্বোচ্চ), এবং \(f''(2a) = 6a &gt; 0\) হওয়ায় \(q = 2a\) (সর্বনিম্ন)।<br/>\(p^2 = q \implies a^2 = 2a \implies a = 2\) (যেহেতু \(a &gt; 0\))।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(a\)-এর মান হবে \(2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q69 - Maximum area of circular sector</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Twenty metres of wire is available to fence off a flower bed in the form of a circular sector. What must the radius of the circle be, if the area of the flower bed be greatest?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The total perimeter of a circular sector is \(20\text{ m}\). We want to find the radius \(r\) that maximizes the area of the sector.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(r &gt; 0\) be the radius of the circle and \(l &gt; 0\) be the arc length of the sector.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perimeter of a circular sector is \(P = 2r + l\), and its area is \(A = \frac{1}{2}rl\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the perimeter constraint:<br/>\(2r + l = 20 \implies l = 20 - 2r\).<br/>Substituting \(l\) into the area formula:<br/>\(A(r) = \frac{1}{2} r(20 - 2r) = 10r - r^2\).<br/>Completing the square:<br/>\(A(r) = 25 - (r - 5)^2\).<br/>Since \((r - 5)^2 \ge 0\), \(A(r)\) attains its maximum value of \(25\text{ m}^2\) when \(r - 5 = 0\), i.e., \(r = 5\text{ m}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>At \(r = 5\text{ m}\), \(l = 20 - 10 = 10\text{ m}\), so the central angle is \(\theta = \frac{l}{r} = 2\text{ rad} &lt; 2\pi\), which is geometrically valid. Thus, the radius must be \(5\text{ m}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(10\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(4\text{ m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(6\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q70 - Line touching conic sections</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The line \(y = x + 5\) touches</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We test whether the line \(y = x + 5\) (with slope \(m = 1\) and \(y\)-intercept \(c = 5\)) is tangent to the parabola \(y^2 = 20x\), the ellipse \(9x^2 + 16y^2 = 144\), the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\), and the circle \(x^2 + y^2 = 25\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A line \(y = mx + c\) touches a conic if and only if it satisfies the corresponding tangency condition (equivalently, substituting \(y = mx + c\) yields a quadratic with zero discriminant).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(y = mx + c\):<br/>- Parabola \(y^2 = 4ax\): \(c = \frac{a}{m}\)<br/>- Ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\): \(c^2 = a^2 m^2 + b^2\)<br/>- Hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\): \(c^2 = a^2 m^2 - b^2\)<br/>- Circle \(x^2 + y^2 = r^2\): \(c^2 = r^2(1 + m^2)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>With \(m = 1\) and \(c = 5\):<br/>1. For the parabola \(y^2 = 20x\): \(4a = 20 \implies a = 5\). Then \(\frac{a}{m} = \frac{5}{1} = 5 = c\), so the line touches the parabola.<br/>2. For the ellipse \(9x^2 + 16y^2 = 144 \implies \frac{x^2}{16} + \frac{y^2}{9} = 1\): \(a^2 = 16, b^2 = 9\). Then \(a^2 m^2 + b^2 = 16(1) + 9 = 25 = c^2\), so the line touches the ellipse.<br/>3. For the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\): \(a^2 = 29, b^2 = 4\). Then \(a^2 m^2 - b^2 = 29(1) - 4 = 25 = c^2\), so the line touches the hyperbola.<br/>4. For the circle \(x^2 + y^2 = 25\): \(r^2 = 25\). Then \(r^2(1 + m^2) = 25(2) = 50 \neq 25\), so the line does not touch the circle (it is a secant).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The line \(y = x + 5\) touches the parabola \(y^2 = 20x\), the ellipse \(9x^2 + 16y^2 = 144\), and the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the parabola \(y^2 = 20x\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the ellipse \(9x^2 + 16y^2 = 144\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the circle \(x^2 + y^2 = 25\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q71 - Real roots of strictly increasing polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(p(x)\) be a polynomial with real co-efficients, \(p(0) = 1\) and \(p'(x) &gt; 0\) for all \(x \in \mathbb{R}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(p(x)\) is a real polynomial satisfying \(p(0) = 1\) and \(p'(x) &gt; 0\) for all \(x \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(p'(x) &gt; 0\) everywhere on \(\mathbb{R}\), \(p(x)\) is strictly increasing on \(\mathbb{R}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A strictly increasing function on \(\mathbb{R}\) is injective, so it can equal \(0\) at most once. Moreover, for \(x &gt; 0\), \(p(x) &gt; p(0)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \(p(x)\) is strictly increasing and \(p(0) = 1\), for every \(x &gt; 0\) we have \(p(x) &gt; p(0) = 1 &gt; 0\). Thus, \(p(x)\) has no positive real roots.<br/>2. Because \(p(x)\) is strictly increasing on \(\mathbb{R}\), it can cross the \(x\)-axis at most once, so it cannot have two or more (or infinitely many) real roots.<br/>3. Because \(p'(x) &gt; 0\) on \(\mathbb{R}\), \(p(x)\) is non-constant and its degree must be odd (at least \(1\)), so \(\lim_{x \to -\infty} p(x) = -\infty\). By the Intermediate Value Theorem, \(p(x)\) has a negative real root (e.g., \(p(x) = x + 1\) has root \(x = -1\)).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(p(x)\) has no positive real root, at most one real root in total, and may have a negative real root.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(p(x)\) has at least two real roots</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(p(x)\) has only one positive real root</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p(x)\) may have negative real root</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(p(x)\) has infinitely many real roots</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q72 - Height of rising balloon when dropped stone hits ground</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From a balloon rising vertically with uniform velocity \(v\text{ ft/sec}\) a piece of stone is let go. The height of the balloon above the ground when the stone reaches the ground after \(4\text{ sec}\) is \([g = 32\text{ ft/sec}^2]\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A balloon rises vertically with constant velocity \(v\text{ ft/sec}\). A stone is released from it and reaches the ground after \(t = 4\text{ sec}\), with acceleration due to gravity \(g = 32\text{ ft/sec}^2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the upward direction as positive. At the instant of release (\(t = 0\)), let the height of the balloon above the ground be \(h_0\); the stone's initial velocity equals the balloon's upward velocity \(v\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For uniformly accelerated vertical motion, displacement is \(s = ut + \frac{1}{2}at^2\), where \(u = v\) and \(a = -g = -32\text{ ft/sec}^2\). For uniform motion of the balloon, displacement is \(s_{\text{balloon}} = vt\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>When the stone reaches the ground at \(t = 4\text{ sec}\), its displacement from the point of release is \(-h_0\):<br/>\(-h_0 = v(4) - \frac{1}{2}(32)(4^2)\)<br/>\(-h_0 = 4v - 16(16) = 4v - 256\)<br/>\(h_0 = 256 - 4v\).<br/>During these \(4\text{ sec}\), the balloon rises an additional distance of \(4v\).<br/>Therefore, the height \(H\) of the balloon above the ground at \(t = 4\text{ sec}\) is:<br/>\(H = h_0 + 4v = (256 - 4v) + 4v = 256\text{ ft}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Relative to the balloon, the stone accelerates downward at \(g = 32\text{ ft/sec}^2\) from rest, so the distance between the balloon and the ground equals \(\frac{1}{2}gt^2 = \frac{1}{2}(32)(4^2) = 256\text{ ft}\). Thus, the height of the balloon is \(256\text{ ft}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(220\text{ ft}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(240\text{ ft}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(256\text{ ft}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(260\text{ ft}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q73 - Existence of positive and negative roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x^2 + x \sin x - \cos x\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the continuous function \(f(x) = x^2 + x\sin x - \cos x\) for \(x \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(f(x)\) is continuous everywhere on \(\mathbb{R}\) and is an even function since \(f(-x) = (-x)^2 + (-x)\sin(-x) - \cos(-x) = x^2 + x\sin x - \cos x = f(x)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Intermediate Value Theorem, if a continuous function \(f\) takes opposite signs at two points \(a\) and \(b\), then \(f(x) = 0\) has at least one root in \((a, b)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(f(x)\) at \(x = 0\):<br/>\(f(0) = 0^2 + 0 \cdot \sin 0 - \cos 0 = -1 &lt; 0\).<br/>Evaluating \(f(x)\) at \(x = \pi\):<br/>\(f(\pi) = \pi^2 + \pi\sin\pi - \cos\pi = \pi^2 + 0 - (-1) = \pi^2 + 1 &gt; 0\).<br/>Since \(f(0) &lt; 0\) and \(f(\pi) &gt; 0\), by the Intermediate Value Theorem there exists at least one root \(c \in (0, \pi)\), so \(f(x) = 0\) has at least one positive root.<br/>Because \(f(x)\) is even, \(f(-c) = f(c) = 0\), where \(-c \in (-\pi, 0)\), so \(f(x) = 0\) also has at least one negative root.<br/>Consequently, \(f(x) = 0\) has at least one real root (in fact, at least two).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f(x) = 0\) has at least one real root, at least one positive root, and at least one negative root.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x) = 0\) has at least one real root</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x) = 0\) has no real root</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x) = 0\) has at least one positive root</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x) = 0\) has at least one negative root</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q74 - Principal argument of product and quotient</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z_1\) and \(z_2\) be two non-zero complex numbers. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(z_1\) and \(z_2\) are two arbitrary non-zero complex numbers, and we examine the principal value of the argument, \(\text{Arg}(z) \in (-\pi, \pi]\), for \(z_1 z_2\) and \(z_1 / z_2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal value of \(\arg z\) is restricted to \((-\pi, \pi]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In general, \(\text{Arg}(z_1 z_2) = \text{Arg}(z_1) + \text{Arg}(z_2) + 2k\pi\) and \(\text{Arg}(z_1 / z_2) = \text{Arg}(z_1) - \text{Arg}(z_2) + 2m\pi\), where \(k, m \in \{-1, 0, 1\}\) are chosen so that the result lies in \((-\pi, \pi]\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Testing multiplication with \(z_1 = -1 + i\) and \(z_2 = -1 + i\):<br/>\(\text{Arg}(z_1) = \frac{3\pi}{4}\) and \(\text{Arg}(z_2) = \frac{3\pi}{4}\), so \(\text{Arg}(z_1) + \text{Arg}(z_2) = \frac{3\pi}{2} \notin (-\pi, \pi]\).<br/>Meanwhile, \(z_1 z_2 = (-1 + i)^2 = -2i\), so \(\text{Arg}(z_1 z_2) = -\frac{\pi}{2}\).<br/>Thus, the principal value of \(\arg(z_1 z_2)\) may not be equal to \(\text{Arg}(z_1) + \text{Arg}(z_2)\).<br/>2. Testing division with \(z_1 = -1 + i\) and \(z_2 = -1 - i\):<br/>\(\text{Arg}(z_1) = \frac{3\pi}{4}\) and \(\text{Arg}(z_2) = -\frac{3\pi}{4}\), so \(\text{Arg}(z_1) - \text{Arg}(z_2) = \frac{3\pi}{2} \notin (-\pi, \pi]\).<br/>Meanwhile, \(\frac{z_1}{z_2} = \frac{-1 + i}{-1 - i} = -i\), so \(\text{Arg}(z_1 / z_2) = -\frac{\pi}{2}\).<br/>Thus, the principal value of \(\arg(z_1 / z_2)\) may not be equal to \(\text{Arg}(z_1) - \text{Arg}(z_2)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, both \(\text{Arg}(z_1 z_2) \neq \text{Arg}(z_1) + \text{Arg}(z_2)\) and \(\text{Arg}(z_1 / z_2) \neq \text{Arg}(z_1) - \text{Arg}(z_2)\) can occur when the sum or difference falls outside \((-\pi, \pi]\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Principal value of \(\arg(z_1 z_2)\) may not be equal to Principal value of \(\arg z_1 + \text{Principal value of } \arg z_2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Principal value of \(\arg(z_1 z_2) = \text{Principal value of } \arg z_1 + \text{Principal value of } \arg z_2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Principal value of \(\arg(z_1/z_2) = \text{Principal value of } \arg z_1 - \text{Principal value of } \arg z_2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Principal value of \(\arg(z_1/z_2)\) may not be \(\arg z_1 - \arg z_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q75 - Evaluation of trigonometric determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\Delta = \begin{vmatrix} \sin\theta\cos\phi &amp; \sin\theta\sin\phi &amp; \cos\theta \\ \cos\theta\cos\phi &amp; \cos\theta\sin\phi &amp; -\sin\theta \\ -\sin\theta\sin\phi &amp; \sin\theta\cos\phi &amp; 0 \end{vmatrix}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) determinant \(\Delta = \begin{vmatrix} \sin\theta\cos\phi &amp; \sin\theta\sin\phi &amp; \cos\theta \\ \cos\theta\cos\phi &amp; \cos\theta\sin\phi &amp; -\sin\theta \\ -\sin\theta\sin\phi &amp; \sin\theta\cos\phi &amp; 0 \end{vmatrix}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\theta\) and \(\phi\) are real variables.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Expand the determinant along the third column, and use the Pythagorean identity \(\cos^2\alpha + \sin^2\alpha = 1\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(\Delta\) along the third column:<br/>\(\Delta = \cos\theta\left(\cos\theta\sin\theta\cos^2\phi + \cos\theta\sin\theta\sin^2\phi\right) - (-\sin\theta)\left(\sin^2\theta\cos^2\phi + \sin^2\theta\sin^2\phi\right)\)<br/>Factoring \(\cos^2\phi + \sin^2\phi = 1\) in each term:<br/>\(\Delta = \cos^2\theta\sin\theta(1) + \sin^3\theta(1) = \sin\theta\left(\cos^2\theta + \sin^2\theta\right) = \sin\theta\).<br/>Analyzing \(\Delta = \sin\theta\):<br/>1. \(\Delta\) depends on \(\theta\) and is not a constant.<br/>2. \(\Delta\) does not contain \(\phi\), so \(\Delta\) is independent of \(\phi\).<br/>3. Differentiating with respect to \(\theta\): \(\frac{d\Delta}{d\theta} = \cos\theta\), so \(\left(\frac{d\Delta}{d\theta}\right)_{\theta = \frac{\pi}{2}} = \cos\frac{\pi}{2} = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = 0\), \(\Delta = 0\), and at \(\theta = \frac{\pi}{2}\), \(\Delta = 1\), confirming \(\Delta\) depends on \(\theta\) and is independent of \(\phi\), with \(\left(\frac{d\Delta}{d\theta}\right)_{\theta = \frac{\pi}{2}} = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\Delta\) is independent of \(\theta\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\Delta\) is independent of \(\phi\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\Delta\) is a constant</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(\frac{d\Delta}{d\theta}\right)_{\theta=\frac{\pi}{2}} = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

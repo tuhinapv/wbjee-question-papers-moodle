@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q01 - Parallel translation of axes for conic equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Transforming to parallel axes through a point \((p, q)\), the equation \(2x^2 + 3xy + 4y^2 + x + 18y + 25 = 0\) becomes \(2x^2 + 3xy + 4y^2 = 1\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The original second-degree equation in \(x\) and \(y\) is \(2x^2 + 3xy + 4y^2 + x + 18y + 25 = 0\). The axes are shifted parallel to themselves to a new origin at \((p, q)\), and the transformed equation in the new coordinates (still written as \(x, y\)) becomes \(2x^2 + 3xy + 4y^2 = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \((X, Y)\) denote the coordinates of a point with respect to the new parallel axes with origin at \((p, q)\). Under a pure translation of axes, the old coordinates \((x, y)\) are related to \((X, Y)\) by \(x = X + p\) and \(y = Y + q\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Substituting \(x = X + p\) and \(y = Y + q\) into the given equation \(f(x, y) = 0\) must eliminate the first-degree terms in \(X\) and \(Y\) and yield a constant term equal to \(-1\) on the left-hand side. Setting the coefficients of \(X\) and \(Y\) to zero gives a system of two linear equations in \(p\) and \(q\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = X + p\) and \(y = Y + q\) into \(2x^2 + 3xy + 4y^2 + x + 18y + 25 = 0\):<br/>\[2(X + p)^2 + 3(X + p)(Y + q) + 4(Y + q)^2 + (X + p) + 18(Y + q) + 25 = 0\]<br/>Expanding and collecting like terms:<br/>\[2X^2 + 3XY + 4Y^2 + (4p + 3q + 1)X + (3p + 8q + 18)Y + (2p^2 + 3pq + 4q^2 + p + 18q + 25) = 0\]<br/>Since the transformed equation has no linear terms in \(X\) or \(Y\), their coefficients must vanish:<br/>\[4p + 3q + 1 = 0 \implies 4p + 3q = -1\]<br/>\[3p + 8q + 18 = 0 \implies 3p + 8q = -18\]<br/>Multiply the first equation by \(3\) and the second equation by \(4\):<br/>\[12p + 9q = -3\]<br/>\[12p + 32q = -72\]<br/>Subtracting the first from the second:<br/>\[23q = -69 \implies q = -3\]<br/>Substitute \(q = -3\) into \(4p + 3q = -1\):<br/>\[4p + 3(-3) = -1 \implies 4p - 9 = -1 \implies 4p = 8 \implies p = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Verify the constant term with \(p = 2\) and \(q = -3\):<br/>\[2(2)^2 + 3(2)(-3) + 4(-3)^2 + 2 + 18(-3) + 25 = 8 - 18 + 36 + 2 - 54 + 25 = -1\]<br/>This gives \(2X^2 + 3XY + 4Y^2 - 1 = 0\), or \(2X^2 + 3XY + 4Y^2 = 1\), matching the given transformed equation. Therefore, \(p = 2\) and \(q = -3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = -2, q = 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p = 2, q = -3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = 3, q = -4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = -4, q = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q02 - Locus of third vertex of a triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A(2, -3)\) and \(B(-2, 1)\) be two angular points of \(\triangle ABC\). If the centroid of the triangle moves on the line \(2x + 3y = 1\), then the locus of the angular point \(C\) is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two vertices of \(\triangle ABC\) are \(A(2, -3)\) and \(B(-2, 1)\). The centroid \(G\) of \(\triangle ABC\) lies on the straight line \(2x + 3y = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the coordinates of the variable third vertex \(C\) be \((h, k)\) in the standard Cartesian plane.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The centroid \(G(x_G, y_G)\) of a triangle with vertices \((x_1, y_1)\), \((x_2, y_2)\), and \((x_3, y_3)\) is given by:<br/>\[x_G = \frac{x_1 + x_2 + x_3}{3}, \quad y_G = \frac{y_1 + y_2 + y_3}{3}\]<br/>Since \(G\) lies on the line \(2x + 3y = 1\), its coordinates must satisfy this equation.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using the coordinates of \(A(2, -3)\), \(B(-2, 1)\), and \(C(h, k)\), the coordinates of the centroid \(G\) are:<br/>\[x_G = \frac{2 + (-2) + h}{3} = \frac{h}{3}\]<br/>\[y_G = \frac{-3 + 1 + k}{3} = \frac{k - 2}{3}\]<br/>Substitute \((x_G, y_G)\) into the line equation \(2x + 3y = 1\):<br/>\[2\left(\frac{h}{3}\right) + 3\left(\frac{k - 2}{3}\right) = 1\]<br/>\[\frac{2h}{3} + (k - 2) = 1\]<br/>Multiply both sides by \(3\):<br/>\[2h + 3k - 6 = 3\]<br/>\[2h + 3k = 9\]<br/>Replacing \((h, k)\) by \((x, y)\) gives the locus of \(C\):<br/>\[2x + 3y = 9\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(C = (0, 3)\), which satisfies \(2(0) + 3(3) = 9\), the centroid is \(\left(0, \frac{-3 + 1 + 3}{3}\right) = \left(0, \frac{1}{3}\right)\), and \(2(0) + 3\left(\frac{1}{3}\right) = 1\), which lies on the given line. Hence, the locus of the angular point \(C\) is \(2x + 3y = 9\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2x + 3y = 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2x - 3y = 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 2y = 5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x - 2y = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q03 - Circumcentre of triangle formed by reflections</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The point \(P(3, 6)\) is first reflected on the line \(y = x\) and then the image point \(Q\) is again reflected on the line \(y = -x\) to get the image point \(Q'\). Then the circumcentre of the \(\triangle PQQ'\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The initial point is \(P(3, 6)\). It is reflected across the line \(y = x\) to obtain \(Q\), and \(Q\) is then reflected across the line \(y = -x\) to obtain \(Q'\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We work in the standard two-dimensional Cartesian coordinate system.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The reflection of a point \((a, b)\) across the line \(y = x\) is \((b, a)\).<br/>2. The reflection of a point \((a, b)\) across the line \(y = -x\) is \((-b, -a)\).<br/>3. For a right-angled triangle, the circumcentre is the midpoint of the hypotenuse.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Reflecting \(P(3, 6)\) across \(y = x\) gives:<br/>\[Q = (6, 3)\]<br/>Reflecting \(Q(6, 3)\) across \(y = -x\) gives:<br/>\[Q' = (-3, -6)\]<br/>Now find the slopes of \(PQ\) and \(QQ'\):<br/>\[m_{PQ} = \frac{3 - 6}{6 - 3} = \frac{-3}{3} = -1\]<br/>\[m_{QQ'} = \frac{-6 - 3}{-3 - 6} = \frac{-9}{-9} = 1\]<br/>Since \(m_{PQ} \cdot m_{QQ'} = (-1)(1) = -1\), the segments \(PQ\) and \(QQ'\) are perpendicular, meaning \(\angle PQQ' = 90^\circ\).<br/>Therefore, \(PQ'\) is the hypotenuse of the right-angled triangle \(\triangle PQQ'\). The circumcentre is the midpoint of \(PQ'\):<br\[\left(\frac{3 + (-3)}{2}, \frac{6 + (-6)}{2}\right) = (0, 0)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The squared distances from \((0, 0)\) to each vertex are \(OP^2 = 3^2 + 6^2 = 45\), \(OQ^2 = 6^2 + 3^2 = 45\), and \(OQ'^2 = (-3)^2 + (-6)^2 = 45\). Since \((0, 0)\) is equidistant from \(P\), \(Q\), and \(Q'\), the circumcentre of \(\triangle PQQ'\) is \((0, 0)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((6, 3)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((6, -3)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((3, -6)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((0, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q04 - Perpendicular distances from angle bisector line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(d_1\) and \(d_2\) be the lengths of the perpendiculars drawn from any point of the line \(7x - 9y + 10 = 0\) upon the lines \(3x + 4y = 5\) and \(12x + 5y = 7\) respectively. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point lies on the line \(L: 7x - 9y + 10 = 0\). From this point, perpendiculars of lengths \(d_1\) and \(d_2\) are drawn to the lines \(L_1: 3x + 4y - 5 = 0\) and \(L_2: 12x + 5y - 7 = 0\), respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Perpendicular distances \(d_1\) and \(d_2\) are non-negative quantities.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equations of the angle bisectors of two intersecting lines \(a_1 x + b_1 y + c_1 = 0\) and \(a_2 x + b_2 y + c_2 = 0\) are given by:<br/>\[\frac{a_1 x + b_1 y + c_1}{\sqrt{a_1^2 + b_1^2}} = \pm \frac{a_2 x + b_2 y + c_2}{\sqrt{a_2^2 + b_2^2}}\]<br/>Any point on an angle bisector is equidistant from both lines.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the angle bisectors of \(3x + 4y - 5 = 0\) and \(12x + 5y - 7 = 0\):<br/>\[\frac{3x + 4y - 5}{\sqrt{3^2 + 4^2}} = \pm \frac{12x + 5y - 7}{\sqrt{12^2 + 5^2}}\]<br/>\[\frac{3x + 4y - 5}{5} = \pm \frac{12x + 5y - 7}{13}\]<br/>Cross-multiplying:<br/>\[13(3x + 4y - 5) = \pm 5(12x + 5y - 7)\]<br/>Taking the positive sign:<br/>\[39x + 52y - 65 = 60x + 25y - 35\]<br/>\[21x - 27y + 30 = 0\]<br/>Dividing the entire equation by \(3\):<br/>\[7x - 9y + 10 = 0\]<br/>This is precisely the given line \(L\). Since \(L\) is an angle bisector of \(L_1\) and \(L_2\), every point on \(L\) is equidistant from \(L_1\) and \(L_2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Test with a specific point on \(7x - 9y + 10 = 0\), such as \(x = 5, y = 5\) (since \(35 - 45 + 10 = 0\)):<br/>\[d_1 = \frac{|3(5) + 4(5) - 5|}{5} = \frac{30}{5} = 6, \quad d_2 = \frac{|12(5) + 5(5) - 7|}{13} = \frac{78}{13} = 6\]<br/>Thus, \(d_1 = d_2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(d_1 &gt; d_2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(d_1 = d_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(d_1 &lt; d_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(d_1 = 2d_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q05 - Angle subtended by common chord at origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The common chord of the circles \(x^2 + y^2 - 4x - 4y = 0\) and \(2x^2 + 2y^2 = 32\) subtends at the origin an angle equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equations of the two circles are \(x^2 + y^2 - 4x - 4y = 0\) and \(2x^2 + 2y^2 = 32\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both circles are written in standard form with the coefficient of \(x^2\) and \(y^2\) equal to \(1\) before subtracting to find the common chord.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For two intersecting circles \(S_1 = 0\) and \(S_2 = 0\) (with unit coefficients for \(x^2\) and \(y^2\)), the common chord is \(S_1 - S_2 = 0\).<br/>2. Homogenizing the equation of a curve using a line \(lx + my = n\) gives the pair of straight lines joining the origin to the points of intersection. Two lines \(ax^2 + 2hxy + by^2 = 0\) are perpendicular if \(a + b = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the second circle as:<br/>\[S_2: x^2 + y^2 - 16 = 0\]<br/>The first circle is:<br/>\[S_1: x^2 + y^2 - 4x - 4y = 0\]<br/>The equation of the common chord \(S_1 - S_2 = 0\) is:<br/>\[-4x - 4y + 16 = 0 \implies x + y = 4\]<br/>To find the pair of lines joining the origin to the intersection points of the common chord and the circle \(x^2 + y^2 = 16\), homogenize \(x^2 + y^2 = 16\) using \(\frac{x + y}{4} = 1\):<br/>\[x^2 + y^2 = 16\left(\frac{x + y}{4}\right)^2\]<br/>\[x^2 + y^2 = (x + y)^2 = x^2 + 2xy + y^2\]<br/>\[2xy = 0 \implies xy = 0\]<br/>The lines are \(x = 0\) and \(y = 0\), which are the coordinate axes.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Directly solving \(x + y = 4\) with \(x^2 + y^2 = 16\) gives the intersection points \((4, 0)\) and \((0, 4)\). The vectors from the origin to \((4, 0)\) and \((0, 4)\) are orthogonal, so the angle subtended at the origin is \(\frac{\pi}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q06 - Locus of midpoints of chords of circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The locus of the mid-points of the chords of the circle \(x^2 + y^2 + 2x - 2y - 2 = 0\) which make an angle of \(90^\circ\) at the centre is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circle is \(x^2 + y^2 + 2x - 2y - 2 = 0\). Each chord subtends a right angle (\(90^\circ\)) at the centre of the circle.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C\) be the centre of the circle, \(R\) be its radius, and \(M(h, k)\) be the mid-point of a chord \(AB\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For a circle \(x^2 + y^2 + 2gx + 2fy + c = 0\), the centre is \((-g, -f)\) and the radius is \(R = \sqrt{g^2 + f^2 - c}\).<br/>2. The line joining the centre \(C\) to the mid-point \(M\) of a chord \(AB\) is perpendicular to \(AB\) and bisects \(\angle ACB\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(x^2 + y^2 + 2x - 2y - 2 = 0\), we have \(g = 1\), \(f = -1\), and \(c = -2\).<br/>Centre: \(C = (-1, 1)\).<br/>Radius: \(R = \sqrt{1^2 + (-1)^2 - (-2)} = \sqrt{1 + 1 + 2} = 2\).<br/>Since \(\angle ACB = 90^\circ\) and \(CM\) bisects \(\angle ACB\), we have \(\angle ACM = 45^\circ\) in the right-angled triangle \(\triangle CMA\) (where \(\angle CMA = 90^\circ\)).<br/>Therefore, the distance \(CM\) is:<br/>\[CM = CA \cos 45^\circ = R \cos 45^\circ = 2 \cdot \frac{1}{\sqrt{2}} = \sqrt{2}\]<br/>Using the distance formula between \(C(-1, 1)\) and \(M(h, k)\):<br/>\[(h + 1)^2 + (k - 1)^2 = (\sqrt{2})^2 = 2\]<br/>Expanding:<br/>\[h^2 + 2h + 1 + k^2 - 2k + 1 = 2 \implies h^2 + k^2 + 2h - 2k = 0\]<br/>Replacing \((h, k)\) with \((x, y)\), the locus is:<br/>\[x^2 + y^2 + 2x - 2y = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The locus is a circle concentric with the given circle of radius \(2\), having radius \(\sqrt{2} = \frac{R}{\sqrt{2}}\), which matches the geometry of chords subtending \(90^\circ\) at the centre. Thus, the locus is \(x^2 + y^2 + 2x - 2y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 2x - 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 2x + 2y = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 2x - 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 2x - 2y - 1 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q07 - Area of rectangle from hyperbola focus</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be the foot of the perpendicular from focus \(S\) of hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) on the line \(bx - ay = 0\) and let \(C\) be the centre of the hyperbola. Then the area of the rectangle whose sides are equal to that of \(SP\) and \(CP\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The hyperbola is \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) with centre \(C(0, 0)\) and focus \(S\). The point \(P\) is the foot of the perpendicular from \(S\) onto the asymptote \(bx - ay = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take \(a &gt; 0\), \(b &gt; 0\), and let \(S = (ae, 0)\) be the focus, where \(e &gt; 1\) is the eccentricity of the hyperbola. (Choosing \((-ae, 0)\) gives identical lengths \(SP\) and \(CP\) by symmetry.)</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), the eccentricity satisfies \(b^2 = a^2(e^2 - 1)\), or \(a^2 + b^2 = a^2 e^2\).<br/>2. The perpendicular distance from \((x_0, y_0)\) to \(Ax + By + C_0 = 0\) is \(\frac{|Ax_0 + By_0 + C_0|}{\sqrt{A^2 + B^2}}\).<br/>3. Since \(\angle CPS = 90^\circ\), the Pythagorean theorem applies to \(\triangle CPS\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The length \(SP\) is the perpendicular distance from \(S(ae, 0)\) to \(bx - ay = 0\):<br/>\[SP = \frac{|b(ae) - a(0)|}{\sqrt{b^2 + (-a)^2}} = \frac{abe}{\sqrt{a^2 + b^2}}\]<br/>Since \(a^2 + b^2 = a^2 e^2\), we have \(\sqrt{a^2 + b^2} = ae\). Substituting this in:<br/>\[SP = \frac{abe}{ae} = b\]<br/>In the right-angled triangle \(\triangle CPS\), \(CS = ae\). By the Pythagorean theorem:<br/>\[CP^2 + SP^2 = CS^2\]<br/>\[CP^2 + b^2 = a^2 e^2 = a^2 + b^2\]<br/>\[CP^2 = a^2 \implies CP = a\]<br/>The area of the rectangle with sides \(SP\) and \(CP\) is:<br/>\[\text{Area} = SP \cdot CP = b \cdot a = ab\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The result \(ab\) has dimensions of area (\(\text{length}^2\)) and is independent of \(e\). Thus, the required area of the rectangle is \(ab\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2ab\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(ab\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{(a^2 + b^2)}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{a}{b}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q08 - Eccentricity of ellipse with right angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(B\) is an extremity of the minor axis of an ellipse whose foci are \(S\) and \(S'\). If \(\angle SBS'\) is a right angle, then the eccentricity of the ellipse is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(B\) is an endpoint of the minor axis of an ellipse with foci \(S\) and \(S'\), and \(\angle SBS' = 90^\circ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the ellipse be in standard form \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a &gt; b &gt; 0\) and eccentricity \(0 &lt; e &lt; 1\). Then \(B = (0, b)\), \(S = (ae, 0)\), and \(S' = (-ae, 0)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For any point \(P\) on an ellipse, \(PS + PS' = 2a\).<br/>2. For an ellipse, \(b^2 = a^2(1 - e^2)\), and the distance between the foci is \(SS' = 2ae\).<br/>3. In a right-angled triangle \(\triangle SBS'\), \(BS^2 + BS'^2 = SS'^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>By symmetry, \(BS = BS'\). Since \(B\) lies on the ellipse, \(BS + BS' = 2a\), which gives \(BS = BS' = a\).<br/>Applying the Pythagorean theorem to the right-angled triangle \(\triangle SBS'\):<br/>\[BS^2 + BS'^2 = SS'^2\]<br/>\[a^2 + a^2 = (2ae)^2\]<br/>\[2a^2 = 4a^2 e^2\]<br/>Dividing both sides by \(4a^2\) (since \(a &gt; 0\)):<br/>\[e^2 = \frac{1}{2} \implies e = \frac{1}{\sqrt{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; \frac{1}{\sqrt{2}} &lt; 1\), this is a valid eccentricity for an ellipse. Checking with slopes: \(m_{BS} \cdot m_{BS'} = \left(\frac{-b}{ae}\right)\left(\frac{b}{ae}\right) = -\frac{b^2}{a^2 e^2} = -\frac{a^2(1 - e^2)}{a^2 e^2} = -1\), which gives \(1 - e^2 = e^2 \implies e = \frac{1}{\sqrt{2}}\). Hence, the eccentricity of the ellipse is \(\frac{1}{\sqrt{2}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

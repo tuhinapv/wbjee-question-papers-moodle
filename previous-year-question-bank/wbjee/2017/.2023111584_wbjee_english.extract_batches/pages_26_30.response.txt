@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q64 - Power of upper triangular unit matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\). Then for positive integer \(n\), \(A^n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) matrix \(A = \begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) and a positive integer \(n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Decompose \(A = I + N\), where \(I\) is the \(3 \times 3\) identity matrix and \(N = \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\) is strictly upper triangular.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(I\) and \(N\) commute (\(IN = NI\)), the binomial theorem applies to \((I + N)^n\):<br/>\[(I + N)^n = I + \binom{n}{1}N + \binom{n}{2}N^2 + \binom{n}{3}N^3 + \dots\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the powers of \(N\):<br/>\[N^2 = \begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix} = \begin{pmatrix} 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\]<br/>\[N^3 = N^2 \cdot N = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\]<br/>Thus \(N^k = O\) for all \(k \ge 3\). Substituting into the binomial expansion:<br/>\[A^n = I + nN + \frac{n(n - 1)}{2}N^2\]<br/>\[A^n = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} + \begin{pmatrix} 0 &amp; n &amp; n \\ 0 &amp; 0 &amp; n \\ 0 &amp; 0 &amp; 0 \end{pmatrix} + \begin{pmatrix} 0 &amp; 0 &amp; \frac{n(n - 1)}{2} \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\]<br/>Adding the \((1, 3)\)-entries gives \(n + \frac{n(n - 1)}{2} = \frac{n(n + 1)}{2}\), so:<br/>\[A^n = \begin{pmatrix} 1 &amp; n &amp; n\left(\frac{n + 1}{2}\right) \\ 0 &amp; 1 &amp; n \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), the formula gives \(A^1 = A\); for \(n = 2\), the \((1, 3)\)-entry is \(2\left(\frac{3}{2}\right) = 3\), matching direct multiplication \(A^2 = \begin{pmatrix} 1 &amp; 2 &amp; 3 \\ 0 &amp; 1 &amp; 2 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\). Therefore, \(A^n = \begin{pmatrix} 1 &amp; n &amp; n\left(\frac{n + 1}{2}\right) \\ 0 &amp; 1 &amp; n \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 &amp; n &amp; n^2 \\ 0 &amp; n^2 &amp; n \\ 0 &amp; 0 &amp; n \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 &amp; n &amp; n\left(\frac{n + 1}{2}\right) \\ 0 &amp; 1 &amp; n \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 &amp; n^2 &amp; n \\ 0 &amp; n &amp; n^2 \\ 0 &amp; 0 &amp; n^2 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 &amp; n &amp; 2n - 1 \\ 0 &amp; \frac{n + 1}{2} &amp; n^2 \\ 0 &amp; 0 &amp; \frac{n + 1}{2} \end{pmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q65 - Parity of exponent in vanishing determinant sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c\) be such that \(b(a + c) \neq 0\).<br/>If \(\begin{vmatrix} a &amp; a + 1 &amp; a - 1 \\ -b &amp; b + 1 &amp; b - 1 \\ c &amp; c - 1 &amp; c + 1 \end{vmatrix} + \begin{vmatrix} a + 1 &amp; b + 1 &amp; c - 1 \\ a - 1 &amp; b - 1 &amp; c + 1 \\ (-1)^{n + 2}a &amp; (-1)^{n + 1}b &amp; (-1)^n c \end{vmatrix} = 0\), then the value of \(n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(b(a + c) \neq 0\) and the determinant equation \(\Delta_1 + \Delta_2 = 0\), where:<br/>\[\Delta_1 = \begin{vmatrix} a &amp; a + 1 &amp; a - 1 \\ -b &amp; b + 1 &amp; b - 1 \\ c &amp; c - 1 &amp; c + 1 \end{vmatrix}, \quad \Delta_2 = \begin{vmatrix} a + 1 &amp; b + 1 &amp; c - 1 \\ a - 1 &amp; b - 1 &amp; c + 1 \\ (-1)^{n + 2}a &amp; (-1)^{n + 1}b &amp; (-1)^n c \end{vmatrix}\]</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n\) is an integer so that \((-1)^n\) is well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Taking the transpose of a determinant leaves its value unchanged: \(\det(M^T) = \det(M)\).<br/>2. Swapping two columns multiplies the determinant by \(-1\).<br/>3. Factoring a scalar \(k\) out of a single column multiplies the determinant by \(k\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Take the transpose of \(\Delta_2\):<br/>\[\Delta_2 = \begin{vmatrix} a + 1 &amp; a - 1 &amp; (-1)^{n + 2}a \\ b + 1 &amp; b - 1 &amp; (-1)^{n + 1}b \\ c - 1 &amp; c + 1 &amp; (-1)^n c \end{vmatrix}\]<br/>Note that \((-1)^{n + 2} = (-1)^n\) and \((-1)^{n + 1} = -(-1)^n\). Factoring \((-1)^n\) out of the third column:<br/>\[\Delta_2 = (-1)^n \begin{vmatrix} a + 1 &amp; a - 1 &amp; a \\ b + 1 &amp; b - 1 &amp; -b \\ c - 1 &amp; c + 1 &amp; c \end{vmatrix}\]<br/>Perform two column swaps (\(C_2 \leftrightarrow C_3\), then \(C_1 \leftrightarrow C_2\)) to move the third column to the first position; two swaps multiply the determinant by \((-1)^2 = 1\):<br/>\[\Delta_2 = (-1)^n \begin{vmatrix} a &amp; a + 1 &amp; a - 1 \\ -b &amp; b + 1 &amp; b - 1 \\ c &amp; c - 1 &amp; c + 1 \end{vmatrix} = (-1)^n \Delta_1\]<br/>Thus, the given equation becomes:<br/>\[\Delta_1 + (-1)^n \Delta_1 = 0 \implies \big(1 + (-1)^n\big)\Delta_1 = 0\]<br/>Evaluate \(\Delta_1\) by applying \(C_2 \to C_2 - C_1\) and \(C_3 \to C_3 - C_1\) (or expanding):<br/>\[\Delta_1 = \begin{vmatrix} a &amp; 1 &amp; -1 \\ -b &amp; 2b + 1 &amp; 2b - 1 \\ c &amp; -1 &amp; 1 \end{vmatrix} = 4b(a + c) \neq 0\]<br/>Since \(\Delta_1 \neq 0\), we must have \(1 + (-1)^n = 0 \implies (-1)^n = -1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>\((-1)^n = -1\) holds if and only if \(n\) is an odd integer. Therefore, \(n\) can be any odd integer.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>any integer</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>zero</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>any even integer</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>any odd integer</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_MCQ_Q66 - Second derivative root via Rolle theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \to \mathbb{R}\) be twice continuously differentiable. Let \(f(0) = f(1) = f'(0) = 0\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) is twice continuously differentiable, and \(f(0) = f(1) = f'(0) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is twice continuously differentiable on \(\mathbb{R}\), both \(f\) and \(f'\) are continuous on every closed interval and differentiable on every open interval.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rolle's theorem: if a function \(g\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(g(a) = g(b)\), then there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply Rolle's theorem to \(f\) on the interval \([0, 1]\). Since \(f(0) = f(1) = 0\), there exists some \(a \in (0, 1)\) such that:<br/>\[f'(a) = 0\]<br/>Now apply Rolle's theorem to \(f'\) on the interval \([0, a]\). Since \(f'(0) = 0\) and \(f'(a) = 0\), there exists some \(c \in (0, a) \subset \mathbb{R}\) such that:<br/>\[f''(c) = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Consider the example \(f(x) = x^2(x - 1) = x^3 - x^2\), which satisfies \(f(0) = f(1) = f'(0) = 0\). Its second derivative is \(f''(x) = 6x - 2\), which vanishes at \(c = \frac{1}{3} \neq 0\), and \(f'(x) = 3x^2 - 2x\) is not positive for all \(x\). Thus, the only statement guaranteed to hold is that \(f''(c) = 0\) for some \(c \in \mathbb{R}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f''(x) \neq 0\) for all \(x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f''(c) = 0\) for some \(c \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f''(x) \neq 0\) if \(x \neq 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f'(x) &gt; 0\) for all \(x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_MCQ_Q67 - Values of exponent for additive derivative</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = x^n\), \(n\) being a non-negative integer, then the values of \(n\) for which \(f'(\alpha + \beta) = f'(\alpha) + f'(\beta)\) for all \(\alpha, \beta &gt; 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = x^n\), where \(n\) is a non-negative integer (\(n \in \{0, 1, 2, \dots\}\)), and \(f'(\alpha + \beta) = f'(\alpha) + f'(\beta)\) holds for all \(\alpha, \beta &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Examine \(n = 0\) separately from \(n \ge 1\) because \(f'(x) = 0\) identically when \(n = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Power rule for differentiation: \(\frac{d}{dx}(x^n) = n x^{n-1}\) for \(n \ge 1\), and \(\frac{d}{dx}(1) = 0\) for \(n = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(n = 0\).<br/>Then \(f(x) = 1\), so \(f'(x) = 0\) for all \(x\). Thus \(f'(\alpha + \beta) = 0 = 0 + 0 = f'(\alpha) + f'(\beta)\), which holds for all \(\alpha, \beta &gt; 0\). So \(n = 0\) is valid.<br/>Case 2: \(n \ge 1\).<br/>Then \(f'(x) = n x^{n - 1}\). The condition becomes:<br/>\[n(\alpha + \beta)^{n - 1} = n\alpha^{n - 1} + n\beta^{n - 1}\]<br/>Dividing by \(n \neq 0\):<br/>\[(\alpha + \beta)^{n - 1} = \alpha^{n - 1} + \beta^{n - 1}\]<br/>- For \(n = 1\): \((\alpha + \beta)^0 = \alpha^0 + \beta^0 \implies 1 = 1 + 1 = 2\), which is false.<br/>- For \(n = 2\): \((\alpha + \beta)^1 = \alpha + \beta\), which holds for all \(\alpha, \beta &gt; 0\).<br/>- For \(n \ge 3\): by the binomial theorem, \((\alpha + \beta)^{n-1} &gt; \alpha^{n-1} + \beta^{n-1}\) for \(\alpha, \beta &gt; 0\), so no \(n \ge 3\) works.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the valid non-negative integer values of \(n\) are \(0\) and \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_MCQ_Q68 - Definite integral using reciprocal functional relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a non-constant continuous function for all \(x \ge 0\). Let \(f\) satisfy the relation \(f(x) f(a - x) = 1\) for some \(a \in \mathbb{R}^+\). Then \(I = \int_0^a \frac{dx}{1 + f(x)}\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is a non-constant continuous function on \([0, \infty)\) satisfying \(f(x) f(a - x) = 1\) for some \(a &gt; 0\), and \(I = \int_0^a \frac{dx}{1 + f(x)}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)f(a - x) = 1\) and \(f\) is continuous on \([0, a]\), \(f(x) \neq 0\) on \([0, a]\); moreover, \(f(a/2)^2 = 1\) and continuity imply \(f(x) &gt; 0\) on \([0, a]\) (or at least \(1 + f(x) \neq 0\) since \(f(x) = -1\) would make \(f(a-x) = -1\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>King's property of definite integrals: \(\int_0^a g(x) \, dx = \int_0^a g(a - x) \, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply \(\int_0^a g(x) \, dx = \int_0^a g(a - x) \, dx\) to \(I\):<br/>\[I = \int_0^a \frac{dx}{1 + f(a - x)}\]<br/>From \(f(x) f(a - x) = 1\), substitute \(f(a - x) = \frac{1}{f(x)}\):<br/>\[I = \int_0^a \frac{dx}{1 + \frac{1}{f(x)}} = \int_0^a \frac{f(x)}{1 + f(x)} \, dx\]<br/>Add the original expression for \(I\) and this transformed expression:<br/>\[2I = \int_0^a \frac{1}{1 + f(x)} \, dx + \int_0^a \frac{f(x)}{1 + f(x)} \, dx = \int_0^a \frac{1 + f(x)}{1 + f(x)} \, dx = \int_0^a 1 \, dx = a\]<br/>Dividing by \(2\):<br/>\[I = \frac{a}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(f(x) = e^{x - a/2}\) (which satisfies \(f(x)f(a - x) = 1\)) gives \(I = \frac{a}{2}\) regardless of \(f(a)\). Hence, \(I = \frac{a}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{a}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{a}{2}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(a)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_MCQ_Q69 - Sign of coefficients of tangent to hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the line \(ax + by + c = 0\), \(ab \neq 0\), is a tangent to the curve \(xy = 1 - 2x\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line \(ax + by + c = 0\) (with \(ab \neq 0\)) is tangent to the curve \(xy = 1 - 2x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a point \((x, y)\) on \(xy = 1 - 2x\), we must have \(x \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent to \(y = f(x)\) at a point is \(\frac{dy}{dx}\), which must equal the slope \(-\frac{a}{b}\) of the line \(ax + by + c = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the curve equation as:<br/>\[y = \frac{1}{x} - 2\]<br/>Differentiate with respect to \(x\):<br/>\[\frac{dy}{dx} = -\frac{1}{x^2}\]<br/>Since \(x \neq 0\) is real, \(x^2 &gt; 0\), so \(\frac{dy}{dx} = -\frac{1}{x^2} &lt; 0\) at every point on the curve.<br/>Equating the slope of the line \(-\frac{a}{b}\) to the slope of the tangent:<br/>\[-\frac{a}{b} = -\frac{1}{x^2} &lt; 0 \implies \frac{a}{b} &gt; 0\]<br/>For the quotient \(\frac{a}{b}\) to be positive, \(a\) and \(b\) must have the same sign: either both are positive (\(a &gt; 0, b &gt; 0\)) or both are negative (\(a &lt; 0, b &lt; 0\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(a &gt; 0, b &gt; 0\) and \(a &lt; 0, b &lt; 0\) give a negative slope \(-\frac{a}{b}\), matching \(\frac{dy}{dx} = -\frac{1}{x^2} &lt; 0\). Therefore, either \(a &gt; 0, b &gt; 0\) or \(a &lt; 0, b &lt; 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a &gt; 0, b &lt; 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a &gt; 0, b &gt; 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a &lt; 0, b &gt; 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a &lt; 0, b &lt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_MCQ_Q70 - Greatest separation between two moving particles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two particles move in the same straight line starting at the same moment from the same point in the same direction. The first moves with constant velocity \(u\) and the second starts from rest with constant acceleration \(f\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two particles start at \(t = 0\) from the origin \(x = 0\) in the same direction. Particle 1 moves with constant velocity \(u &gt; 0\), and Particle 2 starts from rest (\(v_2(0) = 0\)) with constant acceleration \(f &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the direction of motion as the positive \(x\)-axis. Initially, Particle 1 is ahead of Particle 2 until their velocities match, after which Particle 2 overtakes Particle 1.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Displacement with constant velocity: \(x_1(t) = ut\).<br/>2. Displacement from rest with constant acceleration: \(x_2(t) = \frac{1}{2}ft^2\).<br/>3. Maximum of \(S(t) = x_1(t) - x_2(t)\) occurs where \(S'(t) = 0\) and \(S''(t) &lt; 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The separation between the particles before they meet again is:<br/>\[S(t) = x_1(t) - x_2(t) = ut - \frac{1}{2}ft^2\]<br/>Differentiate \(S(t)\) with respect to \(t\):<br/>\[\frac{dS}{dt} = u - ft\]<br/>Setting \(\frac{dS}{dt} = 0\) gives:<br/>\[u - ft = 0 \implies t = \frac{u}{f}\]<br/>Since \(\frac{d^2S}{dt^2} = -f &lt; 0\), \(S(t)\) attains a maximum at \(t = \frac{u}{f}\).<br/>Substitute \(t = \frac{u}{f}\) into \(S(t)\) to find the greatest distance:<br/>\[S_{\max} = u\left(\frac{u}{f}\right) - \frac{1}{2}f\left(\frac{u}{f}\right)^2 = \frac{u^2}{f} - \frac{u^2}{2f} = \frac{u^2}{2f}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check units: \(\frac{u}{f}\) has units of time and \(\frac{u^2}{2f}\) has units of distance. Both statements—that they are at the greatest distance at time \(\frac{u}{f}\) from the start, and that their greatest distance is \(\frac{u^2}{2f}\)—are correct.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>they will be at the greatest distance at the end of time \(\frac{u}{2f}\) from the start</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>they will be at the greatest distance at the end of time \(\frac{u}{f}\) from the start</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>their greatest distance is \(\frac{u^2}{2f}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>their greatest distance is \(\frac{u^2}{f}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT3_MCQ_Q71 - Complex numbers satisfying modulus equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The complex number \(z\) satisfying the equation \(|z - i| = |z + 1| = 1\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The complex number \(z\) satisfies both \(|z - i| = 1\) and \(|z + 1| = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write \(z = x + iy\) with \(x, y \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(w = a + ib\), \(|w|^2 = a^2 + b^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(|z - i| = 1\):<br/>\[|x + i(y - 1)|^2 = 1 \implies x^2 + (y - 1)^2 = 1 \implies x^2 + y^2 - 2y = 0\]<br/>From \(|z + 1| = 1\):<br/>\[|(x + 1) + iy|^2 = 1 \implies (x + 1)^2 + y^2 = 1 \implies x^2 + y^2 + 2x = 0\]<br/>Subtract the first equation from the second:<br/>\[2x + 2y = 0 \implies y = -x\]<br/>Substitute \(y = -x\) into \(x^2 + y^2 + 2x = 0\):<br/>\[x^2 + (-x)^2 + 2x = 0 \implies 2x^2 + 2x = 0 \implies 2x(x + 1) = 0\]<br/>Thus \(x = 0\) or \(x = -1\).<br/>- When \(x = 0\), \(y = 0 \implies z = 0\).<br/>- When \(x = -1\), \(y = 1 \implies z = -1 + i\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check \(z = 0\): \(|0 - i| = 1\) and \(|0 + 1| = 1\).<br/>Check \(z = -1 + i\): \(|(-1 + i) - i| = |-1| = 1\) and \(|(-1 + i) + 1| = |i| = 1\).<br/>Both \(0\) and \(-1 +

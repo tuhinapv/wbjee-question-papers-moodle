@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q08 - Electric field at centre of clock</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Eleven equal point charges, all of them having a charge \(+Q\), are placed at all the hour positions of a circular clock of radius \(r\), except at the \(10\) hour position. What is the electric field strength at the centre of the clock?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Eleven identical point charges, each of charge \(+Q\), are placed at \(11\) of the \(12\) hour positions on a circle of radius \(r\). Only the \(10\) hour position is empty.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The electric field due to a positive point charge points radially away from the charge. The superposition principle applies to electric fields.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnitude of the electric field at distance \(r\) from a point charge \(+Q\) is:
+\[E = \frac{Q}{4\pi\epsilon_0 r^2}\]
+If \(12\) identical charges \(+Q\) were placed symmetrically at all \(12\) hour marks, the net electric field at the centre would be zero by symmetry.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(\vec{E}_{11}\) be the net electric field at the centre due to the \(11\) charges, and \(\vec{E}_{10}\) be the electric field that a single charge \(+Q\) at the \(10\) hour mark would produce at the centre. By symmetry of \(12\) equally spaced charges:
+\[\vec{E}_{11} + \vec{E}_{10} = \vec{0} \implies \vec{E}_{11} = -\vec{E}_{10}\]
+Since a positive charge \(+Q\) at the \(10\) hour mark produces a field of magnitude \(\frac{Q}{4\pi\epsilon_0 r^2}\) directed from the mark \(10\) towards the centre, the field \(-\vec{E}_{10}\) has the same magnitude \(\frac{Q}{4\pi\epsilon_0 r^2}\) and points in the opposite direction, namely from the centre towards the mark \(10\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The charge at the \(4\) hour mark (diametrically opposite to the \(10\) hour mark) is unbalanced, pushing the net field from the centre towards the mark \(10\). Therefore, the electric field strength at the centre of the clock is \(\frac{Q}{4\pi\epsilon_0 r^2}\) from the centre towards the mark \(10\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{Q}{4\pi\epsilon_0 r^2}\) from the centre towards the mark \(10\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{Q}{4\pi\epsilon_0 r^2}\) from the mark \(10\) towards the centre</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{Q}{4\pi\epsilon_0 r^2}\) from the centre towards the mark \(6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Zero</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q09 - Restoring force on displaced negative charge</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A negative charge is placed at the midpoint between two fixed equal positive charges, separated by a distance \(2d\). If the negative charge is given a small displacement \(x\) (\(x \ll d\)) perpendicular to the line joining the positive charges, how the force (\(F\)) developed on it will approximately depend on \(x\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two fixed equal positive charges \(+q\) are separated by a distance \(2d\). A negative charge \(-q_0\) is placed at the midpoint and displaced by a small distance \(x\) (\(x \ll d\)) along the perpendicular bisector of the line joining the two positive charges.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Place the positive charges at \((0, d)\) and \((0, -d)\), and the displaced negative charge at \((x, 0)\). Since \(x \ll d\), higher-order terms in \(x/d\) can be neglected.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Coulomb's law, the magnitude of the attractive electrostatic force exerted by each positive charge on the negative charge at distance \(r = \sqrt{d^2 + x^2}\) is:
+\[F_1 = \frac{1}{4\pi\epsilon_0}\frac{q q_0}{d^2 + x^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>By symmetry, the components of the two forces parallel to the line joining the positive charges (along the \(y\)-axis) are equal and opposite, so they cancel out. The components along the \(x\)-axis add up to give a restoring force directed towards the midpoint:
+\[F = 2 F_1 \cos\theta\]
+where \(\cos\theta = \frac{x}{\sqrt{d^2 + x^2}}\). Substituting \(F_1\) and \(\cos\theta\):
+\[F = 2 \left(\frac{1}{4\pi\epsilon_0}\frac{q q_0}{d^2 + x^2}\right) \frac{x}{\sqrt{d^2 + x^2}} = \frac{2 q q_0 x}{4\pi\epsilon_0 (d^2 + x^2)^{3/2}}\]
+Using the condition \(x \ll d\), we approximate \((d^2 + x^2)^{3/2} \approx d^3\):
+\[F \approx \left(\frac{2 q q_0}{4\pi\epsilon_0 d^3}\right) x\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For small displacements, the restoring force is linear in \(x\) (simple harmonic motion). Therefore, \(F \propto x\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(F \propto x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(F \propto \frac{1}{x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(F \propto x^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(F \propto \frac{1}{x^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q10 - Radius of circular path in magnetic field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>To which of the following quantities, the radius of the circular path of a charged particle moving at right angles to a uniform magnetic field is directly proportional?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A charged particle moving perpendicular to a uniform magnetic field experiences a magnetic Lorentz force that acts perpendicular to its velocity, providing the centripetal force for uniform circular motion.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Let a particle of mass \(m\) and charge \(q\) move with speed \(v\) perpendicular to a uniform magnetic field \(B\). Equating the magnetic force to the centripetal force:
+\[qvB = \frac{mv^2}{r}\]</p>
+<p><strong>Step 3: Application</strong><br/>Solving for the radius \(r\) of the circular path:
+\[r = \frac{mv}{qB} = \frac{p}{qB}\]
+where \(p = mv\) is the linear momentum of the particle. For a given charge \(q\) and magnetic field \(B\), \(r \propto p\). Note that \(r\) is inversely proportional to \(q\) and \(B\), and proportional to the square root of kinetic energy (\(\sqrt{2mK}\)).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The radius of the circular path is directly proportional to the momentum of the particle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>energy of the particle.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>magnetic field.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>charge of the particle.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>momentum of the particle.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q11 - Magnetic force on charge at wire centre</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An electric current '\(I\)' enters and leaves a uniform circular wire of radius \(r\) through diametrically opposite points. A particle carrying a charge \(q\) moves along the axis of the circular wire with speed \(v\). What is the magnetic force experienced by the particle when it passes through the centre of the circle?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The magnetic field at the centre of a current-carrying circular loop is the vector sum of the magnetic fields produced by its constituent arcs according to the Biot-Savart law, and the magnetic force on a moving charge is \(\vec{F} = q(\vec{v} \times \vec{B})\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Since the wire is uniform and the current \(I\) enters and leaves at diametrically opposite points, the two semicircular halves have equal electrical resistance. Therefore, the current \(I\) divides equally, with \(\frac{I}{2}\) flowing through each semicircle.</p>
+<p><strong>Step 3: Application</strong><br/>By the Biot-Savart law, each semicircular arc of radius \(r\) carrying current \(\frac{I}{2}\) produces a magnetic field of magnitude:
+\[B_1 = B_2 = \frac{\mu_0 (I/2)}{4r} = \frac{\mu_0 I}{8r}\]
+at the centre of the circle. By the right-hand rule, one semicircle produces a magnetic field into the plane of the circle while the other produces an equal magnetic field out of the plane. Hence, the net magnetic field at the centre is \(\vec{B}_{\text{net}} = \vec{0}\). Consequently, the magnetic force on the charge \(q\) passing through the centre is:
+\[\vec{F} = q(\vec{v} \times \vec{B}_{\text{net}}) = \vec{0}\]</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The magnetic force experienced by the particle when it passes through the centre of the circle is zero.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(qv \frac{\mu_0 i}{a}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(qv \frac{\mu_0 i}{2a}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(qv \frac{\mu_0 i}{2\pi a}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Zero</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q12 - Magnitude of magnetic field from parallel wires</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A current '\(I\)' is flowing along an infinite, straight wire, in the positive \(Z\)-direction and the same current is flowing along a similar parallel wire \(5\text{ m}\) apart, in the negative \(Z\)-direction. A point \(P\) is at a perpendicular distance \(3\text{ m}\) from the first wire and \(4\text{ m}\) from the second. What will be magnitude of the magnetic field \(B\) at \(P\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two infinite straight parallel wires are separated by \(d = 5\text{ m}\). Wire 1 carries current \(I\) in the \(+Z\)-direction, and Wire 2 carries current \(I\) in the \(-Z\)-direction. Point \(P\) is at perpendicular distances \(r_1 = 3\text{ m}\) from Wire 1 and \(r_2 = 4\text{ m}\) from Wire 2.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the \(xy\)-plane perpendicular to the wires, the positions of Wire 1, Wire 2, and point \(P\) form a triangle with sides \(3\text{ m}\), \(4\text{ m}\), and \(5\text{ m}\). Since \(3^2 + 4^2 = 5^2\), the angle at \(P\) between the position vectors \(\vec{r}_1\) and \(\vec{r}_2\) is \(90^\circ\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnitude of the magnetic field at a perpendicular distance \(r\) from an infinite straight wire carrying current \(I\) is:
+\[B = \frac{\mu_0 I}{2\pi r}\]
+Since \(\vec{B}_1 \perp \vec{r}_1\) and \(\vec{B}_2 \perp \vec{r}_2\) in the \(xy\)-plane, and \(\vec{r}_1 \perp \vec{r}_2\), the magnetic field vectors \(\vec{B}_1\) and \(\vec{B}_2\) are mutually perpendicular:
+\[B_{\text{net}} = \sqrt{B_1^2 + B_2^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the individual field magnitudes at \(P\):
+\[B_1 = \frac{\mu_0 I}{2\pi (3)} = \frac{\mu_0 I}{6\pi}\]
+\[B_2 = \frac{\mu_0 I}{2\pi (4)} = \frac{\mu_0 I}{8\pi}\]
+Compute the resultant magnitude:
+\[B_{\text{net}} = \sqrt{\left(\frac{\mu_0 I}{6\pi}\right)^2 + \left(\frac{\mu_0 I}{8\pi}\right)^2} = \frac{\mu_0 I}{2\pi}\sqrt{\frac{1}{9} + \frac{1}{16}} = \frac{\mu_0 I}{2\pi}\sqrt{\frac{25}{144}} = \frac{\mu_0 I}{2\pi} \cdot \frac{5}{12} = \frac{5}{24\pi}(\mu_0 I)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that in the printed choices, the factor \(\frac{1}{\pi}\) is omitted; matching the numerical coefficient \(\frac{5}{24}\) gives \(\frac{5}{24}(\mu_0 I)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{12}(\mu_0 I)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{7}{24}(\mu_0 I)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{24}(\mu_0 I)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{25}{288}(\mu_0 I)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q13 - Motion of conducting loop near wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A square conducting loop is placed near an infinitely long current carrying wire with one edge parallel to the wire as shown in the figure. If the current in the straight wire is suddenly halved, which of the following statements will be true?</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Square conducting loop placed to the right of a vertical wire carrying upward current I" /></p><p>"The loop will ..."</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An infinitely long vertical wire carries an upward current \(I\). A square conducting loop lies to the right of the wire in the same plane, with two edges parallel to the wire. The current in the wire is suddenly halved.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the right-hand thumb rule, the magnetic field produced by the upward current in the region to the right of the wire is directed into the plane of the page, and its magnitude \(B = \frac{\mu_0 I}{2\pi r}\) decreases with increasing distance \(r\) from the wire.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Faraday's law and Lenz's law, an induced current flows in the loop to oppose the change in magnetic flux through it. The magnetic force on a straight segment of length \(L\) carrying current \(i\) in a magnetic field \(\vec{B}\) is \(\vec{F} = i(\vec{L} \times \vec{B})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>When the current \(I\) is suddenly halved, the magnetic flux directed into the page through the square loop decreases. To oppose this decrease, the induced current in the loop flows clockwise, producing a magnetic field into the page.
+In a clockwise current:
+1. The left vertical edge (closer to the wire, at distance \(r_1\)) carries an upward induced current, parallel to the wire's current, so it experiences an attractive force towards the wire: \(F_{\text{left}} = i L \frac{\mu_0 I'}{2\pi r_1}\).
+2. The right vertical edge (farther from the wire, at distance \(r_2 &gt; r_1\)) carries a downward induced current, antiparallel to the wire's current, so it experiences a repulsive force away from the wire: \(F_{\text{right}} = i L \frac{\mu_0 I'}{2\pi r_2}\).
+3. The forces on the top and bottom horizontal edges are equal in magnitude and opposite in direction, cancelling each other.
+Since \(r_1 &lt; r_2\), we have \(F_{\text{left}} &gt; F_{\text{right}}\), resulting in a net force directed towards the wire.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, by Lenz's law, the loop moves towards the region of stronger magnetic field (towards the wire) to oppose the decrease in magnetic flux. Therefore, the loop will move towards the wire.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>stay stationary.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>move towards the wire.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>move away from the wire.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>move parallel to the wire.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q14 - Current in an R-2R ladder network</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the current \(I\) shown in the given circuit?</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="R-2R ladder network powered by voltage source V with current I through the rightmost 2R resistor" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circuit is an \(R\text{-}2R\) ladder network connected to an ideal voltage source \(V\) referenced to ground. From the battery node (at potential \(V\)), there are three series resistors of value \(R\) along the top rail, with shunt resistors of value \(2R\) to ground at each intermediate node and two \(2R\) resistors in parallel at the rightmost end. The current \(I\) flows downward through the rightmost \(2R\) resistor to ground.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All ground symbols are at zero potential (\(0\text{ V}\)). The voltage source \(V\) maintains a constant potential \(V\) at the source node regardless of the leftmost shunt resistor \(2R\) connected in parallel with it.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Ohm's law, the current through a resistor \(R'\) with potential difference \(\Delta V\) is \(I' = \frac{\Delta V}{R'}\). By Kirchhoff's Current Law (KCL), the sum of currents entering a node equals the sum leaving it.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Work backwards from the rightmost end of the ladder:
+1. Let the potential at the rightmost top node be \(V_3\). Since current \(I\) flows through the rightmost \(2R\) resistor to ground:
+\[V_3 = I(2R) = 2IR\]
+2. The adjacent shunt \(2R\) resistor is directly in parallel with the rightmost \(2R\) resistor, so it also carries a downward current of \(\frac{V_3}{2R} = I\).
+3. By KCL, the current flowing through the third horizontal resistor \(R\) towards \(V_3\) is \(I + I = 2I\). Thus, the potential at the preceding node \(V_2\) is:
+\[V_2 = V_3 + (2I)R = 2IR + 2IR = 4IR\]
+4. The shunt \(2R\) resistor at node \(V_2\) carries current \(\frac{V_2}{2R} = \frac{4IR}{2R} = 2I\).
+5. By KCL, the current through the second horizontal resistor \(R\) is \(2I + 2I = 4I\), so the potential at the next node to the left, \(V_1\), is:
+\[V_1 = V_2 + (4I)R = 4IR + 4IR = 8IR\]
+6. The shunt \(2R\) resistor at node \(V_1\) carries current \(\frac{V_1}{2R} = \frac{8IR}{2R} = 4I\).
+7. By KCL, the current through the first horizontal resistor \(R\) (from the battery node \(V\) to \(V_1\)) is \(4I + 4I = 8I\). Therefore:
+\[V = V_1 + (8I)R = 8IR + 8IR = 16IR\]
+Solving for \(I\):
+\[I = \frac{V}{16R}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each \(R\text{-}2R\) section halves the node voltage from left to right: \(V_1 = \frac{V}{2}\), \(V_2 = \frac{V}{4}\), \(V_3 = \frac{V}{8}\), so \(I = \frac{V_3}{2R} = \frac{V}{16R}\). Therefore, the current \(I\) is \(\frac{V}{16R}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{V}{2R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{V}{R}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{V}{16R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{V}{8R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q15 - Initial resistance in balanced Wheatstone bridge</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When the value of \(R\) in the balanced Wheatstone bridge, shown in the figure, is increased from \(5\ \Omega\) to \(7\ \Omega\), the value of \(S\) has to be increased by \(3\ \Omega\) in order to maintain the balance. What is the initial value of \(S\)?</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Balanced Wheatstone bridge with resistors P, Q, R, S and galvanometer G" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In the balanced Wheatstone bridge shown, the four arms have resistances \(P\), \(Q\), \(R\), and \(S\).
+Initially, \(R_1 = 5\ \Omega\) and the initial resistance is \(S_1 = S\).
+When \(R\) is increased to \(R_2 = 7\ \Omega\), \(S\) must be increased by \(3\ \Omega\) to \(S_2 = S + 3\ \Omega\) to maintain balance, while \(P\) and \(Q\) remain unchanged.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At balance, zero current flows through the galvanometer \(G\), and the ratio of resistances in adjacent arms is equal.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a balanced Wheatstone bridge:
+\[\frac{P}{Q} = \frac{R}{S}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the initial balanced state:
+\[\frac{P}{Q} = \frac{5}{S}\]
+For the new balanced state:
+\[\frac{P}{Q} = \frac{7}{S + 3}\]
+Since \(\frac{P}{Q}\) is constant:
+\[\frac{5}{S} = \frac{7}{S + 3}\]
+Cross-multiplying gives:
+\[5(S + 3) = 7S\]
+\[5S + 15 = 7S\]
+\[2S = 15 \implies S = 7.5\ \Omega\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the ratios: \(\frac{5}{7.5} = \frac{2}{3}\) and \(\frac{7}{7.5 + 3} = \frac{7}{10.5} = \frac{2}{3}\). Both match. Therefore, the initial value of \(S\) is \(7.5\ \Omega\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2.5\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\ \Omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7.5\ \Omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q16 - Frequency of AC supply in RL and RC circuits</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When a \(60\text{ mH}\) inductor and a resistor are connected in series with an AC voltage source, the voltage leads the current by \(60^\circ\). If the inductor is replaced by a \(0.5\ \mu\text{F}\) capacitor, the voltage lags behind the current by \(30^\circ\). What is the frequency of the AC supply?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Inductance, \(L = 60\text{ mH} = 60 \times 10^{-3}\text{ H}\).
+Capacitance, \(C = 0.5\ \mu\text{F} = 0.5 \times 10^{-6}\text{ F}\).
+Phase angle in series \(RL\) circuit: \(\phi_1 = 60^\circ\) (voltage leads current).
+Phase angle in series \(RC\) circuit with the same resistor \(R\) and AC source of frequency \(f\): \(\phi_2 = 30^\circ\) (voltage lags current).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The inductor and capacitor are ideal (purely reactive). The angular frequency of the AC supply is \(\omega = 2\pi f\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a series \(RL\) circuit:
+\[\tan\phi_1 = \frac{X_L}{R} = \frac{\omega L}{R}\]
+For a series \(RC\) circuit:
+\[\tan\phi_2 = \frac{X_C}{R} = \frac{1}{\omega C R}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given phase angles:
+\[\frac{\omega L}{R} = \tan 60^\circ = \sqrt{3}\]
+\[\frac{1}{\omega C R} = \tan 30^\circ = \frac{1}{\sqrt{3}}\]
+Divide the first equation by the second equation to eliminate \(R\):
+\[\frac{\omega L / R}{1 / (\omega C R)} = \frac{\sqrt{3}}{1/\sqrt{3}} \implies \omega^2 L C = 3\]
+Solve for \(\omega^2\):
+\[\omega^2 = \frac{3}{LC} = \frac{3}{(60 \times 10^{-3}\text{ H})(0.5 \times 10^{-6}\text{ F})} = \frac{3}{30 \times 10^{-9}\text{ s}^2} = \frac{3}{3 \times 10^{-8}\text{ s}^2} = 10^8\text{ rad}^2\text{ s}^{-2}\]
+Taking the square root:
+\[\omega = 10^4\text{ rad s}^{-1}\]
+Convert angular frequency to linear frequency \(f\):
+\[f = \frac{\omega}{2\pi} = \frac{1}{2\pi} \times 10^4\text{ Hz}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The unit \(\text{H}\cdot\text{F} = \text{s}^2\), so \(\frac{1}{\sqrt{LC}}\) has units of \(\text{s}^{-1}\) (\(\text{Hz}\)). Therefore, the frequency of the AC supply is \(\frac{1}{2\pi} \times 10^4\text{ Hz}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2\pi} \times 10^4\text{ Hz}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\pi} \times 10^4\text{ Hz}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{2\pi} \times 10^4\text{ Hz}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2\pi} \times 10^8\text{ Hz}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q17 - Amplitude of oscillating image in convex lens</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A point object is placed on the axis of a thin convex lens of focal length \(0.05\text{ m}\) at a distance of \(0.2\text{ m}\) from the lens and its image is formed on the axis. If the object is now made to oscillate along the axis with a small amplitude of \(A\text{ cm}\), then what is the amplitude of oscillation of the image?</p><p>\(\left[\text{you may assume, } \frac{1}{1+x} \approx 1-x, \text{ where } x \ll 1\right]\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Focal length of the thin convex lens, \(f = +0.05\text{ m}\).
+Mean object distance, \(u = -0.2\text{ m}\).
+Small oscillation amplitude of the object along the principal axis, \(\Delta u = A\text{ cm} = A \times 10^{-2}\text{ m}\) (with \(\Delta u \ll |u|\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Cartesian sign convention is used: distances measured in the direction of incident light from the optical centre are positive, and opposite to incident light are negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Thin lens formula:
+\[\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\]
+For small axial displacements \(\Delta u\), differentiating the lens formula gives the longitudinal magnification:
+\[-\frac{\Delta v}{v^2} + \frac{\Delta u}{u^2} = 0 \implies |\Delta v| = \left(\frac{v}{u}\right)^2 |\Delta u|\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the mean image distance \(v\):
+\[\frac{1}{v} = \frac{1}{f} + \frac{1}{u} = \frac{1}{0.05} + \frac{1}{-0.2} = 20 - 5 = 15\text{ m}^{-1}\]
+\[v = \frac{1}{15}\text{ m}\]
+Now compute the transverse magnification magnitude \(\left|\frac{v}{u}\right|\):
+\[\left|\frac{v}{u}\right| = \frac{1/15}{0.2} = \frac{1}{15 \times 0.2} = \frac{1}{3}\]
+Calculate the amplitude of oscillation of the image:
+\[|\Delta v| = \left(\frac{v}{u}\right)^2 |\Delta u| = \left(\frac{1}{3}\right)^2 (A \times 10^{-2}\text{ m}) = \frac{A}{9} \times 10^{-2}\text{ m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using the small-displacement approximation \(\frac{1}{1+x} \approx 1 - x\) directly yields the same longitudinal magnification \(m_L = m^2 = \frac{1}{9}\). Therefore, the amplitude of oscillation of the image is \(\frac{A}{9} \times 10^{-2}\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4A}{9} \times 10^{-2}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5A}{9} \times 10^{-2}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{A}{3} \times 10^{-2}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{A}{9} \times 10^{-2}\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q18 - Percentage change in Young's fringe width</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In Young's experiment for the interference of light, the separation between the slits is \(d\) and the distance of the screen from the slits is \(D\). If \(D\) is increased by \(0.5\%\) and \(d\) is decreased by \(0.3\%\), then for the light of a given wavelength, which one of the following is true?</p><p>“The fringe width...”</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Percentage change in screen distance: \(\frac{\Delta D}{D} \times 100\% = +0.5\%\).
+Percentage change in slit separation: \(\frac{\Delta d}{d} \times 100\% = -0.3\%\).
+Wavelength of light \(\lambda\) is constant (\(\Delta\lambda = 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the percentage changes are small (\(\ll 100\%\)), first-order differential approximation is valid. An increase is positive and a decrease is negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In Young's double-slit experiment, the fringe width \(\beta\) is given by:
+\[\beta = \frac{\lambda D}{d}\]
+Taking the logarithmic differential for constant \(\lambda\):
+\[\frac{\Delta\beta}{\beta} = \frac{\Delta D}{D} - \frac{\Delta d}{d}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply by \(100\%\) and substitute the given percentage changes:
+\[\frac{\Delta\beta}{\beta} \times 100\% = \left(\frac{\Delta D}{D} \times 100\%\right) - \left(\frac{\Delta d}{d} \times 100\%\right)\]
+\[\frac{\Delta\beta}{\beta} \times 100\% = (+0.5\%) - (-0.3\%) = +0.8\%\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both increasing \(D\) and decreasing \(d\) act to increase the fringe width \(\beta\). The positive sign confirms an increase. Therefore, the fringe width increases by \(0.8\%\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>increases by \(0.8\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>decreases by \(0.8\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>increases by \(0.2\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>decreases by \(0.2\%\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q19 - Slit width in Fraunhofer diffraction pattern</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When the frequency of the light used is changed from \(4 \times 10^{14}\text{ s}^{-1}\) to \(5 \times 10^{14}\text{ s}^{-1}\), the angular width of the principal (central) maximum in a single slit Fraunhofer diffraction pattern changes by \(0.6\text{ radian}\). What is the width of the slit (assume that the experiment is performed in vacuum)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial frequency of light, \(\nu_1 = 4 \times 10^{14}\text{ s}^{-1}\).
+Final frequency of light, \(\nu_2 = 5 \times 10^{14}\text{ s}^{-1}\).
+Magnitude of change in angular width of the central maximum, \(|\Delta\theta| = 0.6\text{ rad}\).
+Speed of light in vacuum, \(c = 3 \times 10^8\text{ m s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The small-angle approximation \(\sin\theta \approx \theta\) holds for the first-order diffraction minima.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In a single-slit Fraunhofer diffraction pattern with slit width \(a\), the angular width of the central maximum is:
+\[\theta = \frac{2\lambda}{a}\]
+Using \(\lambda = \frac{c}{\nu}\):
+\[\theta = \frac{2c}{a\nu}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\nu_2 &gt; \nu_1\), \(\theta_1 &gt; \theta_2\), so the change in angular width is:
+\[\theta_1 - \theta_2 = \frac{2c}{a}\left(\frac{1}{\nu_1} - \frac{1}{\nu_2}\right) = 0.6\]
+Substitute the values:
+\[\frac{2 \times (3 \times 10^8)}{a}\left(\frac{1}{4 \times 10^{14}} - \frac{1}{5 \times 10^{14}}\right) = 0.6\]
+\[\frac{6 \times 10^8}{a} \times \frac{5 - 4}{20 \times 10^{14}} = 0.6\]
+\[\frac{6 \times 10^8}{a} \times \frac{1}{20 \times 10^{14}} = 0.6\]
+\[\frac{3 \times 10^{-7}}{a} = 0.6\]
+Solve for \(a\):
+\[a = \frac{3 \times 10^{-7}}{0.6} = 5 \times 10^{-7}\text{ m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The slit width \(5 \times 10^{-7}\text{ m} = 500\text{ nm}\) is comparable to the wavelength of visible light (\(\sim 600\text{ nm}\text{--}750\text{ nm}\)), which is physically consistent with observable diffraction. Therefore, the width of the slit is \(5 \times 10^{-7}\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1.5 \times 10^{-7}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3 \times 10^{-7}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5 \times 10^{-7}\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6 \times 10^{-7}\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2019_CAT1_MCQ_Q20 - Vector expression for reflected light ray</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ray of light is reflected by a plane mirror. \(\hat{e}_0\), \(\hat{e}\) and \(\hat{n}\) be the unit vectors along the incident ray, reflected ray and the normal to the reflecting surface respectively.</p><p>Which of the following gives an expression for \(\hat{e}\)?</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Reflection of a light ray on a plane mirror showing unit vectors e0, n, and e" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>As shown in the diagram, \(\hat{e}_0\) is the unit vector along the incident ray (directed towards the mirror), \(\hat{n}\) is the outward unit normal to the reflecting surface, and \(\hat{e}\) is the unit vector along the reflected ray (directed away from the mirror).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Reflection is specular and obeys the laws of reflection: the incident ray, reflected ray, and normal lie in the same plane, and the angle of incidence equals the angle of reflection.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Any vector \(\hat{e}_0\) can be decomposed into a component parallel to the mirror surface (\(\vec{e}_{0,\parallel}\)) and a component perpendicular to the mirror surface (\(\vec{e}_{0,\perp}\)):
+\[\hat{e}_0 = \vec{e}_{0,\parallel} + \vec{e}_{0,\perp}\]
+where \(\vec{e}_{0,\perp} = (\hat{e}_0 \cdot \hat{n})\hat{n}\) and \(\vec{e}_{0,\parallel} = \hat{e}_0 - (\hat{e}_0 \cdot \hat{n})\hat{n}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Upon reflection from the plane mirror:
+1. The component parallel to the mirror surface remains unchanged: \(\vec{e}_{\parallel} = \vec{e}_{0,\parallel} = \hat{e}_0 - (\hat{e}_0 \cdot \hat{n})\hat{n}\).
+2. The component perpendicular to the mirror surface reverses its direction: \(\vec{e}_{\perp} = -\vec{e}_{0,\perp} = -(\hat{e}_0 \cdot \hat{n})\hat{n}\).
+Adding the two components gives the reflected unit vector \(\hat{e}\):
+\[\hat{e} = \vec{e}_{\parallel} + \vec{e}_{\perp} = \left[\hat{e}_0 - (\hat{e}_0 \cdot \hat{n})\hat{n}\right] - (\hat{e}_0 \cdot \hat{n})\hat{n} = \hat{e}_0 - 2(\hat{e}_0 \cdot \hat{n})\hat{n}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For normal incidence (\(\hat{e}_0 = -\hat{n}\)), the formula gives \(\hat{e} = -\hat{n} - 2(-1)\hat{n} = +\hat{n}\), which correctly reverses the ray direction. Also, \(|\hat{e}|^2 = |\hat{e}_0|^2 - 4(\hat{e}_0 \cdot \hat{n})^2 + 4(\hat{e}_0 \cdot \hat{n})^2 = 1\). Therefore, \(\hat{e} = \hat{e}_0 - 2(\hat{e}_0 \cdot \hat{n})\hat{n}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{e}_0 + 2(\hat{e}_0 \cdot \hat{n})\hat{n}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\hat{e}_0 - 2(\hat{e}_0 \cdot \hat{n})\hat{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{e}_0 - (\hat{e}_0 \cdot \hat{n})\hat{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{e}_0 + (\hat{e}_0 \cdot \hat{n})\hat{n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,838 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q12 - Solution of first-order linear differential equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the solution of the differential equation \(x\frac{dy}{dx} + y = xe^x\) be \(xy = e^x \phi(x) + c\), then \(\phi(x)\) is equal to</p><hr/><p>\(x\frac{dy}{dx} + y = xe^x\) অন্তরকল সমীকরণের সমাধান, \(xy = e^x \phi(x) + c\) হলে \(\phi(x) =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given differential equation is \(x\frac{dy}{dx} + y = xe^x\), and its general solution is written in the form \(xy = e^x\phi(x) + c\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(c\) is an arbitrary constant of integration, and \(x, y\) are differentiable functions of \(x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Product rule of differentiation: \(\frac{d}{dx}(xy) = x\frac{dy}{dx} + y\).<br/>2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Recognizing the left-hand side as the derivative of \(xy\):<br/>\(\frac{d}{dx}(xy) = xe^x\).<br/>Integrating both sides with respect to \(x\):<br/>\(xy = \int xe^x\,dx + c\).<br/>Applying integration by parts with \(u = x\) and \(dv = e^x\,dx\) (so \(du = dx\) and \(v = e^x\)):<br/>\(\int xe^x\,dx = xe^x - \int e^x\,dx = xe^x - e^x = e^x(x - 1)\).<br/>Thus, \(xy = e^x(x - 1) + c\).<br/>Comparing with \(xy = e^x\phi(x) + c\), we obtain \(\phi(x) = x - 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(xy = e^x(x - 1) + c\) gives \(x\frac{dy}{dx} + y = e^x(x - 1) + e^x(1) = xe^x\), which matches the given differential equation. Hence, \(\phi(x) = x - 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত অন্তরকল সমীকরণটি হলো \(x\frac{dy}{dx} + y = xe^x\), এবং এর সাধারণ সমাধান \(xy = e^x\phi(x) + c\) আকারে দেওয়া আছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(c\) হলো সমাকলন ধ্রুবক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. গুণের অবকলন সূত্র: \(\frac{d}{dx}(xy) = x\frac{dy}{dx} + y\)।<br/>২. আংশিক সমাকলন: \(\int u\,dv = uv - \int v\,du\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমীকরণের বামপক্ষকে \(xy\)-এর অবকলজ আকারে লিখে পাই:<br/>\(\frac{d}{dx}(xy) = xe^x\)।<br/>উভয় পক্ষে \(x\)-এর সাপেক্ষে সমাকলন করে পাই:<br/>\(xy = \int xe^x\,dx + c\)।<br/>\(u = x\) এবং \(dv = e^x\,dx\) ধরে আংশিক সমাকলন করে পাই:<br/>\(\int xe^x\,dx = xe^x - \int e^x\,dx = xe^x - e^x = e^x(x - 1)\)।<br/>সুতরাং, \(xy = e^x(x - 1) + c\)।<br/>\(xy = e^x\phi(x) + c\)-এর সাথে তুলনা করে পাই \(\phi(x) = x - 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(xy = e^x(x - 1) + c\)-কে অবকলন করলে \(x\frac{dy}{dx} + y = xe^x\) পাওয়া যায়। অতএব, \(\phi(x) = x - 1\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x + 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x - 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 - x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q13 - Order of differential equation of parabolas</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The order of the differential equation of all parabolas whose axis of symmetry is along the \(x\)-axis is</p><hr/><p>যে সমস্ত অধিবৃত্তের অক্ষ \(x\)-অক্ষ বরাবর তাদের অন্তরকল সমীকরণের ক্রম হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We consider the family of all parabolas whose axis of symmetry lies along the \(x\)-axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A parabola with its axis of symmetry along the \(x\)-axis has its vertex at \((h, 0)\) for some real \(h\) and non-zero latus rectum \(4a\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. General equation of a parabola with axis along the \(x\)-axis: \(y^2 = 4a(x - h)\), which contains \(2\) independent arbitrary constants (\(a\) and \(h\)).<br/>2. The order of the differential equation representing a family of curves equals the number of independent arbitrary constants in its equation.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Starting from \(y^2 = 4a(x - h)\):<br/>Differentiating once with respect to \(x\):<br/>\(2y\frac{dy}{dx} = 4a \implies y\frac{dy}{dx} = 2a\).<br/>Differentiating a second time with respect to \(x\) to eliminate \(a\):<br/>\(y\frac{d^2y}{dx^2} + \left(\frac{dy}{dx}\right)^2 = 0\).<br/>The highest-order derivative appearing in this differential equation is \(\frac{d^2y}{dx^2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since two independent parameters (\(a, h\)) were eliminated, the resulting differential equation has order \(2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>এখানে এমন সকল অধিবৃত্তের পরিবার বিবেচনা করা হয়েছে যাদের প্রতিসাম্য অক্ষ \(x\)-অক্ষ বরাবর অবস্থিত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেসব অধিবৃত্তের অক্ষ \(x\)-অক্ষ বরাবর, তাদের শীর্ষবিন্দু \((h, 0)\) এবং নাভিলম্বের দৈর্ঘ্য \(|4a|\) (যেখানে \(a \neq 0\))।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x\)-অক্ষের সমান্তরাল নয় বরং \(x\)-অক্ষ বরাবর অক্ষবিশিষ্ট অধিবৃত্তের সাধারণ সমীকরণ: \(y^2 = 4a(x - h)\), যাতে \(2\)টি স্বাধীন ধ্রুবক (\(a\) এবং \(h\)) রয়েছে।<br/>২. কোনো বক্ররেখা পরিবারের অন্তরকল সমীকরণের ক্রম তার সমীকরণে উপস্থিত স্বাধীন ধ্রুবকের সংখ্যার সমান হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y^2 = 4a(x - h)\) সমীকরণটিকে \(x\)-এর সাপেক্ষে প্রথমবার অবকলন করে পাই:<br/>\(2y\frac{dy}{dx} = 4a \implies y\frac{dy}{dx} = 2a\)।<br/>\(a\)-কে অপনয়ন করতে দ্বিতীয়বার অবকলন করে পাই:<br/>\(y\frac{d^2y}{dx^2} + \left(\frac{dy}{dx}\right)^2 = 0\)।<br/>এই সমীকরণে সর্বোচ্চ ক্রমের অবকলজ হলো \(\frac{d^2y}{dx^2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(2\)টি স্বাধীন ধ্রুবক অপনয়ন করা হয়েছে, তাই অন্তরকল সমীকরণটির ক্রম হবে \(2\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>None of these</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q14 - Condition of tangency for line and ellipse</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The line \(y = x + \lambda\) is tangent to the ellipse \(2x^2 + 3y^2 = 1\). Then \(\lambda\) is</p><hr/><p>\(y = x + \lambda\) সরলরেখাটি উপবৃত্ত \(2x^2 + 3y^2 = 1\)-এর স্পর্শক হলে \(\lambda\) হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line \(y = x + \lambda\) is tangent to the ellipse \(2x^2 + 3y^2 = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We rewrite the ellipse in standard form \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) and the line as \(y = mx + c\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A line \(y = mx + c\) is tangent to the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) if and only if \(c^2 = a^2 m^2 + b^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the ellipse \(2x^2 + 3y^2 = 1\):<br/>\(\frac{x^2}{1/2} + \frac{y^2}{1/3} = 1\), so \(a^2 = \frac{1}{2}\) and \(b^2 = \frac{1}{3}\).<br/>From the line \(y = x + \lambda\), we have \(m = 1\) and \(c = \lambda\).<br/>Applying the tangency condition:<br/>\(\lambda^2 = \frac{1}{2}(1)^2 + \frac{1}{3} = \frac{1}{2} + \frac{1}{3} = \frac{5}{6}\).<br/>Taking square roots:<br/>\(\lambda = \pm\sqrt{\frac{5}{6}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(y = x + \sqrt{\frac{5}{6}}\) into \(2x^2 + 3y^2 = 1\) gives \(5x^2 + 6\sqrt{\frac{5}{6}}x + \frac{3}{2} = 0\), whose discriminant is \(36\cdot\frac{5}{6} - 4(5)\left(\frac{3}{2}\right) = 30 - 30 = 0\), confirming tangency. Thus, \(\lambda = \sqrt{\frac{5}{6}}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(y = x + \lambda\) সরলরেখাটি \(2x^2 + 3y^2 = 1\) উপবৃত্তের স্পর্শক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>উপবৃত্তটিকে \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) আদর্শ আকারে এবং সরলরেখাটিকে \(y = mx + c\) আকারে লেখা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y = mx + c\) সরলরেখাটি \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) উপবৃত্তের স্পর্শক হওয়ার শর্ত হলো \(c^2 = a^2 m^2 + b^2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2x^2 + 3y^2 = 1\) উপবৃত্ত থেকে পাই:<br/>\(\frac{x^2}{1/2} + \frac{y^2}{1/3} = 1\), অর্থাৎ \(a^2 = \frac{1}{2}\) এবং \(b^2 = \frac{1}{3}\)।<br/>সরলরেখা \(y = x + \lambda\) থেকে পাই \(m = 1\) এবং \(c = \lambda\)।<br/>স্পর্শক হওয়ার শর্ত প্রয়োগ করে পাই:<br/>\(\lambda^2 = \frac{1}{2}(1)^2 + \frac{1}{3} = \frac{1}{2} + \frac{1}{3} = \frac{5}{6}\)।<br/>বর্গমূল করে পাই:<br/>\(\lambda = \pm\sqrt{\frac{5}{6}}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y = x + \sqrt{\frac{5}{6}}\) উপবৃত্তের সমীকরণে বসালে প্রাপ্ত দ্বিঘাত সমীকরণের নিরূপক শূন্য হয়, যা স্পর্শক হওয়ার প্রমাণ। অতএব, \(\lambda = \sqrt{\frac{5}{6}}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{5}{6}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2}{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q15 - Area enclosed between semicircle and modulus line</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The area enclosed by \(y = \sqrt{5 - x^2}\) and \(y = |x - 1|\) is</p><hr/><p>\(y = \sqrt{5 - x^2}\) এবং \(y = |x - 1|\) বক্রদ্বয় দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the area of the region enclosed by the upper semicircle \(y = \sqrt{5 - x^2}\) and the piecewise linear curve \(y = |x - 1|\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y = \sqrt{5 - x^2} \ge 0\), the region lies in the upper half-plane, bounded above by the semicircle \(x^2 + y^2 = 5\) and below by \(y = |x - 1|\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Area between two curves \(y = f(x)\) and \(y = g(x)\) over \([a, b]\) with \(f(x) \ge g(x)\): \(A = \int_a^b [f(x) - g(x)]\,dx\).<br/>2. Standard integral: \(\int \sqrt{a^2 - x^2}\,dx = \frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\sin^{-1}\left(\frac{x}{a}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection by solving \(\sqrt{5 - x^2} = |x - 1|\):<br/>Squaring both sides: \(5 - x^2 = (x - 1)^2 = x^2 - 2x + 1 \implies 2x^2 - 2x - 4 = 0 \implies x^2 - x - 2 = 0 \implies (x - 2)(x + 1) = 0\).<br/>Thus \(x = -1\) and \(x = 2\), giving intersection points \((-1, 2)\) and \((2, 1)\).<br/>The enclosed area is:<br/>\(A = \int_{-1}^{2} \sqrt{5 - x^2}\,dx - \int_{-1}^{1} (1 - x)\,dx - \int_{1}^{2} (x - 1)\,dx\).<br/>Evaluating the first integral:<br/>\(\int_{-1}^{2} \sqrt{5 - x^2}\,dx = \left[\frac{x}{2}\sqrt{5 - x^2} + \frac{5}{2}\sin^{-1}\left(\frac{x}{\sqrt{5}}\right)\right]_{-1}^{2}\)<br/>\(= \left(1 + \frac{5}{2}\sin^{-1}\frac{2}{\sqrt{5}}\right) - \left(-1 - \frac{5}{2}\sin^{-1}\frac{1}{\sqrt{5}}\right) = 2 + \frac{5}{2}\left(\sin^{-1}\frac{2}{\sqrt{5}} + \sin^{-1}\frac{1}{\sqrt{5}}\right)\).<br/>Since \(\left(\frac{2}{\sqrt{5}}\right)^2 + \left(\frac{1}{\sqrt{5}}\right)^2 = 1\), we have \(\sin^{-1}\frac{2}{\sqrt{5}} + \sin^{-1}\frac{1}{\sqrt{5}} = \frac{\pi}{2}\).<br/>So the first integral equals \(2 + \frac{5\pi}{4}\).<br/>Evaluating the remaining two integrals (areas of triangles):<br/>\(\int_{-1}^{1} (1 - x)\,dx = \frac{1}{2}(2)(2) = 2\), and \(\int_{1}^{2} (x - 1)\,dx = \frac{1}{2}(1)(1) = \frac{1}{2}\).<br/>Therefore:<br/>\(A = \left(2 + \frac{5\pi}{4}\right) - 2 - \frac{1}{2} = \left(\frac{5\pi}{4} - \frac{1}{2}\right)\) sq. units.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(\frac{5\pi}{4} - \frac{1}{2} \approx 3.927 - 0.5 = 3.427 &gt; 0\), which is geometrically reasonable inside a semicircle of area \(\frac{5\pi}{2} \approx 7.854\). Thus, the enclosed area is \(\left(\frac{5\pi}{4} - \frac{1}{2}\right)\) sq. units.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(y = \sqrt{5 - x^2}\) অর্ধবৃত্ত এবং \(y = |x - 1|\) বক্রদ্বয় দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(y = \sqrt{5 - x^2} \ge 0\), তাই ক্ষেত্রটি \(x\)-অক্ষের উপরে অবস্থিত, যার উপরে \(x^2 + y^2 = 5\) অর্ধবৃত্ত এবং নিচে \(y = |x - 1|\) রয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \([a, b]\) অন্তরালে \(f(x) \ge g(x)\) হলে দুটি বক্রের মধ্যবর্তী ক্ষেত্রফল: \(A = \int_a^b [f(x) - g(x)]\,dx\)।<br/>২. আদর্শ সমাকল: \(\int \sqrt{a^2 - x^2}\,dx = \frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\sin^{-1}\left(\frac{x}{a}\right)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ছেদবিন্দু নির্ণয়ের জন্য \(\sqrt{5 - x^2} = |x - 1|\) সমাধান করে পাই:<br/>\(5 - x^2 = (x - 1)^2 \implies 2x^2 - 2x - 4 = 0 \implies (x - 2)(x + 1) = 0\)।<br/>সুতরাং \(x = -1\) ও \(x = 2\), অর্থাৎ ছেদবিন্দু দুটি হলো \((-1, 2)\) ও \((2, 1)\)।<br/>নির্ণেয় ক্ষেত্রফল:<br/>\(A = \int_{-1}^{2} \sqrt{5 - x^2}\,dx - \int_{-1}^{1} (1 - x)\,dx - \int_{1}^{2} (x - 1)\,dx\)।<br/>প্রথম সমাকলটির মান:<br/>\(\int_{-1}^{2} \sqrt{5 - x^2}\,dx = \left[\frac{x}{2}\sqrt{5 - x^2} + \frac{5}{2}\sin^{-1}\left(\frac{x}{\sqrt{5}}\right)\right]_{-1}^{2} = 2 + \frac{5}{2}\left(\sin^{-1}\frac{2}{\sqrt{5}} + \sin^{-1}\frac{1}{\sqrt{5}}\right)\)।<br/>যেহেতু \(\left(\frac{2}{\sqrt{5}}\right)^2 + \left(\frac{1}{\sqrt{5}}\right)^2 = 1\), তাই \(\sin^{-1}\frac{2}{\sqrt{5}} + \sin^{-1}\frac{1}{\sqrt{5}} = \frac{\pi}{2}\)।<br/>অতএব প্রথম সমাকলটির মান \(2 + \frac{5\pi}{4}\)।<br/>অবশিষ্ট সমাকল দুটির মান:<br/>\(\int_{-1}^{1} (1 - x)\,dx = 2\) এবং \(\int_{1}^{2} (x - 1)\,dx = \frac{1}{2}\)।<br/>সুতরাং:<br/>\(A = \left(2 + \frac{5\pi}{4}\right) - 2 - \frac{1}{2} = \left(\frac{5\pi}{4} - \frac{1}{2}\right)\) বর্গএকক।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সংখ্যাত্মকভাবে \(\frac{5\pi}{4} - \frac{1}{2} \approx 3.427\), যা অর্ধবৃত্তের মোট ক্ষেত্রফল \(\frac{5\pi}{2} \approx 7.854\)-এর চেয়ে কম ও ধনাত্মক। অতএব, নির্ণেয় ক্ষেত্রফল \(\left(\frac{5\pi}{4} - \frac{1}{2}\right)\) বর্গএকক।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{5\pi}{4} - 2\right)\) sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5\pi - 2}{2}\) sq. units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{5\pi}{4} - \frac{1}{2}\right)\) sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{\pi}{2} - 5\right)\) sq. units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q16 - Minimum sum of distances for natural number points</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S\) be the set of points whose abscissas and ordinates are natural numbers. Let \(P \in S\) such that the sum of the distance of \(P\) from \((8, 0)\) and \((0, 12)\) is minimum among all elements in \(S\). Then the number of such points \(P\) in \(S\) is</p><hr/><p>যে সব বিন্দুর ভুজ ও কোটি হল স্বাভাবিক সংখ্যা তাদের সেটটি হল \(S\)। যদি \(P \in S\) এমন হয় যে \(P\) থেকে \((8, 0)\) এবং \((0, 12)\) বিন্দুদ্বয়ের দূরত্বের সমষ্টি \(S\)-এর অন্যান্য বিন্দুদের দূরত্বের তুলনায় সর্বনিম্ন হবে, তবে এমন \(P\) বিন্দুর সংখ্যা হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = \{(x, y) : x, y \in \mathbb{N}\}\), where \(\mathbb{N} = \{1, 2, 3, \dots\}\). The fixed points are \(A(8, 0)\) and \(B(0, 12)\). We need the number of points \(P \in S\) that minimize \(PA + PB\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Natural numbers are positive integers \(\{1, 2, 3, \dots\}\), so \(0\) is not included in \(\mathbb{N}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the triangle inequality, for any point \(P\) in the plane, \(PA + PB \ge AB\), with equality holding if and only if \(P\) lies on the closed line segment \(AB\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of the line through \(A(8, 0)\) and \(B(0, 12)\) is:<br/>\(\frac{x}{8} + \frac{y}{12} = 1 \implies 3x + 2y = 24\).<br/>For \(P(x, y) \in S\) to lie on the segment \(AB\), we need \(x, y \in \mathbb{N}\) with \(1 \le x \le 7\) and \(1 \le y \le 11\) satisfying \(3x + 2y = 24\).<br/>Since \(3x = 2(12 - y)\) is even, \(x\) must be an even positive integer:<br/>- For \(x = 2\): \(6 + 2y = 24 \implies y = 9\), giving \((2, 9) \in S\).<br/>- For \(x = 4\): \(12 + 2y = 24 \implies y = 6\), giving \((4, 6) \in S\).<br/>- For \(x = 6\): \(18 + 2y = 24 \implies y = 3\), giving \((6, 3) \in S\).<br/>At each of these \(3\) points, \(PA + PB = AB = \sqrt{8^2 + 12^2} = 4\sqrt{13}\), which is the global minimum.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>No other point in \(S\) lies on the segment \(AB\), so every other point in \(S\) satisfies \(PA + PB &gt; AB\). Thus, there are \(3\) such points \(P\) in \(S\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(S = \{(x, y) : x, y \in \mathbb{N}\}\), যেখানে \(\mathbb{N} = \{1, 2, 3, \dots\}\)। নির্দিষ্ট বিন্দু দুটি হলো \(A(8, 0)\) এবং \(B(0, 12)\)। \(S\)-এর যে সমস্ত বিন্দু \(P\)-এর জন্য \(PA + PB\) সর্বনিম্ন হয়, তাদের সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>স্বাভাবিক সংখ্যা বলতে ধনাত্মক পূর্ণসংখ্যা \(\{1, 2, 3, \dots\}\) বোঝায়, তাই \(0\) এর অন্তর্ভুক্ত নয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ত্রিভুজ অসমতা অনুযায়ী, সমতলের যেকোনো বিন্দু \(P\)-এর জন্য \(PA + PB \ge AB\), এবং সমতা চিহ্ন কেবল তখনই প্রযোজ্য যখন \(P\) বিন্দুটি \(AB\) রেখাংশের উপর অবস্থিত হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(A(8, 0)\) এবং \(B(0, 12)\) বিন্দুগামী সরলরেখার সমীকরণ:<br/>\(\frac{x}{8} + \frac{y}{12} = 1 \implies 3x + 2y = 24\)।<br/>\(P(x, y) \in S\) বিন্দুটি \(AB\) রেখাংশের উপর অবস্থিত হতে হলে \(x, y \in \mathbb{N}\) এবং \(3x + 2y = 24\) হতে হবে।<br/>যেহেতু \(3x = 2(12 - y)\) একটি জোড় সংখ্যা, তাই \(x\) অবশ্যই একটি জোড় ধনাত্মক পূর্ণসংখ্যা হবে:<br/>- \(x = 2\) হলে, \(6 + 2y = 24 \implies y = 9\), অর্থাৎ বিন্দুটি \((2, 9) \in S\)।<br/>- \(x = 4\) হলে, \(12 + 2y = 24 \implies y = 6\), অর্থাৎ বিন্দুটি \((4, 6) \in S\)।<br/>- \(x = 6\) হলে, \(18 + 2y = 24 \implies y = 3\), অর্থাৎ বিন্দুটি \((6, 3) \in S\)।<br/>এই \(3\)টি বিন্দুর প্রতিটির জন্য \(PA + PB = AB\), যা সর্বনিম্ন মান।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(S\)-এর অন্য কোনো বিন্দু \(AB\) রেখাংশের উপর অবস্থিত নয়, তাই বাকি সব বিন্দুর জন্য \(PA + PB &gt; AB\)। অতএব, এমন \(P\) বিন্দুর সংখ্যা \(3\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>11</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q17 - Approximate percentage change in pendulum period</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Time period \(T\) of a simple pendulum of length \(l\) is given by \(T = 2\pi\sqrt{\frac{l}{g}}\). If the length is increased by \(2\%\), then an approximate change in the time period is</p><hr/><p>কোন সরল দোলকের পর্যায়কাল \(T\) ও দৈর্ঘ্য \(l\) হলে, \(T = 2\pi\sqrt{\frac{l}{g}}\) হয়, যদি দৈর্ঘ্য \(2\%\) বর্ধিত হয় তবে পর্যায়কালের আসন্ন পরিবর্তন হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The time period of the simple pendulum is \(T = 2\pi\sqrt{\frac{l}{g}}\), where \(g\) is constant. The relative (percentage) increase in length \(l\) is \(\frac{\Delta l}{l} \times 100\% = 2\%\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For small percentage changes, differentials approximate finite increments: \(\Delta T \approx dT\) and \(\Delta l \approx dl\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(T = k\,l^{1/2}\) (where \(k = \frac{2\pi}{\sqrt{g}}\) is constant), taking logarithms and differentiating gives \(\frac{dT}{T} = \frac{1}{2}\frac{dl}{l}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the natural logarithm of \(T = 2\pi\sqrt{\frac{l}{g}}\):<br/>\(\ln T = \ln\left(\frac{2\pi}{\sqrt{g}}\right) + \frac{1}{2}\ln l\).<br/>Taking differentials on both sides:<br/>\(\frac{dT}{T} = \frac{1}{2}\frac{dl}{l}\).<br/>Converting to percentage change:<br/>\(\frac{\Delta T}{T} \times 100\% \approx \frac{1}{2}\left(\frac{\Delta l}{l} \times 100\%\right) = \frac{1}{2}(2\%) = 1\%\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Exact check: \(\sqrt{1.02} - 1 \approx 0.00995 \approx 1\%\). Hence, the approximate change in the time period is \(1\%\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সরল দোলকের পর্যায়কাল \(T = 2\pi\sqrt{\frac{l}{g}}\), যেখানে \(g\) ধ্রুবক। দৈর্ঘ্যের শতকরা বৃদ্ধি হলো \(\frac{\Delta l}{l} \times 100\% = 2\%\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ক্ষুদ্র শতকরা পরিবর্তনের জন্য অবকল (differential) দ্বারা আসন্ন পরিবর্তন নির্ণয় করা যায়: \(\Delta T \approx dT\) এবং \(\Delta l \approx dl\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(T = k\,l^{1/2}\) (যেখানে \(k = \frac{2\pi}{\sqrt{g}}\) ধ্রুবক) হলে, লগারিদম নিয়ে অবকলন করে পাই \(\frac{dT}{T} = \frac{1}{2}\frac{dl}{l}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(T = 2\pi\sqrt{\frac{l}{g}}\)-এর উভয় পক্ষে স্বাভাবিক লগারিদম নিয়ে পাই:<br/>\(\ln T = \ln\left(\frac{2\pi}{\sqrt{g}}\right) + \frac{1}{2}\ln l\)।<br/>অবকল নিয়ে পাই:<br/>\(\frac{dT}{T} = \frac{1}{2}\frac{dl}{l}\)।<br/>শতকরা পরিবর্তনে প্রকাশ করে পাই:<br/>\(\frac{\Delta T}{T} \times 100\% \approx \frac{1}{2}\left(\frac{\Delta l}{l} \times 100\%\right) = \frac{1}{2}(2\%) = 1\%\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রকৃত মান যাচাই: \(\sqrt{1.02} - 1 \approx 0.00995 \approx 1\%\)। অতএব, পর্যায়কালের আসন্ন পরিবর্তন \(1\%\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\%\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>None of these</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q18 - Cosine of angle between diagonals of a cube</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The cosine of the angle between any two diagonals of a cube is</p><hr/><p>কোন ঘনকের যে কোন দুটি কর্ণের মধ্যস্থ কোণের কোসাইন (cosine) হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the cosine of the acute angle \(\theta\) between any two space diagonals of a cube.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Place a unit cube in the first octant with one vertex at the origin \((0, 0, 0)\) and edges along the coordinate axes of length \(1\). By convention, the angle between two lines is taken as the acute angle \(\theta \in [0, \frac{\pi}{2}]\), so \(\cos\theta \ge 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The cosine of the acute angle \(\theta\) between two vectors \(\vec{u}\) and \(\vec{v}\) is \(\cos\theta = \frac{|\vec{u} \cdot \vec{v}|}{|\vec{u}|\,|\vec{v}|}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>One diagonal joins \((0, 0, 0)\) to \((1, 1, 1)\), giving direction vector \(\vec{u} = (1, 1, 1)\).<br/>Another diagonal joins \((1, 0, 0)\) to \((0, 1, 1)\), giving direction vector \(\vec{v} = (-1, 1, 1)\).<br/>Computing the dot product and magnitudes:<br/>\(\vec{u} \cdot \vec{v} = (1)(-1) + (1)(1) + (1)(1) = -1 + 1 + 1 = 1\).<br/>\(|\vec{u}| = \sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}\), and \(|\vec{v}| = \sqrt{(-1)^2 + 1^2 + 1^2} = \sqrt{3}\).<br/>Therefore:<br/>\(\cos\theta = \frac{|1|}{\sqrt{3} \cdot \sqrt{3}} = \frac{1}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>By symmetry, any pair of distinct space diagonals of a cube has direction vectors whose components differ in sign in either one or two coordinates, yielding \(|\vec{u}\cdot\vec{v}| = 1\) in all cases. Hence, the cosine of the angle is \(\frac{1}{3}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>একটি ঘনকের যেকোনো দুটি কর্ণের মধ্যবর্তী সূক্ষ্মকোণ \(\theta\)-এর কোসাইন নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরা যাক একটি একক ঘনকের একটি শীর্ষবিন্দু মূলবিন্দু \((0, 0, 0)\)-তে এবং তিনটি ধার স্থানাঙ্ক অক্ষ বরাবর অবস্থিত। দুটি সরলরেখার মধ্যবর্তী সূক্ষ্মকোণ \(\theta \in [0, \frac{\pi}{2}]\) ধরা হয়, তাই \(\cos\theta \ge 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\vec{u}\) এবং \(\vec{v}\) ভেক্টর দুটির মধ্যবর্তী সূক্ষ্মকোণ \(\theta\) হলে, \(\cos\theta = \frac{|\vec{u} \cdot \vec{v}|}{|\vec{u}|\,|\vec{v}|}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>একটি কর্ণ \((0, 0, 0)\) ও \((1, 1, 1)\)-কে যুক্ত করে, যার দিক্-ভেক্টর \(\vec{u} = (1, 1, 1)\)।<br/>অপর একটি কর্ণ \((1, 0, 0)\) ও \((0, 1, 1)\)-কে যুক্ত করে, যার দিক্-ভেক্টর \(\vec{v} = (-1, 1, 1)\)।<br/>ডট গুণফল ও মান নির্ণয় করে পাই:<br/>\(\vec{u} \cdot \vec{v} = (1)(-1) + (1)(1) + (1)(1) = -1 + 1 + 1 = 1\)।<br/>\(|\vec{u}| = \sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}\) এবং \(|\vec{v}| = \sqrt{(-1)^2 + 1^2 + 1^2} = \sqrt{3}\)।<br/>অতএব:<br/>\(\cos\theta = \frac{|1|}{\sqrt{3} \cdot \sqrt{3}} = \frac{1}{3}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রতিসাম্যের কারণে ঘনকের যেকোনো দুটি ভিন্ন কর্ণের ক্ষেত্রে \(|\vec{u}\cdot\vec{v}| = 1\) হয়। অতএব, কোণটির কোসাইন হবে \(\frac{1}{3}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:3d-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q19 - Logarithms in arithmetic progression relation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(x\) is a positive real number different from \(1\) such that \(\log_a x\), \(\log_b x\), \(\log_c x\) are in A.P., then</p><hr/><p>যদি \(x \neq 1\) একটি ধনাত্মক বাস্তব সংখ্যা হয় এবং \(\log_a x\), \(\log_b x\), \(\log_c x\) সমান্তর প্রগতিতে থাকে তাহলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(x &gt; 0\), \(x \neq 1\), and \(\log_a x, \log_b x, \log_c x\) are in arithmetic progression (A.P.). Here \(a, b, c &gt; 0\) and \(a, b, c \neq 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x &gt; 0\) and \(x \neq 1\), \(\ln x \neq 0\), allowing us to divide by \(\ln x\) after using the change-of-base formula.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Three numbers \(p, q, r\) are in A.P. if \(2q = p + r\).<br/>2. Change of base: \(\log_a x = \frac{\ln x}{\ln a}\), and \(\log_a b = \frac{\ln b}{\ln a}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\log_a x, \log_b x, \log_c x\) are in A.P.:<br/>\(2\log_b x = \log_a x + \log_c x\).<br/>Using change of base to natural logarithms:<br/>\(\frac{2\ln x}{\ln b} = \frac{\ln x}{\ln a} + \frac{\ln x}{\ln c}\).<br/>Dividing by \(\ln x \neq 0\):<br/>\(\frac{2}{\ln b} = \frac{1}{\ln a} + \frac{1}{\ln c} = \frac{\ln a + \ln c}{\ln a \ln c} = \frac{\ln(ac)}{\ln a \ln c}\).<br/>Cross-multiplying:<br/>\(2\ln c = \frac{\ln b}{\ln a} \ln(ac) = (\log_a b)\ln(ac) = \ln\left((ac)^{\log_a b}\right)\).<br/>Exponentiating both sides gives:<br/>\(c^2 = (ac)^{\log_a b}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(a = 2, b = 4, c = 8\)? Wait: \(\frac{1}{\ln 2} + \frac{1}{\ln 8} = \frac{4}{3\ln 2} \neq \frac{2}{\ln 4} = \frac{1}{\ln 2}\). Instead, test \(a = 2, c = 8 \implies \frac{1}{\ln 2} + \frac{1}{3\ln 2} = \frac{4}{3\ln 2} = \frac{2}{\ln b} \implies \ln b = \frac{3}{2}\ln 2 \implies b = 2^{3/2}\). Then \((ac)^{\log_a b} = 16^{3/2} = 64 = 8^2 = c^2\). Thus, \(c^2 = (ac)^{\log_a b}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(x &gt; 0\), \(x \neq 1\), এবং \(\log_a x, \log_b x, \log_c x\) সমান্তর প্রগতিতে (A.P.) আছে। এখানে \(a, b, c &gt; 0\) এবং \(a, b, c \neq 1\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(x &gt; 0\) এবং \(x \neq 1\), তাই \(\ln x \neq 0\)। ফলে নিধান পরিবর্তনের পর \(\ln x\) দিয়ে ভাগ করা সম্ভব।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(p, q, r\) সমান্তর প্রগতিতে থাকলে \(2q = p + r\)।<br/>২. নিধান পরিবর্তন সূত্র: \(\log_a x = \frac{\ln x}{\ln a}\) এবং \(\log_a b = \frac{\ln b}{\ln a}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমান্তর প্রগতির শর্ত অনুযায়ী:<br/>\(2\log_b x = \log_a x + \log_c x\)।<br/>স্বাভাবিক লগারিদমে নিধান পরিবর্তন করে পাই:<br/>\(\frac{2\ln x}{\ln b} = \frac{\ln x}{\ln a} + \frac{\ln x}{\ln c}\)।<br/>\(\ln x \neq 0\) দিয়ে ভাগ করে পাই:<br/>\(\frac{2}{\ln b} = \frac{1}{\ln a} + \frac{1}{\ln c} = \frac{\ln a + \ln c}{\ln a \ln c} = \frac{\ln(ac)}{\ln a \ln c}\)।<br/>বজ্রগুণন করে পাই:<br/>\(2\ln c = \frac{\ln b}{\ln a} \ln(ac) = (\log_a b)\ln(ac) = \ln\left((ac)^{\log_a b}\right)\)।<br/>উভয় পক্ষে সূচক নিয়ে পাই:<br/>\(c^2 = (ac)^{\log_a b}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 2, c = 8\) এবং \(b = 2^{3/2}\) নিলে \(\frac{1}{\ln a} + \frac{1}{\ln c} = \frac{2}{\ln b}\) সিদ্ধ হয় এবং \((ac)^{\log_a b} = 16^{3/2} = 64 = c^2\) পাওয়া যায়। অতএব, সঠিক সম্পর্কটি হলো \(c^2 = (ac)^{\log_a b}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b = \frac{a+c}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b = \sqrt{ac}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(c^2 = (ac)^{\log_a b}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>None of (A), (B), (C) are correct</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:logarithms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q20 - Sum of infinite series with geometric coefficients</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(a, x\) are real numbers and \(|a| &lt; 1\), \(|x| &lt; 1\), then \(1 + (1+a)x + (1+a+a^2)x^2 + \dots\) is equal to</p><hr/><p>যদি \(a, x\) বাস্তব সংখ্যা এবং \(|a| &lt; 1\), \(|x| &lt; 1\) হয়, তবে \(1 + (1+a)x + (1+a+a^2)x^2 + \dots\) এর মান হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the infinite series \(S = 1 + (1+a)x + (1+a+a^2)x^2 + \dots\) with \(|a| &lt; 1\) and \(|x| &lt; 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(|a| &lt; 1\) and \(|x| &lt; 1\), we also have \(|ax| &lt; 1\), so all infinite geometric series involved converge absolutely.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sum of finite geometric progression: \(1 + a + a^2 + \dots + a^n = \frac{1 - a^{n+1}}{1 - a}\) for \(a \neq 1\).<br/>2. Sum of infinite geometric series: \(\sum_{n=0}^{\infty} r^n = \frac{1}{1 - r}\) for \(|r| &lt; 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Write the general \((n+1)\)-th term of the series for \(n \ge 0\):<br/>\(T_{n+1} = (1 + a + \dots + a^n)x^n = \frac{1 - a^{n+1}}{1 - a}x^n\).<br/>Summing from \(n = 0\) to \(\infty\):<br/>\(S = \frac{1}{1 - a}\sum_{n=0}^{\infty} (x^n - a\cdot (ax)^n) = \frac{1}{1 - a}\left(\sum_{n=0}^{\infty} x^n - a\sum_{n=0}^{\infty} (ax)^n\right)\).<br/>Using the infinite geometric series formula:<br/>\(S = \frac{1}{1 - a}\left(\frac{1}{1 - x} - \frac{a}{1 - ax}\right) = \frac{1}{1 - a}\left(\frac{(1 - ax) - a(1 - x)}{(1 - x)(1 - ax)}\right)\).<br/>Simplifying the numerator: \((1 - ax) - a(1 - x) = 1 - ax - a + ax = 1 - a\).<br/>Since \(1 - a \neq 0\):<br/>\(S = \frac{1}{1 - a}\cdot\frac{1 - a}{(1 - x)(1 - ax)} = \frac{1}{(1 - x)(1 - ax)}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Setting \(a = 0\) gives \(1 + x + x^2 + \dots = \frac{1}{1 - x}\), which matches \(\frac{1}{(1 - x)(1 - 0)}\). Hence, the sum of the series is \(\frac{1}{(1 - x)(1 - ax)}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত অসীম শ্রেণিটি হলো \(S = 1 + (1+a)x + (1+a+a^2)x^2 + \dots\), যেখানে \(|a| &lt; 1\) এবং \(|x| &lt; 1\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(|a| &lt; 1\) এবং \(|x| &lt; 1\), তাই \(|ax| &lt; 1\)। ফলে সংশ্লিষ্ট সকল অসীম গুণোত্তর শ্রেণি অভিসারী।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. সসীম গুণোত্তর প্রগতির সমষ্টি: \(a \neq 1\)-এর জন্য \(1 + a + \dots + a^n = \frac{1 - a^{n+1}}{1 - a}\)।<br/>২. অসীম গুণোত্তর শ্রেণির সমষ্টি: \(|r| &lt; 1\)-এর জন্য \(\sum_{n=0}^{\infty} r^n = \frac{1}{1 - r}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(n \ge 0\)-এর জন্য শ্রেণিটির \((n+1)\)-তম পদ:<br/>\(T_{n+1} = (1 + a + \dots + a^n)x^n = \frac{1 - a^{n+1}}{1 - a}x^n\)।<br/>\(n = 0\) থেকে \(\infty\) পর্যন্ত সমষ্টি করে পাই:<br/>\(S = \frac{1}{1 - a}\left(\sum_{n=0}^{\infty} x^n - a\sum_{n=0}^{\infty} (ax)^n\right)\)<br/>\(= \frac{1}{1 - a}\left(\frac{1}{1 - x} - \frac{a}{1 - ax}\right) = \frac{1}{1 - a}\left(\frac{(1 - ax) - a(1 - x)}{(1 - x)(1 - ax)}\right)\)<br/>\(= \frac{1}{1 - a}\cdot\frac{1 - a}{(1 - x)(1 - ax)} = \frac{1}{(1 - x)(1 - ax)}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = 0\) বসালে \(1 + x + x^2 + \dots = \frac{1}{1 - x}\) পাওয়া যায়, যা সূত্রটিকে সমর্থন করে। অতএব, নির্ণেয় মান হলো \(\frac{1}{(1 - x)(1 - ax)}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{(1-a)(1-ax)}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{(1-a)(1-x)}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{(1-x)(1-ax)}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{(1+ax)(1-a)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q21 - Solution interval of logarithmic inequality</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(\log_{0.5}(x-1) &lt; \log_{0.09}(x-1)\), then \(x\) lies in the interval</p><hr/><p>যদি \(\log_{0.5}(x-1) &lt; \log_{0.09}(x-1)\) হয়, তবে \(x\) যে অন্তরালে থাকবে তা হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the logarithmic inequality \(\log_{0.5}(x-1) &lt; \log_{0.09}(x-1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the logarithms to be defined, the argument must be strictly positive: \(x - 1 &gt; 0 \implies x &gt; 1\). Also, since \(0 &lt; 0.09 &lt; 0.5 &lt; 1\), both \(\ln(0.09)\) and \(\ln(0.5)\) are negative, with \(\ln(0.09) &lt; \ln(0.5) &lt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Change of base formula: \(\log_b u = \frac{\ln u}{\ln b}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the inequality using natural logarithms:<br/>\(\frac{\ln(x - 1)}{\ln(0.5)} &lt; \frac{\ln(x - 1)}{\ln(0.09)}\).<br/>Rearranging all terms to one side:<br/>\(\ln(x - 1)\left(\frac{1}{\ln(0.5)} - \frac{1}{\ln(0.09)}\right) &lt; 0\).<br/>Since \(\ln(0.09) &lt; \ln(0.5) &lt; 0\), we have \(\frac{1}{\ln(0.5)} &lt; \frac{1}{\ln(0.09)} &lt; 0\), so \(\frac{1}{\ln(0.5)} - \frac{1}{\ln(0.09)} &lt; 0\).<br/>Dividing the inequality by this negative number reverses the inequality sign:<br/>\(\ln(x - 1) &gt; 0\).<br/>Exponentiating both sides:<br/>\(x - 1 &gt; e^0 = 1 \implies x &gt; 2\).<br/>Intersecting with the domain \(x &gt; 1\) gives \(x \in (2, \infty)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(x = 3\): \(\log_{0.5}(2) = -1\), while \(\log_{0.09}(2) &gt; -1\) (since \(0.09^{-1} = \frac{100}{9} &gt; 2\)), so \(-1 &lt; \log_{0.09}(2)\) holds. Thus, \(x\) lies in \((2, \infty)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত লগারিদমিক অসমতাটি হলো \(\log_{0.5}(x-1) &lt; \log_{0.09}(x-1)\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>লগারিদম সংজ্ঞাত হওয়ার জন্য \(x - 1 &gt; 0 \implies x &gt; 1\) হতে হবে। এছাড়া \(0 &lt; 0.09 &lt; 0.5 &lt; 1\) হওয়ায় \(\ln(0.09) &lt; \ln(0.5) &lt; 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নিধান পরিবর্তন সূত্র: \(\log_b u = \frac{\ln u}{\ln b}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>স্বাভাবিক লগারিদমে প্রকাশ করে পাই:<br/>\(\frac{\ln(x - 1)}{\ln(0.5)} &lt; \frac{\ln(x - 1)}{\ln(0.09)}\)।<br/>সব পদ একপাশে এনে পাই:<br/>\((x - 1)\)-এর লগারিদমসহ: \(\ln(x - 1)\left(\frac{1}{\ln(0.5)} - \frac{1}{\ln(0.09)}\right) &lt; 0\)।<br/>যেহেতু \(\ln(0.09) &lt; \ln(0.5) &lt; 0\), তাই \(\frac{1}{\ln(0.5)} - \frac{1}{\ln(0.09)} &lt; 0\)।<br/>এই ঋণাত্মক রাশি দ্বারা ভাগ করলে অসমতার চিহ্ন পরিবর্তিত হয়:<br/>\(\ln(x - 1) &gt; 0 \implies x - 1 &gt; 1 \implies x &gt; 2\)।<br/>অতএব, \(x \in (2, \infty)\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 3\) বসালে \(\log_{0.5}(2) = -1 &lt; \log_{0.09}(2)\) সত্য হয়। অতএব, \(x\) অবস্থিত \((2, \infty)\) অন্তরালে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-2, -1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>None of these</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:logarithms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q22 - Sum of consecutive powers of imaginary unit</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The value of \(\sum_{n=1}^{13} (i^n + i^{n+1})\), \(i = \sqrt{-1}\), is</p><hr/><p>\(\sum_{n=1}^{13} (i^n + i^{n+1})\), \(i = \sqrt{-1}\), এর মান হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(S = \sum_{n=1}^{13} (i^n + i^{n+1})\), where \(i = \sqrt{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The imaginary unit \(i\) satisfies \(i^2 = -1\), \(i^3 = -i\), and \(i^4 = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of any four consecutive integer powers of \(i\) is zero: \(i^k + i^{k+1} + i^{k+2} + i^{k+3} = i^k(1 + i - 1 - i) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factor out \((1 + i)\) from the general term:<br/>\(S = \sum_{n=1}^{13} i^n(1 + i) = (1 + i)\sum_{n=1}^{13} i^n\).<br/>Grouping the sum into blocks of four consecutive powers:<br/>\(\sum_{n=1}^{13} i^n = (i^1 + i^2 + i^3 + i^4) + (i^5 + i^6 + i^7 + i^8) + (i^9 + i^{10} + i^{11} + i^{12}) + i^{13} = 0 + 0 + 0 + i^{13}\).<br/>Since \(i^{13} = (i^4)^3 \cdot i = 1^3 \cdot i = i\), we get:<br/>\(S = (1 + i)i = i + i^2 = i - 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, using the geometric progression sum: \(\sum_{n=1}^{13} i^n = \frac{i(1 - i^{13})}{1 - i} = \frac{i(1 - i)}{1 - i} = i\), so \((1 + i)i = i - 1\). Thus, the value is \(i - 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(S = \sum_{n=1}^{13} (i^n + i^{n+1})\)-এর মান নির্ণয় করতে হবে, যেখানে \(i = \sqrt{-1}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>কাল্পনিক একক \(i\)-এর জন্য \(i^2 = -1\), \(i^3 = -i\) এবং \(i^4 = 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(i\)-এর যেকোনো চারটি পরপর পূর্ণসংখ্যার ঘাতের সমষ্টি শূন্য হয়: \(i^k + i^{k+1} + i^{k+2} + i^{k+3} = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\((1 + i)\) সাধারণ উৎপাদক নিয়ে পাই:<br/>\(S = (1 + i)\sum_{n=1}^{13} i^n\)।<br/>প্রথম \(12\)টি পদের সমষ্টি তিনটি চার-পদের গুচ্ছে বিভক্ত হয়ে শূন্য হয়:<br/>\(\sum_{n=1}^{13} i^n = 0 + 0 + 0 + i^{13} = i^{13}\)।<br/>যেহেতু \(i^{13} = (i^4)^3 \cdot i = i\), তাই:<br/>\(S = (1 + i)i = i + i^2 = i - 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>গুণোত্তর প্রগতির সূত্র থেকেও \(\sum_{n=1}^{13} i^n = \frac{i(1 - i^{13})}{1 - i} = i\), ফলে \((1+i)i = i - 1\)। অতএব, নির্ণেয় মান \(i - 1\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(i\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(i - 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q23 - Modulus of sum of unimodular complex numbers</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(z_1, z_2, z_3\) are imaginary numbers such that \(|z_1| = |z_2| = |z_3| = \left|\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3}\right| = 1\), then \(|z_1 + z_2 + z_3|\) is</p><hr/><p>\(z_1, z_2, z_3\) তিনটি কাল্পনিক রাশি। যদি \(|z_1| = |z_2| = |z_3| = \left|\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3}\right| = 1\) হয় তবে \(|z_1 + z_2 + z_3|\) এর মান হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given three complex numbers \(z_1, z_2, z_3\) satisfying \(|z_1| = |z_2| = |z_3| = 1\) and \(\left|\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3}\right| = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(|z_k| = 1\), each \(z_k\) is non-zero, so \(\frac{1}{z_k}\) is well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For any complex number \(z\), \(z\bar{z} = |z|^2\). Thus, if \(|z| = 1\), then \(\frac{1}{z} = \bar{z}\).<br/>2. Conjugate of a sum: \(\bar{z}_1 + \bar{z}_2 + \bar{z}_3 = \overline{z_1 + z_2 + z_3}\).<br/>3. Modulus of a conjugate: \(|\bar{w}| = |w|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(|z_1| = |z_2| = |z_3| = 1\), we have:<br/>\(\frac{1}{z_1} = \bar{z}_1\), \(\frac{1}{z_2} = \bar{z}_2\), and \(\frac{1}{z_3} = \bar{z}_3\).<br/>Substituting these into the given modulus condition:<br/>\(1 = \left|\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3}\right| = |\bar{z}_1 + \bar{z}_2 + \bar{z}_3| = |\overline{z_1 + z_2 + z_3}| = |z_1 + z_2 + z_3|\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(z_1 = i, z_2 = -i, z_3 = i\): \(|1/i - 1/i + 1/i| = |-i| = 1\) and \(|i - i + i| = |i| = 1\). Therefore, \(|z_1 + z_2 + z_3|\) is equal to \(1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>তিনটি জটিল রাশি \(z_1, z_2, z_3\)-এর জন্য \(|z_1| = |z_2| = |z_3| = 1\) এবং \(\left|\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3}\right| = 1\) প্রদত্ত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(|z_k| = 1\), তাই প্রতিটি \(z_k\) অশূন্য এবং \(\frac{1}{z_k}\) সংজ্ঞাত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. যেকোনো জটিল রাশি \(z\)-এর জন্য \(z\bar{z} = |z|^2\)। সুতরাং \(|z| = 1\) হলে \(\frac{1}{z} = \bar{z}\)।<br/>২. সমষ্টির অনুবন্ধী: \(\bar{z}_1 + \bar{z}_2 + \bar{z}_3 = \overline{z_1 + z_2 + z_3}\)।<br/>৩. অনুবন্ধী জটিল রাশির মডিউলাস: \(|\bar{w}| = |w|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(|z_1| = |z_2| = |z_3| = 1\) হওয়ায়:<br/>\(\frac{1}{z_1} = \bar{z}_1\), \(\frac{1}{z_2} = \bar{z}_2\), \(\frac{1}{z_3} = \bar{z}_3\)।<br/>প্রদত্ত শর্তে মান বসিয়ে পাই:<br/>\(1 = \left|\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3}\right| = |\bar{z}_1 + \bar{z}_2 + \bar{z}_3| = |\overline{z_1 + z_2 + z_3}| = |z_1 + z_2 + z_3|\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উদাহরণস্বরূপ \(z_1 = i, z_2 = -i, z_3 = i\) নিলে উভয় মডিউলাসের মান \(1\) হয়। অতএব, \(|z_1 + z_2 + z_3|\)-এর মান \(1\)-এর সমান।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>equal to 1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>less than 1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>greater than 1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>equal to 3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q24 - Roots of quadratic equation equal to coefficients</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(p, q\) are the roots of the equation \(x^2 + px + q = 0\), then</p><hr/><p>\(x^2 + px + q = 0\), সমীকরণের বীজদ্বয় \(p, q\) হলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(p\) and \(q\) are the roots of the quadratic equation \(x^2 + px + q = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The quadratic has leading coefficient \(1\), linear coefficient \(p\), and constant term \(q\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Vieta's formulas for \(ax^2 + bx + c = 0\) with roots \(\alpha, \beta\): \(\alpha + \beta = -\frac{b}{a}\) and \(\alpha\beta = \frac{c}{a}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Sum of the roots:<br/>\(p + q = -p \implies q = -2p\).<br/>Product of the roots:<br/>\(pq = q \implies q(p - 1) = 0\).<br/>This yields two cases:<br/>- Case 1: \(q = 0 \implies p = 0\).<br/>- Case 2: \(p = 1 \implies q = -2(1) = -2\).<br/>Among the non-zero solutions, we have \(p = 1, q = -2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(p = 1, q = -2\) into \(x^2 + px + q = 0\) gives \(x^2 + x - 2 = (x - 1)(x + 2) = 0\), whose roots are \(1\) and \(-2\), matching \(p\) and \(q\). Thus, \(p = 1, q = -2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(x^2 + px + q = 0\) দ্বিঘাত সমীকরণটির বীজদ্বয় হলো \(p\) এবং \(q\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমীকরণটিতে \(x^2\)-এর সহগ \(1\), \(x\)-এর সহগ \(p\) এবং ধ্রুবক পদ \(q\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ভিয়েতার সূত্র অনুযায়ী \(ax^2 + bx + c = 0\)-এর বীজদ্বয় \(\alpha, \beta\) হলে, \(\alpha + \beta = -\frac{b}{a}\) এবং \(\alpha\beta = \frac{c}{a}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বীজদ্বয়ের সমষ্টি:<br/>\(p + q = -p \implies q = -2p\)।<br/>বীজদ্বয়ের গুণফল:<br/>\(pq = q \implies q(p - 1) = 0\)।<br/>এখান থেকে দুটি সম্ভাবনা পাওয়া যায়:<br/>- ক্ষেত্র ১: \(q = 0 \implies p = 0\)।<br/>- ক্ষেত্র ২: \(p = 1 \implies q = -2(1) = -2\)।<br/>সুতরাং, অশূন্য সমাধানটি হলো \(p = 1, q = -2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(p = 1, q = -2\) বসালে সমীকরণটি হয় \(x^2 + x - 2 = (x - 1)(x + 2) = 0\), যার বীজদ্বয় \(1\) ও \(-2\)। অতএব, \(p = 1, q = -2\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p = 1, q = -2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = 0, q = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = -2, q = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p = -2, q = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q25 - Number of k values for roots in open interval</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The number of values of \(k\) for which the equation \(x^2 - 3x + k = 0\) has two distinct roots lying in the interval \((0, 1)\) is</p><hr/><p>\(k\) এর কয়টি মানের জন্য \(x^2 - 3x + k = 0\) এর বীজদ্বয় আলাদা হবে এবং উভয়েই \((0, 1)\) অন্তরালে থাকবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the quadratic equation \(x^2 - 3x + k = 0\), and both roots must be distinct and lie in the open interval \((0, 1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the two distinct roots be \(\alpha\) and \(\beta\), with \(0 &lt; \alpha &lt; 1\) and \(0 &lt; \beta &lt; 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Vieta's formulas, for \(x^2 + bx + c = 0\), the sum of the roots is \(\alpha + \beta = -b\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>If \(0 &lt; \alpha &lt; 1\) and \(0 &lt; \beta &lt; 1\), then adding the two inequalities gives:<br/>\(0 &lt; \alpha + \beta &lt; 2\).<br/>However, from the given equation \(x^2 - 3x + k = 0\), the sum of the roots is:<br/>\(\alpha + \beta = 3\).<br/>Since \(3\) is not less than \(2\), it is impossible for both roots to lie in \((0, 1)\) for any real value of \(k\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Even geometrically, the axis of symmetry of the parabola \(y = x^2 - 3x + k\) is \(x = \frac{3}{2} = 1.5\), which lies outside \((0, 1)\), so two distinct roots cannot both be in \((0, 1)\). Thus, no value of \(k\) satisfies the requirement.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(x^2 - 3x + k = 0\) দ্বিঘাত সমীকরণের বীজদ্বয় পৃথক এবং উভয়েই \((0, 1)\) অন্তরালে অবস্থিত হতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি সমীকরণটির দুটি পৃথক বীজ হলো \(\alpha\) ও \(\beta\), যেখানে \(0 &lt; \alpha &lt; 1\) এবং \(0 &lt; \beta &lt; 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ভিয়েতার সূত্র অনুযায়ী \(x^2 + bx + c = 0\) সমীকরণের বীজদ্বয়ের সমষ্টি \(\alpha + \beta = -b\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যদি \(0 &lt; \alpha &lt; 1\) এবং \(0 &lt; \beta &lt; 1\) হয়, তবে উভয় অসমতা যোগ করে পাই:<br/>\(0 &lt; \alpha + \beta &lt; 2\)।<br/>কিন্তু প্রদত্ত সমীকরণ \(x^2 - 3x + k = 0\) থেকে বীজদ্বয়ের সমষ্টি হলো:<br/>\(\alpha + \beta = 3\)।<br/>যেহেতু \(3 &lt; 2\) অসম্ভব, তাই \(k\)-এর কোনো বাস্তব মানের জন্যই বীজদ্বয় \((0, 1)\) অন্তরালে থাকতে পারে না।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>জ্যামিতিকভাবেও \(y = x^2 - 3x + k\) অধিবৃত্তের প্রতিসাম্য অক্ষ \(x = \frac{3}{2}\), যা \((0, 1)\)-এর বাইরে অবস্থিত। অতএব, এরূপ কোনো মান নেই।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>three</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinitely many</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>no value of \(k\) satisfies the requirement</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q26 - Permutations of ARRANGE with R together</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The number of ways in which the letters of the word ARRANGE can be permuted such that the R's occur together is</p><hr/><p>ARRANGE শব্দটির অক্ষরগুলিকে যত রকমভাবে বিন্যাস করা যায়, যাতে R পাশাপাশি থাকবে, তা হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given word is ARRANGE, which consists of \(7\) letters: A (2 times), R (2 times), N (1 time), G (1 time), and E (1 time). The two R's must occur together.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We treat the two identical R's as a single combined block \((RR)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of distinct permutations of \(n\) objects where \(p_1, p_2, \dots\) are identical is \(\frac{n!}{p_1!\,p_2!\dots}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Grouping the two R's as one unit \((RR)\), we now have \(6\) units to arrange: \((RR), A, A, N, G, E\).<br/>Among these \(6\) units, the letter A is repeated \(2\) times, and the remaining units are distinct.<br/>Therefore, the number of permutations is:<br/>\(\frac{6!}{2!}\).<br/>(The two R's within the block \((RR)\) are identical, so they can be arranged among themselves in only \(\frac{2!}{2!} = 1\) way.)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Total permutations without restriction is \(\frac{7!}{2!\,2!} = 1260\), and with R's together is \(\frac{6!}{2!} = 360 &lt; 1260\). Hence, the required number of ways is \(\frac{6!}{2!}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত শব্দটি হলো ARRANGE, যাতে \(7\)টি অক্ষর আছে: A (\(2\)টি), R (\(2\)টি), N (\(1\)টি), G (\(1\)টি) এবং E (\(1\)টি)। দুটি R-কে সর্বদা পাশাপাশি রাখতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>অভিন্ন দুটি R-কে একটি একক গুচ্ছ \((RR)\) হিসেবে বিবেচনা করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\)-টি বস্তুর মধ্যে \(p_1, p_2, \dots\) সংখ্যক বস্তু অভিন্ন হলে মোট বিন্যাস সংখ্যা হলো \(\frac{n!}{p_1!\,p_2!\dots}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>দুটি R-কে একসাথে একটি একক ধরলে মোট \(6\)টি একক পাওয়া যায়: \((RR), A, A, N, G, E\)।<br/>এই \(6\)টি এককের মধ্যে A অক্ষরটি \(2\) বার আছে এবং বাকিগুলি পৃথক।<br/>সুতরাং, নির্ণেয় বিন্যাস সংখ্যা হলো:<br/>\(\frac{6!}{2!}\)।<br/>(গুচ্ছের ভেতরের দুটি R অভিন্ন হওয়ায় তাদের নিজেদের মধ্যে বিন্যাস সংখ্যা \(1\)।)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>শর্তহীন মোট বিন্যাস \(\frac{7!}{2!\,2!} = 1260\) এবং R-গুলি একসাথে থাকলে বিন্যাস \(\frac{6!}{2!} = 360\)। অতএব, নির্ণেয় সংখ্যা \(\frac{6!}{2!}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{7!}{2!\,2!}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{7!}{2!}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{6!}{2!}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5!}{2!} \times \frac{2!}{2!}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q27 - Solving combinatorial equation for r</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(\frac{1}{{}^{5}C_r} + \frac{1}{{}^{6}C_r} = \frac{1}{{}^{4}C_r}\), then the value of \(r\) is equal to</p><hr/><p>যদি \(\frac{1}{{}^{5}C_r} + \frac{1}{{}^{6}C_r} = \frac{1}{{}^{4}C_r}\) হয়, তাহলে \(r\)-এর মান হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\frac{1}{{}^{5}C_r} + \frac{1}{{}^{6}C_r} = \frac{1}{{}^{4}C_r}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \({}^{4}C_r\) to be defined, \(r\) must be a non-negative integer satisfying \(0 \le r \le 4\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\({}^{n}C_r = \frac{n!}{r!(n - r)!}\), so \(\frac{{}^{n}C_r}{{}^{n-1}C_r} = \frac{n}{n - r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply the entire equation by \({}^{4}C_r\):<br/>\(\frac{{}^{4}C_r}{{}^{5}C_r} + \frac{{}^{4}C_r}{{}^{6}C_r} = 1\).<br/>Using \({}^{5}C_r = \frac{5}{5 - r}{}^{4}C_r\) and \({}^{6}C_r = \frac{6}{6 - r} \cdot \frac{5}{5 - r}{}^{4}C_r\):<br/>\(\frac{5 - r}{5} + \frac{(5 - r)(6 - r)}{30} = 1\).<br/>Multiplying both sides by \(30\):<br/>\(6(5 - r) + (5 - r)(6 - r) = 30\)<br/>\(30 - 6r + 30 - 11r + r^2 = 30\)<br/>\(r^2 - 17r + 30 = 0\)<br/>\((r - 2)(r - 15) = 0\).<br/>Since \(0 \le r \le 4\), the only valid solution is \(r = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(r = 2\): \({}^{5}C_2 = 10\), \({}^{6}C_2 = 15\), and \({}^{4}C_2 = 6\). Then \(\frac{1}{10} + \frac{1}{15} = \frac{5}{30} = \frac{1}{6}\), which holds. Thus, \(r = 2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত সমীকরণটি হলো \(\frac{1}{{}^{5}C_r} + \frac{1}{{}^{6}C_r} = \frac{1}{{}^{4}C_r}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\({}^{4}C_r\) সংজ্ঞাত হওয়ার জন্য \(r\) একটি অঋণাত্মক পূর্ণসংখ্যা এবং \(0 \le r \le 4\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\({}^{n}C_r = \frac{n!}{r!(n - r)!}\), অর্থাৎ \(\frac{{}^{n}C_r}{{}^{n-1}C_r} = \frac{n}{n - r}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমীকরণের উভয় পক্ষকে \({}^{4}C_r\) দিয়ে গুণ করে পাই:<br/>\(\frac{{}^{4}C_r}{{}^{5}C_r} + \frac{{}^{4}C_r}{{}^{6}C_r} = 1\)।<br/>সমবায়ের অনুপাত বসিয়ে পাই:<br/>\(\frac{5 - r}{5} + \frac{(5 - r)(6 - r)}{30} = 1\)।<br/>উভয় পক্ষকে \(30\) দিয়ে গুণ করে পাই:<br/>\(6(5 - r) + (5 - r)(6 - r) = 30\)<br/>\(r^2 - 17r + 30 = 0\)<br/>\((r - 2)(r - 15) = 0\)।<br/>যেহেতু \(0 \le r \le 4\), তাই গ্রহণযোগ্য মান \(r = 2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(r = 2\) বসালে \(\frac{1}{10} + \frac{1}{15} = \frac{1}{6}\), যা সমীকরণটিকে সিদ্ধ করে। অতএব, \(r = 2\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q28 - Divisibility of n cube plus 2n</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For positive integer \(n\), \(n^3 + 2n\) is always divisible by</p><hr/><p>ধনাত্মক পূর্ণসংখ্যা \(n\)-এর জন্য, \(n^3 + 2n\) সর্বদা বিভাজ্য হয়</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We consider the expression \(n^3 + 2n\), where \(n\) is any positive integer.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n \in \{1, 2, 3, \dots\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The product of any three consecutive integers \((n - 1)n(n + 1)\) is always divisible by \(3! = 6\), and in particular by \(3\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(n^3 + 2n\) by subtracting and adding \(n\):<br/>\(n^3 + 2n = (n^3 - n) + 3n = n(n^2 - 1) + 3n = (n - 1)n(n + 1) + 3n\).<br/>Since \((n - 1)n(n + 1)\) is the product of three consecutive integers, it is always divisible by \(3\).<br/>Also, \(3n\) is clearly divisible by \(3\).<br/>Therefore, their sum \(n^3 + 2n\) is always divisible by \(3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(1^3 + 2(1) = 3\), which is divisible by \(3\) but not by \(5\), \(6\), or \(7\). Hence, \(n^3 + 2n\) is always divisible by \(3\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত রাশিটি হলো \(n^3 + 2n\), যেখানে \(n\) একটি ধনাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(n \in \{1, 2, 3, \dots\}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো তিনটি পরপর পূর্ণসংখ্যার গুণফল \((n - 1)n(n + 1)\) সর্বদা \(3! = 6\) দ্বারা এবং বিশেষত \(3\) দ্বারা বিভাজ্য।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(n^3 + 2n\)-কে সাজিয়ে লিখে পাই:<br/>\(n^3 + 2n = (n^3 - n) + 3n = n(n^2 - 1) + 3n = (n - 1)n(n + 1) + 3n\)।<br/>যেহেতু \((n - 1)n(n + 1)\) তিনটি পরপর পূর্ণসংখ্যার গুণফল, তাই এটি সর্বদা \(3\) দ্বারা বিভাজ্য।<br/>আবার \(3n\) স্পষ্টতই \(3\) দ্বারা বিভাজ্য।<br/>সুতরাং, এদের সমষ্টি \(n^3 + 2n\) সর্বদা \(3\) দ্বারা বিভাজ্য।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\) হলে \(1^3 + 2(1) = 3\), যা \(3\) দ্বারা বিভাজ্য কিন্তু \(5, 6\) বা \(7\) দ্বারা বিভাজ্য নয়। অতএব, \(n^3 + 2n\) সর্বদা \(3\) দিয়ে বিভাজ্য।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:mathematical-induction</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q29 - Coefficient of x to 17 in product</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In the expansion of \((x - 1)(x - 2)\dots(x - 18)\), the coefficient of \(x^{17}\) is</p><hr/><p>\((x - 1)(x - 2)\dots(x - 18)\)-এই বিস্তৃতিতে \(x^{17}\)-এর সহগ হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial product \(P(x) = (x - 1)(x - 2)\dots(x - 18)\), which has \(18\) linear factors.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(P(x)\) is a monic polynomial of degree \(18\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. In the expansion of \(\prod_{k=1}^{n}(x - a_k) = x^n - \left(\sum_{k=1}^{n} a_k\right)x^{n-1} + \dots\), the coefficient of \(x^{n-1}\) is \(-\sum_{k=1}^{n} a_k\).<br/>2. Sum of the first \(n\) natural numbers: \(\sum_{k=1}^{n} k = \frac{n(n + 1)}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>To form the \(x^{17}\) term from the \(18\) factors, we choose \(x\) from \(17\) factors and the constant term \(-k\) from the remaining factor. Summing over all \(18\) choices:<br/>Coefficient of \(x^{17} = -(1 + 2 + 3 + \dots + 18)\).<br/>Using the sum formula with \(n = 18\):<br/>\(-\sum_{k=1}^{18} k = -\frac{18 \times 19}{2} = -9 \times 19 = -171\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The average of \(1, 2, \dots, 18\) is \(9.5\), and \(18 \times 9.5 = 171\), with a minus sign giving \(-171\). Thus, the coefficient of \(x^{17}\) is \(-171\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত রাশিমালাটি হলো \(P(x) = (x - 1)(x - 2)\dots(x - 18)\), যাতে \(18\)টি একঘাত উৎপাদক রয়েছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(P(x)\) হলো \(18\) ঘাতের একটি বহুপদী সংখ্যামালা যার মুখ্য সহগ \(1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\prod_{k=1}^{n}(x - a_k)\)-এর বিস্তৃতিতে \(x^{n-1}\)-এর সহগ হলো \(-\sum_{k=1}^{n} a_k\)।<br/>২. প্রথম \(n\)টি স্বাভাবিক সংখ্যার সমষ্টি: \(\sum_{k=1}^{n} k = \frac{n(n + 1)}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(18\)টি উৎপাদকের মধ্যে \(17\)টি থেকে \(x\) এবং বাকি একটি থেকে ধ্রুবক পদ \(-k\) নিলে \(x^{17}\) পদটি গঠিত হয়। সুতরাং:<br/>\(x^{17}\)-এর সহগ \(= -(1 + 2 + 3 + \dots + 18)\)<br/>\(= -\frac{18 \times 19}{2} = -9 \times 19 = -171\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(1\) থেকে \(18\)-এর গড় \(9.5\), এবং \(18 \times 9.5 = 171\), ঋণাত্মক চিহ্নসহ \(-171\)। অতএব, \(x^{17}\)-এর সহগ \(-171\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>684</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>-171</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>171</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-342</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2016_CAT1_MCQ_Q30 - Binomial sum of cosines using Euler formula</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>\(1 + {}^nC_1 \cos\theta + {}^nC_2 \cos 2\theta + \dots + {}^nC_n \cos n\theta\) equals</p><hr/><p>\(1 + {}^nC_1 \cos\theta + {}^nC_2 \cos 2\theta + \dots + {}^nC_n \cos n\theta\) সমান</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the finite trigonometric sum \(S = 1 + {}^nC_1 \cos\theta + {}^nC_2 \cos 2\theta + \dots + {}^nC_n \cos n\theta\), where \(n\) is a positive integer and \(\theta \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We represent \(\cos(k\theta)\) as the real part of \(e^{ik\theta}\), where \(i = \sqrt{-1}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Euler's formula: \(e^{i\phi} = \cos\phi + i\sin\phi\), so \(\operatorname{Re}(e^{i\phi}) = \cos\phi\).<br/>2. Binomial theorem: \((1 + z)^n = \sum_{k=0}^{n} {}^nC_k z^k\).<br/>3. Half-angle identity: \(1 + e^{i\theta} = e^{i\theta/2}\left(e^{-i\theta/2} + e^{i\theta/2}\right) = 2\cos\left(\frac{\theta}{2}\right) e^{i\theta/2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expressing \(S\) as the real part of a complex binomial sum:<br/>\(S = \operatorname{Re}\left(\sum_{k=0}^{n} {}^nC_k e^{ik\theta}\right) = \operatorname{Re}\left((1 + e^{i\theta})^n\right)\).<br/>Using \(1 + e^{i\theta} = 2\cos\left(\frac{\theta}{2}\right) e^{i\theta/2}\):<br/>\((1 + e^{i\theta})^n = \left(2\cos\frac{\theta}{2}\right)^n e^{in\theta/2} = \left(2\cos\frac{\theta}{2}\right)^n \left(\cos\frac{n\theta}{2} + i\sin\frac{n\theta}{2}\right)\).<br/>Taking the real part:<br/>\(S = \left(2\cos\frac{\theta}{2}\right)^n \cos\frac{n\theta}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(\theta = 0\): \(S = 1 + {}^nC_1 + \dots + {}^nC_n = 2^n\), and \(\left(2\cos 0\right)^n \cos 0 = 2^n\). Testing \(n = 1\): \(1 + \cos\theta = 2\cos^2(\frac{\theta}{2}) = (2\cos\frac{\theta}{2})^1 \cos\frac{\theta}{2}\). Both checks match. Thus, the sum equals \(\left(2\cos\frac{\theta}{2}\right)^n \cos\frac{n\theta}{2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(S = 1 + {}^nC_1 \cos\theta + {}^nC_2 \cos 2\theta + \dots + {}^nC_n \cos n\theta\) সমষ্টিটির মান নির্ণয় করতে হবে, যেখানে \(n\) একটি ধনাত্মক পূর্ণসংখ্যা এবং \(\theta \in \mathbb{R}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\cos(k\theta)\)-কে \(e^{ik\theta}\)-এর বাস্তব অংশ হিসেবে প্রকাশ করা হলো, যেখানে \(i = \sqrt{-1}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. অয়েলারের সূত্র: \(e^{i\phi} = \cos\phi + i\sin\phi\), অর্থাৎ \(\operatorname{Re}(e^{i\phi}) = \cos\phi\)।<br/>২. দ্বিপদ উপপাদ্য: \((1 + z)^n = \sum_{k=0}^{n} {}^nC_k z^k\)।<br/>৩. অর্ধকোণ অভেদ: \(1 + e^{i\theta} = e^{i\theta/2}\left(e^{-i\theta/2} + e^{i\theta/2}\right) = 2\cos\left(\frac{\theta}{2}\right) e^{i\theta/2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(S\)-কে জটিল দ্বিপদ সমষ্টির বাস্তব অংশ রূপে লিখে পাই:<br/>\(S = \operatorname{Re}\left(\sum_{k=0}^{n} {}^nC_k e^{ik\theta}\right) = \operatorname{Re}\left((1 + e^{i\theta})^n\right)\)।<br/>\(1 + e^{i\theta} = 2\cos\left(\frac{\theta}{2}\right) e^{i\theta/2}\) বসিয়ে পাই:<br/>\((1 + e^{i\theta})^n = \left(2\cos\frac{\theta}{2}\right)^n e^{in\theta/2} = \left(2\cos\frac{\theta}{2}\right)^n \left(\cos\frac{n\theta}{2} + i\sin\frac{n\theta}{2}\right)\)।<br/>বাস্তব অংশ নিয়ে পাই:<br/>\(S = \left(2\cos\frac{\theta}{2}\right)^n \cos\frac{n\theta}{2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\theta = 0\) বসালে \(S = 2^n\) এবং \(\left(2\cos 0\right)^n \cos 0 = 2^n\) পাওয়া যায়। আবার \(n = 1\)-এর জন্য \(1 + \cos\theta = 2\cos^2(\frac{\theta}{2})\) সূত্রটিকে সমর্থন করে। অতএব, নির্ণেয় মান হলো \(\left(2\cos\frac{\theta}{2}\right)^n \cos\frac{n\theta}{2}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(2\cos\frac{\theta}{2}\right)^n \cos\frac{n\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\cos^2\frac{n\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\cos^{2n}\frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(2\cos^2\frac{\theta}{2}\right)^n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q69 - Properties of trigonometric relation on real numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any two real numbers \(\theta\) and \(\varphi\), we define \(\theta R\varphi\) if and only if \(\sec^2\theta - \tan^2\varphi = 1\). The relation \(R\) is</p><hr/><p>যে কোন দুটি বাস্তব সংখ্যা \(\theta\) এবং \(\varphi\)-এর জন্য, ধরা যাক \(\theta R\varphi\) যদি এবং কেবলমাত্র যদি \(\sec^2\theta - \tan^2\varphi = 1\) হয় তা হলে \(R\) সম্বন্ধটি (relation)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The relation \(R\) is defined on the set of all real numbers \(\mathbb{R}\) such that \(\theta R\varphi\) holds if and only if \(\sec^2\theta - \tan^2\varphi = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\sec^2\theta\) and \(\tan^2\varphi\) to be defined as real numbers, \(\theta\) and \(\varphi\) must not be odd multiples of \(\frac{\pi}{2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Trigonometric identity: \(\sec^2 x - \tan^2 x = 1\) for all \(x \neq (2n+1)\frac{\pi}{2}\), \(n \in \mathbb{Z}\).<br/>Definitions of reflexive, symmetric, and transitive relations on \(\mathbb{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Reflexivity:</em> For \(\theta = \frac{\pi}{2} \in \mathbb{R}\), \(\sec\left(\frac{\pi}{2}\right)\) and \(\tan\left(\frac{\pi}{2}\right)\) are undefined, so \(\sec^2\left(\frac{\pi}{2}\right) - \tan^2\left(\frac{\pi}{2}\right) = 1\) does not hold. Hence, \(R\) is not reflexive on \(\mathbb{R}\).<br/>2. <em>Symmetry:</em> Suppose \(\theta R\varphi\). Then \(\sec^2\theta - \tan^2\varphi = 1\), which implies both \(\theta\) and \(\varphi\) are not odd multiples of \(\frac{\pi}{2}\). Substituting \(\sec^2\theta = 1 + \tan^2\theta\) and \(\tan^2\varphi = \sec^2\varphi - 1\) gives:<br/>\[(1 + \tan^2\theta) - (\sec^2\varphi - 1) = 1 \implies \sec^2\varphi - \tan^2\theta = 1\]<br/>Thus \(\varphi R\theta\), so \(R\) is symmetric.<br/>3. <em>Transitivity:</em> If \(\theta R\varphi\) and \(\varphi R\psi\), then \(\tan^2\theta = \tan^2\varphi\) and \(\tan^2\varphi = \tan^2\psi\), which yields \(\tan^2\theta = \tan^2\psi\), or \(\sec^2\theta - \tan^2\psi = 1\). Thus \(R\) is transitive as well.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(R\) fails reflexivity at odd multiples of \(\frac{\pi}{2}\) while satisfying symmetry, the relation \(R\) is symmetric but not reflexive.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>সকল বাস্তব সংখ্যার সেট \(\mathbb{R}\)-এর উপর \(R\) সম্বন্ধটি এমনভাবে সংজ্ঞায়িত যে \(\theta R\varphi\) হবে যদি এবং কেবলমাত্র যদি \(\sec^2\theta - \tan^2\varphi = 1\) হয়।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>বাস্তব সংখ্যা হিসেবে \(\sec^2\theta\) এবং \(\tan^2\varphi\) সংজ্ঞায়িত হওয়ার জন্য \(\theta\) এবং \(\varphi\)-এর মান \(\frac{\pi}{2}\)-এর বিজোড় গুণিতক হতে পারবে না।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>ত্রিকোণমিতিক অভেদ: \(\sec^2 x - \tan^2 x = 1\), যেখানে \(x \neq (2n+1)\frac{\pi}{2}\), \(n \in \mathbb{Z}\)।<br/>\(\mathbb{R}\)-এর উপর স্বসম, প্রতিসম এবং সংক্রমণ সম্বন্ধের সংজ্ঞা।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. <em>স্বসমতা (Reflexivity):</em> \(\theta = \frac{\pi}{2} \in \mathbb{R}\)-এর জন্য \(\sec\left(\frac{\pi}{2}\right)\) এবং \(\tan\left(\frac{\pi}{2}\right)\) অসংজ্ঞায়িত, তাই \(\sec^2\left(\frac{\pi}{2}\right) - \tan^2\left(\frac{\pi}{2}\right) = 1\) সত্য নয়। অতএব, \(\mathbb{R}\)-এর উপর \(R\) স্বসম নয়।<br/>২. <em>প্রতিসমতা (Symmetry):</em> ধরি \(\theta R\varphi\)। তা হলে \(\sec^2\theta - \tan^2\varphi = 1\), অর্থাৎ \(\theta\) এবং \(\varphi\) উভয়েই \(\frac{\pi}{2}\)-এর বিজোড় গুণিতক নয়। \(\sec^2\theta = 1 + \tan^2\theta\) এবং \(\tan^2\varphi = \sec^2\varphi - 1\) বসিয়ে পাই:<br/>\[(1 + \tan^2\theta) - (\sec^2\varphi - 1) = 1 \implies \sec^2\varphi - \tan^2\theta = 1\]<br/>সুতরাং \(\varphi R\theta\), অর্থাৎ \(R\) প্রতিসম।<br/>৩. <em>সংক্রমণতা (Transitivity):</em> যদি \(\theta R\varphi\) এবং \(\varphi R\psi\) হয়, তবে \(\tan^2\theta = \tan^2\varphi\) এবং \(\tan^2\varphi = \tan^2\psi\) থেকে পাওয়া যায় \(\tan^2\theta = \tan^2\psi\), অর্থাৎ \(\sec^2\theta - \tan^2\psi = 1\)। তাই \(R\) সংক্রমণও বটে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\frac{\pi}{2}\)-এর বিজোড় গুণিতক বিন্দুগুলিতে \(R\) স্বসম নয় কিন্তু প্রতিসমতা মেনে চলে, তাই \(R\) সম্বন্ধটি প্রতিসম কিন্তু স্বসম নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>reflexive but not transitive</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>symmetric but not reflexive</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>both reflexive and symmetric but not transitive</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>an equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q70 - Minimum value of exponential trigonometric sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The minimum value of \(2^{\sin x} + 2^{\cos x}\) is</p><hr/><p>\(2^{\sin x} + 2^{\cos x}\) অপেক্ষকটির লঘিষ্ঠ মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the minimum value of the function \(f(x) = 2^{\sin x} + 2^{\cos x}\) for \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(2^t &gt; 0\) for all real \(t\), both \(2^{\sin x}\) and \(2^{\cos x}\) are strictly positive quantities.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. AM-GM Inequality: For positive numbers \(a\) and \(b\), \(\frac{a + b}{2} \ge \sqrt{ab}\), with equality when \(a = b\).<br/>2. Range of \(\sin x + \cos x\): \(-\sqrt{2} \le \sin x + \cos x \le \sqrt{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the AM-GM inequality to \(2^{\sin x}\) and \(2^{\cos x}\):<br/>\[\frac{2^{\sin x} + 2^{\cos x}}{2} \ge \sqrt{2^{\sin x} \cdot 2^{\cos x}} = 2^{\frac{\sin x + \cos x}{2}}\]<br/>Multiplying both sides by \(2\):<br/>\[2^{\sin x} + 2^{\cos x} \ge 2 \cdot 2^{\frac{\sin x + \cos x}{2}} = 2^{1 + \frac{\sin x + \cos x}{2}}\]<br/>Since \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\), its minimum value is \(-\sqrt{2}\), which occurs when \(\sin x = \cos x = -\frac{1}{\sqrt{2}}\) (for example, at \(x = \frac{5\pi}{4}\)).<br/>At this point, \(2^{\sin x} = 2^{\cos x}\), so equality holds simultaneously in the AM-GM inequality.<br/>Substituting \(\sin x + \cos x = -\sqrt{2}\):<br/>\[\min\left(2^{\sin x} + 2^{\cos x}\right) = 2^{1 - \frac{\sqrt{2}}{2}} = 2^{1 - 1/\sqrt{2}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \frac{5\pi}{4}\), \(2^{-1/\sqrt{2}} + 2^{-1/\sqrt{2}} = 2 \cdot 2^{-1/\sqrt{2}} = 2^{1 - 1/\sqrt{2}}\), confirming the minimum is attainable. Thus, the minimum value is \(2^{1 - 1/\sqrt{2}}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(x \in \mathbb{R}\)-এর জন্য \(f(x) = 2^{\sin x} + 2^{\cos x}\) অপেক্ষকটির লঘিষ্ঠ মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>যেকোনো বাস্তব সংখ্যা \(t\)-এর জন্য \(2^t &gt; 0\), তাই \(2^{\sin x}\) এবং \(2^{\cos x}\) উভয়ই ধনাত্মক রাশি।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>১. AM-GM অসমতা: দুটি ধনাত্মক সংখ্যা \(a\) ও \(b\)-এর জন্য \(\frac{a + b}{2} \ge \sqrt{ab}\), এবং \(a = b\) হলে সমতা প্রতিষ্ঠিত হয়।<br/>২. \(\sin x + \cos x\)-এর প্রসার: \(-\sqrt{2} \le \sin x + \cos x \le \sqrt{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2^{\sin x}\) এবং \(2^{\cos x}\)-এর উপর AM-GM অসমতা প্রয়োগ করে পাই:<br/>\[\frac{2^{\sin x} + 2^{\cos x}}{2} \ge \sqrt{2^{\sin x} \cdot 2^{\cos x}} = 2^{\frac{\sin x + \cos x}{2}}\]<br/>উভয় পক্ষকে \(2\) দিয়ে গুণ করে পাই:<br/>\[2^{\sin x} + 2^{\cos x} \ge 2 \cdot 2^{\frac{\sin x + \cos x}{2}} = 2^{1 + \frac{\sin x + \cos x}{2}}\]<br/>যেহেতু \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\), তাই এর সর্বনিম্ন মান \(-\sqrt{2}\), যা \(\sin x = \cos x = -\frac{1}{\sqrt{2}}\) হলে (যেমন \(x = \frac{5\pi}{4}\)-এ) পাওয়া যায়।<br/>এই বিন্দুতে \(2^{\sin x} = 2^{\cos x}\), তাই AM-GM অসমতাতেও সমতা বজায় থাকে।<br/>\(\sin x + \cos x = -\sqrt{2}\) বসিয়ে পাই:<br/>\[\min\left(2^{\sin x} + 2^{\cos x}\right) = 2^{1 - \frac{\sqrt{2}}{2}} = 2^{1 - 1/\sqrt{2}}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = \frac{5\pi}{4}\)-এ \(2^{-1/\sqrt{2}} + 2^{-1/\sqrt{2}} = 2 \cdot 2^{-1/\sqrt{2}} = 2^{1 - 1/\sqrt{2}}\), যা প্রমাণ করে এই লঘিষ্ঠ মানটি অর্জনযোগ্য। অতএব, নির্ণেয় লঘিষ্ঠ মান হল \(2^{1 - 1/\sqrt{2}}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2^{1-1/\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2^{1+1/\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2^{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q71 - Equivalence relation on 3x3 real matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>We define a binary relation \(\sim\) on the set of all \(3 \times 3\) real matrices as \(A \sim B\) if and only if there exist invertible matrices \(P\) and \(Q\) such that \(B = PAQ^{-1}\). The binary relation \(\sim\) is</p><hr/><p>সকল \(3 \times 3\) বাস্তব ম্যাট্রিক্স-এর (\(3 \times 3\) real matrices) সেটের উপর একটি সম্বন্ধ (relation) নিম্নরূপ: \(A \sim B\) হবে যদি এবং কেবলমাত্র যদি দুটি বিপরীতকরণ যোগ্য (Invertible) ম্যাট্রিক্স \(P, Q\) পাওয়া যায় যাদের জন্য \(B = PAQ^{-1}\) সিদ্ধ হয়। সম্বন্ধ (relation) \(\sim\) টি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(M_3(\mathbb{R})\) be the set of all \(3 \times 3\) real matrices. The relation \(\sim\) is defined by \(A \sim B \iff B = PAQ^{-1}\) for some invertible \(3 \times 3\) matrices \(P\) and \(Q\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The identity matrix \(I_3\) is invertible, and the product and inverses of invertible matrices are also invertible.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A binary relation is an equivalence relation if and only if it is reflexive, symmetric, and transitive.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Reflexivity:</em> For any \(A \in M_3(\mathbb{R})\), choose \(P = I_3\) and \(Q = I_3\). Both are invertible and \(A = I_3 A I_3^{-1}\), so \(A \sim A\).<br/>2. <em>Symmetry:</em> Suppose \(A \sim B\), so \(B = PAQ^{-1}\) for invertible matrices \(P, Q\). Multiplying on the left by \(P^{-1}\) and on the right by \(Q\) gives:<br/>\[A = P^{-1} B Q = P^{-1} B (Q^{-1})^{-1}\]<br/>Since \(P^{-1}\) and \(Q^{-1}\) are invertible, we have \(B \sim A\).<br/>3. <em>Transitivity:</em> Suppose \(A \sim B\) and \(B \sim C\). Then \(B = P_1 A Q_1^{-1}\) and \(C = P_2 B Q_2^{-1}\) for invertible matrices \(P_1, Q_1, P_2, Q_2\). Substituting \(B\) into \(C\) gives:<br/>\[C = P_2 (P_1 A Q_1^{-1}) Q_2^{-1} = (P_2 P_1) A (Q_2 Q_1)^{-1}\]<br/>Since \(P_2 P_1\) and \(Q_2 Q_1\) are invertible, we obtain \(A \sim C\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the relation \(\sim\) is reflexive, symmetric, and transitive, it is an equivalence relation.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>ধরি \(M_3(\mathbb{R})\) হল সকল \(3 \times 3\) বাস্তব ম্যাট্রিক্সের সেট। \(\sim\) সম্বন্ধটি সংজ্ঞায়িত: \(A \sim B \iff B = PAQ^{-1}\), যেখানে \(P\) এবং \(Q\) দুটি বিপরীতকরণযোগ্য \(3 \times 3\) ম্যাট্রিক্স।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>একক ম্যাট্রিক্স \(I_3\) বিপরীতকরণযোগ্য, এবং বিপরীতকরণযোগ্য ম্যাট্রিক্সের গুণফল ও বিপরীত ম্যাট্রিক্সও বিপরীতকরণযোগ্য হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>একটি দ্বিপদ সম্বন্ধ সমতুল্যতা সম্বন্ধ (equivalence relation) হয় যদি এবং কেবলমাত্র যদি তা স্বসম, প্রতিসম এবং সংক্রমণ হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. <em>স্বসমতা (Reflexivity):</em> যেকোনো \(A \in M_3(\mathbb{R})\)-এর জন্য \(P = I_3\) এবং \(Q = I_3\) নিলে, উভয়ই বিপরীতকরণযোগ্য এবং \(A = I_3 A I_3^{-1}\), তাই \(A \sim A\)।<br/>২. <em>প্রতিসমতা (Symmetry):</em> ধরি \(A \sim B\), অর্থাৎ \(B = PAQ^{-1}\) যেখানে \(P, Q\) বিপরীতকরণযোগ্য। বামদিকে \(P^{-1}\) এবং ডানদিকে \(Q\) দ্বারা গুণ করে পাই:<br/>\[A = P^{-1} B Q = P^{-1} B (Q^{-1})^{-1}\]<br/>যেহেতু \(P^{-1}\) এবং \(Q^{-1}\) বিপরীতকরণযোগ্য, তাই \(B \sim A\)।<br/>৩. <em>সংক্রমণতা (Transitivity):</em> ধরি \(A \sim B\) এবং \(B \sim C\)। তা হলে \(B = P_1 A Q_1^{-1}\) এবং \(C = P_2 B Q_2^{-1}\), যেখানে \(P_1, Q_1, P_2, Q_2\) বিপরীতকরণযোগ্য। \(C\)-তে \(B\)-এর মান বসিয়ে পাই:<br/>\[C = P_2 (P_1 A Q_1^{-1}) Q_2^{-1} = (P_2 P_1) A (Q_2 Q_1)^{-1}\]<br/>যেহেতু \(P_2 P_1\) এবং \(Q_2 Q_1\) বিপরীতকরণযোগ্য, তাই \(A \sim C\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\sim\) সম্বন্ধটি স্বসম, প্রতিসম এবং সংক্রমণ, তাই এটি একটি সমতুল্যতা সম্বন্ধ (equivalence relation)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>neither reflexive nor symmetric</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>reflexive and symmetric but not transitive</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>symmetric and transitive but not reflexive</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q72 - Geometric sum involving cube roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta\) denote the cube roots of unity other than \(1\) and \(\alpha \neq \beta\). Let</p>
+\[s = \sum_{n=0}^{302} (-1)^n \left(\frac{\alpha}{\beta}\right)^n.\]
+<p>Then the value of \(s\) is</p><hr/><p>\(\alpha, \beta\) হল \(1\)-এর দুটি পৃথক ঘনমূল যারা কেউই \(1\) নয়।</p>
+\[s = \sum_{n=0}^{302} (-1)^n \left(\frac{\alpha}{\beta}\right)^n\]
+<p>হলে \(s\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are the two distinct non-real cube roots of unity, and \(s = \sum_{n=0}^{302} (-1)^n \left(\frac{\alpha}{\beta}\right)^n\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\omega\) and \(\omega^2\) denote the two non-real cube roots of unity. Either \((\alpha, \beta) = (\omega, \omega^2)\) or \((\alpha, \beta) = (\omega^2, \omega)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Properties of cube roots of unity: \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).<br/>2. Sum of a finite geometric series: \(\sum_{n=0}^{N-1} r^n = \frac{1 - r^N}{1 - r}\) for \(r \neq 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(z = \frac{\alpha}{\beta}\). Since \(\alpha \neq \beta\) and \(\{\alpha, \beta\} = \{\omega, \omega^2\}\), we have either \(z = \frac{\omega}{\omega^2} = \omega^2\) or \(z = \frac{\omega^2}{\omega} = \omega\).<br/>The sum \(s\) is a geometric series with \(303\) terms and common ratio \(r = -z\):<br/>\[s = \sum_{n=0}^{302} (-z)^n = \frac{1 - (-z)^{303}}{1 - (-z)} = \frac{1 + z^{303}}{1 + z}\]<br/>Since \(303 = 3 \times 101\) and \(z^3 = 1\), we have \(z^{303} = (z^3)^{101} = 1\). Therefore:<br/>\[s = \frac{1 + 1}{1 + z} = \frac{2}{1 + z}\]<br/>Now evaluate the two cases using \(1 + \omega + \omega^2 = 0\):<br/>- If \(z = \omega\), then \(1 + \omega = -\omega^2\), so \(s = \frac{2}{-\omega^2} = -2\omega\).<br/>- If \(z = \omega^2\), then \(1 + \omega^2 = -\omega\), so \(s = \frac{2}{-\omega} = -2\omega^2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both cases are valid depending on the assignment of \(\alpha\) and \(\beta\). Hence, the value of \(s\) is either \(-2\omega\) or \(-2\omega^2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(\alpha\) এবং \(\beta\) হল \(1\)-এর দুটি পৃথক অবাস্তব ঘনমূল এবং \(s = \sum_{n=0}^{302} (-1)^n \left(\frac{\alpha}{\beta}\right)^n\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(1\)-এর দুটি অবাস্তব ঘনমূল হল \(\omega\) এবং \(\omega^2\)। তা হলে \((\alpha, \beta) = (\omega, \omega^2)\) অথবা \((\alpha, \beta) = (\omega^2, \omega)\) হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>১. \(1\)-এর ঘনমূলের ধর্ম: \(\omega^3 = 1\) এবং \(1 + \omega + \omega^2 = 0\)।<br/>২. সসীম গুণোত্তর শ্রেণীর সমষ্টি: \(\sum_{n=0}^{N-1} r^n = \frac{1 - r^N}{1 - r}\) (\(r \neq 1\))।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(z = \frac{\alpha}{\beta}\)। যেহেতু \(\alpha \neq \beta\) এবং \(\{\alpha, \beta\} = \{\omega, \omega^2\}\), তাই \(z = \frac{\omega}{\omega^2} = \omega^2\) অথবা \(z = \frac{\omega^2}{\omega} = \omega\) হবে।<br/>\(s\) হল \(303\)টি পদের একটি গুণোত্তর শ্রেণী যার সাধারণ অনুপাত \(r = -z\):<br/>\[s = \sum_{n=0}^{302} (-z)^n = \frac{1 - (-z)^{303}}{1 - (-z)} = \frac{1 + z^{303}}{1 + z}\]<br/>যেহেতু \(303 = 3 \times 101\) এবং \(z^3 = 1\), তাই \(z^{303} = (z^3)^{101} = 1\)। অতএব:<br/>\[s = \frac{1 + 1}{1 + z} = \frac{2}{1 + z}\]<br/>এখন \(1 + \omega + \omega^2 = 0\) ব্যবহার করে দুটি ক্ষেত্র বিবেচনা করি:<br/>- যদি \(z = \omega\) হয়, তবে \(1 + \omega = -\omega^2\), সুতরাং \(s = \frac{2}{-\omega^2} = -2\omega\)।<br/>- যদি \(z = \omega^2\) হয়, তবে \(1 + \omega^2 = -\omega\), সুতরাং \(s = \frac{2}{-\omega} = -2\omega^2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\alpha\) এবং \(\beta\)-এর নির্বাচনের উপর নির্ভর করে উভয় মানই সম্ভব। অতএব, \(s\)-এর মান হয় \(-2\omega\) অথবা \(-2\omega^2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>either \(-2\omega\) or \(-2\omega^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>either \(-2\omega\) or \(2\omega^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>either \(2\omega\) or \(-2\omega^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>either \(2\omega\) or \(2\omega^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q73 - Limit of nth term of factorial series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(t_n\) denote the \(n\)th term of the infinite series \(\frac{1}{1!} + \frac{10}{2!} + \frac{21}{3!} + \frac{34}{4!} + \frac{49}{5!} + \cdots\).</p>
+<p>Then \(\lim_{n \to \infty} t_n\) is</p><hr/><p>\(\frac{1}{1!} + \frac{10}{2!} + \frac{21}{3!} + \frac{34}{4!} + \frac{49}{5!} + \cdots\) এই অসীম শ্রেণীটির \(n\)-তম পদ \(t_n\) হলে, \(\lim_{n \to \infty} t_n\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the infinite series \(\frac{1}{1!} + \frac{10}{2!} + \frac{21}{3!} + \frac{34}{4!} + \frac{49}{5!} + \cdots\), where \(t_n\) is the \(n\)th term. We need to find \(\lim_{n \to \infty} t_n\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The index \(n\) starts at \(n = 1\) and takes positive integer values.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Method of differences for polynomial sequences.<br/>2. Asymptotic dominance: For any fixed polynomial \(P(n)\), \(\lim_{n \to \infty} \frac{P(n)}{n!} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(a_n\) be the numerator of \(t_n\). The sequence of numerators is \(1, 10, 21, 34, 49, \dots\).<br/>The first differences are \(10 - 1 = 9\), \(21 - 10 = 11\), \(34 - 21 = 13\), \(49 - 34 = 15\), which form an arithmetic progression with common difference \(2\).<br/>Hence \(a_n\) is a quadratic polynomial \(An^2 + Bn + C\) with \(2A = 2 \implies A = 1\).<br/>Using \(a_1 = 1\) and \(a_2 = 10\):<br/>\[1 + B + C = 1 \implies B + C = 0\]<br/>\[4 + 2B + C = 10 \implies 2B + C = 6\]<br/>Subtracting gives \(B = 6\) and \(C = -6\), so \(a_n = n^2 + 6n - 6\).<br/>Thus, the \(n\)th term is:<br/>\[t_n = \frac{n^2 + 6n - 6}{n!}\]<br/>Taking the limit as \(n \to \infty\):<br/>\[\lim_{n \to \infty} t_n = \lim_{n \to \infty} \frac{n^2 + 6n - 6}{n!} = \lim_{n \to \infty} \left(\frac{n}{(n-1)!} + \frac{6}{(n-1)!} - \frac{6}{n!}\right) = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(a_3 = 9 + 18 - 6 = 21\) and \(a_4 = 16 + 24 - 6 = 34\) confirms the formula for \(t_n\). Since \(n!\) grows faster than \(n^2\), the limit of \(t_n\) as \(n \to \infty\) is \(0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত অসীম শ্রেণীটি হল \(\frac{1}{1!} + \frac{10}{2!} + \frac{21}{3!} + \frac{34}{4!} + \frac{49}{5!} + \cdots\), যার \(n\)-তম পদ \(t_n\)। আমাদের \(\lim_{n \to \infty} t_n\) নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(n\)-এর মান \(1\) থেকে শুরু হয়ে ধনাত্মক পূর্ণসংখ্যা হিসেবে বৃদ্ধি পায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>১. বহুপদী অনুক্রমের জন্য পার্থক্য পদ্ধতি।<br/>২. সীমা ধর্ম: যেকোনো নির্দিষ্ট বহুপদী \(P(n)\)-এর জন্য \(\lim_{n \to \infty} \frac{P(n)}{n!} = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(t_n\)-এর লব হল \(a_n\)। লবগুলির অনুক্রম হল \(1, 10, 21, 34, 49, \dots\)।<br/>প্রথম পার্থক্যগুলি হল \(10 - 1 = 9\), \(21 - 10 = 11\), \(34 - 21 = 13\), \(49 - 34 = 15\), যা সাধারণ অন্তর \(2\)-সহ একটি সমান্তর প্রগতি গঠন করে।<br/>অতএব \(a_n = An^2 + Bn + C\) আকারের একটি দ্বিঘাত বহুপদী, যেখানে \(2A = 2 \implies A = 1\)।<br/>\(a_1 = 1\) এবং \(a_2 = 10\) ব্যবহার করে পাই:<br/>\[1 + B + C = 1 \implies B + C = 0\]<br/>\[4 + 2B + C = 10 \implies 2B + C = 6\]<br/>বিয়োগ করে পাই \(B = 6\) এবং \(C = -6\), অর্থাৎ \(a_n = n^2 + 6n - 6\)।<br/>সুতরাং, \(n\)-তম পদটি হল:<br/>\[t_n = \frac{n^2 + 6n - 6}{n!}\]<br/>\(n \to \infty\) সীমা নিয়ে পাই:<br/>\[\lim_{n \to \infty} t_n = \lim_{n \to \infty} \frac{n^2 + 6n - 6}{n!} = \lim_{n \to \infty} \left(\frac{n}{(n-1)!} + \frac{6}{(n-1)!} - \frac{6}{n!}\right) = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a_3 = 9 + 18 - 6 = 21\) এবং \(a_4 = 16 + 24 - 6 = 34\) দ্বারা সূত্রটি যাচাই করা যায়। যেহেতু \(n^2\)-এর তুলনায় \(n!\) অনেক দ্রুত বৃদ্ধি পায়, তাই \(n \to \infty\) হলে \(t_n\)-এর সীমা \(0\) হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(e\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(e^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q74 - Comparison of velocities at midpoint and half-time</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle starting from a point \(A\) and moving with a positive constant acceleration along a straight line reaches another point \(B\) in time \(T\). Suppose that the initial velocity of the particle is \(u &gt; 0\) and \(P\) is the midpoint of the line \(AB\). If the velocity of the particle at point \(P\) is \(v_1\) and if the velocity at time \(\frac{T}{2}\) is \(v_2\), then</p><hr/><p>একটি কণা \(AB\) সরলরেখা বরাবর ধনাত্মক সমত্বরণে (positive constant acceleration) \(A\) বিন্দু থেকে \(B\) বিন্দুতে যায় \(T\) সময়ে। ধরা যাক কণাটির প্রারম্ভিক গতিবেগ \(u &gt; 0\) এবং \(AB\) সরলরেখার মধ্যবিন্দু \(P\)। কণাটির গতিবেগ \(P\) বিন্দুতে \(v_1\) এবং \(\frac{T}{2}\) সময়ে \(v_2\) হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle moves along a straight line from \(A\) to \(B\) in time \(T\) with initial velocity \(u &gt; 0\) and constant acceleration \(a &gt; 0\). Point \(P\) is the midpoint of \(AB\), where the velocity is \(v_1\). At time \(t = \frac{T}{2}\), the velocity is \(v_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion is taken along the positive direction from \(A\) to \(B\), so \(u &gt; 0\), \(a &gt; 0\), \(v_1 &gt; 0\), and \(v_2 &gt; 0\). Let \(s\) be the distance \(AB\) and \(v\) be the velocity at \(B\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kinematic equations for constant acceleration:<br/>\[v = u + at \quad \text{and} \quad v^2 = u^2 + 2as\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(B\) (time \(T\)), \(v = u + aT\) and \(v^2 = u^2 + 2as\).<br/>At the midpoint \(P\) (distance \(\frac{s}{2}\) from \(A\)):<br/>\[v_1^2 = u^2 + 2a\left(\frac{s}{2}\right) = u^2 + as = u^2 + \frac{v^2 - u^2}{2} = \frac{u^2 + v^2}{2}\]<br/>At time \(t = \frac{T}{2}\):<br/>\[v_2 = u + a\left(\frac{T}{2}\right) = \frac{u + (u + aT)}{2} = \frac{u + v}{2}\]<br/>Compare \(v_1^2\) and \(v_2^2\):<br/>\[v_1^2 - v_2^2 = \frac{u^2 + v^2}{2} - \left(\frac{u + v}{2}\right)^2 = \frac{2u^2 + 2v^2 - (u^2 + 2uv + v^2)}{4} = \frac{(v - u)^2}{4}\]<br/>Since \(a &gt; 0\) and \(T &gt; 0\), we have \(v &gt; u\), so \(\frac{(v - u)^2}{4} &gt; 0\).<br/>Thus \(v_1^2 &gt; v_2^2\), and since both \(v_1, v_2 &gt; 0\), it follows that \(v_1 &gt; v_2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because the particle speeds up continuously, it covers less than half the distance in the first half of the time, so it reaches the midpoint \(P\) after time \(\frac{T}{2}\) and therefore has a greater velocity at \(P\) than at \(\frac{T}{2}\). Hence \(v_1 &gt; v_2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি কণা \(u &gt; 0\) প্রারম্ভিক বেগে এবং \(a &gt; 0\) ধনাত্মক সমত্বরণে সরলরেখা বরাবর \(A\) থেকে \(B\) বিন্দুতে \(T\) সময়ে পৌঁছায়। \(AB\)-এর মধ্যবিন্দু \(P\)-তে বেগ \(v_1\) এবং \(t = \frac{T}{2}\) সময়ে বেগ \(v_2\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(A\) থেকে \(B\)-এর দিককে ধনাত্মক ধরা হল, ফলে \(u &gt; 0\), \(a &gt; 0\), \(v_1 &gt; 0\) এবং \(v_2 &gt; 0\)। ধরি \(AB\) দূরত্ব \(s\) এবং \(B\) বিন্দুতে বেগ \(v\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>সমত্বরণে গতির সমীকরণসমূহ:<br/>\[v = u + at \quad \text{এবং} \quad v^2 = u^2 + 2as\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(B\) বিন্দুতে (\(T\) সময়ে), \(v = u + aT\) এবং \(v^2 = u^2 + 2as\)।<br/>মধ্যবিন্দু \(P\)-তে (\(A\) থেকে \(\frac{s}{2}\) দূরত্বে):<br/>\[v_1^2 = u^2 + 2a\left(\frac{s}{2}\right) = u^2 + as = u^2 + \frac{v^2 - u^2}{2} = \frac{u^2 + v^2}{2}\]<br/>\(t = \frac{T}{2}\) সময়ে:<br/>\[v_2 = u + a\left(\frac{T}{2}\right) = \frac{u + (u + aT)}{2} = \frac{u + v}{2}\]<br/>এখন \(v_1^2\) এবং \(v_2^2\)-এর তুলনা করে পাই:<br/>\[v_1^2 - v_2^2 = \frac{u^2 + v^2}{2} - \left(\frac{u + v}{2}\right)^2 = \frac{2u^2 + 2v^2 - (u^2 + 2uv + v^2)}{4} = \frac{(v - u)^2}{4}\]<br/>যেহেতু \(a &gt; 0\) এবং \(T &gt; 0\), তাই \(v &gt; u\), অর্থাৎ \(\frac{(v - u)^2}{4} &gt; 0\)।<br/>সুতরাং \(v_1^2 &gt; v_2^2\), এবং যেহেতু \(v_1, v_2 &gt; 0\), তাই \(v_1 &gt; v_2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু কণাটির বেগ ক্রমাগত বৃদ্ধি পাচ্ছে, তাই প্রথম অর্ধেক সময়ে এটি অর্ধেকের কম দূরত্ব অতিক্রম করে; ফলে এটি \(\frac{T}{2}\) সময়ের পরে \(P\) বিন্দুতে পৌঁছায় এবং \(P\)-তে বেগ বেশি হয়। অতএব \(v_1 &gt; v_2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_1 = v_2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(v_1 &gt; v_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_1 &lt; v_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_1 = \frac{1}{2}v_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:kinematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT2_Q75 - Probability of a full house poker hand</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A poker hand consists of \(5\) cards drawn at random from a well-shuffled pack of \(52\) cards. Then the probability that a poker hand consists of a pair and a triple of equal face values (for example, \(2\) sevens and \(3\) kings or \(2\) aces and \(3\) queens, etc.) is</p><hr/><p>\(52\)টি তাসের একটি ভালভাবে মিশ্রিত প্যাকেট থেকে \(5\)টি তাস যদৃচ্ছভাবে তুললে পাওয়া যায় ‘পোকার’ খেলার একটি হাত। একটি পোকার খেলার হাতে তিনটি তাসের তলের মান সমান এবং বাকি দুটি তাসের তলের মানও সমান (যেমন \(2\)টি সাত আর \(3\)টি সাহেব অথবা \(2\)টি টেক্কা আর \(3\)টি বিবি), এই ঘটনার সম্ভাবনা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A standard pack has \(52\) cards consisting of \(13\) face values (ranks), each with \(4\) suits. We draw \(5\) cards at random and want the probability of getting \(3\) cards of one face value and \(2\) cards of another face value.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(\binom{52}{5}\) five-card hands are equally likely. The face value of the triple and the face value of the pair must be distinct.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Classical probability: \(P(E) = \frac{n(E)}{n(S)}\), where \(n(S) = \binom{52}{5}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of 5-card hands:<br/>\[n(S) = \binom{52}{5} = \frac{52 \times 51 \times 50 \times 49 \times 48}{5 \times 4 \times 3 \times 2 \times 1} = \frac{52 \times 51 \times 50 \times 49 \times 48}{120}\]<br/>Number of favorable hands:<br/>- Choose the face value for the triple: \(\binom{13}{1} = 13\) ways.<br/>- Choose \(3\) cards of that face value from its \(4\) suits: \(\binom{4}{3} = 4\) ways.<br/>- Choose a different face value for the pair from the remaining \(12\) ranks: \(\binom{12}{1} = 12\) ways.<br/>- Choose \(2\) cards of that face value from its \(4\) suits: \(\binom{4}{2} = 6\) ways.<br/>Thus, \(n(E) = 13 \times 4 \times 12 \times 6 = 52 \times 72\).<br/>Therefore, the required probability is:<br/>\[P(E) = \frac{52 \times 72 \times 120}{52 \times 51 \times 50 \times 49 \times 48} = \frac{72 \times 120}{51 \times 50 \times 49 \times 48}\]<br/>Simplifying the fraction: \(\frac{72}{48} = \frac{3}{2}\) and \(\frac{120}{50} = \frac{12}{5}\), so:<br/>\[P(E) = \frac{3 \times 12}{51 \times 5 \times 49 \times 2} = \frac{36}{51 \times 5 \times 49 \times 2} = \frac{18}{51 \times 5 \times 49} = \frac{6}{17 \times 5 \times 49} = \frac{6}{4165}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the arithmetic: \(17 \times 5 = 85\) and \(85 \times 49 = 4165\); also \(3744 / 2598960 = 6 / 4165\). Thus, the required probability is \(\frac{6}{4165}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি সাধারণ তাসের প্যাকেটে \(52\)টি তাস থাকে, যার মধ্যে \(13\)টি ভিন্ন মানের তাস আছে এবং প্রতিটির \(4\)টি করে প্রতীক (suit) রয়েছে। যদৃচ্ছভাবে \(5\)টি তাস তোলা হলে, একটি নির্দিষ্ট মানের \(3\)টি তাস এবং অন্য একটি নির্দিষ্ট মানের \(2\)টি তাস পাওয়ার সম্ভাবনা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>সম্ভাব্য সকল \(\binom{52}{5}\)টি ৫-তাসের হাত সমভাবে সম্ভাব্য। তিনটি তাসের মান এবং দুটি তাসের মান অবশ্যই পৃথক হতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>সম্ভাবনার সনাতনী সংজ্ঞা: \(P(E) = \frac{n(E)}{n(S)}\), যেখানে \(n(S) = \binom{52}{5}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>মোট ৫-তাসের হাতের সংখ্যা:<br/>\[n(S) = \binom{52}{5} = \frac{52 \times 51 \times 50 \times 49 \times 48}{120}\]<br/>অনুকূল হাতের সংখ্যা:<br/>- তিনটি তাসের জন্য মান নির্বাচন: \(\binom{13}{1} = 13\) উপায়ে।<br/>- ঐ মানের \(4\)টি তাস থেকে \(3\)টি নির্বাচন: \(\binom{4}{3} = 4\) উপায়ে।<br/>- বাকি \(12\)টি মান থেকে দুটি তাসের জন্য ভিন্ন মান নির্বাচন: \(\binom{12}{1} = 12\) উপায়ে।<br/>- ঐ মানের \(4\)টি তাস থেকে \(2\)টি নির্বাচন: \(\binom{4}{2} = 6\) উপায়ে।<br/>অতএব, \(n(E) = 13 \times 4 \times 12 \times 6 = 52 \times 72\)।<br/>সুতরাং, নির্ণেয় সম্ভাবনা:<br/>\[P(E) = \frac{52 \times 72 \times 120}{52 \times 51 \times 50 \times 49 \times 48} = \frac{72 \times 120}{51 \times 50 \times 49 \times 48}\]<br/>ভগ্নাংশটিকে লঘিষ্ঠ আকারে প্রকাশ করে পাই: \(\frac{72}{48} = \frac{3}{2}\) এবং \(\frac{120}{50} = \frac{12}{5}\), তাই:<br/>\[P(E) = \frac{3 \times 12}{51 \times 5 \times 49 \times 2} = \frac{18}{51 \times 5 \times 49} = \frac{6}{17 \times 5 \times 49} = \frac{6}{4165}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>হিসাব যাচাই করে পাই: \(17 \times 5 \times 49 = 4165\) এবং \(3744 / 2598960 = 6 / 4165\)। অতএব, নির্ণেয় সম্ভাবনা হল \(\frac{6}{4165}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{6}{4165}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{23}{4165}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1797}{4165}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{4165}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q76 - Superposition principle for linear homogeneous ODE</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(u(x)\) and \(v(x)\) are two independent solutions of the differential equation</p>
+\[\frac{d^2y}{dx^2} + b\frac{dy}{dx} + cy = 0,\]
+<p>then additional solution(s) of the given differential equation is(are)</p><hr/><p>যদি \(\frac{d^2y}{dx^2} + b\frac{dy}{dx} + cy = 0\) অন্তরকল সমীকরণটির দুটি স্বাধীন সমাধান \(u(x)\) এবং \(v(x)\) হয়, তা হলে প্রদত্ত অন্তরকল সমীকরণটির এ ছাড়াও সমাধান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(u(x)\) and \(v(x)\) are two linearly independent solutions of the second-order linear homogeneous differential equation \(L(y) = \frac{d^2y}{dx^2} + b\frac{dy}{dx} + cy = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The differential operator \(L(y) = y'' + by' + cy\) is linear, meaning \(L(k_1 y_1 + k_2 y_2) = k_1 L(y_1) + k_2 L(y_2)\) for any constants \(k_1, k_2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Principle of Superposition: Every linear combination \(y = \alpha u(x) + \beta v(x)\) (for arbitrary constants \(\alpha, \beta\)) is a solution of the linear homogeneous equation \(L(y) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Consider \(y = 5u(x) + 8v(x)\):<br/>\[L(5u + 8v) = 5L(u) + 8L(v) = 5(0) + 8(0) = 0\]<br/>Hence, \(y = 5u(x) + 8v(x)\) is a solution.<br/>2. Consider \(y = c_1\{u(x) - v(x)\} + c_2 v(x)\):<br/>Rewriting gives \(y = c_1 u(x) + (c_2 - c_1)v(x)\), which is also a linear combination of \(u(x)\) and \(v(x)\):<br/>\[L(c_1 u + (c_2 - c_1)v) = c_1 L(u) + (c_2 - c_1)L(v) = 0\]<br/>Hence, \(y = c_1\{u(x) - v(x)\} + c_2 v(x)\) is a solution.<br/>3. Consider \(y = u(x)v(x)\) and \(y = c_1 u(x)v(x) + c_2 \frac{u(x)}{v(x)}\):<br/>Products and quotients of solutions of a linear homogeneous ODE are generally not solutions. For instance, for \(y'' - 3y' + 2y = 0\), \(u(x) = e^x\) and \(v(x) = e^{2x}\) are independent solutions, but \(u(x)v(x) = e^{3x}\) yields \(9e^{3x} - 9e^{3x} + 2e^{3x} = 2e^{3x} \neq 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only the linear combinations \(y = 5u(x) + 8v(x)\) and \(y = c_1\{u(x) - v(x)\} + c_2 v(x)\) satisfy the given differential equation in general.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(u(x)\) এবং \(v(x)\) হল দ্বিতীয় ক্রমের রৈখিক সমমাত্রিক অন্তরকল সমীকরণ \(L(y) = \frac{d^2y}{dx^2} + b\frac{dy}{dx} + cy = 0\)-এর দুটি রৈখিকভাবে স্বাধীন সমাধান।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>অন্তরকল অপারেটর \(L(y) = y'' + by' + cy\) রৈখিক, অর্থাৎ যেকোনো ধ্রুবক \(k_1, k_2\)-এর জন্য \(L(k_1 y_1 + k_2 y_2) = k_1 L(y_1) + k_2 L(y_2)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>উপরিপাত নীতি (Principle of Superposition): যেকোনো ধ্রুবক \(\alpha, \beta\)-এর জন্য \(y = \alpha u(x) + \beta v(x)\) আকারের প্রতিটি রৈখিক সমবায় \(L(y) = 0\) সমীকরণের একটি সমাধান।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. \(y = 5u(x) + 8v(x)\) বিবেচনা করি:<br/>\[L(5u + 8v) = 5L(u) + 8L(v) = 5(0) + 8(0) = 0\]<br/>অতএব, \(y = 5u(x) + 8v(x)\) একটি সমাধান।<br/>২. \(y = c_1\{u(x) - v(x)\} + c_2 v(x)\) বিবেচনা করি:<br/>সাজিয়ে লিখলে পাই \(y = c_1 u(x) + (c_2 - c_1)v(x)\), যা \(u(x)\) এবং \(v(x)\)-এর একটি রৈখিক সমবায়:<br/>\[L(c_1 u + (c_2 - c_1)v) = c_1 L(u) + (c_2 - c_1)L(v) = 0\]<br/>অতএব, \(y = c_1\{u(x) - v(x)\} + c_2 v(x)\) একটি সমাধান।<br/>৩. \(y = u(x)v(x)\) এবং \(y = c_1 u(x)v(x) + c_2 \frac{u(x)}{v(x)}\) বিবেচনা করি:<br/>রৈখিক সমমাত্রিক অন্তরকল সমীকরণের সমাধানের গুণফল বা ভাগফল সাধারণত সমাধান হয় না। উদাহরণস্বরূপ, \(y'' - 3y' + 2y = 0\)-এর জন্য \(u(x) = e^x\) এবং \(v(x) = e^{2x}\) স্বাধীন সমাধান হলেও \(u(x)v(x) = e^{3x}\) বসালে \(9e^{3x} - 9e^{3x} + 2e^{3x} = 2e^{3x} \neq 0\) হয়।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সাধারণভাবে কেবল \(y = 5u(x) + 8v(x)\) এবং \(y = c_1\{u(x) - v(x)\} + c_2 v(x)\) প্রদত্ত অন্তরকল সমীকরণটিকে সিদ্ধ করে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y = 5u(x) + 8v(x)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y = c_1\{u(x) - v(x)\} + c_2 v(x)\), \(c_1\) and \(c_2\) are arbitrary constants</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(y = c_1 u(x)v(x) + c_2 u(x)/v(x)\), \(c_1\) and \(c_2\) are arbitrary constants</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(y = u(x)v(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q77 - Angle of intersection between greatest integer curve and circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The angle of intersection between the curves \(y = [|\sin x| + |\cos x|]\) and \(x^2 + y^2 = 10\), where \([x]\) denotes the greatest integer \(\leq x\), is</p><hr/><p>\(y = [|\sin x| + |\cos x|]\) এবং \(x^2 + y^2 = 10\) বক্ররেখাদ্বয়ের ছেদ বিন্দুতে কোণের পরিমাপ হল (যেখানে \([x]\) হল গরিষ্ঠ অখণ্ড সংখ্যা যার মান \(x\)-এর চেয়ে ছোট বা সমান)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two curves: \(y = [|\sin x| + |\cos x|]\) (where \([\cdot]\) is the greatest integer function) and the circle \(x^2 + y^2 = 10\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The angle of intersection between two curves at a common point is the angle between their tangents at that point, given by \(\tan\theta = \pm \frac{m_2 - m_1}{1 + m_1 m_2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \((|\sin x| + |\cos x|)^2 = \sin^2 x + \cos^2 x + 2|\sin x \cos x| = 1 + |\sin 2x|\).<br/>2. Implicit differentiation of \(x^2 + y^2 = 10\) gives \(2x + 2y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{y}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, determine the range of \(|\sin x| + |\cos x|\):<br/>Since \(0 \le |\sin 2x| \le 1\), we have \(1 \le 1 + |\sin 2x| \le 2\), so:<br/>\[1 \le |\sin x| + |\cos x| \le \sqrt{2} \approx 1.414\]<br/>Therefore, its greatest integer value is identically \(1\) for all \(x \in \mathbb{R}\):<br/>\[y = [|\sin x| + |\cos x|] = 1\]<br/>The slope of this horizontal line is \(m_1 = 0\).<br/>Substitute \(y = 1\) into \(x^2 + y^2 = 10\) to find the points of intersection:<br/>\[x^2 + 1 = 10 \implies x^2 = 9 \implies x = \pm 3\]<br/>Thus, the points of intersection are \((3, 1)\) and \((-3, 1)\).<br/>The slope of the tangent to the circle \(x^2 + y^2 = 10\) at \((x, y)\) is \(m_2 = -\frac{x}{y}\):<br/>- At \((3, 1)\): \(m_2 = -3\), so \(\tan\theta = \frac{m_2 - m_1}{1 + m_1 m_2} = -3 \implies \theta = \tan^{-1}(-3)\) (or acute angle \(\tan^{-1} 3\)).<br/>- At \((-3, 1)\): \(m_2 = 3\), so \(\tan\theta = 3 \implies \theta = \tan^{-1} 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Evaluating both intersection points gives \(\theta = \tan^{-1} 3\) and \(\theta = \tan^{-1}(-3)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আমাদের দুটি বক্ররেখা দেওয়া আছে: \(y = [|\sin x| + |\cos x|]\) (যেখানে \([\cdot]\) হল গরিষ্ঠ অখণ্ড অপেক্ষক) এবং \(x^2 + y^2 = 10\) বৃত্ত।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>দুটি বক্ররেখার ছেদ বিন্দুতে কোণ হল ঐ বিন্দুতে তাদের স্পর্শকদ্বয়ের মধ্যবর্তী কোণ, যা \(\tan\theta = \pm \frac{m_2 - m_1}{1 + m_1 m_2}\) দ্বারা নির্ণীত হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>১. \((|\sin x| + |\cos x|)^2 = \sin^2 x + \cos^2 x + 2|\sin x \cos x| = 1 + |\sin 2x|\)।<br/>২. \(x^2 + y^2 = 10\)-এর অবকলন করে পাই \(2x + 2y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{y}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(|\sin x| + |\cos x|\)-এর প্রসার নির্ণয় করি:<br/>যেহেতু \(0 \le |\sin 2x| \le 1\), তাই \(1 \le 1 + |\sin 2x| \le 2\), অর্থাৎ:<br/>\[1 \le |\sin x| + |\cos x| \le \sqrt{2} \approx 1.414\]<br/>অতএব, সকল \(x \in \mathbb{R}\)-এর জন্য এর গরিষ্ঠ অখণ্ড মান সর্বদা \(1\):<br/>\[y = [|\sin x| + |\cos x|] = 1\]<br/>এই অনুভূমিক সরলরেখাটির নতি \(m_1 = 0\)।<br/>ছেদ বিন্দু নির্ণয়ের জন্য \(x^2 + y^2 = 10\) সমীকরণে \(y = 1\) বসিয়ে পাই:<br/>\[x^2 + 1 = 10 \implies x^2 = 9 \implies x = \pm 3\]<br/>সুতরাং ছেদ বিন্দু দুটি হল \((3, 1)\) এবং \((-3, 1)\)।<br/>\((x, y)\) বিন্দুতে \(x^2 + y^2 = 10\) বৃত্তের স্পর্শকের নতি \(m_2 = -\frac{x}{y}\):<br/>- \((3, 1)\) বিন্দুতে: \(m_2 = -3\), তাই \(\tan\theta = \frac{m_2 - m_1}{1 + m_1 m_2} = -3 \implies \theta = \tan^{-1}(-3)\) (বা সূক্ষ্মকোণ \(\tan^{-1} 3\))।<br/>- \((-3, 1)\) বিন্দুতে: \(m_2 = 3\), তাই \(\tan\theta = 3 \implies \theta = \tan^{-1} 3\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উভয় ছেদ বিন্দু বিশ্লেষণ করে পাওয়া যায় যে ছেদ কোণের মান হল \(\tan^{-1} 3\) এবং \(\tan^{-1}(-3)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\tan^{-1} 3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\tan^{-1}(-3)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\tan^{-1}\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\tan^{-1}(1/\sqrt{3})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q78 - Continuity and differentiability of piecewise integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \begin{cases} \int_0^x |1-t|\,dt, &amp; x &gt; 1 \\ x - \frac{1}{2}, &amp; x \leq 1 \end{cases}\).</p>
+<p>Then</p><hr/><p>ধরা যাক \(f(x) = \begin{cases} \int_0^x |1-t|\,dt, &amp; x &gt; 1 \\ x - \frac{1}{2}, &amp; x \leq 1 \end{cases}\) । তা হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a piecewise function \(f(x)\) defined as \(x - \frac{1}{2}\) for \(x \le 1\) and \(\int_0^x |1 - t|\,dt\) for \(x &gt; 1\). We need to test its continuity and differentiability at \(x = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(0 \le t \le 1\), \(|1 - t| = 1 - t\); for \(t &gt; 1\), \(|1 - t| = t - 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(f(x)\) is continuous at \(x = 1\) if \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)\).<br/>2. \(f(x)\) is differentiable at \(x = 1\) if it is continuous at \(x = 1\) and \(f'_-(1) = f'_+(1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, simplify \(f(x)\) for \(x &gt; 1\):<br/>\[f(x) = \int_0^1 (1 - t)\,dt + \int_1^x (t - 1)\,dt = \left[t - \frac{t^2}{2}\right]_0^1 + \left[\frac{(t - 1)^2}{2}\right]_1^x = \frac{1}{2} + \frac{(x - 1)^2}{2}\]<br/>Check continuity at \(x = 1\):<br/>- Value at \(x = 1\): \(f(1) = 1 - \frac{1}{2} = \frac{1}{2}\).<br/>- Left-hand limit: \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} \left(x - \frac{1}{2}\right) = \frac{1}{2}\).<br/>- Right-hand limit: \(\lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} \left(\frac{1}{2} + \frac{(x - 1)^2}{2}\right) = \frac{1}{2}\).<br/>Since \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1) = \frac{1}{2}\), \(f(x)\) is continuous at \(x = 1\).<br/>Now check differentiability at \(x = 1\):<br/>- Left-hand derivative: \(f'_-(1) = \lim_{h \to 0^-} \frac{f(1+h) - f(1)}{h} = \lim_{h \to 0^-} \frac{\left(1 + h - \frac{1}{2}\right) - \frac{1}{2}}{h} = 1\).<br/>- Right-hand derivative: \(f'_+(1) = \lim_{h \to 0^+} \frac{f(1+h) - f(1)}{h} = \lim_{h \to 0^+} \frac{\left(\frac{1}{2} + \frac{h^2}{2}\right) - \frac{1}{2}}{h} = \lim_{h \to 0^+} \frac{h}{2} = 0\).<br/>Since \(f'_-(1) = 1 \neq 0 = f'_+(1)\), \(f(x)\) is not differentiable at \(x = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f(x)\) is continuous at \(x = 1\) and not differentiable at \(x = 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি খণ্ডিত অপেক্ষক \(f(x)\) দেওয়া আছে, যেখানে \(x \le 1\)-এর জন্য \(f(x) = x - \frac{1}{2}\) এবং \(x &gt; 1\)-এর জন্য \(f(x) = \int_0^x |1 - t|\,dt\)। আমাদের \(x = 1\) বিন্দুতে এর সন্ততা ও অন্তরকলনযোগ্যতা পরীক্ষা করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(0 \le t \le 1\)-এর জন্য \(|1 - t| = 1 - t\) এবং \(t &gt; 1\)-এর জন্য \(|1 - t| = t - 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>১. \(x = 1\) বিন্দুতে \(f(x)\) সন্তত হবে যদি \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1)\) হয়।<br/>২. \(x = 1\) বিন্দুতে \(f(x)\) অন্তরকলনযোগ্য হবে যদি তা \(x = 1\)-এ সন্তত হয় এবং \(f'_-(1) = f'_+(1)\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(x &gt; 1\)-এর জন্য \(f(x)\)-কে সরল করি:<br/>\[f(x) = \int_0^1 (1 - t)\,dt + \int_1^x (t - 1)\,dt = \left[t - \frac{t^2}{2}\right]_0^1 + \left[\frac{(t - 1)^2}{2}\right]_1^x = \frac{1}{2} + \frac{(x - 1)^2}{2}\]<br/>\(x = 1\) বিন্দুতে সন্ততা পরীক্ষা করি:<br/>- \(x = 1\)-এ মান: \(f(1) = 1 - \frac{1}{2} = \frac{1}{2}\)।<br/>- বামপক্ষের সীমা: \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} \left(x - \frac{1}{2}\right) = \frac{1}{2}\)।<br/>- ডানপক্ষের সীমা: \(\lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} \left(\frac{1}{2} + \frac{(x - 1)^2}{2}\right) = \frac{1}{2}\)।<br/>যেহেতু \(\lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1) = \frac{1}{2}\), তাই \(f(x)\) অপেক্ষকটি \(x = 1\) বিন্দুতে সন্তত।<br/>এখন \(x = 1\) বিন্দুতে অন্তরকলনযোগ্যতা পরীক্ষা করি:<br/>- বামপক্ষের অন্তরকলজ: \(f'_-(1) = \lim_{h \to 0^-} \frac{f(1+h) - f(1)}{h} = \lim_{h \to 0^-} \frac{\left(1 + h - \frac{1}{2}\right) - \frac{1}{2}}{h} = 1\)।<br/>- ডানপক্ষের অন্তরকলজ: \(f'_+(1) = \lim_{h \to 0^+} \frac{f(1+h) - f(1)}{h} = \lim_{h \to 0^+} \frac{\left(\frac{1}{2} + \frac{h^2}{2}\right) - \frac{1}{2}}{h} = \lim_{h \to 0^+} \frac{h}{2} = 0\)।<br/>যেহেতু \(f'_-(1) = 1 \neq 0 = f'_+(1)\), তাই \(f(x)\) অপেক্ষকটি \(x = 1\) বিন্দুতে অন্তরকলনযোগ্য নয়।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(f(x)\) অপেক্ষকটি \(x = 1\) বিন্দুতে সন্তত কিন্তু \(x = 1\) বিন্দুতে অন্তরকলনযোগ্য নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) is continuous at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x)\) is not continuous at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x)\) is differentiable at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) is not differentiable at \(x = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q79 - Circle bisecting three given circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the circle \(x^2 + y^2 + 2gx + 2fy + c = 0\) cuts the three circles \(x^2 + y^2 - 5 = 0\), \(x^2 + y^2 - 8x - 6y + 10 = 0\) and \(x^2 + y^2 - 4x + 2y - 2 = 0\) at the extremities of their diameters, then</p><hr/><p>ধরা যাক \(x^2 + y^2 + 2gx + 2fy + c = 0\) বৃত্তটি \(x^2 + y^2 - 5 = 0, x^2 + y^2 - 8x - 6y + 10 = 0\) এবং \(x^2 + y^2 - 4x + 2y - 2 = 0\) বৃত্ত তিনটিকে তাদের ব্যাসের প্রান্তবিন্দুতে ছেদ করে। তা হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circle \(S: x^2 + y^2 + 2gx + 2fy + c = 0\) bisects the circumferences (cuts at the extremities of diameters) of three circles:<br/>\(S_1: x^2 + y^2 - 5 = 0\)<br/>\(S_2: x^2 + y^2 - 8x - 6y + 10 = 0\)<br/>\(S_3: x^2 + y^2 - 4x + 2y - 2 = 0\)</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>If circle \(S\) cuts circle \(S_i\) at the extremities of a diameter of \(S_i\), then the common chord \(S - S_i = 0\) must pass through the center of \(S_i\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(S_i: x^2 + y^2 + 2g_i x + 2f_i y + c_i = 0\), the center is \((-g_i, -f_i)\), and the common chord with \(S\) is \(2(g - g_i)x + 2(f - f_i)y + (c - c_i) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(S_1\): center is \((0, 0)\). The common chord is \(2gx + 2fy + c + 5 = 0\). Passing through \((0, 0)\) gives:<br/>\[c + 5 = 0 \implies c = -5\]<br/>2. For \(S_2\): center is \((4, 3)\). The common chord is \(2(g + 4)x + 2(f + 3)y + c - 10 = 0\). Passing through \((4, 3)\) with \(c = -5\) gives:<br/>\[8(g + 4) + 6(f + 3) - 15 = 0 \implies 8g + 6f + 35 = 0 \quad \text{--- (1)}\]<br/>3. For \(S_3\): center is \((2, -1)\). The common chord is \(2(g + 2)x + 2(f - 1)y + c + 2 = 0\). Passing through \((2, -1)\) with \(c = -5\) gives:<br/>\[4(g + 2) - 2(f - 1) - 3 = 0 \implies 4g - 2f + 7 = 0 \quad \text{--- (2)}\]<br/>From equation (2), \(2f = 4g + 7 \implies 6f = 12g + 21\). Substituting into equation (1):<br/>\[8g + (12g + 21) + 35 = 0 \implies 20g = -56 \implies g = -\frac{14}{5}\]<br/>Then \(2f = 4\left(-\frac{14}{5}\right) + 7 = -\frac{21}{5} \implies f = -\frac{21}{10}\).<br/>Now verify the relations:<br/>- \(c = -5\) (holds).<br/>- \(fg = \left(-\frac{21}{10}\right)\left(-\frac{14}{5}\right) = \frac{294}{50} = \frac{147}{25}\) (holds).<br/>- \(g + 2f = -\frac{14}{5} - \frac{21}{5} = -7\), while \(c + 2 = -3\), so \(g + 2f \neq c + 2\) (does not hold).<br/>- \(4f = 4\left(-\frac{21}{10}\right) = -\frac{42}{5}\) and \(3g = 3\left(-\frac{14}{5}\right) = -\frac{42}{5}\), so \(4f = 3g\) (holds).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true relations are \(c = -5\), \(fg = \frac{147}{25}\), and \(4f = 3g\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(S: x^2 + y^2 + 2gx + 2fy + c = 0\) বৃত্তটি তিনটি বৃত্তকে তাদের ব্যাসের প্রান্তবিন্দুতে ছেদ করে:<br/>\(S_1: x^2 + y^2 - 5 = 0\)<br/>\(S_2: x^2 + y^2 - 8x - 6y + 10 = 0\)<br/>\(S_3: x^2 + y^2 - 4x + 2y - 2 = 0\)</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>যদি \(S\) বৃত্তটি \(S_i\) বৃত্তকে তার ব্যাসের প্রান্তবিন্দুতে ছেদ করে, তবে সাধারণ জ্যা \(S - S_i = 0\) অবশ্যই \(S_i\)-এর কেন্দ্র দিয়ে যাবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>\(S_i: x^2 + y^2 + 2g_i x + 2f_i y + c_i = 0\)-এর কেন্দ্র \((-g_i, -f_i)\), এবং \(S\)-এর সাথে সাধারণ জ্যা-এর সমীকরণ হল \(2(g - g_i)x + 2(f - f_i)y + (c - c_i) = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. \(S_1\)-এর জন্য: কেন্দ্র \((0, 0)\)। সাধারণ জ্যা হল \(2gx + 2fy + c + 5 = 0\)। এটি \((0, 0)\) বিন্দুগামী হওয়ায়:<br/>\[c + 5 = 0 \implies c = -5\]<br/>২. \(S_2\)-এর জন্য: কেন্দ্র \((4, 3)\)। সাধারণ জ্যা হল \(2(g + 4)x + 2(f + 3)y + c - 10 = 0\)। এটি \((4, 3)\) বিন্দুগামী এবং \(c = -5\) হওয়ায়:<br/>\[8(g + 4) + 6(f + 3) - 15 = 0 \implies 8g + 6f + 35 = 0 \quad \text{--- (১)}\]<br/>৩. \(S_3\)-এর জন্য: কেন্দ্র \((2, -1)\)। সাধারণ জ্যা হল \(2(g + 2)x + 2(f - 1)y + c + 2 = 0\)। এটি \((2, -1)\) বিন্দুগামী এবং \(c = -5\) হওয়ায়:<br/>\[4(g + 2) - 2(f - 1) - 3 = 0 \implies 4g - 2f + 7 = 0 \quad \text{--- (২)}\]<br/>সমীকরণ (২) থেকে পাই \(2f = 4g + 7 \implies 6f = 12g + 21\)। সমীকরণ (১)-এ বসিয়ে পাই:<br/>\[8g + (12g + 21) + 35 = 0 \implies 20g = -56 \implies g = -\frac{14}{5}\]<br/>তা হলে \(2f = 4\left(-\frac{14}{5}\right) + 7 = -\frac{21}{5} \implies f = -\frac{21}{10}\)।<br/>এখন সম্পর্কগুলি যাচাই করি:<br/>- \(c = -5\) (সত্য)।<br/>- \(fg = \left(-\frac{21}{10}\right)\left(-\frac{14}{5}\right) = \frac{294}{50} = \frac{147}{25}\) (সত্য)।<br/>- \(g + 2f = -\frac{14}{5} - \frac{21}{5} = -7\), কিন্তু \(c + 2 = -3\), তাই \(g + 2f \neq c + 2\) (মিথ্যা)।<br/>- \(4f = 4\left(-\frac{21}{10}\right) = -\frac{42}{5}\) এবং \(3g = 3\left(-\frac{14}{5}\right) = -\frac{42}{5}\), তাই \(4f = 3g\) (সত্য)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, সঠিক সম্পর্কগুলি হল \(c = -5\), \(fg = \frac{147}{25}\) এবং \(4f = 3g\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(c = -5\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(fg = 147/25\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(g + 2f = c + 2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(4f = 3g\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT3_Q80 - Bounds on probability of intersection of two events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For two events \(A\) and \(B\), let \(P(A) = 0.7\) and \(P(B) = 0.6\). The necessarily false statement(s) is/are</p><hr/><p>দুটি ঘটনা \(A\) ও \(B\) ঘটার সম্ভাবনা যথাক্রমে \(P(A) = 0.7\) এবং \(P(B) = 0.6\)। তা হলে অবশ্যই মিথ্যা উক্তি(গুলি) হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For two events \(A\) and \(B\) in a sample space, \(P(A) = 0.7\) and \(P(B) = 0.6\). We must identify the values of \(P(A \cap B)\) that are necessarily impossible.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any event \(E\), \(0 \le P(E) \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(A \cap B \subseteq A\) and \(A \cap B \subseteq B \implies P(A \cap B) \le \min(P(A), P(B))\).<br/>2. Addition theorem: \(P(A \cup B) = P(A) + P(B) - P(A \cap B) \le 1 \implies P(A \cap B) \ge P(A) + P(B) - 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the upper bound for \(P(A \cap B)\):<br/>\[P(A \cap B) \le \min(0.7, 0.6) = 0.6\]<br/>Calculate the lower bound for \(P(A \cap B)\):<br/>\[P(A \cap B) \ge 0.7 + 0.6 - 1 = 0.3\]<br/>Thus, any valid probability \(P(A \cap B)\) must lie in the closed interval \([0.3, 0.6]\).<br/>Checking the given values:<br/>- \(0.35 \in [0.3, 0.6]\) (possible).<br/>- \(0.45 \in [0.3, 0.6]\) (possible).<br/>- \(0.65 &gt; 0.6\) (exceeds upper bound, necessarily false).<br/>- \(0.28 &lt; 0.3\) (below lower bound, necessarily false).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(P(A \cap B) = 0.65\) and \(P(A \cap B) = 0.28\) are necessarily false statements.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি নমুনা দেশে দুটি ঘটনা \(A\) এবং \(B\)-এর জন্য \(P(A) = 0.7\) এবং \(P(B) = 0.6\)। \(P(A \cap B)\)-এর কোন মানগুলি অবশ্যই অসম্ভব তা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>যেকোনো ঘটনা \(E\)-এর জন্য \(0 \le P(E) \le 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতিসমূহ</strong><br/>১. \(A \cap B \subseteq A\) এবং \(A \cap B \subseteq B \implies P(A \cap B) \le \min(P(A), P(B))\)।<br/>২. যোগের সূত্র: \(P(A \cup B) = P(A) + P(B) - P(A \cap B) \le 1 \implies P(A \cap B) \ge P(A) + P(B) - 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(P(A \cap B)\)-এর ঊর্ধ্বসীমা নির্ণয় করি:<br/>\[P(A \cap B) \le \min(0.7, 0.6) = 0.6\]<br/>\(P(A \cap B)\)-এর নিম্নসীমা নির্ণয় করি:<br/>\[P(A \cap B) \ge 0.7 + 0.6 - 1 = 0.3\]<br/>সুতরাং, \(P(A \cap B)\)-এর যেকোনো বৈধ মান অবশ্যই \([0.3, 0.6]\) অন্তরালের মধ্যে থাকতে হবে।<br/>প্রদত্ত মানগুলি পরীক্ষা করে পাই:<br/>- \(0.35 \in [0.3, 0.6]\) (সম্ভব)।<br/>- \(0.45 \in [0.3, 0.6]\) (সম্ভব)।<br/>- \(0.65 &gt; 0.6\) (ঊর্ধ্বসীমা অতিক্রম করেছে, তাই অবশ্যই মিথ্যা)।<br/>- \(0.28 &lt; 0.3\) (নিম্নসীমার চেয়ে কম, তাই অবশ্যই মিথ্যা)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(P(A \cap B) = 0.65\) এবং \(P(A \cap B) = 0.28\) অবশ্যই মিথ্যা উক্তি।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(P(A \cap B) = 0.35\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(P(A \cap B) = 0.45\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(A \cap B) = 0.65\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(A \cap B) = 0.28\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

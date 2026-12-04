@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q01 - Charge of an electron from photoelectric effect</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When light of frequency \(\nu_1\) is incident on a metal with work function \(W\) (where \(h\nu_1 &gt; W\)), the photocurrent falls to zero at a stopping potential of \(V_1\). If the frequency of light is increased to \(\nu_2\), the stopping potential changes to \(V_2\). Therefore, the charge of an electron is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Work function of the metal is \(W\).<br/>First incident frequency is \(\nu_1\) (with \(h\nu_1 &gt; W\)), and the corresponding stopping potential is \(V_1\).<br/>Second incident frequency is \(\nu_2\), and the corresponding stopping potential is \(V_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(e\) denote the magnitude of the charge of an electron and \(h\) denote Planck's constant. Both stopping potentials \(V_1\) and \(V_2\) are taken as positive magnitudes required to stop the most energetic photoelectrons.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>According to Einstein's photoelectric equation, the maximum kinetic energy of emitted photoelectrons is equal to the energy of the incident photon minus the work function:<br/>\[K_{\max} = eV_s = h\nu - W\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the photoelectric equation to the two cases:<br/>\[eV_1 = h\nu_1 - W \implies h = \frac{eV_1 + W}{\nu_1}\]<br/>\[eV_2 = h\nu_2 - W \implies h = \frac{eV_2 + W}{\nu_2}\]<br/>Equating the expressions for \(h\):<br/>\[\frac{eV_1 + W}{\nu_1} = \frac{eV_2 + W}{\nu_2}\]<br/>Cross-multiplying gives:<br/>\nu_2(eV_1 + W) = \nu_1(eV_2 + W)<br/>\[e\nu_2 V_1 + W\nu_2 = e\nu_1 V_2 + W\nu_1\]<br/>Rearranging terms containing \(e\) on one side and \(W\) on the other:<br/>\[W(\nu_2 - \nu_1) = e(\nu_1 V_2 - \nu_2 V_1)\]<br/>Solving for \(e\):<br/>\[e = \frac{W(\nu_2 - \nu_1)}{\nu_1 V_2 - \nu_2 V_1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: the numerator has dimensions of energy \(\times\) frequency, and the denominator has dimensions of frequency \(\times\) electric potential. The ratio has dimensions of energy divided by electric potential, which is electric charge. Also, since \(\nu_2 &gt; \nu_1\) and \(W &gt; 0\), \(\frac{eV_2 + W}{\nu_2} = \frac{eV_1 + W}{\nu_1}\) implies \(\nu_1 V_2 - \nu_2 V_1 &gt; 0\), making \(e\) positive. Thus, the charge of an electron is \(\frac{W(\nu_2 - \nu_1)}{\nu_1 V_2 - \nu_2 V_1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{W(\nu_2 + \nu_1)}{\nu_1 V_2 + \nu_2 V_1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{W(\nu_2 + \nu_1)}{\nu_1 V_1 + \nu_2 V_2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{W(\nu_2 - \nu_1)}{\nu_1 V_2 - \nu_2 V_1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{W(\nu_2 - \nu_1)}{\nu_2 V_2 - \nu_1 V_1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q02 - Quantity of Radon-222 left after radioactive decay</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Radon-222 has a half-life of \(3.8\text{ days}\). If one starts with \(0.064\text{ kg}\) of Radon-222, the quantity of Radon-222 left after \(19\text{ days}\) will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Half-life of Radon-222, \(T_{1/2} = 3.8\text{ days}\).<br/>Initial mass of Radon-222, \(m_0 = 0.064\text{ kg}\).<br/>Total elapsed time, \(t = 19\text{ days}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The sample undergoes standard first-order exponential radioactive decay with no external addition or removal of nuclei.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of half-lives \(n\) elapsed in time \(t\) is:<br/>\[n = \frac{t}{T_{1/2}}\]<br/>The remaining mass \(m\) after \(n\) half-lives is given by:<br/>\[m = m_0 \left(\frac{1}{2}\right)^n\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the number of half-lives:<br/>\[n = \frac{19\text{ days}}{3.8\text{ days}} = 5\]<br/>Substitute \(n = 5\) and \(m_0 = 0.064\text{ kg}\) into the decay formula:<br/>\[m = 0.064\text{ kg} \times \left(\frac{1}{2}\right)^5 = \frac{0.064\text{ kg}}{32} = 0.002\text{ kg}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>After 5 half-lives, the remaining fraction is \(\frac{1}{32}\) of the initial amount, which is much smaller than the initial \(0.064\text{ kg}\) and positive, with units in \(\text{kg}\). Therefore, the quantity of Radon-222 left after \(19\text{ days}\) is \(0.002\text{ kg}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.002\text{ kg}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.062\text{ kg}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.032\text{ kg}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.024\text{ kg}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q03 - Output of logic gate circuit for given inputs</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Logic gate circuit diagram with inputs A and B and output Y" /></p><p>In the given circuit, the binary inputs at \(A\) and \(B\) are both \(1\) in one case and both \(0\) in the next case. The respective outputs at \(Y\) in these two cases will be :</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circuit has two binary inputs \(A\) and \(B\) and one output \(Y\).<br/>From the circuit diagram:<br/>- The upper branch feeds \(A\) and \(B\) directly into a 2-input AND gate.<br/>- The lower branch passes \(A\) and \(B\) through separate NOT gates (inverters) to produce \(\overline{A}\) and \(\overline{B}\), which are then fed into a second 2-input AND gate.<br/>- The outputs of both AND gates are combined by a 2-input NOR gate to produce the final output \(Y\).<br/>Input Case 1: \(A = 1, B = 1\).<br/>Input Case 2: \(A = 0, B = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard positive binary logic is used, where \(1\) represents the HIGH logic state and \(0\) represents the LOW logic state.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Boolean expression for the circuit:<br/>- Upper AND gate output: \(A \cdot B\)<br/>- Lower AND gate output: \(\overline{A} \cdot \overline{B}\)<br/>- Final NOR gate output: \(Y = \overline{(A \cdot B) + (\overline{A} \cdot \overline{B})}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For Case 1 (\(A = 1, B = 1\)):<br/>- Upper AND gate output: \(1 \cdot 1 = 1\).<br/>- Inverted inputs: \(\overline{A} = 0\) and \(\overline{B} = 0\).<br/>- Lower AND gate output: \(0 \cdot 0 = 0\).<br/>- Final NOR gate output: \(Y = \overline{1 + 0} = \overline{1} = 0\).<br/><br/>For Case 2 (\(A = 0, B = 0\)):<br/>- Upper AND gate output: \(0 \cdot 0 = 0\).<br/>- Inverted inputs: \(\overline{A} = 1\) and \(\overline{B} = 1\).<br/>- Lower AND gate output: \(1 \cdot 1 = 1\).<br/>- Final NOR gate output: \(Y = \overline{0 + 1} = \overline{1} = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The circuit represents an XNOR gate followed by an inversion, which is equivalent to an XOR gate (\(Y = A \oplus B\)). Whenever \(A = B\), an XOR gate outputs \(0\). Thus, the respective outputs at \(Y\) in the two cases are \(0, 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1, 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0, 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0, 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1, 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT1_Q04 - Unidirectional conduction in a semiconducting device</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When a semiconducting device is connected in series with a battery and a resistance, a current is found to flow in the circuit. If, however, the polarity of the battery is reversed, practically no current flows in the circuit. The device may be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Electrical conduction in uniform semiconductor materials (intrinsic, p-type, or n-type) is bidirectional and symmetric with respect to the polarity of the applied voltage. In contrast, a p-n junction exhibits asymmetric (unidirectional) conduction due to the formation of a potential barrier at the depletion region.</p>
+<p><strong>Step 2: Evaluation</strong><br/>- An intrinsic semiconductor, a p-type semiconductor, and an n-type semiconductor each behave as bilateral resistive elements; reversing the battery polarity merely reverses the direction of current without reducing its magnitude to zero.<br/>- A p-n junction conducts significant current when forward biased (positive terminal connected to the p-side and negative terminal to the n-side, reducing the barrier potential) and offers very high resistance when reverse biased (battery polarity reversed, widening the depletion layer), allowing practically no current to flow.</p>
+<p><strong>Step 3: Application</strong><br/>Because current flows in one polarity and practically ceases when the battery polarity is reversed, the device exhibits rectifying (unidirectional) behavior characteristic of a p-n junction.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The semiconducting device may be a p-n junction.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a p-type semiconductor</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a n-type semiconductor</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>an intrinsic semiconductor</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a p-n junction</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

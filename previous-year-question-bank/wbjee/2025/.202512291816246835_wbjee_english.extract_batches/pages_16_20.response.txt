@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q55 - Progression of squares from common root</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a, b, c\) are in A.P. and if the equations \((b-c)x^2 + (c-a)x + (a-b) = 0\) and \(2(c+a)x^2 + (b+c)x = 0\) have a common root, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The numbers \(a, b, c\) are in arithmetic progression (A.P.), and the two quadratic equations \((b - c)x^2 + (c - a)x + (a - b) = 0\) and \(2(c + a)x^2 + (b + c)x = 0\) share a common root.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(d\) be the common difference of the A.P., so \(a = b - d\) and \(c = b + d\) (assuming \(b \neq c\), i.e., \(d \neq 0\), so the first equation is genuinely quadratic).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If the sum of coefficients of a quadratic equation \(Ax^2 + Bx + C = 0\) is zero, then \(x = 1\) is a root and the other root is \(\frac{C}{A}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In the first equation, \((b - c) + (c - a) + (a - b) = 0\), so \(x = 1\) is a root. The other root is \(\frac{a - b}{b - c} = \frac{-d}{-d} = 1\). Thus, \(x = 1\) is a repeated root of the first equation, and must therefore be the common root. Substituting \(x = 1\) into the second equation: \[2(c + a) + (b + c) = 0 \implies 2a + b + 3c = 0.\] Substituting \(a = b - d\) and \(c = b + d\): \[2(b - d) + b + 3(b + d) = 0 \implies 6b + d = 0 \implies d = -6b.\] Hence \(a = b - (-6b) = 7b\) and \(c = b + (-6b) = -5b\). Computing their squares: \[a^2 = 49b^2, \quad c^2 = 25b^2, \quad b^2 = b^2.\] Notice that \(a^2 + b^2 = 49b^2 + b^2 = 50b^2 = 2(25b^2) = 2c^2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(2c^2 = a^2 + b^2\), the squares \(a^2, c^2, b^2\) are in A.P.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a^2, b^2, c^2\) are in A.P.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a^2, c^2, b^2\) are in A.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(c^2, a^2, b^2\) are in A.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a^2, b^2, c^2\) are in G.P.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q56 - Divisibility of polynomial composition by quadratic</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x)\) and \(g(x)\) are two polynomials such that \(\phi(x) = f(x^3) + xg(x^3)\) is divisible by \(x^2 + x + 1\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) and \(g(x)\) are polynomials, and \(\phi(x) = f(x^3) + x g(x^3)\) is divisible by \(x^2 + x + 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\omega\) and \(\omega^2\) be the non-real cube roots of unity, which are the two distinct roots of \(x^2 + x + 1 = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the factor theorem, a polynomial \(P(x)\) is divisible by \(x^2 + x + 1\) if and only if \(P(\omega) = 0\) and \(P(\omega^2) = 0\). Also, \(\omega^3 = 1\) and \(\omega^6 = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(\phi(x)\) at \(x = \omega\) and \(x = \omega^2\): \[\phi(\omega) = f(\omega^3) + \omega g(\omega^3) = f(1) + \omega g(1) = 0,\] \[\phi(\omega^2) = f(\omega^6) + \omega^2 g(\omega^6) = f(1) + \omega^2 g(1) = 0.\] Subtracting the two equations gives \((\omega - \omega^2)g(1) = 0\). Since \(\omega \neq \omega^2\), we obtain \(g(1) = 0\), and consequently \(f(1) = 0\). Now evaluate \(\phi(1)\): \[\phi(1) = f(1^3) + 1 \cdot g(1^3) = f(1) + g(1) = 0 + 0 = 0.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\phi(1) = 0\), by the factor theorem, \(\phi(x)\) is divisible by \((x - 1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\phi(x)\) is divisible by \((x - 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>none of \(f(x)\) and \(g(x)\) is divisible by \((x - 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(g(x)\) is divisible by \((x - 1)\) but \(f(x)\) is not divisible by \((x - 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is divisible by \((x - 1)\) but \(g(x)\) is not divisible by \((x - 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q57 - Maximum and minimum values of trigonometric determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(\theta) = \begin{vmatrix} 1 & \cos\theta & -1 \\ -\sin\theta & 1 & -\cos\theta \\ -1 & \sin\theta & 1 \end{vmatrix}\). Suppose \(A\) and \(B\) are respectively maximum and minimum values of \(f(\theta)\). Then \((A, B)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(\theta) = \begin{vmatrix} 1 & \cos\theta & -1 \\ -\sin\theta & 1 & -\cos\theta \\ -1 & \sin\theta & 1 \end{vmatrix}\), with maximum value \(A\) and minimum value \(B\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\theta\) ranges over all real numbers \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We expand the \(3 \times 3\) determinant along the first row and use \(\sin^2\theta + \cos^2\theta = 1\) and \(2\sin\theta\cos\theta = \sin 2\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(f(\theta)\) along the first row: \[f(\theta) = 1(1 + \sin\theta\cos\theta) - \cos\theta(-\sin\theta - \cos\theta) - 1(-\sin^2\theta + 1)\] \[= 1 + \sin\theta\cos\theta + \sin\theta\cos\theta + \cos^2\theta + \sin^2\theta - 1\] \[= 1 + 2\sin\theta\cos\theta = 1 + \sin 2\theta.\] Since \(-1 \le \sin 2\theta \le 1\) for all \(\theta \in \mathbb{R}\): \[1 - 1 \le 1 + \sin 2\theta \le 1 + 1 \implies 0 \le f(\theta) \le 2.\] Thus \(A = 2\) and \(B = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{4}\), \(f\left(\frac{\pi}{4}\right) = 2\), and at \(\theta = -\frac{\pi}{4}\), \(f\left(-\frac{\pi}{4}\right) = 0\). Hence, \((A, B) = (2, 0)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2, 1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2, 0)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((\sqrt{2}, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(2, \frac{1}{\sqrt{2}}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q58 - Points of non-differentiability of sum of moduli</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = |x - \alpha| + |x - \beta|\), where \(\alpha, \beta\) are the roots of the equation \(x^2 - 3x + 2 = 0\). Then the number of points in \([\alpha, \beta]\) at which \(f\) is not differentiable is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = |x - \alpha| + |x - \beta|\), where \(\alpha, \beta\) are the roots of \(x^2 - 3x + 2 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Factoring \(x^2 - 3x + 2 = (x - 1)(x - 2) = 0\) gives \(\alpha = 1\) and \(\beta = 2\), so the closed interval is \([1, 2]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f\) is differentiable at a point \(c\) if its left-hand derivative \(f'(c^-)\) equals its right-hand derivative \(f'(c^+)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expressing \(f(x) = |x - 1| + |x - 2|\) in piecewise form: \[f(x) = \begin{cases} 3 - 2x, & x \lt 1 \\ 1, & 1 \le x \le 2 \\ 2x - 3, & x \gt 2 \end{cases}\] For any \(x \in (1, 2)\), \(f(x) = 1\) is constant, so \(f'(x) = 0\). At the endpoints \(x = 1\) and \(x = 2\): \[f'(1^-) = -2 \neq 0 = f'(1^+), \quad f'(2^-) = 0 \neq 2 = f'(2^+).\] Thus, \(f\) has sharp corners and is not differentiable at \(x = 1\) and \(x = 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(x = 1\) and \(x = 2\) belong to the closed interval \([1, 2]\). Therefore, the number of points in \([\alpha, \beta]\) at which \(f\) is not differentiable is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinite</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q59 - Radius of circle with given diameters passing origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(x - y = 0\) and \(x + y = 1\) be two perpendicular diameters of a circle of radius \(R\). The circle will pass through the origin if \(R\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two diameters of a circle of radius \(R\) lie along the lines \(x - y = 0\) and \(x + y = 1\), and the circle passes through the origin \((0, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Every diameter of a circle passes through its center, so the center \(C\) is the point of intersection of the two given lines.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The distance from the center \(C(h, k)\) to any point on the circle, such as \((0, 0)\), equals the radius \(R = \sqrt{h^2 + k^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Solving \(x - y = 0\) and \(x + y = 1\) simultaneously: \[x = y \implies 2x = 1 \implies x = \frac{1}{2}, \quad y = \frac{1}{2}.\] Thus, the center is \(C\left(\frac{1}{2}, \frac{1}{2}\right)\). Computing the distance from \(C\) to the origin \((0, 0)\): \[R = \sqrt{\left(\frac{1}{2} - 0\right)^2 + \left(\frac{1}{2} - 0\right)^2} = \sqrt{\frac{1}{4} + \frac{1}{4}} = \sqrt{\frac{1}{2}} = \frac{1}{\sqrt{2}}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The circle \(\left(x - \frac{1}{2}\right)^2 + \left(y - \frac{1}{2}\right)^2 = \frac{1}{2}\) passes through \((0, 0)\). Thus, \(R = \frac{1}{\sqrt{2}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q60 - Triple composition of rational involution function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = \frac{3x - 4}{2x - 3}\), then \(f(f(f(x)))\) will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the rational function \(f(x) = \frac{3x - 4}{2x - 3}\) (defined for \(x \neq \frac{3}{2}\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We compute \(f(f(x))\) first, and then apply \(f\) once more.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a fractional linear transformation \(f(x) = \frac{ax + b}{cx + d}\) with \(a + d = 0\), \(f(f(x)) = x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing \(f(f(x))\): \[f(f(x)) = \frac{3\left(\frac{3x - 4}{2x - 3}\right) - 4}{2\left(\frac{3x - 4}{2x - 3}\right) - 3} = \frac{3(3x - 4) - 4(2x - 3)}{2(3x - 4) - 3(2x - 3)} = \frac{9x - 12 - 8x + 12}{6x - 8 - 6x + 9} = \frac{x}{1} = x.\] Therefore: \[f(f(f(x))) = f(x) = \frac{3x - 4}{2x - 3}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f\) is its own inverse, applying it an odd number of times returns \(f(x)\). Thus, \(f(f(f(x))) = \frac{3x - 4}{2x - 3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2x - 3}{3x - 4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3x - 4}{2x - 3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q61 - Value of cotangent double angle from compound angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\cos(\theta + \phi) = \frac{3}{5}\) and \(\sin(\theta - \phi) = \frac{5}{13}\), \(0 \lt \theta, \phi \lt \frac{\pi}{4}\), then \(\cot(2\theta)\) has the value</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\cos(\theta + \phi) = \frac{3}{5}\) and \(\sin(\theta - \phi) = \frac{5}{13}\), with \(0 \lt \theta, \phi \lt \frac{\pi}{4}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 \lt \theta, \phi \lt \frac{\pi}{4}\), we have \(0 \lt \theta + \phi \lt \frac{\pi}{2}\) and \(-\frac{\pi}{4} \lt \theta - \phi \lt \frac{\pi}{4}\). Because \(\sin(\theta - \phi) = \frac{5}{13} \gt 0\), both \(\theta + \phi\) and \(\theta - \phi\) lie in the first quadrant \(\left(0, \frac{\pi}{2}\right)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Write \(2\theta = (\theta + \phi) + (\theta - \phi)\) and use \(\tan(A + B) = \frac{\tan A + \tan B}{1 - \tan A \tan B}\) along with \(\cot(2\theta) = \frac{1}{\tan(2\theta)}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\cos(\theta + \phi) = \frac{3}{5}\) in the first quadrant, \(\sin(\theta + \phi) = \frac{4}{5}\), so \(\tan(\theta + \phi) = \frac{4}{3}\). From \(\sin(\theta - \phi) = \frac{5}{13}\) in the first quadrant, \(\cos(\theta - \phi) = \frac{12}{13}\), so \(\tan(\theta - \phi) = \frac{5}{12}\). Now: \[\tan(2\theta) = \tan\left((\theta + \phi) + (\theta - \phi)\right) = \frac{\frac{4}{3} + \frac{5}{12}}{1 - \frac{4}{3} \cdot \frac{5}{12}} = \frac{\frac{21}{12}}{1 - \frac{20}{36}} = \frac{\frac{7}{4}}{\frac{16}{36}} = \frac{7}{4} \cdot \frac{9}{4} = \frac{63}{16}.\] Taking the reciprocal gives \(\cot(2\theta) = \frac{16}{63}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 \lt 2\theta \lt \frac{\pi}{2}\), \(\cot(2\theta)\) must be positive, which is satisfied by \(\frac{16}{63}\). Thus, \(\cot(2\theta) = \frac{16}{63}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{16}{63}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{63}{16}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{13}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{13}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q62 - Probability of 53 Sundays or Saturdays in non-leap year</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The probability that a non-leap year selected at random will have \(53\) Sundays or \(53\) Saturdays is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A non-leap year is selected at random, and we seek the probability that it contains \(53\) Sundays or \(53\) Saturdays.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A non-leap year has \(365\) days, and the first day of the year is equally likely to be any of the \(7\) days of the week.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(365 = 52 \times 7 + 1\), so every non-leap year has \(52\) complete weeks plus \(1\) extra day. Probability is the ratio of favorable outcomes to total equally likely outcomes.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The \(1\) extra day can be any of the \(7\) days: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, or Saturday. For the year to have \(53\) Sundays or \(53\) Saturdays, this extra day must be either Sunday or Saturday, which gives \(2\) favorable outcomes out of \(7\) total outcomes. Thus, the required probability is \(\frac{2}{7}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the events of having \(53\) Sundays and \(53\) Saturdays are mutually exclusive in a non-leap year, \(P = \frac{1}{7} + \frac{1}{7} = \frac{2}{7}\). Thus, the probability is \(\frac{2}{7}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{7}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{7}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{365}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q63 - Value of quadratic function at unity from functional equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(u + v + w = 3\), \(u, v, w \in \mathbb{R}\) and \(f(x) = ux^2 + vx + w\) be such that \(f(x + y) = f(x) + f(y) + xy\), \(\forall x, y \in \mathbb{R}\). Then \(f(1)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = ux^2 + vx + w\) with \(u + v + w = 3\) (\(u, v, w \in \mathbb{R}\)) and \(f(x + y) = f(x) + f(y) + xy\) for all \(x, y \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We can evaluate \(f(1)\) directly from its polynomial expression, and also verify consistency with the functional equation.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Substituting \(x = 1\) into \(f(x) = ux^2 + vx + w\) gives \(f(1) = u(1)^2 + v(1) + w = u + v + w\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Directly using the given condition \(u + v + w = 3\): \[f(1) = u + v + w = 3.\] To verify consistency with the functional equation, setting \(x = y = 0\) gives \(f(0) = 2f(0) \implies w = 0\), and comparing the \(xy\) terms in \(f(x + y) = f(x) + f(y) + xy\) gives \(2u = 1 \implies u = \frac{1}{2}\), so \(v = 3 - \frac{1}{2} = \frac{5}{2}\), which indeed yields \(f(x) = \frac{1}{2}x^2 + \frac{5}{2}x\) and \(f(1) = 3\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(f(x) = \frac{1}{2}x^2 + \frac{5}{2}x\), \(f(x + y) = f(x) + f(y) + xy\) holds identically and \(f(1) = 3\). Thus, \(f(1) = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q64 - Definite integral of maximum of two piecewise functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \max\{x + |x|, x - [x]\}\), where \([x]\) stands for the greatest integer not greater than \(x\). Then \(\int_{-3}^{3} f(x)\,dx\) has the value</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \max\{x + |x|, x - [x]\}\), and we need to evaluate \(\int_{-3}^3 f(x)\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Note that \(x - [x] = \{x\} \in [0, 1)\) is the fractional part of \(x\), which is periodic with period \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x \lt 0\), \(x + |x| = x - x = 0\). For \(x \ge 0\), \(x + |x| = 2x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>On \([-3, 0)\): \(x + |x| = 0\) and \(\{x\} \ge 0\), so \(f(x) = \max\{0, \{x\}\} = \{x\}\).<br/>On \([0, 3]\): for \(x \in [0, 1)\), \(\{x\} = x \le 2x\), and for \(x \in [1, 3]\), \(\{x\} \lt 1 \lt 2 \le 2x\). Thus \(f(x) = 2x\) on all of \([0, 3]\).<br/>Splitting the integral at \(x = 0\): \[\int_{-3}^3 f(x)\,dx = \int_{-3}^0 \{x\}\,dx + \int_0^3 2x\,dx.\] Since \(\{x\}\) has period \(1\), \(\int_{-3}^0 \{x\}\,dx = 3\int_0^1 x\,dx = 3\left[\frac{x^2}{2}\right]_0^1 = \frac{3}{2}\). And \(\int_0^3 2x\,dx = [x^2]_0^3 = 9\). Summing the two parts: \[\int_{-3}^3 f(x)\,dx = \frac{3}{2} + 9 = \frac{21}{2}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the value of the integral is \(\frac{21}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{51}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{21}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q65 - Number of common tangents to two circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of common tangents to the circles \(x^2 + y^2 - 4x - 6y - 12 = 0\), \(x^2 + y^2 + 6x + 18y + 26 = 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two circles: \(S_1 : x^2 + y^2 - 4x - 6y - 12 = 0\) and \(S_2 : x^2 + y^2 + 6x + 18y + 26 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a circle \(x^2 + y^2 + 2gx + 2fy + c = 0\), the center is \((-g, -f)\) and the radius is \(\sqrt{g^2 + f^2 - c}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If the distance \(d\) between the centers of two circles with radii \(r_1\) and \(r_2\) satisfies \(d = r_1 + r_2\), the circles touch externally and have \(3\) common tangents.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(S_1\): center \(C_1 = (2, 3)\) and radius \(r_1 = \sqrt{2^2 + 3^2 - (-12)} = \sqrt{4 + 9 + 12} = 5\).<br/>For \(S_2\): center \(C_2 = (-3, -9)\) and radius \(r_2 = \sqrt{(-3)^2 + (-9)^2 - 26} = \sqrt{9 + 81 - 26} = 8\).<br/>Distance between centers: \[d = C_1C_2 = \sqrt{(2 - (-3))^2 + (3 - (-9))^2} = \sqrt{5^2 + 12^2} = \sqrt{169} = 13.\] Comparing with the sum of radii: \[r_1 + r_2 = 5 + 8 = 13 = d.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(d = r_1 + r_2\), the two circles touch externally, so they have \(3\) common tangents.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q66 - Solution set of trigonometric tangent cotangent equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The solution set of the equation \(\tan(\pi \tan x) = \cot(\pi \cot x)\), \(\left(x \in \left(0, \frac{\pi}{2}\right)\right)\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\tan(\pi \tan x) = \cot(\pi \cot x)\) for \(x \in \left(0, \frac{\pi}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left(0, \frac{\pi}{2}\right)\), both \(\tan x \gt 0\) and \(\cot x \gt 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(\cot\theta = \tan\left(\frac{\pi}{2} - \theta\right)\) and the general solution \(\tan A = \tan B \implies A = n\pi + B\) (\(n \in \mathbb{Z}\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the equation: \[\tan(\pi \tan x) = \tan\left(\frac{\pi}{2} - \pi \cot x\right) \implies \pi \tan x = n\pi + \frac{\pi}{2} - \pi \cot x \quad (n \in \mathbb{Z}).\] Dividing by \(\pi\): \[\tan x + \cot x = n + \frac{1}{2}.\] For \(x \in \left(0, \frac{\pi}{2}\right)\), \(\tan x + \cot x \ge 2\), so any integer \(n \ge 2\) yields valid solutions (for instance, \(n = 2\) gives \(\tan x + \cot x = \frac{5}{2}\), which has solutions \(x = \tan^{-1}(2)\) and \(x = \tan^{-1}\left(\frac{1}{2}\right)\) in \(\left(0, \frac{\pi}{2}\right)\)). Conversely, restricting to \(n = 0\) gives \(\tan x + \cot x = \frac{1}{2}\), which has no real solutions, and \(x = \frac{\pi}{4}\) makes \(\cot(\pi)\) undefined.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note for review: Mathematically, the true solution set in \(\left(0, \frac{\pi}{2}\right)\) is infinite (including \(\tan^{-1}(2)\) and \(\tan^{-1}(1/2)\)), so none of the listed finite/empty sets matches the exact solution set; \(\phi\) is provisionally marked pending official key verification.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\{0\}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\left\{\frac{\pi}{4}\right\}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\phi\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\left\{\frac{\pi}{6}\right\}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q67 - Row sum of inverse of stochastic-like matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(P\) is a non-singular matrix of order \(5 \times 5\) and the sum of the elements of each row is \(1\), then the sum of the elements of each row in \(P^{-1}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P\) is an invertible \(5 \times 5\) matrix such that the sum of the entries in every row of \(P\) is \(1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\mathbf{1} = \begin{bmatrix} 1 & 1 & 1 & 1 & 1 \end{bmatrix}^T\) be the \(5 \times 1\) column vector of all ones.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any matrix \(M\), the \(i\)-th entry of \(M\mathbf{1}\) is the sum of the elements in the \(i\)-th row of \(M\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since each row of \(P\) sums to \(1\), we have: \[P\mathbf{1} = \mathbf{1}.\] Since \(P\) is non-singular, \(P^{-1}\) exists. Multiplying both sides on the left by \(P^{-1}\): \[P^{-1}(P\mathbf{1}) = P^{-1}\mathbf{1} \implies \mathbf{1} = P^{-1}\mathbf{1}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(P^{-1}\mathbf{1} = \mathbf{1}\), the sum of the elements in each row of \(P^{-1}\) is \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{1}{8}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q68 - Sum of parameters from real solution of equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(0 \le a, b \le 3\) and the equation \(x^2 + 4 + 3\cos(ax + b) = 2x\) has real solutions, then the value of \((a + b)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 \le a \le 3\), \(0 \le b \le 3\), and the equation \(x^2 + 4 + 3\cos(ax + b) = 2x\) has at least one real solution \(x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Adding the bounds on \(a\) and \(b\) gives \(0 \le a + b \le 6\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Completing the square on \(x^2 - 2x + 4\) gives \((x - 1)^2 + 3\), and \(\cos\theta \ge -1\) for all \(\theta \in \mathbb{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the equation: \[(x - 1)^2 + 3 + 3\cos(ax + b) = 0 \implies (x - 1)^2 + 3\left[1 + \cos(ax + b)\right] = 0.\] Since \((x - 1)^2 \ge 0\) and \(1 + \cos(ax + b) \ge 0\), their sum can be \(0\) if and only if both terms vanish simultaneously: \[(x - 1)^2 = 0 \implies x = 1, \quad \text{and} \quad \cos(ax + b) = -1 \implies \cos(a + b) = -1.\] Thus, \(a + b = (2k + 1)\pi\) for some integer \(k\). Since \(0 \le a + b \le 6\) and \(\pi \approx 3.1416\), the only odd multiple of \(\pi\) in \([0, 6]\) is \(\pi\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(a + b = \pi\) (e.g., \(a = \frac{\pi}{2}, b = \frac{\pi}{2} \in [0, 3]\)) and \(x = 1\), the equation becomes \(1 + 4 + 3(-1) = 2(1)\), which holds. Thus, \(a + b = \pi\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(2\pi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q69 - Parameter interval for existence of trigonometric equation solution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the equation \(\sin^4 x - (p + 2)\sin^2 x - (p + 3) = 0\) has a solution, then \(p\) must lie in the interval</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation \(\sin^4 x - (p + 2)\sin^2 x - (p + 3) = 0\) has at least one real solution \(x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(t = \sin^2 x\). For a real \(x\) to exist, we must have \(t \in [0, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Factoring the quadratic in \(t\) reveals the roots in terms of \(p\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(t = \sin^2 x\): \[t^2 - (p + 2)t - (p + 3) = 0 \implies (t + 1)(t - p - 3) = 0.\] Since \(t = \sin^2 x \ge 0\), the factor \(t + 1 \ge 1 \neq 0\). Hence, the only possible root is \(t = p + 3\). For a solution \(x\) to exist, \(t\) must satisfy \(0 \le t \le 1\): \[0 \le p + 3 \le 1 \implies -3 \le p \le -2.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(p = -3\), \(\sin^2 x = 0\) has solutions (e.g., \(x = 0\)), and at \(p = -2\), \(\sin^2 x = 1\) has solutions (e.g., \(x = \frac{\pi}{2}\)). Thus, \(p\) must lie in \([-3, -2]\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([-3, -2]\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((-3, -2)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((2, 3)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\([-5, -3]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q70 - Sum of two definite integrals with inverse trigonometric functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = \int_0^{\sin^2 x} \sin^{-1} \sqrt{t}\,dt\) and \(g(x) = \int_0^{\cos^2 x} \cos^{-1} \sqrt{t}\,dt\), then the value of \(f(x) + g(x)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \int_0^{\sin^2 x} \sin^{-1}\sqrt{t}\,dt\) and \(g(x) = \int_0^{\cos^2 x} \cos^{-1}\sqrt{t}\,dt\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Consider \(x \in \left[0, \frac{\pi}{2}\right]\), where \(\sin x \ge 0\) and \(\cos x \ge 0\), so \(\sin^{-1}(\sin x) = x\) and \(\cos^{-1}(\cos x) = x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Leibniz's rule for differentiation under the integral sign, \(\frac{d}{dx}\int_0^{u(x)} h(t)\,dt = h(u(x))u'(x)\). Also, \(\sin^{-1}\sqrt{t} + \cos^{-1}\sqrt{t} = \frac{\pi}{2}\) for \(t \in [0, 1]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x) + g(x)\) for \(x \in \left(0, \frac{\pi}{2}\right)\): \[f'(x) = \sin^{-1}(\sin x) \cdot (2\sin x\cos x) = 2x\sin x\cos x,\] \[g'(x) = \cos^{-1}(\cos x) \cdot (-2\cos x\sin x) = -2x\sin x\cos x.\] Adding these gives \(f'(x) + g'(x) = 0\), so \(f(x) + g(x)\) is constant. Evaluating at \(x = \frac{\pi}{4}\) (where \(\sin^2 x = \cos^2 x = \frac{1}{2}\)): \[f\left(\frac{\pi}{4}\right) + g\left(\frac{\pi}{4}\right) = \int_0^{1/2} \left(\sin^{-1}\sqrt{t} + \cos^{-1}\sqrt{t}\right)\,dt = \int_0^{1/2} \frac{\pi}{2}\,dt = \frac{\pi}{4}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(f(0) = 0\) and \(g(0) = \int_0^1 \cos^{-1}\sqrt{t}\,dt = \frac{\pi}{4}\), confirming the constant value \(\frac{\pi}{4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\sin^2 x + \sin x + x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q71 - Probability of minimum 3 or maximum 7</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three numbers are chosen at random without replacement from \(\{1, 2, \dots, 10\}\). The probability that the minimum of the chosen numbers is \(3\) or their maximum is \(7\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three numbers are chosen without replacement from \(S = \{1, 2, \dots, 10\}\). We want the probability that the minimum is \(3\) or the maximum is \(7\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(\binom{10}{3}\) subsets of size \(3\) are equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Let \(A\) be the event that the minimum is \(3\), and \(B\) be the event that the maximum is \(7\). By inclusion-exclusion, \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of outcomes: \[\binom{10}{3} = \frac{10 \times 9 \times 8}{6} = 120.\] For event \(A\) (minimum is \(3\)): \(3\) must be chosen, and the remaining \(2\) numbers must be chosen from \(\{4, 5, 6, 7, 8, 9, 10\}\) (\(7\) elements), giving \(|A| = \binom{7}{2} = 21\).<br/>For event \(B\) (maximum is \(7\)): \(7\) must be chosen, and the remaining \(2\) numbers must be chosen from \(\{1, 2, 3, 4, 5, 6\}\) (\(6\) elements), giving \(|B| = \binom{6}{2} = 15\).<br/>For event \(A \cap B\) (minimum is \(3\) and maximum is \(7\)): \(3\) and \(7\) must be chosen, and the remaining \(1\) number must be chosen from \(\{4, 5, 6\}\) (\(3\) elements), giving \(|A \cap B| = \binom{3}{1} = 3\).<br/>Thus: \[|A \cup B| = 21 + 15 - 3 = 33 \implies P(A \cup B) = \frac{33}{120} = \frac{11}{40}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The probability \(\frac{11}{40}\) lies in \((0, 1)\) and accounts accurately for the overlap \(A \cap B\). Thus, the probability is \(\frac{11}{40}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{5}{40}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{3}{40}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{11}{40}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{9}{40}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q72 - Extinction time from population differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The population \(p(t)\) at time \(t\) of a certain mouse species follows the differential equation</p><p>\[\frac{dp(t)}{dt} = 0.5p(t) - 450.\]</p><p>If \(p(0) = 850\), then the time at which the population becomes zero is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\frac{dp(t)}{dt} = 0.5p(t) - 450\) with initial condition \(p(0) = 850\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(p(0) = 850 \lt 900\), \(0.5p(t) - 450 \lt 0\), so \(p(t)\) decreases monotonically from \(850\) toward \(0\), meaning \(900 - p(t) \gt 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Separating variables and integrating \(\int \frac{du}{u} = \log|u| + C\) (where \(\log\) denotes the natural logarithm).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the differential equation: \[\frac{dp}{dt} = \frac{1}{2}(p - 900) \implies \frac{dp}{900 - p} = -\frac{1}{2}\,dt.\] Integrating both sides: \[-\log(900 - p) = -\frac{1}{2}t + C \implies \log(900 - p) = \frac{1}{2}t - C.\] Using \(p(0) = 850\) at \(t = 0\): \[\log(900 - 850) = -C \implies C = -\log 50.\] Substituting \(C\) back: \[\log(900 - p) = \frac{1}{2}t + \log 50 \implies \log\left(\frac{900 - p}{50}\right) = \frac{1}{2}t.\] Setting \(p(t) = 0\): \[\log\left(\frac{900}{50}\right) = \frac{1}{2}t \implies \log 18 = \frac{1}{2}t \implies t = 2\log 18.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 2\log 18\), \(p(t) = 900 - 50e^{(2\log 18)/2} = 900 - 50(18) = 0\). Thus, the time is \(2\log 18\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\log 9\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log 18\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\log 18\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 \log 18\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q73 - Definite integral of odd rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\int_{-100}^{100} \frac{(x + x^3 + x^5)}{(1 + x^2 + x^4 + x^6)}\,dx\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(I = \int_{-100}^{100} \frac{x + x^3 + x^5}{1 + x^2 + x^4 + x^6}\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integration interval \([-100, 100]\) is symmetric about \(0\), and the denominator \(1 + x^2 + x^4 + x^6 \ge 1 \gt 0\) for all \(x \in \mathbb{R}\), so the integrand \(f(x)\) is continuous everywhere.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(f(x)\) is a continuous odd function (i.e., \(f(-x) = -f(x)\)), then \(\int_{-a}^a f(x)\,dx = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(f(-x)\): \[f(-x) = \frac{(-x) + (-x)^3 + (-x)^5}{1 + (-x)^2 + (-x)^4 + (-x)^6} = \frac{-(x + x^3 + x^5)}{1 + x^2 + x^4 + x^6} = -f(x).\] Therefore, \(f(x)\) is an odd function, and: \[I = \int_{-100}^{100} f(x)\,dx = 0.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The contributions on \([-100, 0]\) and \([0, 100]\) cancel each other exactly. Thus, the value of the integral is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(100\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(1000\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(10\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

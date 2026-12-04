@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "2023111587-2.pdf",
+  "source_sha256": "bbd587fd97a7a7f60d237f0945db40314c44025cfc5e2408f9a846e20c4093be",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english"
+    ],
+    "standards": "wbjee",
+    "tags": "year:2016",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "d5873eb0391b4bd6ed0a32248ad53239590cb15a426ab05d6425eeabd6817496",
+    "category_path": "$module$/top/previous-year-question-bank/wbjee/2016/2023111587-2/english",
+    "grading_profile_markdown_sha256": "75337e444cff90107298813c52829b3e38b62e99e47cf02716a86c9ccc4f6d63"
+  },
+  "output_file": "2023111587-2_wbjee_english.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_20",
+    "pages_21_24"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 11,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 19,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 20,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_16_20",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 20,
+      "response_file": "pages_16_20.response.txt",
+      "questions_file": "pages_16_20.xml",
+      "question_count": 18,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_21_24",
+      "status": "completed",
+      "page_start": 21,
+      "page_end": 24,
+      "response_file": "pages_21_24.response.txt",
+      "questions_file": "pages_21_24.xml",
+      "question_count": 7,
+      "error": null,
+      "attempt_count": 1
+    }
+  ],
+  "final_sha256": "319c9558a781c5f48adfcd4c518ca8ee9145ee5169799e1b064f6514ad81113f",
+  "manual_corrections": {
+    "description": "Reconciled category tags, category-III option fractions, and duplicated questions with saved batches. Scoring and OCR corrections checked against the original paper; disputed answers are noted in feedback.",
+    "source": "Manual WBJEE XML audit"
+  }
+}

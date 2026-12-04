@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q58 - Definite integral of fractional part of x squared</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) denote the fractional part of a real number \(x\). Then the value of</p><p>\[\int_0^{\sqrt{3}} f(x^2) \, dx \text{ is}\]</p><hr/><p>যদি \(f(x)\) একটি বাস্তব \(x\)-এর অংশক (fractional part) হয় তবে</p><p>\[\int_0^{\sqrt{3}} f(x^2) \, dx =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \{x\} = x - [x]\) is the fractional part of \(x\), and we need to evaluate \(I = \int_0^{\sqrt{3}} f(x^2)\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x\) varies from \(0\) to \(\sqrt{3}\), \(x^2\) varies from \(0\) to \(3\). We split the interval \([0, \sqrt{3}]\) at the points where \(x^2\) takes integer values \(1\) and \(2\), namely \(x = 1\) and \(x = \sqrt{2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>On \([0, 1)\), \([x^2] = 0 \implies f(x^2) = x^2\); on \([1, \sqrt{2})\), \([x^2] = 1 \implies f(x^2) = x^2 - 1\); on \([\sqrt{2}, \sqrt{3})\), \([x^2] = 2 \implies f(x^2) = x^2 - 2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Split the integral:<br/>\(I = \int_0^1 x^2\,dx + \int_1^{\sqrt{2}} (x^2 - 1)\,dx + \int_{\sqrt{2}}^{\sqrt{3}} (x^2 - 2)\,dx\).<br/>Evaluate each part:<br/>1. \(\int_0^1 x^2\,dx = \left[\frac{x^3}{3}\right]_0^1 = \frac{1}{3}\).<br/>2. \(\int_1^{\sqrt{2}} (x^2 - 1)\,dx = \left[\frac{x^3}{3} - x\right]_1^{\sqrt{2}} = \left(\frac{2\sqrt{2}}{3} - \sqrt{2}\right) - \left(\frac{1}{3} - 1\right) = -\frac{\sqrt{2}}{3} + \frac{2}{3}\).<br/>3. \(\int_{\sqrt{2}}^{\sqrt{3}} (x^2 - 2)\,dx = \left[\frac{x^3}{3} - 2x\right]_{\sqrt{2}}^{\sqrt{3}} = (\sqrt{3} - 2\sqrt{3}) - \left(\frac{2\sqrt{2}}{3} - 2\sqrt{2}\right) = -\sqrt{3} + \frac{4\sqrt{2}}{3}\).<br/>Adding the three parts:<br/>\(I = \frac{1}{3} + \left(-\frac{\sqrt{2}}{3} + \frac{2}{3}\right) + \left(-\sqrt{3} + \frac{4\sqrt{2}}{3}\right) = 1 + \sqrt{2} - \sqrt{3} = \sqrt{2} - \sqrt{3} + 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(\sqrt{2} - \sqrt{3} + 1 \approx 1.414 - 1.732 + 1 = 0.682 > 0\), which is consistent with \(0 \leq f(x^2) < 1\) on \([0, \sqrt{3}]\). Thus, the value of the integral is \(\sqrt{2} - \sqrt{3} + 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(f(x) = \{x\} = x - [x]\) হলো \(x\)-এর ভগ্নাংশ, এবং \(I = \int_0^{\sqrt{3}} f(x^2)\,dx\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x \in [0, \sqrt{3}]\) হলে \(x^2 \in [0, 3]\)। যেখানে \(x^2\) পূর্ণসংখ্যা \(1\) ও \(2\) হয়, সেই বিন্দুগুলি \(x = 1\) ও \(x = \sqrt{2}\)-তে অন্তরালটি বিভক্ত করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\([0, 1)\)-এ \(f(x^2) = x^2\); \([1, \sqrt{2})\)-এ \(f(x^2) = x^2 - 1\); এবং \([\sqrt{2}, \sqrt{3})\)-এ \(f(x^2) = x^2 - 2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমাকলনটি ভেঙে পাই:<br/>\(I = \int_0^1 x^2\,dx + \int_1^{\sqrt{2}} (x^2 - 1)\,dx + \int_{\sqrt{2}}^{\sqrt{3}} (x^2 - 2)\,dx\)<br/>\(= \frac{1}{3} + \left(-\frac{\sqrt{2}}{3} + \frac{2}{3}\right) + \left(-\sqrt{3} + \frac{4\sqrt{2}}{3}\right)\)<br/>\(= 1 + \sqrt{2} - \sqrt{3} = \sqrt{2} - \sqrt{3} + 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\sqrt{2} - \sqrt{3} + 1 \approx 0.682\), যা \([0, \sqrt{3}]\)-এ \(0 \leq f(x^2) < 1\)-এর সাথে সঙ্গতিপূর্ণ। অতএব, নির্ণেয় মান \(\sqrt{2} - \sqrt{3} + 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{3} - \sqrt{2} - 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{2} - \sqrt{3} + 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{3} - \sqrt{2} + 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q59 - Ordered natural number triples in arithmetic progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \{(a, b, c) \in N \times N \times N : a + b + c = 21, a \leq b \leq c\}\) and \(T = \{(a, b, c) \in N \times N \times N : a, b, c \text{ are in A.P.}\}\), where \(N\) is the set of all natural numbers. Then the number of elements in the set \(S \cap T\) is</p><hr/><p>\[S = \{(a, b, c) \in N \times N \times N : a + b + c = 21, a \leq b \leq c\}\] এবং \(T = \{(a, b, c) \in N \times N \times N : a, b, c \text{ সমান্তর প্রগতিতে আছে}\}\) (\(N\) এখানে সব স্বাভাবিক সংখ্যার সেট)। তবে \(S \cap T\) সেটের পদের সংখ্যা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = \{(a, b, c) \in \mathbb{N}^3 : a + b + c = 21,\ a \leq b \leq c\}\) and \(T = \{(a, b, c) \in \mathbb{N}^3 : a, b, c \text{ are in A.P.}\}\), where \(\mathbb{N} = \{1, 2, 3, \dots\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>An element \((a, b, c) \in S \cap T\) must satisfy all conditions of both \(S\) and \(T\) simultaneously.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three numbers \(a, b, c\) are in arithmetic progression (A.P.) if and only if \(2b = a + c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(2b = a + c\) and \(a + b + c = 21\):<br/>\((a + c) + b = 21 \implies 2b + b = 21 \implies 3b = 21 \implies b = 7\).<br/>Substituting \(b = 7\) into \(a + c = 2b\) gives \(a + c = 14\).<br/>Since \(a \in \mathbb{N}\) and \(a \leq b \leq c\), we require \(1 \leq a \leq 7 \leq c = 14 - a\).<br/>For every \(a \in \{1, 2, 3, 4, 5, 6, 7\}\), \(c = 14 - a \geq 7\) is automatically satisfied.<br/>Thus, the valid triples are \((1, 7, 13), (2, 7, 12), (3, 7, 11), (4, 7, 10), (5, 7, 9), (6, 7, 8), (7, 7, 7)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Counting the listed triples gives \(7\) elements. Thus, the number of elements in \(S \cap T\) is 7.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(S = \{(a, b, c) \in \mathbb{N}^3 : a + b + c = 21,\ a \leq b \leq c\}\) এবং \(T = \{(a, b, c) \in \mathbb{N}^3 : a, b, c \text{ সমান্তর প্রগতিতে আছে}\}\), যেখানে \(\mathbb{N} = \{1, 2, 3, \dots\}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\((a, b, c) \in S \cap T\) হলে ত্রয়ীটিকে \(S\) ও \(T\) উভয়ের শর্তই সিদ্ধ করতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(a, b, c\) সমান্তর প্রগতিতে (A.P.) থাকবে যদি এবং কেবল যদি \(2b = a + c\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2b = a + c\) এবং \(a + b + c = 21\) থেকে পাই:<br/>\(3b = 21 \implies b = 7\)।<br/>সুতরাং \(a + c = 14\)।<br/>\(a \in \mathbb{N}\) এবং \(a \leq b \leq c\) হওয়ায় \(1 \leq a \leq 7 \leq c = 14 - a\)।<br/>\(a \in \{1, 2, 3, 4, 5, 6, 7\}\)-এর প্রতিটি মানের জন্য \(c = 14 - a \geq 7\) সিদ্ধ হয়।<br/>অতএব, ত্রয়ীগুলো হলো \((1, 7, 13), (2, 7, 12), (3, 7, 11), (4, 7, 10), (5, 7, 9), (6, 7, 8), (7, 7, 7)\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>মোট \(7\)টি ত্রয়ী পাওয়া যায়। অতএব, \(S \cap T\) সেটের পদের সংখ্যা 7।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>13</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>14</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_Q60 - Angle between tangents at intersection of two curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y = e^{x^2}\) and \(y = e^{x^2} \sin x\) be two given curves. Then the angle between the tangents to the curves at any point of their intersection is</p><hr/><p>\(y = e^{x^2}\) এবং \(y = e^{x^2} \sin x\) বক্ররেখা দুটির যে কোন ছেদ বিন্দুতে তাদের স্পর্শকদ্বয়ের অন্তর্গত কোণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two curves are given: \(y_1 = e^{x^2}\) and \(y_2 = e^{x^2}\sin x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^{x^2} > 0\) for all \(x \in \mathbb{R}\), we can divide by \(e^{x^2}\) when finding intersection points.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angle \(\theta\) between two curves at an intersection point with slopes \(m_1\) and \(m_2\) satisfies \(\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|\). In particular, if \(m_1 = m_2\), then \(\theta = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At any point of intersection:<br/>\(e^{x^2} = e^{x^2}\sin x \implies \sin x = 1\).<br/>Since \(\sin^2 x + \cos^2 x = 1\), \(\sin x = 1\) implies \(\cos x = 0\).<br/>Now compute the slopes of the tangents to both curves:<br/>\(m_1 = \frac{dy_1}{dx} = 2xe^{x^2}\).<br/>\(m_2 = \frac{dy_2}{dx} = 2xe^{x^2}\sin x + e^{x^2}\cos x\).<br/>At any intersection point, substituting \(\sin x = 1\) and \(\cos x = 0\) gives:<br/>\(m_2 = 2xe^{x^2}(1) + e^{x^2}(0) = 2xe^{x^2} = m_1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(m_1 = m_2\) at every intersection point, the two curves touch each other tangentially, so the angle between their tangents is 0 (zero).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>দুটি বক্ররেখা প্রদত্ত: \(y_1 = e^{x^2}\) এবং \(y_2 = e^{x^2}\sin x\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল \(x \in \mathbb{R}\)-এর জন্য \(e^{x^2} > 0\) হওয়ায় ছেদবিন্দু নির্ণয়ে \(e^{x^2}\) দ্বারা ভাগ করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ছেদবিন্দুতে স্পর্শকদ্বয়ের নতি \(m_1\) ও \(m_2\) সমান হলে তাদের অন্তর্গত কোণ \(0\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেকোনো ছেদবিন্দুতে:\(e^{x^2} = e^{x^2}\sin x \implies \sin x = 1\), যার ফলে \(\cos x = 0\)।<br/>উভয় বক্ররেখার স্পর্শকের নতি নির্ণয় করে পাই:<br/>\(m_1 = \frac{dy_1}{dx} = 2xe^{x^2}\)<br/>\(m_2 = \frac{dy_2}{dx} = 2xe^{x^2}\sin x + e^{x^2}\cos x\)।<br/>ছেদবিন্দুতে \(\sin x = 1\) ও \(\cos x = 0\) বসালে পাই \(m_2 = 2xe^{x^2} = m_1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রতিটি ছেদবিন্দুতে \(m_1 = m_2\) হওয়ায় স্পর্শকদ্বয়ের অন্তর্গত কোণ 0 (শূন্য)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q61 - Bayes theorem probability of travelling by car</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A person goes to office by car or scooter or bus or train, probability of which are 1/7, 3/7, 2/7 and 1/7 respectively. Probability that he reaches office late, if he takes car, scooter, bus or train is 2/9, 1/9, 4/9 and 1/9 respectively. Given that he reached office in time, the probability that he travelled by a car is</p><hr/><p>এক ব্যক্তির গাড়ি স্কুটার, বাস, বা ট্রেনে অফিসে যাবার সম্ভাবনা (Probability) যথাক্রমে 1/7, 3/7, 2/7 এবং 1/7। ব্যক্তিটির অফিসে দেরীতে পৌঁছানোর সম্ভাবনা গাড়িতে গেলে 2/9, স্কুটারে গেলে 1/9, বাসে গেলে 4/9 এবং ট্রেনে গেলে 1/9। কোনও দিন ব্যক্তিটি ঠিক সময়ে অফিসে পৌঁছালে সেদিন তার গাড়িতে যাওয়ার সম্ভাবনা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(C, S, B, T\) be the events of travelling by car, scooter, bus, and train, with prior probabilities \(P(C) = \frac{1}{7}\), \(P(S) = \frac{3}{7}\), \(P(B) = \frac{2}{7}\), \(P(T) = \frac{1}{7}\).<br/>Let \(L\) be the event of reaching late, and \(O = L^c\) be the event of reaching in time. Given: \(P(L|C) = \frac{2}{9}\), \(P(L|S) = \frac{1}{9}\), \(P(L|B) = \frac{4}{9}\), \(P(L|T) = \frac{1}{9}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\{C, S, B, T\}\) forms a partition of the sample space. The conditional probabilities of reaching in time are \(P(O|\cdot) = 1 - P(L|\cdot)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Bayes' Theorem:<br/>\(P(C|O) = \frac{P(C)P(O|C)}{P(C)P(O|C) + P(S)P(O|S) + P(B)P(O|B) + P(T)P(O|T)}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the probabilities of reaching in time:<br/>\(P(O|C) = 1 - \frac{2}{9} = \frac{7}{9}\),<br/>\(P(O|S) = 1 - \frac{1}{9} = \frac{8}{9}\),<br/>\(P(O|B) = 1 - \frac{4}{9} = \frac{5}{9}\),<br/>\(P(O|T) = 1 - \frac{1}{9} = \frac{8}{9}\).<br/>Applying Bayes' Theorem:<br/>\(P(C|O) = \frac{\frac{1}{7} \cdot \frac{7}{9}}{\frac{1}{7} \cdot \frac{7}{9} + \frac{3}{7} \cdot \frac{8}{9} + \frac{2}{7} \cdot \frac{5}{9} + \frac{1}{7} \cdot \frac{8}{9}} = \frac{7}{7 + 24 + 10 + 8} = \frac{7}{49} = \frac{1}{7}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All probabilities sum properly: \(\frac{7 + 24 + 10 + 8}{63} = \frac{49}{63}\), and \(\frac{7}{49} = \frac{1}{7}\). Thus, the probability that he travelled by car is \(\frac{1}{7}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>গাড়ি, স্কুটার, বাস ও ট্রেনে যাওয়ার ঘটনা যথাক্রমে \(C, S, B, T\), যাদের সম্ভাবনা \(P(C) = \frac{1}{7}, P(S) = \frac{3}{7}, P(B) = \frac{2}{7}, P(T) = \frac{1}{7}\)। দেরীতে পৌঁছানোর ঘটনা \(L\) এবং ঠিক সময়ে পৌঁছানোর ঘটনা \(O\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\{C, S, B, T\}\) নমুনা ক্ষেত্রের একটি বিভাজন এবং \(P(O|\cdot) = 1 - P(L|\cdot)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>বেইসের উপপাদ্য অনুযায়ী:<br/>\(P(C|O) = \frac{P(C)P(O|C)}{P(C)P(O|C) + P(S)P(O|S) + P(B)P(O|B) + P(T)P(O|T)}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ঠিক সময়ে পৌঁছানোর সম্ভাবনা:\(P(O|C) = \frac{7}{9}\), \(P(O|S) = \frac{8}{9}\), \(P(O|B) = \frac{5}{9}\), \(P(O|T) = \frac{8}{9}\)।<br/>বেইসের উপপাদ্য প্রয়োগ করে:<br/>\(P(C|O) = \frac{\frac{1}{7} \cdot \frac{7}{9}}{\frac{1}{7} \cdot \frac{7}{9} + \frac{3}{7} \cdot \frac{8}{9} + \frac{2}{7} \cdot \frac{5}{9} + \frac{1}{7} \cdot \frac{8}{9}} = \frac{7}{7 + 24 + 10 + 8} = \frac{7}{49} = \frac{1}{7}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, গাড়িতে যাওয়ার সম্ভাবনা \(\frac{1}{7}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1/7</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2/7</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3/7</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4/7</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q62 - Indefinite integral via algebraic substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \[\int \frac{(x-2)dx}{\{(x-2)^2(x+3)^7\}^{1/3}}\] is</p><hr/><p>\[\int \frac{(x-2)dx}{\{(x-2)^2(x+3)^7\}^{1/3}}\] -এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the indefinite integral \(I = \int \frac{(x - 2)\,dx}{\{(x - 2)^2 (x + 3)^7\}^{1/3}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(x \neq -3\) and \(x \neq 2\) so the integrand is defined, and use real cube roots.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the substitution \(t = \frac{x - 2}{x + 3}\), we obtain \(dt = \frac{(x + 3) - (x - 2)}{(x + 3)^2}\,dx = \frac{5}{(x + 3)^2}\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the denominator by balancing the powers of \((x + 3)\):<br/>\((x - 2)^2 (x + 3)^7 = \left(\frac{x - 2}{x + 3}\right)^2 (x + 3)^9\).<br/>Taking the cube root:<br/>\(\{(x - 2)^2 (x + 3)^7\}^{1/3} = \left(\frac{x - 2}{x + 3}\right)^{2/3} (x + 3)^3\).<br/>Substitute into the integral:<br/>\(I = \int \frac{\left(\frac{x - 2}{x + 3}\right)(x + 3)}{\left(\frac{x - 2}{x + 3}\right)^{2/3}(x + 3)^3}\,dx = \int \left(\frac{x - 2}{x + 3}\right)^{1/3} \frac{dx}{(x + 3)^2}\).<br/>Now let \(t = \frac{x - 2}{x + 3}\), so \(\frac{dx}{(x + 3)^2} = \frac{dt}{5}\):<br/>\(I = \frac{1}{5} \int t^{1/3}\,dt = \frac{1}{5} \cdot \frac{t^{4/3}}{4/3} + c = \frac{3}{20} t^{4/3} + c = \frac{3}{20}\left(\frac{x - 2}{x + 3}\right)^{4/3} + c\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{3}{20}\left(\frac{x - 2}{x + 3}\right)^{4/3}\) yields \(\frac{3}{20} \cdot \frac{4}{3}\left(\frac{x - 2}{x + 3}\right)^{1/3} \cdot \frac{5}{(x + 3)^2} = \frac{x - 2}{\{(x - 2)^2(x + 3)^7\}^{1/3}}\). Thus, the integral is \(\frac{3}{20}\left(\frac{x - 2}{x + 3}\right)^{4/3} + c\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>অনির্দিষ্ট সমাকল \(I = \int \frac{(x - 2)\,dx}{\{(x - 2)^2 (x + 3)^7\}^{1/3}}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x \neq -3, 2\) ধরে বাস্তব ঘনমূল ব্যবহার করা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(t = \frac{x - 2}{x + 3}\) প্রতিস্থাপন করলে \(dt = \frac{5}{(x + 3)^2}\,dx\) পাওয়া যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>হরটি সাজিয়ে পাই \(\{(x - 2)^2 (x + 3)^7\}^{1/3} = \left(\frac{x - 2}{x + 3}\right)^{2/3} (x + 3)^3\)।<br/>সমাকলটিতে বসিয়ে পাই:<br/>\(I = \int \left(\frac{x - 2}{x + 3}\right)^{1/3} \frac{dx}{(x + 3)^2} = \frac{1}{5}\int t^{1/3}\,dt = \frac{1}{5}\cdot\frac{t^{4/3}}{4/3} + c = \frac{3}{20}\left(\frac{x - 2}{x + 3}\right)^{4/3} + c\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রাপ্ত ফলটিকে অবকলন করলে মূল সমাকল্যটি ফিরে আসে। অতএব, নির্ণেয় মান \(\frac{3}{20}\left(\frac{x - 2}{x + 3}\right)^{4/3} + c\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3}{20}\left(\frac{x-2}{x+3}\right)^{4/3} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{20}\left(\frac{x-2}{x+3}\right)^{3/4} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{12}\left(\frac{x-2}{x+3}\right)^{4/3} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{20}\left(\frac{x-2}{x+3}\right)^{5/3} + c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:indefinite-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q63 - Sum of inradius and circumradius in right triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle ABC, \(\angle C = 90^\circ\), \(r\) and \(R\) are the in-radius and circum-radius of the triangle ABC respectively, then \(2(r + R)\) is equal to</p><hr/><p>ABC ত্রিভুজে \(\angle C = 90^\circ\), \(r\) অন্তর্বাসার্থ এবং \(R\) পরিব্যাসার্থ হলে \(2(r + R) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), \(\angle C = 90^\circ\), \(r\) is the in-radius, and \(R\) is the circum-radius. Side lengths opposite to \(A, B, C\) are \(a, b, c\) respectively, with \(c\) as the hypotenuse.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(a, b, c > 0\) and \(a^2 + b^2 = c^2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In a right-angled triangle with hypotenuse \(c\):<br/>- The circum-radius is half the hypotenuse: \(R = \frac{c}{2}\).<br/>- The in-radius is \(r = \frac{\Delta}{s} = \frac{\frac{1}{2}ab}{\frac{a+b+c}{2}} = \frac{a + b - c}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(R = \frac{c}{2}\), we have \(2R = c\).<br/>From \(r = \frac{a + b - c}{2}\), we have \(2r = a + b - c\).<br/>Adding the two expressions:<br/>\(2(r + R) = 2r + 2R = (a + b - c) + c = a + b\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For a \(3\)-\(4\)-\(5\) right triangle (\(a = 3, b = 4, c = 5\)), \(r = \frac{3+4-5}{2} = 1\) and \(R = \frac{5}{2} = 2.5\), so \(2(r + R) = 2(3.5) = 7 = 3 + 4 = a + b\). Thus, \(2(r + R) = a + b\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\triangle ABC\)-তে \(\angle C = 90^\circ\), অন্তর্ব্যাসার্ধ \(r\) এবং পরিব্যাসার্ধ \(R\)। বাহুগুলি \(a, b, c\), যেখানে \(c\) অতিভুজ।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(a, b, c > 0\) এবং \(a^2 + b^2 = c^2\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমকোণী ত্রিভুজে \(R = \frac{c}{2}\) এবং \(r = \frac{a + b - c}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(2R = c\) এবং \(2r = a + b - c\)।<br/>যোগ করে পাই: \(2(r + R) = (a + b - c) + c = a + b\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(3\)-\(4\)-\(5\) ত্রিভুজে \(r = 1, R = 2.5 \implies 2(r + R) = 7 = 3 + 4\)। অতএব, \(2(r + R) = a + b\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(c + a\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a + b\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a + b + c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q64 - Sum of two roots as third root of trig equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta\) be two distinct roots of \(a \cos \theta + b \sin \theta = c\), where \(a, b\) and \(c\) are three real constants and \(\theta \in [0, 2\pi]\). Then \(\alpha + \beta\) is also a root of the same equation if</p><hr/><p>\(\alpha, \beta\) হল \(a \cos \theta + b \sin \theta = c\) সমীকরণের দুটি ভিন্ন বীজ, যেখানে \(a, b, c\) তিনটি বাস্তব সংখ্যা এবং \(\theta \in [0, 2\pi]\) । সেক্ষেত্রে \(\alpha + \beta\) ঐ সমীকরণের আরেকটি বীজ হবে যদি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \in [0, 2\pi]\) are two distinct roots of \(a\cos\theta + b\sin\theta = c\) (\(a, b, c \in \mathbb{R}\)), and \(\alpha + \beta\) is also a root of this equation.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a^2 + b^2 > 0\) and let \(R = \sqrt{a^2 + b^2}\). Define \(\phi\) such that \(\cos\phi = \frac{a}{R}\) and \(\sin\phi = \frac{b}{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(a\cos\theta + b\sin\theta = R\cos(\theta - \phi) = c\). If \(\alpha, \beta\) are two distinct roots of \(\cos(\theta - \phi) = \frac{c}{R}\) in \([0, 2\pi]\), then \((\alpha - \phi) + (\beta - \phi) = 2k\pi\) for some integer \(k\), i.e., \(\alpha + \beta = 2\phi + 2k\pi\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\alpha + \beta = 2\phi + 2k\pi\) is also a root of \(a\cos\theta + b\sin\theta = c\):<br/>\(a\cos(2\phi + 2k\pi) + b\sin(2\phi + 2k\pi) = c \implies a\cos 2\phi + b\sin 2\phi = c\).<br/>Using \(\cos 2\phi = \cos^2\phi - \sin^2\phi = \frac{a^2 - b^2}{a^2 + b^2}\) and \(\sin 2\phi = 2\sin\phi\cos\phi = \frac{2ab}{a^2 + b^2}\):<br/>\(a\left(\frac{a^2 - b^2}{a^2 + b^2}\right) + b\left(\frac{2ab}{a^2 + b^2}\right) = c \implies \frac{a^3 - ab^2 + 2ab^2}{a^2 + b^2} = c \implies \frac{a(a^2 + b^2)}{a^2 + b^2} = c \implies a = c\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(c = a\), the equation \(a\cos\theta + b\sin\theta = a\) has \(\theta = 0\) as a root; if \(\alpha = 0\) and \(\beta\) is another root, then \(\alpha + \beta = \beta\) is indeed a root, and more generally \(\alpha + \beta = 2\phi + 2k\pi\) also satisfies the equation. Thus, \(c = a\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(\alpha, \beta \in [0, 2\pi]\) হলো \(a\cos\theta + b\sin\theta = c\) সমীকরণের দুটি ভিন্ন বীজ এবং \(\alpha + \beta\)-ও এই সমীকরণের একটি বীজ।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(R = \sqrt{a^2 + b^2} > 0\) এবং \(\cos\phi = \frac{a}{R}, \sin\phi = \frac{b}{R}\) ধরা হলো।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(R\cos(\theta - \phi) = c\)-এর দুটি ভিন্ন বীজ \(\alpha, \beta\) হলে \(\alpha + \beta = 2\phi + 2k\pi\) (\(k \in \mathbb{Z}\))।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\alpha + \beta = 2\phi + 2k\pi\) সমীকরণটি সিদ্ধ করায়:<br/>\(a\cos 2\phi + b\sin 2\phi = c\)।<br/>\(\cos 2\phi = \frac{a^2 - b^2}{a^2 + b^2}\) এবং \(\sin 2\phi = \frac{2ab}{a^2 + b^2}\) বসিয়ে পাই:<br/>\(\frac{a(a^2 - b^2) + 2ab^2}{a^2 + b^2} = c \implies \frac{a(a^2 + b^2)}{a^2 + b^2} = c \implies a = c\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(c = a\) হলে শর্তটি সর্বদা সিদ্ধ হয়। অতএব, \(c = a\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a + b = c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b + c = a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(c + a = b\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(c = a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q65 - Sum of elements of inverse matrix U</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a matrix</p><p>\[A = \begin{pmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ 3 & 2 & 1 \end{pmatrix}, \text{ if } U_1, U_2 \text{ and } U_3 \text{ are } 3 \times 1 \text{ column matrices satisfying}\]</p><p>\[A U_1 = \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}, A U_2 = \begin{pmatrix} 2 \\ 3 \\ 0 \end{pmatrix}, A U_3 = \begin{pmatrix} 2 \\ 3 \\ 1 \end{pmatrix} \text{ and } U \text{ is } 3 \times 3 \text{ matrix whose columns are } U_1, U_2 \text{ and } U_3.\]</p><p>Then sum of the elements of \(U^{-1}\) is</p><hr/><p>\[A = \begin{pmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ 3 & 2 & 1 \end{pmatrix}; U_1, U_2 \text{ এবং } U_3 \text{ হল } 3 \times 1 \text{ ক্রমের ম্যাট্রিক্স যেখানে}\]</p><p>\[A U_1 = \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}, A U_2 = \begin{pmatrix} 2 \\ 3 \\ 0 \end{pmatrix}, A U_3 = \begin{pmatrix} 2 \\ 3 \\ 1 \end{pmatrix} \text{ এবং } U \text{ হল } 3 \times 3 \text{ ক্রমের একটি ম্যাট্রিক্স যার স্তম্ভ (column) গুলি হল } U_1, U_2 \text{ এবং } U_3\text{ । তবে } U^{-1}\text{-এর পদগুলির (elements) যোগফল হল}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = \begin{pmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ 3 & 2 & 1 \end{pmatrix}\), and \(U = [U_1\ U_2\ U_3]\) satisfies \(AU = B\), where \(B = \begin{pmatrix} 1 & 2 & 2 \\ 0 & 3 & 3 \\ 0 & 0 & 1 \end{pmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(A\) and \(B\) are triangular matrices with non-zero diagonal entries, so both are invertible, and hence \(U\) is invertible.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From \(AU = B\), we have \(U = A^{-1}B\), so \(U^{-1} = (A^{-1}B)^{-1} = B^{-1}A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find \(B^{-1}\) by solving \(B \begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} u \\ v \\ w \end{pmatrix}\):<br/>\(z = w\),<br/>\(3y + 3z = v \implies y = \frac{v}{3} - w\),<br/>\(x + 2y + 2z = u \implies x = u - 2\left(\frac{v}{3} - w\right) - 2w = u - \frac{2}{3}v\).<br/>Thus, \(B^{-1} = \begin{pmatrix} 1 & -2/3 & 0 \\ 0 & 1/3 & -1 \\ 0 & 0 & 1 \end{pmatrix}\).<br/>Now compute \(U^{-1} = B^{-1}A\):<br/>\(U^{-1} = \begin{pmatrix} 1 & -2/3 & 0 \\ 0 & 1/3 & -1 \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ 3 & 2 & 1 \end{pmatrix} = \begin{pmatrix} -1/3 & -2/3 & 0 \\ -7/3 & -5/3 & -1 \\ 3 & 2 & 1 \end{pmatrix}\).<br/>Sum of all elements of \(U^{-1}\):<br/>\(-\frac{1}{3} - \frac{2}{3} + 0 - \frac{7}{3} - \frac{5}{3} - 1 + 3 + 2 + 1 = -1 - 4 - 1 + 6 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(\mathbf{1}^T B^{-1} A \mathbf{1} = \left(1, -\frac{1}{3}, 0\right) \begin{pmatrix} 1 \\ 3 \\ 6 \end{pmatrix} = 1 - 1 = 0\). Thus, the sum of the elements of \(U^{-1}\) is 0 (zero).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(A = \begin{pmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ 3 & 2 & 1 \end{pmatrix}\) এবং \(AU = B\), যেখানে \(B = \begin{pmatrix} 1 & 2 & 2 \\ 0 & 3 & 3 \\ 0 & 0 & 1 \end{pmatrix}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(A\) ও \(B\) উভয়ই বিপরীতযোগ্য ত্রিভুজাকার ম্যাট্রিক্স।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(AU = B \implies U = A^{-1}B \implies U^{-1} = B^{-1}A\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(B^{-1} = \begin{pmatrix} 1 & -2/3 & 0 \\ 0 & 1/3 & -1 \\ 0 & 0 & 1 \end{pmatrix}\)।<br/>অতএব, \(U^{-1} = B^{-1}A = \begin{pmatrix} -1/3 & -2/3 & 0 \\ -7/3 & -5/3 & -1 \\ 3 & 2 & 1 \end{pmatrix}\)।<br/>সব পদের যোগফল \(= -\frac{1}{3} - \frac{2}{3} - \frac{7}{3} - \frac{5}{3} - 1 + 3 + 2 + 1 = -6 + 6 = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(U^{-1}\)-এর পদগুলির যোগফল 0 (শূন্য)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2/3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q66 - Limit of sum of scaled differentiable functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: R \rightarrow R\) be differentiable at \(x = 0\). If \(f(0) = 0\) and \(f'(0) = 2\), then the value of \(\lim_{x \rightarrow 0} \frac{1}{x} [f(x) + f(2x) + f(3x) + \dots + f(2015x)]\) is</p><hr/><p>\(f: R \rightarrow R\) যদি \(x = 0\) বিন্দুতে অবকলন যোগ্য (differentiable) হয় এবং \(f(0) = 0, f'(0) = 2\) হলে \(\lim_{x \rightarrow 0} \frac{1}{x} [f(x) + f(2x) + f(3x) + \dots + f(2015x)] =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \rightarrow \mathbb{R}\) is differentiable at \(x = 0\), with \(f(0) = 0\) and \(f'(0) = 2\). We need to evaluate \(\lim_{x \to 0} \frac{1}{x}\sum_{k=1}^{2015} f(kx)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For each fixed \(k \in \{1, 2, \dots, 2015\}\), as \(x \to 0\), \(kx \to 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By definition of the derivative at \(x = 0\) with \(f(0) = 0\):<br/>\(\lim_{h \to 0} \frac{f(h)}{h} = \lim_{h \to 0} \frac{f(h) - f(0)}{h} = f'(0)\).<br/>Also, \(\sum_{k=1}^{n} k = \frac{n(n+1)}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the limit by splitting the sum and multiplying and dividing the \(k\)-th term by \(k\):<br/>\(\lim_{x \to 0} \sum_{k=1}^{2015} \frac{f(kx)}{x} = \sum_{k=1}^{2015} k \left(\lim_{x \to 0} \frac{f(kx)}{kx}\right) = \sum_{k=1}^{2015} k \cdot f'(0)\)<br/>\(= f'(0) \sum_{k=1}^{2015} k = 2 \cdot \frac{2015 \times 2016}{2} = 2015 \times 2016\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f\) is differentiable at \(0\), each individual limit exists and equals \(2k\), so the finite sum of limits equals \(2015 \times 2016\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(x = 0\) বিন্দুতে \(f\) অবকলনযোগ্য, \(f(0) = 0\) এবং \(f'(0) = 2\)। \(\lim_{x \to 0} \frac{1}{x}\sum_{k=1}^{2015} f(kx)\) নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিটি \(k \in \{1, \dots, 2015\}\)-এর জন্য \(x \to 0\) হলে \(kx \to 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(f(0) = 0\) হওয়ায় \(\lim_{h \to 0} \frac{f(h)}{h} = f'(0)\) এবং \(\sum_{k=1}^{n} k = \frac{n(n+1)}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\lim_{x \to 0} \sum_{k=1}^{2015} \frac{f(kx)}{x} = \sum_{k=1}^{2015} k \left(\lim_{x \to 0} \frac{f(kx)}{kx}\right) = f'(0) \sum_{k=1}^{2015} k = 2 \cdot \frac{2015 \times 2016}{2} = 2015 \times 2016\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, নির্ণেয় সীমা \(2015 \times 2016\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2015</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2015 \times 2016\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2015 \times 2014\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q67 - Missing digits in seventeen factorial using divisibility</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x\) and \(y\) are digits such that \(17! = 3556xy428096000\), then \(x + y\) equals</p><hr/><p>\(17! = 3556xy428096000\) সংখ্যাটিতে \(x\) এবং \(y\) দুটি অংক হলে \(x + y =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(17! = 3556xy428096000\), where \(x, y \in \{0, 1, 2, \dots, 9\}\) are decimal digits.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(17! = 1 \times 2 \times \dots \times 17\), \(17!\) is divisible by both \(9\) and \(11\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- Divisibility by \(9\): The sum of all digits is a multiple of \(9\).<br/>- Divisibility by \(11\): The alternating sum of digits (from right to left) is a multiple of \(11\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Sum of digits:<br/>\((3 + 5 + 5 + 6 + x + y + 4 + 2 + 8 + 0 + 9 + 6 + 0 + 0 + 0) = 48 + x + y\).<br/>For divisibility by \(9\): \(48 + x + y \equiv 0 \pmod{9} \implies x + y \equiv 6 \pmod{9}\).<br/>Since \(0 \leq x + y \leq 18\), the possible values are \(x + y = 6\) or \(x + y = 15\).<br/>2. Alternating sum of digits (odd positions from right minus even positions from right):<br/>Odd positions: \(0 + 0 + 9 + 8 + 4 + x + 5 + 3 = 29 + x\).<br/>Even positions: \(0 + 6 + 0 + 2 + y + 6 + 5 = 19 + y\).<br/>Difference: \((29 + x) - (19 + y) = 10 + x - y \equiv 0 \pmod{11} \implies x - y \equiv 1 \pmod{11}\).<br/>Since \(-9 \leq x - y \leq 9\), we must have \(x - y = 1\).<br/>3. Since \(x + y = (x - y) + 2y = 1 + 2y\) is an odd integer, between \(6\) and \(15\) only \(15\) is odd (giving \(y = 7, x = 8\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(x = 8, y = 7\): \(48 + 15 = 63\) (divisible by \(9\)), and \(10 + 8 - 7 = 11\) (divisible by \(11\)). Thus, \(x + y = 15\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(17! = 3556xy428096000\), যেখানে \(x, y \in \{0, 1, \dots, 9\}\) দুটি অংক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(17!\) সংখ্যাটি \(9\) এবং \(11\) উভয় দ্বারাই বিভাজ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(9\) দ্বারা বিভাজ্যতার জন্য অংকগুলির সমষ্টি \(9\)-এর গুণিতক এবং \(11\) দ্বারা বিভাজ্যতার জন্য জোড় ও বিজোড় স্থানের অংকগুলির সমষ্টির অন্তর \(11\)-এর গুণিতক হতে হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. অংকগুলির সমষ্টি \(= 48 + x + y\), যা \(9\) দ্বারা বিভাজ্য হলে \(x + y = 6\) অথবা \(15\)।<br/>২. ডানদিক থেকে বিজোড় ও জোড় স্থানের অংকের সমষ্টির অন্তর \(= (29 + x) - (19 + y) = 10 + x - y\), যা \(11\) দ্বারা বিভাজ্য হলে \(x - y = 1\)।<br/>৩. যেহেতু \(x + y = 1 + 2y\) একটি বিজোড় সংখ্যা, তাই \(x + y = 15\) (\(x = 8, y = 7\))।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(x + y = 15\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>15</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>12</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>13</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:number-theory</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q68 - Recurrence relation for f(500) from partial sums</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : N \rightarrow R\) be such that \(f(1) = 1\) and</p><p>\(f(1) + 2f(2) + 3f(3) + \dots + nf(n) = n(n+1)f(n)\), for all \(n \in N, n \geq 2\), where \(N\) is the set of natural numbers and \(R\) is the set of real numbers. Then the value of \(f(500)\) is</p><hr/><p>\(f : N \rightarrow R\) অপেক্ষকটি এরূপ যে \(f(1) = 1\) এবং</p><p>\(f(1) + 2f(2) + 3f(3) + \dots + nf(n) = n(n+1)f(n), n \in N, n \geq 2,\)</p><p>(\(N\) = স্বাভাবিক সংখ্যার সেট ; \(R\) = বাস্তব সংখ্যার সেট) তবে \(f(500)\) -এর মান হবে =</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{N} \rightarrow \mathbb{R}\) satisfies \(f(1) = 1\) and \(S(n) = \sum_{k=1}^{n} k f(k) = n(n + 1)f(n)\) for all \(n \geq 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Note that the given formula for \(S(n)\) holds for \(n \geq 2\), so we must compute \(f(2)\) separately using \(f(1) = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(n \geq 3\), \(S(n) - S(n - 1) = n f(n)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(n = 2\):<br/>\(f(1) + 2f(2) = 2(3)f(2) \implies 1 + 2f(2) = 6f(2) \implies 4f(2) = 1 \implies f(2) = \frac{1}{4}\).<br/>For \(n \geq 3\), subtract \(S(n - 1) = (n - 1)n f(n - 1)\) from \(S(n) = n(n + 1)f(n)\):<br/>\(n(n + 1)f(n) - (n - 1)n f(n - 1) = n f(n)\).<br/>Dividing by \(n > 0\):<br/>\((n + 1)f(n) - (n - 1)f(n - 1) = f(n) \implies n f(n) = (n - 1)f(n - 1)\).<br/>By induction, \(n f(n)\) is constant for all \(n \geq 2\):<br/>\(n f(n) = 2 f(2) = 2 \cdot \frac{1}{4} = \frac{1}{2} \implies f(n) = \frac{1}{2n}\) for all \(n \geq 2\).<br/>For \(n = 500\):<br/>\(f(500) = \frac{1}{2 \times 500} = \frac{1}{1000}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(n = 3\): \(1 + 2(1/4) + 3(1/6) = 1 + 0.5 + 0.5 = 2 = 3(4)(1/6)\). Thus, \(f(500) = \frac{1}{1000}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(f(1) = 1\) এবং \(n \geq 2\)-এর জন্য \(S(n) = \sum_{k=1}^{n} k f(k) = n(n + 1)f(n)\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সূত্রটি \(n \geq 2\)-এর জন্য প্রযোজ্য হওয়ায় \(f(2)\) পৃথকভাবে নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n \geq 3\)-এর জন্য \(S(n) - S(n - 1) = n f(n)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(n = 2\) বসিয়ে: \(1 + 2f(2) = 6f(2) \implies f(2) = \frac{1}{4}\)।<br/>\(n \geq 3\)-এর জন্য: \(n(n + 1)f(n) - (n - 1)n f(n - 1) = n f(n) \implies n f(n) = (n - 1)f(n - 1)\)।<br/>অর্থাৎ \(n \geq 2\)-এর জন্য \(n f(n) = 2f(2) = \frac{1}{2} \implies f(n) = \frac{1}{2n}\)।<br/>অতএব, \(f(500) = \frac{1}{1000}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 3\) বসিয়ে যাচাই করলে \(1 + \frac{1}{2} + \frac{1}{2} = 2 = 3 \cdot 4 \cdot \frac{1}{6}\) সিদ্ধ হয়। অতএব, \(f(500) = \frac{1}{1000}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1000</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>500</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1/500</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1/1000</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q69 - Probability that exactly one cell remains empty</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If 5 distinct balls are placed at random into 5 cells, then the probability that exactly one cell remains empty is</p><hr/><p>5 টি ভিন্ন বলকে 5 টি বাক্সে রাখতে গেলে ঠিক একটি বাক্স খালি থাকার সম্ভাবনা (probability) হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(5\) distinct balls are placed at random into \(5\) distinct cells. Exactly \(1\) cell must remain empty.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each ball is placed independently and uniformly into one of the \(5\) cells.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Total number of placements is \(5^5\). When \(5\) balls are distributed into \(4\) non-empty cells, the only possible occupancy partition is \((2, 1, 1, 1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Count the favorable outcomes:<br/>1. Choose the \(1\) empty cell: \(\binom{5}{1} = 5\) ways.<br/>2. Choose which of the remaining \(4\) cells receives \(2\) balls: \(\binom{4}{1} = 4\) ways.<br/>3. Choose \(2\) balls out of \(5\) for that cell: \(\binom{5}{2} = 10\) ways.<br/>4. Distribute the remaining \(3\) distinct balls into the remaining \(3\) cells (\(1\) each): \(3! = 6\) ways.<br/>Total favorable ways \(= 5 \times 4 \times 10 \times 6 = 1200\).<br/>Required probability:<br/>\(P = \frac{1200}{5^5} = \frac{1200}{3125} = \frac{48}{125}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, \(\binom{5}{1} \cdot \frac{5!}{2!1!1!1!} \cdot \frac{4!}{3!1!} \cdot \frac{1}{5^5}\)? Wait: using Stirling/onto count, \(\binom{5}{4} \cdot \binom{5}{2} \cdot 4! = 5 \times 10 \times 24 = 1200\), giving \(\frac{1200}{3125} = \frac{48}{125}\). Thus, the probability is \(\frac{48}{125}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>\(5\)টি ভিন্ন বলকে \(5\)টি বাক্সে যদৃচ্ছভাবে রাখলে ঠিক \(1\)টি বাক্স খালি থাকার সম্ভাবনা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিটি বল স্বাধীনভাবে এবং সমসম্ভাবনায় \(5\)টি বাক্সের যেকোনো একটিতে রাখা হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মোট উপায় \(= 5^5\)। \(5\)টি বলকে \(4\)টি অশূন্য বাক্সে রাখার একমাত্র বণ্টন হলো \((2, 1, 1, 1)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অনুকূল উপায়ের সংখ্যা:<br/>১. \(1\)টি খালি বাক্স নির্বাচন: \(\binom{5}{1} = 5\)।<br/>২. বাকি \(4\)টি বাক্সের মধ্যে \(2\)টি বল ধারণকারী বাক্স নির্বাচন: \(\binom{4}{1} = 4\)।<br/>৩. ঐ বাক্সের জন্য \(2\)টি বল নির্বাচন: \(\binom{5}{2} = 10\)।<br/>৪. বাকি \(3\)টি বল বাকি \(3\)টি বাক্সে সাজানো: \(3! = 6\)।<br/>মোট অনুকূল উপায় \(= 5 \times 4 \times 10 \times 6 = 1200\)।<br/>সম্ভাবনা \(= \frac{1200}{3125} = \frac{48}{125}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, নির্ণেয় সম্ভাবনা \(\frac{48}{125}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>48/125</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>12/125</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>8/125</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1/125</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYII_Q70 - Conditional probability of lung cancer death</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A survey of people in a given region showed that 20% were smokers. The probability of death due to lung cancer, given that a person smoked, was 10 times the probability of death due to lung cancer, given that a person did not smoke. If the probability of death due to lung cancer in the region is 0.006, what is the probability of death due to lung cancer given that a person is a smoker?</p><hr/><p>একটি শহরে 20% ব্যক্তি ধূমপায়ী। কোনও ব্যক্তি ধূমপান করলে ফুসফুস ক্যান্সারে মৃত্যুর সম্ভাবনা (probability) ধূমপান না করলেও ফুসফুস ক্যান্সারে মৃত্যুর সম্ভাবনা অপেক্ষা 10 বেশি। ঐ শহরে ফুসফুস ক্যান্সারে মৃত্যুর সম্ভাবনা 0.006 হলে, কোন ধূমপায়ী ব্যক্তির ফুসফুস ক্যান্সারে মৃত্যুর সম্ভাবনা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(S\) be the event that a person is a smoker, \(S^c\) that a person is a non-smoker, and \(D\) that a person dies of lung cancer.<br/>Given: \(P(S) = 0.20\), \(P(S^c) = 0.80\), \(P(D|S) = 10 P(D|S^c)\), and \(P(D) = 0.006\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(p = P(D|S^c)\), so \(P(D|S) = 10p\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Law of Total Probability:<br/>\(P(D) = P(S)P(D|S) + P(S^c)P(D|S^c)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given values into the Law of Total Probability:<br/>\(0.006 = (0.20)(10p) + (0.80)(p) = 2p + 0.8p = 2.8p\).<br/>Solving for \(p\):<br/>\(p = \frac{0.006}{2.8} = \frac{6}{2800} = \frac{3}{1400}\).<br/>Therefore, the probability of death due to lung cancer given that a person is a smoker is:<br/>\(P(D|S) = 10p = 10 \times \frac{3}{1400} = \frac{3}{140}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(0.20 \times \frac{3}{140} + 0.80 \times \frac{3}{1400} = \frac{0.6 + 0.24}{140} = \frac{0.84}{140} = 0.006\). Thus, the required probability is \(\frac{3}{140}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্ত</strong><br/>ধূমপায়ী হওয়ার ঘটনা \(S\), অধূমপায়ী হওয়ার ঘটনা \(S^c\) এবং ফুসফুস ক্যান্সারে মৃত্যুর ঘটনা \(D\)। প্রদত্ত: \(P(S) = 0.20, P(S^c) = 0.80, P(D|S) = 10 P(D|S^c)\) এবং \(P(D) = 0.006\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(p = P(D|S^c)\), ফলে \(P(D|S) = 10p\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মোট সম্ভাবনার সূত্র অনুযায়ী: \(P(D) = P(S)P(D|S) + P(S^c)P(D|S^c)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(0.006 = (0.20)(10p) + (0.80)p = 2.8p \implies p = \frac{0.006}{2.8} = \frac{3}{1400}\)।<br/>অতএব, ধূমপায়ী ব্যক্তির ফুসফুস ক্যান্সারে মৃত্যুর সম্ভাবনা \(P(D|S) = 10p = \frac{3}{140}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(0.20 \times \frac{3}{140} + 0.80 \times \frac{3}{1400} = 0.006\) যা প্রদত্ত মানের সাথে মিলে যায়। অতএব, নির্ণেয় সম্ভাবনা \(\frac{3}{140}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1/140</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1/70</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3/140</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1/10</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

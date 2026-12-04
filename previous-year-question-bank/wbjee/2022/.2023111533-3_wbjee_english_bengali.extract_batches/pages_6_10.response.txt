@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q12 - Length of chord cut by line on parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A line passes through the point \((-1, 1)\) and makes an angle \(\sin^{-1}\left(\frac{3}{5}\right)\) in the positive direction of \(x\)-axis. If this line meets the curve \(x^2 = 4y - 9\) at \(A\) and \(B\), then \(|AB|\) is equal to</p>
+<hr/>
+<p>একটি সরলরেখা \((-1, 1)\) বিন্দুগামী এবং \(x\)-অক্ষের ধনাত্মক দিকের সঙ্গে \(\sin^{-1}\left(\frac{3}{5}\right)\) কোণ উৎপন্ন করে। যদি ঐ সরলরেখাটি বক্ররেখা \(x^2 = 4y - 9\)-কে \(A\) ও \(B\) বিন্দুতে ছেদ করে, তবে \(|AB|\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line passes through \(P(-1, 1)\) at an inclination \(\theta = \sin^{-1}\left(\frac{3}{5}\right)\) with the positive \(x\)-axis, and intersects the parabola \(x^2 = 4y - 9\) at points \(A\) and \(B\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\theta = \sin^{-1}\left(\frac{3}{5}\right) \in \left(0, \frac{\pi}{2}\right)\), we have \(\sin\theta = \frac{3}{5}\) and \(\cos\theta = \sqrt{1 - \left(\frac{3}{5}\right)^2} = \frac{4}{5}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The parametric form of a line through \((x_0, y_0)\) at angle \(\theta\) is \(x = x_0 + r\cos\theta\), \(y = y_0 + r\sin\theta\), where \(|r|\) is the distance from \((x_0, y_0)\). If \(r_1, r_2\) are the parameter values at \(A\) and \(B\), then \(|AB| = |r_1 - r_2|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = -1 + \frac{4}{5}r\) and \(y = 1 + \frac{3}{5}r\) into \(x^2 = 4y - 9\):
+\[\left(-1 + \frac{4}{5}r\right)^2 = 4\left(1 + \frac{3}{5}r\right) - 9\]
+\[1 - \frac{8}{5}r + \frac{16}{25}r^2 = \frac{12}{5}r - 5\]
+\[\frac{16}{25}r^2 - \frac{20}{5}r + 6 = 0 \implies \frac{16}{25}r^2 - 4r + 6 = 0\]
+Multiply by \(25\) and divide by \(2\):
+\[8r^2 - 50r + 75 = 0\]
+Using the difference of roots formula for \(ar^2 + br + c = 0\):
+\[|AB| = |r_1 - r_2| = \frac{\sqrt{b^2 - 4ac}}{|a|} = \frac{\sqrt{(-50)^2 - 4(8)(75)}}{8} = \frac{\sqrt{2500 - 2400}}{8} = \frac{10}{8} = \frac{5}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Factoring \(8r^2 - 50r + 75 = (4r - 15)(2r - 5) = 0\) gives \(r_1 = \frac{15}{4}\) and \(r_2 = \frac{5}{2}\), so \(|r_1 - r_2| = \left|\frac{15}{4} - \frac{10}{4}\right| = \frac{5}{4}\). Thus, \(|AB| = \frac{5}{4}\) unit.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সরলরেখাটি \(P(-1, 1)\) বিন্দুগামী, ধনাত্মক \(x\)-অক্ষের সাথে \(\theta = \sin^{-1}\left(\frac{3}{5}\right)\) কোণ উৎপন্ন করে, এবং \(x^2 = 4y - 9\) অধিবৃত্তকে \(A\) ও \(B\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(\theta = \sin^{-1}\left(\frac{3}{5}\right) \in \left(0, \frac{\pi}{2}\right)\), তাই \(\sin\theta = \frac{3}{5}\) এবং \(\cos\theta = \sqrt{1 - \left(\frac{3}{5}\right)^2} = \frac{4}{5}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\((x_0, y_0)\) বিন্দুগামী এবং \(\theta\) কোণে নত সরলরেখার প্যারামেট্রিক সমীকরণ হলো \(x = x_0 + r\cos\theta\), \(y = y_0 + r\sin\theta\), যেখানে \(|r|\) হলো \((x_0, y_0)\) থেকে দূরত্ব। \(A\) ও \(B\) বিন্দুতে \(r\)-এর মান \(r_1, r_2\) হলে, \(|AB| = |r_1 - r_2|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = -1 + \frac{4}{5}r\) এবং \(y = 1 + \frac{3}{5}r\) মানগুলি \(x^2 = 4y - 9\) সমীকরণে বসিয়ে পাই:
+\[\left(-1 + \frac{4}{5}r\right)^2 = 4\left(1 + \frac{3}{5}r\right) - 9\]
+\[1 - \frac{8}{5}r + \frac{16}{25}r^2 = \frac{12}{5}r - 5\]
+\[\frac{16}{25}r^2 - \frac{20}{5}r + 6 = 0 \implies \frac{16}{25}r^2 - 4r + 6 = 0\]
+\(25\) দিয়ে গুণ এবং \(2\) দিয়ে ভাগ করে পাই:
+\[8r^2 - 50r + 75 = 0\]
+\(ar^2 + br + c = 0\) সমীকরণের বীজদ্বয়ের অন্তরের সূত্র ব্যবহার করে পাই:
+\[|AB| = |r_1 - r_2| = \frac{\sqrt{b^2 - 4ac}}{|a|} = \frac{\sqrt{(-50)^2 - 4(8)(75)}}{8} = \frac{\sqrt{2500 - 2400}}{8} = \frac{10}{8} = \frac{5}{4}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(8r^2 - 50r + 75 = (4r - 15)(2r - 5) = 0\) থেকে পাই \(r_1 = \frac{15}{4}\) এবং \(r_2 = \frac{5}{2}\), ফলে \(|r_1 - r_2| = \left|\frac{15}{4} - \frac{10}{4}\right| = \frac{5}{4}\)। সুতরাং, \(|AB| = \frac{5}{4}\) একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4}{5}\) unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{4}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{5}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{3}\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q13 - Equation of common chord of two circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two circles \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) and \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\) have a common chord \(PQ\). The equation of \(PQ\) is</p>
+<hr/>
+<p>দুটি বৃত্ত \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) ও \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\)-এর একটি সাধারণ জ্যা \(PQ\) আছে। তবে \(PQ\)-এর সমীকরণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two circles \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) (with \(p \neq 0\)) and \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\) intersecting at \(P\) and \(Q\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(S_1 = 0\) and \(S_2 = 0\) represent circles in the Cartesian plane, and \(P, Q\) are their two distinct points of intersection.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>To obtain the linear equation of the common chord (radical axis) of two circles, the coefficients of \(x^2\) and \(y^2\) in both equations must first be made equal before subtracting one equation from the other.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In \(S_1\), the coefficients of \(x^2\) and \(y^2\) are both \(p\), whereas in \(S_2\) they are both \(1\). Multiply \(S_2\) by \(p\):
+\[pS_2 = px^2 + py^2 + 2pgx + 2pfy + pd'\]
+Subtract \(pS_2\) from \(S_1\):
+\[S_1 - pS_2 = 2(g' - pg)x + 2(f' - pf)y + (d - pd') = 0\]
+This is a linear equation in \(x\) and \(y\), so it represents a straight line. Moreover, since both \(P\) and \(Q\) satisfy \(S_1 = 0\) and \(S_2 = 0\), they also satisfy \(S_1 - pS_2 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(p = 1\), the equation reduces to the standard form \(S_1 - S_2 = 0\). For general \(p \neq 0\), the equation of the common chord \(PQ\) is \(S_1 - pS_2 = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>দুটি বৃত্ত \(S_1 = px^2 + py^2 + 2g'x + 2f'y + d = 0\) (\(p \neq 0\)) এবং \(S_2 = x^2 + y^2 + 2gx + 2fy + d' = 0\) পরস্পরকে \(P\) ও \(Q\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(S_1 = 0\) এবং \(S_2 = 0\) কার্তেসীয় তলে দুটি বৃত্ত নির্দেশ করে এবং \(P, Q\) হলো তাদের দুটি ভিন্ন ছেদবিন্দু।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দুটি বৃত্তের সাধারণ জ্যা (বা মূলাক্ষ)-এর রৈখিক সমীকরণ পেতে হলে, একটি সমীকরণ থেকে অন্যটি বিয়োগ করার আগে উভয় সমীকরণে \(x^2\) এবং \(y^2\)-এর সহগ সমান করতে হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(S_1\)-এ \(x^2\) ও \(y^2\)-এর সহগ \(p\), যেখানে \(S_2\)-তে সহগ \(1\)। \(S_2\)-কে \(p\) দিয়ে গুণ করে পাই:
+\[pS_2 = px^2 + py^2 + 2pgx + 2pfy + pd'\]
+\(S_1\) থেকে \(pS_2\) বিয়োগ করে পাই:
+\[S_1 - pS_2 = 2(g' - pg)x + 2(f' - pf)y + (d - pd') = 0\]
+এটি \(x\) ও \(y\)-এর একটি একঘাত সমীকরণ, অর্থাৎ এটি একটি সরলরেখা নির্দেশ করে। তাছাড়া, যেহেতু \(P\) ও \(Q\) উভয় বিন্দুই \(S_1 = 0\) ও \(S_2 = 0\) সমীকরণকে সিদ্ধ করে, তাই তারা \(S_1 - pS_2 = 0\)-কেও সিদ্ধ করবে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(p = 1\) হলে সমীকরণটি প্রচলিত আকার \(S_1 - S_2 = 0\)-এ পরিণত হয়। সাধারণ \(p \neq 0\)-এর জন্য \(PQ\) সাধারণ জ্যা-এর সমীকরণ হলো \(S_1 - pS_2 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 - S_2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 + S_2 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(S_1 - pS_2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(S_1 + pS_2 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q14 - Locus of point with constant sum of distances</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the sum of the distances of a point from two perpendicular lines in a plane is \(1\) unit, then its locus is</p>
+<hr/>
+<p>একটি তলে দুটি পরস্পর লম্ব রেখা থেকে ঐ তলের একটি বিন্দুর লম্বদূরত্বের সমষ্টি হল \(1\) একক। সেক্ষেত্রে ঐ বিন্দুর সঞ্চারণপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point moves in a plane such that the sum of its perpendicular distances from two fixed perpendicular lines in the plane is \(1\) unit.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Choose the two perpendicular lines as the \(x\)-axis (\(y = 0\)) and the \(y\)-axis (\(x = 0\)) of a Cartesian coordinate system, and let the moving point be \(P(x, y)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance of \(P(x, y)\) from the \(y\)-axis is \(|x|\) and from the \(x\)-axis is \(|y|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>According to the given condition:
+\[|x| + |y| = 1\]
+Considering the four quadrants:<br/>
+- First quadrant (\(x \ge 0, y \ge 0\)): \(x + y = 1\) (segment joining \((1, 0)\) and \((0, 1)\)).<br/>
+- Second quadrant (\(x \le 0, y \ge 0\)): \(-x + y = 1\) (segment joining \((0, 1)\) and \((-1, 0)\)).<br/>
+- Third quadrant (\(x \le 0, y \le 0\)): \(-x - y = 1\) (segment joining \((-1, 0)\) and \((0, -1)\)).<br/>
+- Fourth quadrant (\(x \ge 0, y \le 0\)): \(x - y = 1\) (segment joining \((0, -1)\) and \((1, 0)\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each of the four segments has length \(\sqrt{1^2 + 1^2} = \sqrt{2}\), and adjacent segments meet at right angles at \((1, 0), (0, 1), (-1, 0), (0, -1)\). Therefore, the locus is a square.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>একটি সমতলে অবস্থিত দুটি পরস্পর লম্ব স্থির সরলরেখা থেকে একটি চলমান বিন্দুর লম্বদূরত্বের সমষ্টি সর্বদা \(1\) একক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরস্পর লম্ব সরলরেখা দুটিকে কার্তেসীয় স্থানাঙ্ক ব্যবস্থার \(x\)-অক্ষ (\(y = 0\)) ও \(y\)-অক্ষ (\(x = 0\)) হিসেবে ধরে নিই, এবং চলমান বিন্দুটিকে \(P(x, y)\) ধরি।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(P(x, y)\) বিন্দু থেকে \(y\)-অক্ষের লম্বদূরত্ব হলো \(|x|\) এবং \(x\)-অক্ষের লম্বদূরত্ব হলো \(|y|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত শর্তানুসারে:
+\[|x| + |y| = 1\]
+চারটি পাদে সমীকরণগুলি হলো:<br/>
+- প্রথম পাদ (\(x \ge 0, y \ge 0\)): \(x + y = 1\) (\((1, 0)\) ও \((0, 1)\) বিন্দুর সংযোজক রেখাংশ)।<br/>
+- দ্বিতীয় পাদ (\(x \le 0, y \ge 0\)): \(-x + y = 1\) (\((0, 1)\) ও \((-1, 0)\) বিন্দুর সংযোজক রেখাংশ)।<br/>
+- তৃতীয় পাদ (\(x \le 0, y \le 0\)): \(-x - y = 1\) (\((-1, 0)\) ও \((0, -1)\) বিন্দুর সংযোজক রেখাংশ)।<br/>
+- চতুর্থ পাদ (\(x \ge 0, y \le 0\)): \(x - y = 1\) (\((0, -1)\) ও \((1, 0)\) বিন্দুর সংযোজক রেখাংশ)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>চারটি রেখাংশের প্রতিটির দৈর্ঘ্য \(\sqrt{1^2 + 1^2} = \sqrt{2}\) এবং সন্নিহিত বাহুগুলি \((1, 0), (0, 1), (-1, 0), (0, -1)\) বিন্দুতে সমকোণে মিলিত হয়। অতএব, সঞ্চারণপথটি একটি বর্গক্ষেত্র।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a square</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two intersecting lines</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q15 - Locus of midpoint of chord to parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be a point on \((2, 0)\) and \(Q\) be a variable point on \((y - 6)^2 = 2(x - 4)\). Then the locus of mid-point of \(PQ\) is</p>
+<hr/>
+<p>মনে কর \(P\) বিন্দুটির অবস্থান \((2, 0)\) এবং চলমান \(Q\) বিন্দুটি \((y - 6)^2 = 2(x - 4)\)-এর উপরিস্থ। সেক্ষেত্রে \(PQ\)-এর মধ্যবিন্দুর সঞ্চারপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P = (2, 0)\) is a fixed point, and \(Q(x_1, y_1)\) is a variable point lying on the parabola \((y - 6)^2 = 2(x - 4)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the mid-point of \(PQ\) be \(M(h, k)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the mid-point formula, the coordinates of \(M(h, k)\) are \(h = \frac{2 + x_1}{2}\) and \(k = \frac{0 + y_1}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Express \(x_1\) and \(y_1\) in terms of \(h\) and \(k\):
+\[x_1 = 2h - 2, \qquad y_1 = 2k\]
+Since \(Q(x_1, y_1)\) lies on \((y - 6)^2 = 2(x - 4)\):
+\[(2k - 6)^2 = 2\big((2h - 2) - 4\big)\]
+\[4(k - 3)^2 = 2(2h - 6) = 4(h - 3)\]
+Dividing both sides by \(4\):
+\[(k - 3)^2 = h - 3\]
+\[k^2 - 6k + 9 = h - 3 \implies k^2 - h - 6k + 12 = 0\]
+Replacing \((h, k)\) with \((x, y)\):
+\[y^2 - x - 6y + 12 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For the vertex \(Q(4, 6)\) of the given parabola, the mid-point of \(PQ\) is \((3, 3)\), which satisfies \(3^2 - 3 - 6(3) + 12 = 9 - 3 - 18 + 12 = 0\). Thus, the required locus is \(y^2 - x - 6y + 12 = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(P = (2, 0)\) একটি স্থির বিন্দু এবং \(Q(x_1, y_1)\) হলো \((y - 6)^2 = 2(x - 4)\) অধিবৃত্তের উপর অবস্থিত একটি চলমান বিন্দু।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(PQ\)-এর মধ্যবিন্দু হলো \(M(h, k)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মধ্যবিন্দু সূত্র অনুসারে, \(M(h, k)\)-এর স্থানাঙ্ক হলো \(h = \frac{2 + x_1}{2}\) এবং \(k = \frac{0 + y_1}{2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x_1\) ও \(y_1\)-কে \(h\) ও \(k\)-এর মাধ্যমে প্রকাশ করে পাই:
+\[x_1 = 2h - 2, \qquad y_1 = 2k\]
+যেহেতু \(Q(x_1, y_1)\) বিন্দুটি \((y - 6)^2 = 2(x - 4)\) সমীকরণের উপর অবস্থিত, তাই:
+\[(2k - 6)^2 = 2\big((2h - 2) - 4\big)\]
+\[4(k - 3)^2 = 2(2h - 6) = 4(h - 3)\]
+উভয় পক্ষকে \(4\) দিয়ে ভাগ করে পাই:
+\[(k - 3)^2 = h - 3\]
+\[k^2 - 6k + 9 = h - 3 \implies k^2 - h - 6k + 12 = 0\]
+\((h, k)\)-এর স্থলে \((x, y)\) বসিয়ে পাই:
+\[y^2 - x - 6y + 12 = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রদত্ত অধিবৃত্তের শীর্ষবিন্দু \(Q(4, 6)\) নিলে \(PQ\)-এর মধ্যবিন্দু হয় \((3, 3)\), যা \(3^2 - 3 - 6(3) + 12 = 9 - 3 - 18 + 12 = 0\) সমীকরণকে সিদ্ধ করে। সুতরাং, নির্ণেয় সঞ্চারপথ হলো \(y^2 - x - 6y + 12 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 + x + 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 - x + 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 + x - 6y + 12 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y^2 - x - 6y + 12 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q16 - Projection of perpendicular chord on parabola axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(AB\) is a chord of a parabola \(y^2 = 4ax\), \((a > 0)\) with vertex \(A\). \(BC\) is drawn perpendicular to \(AB\) meeting the axis at \(C\). The projection of \(BC\) on the axis of the parabola is</p>
+<hr/>
+<p>অধিবৃত্ত \(y^2 = 4ax\), \((a > 0)\)-এর \(AB\) একটি জ্যা, অধিবৃত্তের শীর্ষবিন্দু হল \(A\)। \(BC\) রেখাটি \(AB\)-এর উপর লম্ব এবং অক্ষকে \(C\) বিন্দুতে ছেদ করে। অধিবৃত্তের অক্ষের উপর \(BC\)-এর প্রক্ষেপ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(y^2 = 4ax\) with \(a > 0\), vertex \(A(0, 0)\), and axis along the \(x\)-axis (\(y = 0\)). \(AB\) is a chord and \(BC \perp AB\) meets the \(x\)-axis at \(C\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the coordinates of \(B\) be \((at^2, 2at)\) with parameter \(t \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two perpendicular lines with slopes \(m_1\) and \(m_2\), \(m_1 m_2 = -1\). The projection of segment \(BC\) on the \(x\)-axis is \(|x_C - x_B|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The slope of \(AB\) is:
+\[m_{AB} = \frac{2at - 0}{at^2 - 0} = \frac{2}{t}\]
+Since \(BC \perp AB\), the slope of \(BC\) is:
+\[m_{BC} = -\frac{t}{2}\]
+The equation of line \(BC\) passing through \(B(at^2, 2at)\) is:
+\[y - 2at = -\frac{t}{2}(x - at^2)\]
+To find \(C(x_C, 0)\) on the axis \(y = 0\), set \(y = 0\):
+\[-2at = -\frac{t}{2}(x_C - at^2)\]
+Since \(t \neq 0\), divide by \(-\frac{t}{2}\):
+\[4a = x_C - at^2 \implies x_C = at^2 + 4a\]
+The projection of \(BC\) on the axis of the parabola is:
+\[|x_C - x_B| = |(at^2 + 4a) - at^2| = 4a\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The result \(4a\) is independent of the parameter \(t\) (the position of \(B\)) and has units of length, matching the latus rectum of the parabola. Thus, the projection is \(4a\) unit.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>অধিবৃত্তটির সমীকরণ \(y^2 = 4ax\) (\(a > 0\)), শীর্ষবিন্দু \(A(0, 0)\), এবং অক্ষ \(x\)-অক্ষ (\(y = 0\)) বরাবর অবস্থিত। \(AB\) একটি জ্যা এবং \(AB\)-এর উপর লম্ব \(BC\) রেখা অক্ষকে \(C\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(B\) বিন্দুর প্যারামেট্রিক স্থানাঙ্ক হলো \((at^2, 2at)\), যেখানে \(t \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(m_1\) ও \(m_2\) নতিবিশিষ্ট দুটি পরস্পর লম্ব সরলরেখার জন্য \(m_1 m_2 = -1\)। \(x\)-অক্ষের উপর \(BC\) রেখাংশের প্রক্ষেপ হলো \(|x_C - x_B|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(AB\) রেখার নতি:
+\[m_{AB} = \frac{2at - 0}{at^2 - 0} = \frac{2}{t}\]
+যেহেতু \(BC \perp AB\), তাই \(BC\) রেখার নতি:
+\[m_{BC} = -\frac{t}{2}\]
+\(B(at^2, 2at)\) বিন্দুগামী \(BC\) রেখার সমীকরণ:
+\[y - 2at = -\frac{t}{2}(x - at^2)\]
+অক্ষের (\(y = 0\)) উপর \(C(x_C, 0)\) বিন্দুটি নির্ণয় করতে \(y = 0\) বসিয়ে পাই:
+\[-2at = -\frac{t}{2}(x_C - at^2)\]
+যেহেতু \(t \neq 0\), তাই \(-\frac{t}{2}\) দিয়ে ভাগ করে পাই:
+\[4a = x_C - at^2 \implies x_C = at^2 + 4a\]
+অধিবৃত্তের অক্ষের উপর \(BC\)-এর প্রক্ষেপ:
+\[|x_C - x_B| = |(at^2 + 4a) - at^2| = 4a\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(4a\) মানটি \(t\)-এর উপর নির্ভরশীল নয় এবং এটি অধিবৃত্তের নাভিলম্বের দৈর্ঘ্যের সমান। সুতরাং, নির্ণেয় প্রক্ষেপ হলো \(4a\) একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2a\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8a\) unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4a\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q17 - Ordinate of intersection of normals to hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(3 \sec \theta, 2 \tan \theta)\) and \(Q(3 \sec \phi, 2 \tan \phi)\) be two points on \(\frac{x^2}{9} - \frac{y^2}{4} = 1\) such that \(\theta + \phi = \frac{\pi}{2}\), \(0 < \theta, \phi < \frac{\pi}{2}\). Then the ordinate of the point of intersection of the normals at \(P\) and \(Q\) is</p>
+<hr/>
+<p>মনে কর \(\frac{x^2}{9} - \frac{y^2}{4} = 1\)-এর উপরিস্থ দুটি বিন্দু \(P(3 \sec \theta, 2 \tan \theta)\) ও \(Q(3 \sec \phi, 2 \tan \phi)\), \(\theta + \phi = \frac{\pi}{2}\), \(0 < \theta, \phi < \frac{\pi}{2}\)। সেক্ষেত্রে \(P\) ও \(Q\) বিন্দুতে অঙ্কিত অভিলম্বদ্বয়ের ছেদবিন্দুর কোটি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two points \(P(3\sec\theta, 2\tan\theta)\) and \(Q(3\sec\phi, 2\tan\phi)\) lie on the hyperbola \(\frac{x^2}{9} - \frac{y^2}{4} = 1\), with \(\theta + \phi = \frac{\pi}{2}\) and \(0 < \theta, \phi < \frac{\pi}{2}\) (with \(\theta \neq \phi\) so \(P, Q\) are distinct).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(a = 3\) and \(b = 2\), so \(a^2 + b^2 = 9 + 4 = 13\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of the normal to the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) at the point \((a\sec\theta, b\tan\theta)\) is:
+\[\frac{ax}{\sec\theta} + \frac{by}{\tan\theta} = a^2 + b^2\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The normal at \(P\) is:
+\[3x\cos\theta + 2y\cot\theta = 13 \quad \text{--- (1)}\]
+The normal at \(Q\) is:
+\[3x\cos\phi + 2y\cot\phi = 13\]
+Since \(\phi = \frac{\pi}{2} - \theta\), we have \(\cos\phi = \sin\theta\) and \(\cot\phi = \tan\theta\), so the normal at \(Q\) becomes:
+\[3x\sin\theta + 2y\tan\theta = 13 \quad \text{--- (2)}\]
+To eliminate \(x\), multiply equation (1) by \(\sin\theta\) and equation (2) by \(\cos\theta\), then subtract:
+\[2y(\cot\theta\sin\theta - \tan\theta\cos\theta) = 13(\sin\theta - \cos\theta)\]
+\[2y(\cos\theta - \sin\theta) = -13(\cos\theta - \sin\theta)\]
+For \(\theta \neq \frac{\pi}{4}\), \(\cos\theta - \sin\theta \neq 0\), so dividing both sides by \(\cos\theta - \sin\theta\) gives:
+\[2y = -13 \implies y = -\frac{13}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For the standard hyperbola, when \(\theta + \phi = \frac{\pi}{2}\), the ordinate of intersection of the normals is \(-\frac{a^2 + b^2}{b} = -\frac{9 + 4}{2} = -\frac{13}{2}\). Thus, the required ordinate is \(-\frac{13}{2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(\frac{x^2}{9} - \frac{y^2}{4} = 1\) পরাবৃত্তের উপর দুটি বিন্দু \(P(3\sec\theta, 2\tan\theta)\) ও \(Q(3\sec\phi, 2\tan\phi)\) অবস্থিত, যেখানে \(\theta + \phi = \frac{\pi}{2}\) এবং \(0 < \theta, \phi < \frac{\pi}{2}\) (\(\theta \neq \phi\))।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(a = 3\) এবং \(b = 2\), সুতরাং \(a^2 + b^2 = 9 + 4 = 13\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) পরাবৃত্তের \((a\sec\theta, b\tan\theta)\) বিন্দুতে অভিলম্বের সমীকরণ হলো:
+\[\frac{ax}{\sec\theta} + \frac{by}{\tan\theta} = a^2 + b^2\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(P\) বিন্দুতে অভিলম্বের সমীকরণ:
+\[3x\cos\theta + 2y\cot\theta = 13 \quad \text{--- (1)}\]
+\(Q\) বিন্দুতে অভিলম্বের সমীকরণ:
+\[3x\cos\phi + 2y\cot\phi = 13\]
+যেহেতু \(\phi = \frac{\pi}{2} - \theta\), তাই \(\cos\phi = \sin\theta\) এবং \(\cot\phi = \tan\theta\)। ফলে \(Q\) বিন্দুতে অভিলম্বের সমীকরণ হয়:
+\[3x\sin\theta + 2y\tan\theta = 13 \quad \text{--- (2)}\]
+\(x\) অপনয়ন করার জন্য, সমীকরণ (1)-কে \(\sin\theta\) এবং সমীকরণ (2)-কে \(\cos\theta\) দিয়ে গুণ করে বিয়োগ করি:
+\[2y(\cot\theta\sin\theta - \tan\theta\cos\theta) = 13(\sin\theta - \cos\theta)\]
+\[2y(\cos\theta - \sin\theta) = -13(\cos\theta - \sin\theta)\]
+\(\theta \neq \frac{\pi}{4}\)-এর জন্য \(\cos\theta - \sin\theta \neq 0\), তাই উভয় পক্ষকে \(\cos\theta - \sin\theta\) দিয়ে ভাগ করে পাই:
+\[2y = -13 \implies y = -\frac{13}{2}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>আদর্শ পরাবৃত্তের ক্ষেত্রে \(\theta + \phi = \frac{\pi}{2}\) হলে অভিলম্বদ্বয়ের ছেদবিন্দুর কোটি হয় \(-\frac{a^2 + b^2}{b} = -\frac{9 + 4}{2} = -\frac{13}{2}\)। সুতরাং, নির্ণেয় কোটি হলো \(-\frac{13}{2}\)।</p>]]></

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q52 - Magnetic field on bisector of bent wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A long conducting wire carrying a current \(I\) is bent at \(120^\circ\) (see figure). The magnetic field \(B\) at a point \(P\) on the right bisector of bending angle at a distance \(d\) from the bend is (\(\mu_0\) is the permeability of free space)</p><p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Current-carrying wire bent at 120 degrees" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A long wire carrying current \(I\) is bent at an angle of \(120^\circ\).<br/>Point \(P\) lies on the angle bisector inside the \(120^\circ\) angle at distance \(d\) from the vertex (bend).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The two arms of the bent wire are semi-infinite straight conductors, each making an angle of \(\frac{120^\circ}{2} = 60^\circ\) with the line joining the bend to \(P\). By the right-hand thumb rule, both arms produce magnetic fields at \(P\) directed perpendicularly out of the plane of the page, so their magnitudes add.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic field due to a straight current-carrying wire segment at perpendicular distance \(a\):<br/>\[B_{\text{arm}} = \frac{\mu_0 I}{4\pi a}(\sin\alpha_1 + \sin\alpha_2)\]<br/>where \(\alpha_1\) and \(\alpha_2\) are the angles subtended by the ends of the wire with the perpendicular from \(P\) to the line of the wire (taken on opposite sides of the perpendicular).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Find the perpendicular distance \(a\) from \(P\) to each arm:<br/>\[a = d\sin 60^\circ = \frac{\sqrt{3}}{2}d\]<br/>2. Determine the angles \(\alpha_1\) and \(\alpha_2\) for one semi-infinite arm:<br/>- The bend is at angle \(\alpha_1 = 90^\circ - 60^\circ = 30^\circ\) on one side of the perpendicular.<br/>- The far end at infinity is at angle \(\alpha_2 = 90^\circ\) on the opposite side of the perpendicular.<br/>3. Calculate the magnetic field due to one arm:<br/>\[B_1 = \frac{\mu_0 I}{4\pi \left(\frac{\sqrt{3}}{2}d\right)} (\sin 30^\circ + \sin 90^\circ) = \frac{\mu_0 I}{2\sqrt{3}\pi d}\left(\frac{1}{2} + 1\right) = \frac{\mu_0 I}{2\sqrt{3}\pi d}\left(\frac{3}{2}\right) = \frac{\sqrt{3}\mu_0 I}{4\pi d}\]<br/>4. Total magnetic field at \(P\) due to both symmetric arms:<br/>\[B = 2B_1 = 2 \times \frac{\sqrt{3}\mu_0 I}{4\pi d} = \frac{\sqrt{3}\mu_0 I}{2\pi d}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>In the limiting case of a straight wire (bend angle \(180^\circ\)), \(a = d\), \(\alpha_1 = 0^\circ\), \(\alpha_2 = 90^\circ\), giving \(B = 2 \cdot \frac{\mu_0 I}{4\pi d}(1) = \frac{\mu_0 I}{2\pi d}\). Here the smaller angle brings the wire closer to \(P\), increasing \(B\) by a factor of \(\sqrt{3}\).<br/>Therefore, the magnetic field at \(P\) is \(\frac{\sqrt{3}\mu_0 I}{2\pi d}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3\mu_0 I}{2\pi d}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\mu_0 I}{2\pi d}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\mu_0 I}{\sqrt{3}\pi d}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}\mu_0 I}{2\pi d}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q53 - Potential difference across parallel batteries</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A circuit consists of three batteries of emf \(E_1 = 1\text{ V}\), \(E_2 = 2\text{ V}\) and \(E_3 = 3\text{ V}\) and internal resistances \(1\text{ }\Omega\), \(2\text{ }\Omega\) and \(1\text{ }\Omega\) respectively which are connected in parallel as shown in the figure. The potential difference between points \(P\) and \(Q\) is</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Three batteries connected in parallel" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(E_1 = 1\text{ V}\), \(r_1 = 1\text{ }\Omega\).<br/>\(E_2 = 2\text{ V}\), \(r_2 = 2\text{ }\Omega\).<br/>\(E_3 = 3\text{ V}\), \(r_3 = 1\text{ }\Omega\).<br/>All three batteries are connected in parallel between terminals \(P\) and \(Q\) with the same polarity (positive terminals connected to \(P\) and negative terminals connected to \(Q\)).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No external load is connected between \(P\) and \(Q\), so the potential difference \(V_P - V_Q\) equals the equivalent emf \(E_{\text{eq}}\) of the parallel combination.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equivalent emf of cells connected in parallel with the same polarity (Millman's theorem):<br/>\[E_{\text{eq}} = \frac{\frac{E_1}{r_1} + \frac{E_2}{r_2} + \frac{E_3}{r_3}}{\frac{1}{r_1} + \frac{1}{r_2} + \frac{1}{r_3}}\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given values:<br/>\[V_{PQ} = \frac{\frac{1}{1} + \frac{2}{2} + \frac{3}{1}}{\frac{1}{1} + \frac{1}{2} + \frac{1}{1}} = \frac{1 + 1 + 3}{1 + 0.5 + 1} = \frac{5}{2.5}\text{ V} = 2.0\text{ V}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking with Kirchhoff's current law at node \(P\): \(\frac{V_{PQ} - 1}{1} + \frac{V_{PQ} - 2}{2} + \frac{V_{PQ} - 3}{1} = 0\). At \(V_{PQ} = 2.0\text{ V}\), \(1 + 0 - 1 = 0\), which is satisfied.<br/>Therefore, the potential difference between points \(P\) and \(Q\) is \(2.0\text{ V}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1.0 V</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2.0 V</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2.2 V</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3.0 V</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q54 - Specific heat of oil using electric heater</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A \(10\text{ Watt}\) electric heater is used to heat a container filled with \(0.5\text{ kg}\) of water. It is found that the temperature of water and the container rises by \(3^\circ\text{ K}\) in \(15\text{ minutes}\). The container is then emptied, dried and filled with \(2\text{ kg}\) of oil. The same heater now raises the temperature of container-oil system by \(2^\circ\text{ K}\) in \(20\text{ minutes}\). Assuming that there is no heat loss in the process and the specific heat of water as \(4200\text{ Jkg}^{-1}\text{ K}^{-1}\), the specific heat of oil in the same unit is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Power of the heater, \(P = 10\text{ W}\).<br/>Case 1 (water): mass \(m_w = 0.5\text{ kg}\), specific heat \(c_w = 4200\text{ J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}\), temperature rise \(\Delta T_1 = 3\text{ K}\), time \(t_1 = 15\text{ min} = 900\text{ s}\).<br/>Case 2 (oil): mass \(m_o = 2\text{ kg}\), temperature rise \(\Delta T_2 = 2\text{ K}\), time \(t_2 = 20\text{ min} = 1200\text{ s}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No heat is lost to the surroundings, so all electrical energy supplied by the heater is absorbed by the liquid and the container. Let \(C\) be the heat capacity of the container.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Energy conservation:<br/>\[P t = (m c + C)\Delta T\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For Case 1 (water + container):<br/>\[10 \times 900 = (0.5 \times 4200 + C) \times 3\]<br/>\[9000 = (2100 + C) \times 3 \implies 3000 = 2100 + C \implies C = 900\text{ J}\cdot\text{K}^{-1}\]<br/>For Case 2 (oil + container):<br/>\[10 \times 1200 = (2 c_o + C) \times 2\]<br/>\[12000 = (2 c_o + 900) \times 2 \implies 6000 = 2 c_o + 900\]<br/>\[2 c_o = 5100 \implies c_o = 2550\text{ J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1} = 2.55 \times 10^3\text{ J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(c_o = 2550\) and \(C = 900\) back into Case 2 gives \((2 \times 2550 + 900) \times 2 = 6000 \times 2 = 12000\text{ J}\), which matches \(10\text{ W} \times 1200\text{ s}\).<br/>Therefore, the specific heat of oil is \(2.55 \times 10^3\text{ Jkg}^{-1}\text{ K}^{-1}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1.50 \times 10^3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2.55 \times 10^3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3.00 \times 10^3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5.10 \times 10^3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT2_Q55 - Focal length of concave lens in contact</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An object is placed \(30\text{ cm}\) away from a convex lens of focal length \(10\text{ cm}\) and a sharp image is formed on a screen. Now a concave lens is placed in contact with the convex lens. The screen now has to be moved by \(45\text{ cm}\) to get a sharp image again. The magnitude of focal length of the concave lens is (in \(\text{cm}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Object distance, \(u = -30\text{ cm}\).<br/>Focal length of the convex lens, \(f_1 = +10\text{ cm}\).<br/>After placing a concave lens of focal length \(f_2\) in contact with the convex lens, the screen is shifted by \(45\text{ cm}\) to obtain a sharp real image again.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the Cartesian sign convention, the incident light travels in the positive direction, so \(u = -30\text{ cm}\), \(f_1 = +10\text{ cm}\), and a diverging concave lens has \(f_2 &lt; 0\). Placing a diverging lens in contact increases the effective focal length, so the screen must be moved away from the lens by \(45\text{ cm}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Thin lens formula: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\).<br/>Equivalent focal length \(F\) of two thin lenses in contact: \(\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Find the initial image distance \(v_1\) with the convex lens alone:<br/>\[\frac{1}{v_1} = \frac{1}{f_1} + \frac{1}{u} = \frac{1}{10} + \frac{1}{-30} = \frac{3 - 1}{30} = \frac{2}{30} = \frac{1}{15}\text{ cm}^{-1}\]<br/>\[v_1 = +15\text{ cm}\]<br/>2. Find the new image distance \(v_2\) after moving the screen \(45\text{ cm}\) farther away:<br/>\[v_2 = 15\text{ cm} + 45\text{ cm} = +60\text{ cm}\]<br/>3. Find the combined focal length \(F\):<br/>\[\frac{1}{F} = \frac{1}{v_2} - \frac{1}{u} = \frac{1}{60} - \frac{1}{-30} = \frac{1 + 2}{60} = \frac{3}{60} = \frac{1}{20}\text{ cm}^{-1}\]<br/>4. Find \(f_2\) from the lens combination formula:<br/>\[\frac{1}{20} = \frac{1}{10} + \frac{1}{f_2} \implies \frac{1}{f_2} = \frac{1}{20} - \frac{1}{10} = -\frac{1}{20}\text{ cm}^{-1}\]<br/>\[f_2 = -20\text{ cm}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The negative sign confirms the second lens is diverging (concave), and its magnitude is \(20\text{ cm}\).<br/>Therefore, the magnitude of the focal length of the concave lens is \(20\text{ cm}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>72</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>60</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>36</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>20</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT3_Q56 - Parallel-plate capacitor half-filled with dielectric</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Half of the space between the plates of a parallel-plate capacitor is filled with a dielectric material of dielectric constant \(K\). The remaining half contains air as shown in the figure. The capacitor is now given a charge \(Q\). Then</p><p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Parallel-plate capacitor half filled with dielectric" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A parallel-plate capacitor of plate area \(A\) and separation \(d\) has half its area (\(\frac{A}{2}\)) filled with a dielectric of constant \(K\) and the other half (\(\frac{A}{2}\)) filled with air. Total charge on the capacitor = \(Q\). Capacitance without dielectric is \(C_0 = \frac{\epsilon_0 A}{d}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Edge fringing effects are neglected. Because the two halves share the same top and bottom conducting equipotential plates, they are effectively connected in parallel and have the same potential difference \(V\) across them.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- Electric field between parallel plates: \(E = \frac{V}{d}\).<br/>- Capacitance of air-filled half: \(C_1 = \frac{\epsilon_0 (A/2)}{d} = \frac{C_0}{2}\).<br/>- Capacitance of dielectric-filled half: \(C_2 = \frac{K\epsilon_0 (A/2)}{d} = K\frac{C_0}{2}\).<br/>- Equivalent capacitance in parallel: \(C = C_1 + C_2\).<br/>- Charge on each parallel branch: \(Q_i = C_i V\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \(V\) and \(d\) are identical for both halves, the electric field \(E = \frac{V}{d}\) is equal in both the dielectric-filled region and the air-filled region.<br/>2. Total capacitance:<br/>\[C = C_1 + C_2 = \frac{C_0}{2} + K\frac{C_0}{2} = (1 + K)\frac{C_0}{2}\]<br/>3. Charge on the air-filled half:<br/>\[Q_1 = \frac{C_1}{C_1 + C_2} Q = \frac{C_0/2}{(1 + K)C_0/2} Q = \frac{Q}{K + 1}\]<br/>4. Charge on the dielectric-filled half is \(Q_2 = \frac{KQ}{K + 1}\). Since \(K &gt; 1\), \(Q_2 \neq Q_1\) over equal areas \(\frac{A}{2}\), so the surface charge densities on the two halves of the plates are unequal.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>When \(K = 1\), \(C = C_0\) and \(Q_1 = Q_2 = \frac{Q}{2}\), as expected.<br/>Therefore, on the two halves of the bottom plate the charge densities are unequal, the charge on the half of the top plate above the air-filled part is \(\frac{Q}{K+1}\), and the capacitance of the capacitor is \((1 + K)\frac{C_0}{2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>electric field in the dielectric-filled region is higher than that in the air-filled region</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>on the two halves of the bottom plate the charge densities are unequal</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>charge on the half of the top plate above the air-filled part is \(\frac{Q}{K+1}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>capacitance of the capacitor shown above is \((1 + K)\frac{C_0}{2}\), where \(C_0\) is the capacitance of the same capacitor with the dielectric removed.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT3_Q57 - Adiabatic cylinder with diatomic gas and heater</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A heating element of resistance \(r\) is fitted inside an adiabatic cylinder which carries a frictionless piston of mass \(m\) and cross-section \(A\) as shown in diagram. The cylinder contains one mole of an ideal diatomic gas. The current flows through the element such that the temperature rises with time \(t\) as \(\Delta T = \alpha t + \frac{1}{2}\beta t^2\) (\(\alpha\) and \(\beta\) are constants), while pressure remains constant. The atmospheric pressure above the piston is \(P_0\). Then</p><p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="Adiabatic cylinder with piston and heating element" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles of ideal diatomic gas, \(n = 1\text{ mol}\).<br/>Temperature rise as a function of time: \(\Delta T = \alpha t + \frac{1}{2}\beta t^2\).<br/>Pressure is constant: \(P = P_0 + \frac{mg}{A}\).<br/>Resistance of heating element = \(r\); piston mass = \(m\) and cross-sectional area = \(A\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The gas is ideal and diatomic with 5 degrees of freedom at the operating temperature, so \(C_V = \frac{5}{2}R\) and \(C_P = \frac{7}{2}R\). The cylinder and piston are adiabatic and frictionless.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Rate of change of temperature: \(\frac{dT}{dt} = \alpha + \beta t\).<br/>2. Rate of change of internal energy: \(\frac{dU}{dt} = n C_V \frac{dT}{dt}\).<br/>3. First law of thermodynamics at constant pressure: \(\frac{dQ}{dt} = I^2 r = n C_P \frac{dT}{dt}\).<br/>4. Ideal gas law: \(PV = nRT \implies P A x = RT\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Rate of increase in internal energy:<br/>\[\frac{dU}{dt} = (1)\left(\frac{5}{2}R\right)\frac{dT}{dt} = \frac{5}{2}R(\alpha + \beta t)\]<br/>2. Current flowing in the heating element (at constant pressure, heat supplied equals enthalpy change):<br/>\[I^2 r = n C_P \frac{dT}{dt} = \frac{7}{2}R(\alpha + \beta t) \implies I = \sqrt{\frac{7}{2r}R(\alpha + \beta t)}\]<br/>3. Motion of the piston (height \(x\)):<br/>\[P A \frac{dx}{dt} = R \frac{dT}{dt} \implies v_{\text{piston}} = \frac{dx}{dt} = \frac{R}{PA}(\alpha + \beta t)\]<br/>Differentiating with respect to time \(t\):<br/>\[a_{\text{piston}} = \frac{dv_{\text{piston}}}{dt} = \frac{R\beta}{PA} = \text{constant}\]<br/>Thus, the piston moves upwards with constant acceleration.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Both the internal energy rate \(\frac{5}{2}R(\alpha + \beta t)\) and the constant upward acceleration of the piston follow directly from the diatomic \(C_V = \frac{5}{2}R\) and quadratic temperature-time dependence, whereas the heater power must account for work done as well (\(C_P = \frac{7}{2}R\)).<br/>Therefore, the rate of increase in internal energy is \(\frac{5}{2}R(\alpha + \beta t)\) and the piston moves upwards with constant acceleration.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the rate of increase in internal energy is \(\frac{5}{2}R(\alpha + \beta t)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the current flowing in the element is \(\sqrt{\frac{5}{2r}R(\alpha + \beta t)}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the piston moves upwards with constant acceleration</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the piston moves upwards with constant speed</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2014_CAT3_Q58 - Electrons and protons in crossed E and B fields</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A stream of electrons and protons are directed towards a narrow slit in a screen (see figure). The intervening region has a uniform electric field \(\vec{E}\) (vertically downwards) and a uniform magnetic field \(\vec{B}\) (out of the plane of the figure) as shown. Then</p><p><img src="@@PLUGINFILE@@/img-24.jpeg" alt="Crossed electric and magnetic fields before a slit" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Electrons (charge \(-e\)) and protons (charge \(+e\)) enter horizontally to the right with velocity \(\vec{v} = v\hat{i}\).<br/>Uniform electric field is vertically downwards: \(\vec{E} = -E\hat{j}\).<br/>Uniform magnetic field is out of the plane of the figure: \(\vec{B} = +B\hat{k}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take \(+x\) to the right (along the initial beam), \(+y\) vertically upwards, and \(+z\) out of the plane of the figure. Gravitational force is negligible.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lorentz force on a particle of charge \(q\):<br/>\[\vec{F} = q\left(\vec{E} + \vec{v} \times \vec{B}\right)\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\vec{v} \times \vec{B}\):<br/>\[\vec{v} \times \vec{B} = (v\hat{i}) \times (B\hat{k}) = -vB\hat{j}\]<br/>Combine with \(\vec{E} = -E\hat{j}\):<br/>\[\vec{E} + \vec{v} \times \vec{B} = -(E + vB)\hat{j}\]<br/>Since \(E &gt; 0\), \(v &gt; 0\), and \(B &gt; 0\), the quantity \((E + vB)\) is strictly positive for every speed \(v\).<br/>- For protons (\(q = +e\)): \(\vec{F}_p = -e(E + vB)\hat{j}\), which is always vertically downwards.<br/>- For electrons (\(q = -e\)): \(\vec{F}_e = +e(E + vB)\hat{j}\), which is always vertically upwards.<br/>Because neither force can be zero for any speed \(v\), both particles are deflected away from the horizontal axis and cannot pass straight through the narrow slit.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Unlike a velocity selector where electric and magnetic forces oppose each other, here both forces act in the same vertical direction (downwards for protons, upwards for electrons).<br/>Therefore, neither electrons nor protons will go through the slit irrespective of their speed, and electrons will always be deflected upwards irrespective of their speed.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>electrons and protons with speed \(\frac{|\vec{E}|}{|\vec{B}|}\) will pass through the slit.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>protons with speed \(\frac{|\vec{E}|}{|\vec{B}|}\) will pass through the slit, electrons of the same speed will not.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>neither electrons nor protons will go through the slit irrespective of their speed.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>electrons will always be deflected upwards irrespective of their speed.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q01 - Sum of determinants of sequential matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the matrix \(M_r\) is given by \(M_r = \begin{pmatrix} r & r-1 \\ r-1 & r \end{pmatrix}\) for \(r = 1, 2, 3, \dots\) then \(\det(M_1) + \det(M_2) + \dots + \det(M_{2008}) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The \(2 \times 2\) matrix \(M_r\) is defined for \(r = 1, 2, 3, \dots\) as \(M_r = \begin{pmatrix} r & r-1 \\ r-1 & r \end{pmatrix}\). We need to evaluate the sum \(\sum_{r=1}^{2008} \det(M_r)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard matrix determinant rules for \(2 \times 2\) real matrices apply, and \(r\) takes consecutive positive integer values from \(1\) to \(2008\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a \(2 \times 2\) matrix \(\begin{pmatrix} a & b \\ c & d \end{pmatrix}\), the determinant is \(ad - bc\). Also, the sum of the first \(n\) positive odd integers is \(\sum_{r=1}^{n} (2r - 1) = n^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the determinant of \(M_r\):<br/>\(\det(M_r) = r \cdot r - (r-1)(r-1) = r^2 - (r-1)^2\)<br/>Expanding \((r-1)^2 = r^2 - 2r + 1\):<br/>\(\det(M_r) = r^2 - (r^2 - 2r + 1) = 2r - 1\).<br/>Now sum from \(r = 1\) to \(r = 2008\):<br/>\(\sum_{r=1}^{2008} \det(M_r) = \sum_{r=1}^{2008} (2r - 1) = 1 + 3 + 5 + \dots + 4015 = (2008)^2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(\det(M_1) = 1^2 - 0^2 = 1 = 1^2\). For \(n = 2\), \(\det(M_1) + \det(M_2) = 1 + 3 = 4 = 2^2\). The pattern holds. Therefore, the sum is \((2008)^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2007\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2008\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2008)^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2007)^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q02 - Determinant involving power sums of quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta\) be the roots of the equation \(ax^2 + bx + c = 0\), \(a, b, c\) real and \(s_n = \alpha^n + \beta^n\) and</p><p>\[\begin{vmatrix} 3 & 1+s_1 & 1+s_2 \\ 1+s_1 & 1+s_2 & 1+s_3 \\ 1+s_2 & 1+s_3 & 1+s_4 \end{vmatrix} = k \frac{(a+b+c)^2}{a^4}\]</p><p>then \(k =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are the roots of the quadratic equation \(ax^2 + bx + c = 0\) with real coefficients \(a, b, c\) (\(a \neq 0\)), and \(s_n = \alpha^n + \beta^n\) for \(n \ge 1\). We are given \(\begin{vmatrix} 3 & 1+s_1 & 1+s_2 \\ 1+s_1 & 1+s_2 & 1+s_3 \\ 1+s_2 & 1+s_3 & 1+s_4 \end{vmatrix} = k \frac{(a+b+c)^2}{a^4}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that \(s_0 = \alpha^0 + \beta^0 = 2\), so \(3 = 1 + s_0\). Each entry in row \(i\) and column \(j\) (with \(i, j \in \{0, 1, 2\}\)) can be written as \(1 + \alpha^{i+j} + \beta^{i+j}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Matrix product representation: If \(B = \begin{pmatrix} 1 & 1 & 1 \\ 1 & \alpha & \beta \\ 1 & \alpha^2 & \beta^2 \end{pmatrix}\), then \(\det(B B^T) = (\det B)^2\).<br/>2. Vandermonde determinant: \(\det(B) = (1 - \alpha)(\alpha - \beta)(\beta - 1)\).<br/>3. Vieta's formulas: \(\alpha + \beta = -\frac{b}{a}\), \(\alpha \beta = \frac{c}{a}\), and \(a(x - \alpha)(x - \beta) = ax^2 + bx + c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Computing \(B B^T\):<br/>\(B B^T = \begin{pmatrix} 1 & 1 & 1 \\ 1 & \alpha & \beta \\ 1 & \alpha^2 & \beta^2 \end{pmatrix} \begin{pmatrix} 1 & 1 & 1 \\ 1 & \alpha & \alpha^2 \\ 1 & \beta & \beta^2 \end{pmatrix} = \begin{pmatrix} 3 & 1+s_1 & 1+s_2 \\ 1+s_1 & 1+s_2 & 1+s_3 \\ 1+s_2 & 1+s_3 & 1+s_4 \end{pmatrix}\).<br/>Therefore, the given determinant equals \((\det B)^2 = (1 - \alpha)^2 (1 - \beta)^2 (\alpha - \beta)^2\).<br/>From \(a(x - \alpha)(x - \beta) = ax^2 + bx + c\), substituting \(x = 1\) gives:<br/>\((1 - \alpha)(1 - \beta) = \frac{a + b + c}{a} \implies (1 - \alpha)^2(1 - \beta)^2 = \frac{(a + b + c)^2}{a^2}\).<br/>Also, \((\alpha - \beta)^2 = (\alpha + \beta)^2 - 4\alpha\beta = \left(-\frac{b}{a}\right)^2 - 4\frac{c}{a} = \frac{b^2 - 4ac}{a^2}\).<br/>Multiplying these expressions:<br/>\((\det B)^2 = \frac{(a + b + c)^2}{a^2} \cdot \frac{b^2 - 4ac}{a^2} = (b^2 - 4ac)\frac{(a + b + c)^2}{a^4}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(\alpha = \beta\), the determinant has two identical columns in \(B\), so \(\det B = 0\), which matches \(b^2 - 4ac = 0\). Comparing with \(k \frac{(a+b+c)^2}{a^4}\), we obtain \(k = b^2 - 4ac\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(b^2 - 4ac\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b^2 + 4ac\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b^2 + 2ac\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4ac - b^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q03 - Divisibility property of a three-by-three determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 2 & 0 & 3 \\ 4 & 7 & 11 \\ 5 & 4 & 8 \end{pmatrix}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) matrix \(A = \begin{pmatrix} 2 & 0 & 3 \\ 4 & 7 & 11 \\ 5 & 4 & 8 \end{pmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We evaluate \(\det A\) using cofactor expansion along the first row, keeping standard alternating signs \((+, -, +)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a \(3 \times 3\) matrix \(A = (a_{ij})\), \(\det A = a_{11}(a_{22}a_{33} - a_{23}a_{32}) - a_{12}(a_{21}a_{33} - a_{23}a_{31}) + a_{13}(a_{21}a_{32} - a_{22}a_{31})\). Also, an orthogonal matrix satisfies \(\det A = \pm 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding along the first row:<br/>\(\det A = 2(7 \cdot 8 - 11 \cdot 4) - 0(4 \cdot 8 - 11 \cdot 5) + 3(4 \cdot 4 - 7 \cdot 5)\)<br/>\(\det A = 2(56 - 44) + 3(16 - 35)\)<br/>\(\det A = 2(12) + 3(-19) = 24 - 57 = -33\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(-33 = -3 \times 11\), \(\det A\) is non-zero (so \(A\) is not singular and not orthogonal since \(|-33| \neq 1\)) and is divisible by \(11\). Therefore, \(\det A\) is divisible by \(11\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\det A\) is divisible by \(11\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\det A\) is not divisible by \(11\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\det A = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A\) is orthogonal matrix</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q04 - Transitivity of composition of two transitive relations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) be a nonvoid set. If \(\rho_1\) and \(\rho_2\) be the transitive relations on \(X\), then</p><p>(\(\circ\) denotes the composition of relations)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on a set \(X\) is transitive if whenever \((a, b) \in \rho\) and \((b, c) \in \rho\), we have \((a, c) \in \rho\). The composition \(\rho_1 \circ \rho_2\) is a subset of \(X \times X\) defined by \((a, c) \in \rho_1 \circ \rho_2\) if there exists \(b \in X\) such that \((a, b) \in \rho_2\) and \((b, c) \in \rho_1\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Because \(\rho_1 \circ \rho_2 \subseteq X \times X\), it is always a valid relation on \(X\). However, transitivity of \(\rho_1\) and \(\rho_2\) separately does not guarantee that \(\rho_1 \circ \rho_2\) is transitive. Consequently, \(\rho_1 \circ \rho_2\) also need not be an equivalence relation (which requires reflexivity, symmetry, and transitivity).</p>
+<p><strong>Step 3: Application via Counterexample</strong><br/>Let \(X = \{1, 2, 3, 4, 5\}\). Define \(\rho_2 = \{(1, 2), (3, 4)\}\) and \(\rho_1 = \{(2, 3), (4, 5)\}\). Neither \(\rho_1\) nor \(\rho_2\) has any pair of the form \((x, y), (y, z)\), so both are vacuously transitive. Their composition is \(\rho_1 \circ \rho_2 = \{(1, 3), (3, 5)\}\). Here \((1, 3) \in \rho_1 \circ \rho_2\) and \((3, 5) \in \rho_1 \circ \rho_2\), yet \((1, 5) \notin \rho_1 \circ \rho_2\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Thus, \(\rho_1 \circ \rho_2\) is not a transitive relation in general.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_1 \circ \rho_2\) is transitive relation</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho_1 \circ \rho_2\) is not transitive relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_1 \circ \rho_2\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_1 \circ \rho_2\) is not any relation on \(X\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q05 - Probabilities of two independent events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) and \(B\) are two independent events. The probability that both \(A\) and \(B\) happen is \(\frac{1}{12}\) and probability that neither \(A\) nor \(B\) happen is \(\frac{1}{2}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) and \(B\) are independent events with \(P(A \cap B) = \frac{1}{12}\) and \(P(A' \cap B') = \frac{1}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P(A) = x\) and \(P(B) = y\), where \(0 \le x, y \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For independent events \(A\) and \(B\):<br/>1. \(P(A \cap B) = P(A)P(B)\)<br/>2. \(A'\) and \(B'\) are also independent, so \(P(A' \cap B') = (1 - P(A))(1 - P(B))\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the given conditions:<br/>\(xy = \frac{1}{12}\)<br/>\((1 - x)(1 - y) = \frac{1}{2} \implies 1 - (x + y) + xy = \frac{1}{2}\).<br/>Substitute \(xy = \frac{1}{12}\):<br/>\(1 - (x + y) + \frac{1}{12} = \frac{1}{2} \implies x + y = \frac{13}{12} - \frac{6}{12} = \frac{7}{12}\).<br/>Thus \(x\) and \(y\) are the roots of the quadratic equation:<br/>\(t^2 - \frac{7}{12}t + \frac{1}{12} = 0 \implies 12t^2 - 7t + 1 = 0\).<br/>Factoring gives \((3t - 1)(4t - 1) = 0\), so \(t = \frac{1}{3}\) or \(t = \frac{1}{4}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(P(A) = \frac{1}{3}\) and \(P(B) = \frac{1}{4}\): \(P(A)P(B) = \frac{1}{12}\) and \((1 - \frac{1}{3})(1 - \frac{1}{4}) = \frac{2}{3} \cdot \frac{3}{4} = \frac{1}{2}\). Both conditions are satisfied. Hence, \(P(A) = \frac{1}{3}, P(B) = \frac{1}{4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P(A) = \frac{1}{3}, P(B) = \frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(A) = \frac{1}{2}, P(B) = \frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(A) = \frac{1}{6}, P(B) = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(A) = \frac{2}{3}, P(B) = \frac{1}{8}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q06 - Validity of set difference and union identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A, B, C\) are subsets of set \(X\). Then consider the validity of the following set theoretic statement :</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For subsets \(P, Q \subseteq X\), the set difference is defined as \(P \setminus Q = \{x \in X : x \in P \text{ and } x \notin Q\} = P \cap Q'\), where \(Q'\) denotes the complement of \(Q\) in \(X\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Using De Morgan's law and associativity of intersection:<br/>\((A \setminus B) \setminus C = (A \cap B') \cap C' = A \cap (B' \cap C') = A \cap (B \cup C)' = A \setminus (B \cup C)\).<br/>By contrast:<br/>- \(A \cup (B \setminus C)\) contains all elements of \(A\), whereas \((A \cup B) \setminus (A \cup C)\) excludes all elements of \(A\).<br/>- \((A \cup B) \setminus A = B \setminus A\), which is not equal to \(A \setminus B\) in general.<br/>- \(A \setminus C = B \setminus C\) does not hold for arbitrary subsets \(A, B, C\).</p>
+<p><strong>Step 3: Application</strong><br/>An element \(x\) belongs to \((A \setminus B) \setminus C\) if and only if \(x \in A\), \(x \notin B\), and \(x \notin C\), which is equivalent to \(x \in A\) and \(x \notin (B \cup C)\), i.e., \(x \in A \setminus (B \cup C)\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the valid set-theoretic identity is \((A \setminus B) \setminus C = A \setminus (B \cup C)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A \cup (B \setminus C) = (A \cup B) \setminus (A \cup C)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((A \setminus B) \setminus C = A \setminus (B \cup C)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((A \cup B) \setminus A = A \setminus B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A \setminus C = B \setminus C\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q07 - Trigonometric equation from geometric progression condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\frac{1}{6} \sin \theta\), \(\cos \theta\), \(\tan \theta\) are in G.P, then the solution set of \(\theta\) is</p><p>(Here \(n \in \mathbb{N}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The three terms \(\frac{1}{6}\sin\theta\), \(\cos\theta\), and \(\tan\theta\) are in geometric progression (G.P.).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\tan\theta\) to be defined and for the terms to form a G.P. with non-zero middle term, \(\cos\theta \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Three numbers \(p, q, r\) are in G.P. if \(q^2 = pr\).<br/>2. Pythagorean identity: \(\sin^2\theta + \cos^2\theta = 1\).<br/>3. General solution of \(\cos\theta = \cos\alpha\) is \(\theta = 2n\pi \pm \alpha\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the G.P. condition:<br/>\(\cos^2\theta = \left(\frac{1}{6}\sin\theta\right)\tan\theta = \frac{\sin^2\theta}{6\cos\theta}\).<br/>Multiplying both sides by \(6\cos\theta\):<br/>\(6\cos^3\theta = \sin^2\theta = 1 - \cos^2\theta\)<br/>\(6\cos^3\theta + \cos^2\theta - 1 = 0\).<br/>Let \(t = \cos\theta\). Then \(6t^3 + t^2 - 1 = 0\).<br/>Observing that \(t = \frac{1}{2}\) is a root since \(6\left(\frac{1}{8}\right) + \frac{1}{4} - 1 = 0\), factor the cubic:<br/>\((2t - 1)(3t^2 + 2t + 1) = 0\).<br/>For \(3t^2 + 2t + 1 = 0\), the discriminant is \(\Delta = 2^2 - 4(3)(1) = -8 &lt; 0\), so there are no real solutions from this factor.<br/>Thus, \(\cos\theta = \frac{1}{2} = \cos\left(\frac{\pi}{3}\right)\), which gives \(\theta = 2n\pi \pm \frac{\pi}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\theta = \frac{\pi}{3}\), the three terms are \(\frac{1}{6}\cdot\frac{\sqrt{3}}{2} = \frac{\sqrt{3}}{12}\), \(\frac{1}{2}\), and \(\sqrt{3}\), which have a common ratio of \(2\sqrt{3}\). Thus, the solution set is \(2n\pi \pm \frac{\pi}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2n\pi \pm \frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2n\pi \pm \frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\pi + (-1)^n \frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\pi + \frac{\pi}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q08 - Locus represented by a polar coordinate equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(r^2 \cos^2 \left( \theta - \frac{\pi}{3} \right) = 2\) represents</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polar equation \(r^2 \cos^2\left(\theta - \frac{\pi}{3}\right) = 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the standard polar-to-Cartesian coordinate transformations \(x = r\cos\theta\) and \(y = r\sin\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Cosine difference identity: \(\cos(A - B) = \cos A\cos B + \sin A\sin B\).<br/>2. An equation of the form \((ax + by + c_1)(ax + by + c_2) = 0\) represents a pair of straight lines.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the square root of both sides:<br/>\(r \cos\left(\theta - \frac{\pi}{3}\right) = \pm \sqrt{2}\).<br/>Expanding \(\cos\left(\theta - \frac{\pi}{3}\right)\):<br/>\(r \left(\cos\theta \cos\frac{\pi}{3} + \sin\theta \sin\frac{\pi}{3}\right) = \pm \sqrt{2}\)<br/>\(\frac{1}{2}(r\cos\theta) + \frac{\sqrt{3}}{2}(r\sin\theta) = \pm \sqrt{2}\).<br/>Substituting \(x = r\cos\theta\) and \(y = r\sin\theta\):<br/>\(\frac{1}{2}x + \frac{\sqrt{3}}{2}y = \pm \sqrt{2} \implies x + \sqrt{3}y = \pm 2\sqrt{2}\).<br/>This yields two linear equations: \(x + \sqrt{3}y - 2\sqrt{2} = 0\) and \(x + \sqrt{3}y + 2\sqrt{2} = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The combined equation \((x + \sqrt{3}y)^2 - 8 = 0\) is a second-degree equation factoring into two distinct linear factors. Therefore, the given equation represents a pair of straight lines.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a pair of straight lines</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q09 - Ordering probabilities of product of two dice</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) be the sample space of the random experiment of throwing simultaneously two unbiased dice and \(E_k = \{(a, b) \in S : ab = k\}\). If \(p_k = P(E_k)\), then the correct among the following is :</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two unbiased six-sided dice are thrown simultaneously, giving sample space \(S = \{(a, b) : a, b \in \{1, 2, 3, 4, 5, 6\}\}\). The event \(E_k = \{(a, b) \in S : ab = k\}\) has probability \(p_k = P(E_k)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the dice are unbiased, all \(6 \times 6 = 36\) outcomes in \(S\) are equally likely.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The probability of an event \(E_k\) is \(p_k = \frac{|E_k|}{|S|} = \frac{|E_k|}{36}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Count the favorable ordered pairs \((a, b)\) for the relevant values of \(k\):<br/>- For \(k = 1\): \(E_1 = \{(1, 1)\}\), so \(p_1 = \frac{1}{36}\).<br/>- For \(k = 2\): \(E_2 = \{(1, 2), (2, 1)\}\), so \(p_2 = \frac{2}{36}\).<br/>- For \(k = 4\): \(E_4 = \{(1, 4), (2, 2), (4, 1)\}\), so \(p_4 = \frac{3}{36}\).<br/>- For \(k = 5\): \(E_5 = \{(1, 5), (5, 1)\}\), so \(p_5 = \frac{2}{36}\).<br/>- For \(k = 8\): \(E_8 = \{(2, 4), (4, 2)\}\), so \(p_8 = \frac{2}{36}\).<br/>- For \(k = 10\): \(E_{10} = \{(2, 5), (5, 2)\}\), so \(p_{10} = \frac{2}{36}\).<br/>- For \(k = 14\): \(14 = 2 \times 7\), which cannot be formed with die faces \(\le 6\), so \(p_{14} = 0\).<br/>- For \(k = 16\): \(E_{16} = \{(4, 4)\}\), so \(p_{16} = \frac{1}{36}\).<br/>- For \(k = 17\): \(17\) is prime and greater than \(6\), so \(p_{17} = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing the values: \(\frac{1}{36} &lt; \frac{2}{36} &lt; \frac{3}{36}\), which corresponds to \(p_1 &lt; p_{10} &lt; p_4\). All other listed chains fail since \(p_{14} = p_{17} = 0\) and \(p_{16} &lt; p_2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p_1 &lt; p_{10} &lt; p_4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p_2 &lt; p_8 &lt; p_{14}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p_4 &lt; p_8 &lt; p_{17}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p_2 &lt; p_{16} &lt; p_5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "2023111546.pdf",
+  "source_sha256": "2c588f94b51a3ae1f0d69d03ade0bb1e522cab7de10e3e9d4c684e0f1eb3612b",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english"
+    ],
+    "standards": "wbjee",
+    "tags": "year:2019",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "d5873eb0391b4bd6ed0a32248ad53239590cb15a426ab05d6425eeabd6817496",
+    "category_path": "$module$/top/previous-year-question-bank/wbjee/2019/2023111546/english",
+    "grading_profile_markdown_sha256": "180dac69a97e46674e6507d382eff61a830a695e65717cb19df7aa51239fe6fe"
+  },
+  "output_file": "2023111546_wbjee_english.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_20",
+    "pages_21_22"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 16,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 21,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 20,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_16_20",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 20,
+      "response_file": "pages_16_20.response.txt",
+      "questions_file": "pages_16_20.xml",
+      "question_count": 14,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_21_22",
+      "status": "completed",
+      "page_start": 21,
+      "page_end": 22,
+      "response_file": "pages_21_22.response.txt",
+      "questions_file": "pages_21_22.xml",
+      "question_count": 4,
+      "error": null,
+      "attempt_count": 1
+    }
+  ],
+  "final_sha256": "1b9ee85b42a7f4b4682446a47ab04721d500f95a29724f249cc8a19c6f5101c0",
+  "manual_corrections": {
+    "description": "Added a temporary manual-review placeholder, hidden marker, and review tag to questions [56]; verify hidden status after import."
+  }
+}

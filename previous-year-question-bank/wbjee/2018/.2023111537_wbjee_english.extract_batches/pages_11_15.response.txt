@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q24 - Locus of point dividing segment between ellipse and circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be a point on the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) and the line through \(P\) parallel to the \(y\)-axis meets the circle \(x^2 + y^2 = 9\) at \(Q\), where \(P, Q\) are on the same side of the \(x\)-axis. If \(R\) is a point on \(PQ\) such that \(\frac{PR}{RQ} = \frac{1}{2}\), then the locus of \(R\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P\) lies on the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\). The vertical line through \(P\) meets the circle \(x^2 + y^2 = 9\) at \(Q\) on the same side of the \(x\)-axis as \(P\). Point \(R\) lies on segment \(PQ\) with \(\frac{PR}{RQ} = \frac{1}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Parametrize \(P\) on the ellipse as \((3\cos\theta, 2\sin\theta)\). Since \(Q\) has the same \(x\)-coordinate and lies on \(x^2 + y^2 = 9\) on the same side of the \(x\)-axis, \(Q = (3\cos\theta, 3\sin\theta)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the section formula, the point \(R(x, y)\) dividing \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) internally in the ratio \(1 : 2\) is:<br/>\[x = \frac{1 \cdot x_2 + 2 \cdot x_1}{1 + 2}, \quad y = \frac{1 \cdot y_2 + 2 \cdot y_1}{1 + 2}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the section formula to \(P(3\cos\theta, 2\sin\theta)\) and \(Q(3\cos\theta, 3\sin\theta)\):<br/>\[x = \frac{1(3\cos\theta) + 2(3\cos\theta)}{3} = 3\cos\theta \implies \cos\theta = \frac{x}{3}\]<br/>\[y = \frac{1(3\sin\theta) + 2(2\sin\theta)}{3} = \frac{7}{3}\sin\theta \implies \sin\theta = \frac{3y}{7}\]<br/>Using the identity \(\cos^2\theta + \sin^2\theta = 1\):<br/>\[\left(\frac{x}{3}\right)^2 + \left(\frac{3y}{7}\right)^2 = 1 \implies \frac{x^2}{9} + \frac{9y^2}{49} = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{2}\), \(P = (0, 2)\) and \(Q = (0, 3)\), so \(R = \left(0, \frac{7}{3}\right)\), which satisfies \(\frac{0^2}{9} + \frac{9(7/3)^2}{49} = 1\). Therefore, the locus of \(R\) is \(\frac{x^2}{9} + \frac{9y^2}{49} = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{x^2}{9} + \frac{9y^2}{49} = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x^2}{49} + \frac{y^2}{9} = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x^2}{9} + \frac{y^2}{49} = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{9x^2}{49} + \frac{y^2}{9} = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q25 - Distance from point to plane along line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A point \(P\) lies on a line through \(Q(1, -2, 3)\) and is parallel to the line \(\frac{x}{1} = \frac{y}{4} = \frac{z}{5}\). If \(P\) lies on the plane \(2x + 3y - 4z + 22 = 0\), then segment \(PQ\) equals to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P\) lies on the line passing through \(Q(1, -2, 3)\) parallel to \(\frac{x}{1} = \frac{y}{4} = \frac{z}{5}\), and also lies on the plane \(2x + 3y - 4z + 22 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\lambda\) be the parameter along the line through \(Q\) with direction ratios \((1, 4, 5)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The parametric equations of the line through \((x_0, y_0, z_0)\) with direction ratios \((a, b, c)\) are \(x = x_0 + a\lambda, \, y = y_0 + b\lambda, \, z = z_0 + c\lambda\).<br/>2. The distance between \(P(x_1, y_1, z_1)\) and \(Q(x_0, y_0, z_0)\) is \(\sqrt{(x_1 - x_0)^2 + (y_1 - y_0)^2 + (z_1 - z_0)^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Express the coordinates of \(P\) in terms of \(\lambda\):<br/>\[P = (1 + \lambda, \, -2 + 4\lambda, \, 3 + 5\lambda)\]<br/>Substitute \(P\) into the plane equation \(2x + 3y - 4z + 22 = 0\):<br/>\[2(1 + \lambda) + 3(-2 + 4\lambda) - 4(3 + 5\lambda) + 22 = 0\]<br/>\[2 + 2\lambda - 6 + 12\lambda - 12 - 20\lambda + 22 = 0\]<br/>\[-6\lambda + 6 = 0 \implies \lambda = 1\]<br/>Thus, \(P = (2, 2, 8)\), and the length of segment \(PQ\) is:<br/>\[PQ = \sqrt{(1 \cdot 1)^2 + (4 \cdot 1)^2 + (5 \cdot 1)^2} = \sqrt{1 + 16 + 25} = \sqrt{42}\text{ units}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(P(2, 2, 8)\) in the plane equation: \(2(2) + 3(2) - 4(8) + 22 = 4 + 6 - 32 + 22 = 0\). Therefore, \(PQ\) equals \(\sqrt{42}\text{ units}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{42}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{32}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\) units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q26 - Foot of perpendicular from point to line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The foot of the perpendicular drawn from the point \((1, 8, 4)\) on the line joining the points \((0, -11, 4)\) and \((2, -3, 1)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(P = (1, 8, 4)\), \(A = (0, -11, 4)\), and \(B = (2, -3, 1)\). We need the foot of the perpendicular \(M\) from \(P\) to the line \(AB\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(M\) be represented parametrically on line \(AB\) using parameter \(t \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A line through \(A(x_1, y_1, z_1)\) and \(B(x_2, y_2, z_2)\) has direction ratios \((x_2 - x_1, y_2 - y_1, z_2 - z_1)\).<br/>2. Since \(PM \perp AB\), the dot product of \(\overrightarrow{PM}\) and the direction vector of \(AB\) is zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The direction ratios of \(AB\) are:<br/>\[(2 - 0, \, -3 - (-11), \, 1 - 4) = (2, 8, -3)\]<br/>Any point \(M\) on \(AB\) has coordinates:<br/>\[M = (2t, \, -11 + 8t, \, 4 - 3t)\]<br/>The vector \(\overrightarrow{PM}\) has components:<br/>\[\overrightarrow{PM} = (2t - 1, \, -11 + 8t - 8, \, 4 - 3t - 4) = (2t - 1, \, 8t - 19, \, -3t)\]<br/>Setting the dot product \(\overrightarrow{PM} \cdot (2, 8, -3) = 0\):<br/>\[2(2t - 1) + 8(8t - 19) - 3(-3t) = 0\]<br/>\[4t - 2 + 64t - 152 + 9t = 0\]<br/>\[77t = 154 \implies t = 2\]<br/>Substituting \(t = 2\) into \(M\):<br/>\[M = (2(2), \, -11 + 8(2), \, 4 - 3(2)) = (4, 5, -2)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(M(4, 5, -2)\), \(\overrightarrow{PM} = (3, -3, -6)\), and \((3, -3, -6) \cdot (2, 8, -3) = 6 - 24 + 18 = 0\), confirming perpendicularity. Therefore, the foot of the perpendicular is \((4, 5, -2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((4, 5, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-4, 5, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((4, -5, 2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((4, 5, -2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q27 - Approximate value of sine thirty one degrees</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The approximate value of \(\sin 31^\circ\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to estimate the value of \(\sin 31^\circ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Convert the small increment \(\Delta x = 1^\circ\) to radians: \(1^\circ = \frac{\pi}{180}\text{ radians} \approx 0.01745\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By linear approximation (differential):<br/>\[f(x + \Delta x) \approx f(x) + f'(x)\Delta x\]<br/>For \(f(x) = \sin x\) (with \(x\) in radians), \(f'(x) = \cos x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Take \(x = 30^\circ = \frac{\pi}{6}\) and \(\Delta x = 1^\circ = \frac{\pi}{180}\):<br/>\[\sin 31^\circ \approx \sin 30^\circ + (\cos 30^\circ)\left(\frac{\pi}{180}\right)\]<br/>\[\sin 31^\circ \approx 0.5 + \frac{\sqrt{3}}{2} \cdot \frac{\pi}{180} \approx 0.5 + 0.866 \times 0.01745 \approx 0.5 + 0.0151 = 0.5151\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Also, since \(\sin\theta\) is strictly increasing on \([0^\circ, 90^\circ]\) and \(\sin 30^\circ = 0.5\) while \(\sin 37^\circ \approx 0.6\), we have \(0.5 < \sin 31^\circ < 0.6\). Therefore, the approximate value of \(\sin 31^\circ\) is \(> 0.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(> 0.5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(> 0.6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(< 0.5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(< 0.4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q28 - Derivative of iterated exponential function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f_1(x) = e^x\), \(f_2(x) = e^{f_1(x)}\), ..., \(f_{n+1}(x) = e^{f_n(x)}\) for all \(n \ge 1\). Then for any fixed \(n\), \(\frac{d}{dx} f_n(x)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the recursively defined sequence of functions \(f_1(x) = e^x\) and \(f_{k+1}(x) = e^{f_k(x)}\) for all \(k \ge 1\), and we need \(\frac{d}{dx} f_n(x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each \(f_k(x)\) is smooth and differentiable on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the chain rule for differentiation, \(\frac{d}{dx} e^{g(x)} = e^{g(x)} g'(x)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate the first few terms to observe the pattern:<br/>- For \(n = 1\): \(\frac{d}{dx} f_1(x) = e^x = f_1(x)\).<br/>- For \(n = 2\): \(\frac{d}{dx} f_2(x) = e^{f_1(x)} \cdot \frac{d}{dx} f_1(x) = f_2(x) f_1(x)\).<br/>- For \(n = 3\): \(\frac{d}{dx} f_3(x) = e^{f_2(x)} \cdot \frac{d}{dx} f_2(x) = f_3(x) f_2(x) f_1(x)\).<br/>By mathematical induction, assuming \(\frac{d}{dx} f_k(x) = f_k(x) f_{k-1}(x) \dots f_1(x)\), we get for \(k + 1\):<br/>\[\frac{d}{dx} f_{k+1}(x) = e^{f_k(x)} \cdot \frac{d}{dx} f_k(x) = f_{k+1}(x) f_k(x) \dots f_1(x)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(f_1(x) = e^x\) is already included at the end of the product, so no extra factor of \(e^x\) appears. Therefore, \(\frac{d}{dx} f_n(x)\) is \(f_n(x) f_{n-1}(x) \dots f_1(x)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_n(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_n(x) f_{n-1}(x)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f_n(x) f_{n-1}(x) \dots f_1(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_n(x) \dots f_1(x) e^x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q29 - Domain of square root rational absolute function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The domain of definition of \(f(x) = \sqrt{\frac{1 - |x|}{2 - |x|}}\) is</p><p>Here \((a, b) \equiv \{x : a < x < b\}\) &amp; \([a, b] \equiv \{x : a \le x \le b\}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the real-valued function \(f(x) = \sqrt{\frac{1 - |x|}{2 - |x|}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(f(x)\) to be defined as a real number, the expression inside the square root must be non-negative and the denominator must be non-zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The inequality \(\frac{t - 1}{t - 2} \ge 0\) (with \(t \ne 2\)) holds when \(t \le 1\) or \(t > 2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Set \(t = |x| \ge 0\). The domain condition is:<br/>\[\frac{1 - |x|}{2 - |x|} \ge 0 \quad \text{and} \quad 2 - |x| \ne 0\]<br/>Multiplying numerator and denominator by \(-1\):<br/>\[\frac{|x| - 1}{|x| - 2} \ge 0 \quad \text{and} \quad |x| \ne 2\]<br/>This yields two cases:<br/>Case 1: \(|x| \le 1 \implies -1 \le x \le 1\), i.e., \(x \in [-1, 1]\).<br/>Case 2: \(|x| > 2 \implies x < -2 \text{ or } x > 2\), i.e., \(x \in (-\infty, -2) \cup (2, \infty)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(x = 0\): \(\sqrt{1/2}\) (defined); \(x = 1.5\): \(\sqrt{-0.5/0.5}\) (undefined); \(x = -3\): \(\sqrt{-2/-1} = \sqrt{2}\) (defined). Combining both cases, the domain is \([-1, 1] \cup (2, \infty) \cup (-\infty, -2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-\infty, -1) \cup (2, \infty)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([-1, 1] \cup (2, \infty) \cup (-\infty, -2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-\infty, 1) \cup (2, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([-1, 1] \cup (2, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q30 - Existence of root using Rolle theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : [a, b] \rightarrow \mathbb{R}\) be differentiable on \([a, b]\) &amp; \(k \in \mathbb{R}\). Let \(f(a) = 0 = f(b)\). Also let \(J(x) = f'(x) + k f(x)\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's Theorem states that if a function \(g : [a, b] \to \mathbb{R}\) is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(g(a) = g(b)\), then there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\).</p><p><strong>Step 2: Evaluation</strong><br/>Define the auxiliary function \(g(x) = e^{kx} f(x)\) on \([a, b]\). Since \(f\) is differentiable on \([a, b]\) and \(e^{kx}\) is differentiable everywhere, \(g\) is continuous on \([a, b]\) and differentiable on \((a, b)\).</p><p><strong>Step 3: Application</strong><br/>Evaluate \(g\) at the endpoints:<br/>\[g(a) = e^{ka} f(a) = 0, \quad g(b) = e^{kb} f(b) = 0\]<br/>Since \(g(a) = g(b) = 0\), by Rolle's Theorem there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\). Differentiating \(g(x)\) gives:<br/>\[g'(x) = e^{kx} f'(x) + k e^{kx} f(x) = e^{kx}\left(f'(x) + k f(x)\right) = e^{kx} J(x)\]<br/>At \(x = c\), \(e^{kc} J(c) = 0\). Since \(e^{kc} > 0\) for all \(k, c \in \mathbb{R}\), it follows that \(J(c) = 0\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(J(x) = 0\) has at least one root in \((a, b)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(J(x) > 0\) for all \(x \in [a, b]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(J(x) < 0\) for all \(x \in [a, b]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(J(x) = 0\) has at least one root in \((a, b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(J(x) = 0\) through \((a, b)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q31 - Limit evaluation using derivative definition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = 3x^{10} - 7x^8 + 5x^6 - 21x^3 + 3x^2 - 7\). Then \(\lim_{h \rightarrow 0} \frac{f(1 - h) - f(1)}{h^3 + 3h}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial \(f(x) = 3x^{10} - 7x^8 + 5x^6 - 21x^3 + 3x^2 - 7\) and need to evaluate \(\lim_{h \to 0} \frac{f(1 - h) - f(1)}{h^3 + 3h}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is a polynomial, it is differentiable everywhere, so \(f'(1)\) exists.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By definition of the derivative:<br/>\[\lim_{h \to 0} \frac{f(1 - h) - f(1)}{-h} = f'(1)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the limit by factoring \(h\) from the denominator:<br/>\[\lim_{h \to 0} \frac{f(1 - h) - f(1)}{h(h^2 + 3)} = \lim_{h \to 0} \left(\frac{f(1 - h) - f(1)}{-h}\right) \cdot \left(\frac{-1}{h^2 + 3}\right) = f'(1) \cdot \left(-\frac{1}{3}\right) = -\frac{f'(1)}{3}\]<br/>Differentiate \(f(x)\):<br/>\[f'(x) = 30x^9 - 56x^7 + 30x^5 - 63x^2 + 6x\]<br/>Evaluate at \(x = 1\):<br/>\[f'(1) = 30 - 56 + 30 - 63 + 6 = 66 - 119 = -53\]<br/>Substitute \(f'(1) = -53\):<br/>\[\lim_{h \to 0} \frac{f(1 - h) - f(1)}{h^3 + 3h} = -\frac{-53}{3} = \frac{53}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Applying L'Hôpital's rule directly gives \(\lim_{h \to 0} \frac{-f'(1 - h)}{3h^2 + 3} = \frac{-f'(1)}{3} = \frac{53}{3}\). Therefore, the limit is \(\frac{53}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is \(\frac{50}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is \(\frac{53}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is \(\frac{22}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:limits-and-continuity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q32 - Existence of point where derivative equals function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : [a, b] \rightarrow \mathbb{R}\) be such that \(f\) is differentiable in \((a, b)\), \(f\) is continuous at \(x = a\) &amp; \(x = b\) and moreover \(f(a) = 0 = f(b)\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By Rolle's Theorem, if a function \(g\) is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(g(a) = g(b)\), then there exists at least one \(c \in (a, b)\) with \(g'(c) = 0\).</p><p><strong>Step 2: Evaluation</strong><br/>Consider the auxiliary function \(g(x) = e^{-x} f(x)\) on \([a, b]\). Since \(f\) is continuous at \(a\) and \(b\) and differentiable on \((a, b)\), \(f\) is continuous on \([a, b]\), and hence \(g\) is continuous on \([a, b]\) and differentiable on \((a, b)\).</p><p><strong>Step 3: Application</strong><br/>At the endpoints, \(g(a) = e^{-a} f(a) = 0\) and \(g(b) = e^{-b} f(b) = 0\). By Rolle's Theorem, there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\). Differentiating \(g(x)\):<br/>\[g'(x) = e^{-x} f'(x) - e^{-x} f(x) = e^{-x}\left(f'(x) - f(x)\right)\]<br/>At \(x = c\), \(e^{-c}\left(f'(c) - f(c)\right) = 0\). Since \(e^{-c} > 0\), we obtain \(f'(c) = f(c)\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, there exists at least one point \(c\) in \((a, b)\) such that \(f'(c) = f(c)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there exists at least one point \(c\) in \((a, b)\) such that \(f'(c) = f(c)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(x) = f(x)\) does not hold at any point in \((a, b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at every point of \((a, b)\), \(f'(x) > f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at every point of \((a, b)\), \(f'(x) < f(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q33 - Zero of second derivative via Rolle theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be a twice continuously differentiable function such that \(f(0) = f(1) = f'(0) = 0\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Repeated application of Rolle's Theorem connects zeros of a function to zeros of its higher derivatives.</p><p><strong>Step 2: Evaluation</strong><br/>Since \(f\) is twice continuously differentiable on \(\mathbb{R}\), both \(f\) and \(f'\) are continuous and differentiable everywhere on \(\mathbb{R}\).</p><p><strong>Step 3: Application</strong><br/>1. On the interval \([0, 1]\), \(f(0) = f(1) = 0\). By Rolle's Theorem, there exists \(c_1 \in (0, 1)\) such that \(f'(c_1) = 0\).<br/>2. Now we have \(f'(0) = 0\) and \(f'(c_1) = 0\) with \(c_1 > 0\). Applying Rolle's Theorem to \(f'\) on the interval \([0, c_1]\), there exists \(c \in (0, c_1) \subset \mathbb{R}\) such that \(f''(c) = 0\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f''(c) = 0\) for some \(c \in \mathbb{R}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f''(0) = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f''(c) = 0\) for some \(c \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(c \ne 0\), then \(f''(c) \ne 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(x) > 0\) for all \(x \ne 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q34 - Indefinite integral with exponential sine factor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\int e^{\sin x} \left[ \frac{x \cos^3 x - \sin x}{\cos^2 x} \right] dx = e^{\sin x} \cdot f(x) + c\), where \(c\) is constant of integration, then \(f(x) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\int e^{\sin x} \left[ \frac{x \cos^3 x - \sin x}{\cos^2 x} \right] dx = e^{\sin x} \cdot f(x) + c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We work on an interval where \(\cos x \ne 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating the right-hand side gives \(\frac{d}{dx}\left(e^{\sin x} f(x)\right) = e^{\sin x}\left(f'(x) + f(x)\cos x\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the bracketed integrand:<br/>\[\frac{x \cos^3 x - \sin x}{\cos^2 x} = x \cos x - \frac{\sin x}{\cos^2 x} = x \cos x - \sec x \tan x\]<br/>Rewrite this by adding and subtracting \(1\):<br/>\[x \cos x - \sec x \tan x = (1 - \sec x \tan x) + (x - \sec x)\cos x\]<br/>Notice that \(\frac{d}{dx}(x - \sec x) = 1 - \sec x \tan x\). Thus, setting \(f(x) = x - \sec x\), we have:<br/>\[f'(x) + f(x)\cos x = (1 - \sec x \tan x) + (x - \sec x)\cos x = x \cos x - \sec x \tan x\]<br/>Hence:<br/>\[\int e^{\sin x} (x \cos x - \sec x \tan x) \, dx = e^{\sin x} (x - \sec x) + c\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(e^{\sin x}(x - \sec x)\) gives \(e^{\sin x}[\cos x(x - \sec x) + 1 - \sec x \tan x] = e^{\sin x}[x \cos x - \sec x \tan x]\), matching the integrand. Therefore, \(f(x) = x - \sec x\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sec x - x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x - \sec x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\tan x - x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x - \tan x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q35 - Finding function from logarithmic integral relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\int f(x) \sin x \cos x \, dx = \frac{1}{2(b^2 - a^2)} \log f(x) + c\), where \(c\) is the constant of integration, then \(f(x) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\int f(x) \sin x \cos x \, dx = \frac{1}{2(b^2 - a^2)} \log f(x) + c\), where \(b^2 \ne a^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(f(x) > 0\) and differentiable on the domain considered, and take the constant of integration upon solving the differential equation to be zero to match the standard form.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating both sides of an indefinite integral equation eliminates the integral sign and constant \(c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate both sides with respect to \(x\):<br/>\[f(x) \sin x \cos x = \frac{1}{2(b^2 - a^2)} \cdot \frac{f'(x)}{f(x)}\]<br/>Using \(\sin 2x = 2\sin x \cos x\), rewrite \(\sin x \cos x = \frac{\sin 2x}{2}\):<br/>\[f(x) \frac{\sin 2x}{2} = \frac{1}{2(b^2 - a^2)} \frac{f'(x)}{f(x)}\]<br/>Multiply by \(2(b^2 - a^2)\) and divide by \(f(x)\):<br/>\[\frac{f'(x)}{[f(x)]^2} = (b^2 - a^2)\sin 2x\]<br/>Integrate both sides with respect to \(x\):<br/>\[-\frac{1}{f(x)} = -\frac{b^2 - a^2}{2}\cos 2x \implies f(x) = \frac{2}{(b^2 - a^2)\cos 2x}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(f(x) = \frac{2}{(b^2 - a^2)\cos 2x}\) into \(\int f(x)\sin x \cos x \, dx\) gives \(\frac{1}{b^2 - a^2}\int \tan 2x \, dx = \frac{1}{2(b^2 - a^2)}\log\left(\frac{1}{\cos 2x}\right) + c_1 = \frac{1}{2(b^2 - a^2)}\log f(x) + c\). Therefore, \(f(x) = \frac{2}{(b^2 - a^2)\cos 2x}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{(b^2 - a^2) \sin 2x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{ab \sin 2x}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{(b^2 - a^2) \cos 2x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{ab \cos 2x}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q36 - Difference of two definite integrals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(M = \int_0^{\pi/2} \frac{\cos x}{x + 2} \, dx\), \(N = \int_0^{\pi/4} \frac{\sin x \cos x}{(x + 1)^2} \, dx\), then the value of \(M - N\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(M = \int_0^{\pi/2} \frac{\cos x}{x + 2} \, dx\) and \(N = \int_0^{\pi/4} \frac{\sin x \cos x}{(x + 1)^2} \, dx\), and we need \(M - N\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both integrands are continuous on their respective closed intervals, so the integrals are well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Double-angle identity: \(\sin 2x = 2\sin x \cos x\).<br/>2. Integration by parts: \(\int u \, dv = uv - \int v \, du\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, simplify \(N\) using \(\sin x \cos x = \frac{\sin 2x}{2}\) and the substitution \(t = 2x\) (so \(dx = \frac{dt}{2}\), with limits \(0\) to \(\frac{\pi}{2}\)):<br/>\[N = \int_0^{\pi/4} \frac{\frac{1}{2}\sin 2x}{(x + 1)^2} \, dx = \int_0^{\pi/2} \frac{\frac{1}{2}\sin t}{\left(\frac{t}{2} + 1\right)^2} \cdot \frac{dt}{2} = \int_0^{\pi/2} \frac{\sin t}{(t + 2)^2} \, dt\]<br/>Next, integrate \(M\) by parts with \(u = \frac{1}{x + 2}\) and \(dv = \cos x \, dx\) (so \(du = -\frac{1}{(x + 2)^2} \, dx\) and \(v = \sin x\)):<br/>\[M = \left[\frac{\sin x}{x + 2}\right]_0^{\pi/2} - \int_0^{\pi/2} \sin x \left(-\frac{1}{(x + 2)^2}\right) dx\]<br/>\[M = \frac{\sin(\pi/2)}{\frac{\pi}{2} + 2} - 0 + \int_0^{\pi/2} \frac{\sin x}{(x + 2)^2} \, dx = \frac{2}{\pi + 4} + N\]<br/>Subtracting \(N\) from both sides:<br/>\[M - N = \frac{2}{\pi + 4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(M > 0\) and \(N > 0\) with \(\frac{2}{\pi + 4} > 0\), the sign is consistent. Therefore, the value of \(M - N\) is \(\frac{2}{\pi + 4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{\pi - 4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{\pi + 4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_MCQ_Q37 - Definite integral of inverse tangent over x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the integral \(I = \int_{1/2014}^{2014} \frac{\tan^{-1} x}{x} \, dx\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral \(I = \int_{1/2014}^{2014} \frac{\tan^{-1} x}{x} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\log\) denotes the natural logarithm, and \(x > 0\) on the interval \(\left[\frac{1}{2014}, 2014\right]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x > 0\), \(\tan^{-1}\left(\frac{1}{x}\right) = \cot^{-1} x\) and \(\tan^{-1} x + \cot^{-1} x = \frac{\pi}{2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = \frac{1}{t}\), so \(dx = -\frac{1}{t^2} \, dt\) and \(\frac{dx}{x} = -\frac{dt}{t}\). When \(x = \frac{1}{2014}\), \(t = 2014\); when \(x = 2014\), \(t = \frac{1}{2014}\):<br/>\[I = \int_{2014}^{1/2014} \tan^{-1}\left(\frac{1}{t}\right)\left(-\frac{dt}{t}\right) = \int_{1/2014}^{2014} \frac{\cot^{-1} t}{t} \, dt = \int_{1/2014}^{2014} \frac{\cot^{-1} x}{x} \, dx\]<br/>Add the original integral and the transformed integral:<br/>\[2I = \int_{1/2014}^{2014} \frac{\tan^{-1} x + \cot^{-1} x}{x} \, dx = \int_{1/2014}^{2014} \frac{\pi / 2}{x} \, dx\]<br/>Evaluate the resulting integral:<br/>\[2I = \frac{\pi}{2} \left[\log x\right]_{1/2014}^{2014} = \frac{\pi}{2} \left(\log 2014 - \log\left(\frac{1}{2014}\right)\right) = \frac{\pi}{2} (2 \log 2014) = \pi \log 2014\]<br/>Dividing by \(2\):<br/>\[I = \frac{\pi}{2} \log 2014\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand \(\frac{\tan^{-1} x}{x}\) is positive on \(\left[\frac{1}{2014}, 2014\right]\), \(I > 0\), which matches \(\frac{\pi}{2} \log 2014 > 0\). Therefore, the value of the integral is \(\frac{\pi}{2} \log 2014\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4} \log 2014\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2} \log 2014\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi \log 2014\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log 2014\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

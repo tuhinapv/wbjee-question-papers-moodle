@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q53 - Angle subtended by tangent segment at focus of ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the curve \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\). The portion of the tangent at any point of the curve intercepted between the point of contact and the directrix subtends at the corresponding focus an angle of</p><hr/><p>\(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) বক্ররেখাটি বিবেচনা কর। ঐ বক্ররেখার উপরিস্থ যেকোনো বিন্দুতে অঙ্কিত স্পর্শকের স্পর্শবিন্দু ও নিয়ামকের মধ্যবর্তী ছেদিতাংশ সংশ্লিষ্ট নাভিতে যে কোণ উৎপন্ন করে সেটি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\). Consider any point \(P\) on the ellipse, the tangent at \(P\) meeting the corresponding directrix at \(T\), and the corresponding focus \(S\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Without loss of generality, let \(a &gt; b &gt; 0\) with eccentricity \(e = \sqrt{1 - \frac{b^2}{a^2}}\), so \(b^2 = a^2(1 - e^2)\). Take \(P(a\cos\theta, b\sin\theta)\) (\(\sin\theta \neq 0\)), the corresponding focus \(S(ae, 0)\), and the corresponding directrix \(x = \frac{a}{e}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The tangent at \(P(a\cos\theta, b\sin\theta)\) is \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\). Two lines with slopes \(m_1\) and \(m_2\) are perpendicular if \(m_1 m_2 = -1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = \frac{a}{e}\) into the tangent equation to find \(T\left(\frac{a}{e}, y_T\right)\):<br/>\(\frac{\cos\theta}{e} + \frac{y_T\sin\theta}{b} = 1 \implies y_T = \frac{b(e - \cos\theta)}{e\sin\theta}\).<br/>Now compute the slopes of \(SP\) and \(ST\):<br/>\(m_{SP} = \frac{b\sin\theta - 0}{a\cos\theta - ae} = \frac{b\sin\theta}{a(\cos\theta - e)}\).<br/>\(m_{ST} = \frac{y_T - 0}{\frac{a}{e} - ae} = \frac{\frac{b(e - \cos\theta)}{e\sin\theta}}{\frac{a(1 - e^2)}{e}} = \frac{b(e - \cos\theta)}{a(1 - e^2)\sin\theta}\).<br/>Multiplying the two slopes:<br/>\(m_{SP} \cdot m_{ST} = \frac{b^2 \sin\theta (e - \cos\theta)}{a^2 (\cos\theta - e)(1 - e^2)\sin\theta} = -\frac{b^2}{a^2(1 - e^2)} = -\frac{a^2(1 - e^2)}{a^2(1 - e^2)} = -1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(m_{SP} \cdot m_{ST} = -1\), \(SP \perp ST\), meaning \(\angle PST = \frac{\pi}{2}\). (At the vertices \(\sin\theta = 0\), the tangent is parallel to the directrix, so this property holds for every point where the tangent meets the directrix.) Hence, the angle subtended is \(\frac{\pi}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) উপবৃত্তের যেকোনো বিন্দু \(P\)-তে অঙ্কিত স্পর্শকটি সংশ্লিষ্ট নিয়ামককে \(T\) বিন্দুতে ছেদ করে এবং \(S\) হলো সংশ্লিষ্ট নাভি।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(a &gt; b &gt; 0\), উৎকেন্দ্রতা \(e\) (\(b^2 = a^2(1 - e^2)\)), \(P(a\cos\theta, b\sin\theta)\), নাভি \(S(ae, 0)\) এবং নিয়ামক \(x = \frac{a}{e}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(P\)-তে স্পর্শকের সমীকরণ \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\)। দুটি সরলরেখার নতির গুণফল \(-1\) হলে তারা পরস্পর লম্ব হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = \frac{a}{e}\) বসালে \(y_T = \frac{b(e - \cos\theta)}{e\sin\theta}\) পাওয়া যায়।<br/>\(SP\)-এর নতি \(m_{SP} = \frac{b\sin\theta}{a(\cos\theta - e)}\) এবং \(ST\)-এর নতি \(m_{ST} = \frac{b(e - \cos\theta)}{a(1 - e^2)\sin\theta}\)।<br/>অতএব, \(m_{SP} \cdot m_{ST} = -\frac{b^2}{a^2(1 - e^2)} = -1\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>অতএব \(SP \perp ST\), অর্থাৎ উৎপন্ন কোণটি হলো \(\frac{\pi}{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q54 - Locus of intersection of AQ and BP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A line cuts the x-axis at \(A(7, 0)\) and the y-axis at \(B(0, -5)\). A variable line \(PQ\) is drawn perpendicular to \(AB\) cutting the x-axis at \(P(a, 0)\) and the y-axis at \(Q(0, b)\). If \(AQ\) and \(BP\) intersect at \(R\), the locus of \(R\) is</p><hr/><p>একটি সরলরেখা x-অক্ষকে \(A(7, 0)\) বিন্দুতে ও y-অক্ষকে \(B(0, -5)\) বিন্দুতে ছেদ করে। AB-এর উপর লম্ব সঞ্চরণশীল সরলরেখা PQ, x-অক্ষকে \(P(a, 0)\) বিন্দুতে ও y-অক্ষকে \(Q(0, b)\) বিন্দুতে ছেদ করে। যদি AQ ও BP পরস্পরকে R বিন্দুতে ছেদ করে, তবে R-এর সঞ্চরণপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = (7, 0)\), \(B = (0, -5)\), \(P = (a, 0)\), \(Q = (0, b)\), with \(PQ \perp AB\). Lines \(AQ\) and \(BP\) intersect at \(R(h, k)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a \neq 0\) and \(b \neq 0\) so \(PQ\) meets both axes at points distinct from the origin.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Two lines with slopes \(m_1\) and \(m_2\) are perpendicular if \(m_1 m_2 = -1\). The intercept form of a line through \((p, 0)\) and \((0, q)\) is \(\frac{x}{p} + \frac{y}{q} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Slope of \(AB\): \(m_{AB} = \frac{-5 - 0}{0 - 7} = \frac{5}{7}\).<br/>Slope of \(PQ\): \(m_{PQ} = \frac{b - 0}{0 - a} = -\frac{b}{a}\).<br/>Since \(PQ \perp AB\): \(\left(-\frac{b}{a}\right)\left(\frac{5}{7}\right) = -1 \implies \frac{b}{a} = \frac{7}{5}\).<br/>Since \(R(h, k)\) lies on \(AQ\) (\(\frac{x}{7} + \frac{y}{b} = 1\)):<br/>\(\frac{h}{7} + \frac{k}{b} = 1 \implies \frac{k}{b} = \frac{7 - h}{7} \implies b = \frac{7k}{7 - h}\).<br/>Since \(R(h, k)\) lies on \(BP\) (\(\frac{x}{a} + \frac{y}{-5} = 1\)):<br/>\(\frac{h}{a} - \frac{k}{5} = 1 \implies \frac{h}{a} = \frac{5 + k}{5} \implies a = \frac{5h}{5 + k}\).<br/>Substituting \(a\) and \(b\) into \(\frac{b}{a} = \frac{7}{5}\):<br/>\(\frac{7k / (7 - h)}{5h / (5 + k)} = \frac{7}{5} \implies \frac{k(5 + k)}{h(7 - h)} = 1 \implies 5k + k^2 = 7h - h^2 \implies h^2 + k^2 - 7h + 5k = 0\).<br/>Replacing \((h, k)\) with \((x, y)\) gives \(x^2 + y^2 - 7x + 5y = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(AB\) is a diameter of the circle \(x(x - 7) + y(y + 5) = 0 \iff x^2 + y^2 - 7x + 5y = 0\), which passes through \(O(0,0)\), \(A(7,0)\), and \(B(0,-5)\). Thus, the locus of \(R\) is \(x^2 + y^2 - 7x + 5y = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(A(7, 0)\), \(B(0, -5)\), \(P(a, 0)\) এবং \(Q(0, b)\) বিন্দুগুলি প্রদত্ত এবং \(PQ \perp AB\)। \(AQ\) ও \(BP\) সরলরেখাদ্বয়ের ছেদবিন্দু \(R(h, k)\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(a, b \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(PQ \perp AB\) হওয়ায় \(m_{AB} \cdot m_{PQ} = -1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(m_{AB} = \frac{5}{7}\) এবং \(m_{PQ} = -\frac{b}{a}\), সুতরাং \(\frac{b}{a} = \frac{7}{5}\)।<br/>\(R(h, k)\) বিন্দু \(AQ\) (\(\frac{x}{7} + \frac{y}{b} = 1\)) ও \(BP\) (\(\frac{x}{a} - \frac{y}{5} = 1\)) উভয়ের ওপর অবস্থিত:<br/>\(b = \frac{7k}{7 - h}\) এবং \(a = \frac{5h}{5 + k}\)।<br/>\(\frac{b}{a} = \frac{7}{5}\) সমীকরণে বসিয়ে পাই:<br/>\(\frac{k(5 + k)}{h(7 - h)} = 1 \implies h^2 + k^2 - 7h + 5k = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(R\)-এর সঞ্চরণপথ হলো \(x^2 + y^2 - 7x + 5y = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 7x + 5y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 + 7x - 5y = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 7x + 5y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 7x - 5y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q55 - Limit of telescoping sum of definite integrals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(0 &lt; \alpha &lt; \beta &lt; 1\). Then \(\lim_{n \rightarrow \infty} \sum_{k=1}^n \int_{1/(k+\beta)}^{1/(k+\alpha)} \frac{dx}{1+x}\) is</p><hr/><p>মনে কর \(0 &lt; \alpha &lt; \beta &lt; 1\), সেক্ষেত্রে \(\lim_{n \rightarrow \infty} \sum_{k=1}^n \int_{1/(k+\beta)}^{1/(k+\alpha)} \frac{dx}{1+x}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 &lt; \alpha &lt; \beta &lt; 1\) and must evaluate \(L = \lim_{n \to \infty} \sum_{k=1}^n \int_{1/(k+\beta)}^{1/(k+\alpha)} \frac{dx}{1+x}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For every \(k \ge 1\), \(0 &lt; \frac{1}{k+\beta} &lt; \frac{1}{k+\alpha}\), so \(1 + x &gt; 1 &gt; 0\) on the interval of integration.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\int \frac{dx}{1+x} = \log_e(1 + x) + C\), and a telescoping sum \(\sum_{k=1}^n [F(k+1) - F(k)] = F(n+1) - F(1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the integral for each \(k\):<br/>\(\int_{1/(k+\beta)}^{1/(k+\alpha)} \frac{dx}{1+x} = \left[\log_e(1 + x)\right]_{1/(k+\beta)}^{1/(k+\alpha)} = \log_e\left(1 + \frac{1}{k+\alpha}\right) - \log_e\left(1 + \frac{1}{k+\beta}\right)\)<br/>\(= \log_e\left(\frac{k + \alpha + 1}{k + \alpha}\right) - \log_e\left(\frac{k + \beta + 1}{k + \beta}\right)\)<br/>\(= \left[\log_e(k + \alpha + 1) - \log_e(k + \alpha)\right] - \left[\log_e(k + \beta + 1) - \log_e(k + \beta)\right]\).<br/>Summing from \(k = 1\) to \(n\) (telescoping sums):<br/>\(\sum_{k=1}^n \int_{1/(k+\beta)}^{1/(k+\alpha)} \frac{dx}{1+x} = \left[\log_e(n + \alpha + 1) - \log_e(1 + \alpha)\right] - \left[\log_e(n + \beta + 1) - \log_e(1 + \beta)\right]\)<br/>\(= \log_e\left(\frac{n + \alpha + 1}{n + \beta + 1}\right) + \log_e\left(\frac{1 + \beta}{1 + \alpha}\right)\).<br/>Taking the limit as \(n \to \infty\):<br/>Since \(\lim_{n \to \infty} \frac{n + \alpha + 1}{n + \beta + 1} = 1\), we get \(\log_e(1) + \log_e\left(\frac{1 + \beta}{1 + \alpha}\right) = \log_e\frac{1 + \beta}{1 + \alpha}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\beta &gt; \alpha\), \(\frac{1+\beta}{1+\alpha} &gt; 1\), so \(\log_e\frac{1+\beta}{1+\alpha} &gt; 0\), consistent with integrating a positive function over \([1/(k+\beta), 1/(k+\alpha)]\). Thus, the limit is \(\log_e\frac{1 + \beta}{1 + \alpha}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(0 &lt; \alpha &lt; \beta &lt; 1\) দেওয়া আছে। \(L = \lim_{n \to \infty} \sum_{k=1}^n \int_{1/(k+\beta)}^{1/(k+\alpha)} \frac{dx}{1+x}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>প্রতিটি \(k \ge 1\)-এর জন্য \(1 + x &gt; 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(\int \frac{dx}{1+x} = \log_e(1 + x) + C\) এবং টেলিস্কোপিং ধারা।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\int_{1/(k+\beta)}^{1/(k+\alpha)} \frac{dx}{1+x} = \log_e\left(\frac{k + \alpha + 1}{k + \alpha}\right) - \log_e\left(\frac{k + \beta + 1}{k + \beta}\right)\)।<br/>\(k = 1\) থেকে \(n\) পর্যন্ত যোগ করে পাই:<br/>\(\sum_{k=1}^n = \log_e\left(\frac{n + \alpha + 1}{n + \beta + 1}\right) + \log_e\left(\frac{1 + \beta}{1 + \alpha}\right)\)।<br/>\(n \to \infty\) সীমায় \(\frac{n + \alpha + 1}{n + \beta + 1} \to 1\), ফলে সীমার মান হয় \(\log_e\frac{1 + \beta}{1 + \alpha}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>নির্ণেয় মান হলো \(\log_e\frac{1 + \beta}{1 + \alpha}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log_e \frac{\beta}{\alpha}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\log_e \frac{1+\beta}{1+\alpha}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log_e \frac{1+\alpha}{1+\beta}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\infty\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q56 - Limit of difference of reciprocals at 1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{x \rightarrow 1} \left( \frac{1}{\ln x} - \frac{1}{(x-1)} \right)\)</p><hr/><p>\(\lim_{x \rightarrow 1} \left( \frac{1}{\ln x} - \frac{1}{(x-1)} \right)\) এর</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(L = \lim_{x \to 1} \left(\frac{1}{\ln x} - \frac{1}{x - 1}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 1\), both \(\frac{1}{\ln x}\) and \(\frac{1}{x - 1}\) diverge, giving the indeterminate form \(\infty - \infty\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Combining the two fractions converts \(\infty - \infty\) into \(\frac{0}{0}\), allowing the application of L'Hôpital's rule.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\(L = \lim_{x \to 1} \frac{x - 1 - \ln x}{(x - 1)\ln x}\) (form \(\frac{0}{0}\)).<br/>Applying L'Hôpital's rule once:<br/>\(L = \lim_{x \to 1} \frac{1 - \frac{1}{x}}{\ln x + \frac{x - 1}{x}} = \lim_{x \to 1} \frac{x - 1}{x\ln x + x - 1}\) (still \(\frac{0}{0}\)).<br/>Applying L'Hôpital's rule a second time:<br/>\(L = \lim_{x \to 1} \frac{1}{\ln x + 1 + 1} = \frac{1}{0 + 2} = \frac{1}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, substituting \(x = 1 + h\) with \(h \to 0\): \(\frac{h - (h - h^2/2 + \dots)}{h(h - h^2/2 + \dots)} = \frac{h^2/2 + \dots}{h^2 + \dots} \to \frac{1}{2}\). Thus, the limit is \(\frac{1}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(L = \lim_{x \to 1} \left(\frac{1}{\ln x} - \frac{1}{x - 1}\right)\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(x \to 1\) হলে রাশিটি \(\infty - \infty\) অনির্ণেয় আকারের হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>ভগ্নাংশ দুটি যোগ করে \(\frac{0}{0}\) আকারে এনে ল'হপিটাল নিয়ম প্রয়োগ করি।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(L = \lim_{x \to 1} \frac{x - 1 - \ln x}{(x - 1)\ln x}\)।<br/>প্রথমবার ল'হপিটাল নিয়ম প্রয়োগ করে পাই:<br/>\(L = \lim_{x \to 1} \frac{1 - \frac{1}{x}}{\ln x + \frac{x - 1}{x}} = \lim_{x \to 1} \frac{x - 1}{x\ln x + x - 1}\)।<br/>দ্বিতীয়বার ল'হপিটাল নিয়ম প্রয়োগ করে পাই:<br/>\(L = \lim_{x \to 1} \frac{1}{\ln x + 2} = \frac{1}{2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>নির্ণেয় সীমার মান \(\frac{1}{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Does not exist.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q57 - Differential equation satisfied by reciprocal function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y = \frac{1}{1+x+\ln x}\). Then</p><hr/><p>মনে কর \(y = \frac{1}{1+x+\ln x}\) । সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(y = \frac{1}{1 + x + \ln x}\) (for \(x &gt; 0\) and \(1 + x + \ln x \neq 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the reciprocal \(\frac{1}{y} = 1 + x + \ln x\) before differentiating.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{d}{dx}\left(\frac{1}{y}\right) = -\frac{1}{y^2}\frac{dy}{dx}\) and \(\frac{d}{dx}(\ln x) = \frac{1}{x}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(\frac{1}{y} = 1 + x + \ln x\) with respect to \(x\):<br/>\(-\frac{1}{y^2}\frac{dy}{dx} = 1 + \frac{1}{x} = \frac{x + 1}{x}\).<br/>From \(\frac{1}{y} = 1 + x + \ln x\), we have \(x + 1 = \frac{1}{y} - \ln x\).<br/>Substituting this expression for \(x + 1\):<br/>\(-\frac{1}{y^2}\frac{dy}{dx} = \frac{\frac{1}{y} - \ln x}{x}\)<br/>\(\implies x\frac{dy}{dx} = -y^2\left(\frac{1}{y} - \ln x\right) = -y + y^2\ln x = y(y\ln x - 1)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 1\), \(y = \frac{1}{2}\) and \(\frac{dy}{dx} = -\frac{1 + 1}{4} = -\frac{1}{2}\), while \(y(y\ln 1 - 1) = \frac{1}{2}(0 - 1) = -\frac{1}{2}\), confirming \(x\frac{dy}{dx} = y(y\ln x - 1)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>দেওয়া আছে \(y = \frac{1}{1 + x + \ln x}\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>অবকলনের সুবিধার্থে \(\frac{1}{y} = 1 + x + \ln x\) লিখি।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(\frac{d}{dx}\left(\frac{1}{y}\right) = -\frac{1}{y^2}\frac{dy}{dx}\) এবং \(\frac{d}{dx}(\ln x) = \frac{1}{x}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(-\frac{1}{y^2}\frac{dy}{dx} = 1 + \frac{1}{x} = \frac{x + 1}{x}\)।<br/>যেহেতু \(x + 1 = \frac{1}{y} - \ln x\), তাই:<br/>\(-\frac{1}{y^2}\frac{dy}{dx} = \frac{\frac{1}{y} - \ln x}{x} \implies x\frac{dy}{dx} = y(y\ln x - 1)\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সুতরাং, \(x\frac{dy}{dx} = y(y\ln x - 1)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x \frac{dy}{dx} + y = x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x \frac{dy}{dx} = y(y \ln x - 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 \frac{dy}{dx} = y^2 + 1 - x^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x \left(\frac{dy}{dx}\right)^2 = y - x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q58 - Tangent to exponential curve at y-intercept</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the curve \(y = be^{-x/a}\) where \(a\) and \(b\) are non-zero real numbers. Then</p><hr/><p>বক্ররেখা \(y = be^{-x/a}\) বিবেচনা কর, যেখানে \(a\) ও \(b\) অ-শূন্য বাস্তব সংখ্যা। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the curve \(y = be^{-x/a}\) where \(a \neq 0\) and \(b \neq 0\) are real numbers.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The curve crosses the \(y\)-axis where \(x = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The tangent line to \(y = f(x)\) at \((x_0, y_0)\) is given by \(y - y_0 = f'(x_0)(x - x_0)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(x = 0\): \(y = be^0 = b\), so the curve crosses the \(y\)-axis at \((0, b)\).<br/>Differentiating \(y = be^{-x/a}\) with respect to \(x\):<br/>\(\frac{dy}{dx} = -\frac{b}{a}e^{-x/a}\).<br/>At \((0, b)\), the slope of the tangent is:<br/>\(m = \left.\frac{dy}{dx}\right|_{x=0} = -\frac{b}{a}\).<br/>The equation of the tangent at \((0, b)\) is:<br/>\(y - b = -\frac{b}{a}(x - 0) \implies \frac{y}{b} - 1 = -\frac{x}{a} \implies \frac{x}{a} + \frac{y}{b} = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \((0, 0)\), \((a, 0)\), and \((2a, 0)\) do not even lie on the curve \(y = be^{-x/a}\) since \(be^{-x/a} \neq 0\). Thus, \(\frac{x}{a} + \frac{y}{b} = 1\) is tangent to the curve where the curve crosses the axis of \(y\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>প্রদত্ত বক্ররেখা \(y = be^{-x/a}\), যেখানে \(a, b \neq 0\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>বক্ররেখাটি \(y\)-অক্ষকে \(x = 0\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\((x_0, y_0)\) বিন্দুতে স্পর্শকের সমীকরণ \(y - y_0 = \left(\frac{dy}{dx}\right)_{(x_0, y_0)}(x - x_0)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 0\) হলে \(y = b\), অর্থাৎ ছেদবিন্দুটি \((0, b)\)।<br/>\(\frac{dy}{dx} = -\frac{b}{a}e^{-x/a}\), এবং \((0, b)\) বিন্দুতে নতি \(m = -\frac{b}{a}\)।<br/>স্পর্শকের সমীকরণ: \(y - b = -\frac{b}{a}x \implies \frac{x}{a} + \frac{y}{b} = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সুতরাং \(\frac{x}{a} + \frac{y}{b} = 1\), বক্ররেখা যে বিন্দুতে \(y\)-অক্ষকে ছেদ করে সেই বিন্দুতে স্পর্শক।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x}{a} + \frac{y}{b} = 1\) is tangent to the curve at \((0, 0)\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{x}{a} + \frac{y}{b} = 1\) is tangent to the curve where the curve crosses the axis of \(y\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x}{a} + \frac{y}{b} = 1\) is tangent to the curve at \((a, 0)\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x}{a} + \frac{y}{b} = 1\) is tangent to the curve at \((2a, 0)\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q59 - Area of circular segment in first quadrant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region \(\{(x, y) : x^2 + y^2 \leq 1 \leq x + y\}\) is</p><hr/><p>\(\{(x, y) : x^2 + y^2 \leq 1 \leq x + y\}\) অঞ্চলের ক্ষেত্রফল হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the area of the region \(R = \{(x, y) : x^2 + y^2 \le 1 \text{ and } x + y \ge 1\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x^2 + y^2 \le 1\) is the unit disk centred at \((0, 0)\) of radius \(1\), and \(x + y \ge 1\) is the half-plane on or above the line \(x + y = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The line \(x + y = 1\) intersects the unit circle \(x^2 + y^2 = 1\) at \((1, 0)\) and \((0, 1)\), cutting off a circular segment in the first quadrant. Area of a quarter circle of radius \(r\) is \(\frac{\pi r^2}{4}\), and area of a right triangle with legs \(a, b\) is \(\frac{1}{2}ab\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The region \(R\) is the portion of the first-quadrant quarter-circle lying above the line segment joining \((1, 0)\) and \((0, 1)\).<br/>Area of the quarter-circle \(= \frac{\pi(1)^2}{4} = \frac{\pi}{4}\).<br/>Area of the right triangle with vertices \((0, 0)\), \((1, 0)\), and \((0, 1)\) \(= \frac{1}{2} \times 1 \times 1 = \frac{1}{2}\).<br/>Therefore, the area of \(R\) is:<br/>\(\text{Area} = \frac{\pi}{4} - \frac{1}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(\frac{\pi}{4} - \frac{1}{2} \approx 0.7854 - 0.5 = 0.2854 &gt; 0\). Thus, the area is \(\frac{\pi}{4} - \frac{1}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(R = \{(x, y) : x^2 + y^2 \le 1 \text{ এবং } x + y \ge 1\}\) অঞ্চলের ক্ষেত্রফল নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>\(x^2 + y^2 \le 1\) হলো \((0, 0)\) কেন্দ্র ও \(1\) একক ব্যাসার্ধবিশিষ্ট বৃত্তাকার চাকতি এবং \(x + y = 1\) রেখাটি বৃত্তকে \((1, 0)\) ও \((0, 1)\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>নির্ণেয় ক্ষেত্রফল \(= \text{চতুর্থাংশ বৃত্তের ক্ষেত্রফল} - \text{সমকোণী ত্রিভুজের ক্ষেত্রফল}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>চতুর্থাংশ বৃত্তের ক্ষেত্রফল \(= \frac{\pi}{4}\) এবং ত্রিভুজের ক্ষেত্রফল \(= \frac{1}{2} \times 1 \times 1 = \frac{1}{2}\)।<br/>সুতরাং নির্ণেয় ক্ষেত্রফল \(= \frac{\pi}{4} - \frac{1}{2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>অঞ্চলটির ক্ষেত্রফল হবে \(\frac{\pi}{4} - \frac{1}{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi^2}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{4} - \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi^2}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q60 - Inequality for cos x + x sin x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In open interval \(\left(0, \frac{\pi}{2}\right)\),</p><hr/><p>\(\left(0, \frac{\pi}{2}\right)\) মুক্ত অন্তরালে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>If a function \(f\) is continuous on \([a, b]\) and \(f'(x) &gt; 0\) on \((a, b)\), then \(f\) is strictly increasing on \([a, b)\), so \(f(x) &gt; f(a)\) for all \(x \in (a, b)\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Define \(f(x) = \cos x + x\sin x - 1\) on \(\left[0, \frac{\pi}{2}\right)\). At \(x = 0\), \(f(0) = \cos 0 + 0 - 1 = 0\).<br/>Differentiating with respect to \(x\):<br/>\(f'(x) = -\sin x + (\sin x + x\cos x) = x\cos x\).</p>
+<p><strong>Step 3: Application</strong><br/>For every \(x \in \left(0, \frac{\pi}{2}\right)\), we have \(x &gt; 0\) and \(\cos x &gt; 0\), so \(f'(x) = x\cos x &gt; 0\). Hence \(f(x)\) is strictly increasing on \(\left[0, \frac{\pi}{2}\right)\), giving \(f(x) &gt; f(0) = 0\), i.e., \(\cos x + x\sin x &gt; 1\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, in the open interval \(\left(0, \frac{\pi}{2}\right)\), \(\cos x + x\sin x &gt; 1\).</p><hr/><p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>কোনো অপেক্ষক \(f\), \([a, b)\)-তে সন্তত এবং \((a, b)\)-তে \(f'(x) &gt; 0\) হলে, \(f\) যথার্থ ক্রমবর্ধমান হয় এবং \((a, b)\)-তে \(f(x) &gt; f(a)\)।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>ধরি \(f(x) = \cos x + x\sin x - 1\)। এখানে \(f(0) = 0\) এবং \(f'(x) = -\sin x + \sin x + x\cos x = x\cos x\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(\left(0, \frac{\pi}{2}\right)\) অন্তরালে \(x &gt; 0\) এবং \(\cos x &gt; 0\), তাই \(f'(x) &gt; 0\)। ফলে \(f(x) &gt; f(0) = 0\), অর্থাৎ \(\cos x + x\sin x &gt; 1\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং \(\left(0, \frac{\pi}{2}\right)\) মুক্ত অন্তরালে \(\cos x + x\sin x &gt; 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos x + x \sin x &lt; 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\cos x + x \sin x &gt; 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no specific order relation can be ascertained between \(\cos x + x \sin x\) and \(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos x + x \sin x &lt; \frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q61 - Coefficients of parabola with given tangent and point</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the line \(y = x\) is a tangent to the parabola \(y = ax^2 + bx + c\) at the point \((1, 1)\) and the curve passes through \((-1, 0)\), then</p><hr/><p>সরলরেখা \(y = x\) অধিবৃত্ত \(y = ax^2 + bx + c\) -কে \((1, 1)\) বিন্দুতে স্পর্শ করে এবং বক্ররেখাটি \((-1, 0)\) বিন্দুগামী। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line \(y = x\) is tangent to \(y = ax^2 + bx + c\) at \((1, 1)\), and the parabola passes through \((-1, 0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The three conditions (passing through \((1, 1)\), passing through \((-1, 0)\), and matching the slope at \((1, 1)\)) give a linear system in \(a, b, c\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent to \(y = ax^2 + bx + c\) at \(x = x_0\) is \(\left.\frac{dy}{dx}\right|_{x=x_0} = 2ax_0 + b\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1) Passing through \((1, 1)\): \(a + b + c = 1\).<br/>2) Passing through \((-1, 0)\): \(a - b + c = 0\).<br/>Subtracting the second equation from the first:<br/>\(2b = 1 \implies b = \frac{1}{2}\).<br/>3) Slope at \((1, 1)\) equals the slope of \(y = x\), which is \(1\):<br/>\(2a(1) + b = 1 \implies 2a + \frac{1}{2} = 1 \implies 2a = \frac{1}{2} \implies a = \frac{1}{4}\).<br/>Substituting \(a = \frac{1}{4}\) and \(b = \frac{1}{2}\) into \(a + b + c = 1\):<br/>\(\frac{1}{4} + \frac{1}{2} + c = 1 \implies c = \frac{1}{4}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(y = \frac{1}{4}x^2 + \frac{1}{2}x + \frac{1}{4} = \frac{1}{4}(x + 1)^2\), at \(x = -1\) we get \(y = 0\), at \(x = 1\) we get \(y = 1\), and \(y'(1) = \frac{1}{2}(2) = 1\). Thus, \(a = c = \frac{1}{4}, b = \frac{1}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(y = x\) সরলরেখাটি \(y = ax^2 + bx + c\) অধিবৃত্তকে \((1, 1)\) বিন্দুতে স্পর্শ করে এবং অধিবৃত্তটি \((-1, 0)\) বিন্দুগামী।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>তিনটি শর্ত থেকে \(a, b, c\)-এর তিনটি রৈখিক সমীকরণ পাওয়া যাবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\((1, 1)\) বিন্দুতে স্পর্শকের নতি \(\left.\frac{dy}{dx}\right|_{x=1} = 2a + b = 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(a + b + c = 1\) এবং \(a - b + c = 0\) থেকে বিয়োগ করে পাই \(2b = 1 \implies b = \frac{1}{2}\)।<br/>\(2a + b = 1 \implies 2a + \frac{1}{2} = 1 \implies a = \frac{1}{4}\)।<br/>\(a + b + c = 1 \implies c = \frac{1}{4}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সুতরাং \(a = c = \frac{1}{4}, b = \frac{1}{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = b = -1, c = 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = b = \frac{1}{2}, c = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a = c = \frac{1}{4}, b = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 0, b = c = \frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q62 - Product abc from non-coplanar vectors determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the vectors \(\vec{\alpha} = \hat{i} + a\hat{j} + a^2\hat{k}\), \(\vec{\beta} = \hat{i} + b\hat{j} + b^2\hat{k}\) and \(\vec{\gamma} = \hat{i} + c\hat{j} + c^2\hat{k}\) are three non-coplanar vectors and \(\begin{vmatrix} a &amp; a^2 &amp; 1+a^3 \\ b &amp; b^2 &amp; 1+b^3 \\ c &amp; c^2 &amp; 1+c^3 \end{vmatrix} = 0\), then the value of \(abc\) is</p><hr/><p>যদি \(\vec{\alpha} = \hat{i} + a\hat{j} + a^2\hat{k}\), \(\vec{\beta} = \hat{i} + b\hat{j} + b^2\hat{k}\) ও \(\vec{\gamma} = \hat{i} + c\hat{j} + c^2\hat{k}\) সমতলীয় ভেক্টর না হয়, এবং \(\begin{vmatrix} a &amp; a^2 &amp; 1+a^3 \\ b &amp; b^2 &amp; 1+b^3 \\ c &amp; c^2 &amp; 1+c^3 \end{vmatrix} = 0\) হয়, তবে \(abc\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{\alpha} = (1, a, a^2)\), \(\vec{\beta} = (1, b, b^2)\), and \(\vec{\gamma} = (1, c, c^2)\) are non-coplanar vectors, and \(\begin{vmatrix} a &amp; a^2 &amp; 1+a^3 \\ b &amp; b^2 &amp; 1+b^3 \\ c &amp; c^2 &amp; 1+c^3 \end{vmatrix} = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\vec{\alpha}, \vec{\beta}, \vec{\gamma}\) are non-coplanar, their scalar triple product \([\vec{\alpha}\,\vec{\beta}\,\vec{\gamma}] = \begin{vmatrix} 1 &amp; a &amp; a^2 \\ 1 &amp; b &amp; b^2 \\ 1 &amp; c &amp; c^2 \end{vmatrix} \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A determinant can be split along a column that is a sum of two terms, and cyclic permutation of three columns leaves the determinant unchanged.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Splitting the given determinant along the third column:<br/>\(\begin{vmatrix} a &amp; a^2 &amp; 1 \\ b &amp; b^2 &amp; 1 \\ c &amp; c^2 &amp; 1 \end{vmatrix} + \begin{vmatrix} a &amp; a^2 &amp; a^3 \\ b &amp; b^2 &amp; b^3 \\ c &amp; c^2 &amp; c^3 \end{vmatrix} = 0\).<br/>In the first determinant, moving column 3 to column 1 (two swaps) gives \(\begin{vmatrix} 1 &amp; a &amp; a^2 \\ 1 &amp; b &amp; b^2 \\ 1 &amp; c &amp; c^2 \end{vmatrix}\).<br/>In the second determinant, factoring \(a, b, c\) out of rows 1, 2, 3 respectively gives \(abc\begin{vmatrix} 1 &amp; a &amp; a^2 \\ 1 &amp; b &amp; b^2 \\ 1 &amp; c &amp; c^2 \end{vmatrix}\).<br/>Therefore:<br/>\((1 + abc)\begin{vmatrix} 1 &amp; a &amp; a^2 \\ 1 &amp; b &amp; b^2 \\ 1 &amp; c &amp; c^2 \end{vmatrix} = 0\).<br/>Since the determinant is non-zero, \(1 + abc = 0 \implies abc = -1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the value of \(abc\) is \(-1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(\vec{\alpha}, \vec{\beta}, \vec{\gamma}\) তিনটি অসমতলীয় ভেক্টর এবং \(\begin{vmatrix} a &amp; a^2 &amp; 1+a^3 \\ b &amp; b^2 &amp; 1+b^3 \\ c &amp; c^2 &amp; 1+c^3 \end{vmatrix} = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>অসমতলীয় হওয়ায় \([\vec{\alpha}\,\vec{\beta}\,\vec{\gamma}] = \begin{vmatrix} 1 &amp; a &amp; a^2 \\ 1 &amp; b &amp; b^2 \\ 1 &amp; c &amp; c^2 \end{vmatrix} \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>নির্ণায়কের তৃতীয় স্তম্ভ বরাবর দুটি নির্ণায়কের যোগফলে বিভক্ত করি।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\begin{vmatrix} a &amp; a^2 &amp; 1 \\ b &amp; b^2 &amp; 1 \\ c &amp; c^2 &amp; 1 \end{vmatrix} + \begin{vmatrix} a &amp; a^2 &amp; a^3 \\ b &amp; b^2 &amp; b^3 \\ c &amp; c^2 &amp; c^3 \end{vmatrix} = (1 + abc)\begin{vmatrix} 1 &amp; a &amp; a^2 \\ 1 &amp; b &amp; b^2 \\ 1 &amp; c &amp; c^2 \end{vmatrix} = 0\)।<br/>যেহেতু নির্ণায়কটি অশূন্য, তাই \(1 + abc = 0 \implies abc = -1\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(abc\)-এর মান হবে \(-1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>-1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q63 - Equilateral triangle formed by roots and origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z_1\) and \(z_2\) be two imaginary roots of \(z^2 + pz + q = 0\), where \(p\) and \(q\) are real. The points \(z_1, z_2\) and origin form an equilateral triangle if</p><hr/><p>\(z^2 + pz + q = 0\) সমীকরণের দুটি কাল্পনিক বীজ হল \(z_1\) ও \(z_2\), \(p\) ও \(q\) বাস্তব। সেক্ষেত্রে বিন্দুত্রয় \(z_1, z_2\) ও মূলবিন্দু একটি সমবাহু ত্রিভুজ গঠন করবে যদি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z_1\) and \(z_2\) are non-real roots of \(z^2 + pz + q = 0\) (\(p, q \in \mathbb{R}\)), and the points \(z_1, z_2, 0\) form an equilateral triangle in the Argand plane.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(z_3 = 0\) be the origin.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three complex numbers \(z_1, z_2, z_3\) form an equilateral triangle if and only if \(z_1^2 + z_2^2 + z_3^2 = z_1 z_2 + z_2 z_3 + z_3 z_1\). By Vieta's formulas, \(z_1 + z_2 = -p\) and \(z_1 z_2 = q\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Setting \(z_3 = 0\) in the equilateral triangle condition:<br/>\(z_1^2 + z_2^2 = z_1 z_2\).<br/>Adding \(2z_1 z_2\) to both sides:<br/>\((z_1 + z_2)^2 = 3z_1 z_2\).<br/>Substituting \(z_1 + z_2 = -p\) and \(z_1 z_2 = q\):<br/>\((-p)^2 = 3q \implies p^2 = 3q\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that when \(p^2 = 3q\) with \(q &gt; 0\), the discriminant \(p^2 - 4q = -q &lt; 0\), confirming that \(z_1, z_2\) are indeed imaginary. Hence, \(p^2 = 3q\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(z^2 + pz + q = 0\) (\(p, q \in \mathbb{R}\)) সমীকরণের দুটি কাল্পনিক বীজ \(z_1, z_2\) এবং মূলবিন্দু \(0\) একটি সমবাহু ত্রিভুজ গঠন করে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি তৃতীয় শীর্ষবিন্দু \(z_3 = 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(z_1, z_2, 0\) সমবাহু ত্রিভুজ গঠন করলে \(z_1^2 + z_2^2 = z_1 z_2\) হয়। ভিয়েটার সূত্রানুসারে \(z_1 + z_2 = -p\) এবং \(z_1 z_2 = q\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(z_1^2 + z_2^2 = z_1 z_2 \implies (z_1 + z_2)^2 = 3z_1 z_2 \implies (-p)^2 = 3q \implies p^2 = 3q\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>নির্ণেয় শর্তটি হলো \(p^2 = 3q\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p^2 &gt; 3q\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p^2 &lt; 3q\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p^2 = 3q\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p^2 = q\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q64 - Real roots of product of two quadratics</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(P(x) = ax^2 + bx + c\) and \(Q(x) = -ax^2 + dx + c\), where \(ac \neq 0\) [\(a, b, c, d\) are all real], then \(P(x) \cdot Q(x) = 0\) has</p><hr/><p>যদি \(P(x) = ax^2 + bx + c\) এবং \(Q(x) = -ax^2 + dx + c\), \(ac \neq 0\) হয় [\(a, b, c, d\) বাস্তব], সেক্ষেত্রে \(P(x) \cdot Q(x) = 0\) -এর</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The equation \(P(x) \cdot Q(x) = 0\) is satisfied when either \(P(x) = 0\) or \(Q(x) = 0\). A real quadratic \(Ax^2 + Bx + C = 0\) (\(A \neq 0\)) has two distinct real roots if its discriminant \(\Delta = B^2 - 4AC &gt; 0\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Let \(D_1\) and \(D_2\) be the discriminants of \(P(x) = 0\) and \(Q(x) = 0\) respectively:<br/>\(D_1 = b^2 - 4ac\),<br/>\(D_2 = d^2 - 4(-a)c = d^2 + 4ac\).</p>
+<p><strong>Step 3: Application</strong><br/>Adding the two discriminants:<br/>\(D_1 + D_2 = b^2 + d^2 \ge 0\).<br/>Furthermore, since \(ac \neq 0\), \(4ac \neq 0\). If \(ac &gt; 0\), then \(D_2 = d^2 + 4ac &gt; 0\); if \(ac &lt; 0\), then \(D_1 = b^2 - 4ac &gt; 0\). Thus, at least one of \(D_1, D_2\) is strictly positive, so at least one of \(P(x) = 0\) or \(Q(x) = 0\) has two distinct real roots. (The other quadratic may have two real roots or two non-real roots.)</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(P(x) \cdot Q(x) = 0\) has at least two real roots.</p><hr/><p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\(P(x) \cdot Q(x) = 0\) সমীকরণের বীজগুলি \(P(x) = 0\) এবং \(Q(x) = 0\)-এর বীজ। নিরূপক \(&gt; 0\) হলে দুটি ভিন্ন বাস্তব বীজ পাওয়া যায়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(P(x) = 0\)-এর নিরূপক \(D_1 = b^2 - 4ac\) এবং \(Q(x) = 0\)-এর নিরূপক \(D_2 = d^2 + 4ac\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(D_1 + D_2 = b^2 + d^2 \ge 0\)। যেহেতু \(ac \neq 0\), তাই \(D_1\) এবং \(D_2\)-এর মধ্যে অন্তত একটি অবশ্যই ধনাত্মক হবে। ফলে সমীকরণটির কমপক্ষে দুটি বাস্তব বীজ থাকবে।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং \(P(x) \cdot Q(x) = 0\)-এর কমপক্ষে দুটি বাস্তব বীজ থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>at least two real roots</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two real roots</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>four real roots</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no real root</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_Q65 - Bijectivity of x|x| on [-1, 1]</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \{x \in \mathbb{R} : -1 \leq x \leq 1\}\) &amp; \(f : A \rightarrow A\) be a mapping defined by \(f(x) = x|x|\). Then \(f\) is</p><hr/><p>মনে কর \(A = \{x \in \mathbb{R} : -1 \leq x \leq 1\}\) ও \(f : A \rightarrow A\) একটি চিত্রণ এভাবে সংজ্ঞায়িত আছে যে \(f(x) = x|x|\)। সেক্ষেত্রে \(f\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A mapping \(f : A \to A\) is bijective if it is both injective (one-one) and surjective (onto).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Writing \(f(x) = x|x|\) piecewise on \(A = [-1, 1]\):<br/>\(f(x) = \begin{cases} x^2, &amp; 0 \le x \le 1 \\ -x^2, &amp; -1 \le x &lt; 0 \end{cases}\).<br/>Note that \(f\) is continuous on \([-1, 1]\) and differentiable with \(f'(x) = 2|x| &gt; 0\) for all \(x \neq 0\) (and \(f'(0) = 0\)).</p>
+<p><strong>Step 3: Application</strong><br/>- Injectivity: Because \(f\) is strictly increasing on \([-1, 1]\), \(x_1 &lt; x_2 \implies f(x_1) &lt; f(x_2)\), so \(f\) is injective.<br/>- Surjectivity: Since \(f\) is continuous on \([-1, 1]\), \(f(-1) = -1\), and \(f(1) = 1\), by the Intermediate Value Theorem \(f\) attains every value in \([-1, 1] = A\). Thus \(f\) is surjective (explicitly, \(f^{-1}(y) = \operatorname{sgn}(y)\sqrt{|y|}\)).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f\) is bijective.</p><hr/><p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>কোনো চিত্রণ \(f : A \to A\) একেক (injective) এবং উপরিচিত্রণ (surjective) উভয়ই হলে তাকে বাইজেকটিভ (bijective) বলে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(f(x) = x|x|\) অপেক্ষকটিকে লেখা যায়: \(0 \le x \le 1\)-এর জন্য \(x^2\) এবং \(-1 \le x &lt; 0\)-এর জন্য \(-x^2\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(f(x)\) সম্পূর্ণ \([-1, 1]\) অন্তরালে সন্তত ও যথার্থ ক্রমবর্ধমান হওয়ায় এটি একেক চিত্রণ। আবার \(f(-1) = -1\) ও \(f(1) = 1\) এবং পাল্লা \([-1, 1] = A\) হওয়ায় এটি উপরিচিত্রণ।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং \(f\) হলো একেক চিত্রণ ও উপরিচিত্রণ (bijective)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>injective but not surjective</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>surjective but not injective</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>neither injective nor surjective</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>bijective</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

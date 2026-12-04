@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q53 - Integral equation yielding sine function inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a non-negative function defined in \(\left[0, \frac{\pi}{2}\right]\), \(f'\) exists and be continuous for all \(x\) and \(\int_0^x \sqrt{1 - (f'(t))^2} \, dt = \int_0^x f(t) \, dt\) and \(f(0) = 0\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) \ge 0\) on \(\left[0, \frac{\pi}{2}\right]\), \(f'(x)\) is continuous, \(f(0) = 0\), and \(\int_0^x \sqrt{1 - (f'(t))^2} \, dt = \int_0^x f(t) \, dt\) for all \(x \in \left[0, \frac{\pi}{2}\right]\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x) \ge 0\) and \(\sqrt{1 - (f'(t))^2} \ge 0\), both sides are differentiable by the Fundamental Theorem of Calculus.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating \(\int_0^x g(t) \, dt\) with respect to \(x\) gives \(g(x)\). Also, for \(x &gt; 0\), \(\sin x &lt; x\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating both sides of the integral equation with respect to \(x\):<br/>\(\sqrt{1 - (f'(x))^2} = f(x)\).<br/>Squaring both sides:<br/>\(1 - (f'(x))^2 = (f(x))^2 \implies (f'(x))^2 = 1 - (f(x))^2\).<br/>Since \(f(0) = 0\) and \(f(x) \ge 0\) on \(\left[0, \frac{\pi}{2}\right]\), \(f\) cannot be identically zero (as \(\sqrt{1 - 0} = 1 \neq 0\)), and \(f'(x) = \sqrt{1 - (f(x))^2}\) gives:<br/>\(\frac{f'(x)}{\sqrt{1 - (f(x))^2}} = 1\).<br/>Integrating with respect to \(x\):<br/>\(\sin^{-1}(f(x)) = x + C\).<br/>Using \(f(0) = 0\), we get \(C = 0\), so \(f(x) = \sin x\) on \(\left[0, \frac{\pi}{2}\right]\).<br/>Note that \(\frac{2}{3} \in \left(0, \frac{\pi}{2}\right)\) and \(\frac{4}{3} \in \left(0, \frac{\pi}{2}\right)\) since \(\frac{\pi}{2} \approx 1.5708 &gt; \frac{4}{3}\).<br/>Because \(\sin x &lt; x\) for all \(x &gt; 0\), we have \(f\left(\frac{4}{3}\right) &lt; \frac{4}{3}\) and \(f\left(\frac{2}{3}\right) &lt; \frac{2}{3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(f(x) = \sin x\) back into the original equation gives \(\int_0^x \sqrt{1 - \cos^2 t} \, dt = \int_0^x \sin t \, dt\) for \(x \in \left[0, \frac{\pi}{2}\right]\), which holds identically. Thus, \(f\left(\frac{4}{3}\right) &lt; \frac{4}{3}\) and \(f\left(\frac{2}{3}\right) &lt; \frac{2}{3}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\left(\frac{1}{2}\right) &lt; \frac{1}{2}\) and \(f\left(\frac{1}{3}\right) &gt; \frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\left(\frac{1}{2}\right) &gt; \frac{1}{2}\) and \(f\left(\frac{1}{3}\right) &lt; \frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\left(\frac{4}{3}\right) &lt; \frac{4}{3}\) and \(f\left(\frac{2}{3}\right) &lt; \frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\left(\frac{4}{3}\right) &gt; \frac{4}{3}\) and \(f\left(\frac{2}{3}\right) &gt; \frac{2}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q54 - Eccentricity of hyperbola with equilateral triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(PQ\) is a double ordinate of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) such that \(\triangle OPQ\) is an equilateral triangle, \(O\) being the centre of the hyperbola. Then the eccentricity \(e\) of the hyperbola satisfies</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(PQ\) is a double ordinate of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) (centered at \(O(0, 0)\)) such that \(\triangle OPQ\) is equilateral.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By symmetry about the \(x\)-axis, let \(P = (a\sec\theta, b\tan\theta)\) and \(Q = (a\sec\theta, -b\tan\theta)\) on the right branch with \(\theta \in \left(0, \frac{\pi}{2}\right)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In an equilateral triangle \(\triangle OPQ\) symmetric about the \(x\)-axis, \(OP\) makes an angle of \(30^\circ\) with the positive \(x\)-axis, so \(\tan 30^\circ = \frac{y_P}{x_P} = \frac{1}{\sqrt{3}}\). The eccentricity of \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) is given by \(e^2 = 1 + \frac{b^2}{a^2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the slope of \(OP\):<br/>\(\frac{b\tan\theta}{a\sec\theta} = \frac{1}{\sqrt{3}} \implies \frac{b}{a}\sin\theta = \frac{1}{\sqrt{3}} \implies \sin\theta = \frac{a}{b\sqrt{3}}\).<br/>Since \(\theta \in \left(0, \frac{\pi}{2}\right)\), we must have \(0 &lt; \sin\theta &lt; 1\):<br/>\(\frac{a}{b\sqrt{3}} &lt; 1 \implies a &lt; b\sqrt{3} \implies a^2 &lt; 3b^2 \implies \frac{b^2}{a^2} &gt; \frac{1}{3}\).<br/>Substituting into the eccentricity formula:<br/>\(e^2 = 1 + \frac{b^2}{a^2} &gt; 1 + \frac{1}{3} = \frac{4}{3}\).<br/>Taking square roots (since \(e &gt; 1\)):<br/>\(e &gt; \frac{2}{\sqrt{3}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>As \(P\) moves arbitrarily far out on the hyperbola, \(OP\) approaches the asymptote \(y = \frac{b}{a}x\), so for \(OP\) to have slope \(\frac{1}{\sqrt{3}}\), the asymptote slope \(\frac{b}{a}\) must exceed \(\frac{1}{\sqrt{3}}\), giving \(e &gt; \frac{2}{\sqrt{3}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 &lt; e &lt; \frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e = \frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e = 2\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e &gt; \frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q55 - Constants from limit at infinity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{x \to \infty} \left( \frac{x^2+1}{x+1} - ax - b \right) = 0\), \((a, b \in \mathbb{R})\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\lim_{x \to \infty} \left( \frac{x^2 + 1}{x + 1} - ax - b \right) = 0\), where \(a, b \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Combine the terms into a single rational expression in \(x\) for \(x &gt; 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a rational function \(\frac{Px^2 + Qx + R}{x + 1}\) to approach \(0\) as \(x \to \infty\), the degree of the numerator must be strictly less than the degree of the denominator (\(1\)), which requires \(P = 0\) and \(Q = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Combining over the common denominator \(x + 1\):<br/>\(\frac{x^2 + 1}{x + 1} - ax - b = \frac{x^2 + 1 - (ax + b)(x + 1)}{x + 1}\)<br/>\(= \frac{x^2 + 1 - \left(ax^2 + (a + b)x + b\right)}{x + 1}\)<br/>\(= \frac{(1 - a)x^2 - (a + b)x + (1 - b)}{x + 1}\).<br/>Setting the coefficients of \(x^2\) and \(x\) to zero:<br/>\(1 - a = 0 \implies a = 1\)<br/>\(-(a + b) = 0 \implies b = -a = -1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = 1\) and \(b = -1\), the expression simplifies to \(\frac{2}{x + 1}\), whose limit as \(x \to \infty\) is indeed \(0\). Thus, \(a = 1, b = -1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 0, b = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a = 1, b = -1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = -1, b = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 0, b = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q56 - Transformation of second-order differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the transformation \(z = \log \tan \frac{x}{2}\) reduces the differential equation \(\frac{d^2y}{dx^2} + \cot x \frac{dy}{dx} + 4y \csc^2 x = 0\) into the form \(\frac{d^2y}{dz^2} + ky = 0\) then \(k\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation \(\frac{d^2y}{dx^2} + \cot x \frac{dy}{dx} + 4y \csc^2 x = 0\) is transformed using \(z = \log \tan \frac{x}{2}\) into \(\frac{d^2y}{dz^2} + ky = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x \in (0, \pi)\) so that \(\tan\frac{x}{2} &gt; 0\) and \(\sin x &gt; 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the chain rule, \(\frac{dy}{dx} = \frac{dy}{dz}\frac{dz}{dx}\) and \(\frac{d^2y}{dx^2} = \frac{d}{dx}\left(\frac{dy}{dz}\right)\frac{dz}{dx} + \frac{dy}{dz}\frac{d^2z}{dx^2} = \frac{d^2y}{dz^2}\left(\frac{dz}{dx}\right)^2 + \frac{dy}{dz}\frac{d^2z}{dx^2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(z = \log \tan \frac{x}{2}\) with respect to \(x\):<br/>\(\frac{dz}{dx} = \frac{1}{\tan(x/2)} \cdot \sec^2\left(\frac{x}{2}\right) \cdot \frac{1}{2} = \frac{1}{2\sin(x/2)\cos(x/2)} = \frac{1}{\sin x} = \csc x\).<br/>Differentiating again:<br/>\(\frac{d^2z}{dx^2} = -\csc x \cot x\).<br/>Substituting into the chain rule expressions:<br/>\(\frac{dy}{dx} = \csc x \frac{dy}{dz}\)<br/>\(\frac{d^2y}{dx^2} = \csc^2 x \frac{d^2y}{dz^2} - \csc x \cot x \frac{dy}{dz}\).<br/>Substituting these into the given differential equation:<br/>\(\left(\csc^2 x \frac{d^2y}{dz^2} - \csc x \cot x \frac{dy}{dz}\right) + \cot x \left(\csc x \frac{dy}{dz}\right) + 4y \csc^2 x = 0\)<br/>\(\csc^2 x \left(\frac{d^2y}{dz^2} + 4y\right) = 0\).<br/>Since \(\csc^2 x \neq 0\), we obtain \(\frac{d^2y}{dz^2} + 4y = 0\), so \(k = 4\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The \(\frac{dy}{dz}\) terms cancel out cleanly, leaving \(\frac{d^2y}{dz^2} + 4y = 0\). Thus, \(k = 4\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q57 - Comparing definite integrals on [0, 1]</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(I\) is the greatest of \(I_1 = \int_0^1 e^{-x} \cos^2 x \, dx\), \(I_2 = \int_0^1 e^{-x^2} \cos^2 x \, dx\), \(I_3 = \int_0^1 e^{-x^2} \, dx\), \(I_4 = \int_0^1 e^{-x^2/2} \, dx\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given four definite integrals over \([0, 1]\): \(I_1 = \int_0^1 e^{-x}\cos^2 x \, dx\), \(I_2 = \int_0^1 e^{-x^2}\cos^2 x \, dx\), \(I_3 = \int_0^1 e^{-x^2} \, dx\), and \(I_4 = \int_0^1 e^{-x^2/2} \, dx\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All four integrands are continuous and positive on \((0, 1)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(f(x) &lt; g(x)\) on \((a, b)\) for continuous functions, then \(\int_a^b f(x) \, dx &lt; \int_a^b g(x) \, dx\). Also, \(e^u\) is strictly increasing in \(u\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For every \(x \in (0, 1)\):<br/>1. \(0 &lt; \frac{x^2}{2} &lt; x^2 &lt; x\), so \(-x &lt; -x^2 &lt; -\frac{x^2}{2}\).<br/>2. Since \(e^u\) is strictly increasing, \(e^{-x} &lt; e^{-x^2} &lt; e^{-x^2/2}\).<br/>3. Also, \(0 &lt; \cos^2 x &lt; 1\) on \((0, 1)\).<br/>Multiplying by \(\cos^2 x\) and comparing the four integrands on \((0, 1)\):<br/>\(e^{-x}\cos^2 x &lt; e^{-x^2}\cos^2 x &lt; e^{-x^2} &lt; e^{-x^2/2}\).<br/>Integrating over \([0, 1]\) preserves the strict inequalities:<br/>\(I_1 &lt; I_2 &lt; I_3 &lt; I_4\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(I_4\) has the strictly largest integrand on \((0, 1)\), it has the greatest integral value. Therefore, \(I = I_4\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I = I_1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I = I_2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I = I_3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I = I_4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q58 - Diameter of circumcircle of right triangle OAB</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A straight line meets the co-ordinate axes at \(A\) and \(B\). A circle is circumscribed about the triangle \(OAB\), \(O\) being the origin. If \(m\) and \(n\) are the distances of the tangent to the circle at the origin from the points \(A\) and \(B\) respectively, the diameter of the circle is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A line meets the \(x\)-axis at \(A(a, 0)\) and the \(y\)-axis at \(B(0, b)\). A circle circumscribes \(\triangle OAB\), and the perpendicular distances from \(A\) and \(B\) to the tangent at \(O(0, 0)\) are \(m\) and \(n\) respectively.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\angle AOB = 90^\circ\), the hypotenuse \(AB\) is a diameter of the circumcircle, so the diameter is \(D = AB = \sqrt{a^2 + b^2}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The circle with diameter joining \((a, 0)\) and \((0, b)\) has equation \(x(x - a) + y(y - b) = 0\), or \(x^2 + y^2 - ax - by = 0\). The tangent at \((0, 0)\) is \(ax + by = 0\). The distance from \((x_0, y_0)\) to \(ax + by = 0\) is \(\frac{|ax_0 + by_0|}{\sqrt{a^2 + b^2}}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>The perpendicular distance \(m\) from \(A(a, 0)\) to the tangent \(ax + by = 0\) is:<br/>\(m = \frac{|a(a) + b(0)|}{\sqrt{a^2 + b^2}} = \frac{a^2}{D}\).<br/>The perpendicular distance \(n\) from \(B(0, b)\) to the tangent \(ax + by = 0\) is:<br/>\(n = \frac{|a(0) + b(b)|}{\sqrt{a^2 + b^2}} = \frac{b^2}{D}\).<br/>Adding \(m\) and \(n\):<br/>\(m + n = \frac{a^2 + b^2}{D} = \frac{D^2}{D} = D\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 3, b = 4\), \(D = 5\), \(m = \frac{9}{5}\), \(n = \frac{16}{5}\), and \(m + n = \frac{25}{5} = 5 = D\). Thus, the diameter of the circle is \(m + n\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(m(m+n)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(m+n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n(m+n)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}(m+n)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q59 - Radius of circle through P, T and G on parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the tangent and normal at any point \(P(at^2, 2at)\), \((a &gt; 0)\), on the parabola \(y^2 = 4ax\) meet the axis of the parabola at \(T\) and \(G\) respectively. Then the radius of the circle through \(P, T\) and \(G\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The tangent and normal at \(P(at^2, 2at)\) on the parabola \(y^2 = 4ax\) (\(a &gt; 0\)) intersect the axis of the parabola (\(y = 0\)) at \(T\) and \(G\) respectively.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(t \neq 0\) so that \(P\) is not the vertex and \(T, G, P\) are non-collinear.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since the tangent \(PT\) and normal \(PG\) are perpendicular (\(\angle TPG = 90^\circ\)), the segment \(TG\) is a diameter of the circle passing through \(P, T,\) and \(G\). The tangent at \((at^2, 2at)\) is \(ty = x + at^2\) and the normal is \(y + tx = 2at + at^3\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Finding \(T\) by setting \(y = 0\) in the tangent equation \(ty = x + at^2\):<br/>\(0 = x_T + at^2 \implies x_T = -at^2\), so \(T = (-at^2, 0)\).<br/>Finding \(G\) by setting \(y = 0\) in the normal equation \(y + tx = 2at + at^3\):<br/>\(tx_G = 2at + at^3 \implies x_G = 2a + at^2\), so \(G = (2a + at^2, 0)\).<br/>The length of the diameter \(TG\) is:<br/>\(TG = x_G - x_T = (2a + at^2) - (-at^2) = 2a + 2at^2 = 2a(1 + t^2)\).<br/>Therefore, the radius of the circle is:<br/>\(R = \frac{1}{2} TG = a(1 + t^2)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Note that the midpoint of \(TG\) is \((a, 0)\), which is the focus \(S\) of the parabola, and \(SP = a + at^2 = a(1 + t^2)\). Thus, the radius of the circle through \(P, T,\) and \(G\) is \(a(1 + t^2)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a(1+t^2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1+t^2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a(1-t^2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1-t^2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q60 - Angle between tangents from point on directrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From the point \((-1, -6)\), two tangents are drawn to \(y^2 = 4x\). Then the angle between the two tangents is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two tangents are drawn from the external point \((-1, -6)\) to the parabola \(y^2 = 4x\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing \(y^2 = 4x\) with \(y^2 = 4ax\), we have \(4a = 4 \implies a = 1\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The directrix of the parabola \(y^2 = 4ax\) is \(x = -a\), which is also the director circle (locus of points from which perpendicular tangents can be drawn to the parabola).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Here, the directrix of \(y^2 = 4x\) is \(x = -1\).<br/>The given point \((-1, -6)\) has \(x\)-coordinate \(-1\), so it lies directly on the directrix \(x = -1\).<br/>To verify algebraically, any tangent of slope \(m\) has equation \(y = mx + \frac{1}{m}\). Passing through \((-1, -6)\):<br/>\(-6 = -m + \frac{1}{m} \implies m^2 - 6m - 1 = 0\).<br/>The product of the two slopes is \(m_1 m_2 = -1\), confirming the tangents are perpendicular, so the angle between them is \(\frac{\pi}{2}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(m_1 m_2 = -1\), the two tangents meet at right angles. Therefore, the angle between the two tangents is \(\frac{\pi}{2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q61 - Maximum value of scalar triple product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\vec{\alpha}\) is a unit vector, \(\vec{\beta} = \hat{i} + \hat{j} - \hat{k}\), \(\vec{\gamma} = \hat{i} + \hat{k}\), then the maximum value of \([\vec{\alpha} \ \vec{\beta} \ \vec{\gamma}]\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{\alpha}\) is a unit vector (\(|\vec{\alpha}| = 1\)), \(\vec{\beta} = \hat{i} + \hat{j} - \hat{k}\), and \(\vec{\gamma} = \hat{i} + \hat{k}\). We need the maximum value of the scalar triple product \([\vec{\alpha} \ \vec{\beta} \ \vec{\gamma}]\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta\) be the angle between \(\vec{\alpha}\) and \(\vec{\beta} \times \vec{\gamma}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The scalar triple product is \([\vec{\alpha} \ \vec{\beta} \ \vec{\gamma}] = \vec{\alpha} \cdot (\vec{\beta} \times \vec{\gamma}) = |\vec{\alpha}| |\vec{\beta} \times \vec{\gamma}| \cos\theta\). Since \(|\vec{\alpha}| = 1\) and \(\cos\theta \le 1\), the maximum value is \(|\vec{\beta} \times \vec{\gamma}|\) (attained when \(\vec{\alpha}\) is in the direction of \(\vec{\beta} \times \vec{\gamma}\)).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the cross product \(\vec{\beta} \times \vec{\gamma}\):<br/>\(\vec{\beta} \times \vec{\gamma} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 1 &amp; -1 \\ 1 &amp; 0 &amp; 1 \end{vmatrix} = \hat{i}(1 - 0) - \hat{j}(1 - (-1)) + \hat{k}(0 - 1) = \hat{i} - 2\hat{j} - \hat{k}\).<br/>Finding the magnitude:<br/>\(|\vec{\beta} \times \vec{\gamma}| = \sqrt{1^2 + (-2)^2 + (-1)^2} = \sqrt{1 + 4 + 1} = \sqrt{6}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Choosing \(\vec{\alpha} = \frac{1}{\sqrt{6}}(\hat{i} - 2\hat{j} - \hat{k})\) gives \(|\vec{\alpha}| = 1\) and \([\vec{\alpha} \ \vec{\beta} \ \vec{\gamma}] = \sqrt{6}\). Thus, the maximum value is \(\sqrt{6}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q62 - Maximum value of sum of exponentials of sine and cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The maximum value of \(f(x) = e^{\sin x} + e^{\cos x}\); \(x \in \mathbb{R}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the global maximum value of \(f(x) = e^{\sin x} + e^{\cos x}\) for \(x \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)\) is periodic with period \(2\pi\) and smooth everywhere, its global maximum occurs at a critical point in \([0, 2\pi)\) where \(f'(x) = 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using calculus, critical points satisfy \(f'(x) = 0\), and a local maximum occurs where \(f''(x) &lt; 0\). Note also that \(e^u\) is strictly increasing and \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right) \le \sqrt{2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\):<br/>\(f'(x) = \cos x \, e^{\sin x} - \sin x \, e^{\cos x}\).<br/>Setting \(f'(x) = 0\):<br/>\(\cos x \, e^{\sin x} = \sin x \, e^{\cos x}\).<br/>Notice that \(\sin x\) and \(\cos x\) must have the same sign (so \(x\) is in Quadrant I or III).<br/>In Quadrant III, \(\sin x &lt; 0\) and \(\cos x &lt; 0\), so \(e^{\sin x} + e^{\cos x} &lt; 2\).<br/>In Quadrant I, \(\sin x, \cos x &gt; 0\), and \(g(t) = \frac{e^t}{t}\) is strictly decreasing on \((0, 1)\) (since \(g'(t) = \frac{e^t(t - 1)}{t^2} &lt; 0\)). Thus \(\frac{e^{\sin x}}{\sin x} = \frac{e^{\cos x}}{\cos x}\) has the unique solution \(\sin x = \cos x\), i.e., \(x = \frac{\pi}{4}\) in \(\left(0, \frac{\pi}{2}\right)\).<br/>Checking the second derivative at \(x = \frac{\pi}{4}\):<br/>\(f''(x) = (\cos^2 x - \sin x)e^{\sin x} + (\sin^2 x - \cos x)e^{\cos x}\)<br/>\(f''\left(\frac{\pi}{4}\right) = e^{1/\sqrt{2}}\left(\frac{1}{2} - \frac{1}{\sqrt{2}} + \frac{1}{2} - \frac{1}{\sqrt{2}}\right) = e^{1/\sqrt{2}}(1 - \sqrt{2}) &lt; 0\).<br/>Hence \(f(x)\) attains its maximum at \(x = \frac{\pi}{4}\):<br/>\(f\left(\frac{\pi}{4}\right) = e^{1/\sqrt{2}} + e^{1/\sqrt{2}} = 2e^{\frac{1}{\sqrt{2}}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with boundary/other values: at \(x = 0\), \(f(0) = 1 + e \approx 3.718\), whereas \(2e^{1/\sqrt{2}} \approx 4.056\). Thus, the maximum value is \(2e^{\frac{1}{\sqrt{2}}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2e\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{e}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2e^{\frac{1}{\sqrt{2}}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2e^{-\frac{1}{\sqrt{2}}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q63 - Solving logarithmic inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x\) satisfies the inequality \(\log_{25} x^2 + (\log_5 x)^2 &lt; 2\), then \(x\) belongs to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to solve the inequality \(\log_{25} x^2 + (\log_5 x)^2 &lt; 2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\log_5 x\) to be defined as a real number, we must have \(x &gt; 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the change of base / power rule for logarithms: \(\log_{a^k}(b^m) = \frac{m}{k}\log_a b\) (for \(b &gt; 0\)). Also, since base \(5 &gt; 1\), \(\log_5 x\) is strictly increasing.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(x &gt; 0\):<br/>\(\log_{25} x^2 = \log_{5^2} x^2 = \frac{2}{2}\log_5 x = \log_5 x\).<br/>Let \(t = \log_5 x\). Substituting into the inequality:<br/>\(t + t^2 &lt; 2 \implies t^2 + t - 2 &lt; 0\)<br/>\((t + 2)(t - 1) &lt; 0 \implies -2 &lt; t &lt; 1\).<br/>Replacing \(t = \log_5 x\):<br/>\(-2 &lt; \log_5 x &lt; 1\)<br/>\(5^{-2} &lt; x &lt; 5^1 \implies \frac{1}{25} &lt; x &lt; 5\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(x = 1 \in \left(\frac{1}{25}, 5\right)\) gives \(0 + 0 &lt; 2\) (true). Testing \(x = 5\) gives \(1 + 1 = 2\) (not strictly less than \(2\)). Thus, \(x \in \left(\frac{1}{25}, 5\right)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{1}{5}, 5\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{1}{25}, 5\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{1}{5}, 25\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{1}{25}, 25\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q64 - Matrix entries from eigenvalues</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The solution of \(\det(A - \lambda I_2) = 0\) be \(4\) and \(8\) and \(A = \begin{pmatrix} 2 &amp; 3 \\ x &amp; y \end{pmatrix}\). Then (\(I_2\) is identity matrix of order \(2\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The eigenvalues (roots of \(\det(A - \lambda I_2) = 0\)) of the \(2 \times 2\) matrix \(A = \begin{pmatrix} 2 &amp; 3 \\ x &amp; y \end{pmatrix}\) are \(\lambda_1 = 4\) and \(\lambda_2 = 8\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(I_2 = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}\) is the \(2 \times 2\) identity matrix.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any square matrix \(A\), the sum of the eigenvalues equals the trace of \(A\) (\(\text{tr}(A) = 2 + y\)), and the product of the eigenvalues equals the determinant of \(A\) (\(\det(A) = 2y - 3x\)).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Using the trace property:<br/>\(2 + y = 4 + 8 = 12 \implies y = 10\).<br/>Using the determinant property:<br/>\(2y - 3x = 4 \times 8 = 32\).<br/>Substituting \(y = 10\):<br/>\(2(10) - 3x = 32 \implies 20 - 3x = 32 \implies -3x = 12 \implies x = -4\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Computing \(\det(A - \lambda I_2) = (2 - \lambda)(10 - \lambda) - 3(-4) = \lambda^2 - 12\lambda + 32 = (\lambda - 4)(\lambda - 8) = 0\), which gives roots \(4\) and \(8\). Thus, \(x = -4, y = 10\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = 4, y = 10\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = 5, y = 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = 3, y = 9\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x = -4, y = 10\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT2_Q65 - Minimum sum of squares of quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(a\) for which the sum of the squares of the roots of the equation \(x^2 - (a - 2)x - a - 1 = 0\) assumes the least value is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the quadratic equation \(x^2 - (a - 2)x - (a + 1) = 0\), and we want the value of \(a\) that minimizes the sum of the squares of its roots.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\alpha\) and \(\beta\) be the roots of the quadratic equation.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Vieta's formulas for \(x^2 + px + q = 0\), \(\alpha + \beta = -p\) and \(\alpha\beta = q\). Also, \(\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Here, \(\alpha + \beta = a - 2\) and \(\alpha\beta = -(a + 1)\).<br/>Computing the sum of the squares of the roots:<br/>\(S(a) = \alpha^2 + \beta^2 = (a - 2)^2 - 2\left(-(a + 1)\right)\)<br/>\(S(a) = a^2 - 4a + 4 + 2a + 2 = a^2 - 2a + 6\).<br/>Completing the square:<br/>\(S(a) = (a - 1)^2 + 5\).<br/>Since \((a - 1)^2 \ge 0\) for all \(a \in \mathbb{R}\), \(S(a)\) assumes its least value of \(5\) when \(a - 1 = 0\), i.e., \(a = 1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking the discriminant: \(\Delta = (a - 2)^2 + 4(a + 1) = a^2 + 8 &gt; 0\) for all real \(a\), so the roots are real at \(a = 1\). Thus, the required value of \(a\) is \(1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q66 - Locus of midpoints of chords through minor axis end</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Chords of an ellipse are drawn through the positive end of the minor axis. Their midpoint lies on</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Chords of a standard ellipse are drawn through the positive end of its minor axis, and we need to find the locus of their midpoints.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the ellipse be \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a &gt; b &gt; 0\), so the positive end of the minor axis is \(B(0, b)\). Let \(P(x_1, y_1)\) be the other endpoint of a chord \(BP\) on the ellipse, and let \(M(h, k)\) be the midpoint of \(BP\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the midpoint formula, \(h = \frac{0 + x_1}{2}\) and \(k = \frac{b + y_1}{2}\). Also, \(P(x_1, y_1)\) satisfies \(\frac{x_1^2}{a^2} + \frac{y_1^2}{b^2} = 1\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Expressing \(x_1\) and \(y_1\) in terms of \(h\) and \(k\):<br/>\(x_1 = 2h\) and \(y_1 = 2k - b\).<br/>Substituting these into the equation of the ellipse:<br/>\(\frac{(2h)^2}{a^2} + \frac{(2k - b)^2}{b^2} = 1\)<br/>\(\frac{4h^2}{a^2} + \frac{4\left(k - \frac{b}{2}\right)^2}{b^2} = 1\)<br/>\(\frac{h^2}{\left(\frac{a}{2}\right)^2} + \frac{\left(k - \frac{b}{2}\right)^2}{\left(\frac{b}{2}\right)^2} = 1\).<br/>Replacing \((h, k)\) with \((x, y)\) gives:<br/>\(\frac{x^2}{(a/2)^2} + \frac{(y - b/2)^2}{(b/2)^2} = 1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(a \neq b\) for a general ellipse, the semi-axes \(\frac{a}{2}\) and \(\frac{b}{2}\) are unequal and both terms are positive, so the locus is an ellipse.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q67 - Family of lines with fixed slope and varying y1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the equation \(y - y_1 = m(x - x_1)\). If \(m\) and \(x_1\) are fixed and different lines are drawn for different values of \(y_1\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We consider the family of lines \(y - y_1 = m(x - x_1)\), where \(m\) and \(x_1\) are fixed real constants and \(y_1\) varies.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(m\) is a fixed real number, every line in the family has the same finite slope \(m\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lines with equal slopes and distinct \(y\)-intercepts are parallel. Any non-vertical line \(y = mx + c\) intersects any vertical line \(x = x_1\) at \((x_1, mx_1 + c)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the equation in slope-intercept form:<br/>\(y = mx + (y_1 - mx_1)\).<br/>1. As \(y_1\) takes different values, the slope \(m\) remains constant while the \(y\)-intercept \((y_1 - mx_1)\) changes. Hence, there will be a set of parallel lines (which do not pass through a single fixed point).<br/>2. Substituting \(x = x_1\) into \(y - y_1 = m(x - x_1)\) gives \(y - y_1 = 0 \implies y = y_1\). Thus, every line in the family intersects the vertical line \(x = x_1\) at the point \((x_1, y_1)\).<br/>3. The line \(y = x_1\) is horizontal (slope \(0\)), whereas \(m\) is an arbitrary fixed slope (not necessarily \(0\)), so the lines are not in general parallel to \(y = x_1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, there will be a set of parallel lines, and all lines intersect the line \(x = x_1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the lines will pass through a fixed point</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>there will be a set of parallel lines</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>all lines intersect the line \(x = x_1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>all lines will be parallel to the line \(y = x_1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_Q68 - Intersection and union of equivalence relations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(R\) and \(S\) be two equivalence relations on a non-void set \(A\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(R\) and \(S\) are two equivalence relations on a non-empty set \(A\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>An equivalence relation on \(A\) is reflexive, symmetric, and transitive.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Test whether \(R \cap S\) and \(R \cup S\) always satisfy reflexivity, symmetry, and transitivity.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(R \cap S\):<br/>- Reflexive: For all \(a \in A\), \((a, a) \in R\) and \((a, a) \in S\), so \((a, a) \in R \cap S\).<br/>- Symmetric: If \((a, b) \in R \cap S\), then \((a, b) \in R\) and \((a, b) \in S\), so \((b, a) \in R\) and \((b, a) \in S\), hence \((b, a) \in R \cap S\).<br/>- Transitive: If \((a, b), (b, c) \in R \cap S\), then both pairs are in \(R\) and in \(S\), so \((a, c) \in R\) and \((a, c) \in S\), hence \((a, c) \in R \cap S\).<br/>Thus, \(R \cap S\) is always an equivalence relation.<br/>2. For \(R \cup S\):<br/>Although \(R \cup S\) is reflexive and symmetric, it need not be transitive. For example, on \(A = \{1, 2, 3\}\), let \(R = \{(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)\}\) and \(S = \{(1, 1), (2, 2), (3, 3), (2, 3), (3, 2)\}\). Both \(R\) and \(S\) are equivalence relations, and \((1, 2), (2, 3) \in R \cup S\), but \((1, 3) \notin R \cup S\). Thus, \(R \cup S\) is in general not an equivalence relation.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(R \cap S\) is an equivalence relation, and \(R \cup S\) is not an equivalence relation.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(R \cup S\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(R \cap S\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(R \cap S\) is not equivalence relation</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(R \cup S\) is not equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

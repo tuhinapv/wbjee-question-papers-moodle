@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q08 - Electric field at centre of charged semicircular rod</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin glass rod is bent in a semicircle of radius \(R\). A charge is non-uniformly distributed along the rod with a linear charge density \(\lambda = \lambda_0 \sin \theta\) (\(\lambda_0\) is a positive constant). The electric field at the centre \(P\) of the semicircle is,</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Semicircular rod of radius R in x-y plane with angle theta measured from x-axis" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A thin glass rod forms a semicircle of radius \(R\) centred at the origin \(P\), spanning \(\theta\) from \(-\frac{\pi}{2}\) to \(+\frac{\pi}{2}\) around the positive \(x\)-axis. The linear charge density is \(\lambda = \lambda_0 \sin\theta\) with \(\lambda_0 > 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\theta \in \left(0, \frac{\pi}{2}\right)\), \(\lambda > 0\) (positively charged upper quadrant); for \(\theta \in \left(-\frac{\pi}{2}, 0\right)\), \(\lambda < 0\) (negatively charged lower quadrant). Unit vectors \(\hat{i}\) and \(\hat{j}\) point along the positive \(x\)- and \(y\)-axes, respectively.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The electric field at the origin due to an infinitesimal charge element \(dq = \lambda R\, d\theta\) at position \(\vec{r} = R(\cos\theta\,\hat{i} + \sin\theta\,\hat{j})\) is:<br/>\[d\vec{E} = -\frac{dq}{4\pi\varepsilon_0 R^2}(\cos\theta\,\hat{i} + \sin\theta\,\hat{j})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(dq = \lambda_0 R \sin\theta\, d\theta\):<br/>\[d\vec{E} = -\frac{\lambda_0}{4\pi\varepsilon_0 R}\sin\theta(\cos\theta\,\hat{i} + \sin\theta\,\hat{j})\,d\theta\]<br/>Integrating over the semicircle from \(\theta = -\frac{\pi}{2}\) to \(\frac{\pi}{2}\):<br/>\[E_x = -\frac{\lambda_0}{4\pi\varepsilon_0 R}\int_{-\pi/2}^{\pi/2} \sin\theta\cos\theta\, d\theta = 0\]<br/>(since \(\sin\theta\cos\theta\) is an odd function integrated over a symmetric interval).<br/>\[E_y = -\frac{\lambda_0}{4\pi\varepsilon_0 R}\int_{-\pi/2}^{\pi/2} \sin^2\theta\, d\theta = -\frac{\lambda_0}{4\pi\varepsilon_0 R}\cdot \frac{\pi}{2} = -\frac{\lambda_0}{8\varepsilon_0 R}\]<br/>Thus, the exact electric field at \(P\) is \(\vec{E} = -\frac{\lambda_0}{8\varepsilon_0 R}\hat{j}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>By symmetry, the positively charged upper half pushes a positive test charge at \(P\) downward (\(-\hat{j}\)) and the negatively charged lower half pulls it downward (\(-\hat{j}\)), while the horizontal components cancel. Note for review: the exact result is \(-\frac{\lambda_0}{8\varepsilon_0 R}\hat{j}\), whereas the source choices include an extra factor of \(\pi\) in the denominator, with \(-\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{j}\) being the only choice along the correct \(-\hat{j}\) direction.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{i}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{\lambda_0}{8\pi\varepsilon_0 R}\hat{i}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q09 - Force and torque on electric dipole near charged cylinder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a positively charged infinite cylinder with uniform volume charge density \(\rho > 0\). An electric dipole consisting of \(+Q\) and \(-Q\) charges attached to opposite ends of a massless rod is oriented as shown in the figure. At the instant as shown in the figure, the dipole will experience,</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Positively charged infinite vertical cylinder with an electric dipole to its right, +Q closer and upper-left, -Q farther and lower-right" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An infinitely long cylinder has uniform positive volume charge density \(\rho > 0\). To its right is an electric dipole with \(+Q\) closer to the cylinder (upper-left end) and \(-Q\) farther from the cylinder (lower-right end).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The electric field outside an infinite uniformly charged cylinder is directed radially outward (to the right at the dipole's position) and decreases inversely with radial distance \(r\) from the cylinder's axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Electric field magnitude outside a uniformly charged cylinder of radius \(R\):<br/>\[E(r) = \frac{\rho R^2}{2\varepsilon_0 r}\]<br/>Force on a point charge \(q\): \(\vec{F} = q\vec{E}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Net Force: The \(+Q\) charge experiences a force \(\vec{F}_+\) to the right (radially outward) of magnitude \(Q E(r_+)\), while the \(-Q\) charge experiences a force \(\vec{F}_-\) to the left (radially inward) of magnitude \(Q E(r_-)\). Because \(+Q\) is closer to the cylinder (\(r_+ < r_-\)), \(E(r_+) > E(r_-)\), so \(F_+ > F_-\). Hence, the net force on the dipole is to the right.<br/>2. Net Torque: About the centre of the dipole, the rightward force on the upper-left \(+Q\) charge and the leftward force on the lower-right \(-Q\) charge both produce a clockwise turning effect. Thus, the dipole experiences a clockwise torque.</p><p><strong>Step 5: Check and Final Answer</strong><br/>A dipole placed in a non-uniform field experiences both a net force toward the direction of the stronger force on the closer charge (here to the right) and a torque tending to align the dipole moment \(\vec{p}\) (pointing from \(-Q\) to \(+Q\)) with the rightward electric field (requiring clockwise rotation). Therefore, the dipole experiences a force to the right and a clockwise torque.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a force to the left and no torque.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a force to the right and a clockwise torque.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a force to the right and a counter clockwise torque.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no force but only a clockwise torque.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q10 - Charge distribution on two parallel conducting plates</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(12\ \mu\text{C}\) and \(6\ \mu\text{C}\) charges are given to the two conducting plates having same cross-sectional area and placed face to face close to each other as shown in the figure. The resulting charge distribution in \(\mu\text{C}\) on surfaces A, B, C and D are respectively,</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Two parallel conducting plates with charges 12 microcoulomb and 6 microcoulomb and surfaces labeled A, B, C, D from left to right" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two parallel conducting plates of equal cross-sectional area carry total charges \(Q_1 = 12\ \mu\text{C}\) (left plate, surfaces A and B) and \(Q_2 = 6\ \mu\text{C}\) (right plate, surfaces C and D).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The plates are in electrostatic equilibrium and placed close enough that edge effects are negligible, so electric field inside each conductor is zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law for two parallel conducting plates:<br/>1. The outermost surfaces carry equal charges equal to half the total charge: \(q_A = q_D = \frac{Q_1 + Q_2}{2}\).<br/>2. Facing inner surfaces carry equal and opposite charges: \(q_B = -q_C\).<br/>3. Charge conservation on each plate: \(q_A + q_B = Q_1\) and \(q_C + q_D = Q_2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Calculating the charge on the outermost surfaces A and D:<br/>\[q_A = q_D = \frac{12 + 6}{2} = 9\ \mu\text{C}\]<br/>Finding the charge on inner surface B:<br/>\[q_B = Q_1 - q_A = 12 - 9 = 3\ \mu\text{C}\]<br/>Finding the charge on inner surface C:<br/>\[q_C = -q_B = -3\ \mu\text{C}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking charge conservation on the right plate: \(q_C + q_D = -3 + 9 = 6\ \mu\text{C} = Q_2\). Thus, the charges on surfaces A, B, C, and D are \(9, 3, -3, 9\ \mu\text{C}\) respectively.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9, 3, -3, 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3, 9, -9, 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6, 6, -6, 12\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6, 6, 3, 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q11 - Magnetic force on sinusoidal current-carrying wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A wire carrying a steady current \(I\) is kept in the \(x\)-\(y\) plane along the curve \(y = A\sin\left(\frac{2\pi}{\lambda}x\right)\). A magnetic field \(B\) exists in the \(z\)-direction. The magnitude of the magnetic force in the portion of the wire between \(x = 0\) and \(x = \lambda\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Steady current in the wire \(= I\).<br/>Curve of the wire in the \(x\)-\(y\) plane: \(y = A\sin\left(\frac{2\pi}{\lambda}x\right)\).<br/>Uniform magnetic field \(\vec{B} = B\hat{k}\) along the \(z\)-direction.<br/>Segment endpoints: \(x = 0\) to \(x = \lambda\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The magnetic field \(B\) is uniform in space over the given portion of the wire.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The net magnetic force on a current-carrying wire of arbitrary shape in a uniform magnetic field depends only on the straight displacement vector \(\vec{L}\) from the starting point to the ending point:<br/>\[\vec{F} = I(\vec{L} \times \vec{B})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the coordinates of the endpoints:<br/>At \(x = 0\): \(y = A\sin(0) = 0\), so the start point is \((0, 0, 0)\).<br/>At \(x = \lambda\): \(y = A\sin(2\pi) = 0\), so the end point is \((\lambda, 0, 0)\).<br/>The effective displacement vector is:<br/>\[\vec{L} = \lambda\hat{i}\]<br/>Calculating the magnetic force:<br/>\[\vec{F} = I(\lambda\hat{i} \times B\hat{k}) = -I\lambda B\hat{j}\]<br/>The magnitude of the magnetic force is \(|\vec{F}| = I\lambda B\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The \(y\)-displacement over one full wavelength \(\lambda\) cancels out, leaving an effective length \(\lambda\) perpendicular to \(\vec{B}\). Hence, the magnitude of the magnetic force is \(I\lambda B\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2I\lambda B\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I\lambda B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I\lambda B / 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q12 - x-component of electric field from equipotential lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The figure represents two equipotential lines in \(x\)-\(y\) plane for an electric field. The \(x\)-component \(E_x\) of the electric field in space between these equipotential lines is,</p><p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Two parallel equipotential lines at 2 V and 4 V in the x-y plane with x and y in cm" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two parallel equipotential lines are shown in the \(x\)-\(y\) plane (with coordinates in \(\text{cm}\)).<br/>Along \(y = 0\): the \(2\text{ V}\) line intersects at \(x = 2\text{ cm}\), and the \(4\text{ V}\) line intersects at \(x = 4\text{ cm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the equipotential lines are parallel straight lines, the electric field in the region between them is uniform.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \(x\)-component of the electric field is the negative partial derivative of the electric potential with respect to \(x\) (holding \(y\) constant):<br/>\[E_x = -\frac{\partial V}{\partial x}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Along the \(x\)-axis (\(y = 0\)), the potential changes from \(V_1 = 2\text{ V}\) at \(x_1 = 2\text{ cm} = 0.02\text{ m}\) to \(V_2 = 4\text{ V}\) at \(x_2 = 4\text{ cm} = 0.04\text{ m}\).<br/>Therefore:<br/>\[E_x = -\frac{V_2 - V_1}{x_2 - x_1} = -\frac{4\text{ V} - 2\text{ V}}{0.04\text{ m} - 0.02\text{ m}} = -\frac{2\text{ V}}{0.02\text{ m}} = -100\text{ V/m}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Potential increases in the positive \(x\)-direction, so the \(x\)-component of the electric field must point in the negative \(x\)-direction (negative sign). Thus, \(E_x = -100\text{ V/m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(100\text{ V/m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-100\text{ V/m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(200\text{ V/m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-200\text{ V/m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q13 - Work done moving charge in electric dipole field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An electric dipole of dipole moment \(\vec{p}\) is placed at the origin of the co-ordinate system along the \(z\)-axis. The amount of work required to move a charge '\(q\)' from the point \((a, 0, 0)\) to the point \((0, 0, a)\) is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An electric dipole of dipole moment \(\vec{p} = p\hat{k}\) is at the origin \((0, 0, 0)\). A charge \(q\) is moved from initial point \(A(a, 0, 0)\) to final point \(B(0, 0, a)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(a\) is much larger than the dipole separation so the point-dipole potential formula applies. Work required by an external agent is \(W = q(V_B - V_A)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The electrostatic potential at position \(\vec{r}\) due to a dipole \(\vec{p}\) at the origin is:<br/>\[V(\vec{r}) = \frac{\vec{p} \cdot \hat{r}}{4\pi\varepsilon_0 r^2} = \frac{p\cos\theta}{4\pi\varepsilon_0 r^2}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At point \(A(a, 0, 0)\), the position vector is along the \(x\)-axis, which is perpendicular to \(\vec{p}\) (\(\theta_A = 90^\circ\)):<br/>\[V_A = \frac{p\cos 90^\circ}{4\pi\varepsilon_0 a^2} = 0\]<br/>At point \(B(0, 0, a)\), the position vector is along the positive \(z\)-axis, parallel to \(\vec{p}\) (\(\theta_B = 0^\circ\)) at distance \(r = a\):<br/>\[V_B = \frac{p\cos 0^\circ}{4\pi\varepsilon_0 a^2} = \frac{p}{4\pi\varepsilon_0 a^2}\]<br/>Work required to move the charge \(q\) from \(A\) to \(B\):<br/>\[W = q(V_B - V_A) = q\left(\frac{p}{4\pi\varepsilon_0 a^2} - 0\right) = \frac{pq}{4\pi\varepsilon_0 a^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Dimensionally, \(\frac{pq}{4\pi\varepsilon_0 a^2}\) has units of \(\text{J}\) (since \(p\) has units \(\text{C}\cdot\text{m}\)). Therefore, the required work is \(\frac{pq}{4\pi\varepsilon_0 a^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{pq}{4\pi\varepsilon_0 a}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{-pq}{4\pi\varepsilon_0 a^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{pq}{4\pi\varepsilon_0 a^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q14 - Direction of magnetic field in plane electromagnetic wave</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The electric field of a plane electromagnetic wave of wave number \(k\) and angular frequency \(\omega\) is given by \(\vec{E} = E_0(\hat{i} + \hat{j})\sin(kz - \omega t)\). Which of the following gives the direction of the associated magnetic field \(\vec{B}\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Electric field vector of the plane electromagnetic wave:<br/>\[\vec{E} = E_0(\hat{i} + \hat{j})\sin(kz - \omega t)\]</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The wave propagates in vacuum or a linear isotropic medium, where \(\vec{E}\), \(\vec{B}\), and the propagation direction \(\hat{n}\) form a right-handed orthogonal triad.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From the phase \((kz - \omega t)\), the wave propagates in the positive \(z\)-direction (\(\hat{n} = \hat{k}\)). The associated magnetic field is given by:<br/>\[\vec{B} = \frac{1}{c}(\hat{n} \times \vec{E})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the cross product \(\hat{k} \times (\hat{i} + \hat{j})\):<br/>\[\hat{k} \times (\hat{i} + \hat{j}) = (\hat{k} \times \hat{i}) + (\hat{k} \times \hat{j}) = \hat{j} - \hat{i} = -\hat{i} + \hat{j}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking orthogonality: \((-\hat{i} + \hat{j})\cdot(\hat{i} + \hat{j}) = -1 + 1 = 0\), and \((-\hat{i} + \hat{j})\cdot\hat{k} = 0\). Also, \((\hat{i} + \hat{j})\times(-\hat{i} + \hat{j}) = 2\hat{k}\), confirming propagation along \(+\hat{k}\). Thus, the direction of \(\vec{B}\) is along \(-\hat{i} + \hat{j}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{k}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\hat{i} + \hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\hat{i} - \hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{i} - \hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q15 - Helical trajectory and time in uniform magnetic field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charged particle in a uniform magnetic field \(\vec{B} = B_0\hat{k}\) starts moving from the origin with velocity \(v = 3\hat{i} + 4\hat{k}\text{ m/s}\). The trajectory of the particle and the time \(t\) at which it reaches \(2\text{ m}\) above \(x\)-\(y\) plane are,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Uniform magnetic field: \(\vec{B} = B_0\hat{k}\).<br/>Initial position: \((0, 0, 0)\).<br/>Initial velocity: \(\vec{v} = 3\hat{i} + 4\hat{k}\text{ m/s}\).<br/>Target height above the \(x\)-\(y\) plane: \(z = 2\text{ m}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Only the Lorentz magnetic force acts on the particle; gravity is neglected.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic force: \(\vec{F} = q(\vec{v} \times \vec{B})\).<br/>Since \(\vec{F}\) is perpendicular to \(\vec{B} = B_0\hat{k}\), the \(z\)-component of acceleration is \(a_z = 0\), so \(v_z\) remains constant. Because \(\vec{v}\) has both a nonzero perpendicular component (\(v_\perp = 3\text{ m/s}\)) and a nonzero parallel component (\(v_\parallel = 4\text{ m/s}\)) relative to \(\vec{B}\), the particle executes circular motion in the \(x\)-\(y\) plane combined with uniform translation along \(z\), forming a helix.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Trajectory: Helical path.<br/>2. Time to reach \(z = 2\text{ m}\):<br/>\[t = \frac{z}{v_z} = \frac{2\text{ m}}{4\text{ m/s}} = \frac{1}{2}\text{ s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The \(z\)-motion is unaffected by the magnetic field along \(\hat{k}\), so \(z = v_z t = 4 \times \frac{1}{2} = 2\text{ m}\). Hence, the trajectory is a helical path and the time taken is \(\frac{1}{2}\text{ sec}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Circular path, \(\frac{1}{2}\text{ sec.}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Helical path, \(\frac{1}{2}\text{ sec.}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Circular path, \(\frac{2}{3}\text{ sec.}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Helical path, \(\frac{2}{3}\text{ sec.}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q16 - Resistance of voltmeter in series-parallel DC circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In an experiment on a circuit as shown in the figure, the voltmeter shows \(8\text{ V}\) reading. The resistance of the voltmeter is,</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Circuit with 10 V battery connected in series with 20 ohm resistor and a parallel combination of 160 ohm resistor and voltmeter V" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Supply EMF: \(E = 10\text{ V}\) (ideal battery with zero internal resistance).<br/>Series resistor: \(R_2 = 20\ \Omega\).<br/>Resistor in parallel with voltmeter: \(R_1 = 160\ \Omega\).<br/>Voltmeter reading (voltage across the parallel combination): \(V_1 = 8\text{ V}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Connecting wires and the \(10\text{ V}\) source have negligible resistance. Let \(R_V\) be the resistance of the voltmeter.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Kirchhoff's Voltage Law (KVL): \(E = V_1 + V_2\).<br/>2. Ohm's Law: \(I = \frac{V_2}{R_2} = \frac{V_1}{R_{\text{eq}}}\).<br/>3. Parallel combination resistance: \(\frac{1}{R_{\text{eq}}} = \frac{1}{R_1} + \frac{1}{R_V}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Voltage across the \(20\ \Omega\) resistor:<br/>\[V_2 = E - V_1 = 10\text{ V} - 8\text{ V} = 2\text{ V}\]<br/>Total current in the circuit:<br/>\[I = \frac{V_2}{R_2} = \frac{2\text{ V}}{20\ \Omega} = 0.1\text{ A}\]<br/>Equivalent resistance of the parallel combination of \(160\ \Omega\) and \(R_V\):<br/>\[R_{\text{eq}} = \frac{V_1}{I} = \frac{8\text{ V}}{0.1\text{ A}} = 80\ \Omega\]<br/>Solving for \(R_V\):<br/>\[\frac{1}{80} = \frac{1}{160} + \frac{1}{R_V} \implies \frac{1}{R_V} = \frac{1}{80} - \frac{1}{160} = \frac{1}{160} \implies R_V = 160\ \Omega\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(R_V = 160\ \Omega\), the parallel combination is \(80\ \Omega\), which in series with \(20\ \Omega\) gives \(100\ \Omega\) total resistance, a current of \(0.1\text{ A}\), and \(8\text{ V}\) across the parallel branch. Thus, the resistance of the voltmeter is \(160\ \Omega\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(20\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(320\ \Omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(160\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1.44\text{ k}\Omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q17 - Maximum fringe visibility for coherent interference sources</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An interference pattern is obtained with two coherent sources of intensity ratio \(n:1\). The ratio \(\frac{I_{\text{Max}} - I_{\text{Min}}}{I_{\text{Max}} + I_{\text{Min}}}\) will be maximum if</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two coherent sources have intensity ratio \(\frac{I_1}{I_2} = n\) (with \(n \ge 1\) or \(n > 0\)). We want to maximize the fringe visibility \(\frac{I_{\text{Max}} - I_{\text{Min}}}{I_{\text{Max}} + I_{\text{Min}}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The two waves are coherent and have the same polarization so they interfere completely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two coherent sources of intensities \(I_1\) and \(I_2\):<br/>\[I_{\text{Max}} = \left(\sqrt{I_1} + \sqrt{I_2}\right)^2, \quad I_{\text{Min}} = \left(\sqrt{I_1} - \sqrt{I_2}\right)^2\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(I_1 = nI_0\) and \(I_2 = I_0\). Then:<br/>\[I_{\text{Max}} = I_0(\sqrt{n} + 1)^2 = I_0(n + 1 + 2\sqrt{n})\]<br/>\[I_{\text{Min}} = I_0(\sqrt{n} - 1)^2 = I_0(n + 1 - 2\sqrt{n})\]<br/>Substituting into the visibility ratio:<br/>\[\frac{I_{\text{Max}} - I_{\text{Min}}}{I_{\text{Max}} + I_{\text{Min}}} = \frac{4\sqrt{n}}{2(n + 1)} = \frac{2\sqrt{n}}{n + 1}\]<br/>By the AM-GM inequality, \(n + 1 \ge 2\sqrt{n}\) for all \(n > 0\), so:<br/>\[\frac{2\sqrt{n}}{n + 1} \le 1\]<br/>Equality (the maximum value of \(1\)) holds when \(n = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(n = 1\), the two sources have equal intensity, so \(I_{\text{Min}} = 0\) and the visibility ratio reaches its maximum possible value of \(1\). Thus, the ratio is maximum if \(n = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(n = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n = 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q18 - Current in wire inducing clockwise current in coil</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A circular coil is placed near a current carrying conductor, both lying on the plane of the paper. The current is flowing through the conductor in such a way that the induced current in the loop is clockwise as shown in the figure. The current in the wire is,</p><p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Circular coil on the left with clockwise induced current next to a vertical straight conductor on the right labeled Up and Down" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By Faraday's law of electromagnetic induction, an induced current arises in a stationary closed loop only when the magnetic flux through it changes with time. By Lenz's law, the induced current opposes the change in magnetic flux through the loop.</p><p><strong>Step 2: Evaluation of the Induced Field</strong><br/>Since the induced current in the circular coil is clockwise, the magnetic field produced by this induced current inside the coil is directed into the plane of the paper.</p><p><strong>Step 3: Application of Right-Hand Rule and Lenz's Law</strong><br/>1. A steady current produces a constant magnetic flux and therefore zero induced current.<br/>2. An alternating current reverses direction periodically, so the induced current would alternate between clockwise and anticlockwise rather than remaining clockwise.<br/>3. For a time-dependent current in the vertical wire on the right: if the current is upward and increasing, the magnetic field at the coil (to the left of the wire) is out of the plane and increasing, so Lenz's law induces a clockwise current (into the plane) to oppose the increase. Conversely, if the current is downward and decreasing, the magnetic field at the coil is into the plane and decreasing, which also induces a clockwise current to oppose the decrease.</p><p><strong>Step 4: Final Conclusion</strong><br/>The current in the wire must be time-dependent. Because the problem statement does not specify whether the magnitude of the current is increasing or decreasing, both an increasing upward current and a decreasing downward current can induce a clockwise current; this question is flagged for review regarding the intended sign of \(\frac{dI}{dt}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>time dependent and downward.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>steady and upward.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>time dependent and upward.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>An alternating current.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q19 - Final image position and magnification for three convex lenses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three identical convex lenses each of focal length \(f\) are placed in a straight line separated by a distance \(f\) from each other. An object is located at \(f/2\) in front of the leftmost lens. Then,</p><p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Three identical convex lenses in a straight line with an object to the left of the first lens" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three identical thin convex lenses \(L_1, L_2, L_3\) each have focal length \(+f\).<br/>Separation between consecutive lenses: \(d_{12} = d_{23} = f\).<br/>Object distance in front of \(L_1\): \(u_1 = -\frac{f}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the Cartesian sign convention with light travelling from left to right: distances measured along the incident light are positive, and distances opposite to the incident light are negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Thin lens formula: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\).<br/>Lateral magnification for each lens: \(m_i = \frac{v_i}{u_i}\).<br/>Total magnification: \(m = m_1 m_2 m_3\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For the first lens (\(L_1\)), with \(u_1 = -\frac{f}{2}\):<br/>\[\frac{1}{v_1} = \frac{1}{f} + \frac{1}{-f/2} = -\frac{1}{f} \implies v_1 = -f\]<br/>\[m_1 = \frac{-f}{-f/2} = +2\]<br/>2. For the second lens (\(L_2\)), located at distance \(f\) behind \(L_1\), the image from \(L_1\) is at distance \(f + f = 2f\) in front of \(L_2\), so \(u_2 = -2f\):<br/>\[\frac{1}{v_2} = \frac{1}{f} + \frac{1}{-2f} = \frac{1}{2f} \implies v_2 = +2f\]<br/>\[m_2 = \frac{2f}{-2f} = -1\]<br/>3. For the third lens (\(L_3\)), located at distance \(f\) behind \(L_2\), the image from \(L_2\) lies \(2f - f = f\) behind \(L_3\), acting as a virtual object with \(u_3 = +f\):<br/>\[\frac{1}{v_3} = \frac{1}{f} + \frac{1}{+f} = \frac{2}{f} \implies v_3 = +\frac{f}{2}\]<br/>\[m_3 = \frac{f/2}{f} = +\frac{1}{2}\]<br/>4. Total magnification:<br/>\[m = m_1 m_2 m_3 = (+2)(-1)\left(+\frac{1}{2}\right) = -1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(v_3 = +\frac{f}{2}\), the final image is real and formed at distance \(f/2\) behind the rightmost lens, with overall magnification \(-1\) (inverted and same size as the object).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Final image will be at \(f/2\) behind the rightmost lens and its magnification will be \(-1\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Final image will be at \(f/2\) behind the rightmost lens and its magnification will be \(+1\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Final image will be at \(f\) behind the rightmost lens and its magnification will be \(-1\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Final image will be at \(f\) behind the rightmost lens and its magnification will be \(+1\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2023_CAT1_MCQ_Q20 - Wave velocity relation from Snell law graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ray of monochromatic light is incident on the plane surface of separation between two media \(X\) and \(Y\) with angle of incidence '\(i\)' in medium \(X\) and angle of refraction '\(r\)' in medium \(Y\). The given graph shows the relation between \(\sin i\) and \(\sin r\). If \(V_X\) and \(V_Y\) are the velocities of the ray in media \(X\) and \(Y\) respectively, then which of the following is true?</p><p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Graph of sin r versus sin i showing a straight line through origin at 30 degrees to the sin i axis" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Monochromatic light refracts from medium \(X\) (angle of incidence \(i\), speed \(V_X\)) into medium \(Y\) (angle of refraction \(r\), speed \(V_Y\)).<br/>The graph of \(\sin r\) (vertical axis) against \(\sin i\) (horizontal axis) is a straight line through the origin inclined at \(30^\circ\) to the \(\sin i\) axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both media are homogeneous and isotropic, and the frequency of monochromatic light remains unchanged upon refraction.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Snell's law in terms of wave speeds:<br/>\[\frac{\sin i}{\sin r} = \frac{V_X}{V_Y}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the graph, the slope of \(\sin r\) versus \(\sin i\) is:<br/>\[\frac{\sin r}{\sin i} = \tan 30^\circ = \frac{1}{\sqrt{3}}\]<br/>Taking the reciprocal and applying Snell's law:<br/>\[\frac{V_X}{V_Y} = \frac{\sin i}{\sin r} = \sqrt{3} \implies V_X = \sqrt{3} V_Y\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(V_X = \sqrt{3} V_Y > V_Y\), medium \(X\) is optically rarer than medium \(Y\), so total internal reflection cannot occur when light is incident from \(X\) onto \(Y\), and the frequency remains the same in both media. Therefore, \(V_X = \sqrt{3} V_Y\) is true.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(V_X = \frac{1}{\sqrt{3}} V_Y\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(V_X = \sqrt{3} V_Y\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Total internal reflection can happen when the light is incident in medium \(X\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(v_X = \sqrt{3} v_Y\), where \(v_X\) and \(v_Y\) are frequencies of the light in medium \(X\) and \(Y\) respectively.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

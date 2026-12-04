@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q01 - Hundredth power of a rotation matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(A = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\) and \(\theta = \frac{2\pi}{7}\), then \(A^{100} = A \times A \times \dots\) (100 times) is equal to</p><hr/><p>যদি \(A = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\) ও \(\theta = \frac{2\pi}{7}\) হয়, তবে \(A^{100} = A \times A \times \dots\) (100 বার) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(2 \times 2\) matrix \(A = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\) with angle \(\theta = \frac{2\pi}{7}\), and we need to find \(A^{100}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard matrix multiplication and radian measure for trigonometric functions are used.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a rotation matrix \(A(\theta) = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\), repeated multiplication satisfies \(A^n = \begin{pmatrix} \cos n\theta & -\sin n\theta \\ \sin n\theta & \cos n\theta \end{pmatrix}\) for any positive integer \(n\). Also, \(\cos(2k\pi + \alpha) = \cos \alpha\) and \(\sin(2k\pi + \alpha) = \sin \alpha\) for any integer \(k\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the power rule for rotation matrices with \(n = 100\):<br/>\(A^{100} = \begin{pmatrix} \cos 100\theta & -\sin 100\theta \\ \sin 100\theta & \cos 100\theta \end{pmatrix}\).<br/>Since \(\theta = \frac{2\pi}{7}\), we have \(7\theta = 2\pi\).<br/>Dividing \(100\) by \(7\) gives \(100 = 7 \times 14 + 2\), so:<br/>\(100\theta = 14(7\theta) + 2\theta = 14(2\pi) + 2\theta = 28\pi + 2\theta\).<br/>Using periodicity of sine and cosine:<br/>\(\cos(28\pi + 2\theta) = \cos 2\theta\) and \(\sin(28\pi + 2\theta) = \sin 2\theta\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting back into the matrix form, \(A^{100} = \begin{pmatrix} \cos 2\theta & -\sin 2\theta \\ \sin 2\theta & \cos 2\theta \end{pmatrix}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত আছে \(2 \times 2\) ম্যাট্রিক্স \(A = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\), যেখানে \(\theta = \frac{2\pi}{7}\), এবং আমাদের \(A^{100}\) নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সাধারণ ম্যাট্রিক্স গুণন এবং ত্রিকোণমিতিক অপেক্ষকের জন্য রেডিয়ান পরিমাপ ব্যবহার করা হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একটি ঘূর্ণন ম্যাট্রিক্স \(A(\theta) = \begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\)-এর ক্ষেত্রে যেকোনো ধনাত্মক পূর্ণসংখ্যা \(n\)-এর জন্য \(A^n = \begin{pmatrix} \cos n\theta & -\sin n\theta \\ \sin n\theta & \cos n\theta \end{pmatrix}\) হয়। এছাড়া যেকোনো পূর্ণসংখ্যা \(k\)-এর জন্য \(\cos(2k\pi + \alpha) = \cos \alpha\) এবং \(\sin(2k\pi + \alpha) = \sin \alpha\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(n = 100\)-এর জন্য ঘূর্ণন ম্যাট্রিক্সের ঘাত সূত্র প্রয়োগ করে পাই:<br/>\(A^{100} = \begin{pmatrix} \cos 100\theta & -\sin 100\theta \\ \sin 100\theta & \cos 100\theta \end{pmatrix}\)।<br/>যেহেতু \(\theta = \frac{2\pi}{7}\), তাই \(7\theta = 2\pi\)।<br/>\(100\)-কে \(7\) দিয়ে ভাগ করলে পাই \(100 = 7 \times 14 + 2\), সুতরাং:<br/>\(100\theta = 14(7\theta) + 2\theta = 14(2\pi) + 2\theta = 28\pi + 2\theta\)।<br/>সাইন ও কোসাইনের পর্যায়বৃত্ত ধর্ম ব্যবহার করে:<br/>\(\cos(28\pi + 2\theta) = \cos 2\theta\) এবং \(\sin(28\pi + 2\theta) = \sin 2\theta\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>মানগুলি ম্যাট্রিক্সে বসিয়ে চূড়ান্ত উত্তর পাওয়া যায় \(A^{100} = \begin{pmatrix} \cos 2\theta & -\sin 2\theta \\ \sin 2\theta & \cos 2\theta \end{pmatrix}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{pmatrix} \cos 2\theta & -\sin 2\theta \\ \sin 2\theta & \cos 2\theta \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} \cos \theta & -\sin \theta \\ \sin \theta & \cos \theta \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q02 - Alternating sum of even polynomial coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((1 + x + x^2 + x^3)^5 = \sum_{k=0}^{15} a_k x^k\) then \(\sum_{k=0}^{7} (-1)^k \cdot a_{2k}\) is equal to</p><hr/><p>যদি \((1 + x + x^2 + x^3)^5 = \sum_{k=0}^{15} a_k x^k\) হয়, তবে \(\sum_{k=0}^{7} (-1)^k \cdot a_{2k}\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial identity \((1 + x + x^2 + x^3)^5 = \sum_{k=0}^{15} a_k x^k\) and asked to evaluate the alternating sum of even-indexed coefficients \(\sum_{k=0}^{7} (-1)^k a_{2k}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All coefficients \(a_k\) are real numbers, and the imaginary unit \(i = \sqrt{-1}\) satisfies \(i^2 = -1\), \(i^3 = -i\), and \(i^4 = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Substituting \(x = i\) into a polynomial with real coefficients separates the even-indexed terms (with alternating signs) into the real part and the odd-indexed terms into the imaginary part.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = i\) into both sides of the given identity:<br/>Left-hand side: \((1 + i + i^2 + i^3)^5 = (1 + i - 1 - i)^5 = 0^5 = 0\).<br/>Right-hand side: \(\sum_{k=0}^{15} a_k i^k = (a_0 - a_2 + a_4 - a_6 + a_8 - a_{10} + a_{12} - a_{14}) + i(a_1 - a_3 + a_5 - a_7 + a_9 - a_{11} + a_{13} - a_{15})\).<br/>Equating the real parts on both sides:<br/>\(\sum_{k=0}^{7} (-1)^k a_{2k} = a_0 - a_2 + a_4 - a_6 + a_8 - a_{10} + a_{12} - a_{14} = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(1 + i + i^2 + i^3 = 0\), both real and imaginary parts of the expansion vanish at \(x = i\). Therefore, the required sum is \(0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত বহুপদী অভেদটি হলো \((1 + x + x^2 + x^3)^5 = \sum_{k=0}^{15} a_k x^k\) এবং আমাদের জোড় ক্রমের সহগগুলির পর্যায়ক্রমিক চিহ্নযুক্ত সমষ্টি \(\sum_{k=0}^{7} (-1)^k a_{2k}\) নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল সহগ \(a_k\) বাস্তব সংখ্যা এবং কাল্পনিক একক \(i = \sqrt{-1}\) এর জন্য \(i^2 = -1\), \(i^3 = -i\) এবং \(i^4 = 1\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>বাস্তব সহগবিশিষ্ট কোনো বহুপদীতে \(x = i\) বসালে জোড় ক্রমের পদগুলি (পর্যায়ক্রমিক চিহ্নসহ) বাস্তব অংশে এবং বিজোড় ক্রমের পদগুলি কাল্পনিক অংশে পৃথক হয়ে যায়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত অভেদের উভয় পক্ষে \(x = i\) বসিয়ে পাই:<br/>বামপক্ষ: \((1 + i + i^2 + i^3)^5 = (1 + i - 1 - i)^5 = 0^5 = 0\)।<br/>ডানপক্ষ: \(\sum_{k=0}^{15} a_k i^k = (a_0 - a_2 + a_4 - a_6 + a_8 - a_{10} + a_{12} - a_{14}) + i(a_1 - a_3 + a_5 - a_7 + a_9 - a_{11} + a_{13} - a_{15})\)।<br/>উভয় পক্ষের বাস্তব অংশ সমান করে পাই:<br/>\(\sum_{k=0}^{7} (-1)^k a_{2k} = a_0 - a_2 + a_4 - a_6 + a_8 - a_{10} + a_{12} - a_{14} = 0\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(1 + i + i^2 + i^3 = 0\), তাই \(x = i\)-তে বিস্তৃতির বাস্তব ও কাল্পনিক উভয় অংশই শূন্য হয়। অতএব, নির্ণেয় মান \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4^5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4^4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q03 - Multinomial coefficient in trinomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The coefficient of \(a^{10}b^7c^3\) in the expansion of \((bc + ca + ab)^{10}\) is</p><hr/><p>\((bc + ca + ab)^{10}\) এর বিস্তৃতিতে \(a^{10}b^7c^3\) -এর সহগ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the coefficient of \(a^{10}b^7c^3\) in the expansion of \((bc + ca + ab)^{10}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The exponents of each term in the multinomial expansion are non-negative integers \(p, q, r \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the multinomial theorem, the general term in the expansion of \((x + y + z)^n\) is \(\frac{n!}{p!q!r!} x^p y^q z^r\), where \(p + q + r = n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The general term in \((bc + ca + ab)^{10}\) is:<br/>\(\frac{10!}{p!q!r!} (bc)^p (ca)^q (ab)^r = \frac{10!}{p!q!r!} a^{q+r} b^{p+r} c^{p+q}\),<br/>where \(p + q + r = 10\).<br/>Matching the powers with \(a^{10}b^7c^3\):<br/>\(q + r = 10\)<br/>\(p + r = 7\)<br/>\(p + q = 3\)<br/>Subtracting each equation from \(p + q + r = 10\):<br/>\(p = 10 - 10 = 0\),<br/>\(q = 10 - 7 = 3\),<br/>\(r = 10 - 3 = 7\).<br/>Therefore, the coefficient is:<br/>\(\frac{10!}{0!3!7!} = \frac{10 \times 9 \times 8 \times 7!}{1 \times 6 \times 7!} = \frac{720}{6} = 120\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the exponents: \(q + r = 3 + 7 = 10\), \(p + r = 0 + 7 = 7\), and \(p + q = 0 + 3 = 3\), with \(p + q + r = 10\). Thus, the coefficient is \(120\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\((bc + ca + ab)^{10}\) এর বিস্তৃতিতে \(a^{10}b^7c^3\) পদের সহগ নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বহুপদী বিস্তৃতির প্রতিটি পদের ঘাত অ-ঋণাত্মক পূর্ণসংখ্যা \(p, q, r \ge 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মাল্টিনোমিয়াল উপপাদ্য অনুযায়ী \((x + y + z)^n\) এর বিস্তৃতিতে সাধারণ পদ হলো \(\frac{n!}{p!q!r!} x^p y^q z^r\), যেখানে \(p + q + r = n\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\((bc + ca + ab)^{10}\) এর সাধারণ পদ হলো:<br/>\(\frac{10!}{p!q!r!} (bc)^p (ca)^q (ab)^r = \frac{10!}{p!q!r!} a^{q+r} b^{p+r} c^{p+q}\),<br/>যেখানে \(p + q + r = 10\)।<br/>\(a^{10}b^7c^3\) এর ঘাতের সাথে তুলনা করে পাই:<br/>\(q + r = 10\)<br/>\(p + r = 7\)<br/>\(p + q = 3\)<br/>\(p + q + r = 10\) থেকে প্রতিটি সমীকরণ বিয়োগ করে পাই:<br/>\(p = 10 - 10 = 0\),<br/>\(q = 10 - 7 = 3\),<br/>\(r = 10 - 3 = 7\)।<br/>সুতরাং নির্ণেয় সহগ:<br/>\(\frac{10!}{0!3!7!} = \frac{10 \times 9 \times 8 \times 7!}{1 \times 6 \times 7!} = \frac{720}{6} = 120\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>ঘাতগুলি যাচাই করলে পাই \(q + r = 3 + 7 = 10\), \(p + r = 0 + 7 = 7\) এবং \(p + q = 0 + 3 = 3\), যেখানে \(p + q + r = 10\)। অতএব, নির্ণেয় সহগ \(120\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(140\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(150\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(120\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(160\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q04 - Permutations with a contiguous block of numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The numbers \(1, 2, 3, \dots, m\) are arranged in random order. The number of ways this can be done, so that the numbers \(1, 2, \dots, r\) (\(r \lt m\)) appears as neighbours is</p><hr/><p>\(1, 2, 3, \dots, m\) সংখ্যাগুলিকে যথেষ্ট ভাবে সাজানো হলে যেগুলিতে \(1, 2, \dots, r\) (\(r \lt m\)) সামিপ্যে থাকবে তার সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(m\) distinct numbers \(1, 2, 3, \dots, m\). The subset of \(r\) numbers \(1, 2, \dots, r\) (with \(r \lt m\)) must appear together as neighbours in the arrangement.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>"Appear as neighbours" means the numbers \(1, 2, \dots, r\) occupy \(r\) consecutive positions in any internal order among themselves.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the fundamental principle of counting and the block method for permutations, \(n\) distinct objects can be arranged in a row in \(n!\) ways.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Treat the \(r\) numbers \(1, 2, \dots, r\) as a single combined block.<br/>Outside this block, there are \(m - r\) remaining numbers.<br/>Together, we have \((m - r) + 1 = m - r + 1\) units to arrange.<br/>These \(m - r + 1\) units can be arranged in \((m - r + 1)!\) ways.<br/>Within the block, the \(r\) distinct numbers can be permuted among themselves in \(r!\) ways.<br/>By the multiplication principle, the total number of arrangements is \((m - r + 1)! \, r!\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(r = 1\), the formula gives \(m! \cdot 1! = m!\), which is the total number of permutations of \(m\) numbers. Thus, the number of ways is \((m - r + 1)! \, r!\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>মোট \(m\) টি পৃথক সংখ্যা \(1, 2, 3, \dots, m\) দেওয়া আছে। এদের মধ্যে \(r\) টি সংখ্যা \(1, 2, \dots, r\) (\(r \lt m\)) পরপর পাশাপাশি (সামিপ্যে) থাকতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পাশাপাশি থাকার অর্থ হলো \(1, 2, \dots, r\) সংখ্যাগুলি নিজেদের মধ্যে যেকোনো ক্রমে থেকে একটি অবিচ্ছিন্ন \(r\)-সংখ্যক স্থানের গুচ্ছ তৈরি করবে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>গণনার মৌলিক নীতি এবং বিন্যাসের ব্লক পদ্ধতি অনুযায়ী \(n\) টি ভিন্ন বস্তুকে এক সারিতে \(n!\) উপায়ে সাজানো যায়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(1, 2, \dots, r\) সংখ্যা \(r\)-টিকে একটি একক গুচ্ছ বা ব্লক হিসেবে ধরা হলো।<br/>এই গুচ্ছের বাইরে আরও \(m - r\) টি সংখ্যা রয়েছে।<br/>সুতরাং মোট \((m - r) + 1 = m - r + 1\) টি একককে সাজাতে হবে।<br/>এই \(m - r + 1\) টি একককে \((m - r + 1)!\) উপায়ে সাজানো যায়।<br/>আবার গুচ্ছের ভেতরের \(r\) টি ভিন্ন সংখ্যা নিজেদের মধ্যে \(r!\) উপায়ে বিন্যস্ত হতে পারে।<br/>গুণন নীতি অনুযায়ী মোট বিন্যাস সংখ্যা হলো \((m - r + 1)! \, r!\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(r = 1\) বসালে সূত্রটি \(m! \cdot 1! = m!\) দেয়, যা \(m\) টি সংখ্যার মোট বিন্যাস সংখ্যার সমান। অতএব, নির্ণেয় সংখ্যা হলো \((m - r + 1)! \, r!\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((m - r)!\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((m - r + 1)!\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((m - r)! \, r!\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((m - r + 1)! \, r!\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q05 - Finding exponent k in a determinant identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\begin{vmatrix} x^k & x^{k+2} & x^{k+3} \\ y^k & y^{k+2} & y^{k+3} \\ z^k & z^{k+2} & z^{k+3} \end{vmatrix} = (x - y)(y - z)(z - x)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right)\), then</p><hr/><p>যদি \(\begin{vmatrix} x^k & x^{k+2} & x^{k+3} \\ y^k & y^{k+2} & y^{k+3} \\ z^k & z^{k+2} & z^{k+3} \end{vmatrix} = (x - y)(y - z)(z - x)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right)\) হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the determinant equation \(\begin{vmatrix} x^k & x^{k+2} & x^{k+3} \\ y^k & y^{k+2} & y^{k+3} \\ z^k & z^{k+2} & z^{k+3} \end{vmatrix} = (x - y)(y - z)(z - x)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right)\), where \(x, y, z\) are non-zero distinct variables, and we need to find \(k\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x, y, z \neq 0\) and pairwise distinct so that neither side vanishes identically.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Common factors from each row of a determinant can be factored out. Also, the standard determinant identity is:<br/>\(\begin{vmatrix} 1 & x^2 & x^3 \\ 1 & y^2 & y^3 \\ 1 & z^2 & z^3 \end{vmatrix} = (x - y)(y - z)(z - x)(xy + yz + zx)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Factor out \(x^k\), \(y^k\), and \(z^k\) from the first, second, and third rows respectively:<br/>\(\Delta = x^k y^k z^k \begin{vmatrix} 1 & x^2 & x^3 \\ 1 & y^2 & y^3 \\ 1 & z^2 & z^3 \end{vmatrix} = (xyz)^k (x - y)(y - z)(z - x)(xy + yz + zx)\).<br/>Rewrite the right-hand side:<br\>(x - y)(y - z)(z - x)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right) = (x - y)(y - z)(z - x)\left(\frac{xy + yz + zx}{xyz}\right) = (xyz)^{-1}(x - y)(y - z)(z - x)(xy + yz + zx)\).<br/>Comparing both sides gives \((xyz)^k = (xyz)^{-1}\), so \(k = -1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equating degrees of homogeneity in \(x, y, z\): the determinant has degree \(k + (k+2) + (k+3) = 3k + 5\), while the right-hand side has degree \(3 - 1 = 2\). Solving \(3k + 5 = 2\) confirms \(k = -1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত নির্ণায়ক সমীকরণটি হলো \(\begin{vmatrix} x^k & x^{k+2} & x^{k+3} \\ y^k & y^{k+2} & y^{k+3} \\ z^k & z^{k+2} & z^{k+3} \end{vmatrix} = (x - y)(y - z)(z - x)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right)\), যেখানে \(x, y, z\) অশূন্য ও ভিন্ন চলরাশি। আমাদের \(k\)-এর মান নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরা হলো \(x, y, z \neq 0\) এবং পরস্পর ভিন্ন যাতে উভয় পক্ষ অভিন্নভাবে শূন্য না হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নির্ণায়কের প্রতিটি সারি থেকে সাধারণ উৎপাদক বাইরে নেওয়া যায়। এছাড়া পরিচিত নির্ণায়ক অভেদ হলো:<br/>\(\begin{vmatrix} 1 & x^2 & x^3 \\ 1 & y^2 & y^3 \\ 1 & z^2 & z^3 \end{vmatrix} = (x - y)(y - z)(z - x)(xy + yz + zx)\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম, দ্বিতীয় ও তৃতীয় সারি থেকে যথাক্রমে \(x^k\), \(y^k\) এবং \(z^k\) সাধারণ উৎপাদক হিসেবে বাইরে নিয়ে পাই:<br/>\(\Delta = x^k y^k z^k \begin{vmatrix} 1 & x^2 & x^3 \\ 1 & y^2 & y^3 \\ 1 & z^2 & z^3 \end{vmatrix} = (xyz)^k (x - y)(y - z)(z - x)(xy + yz + zx)\)<br/>ডানপক্ষকে সরল করে পাই:<br/>\((x - y)(y - z)(z - x)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right) = (x - y)(y - z)(z - x)\left(\frac{xy + yz + zx}{xyz}\right) = (xyz)^{-1}(x - y)(y - z)(z - x)(xy + yz + zx)\)<br/>উভয় পক্ষ তুলনা করে পাই \((xyz)^k = (xyz)^{-1}\), অর্থাৎ \(k = -1\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x, y, z\)-এর সমমাত্রিক ঘাত তুলনা করলে: বামপক্ষের ঘাত \(k + (k+2) + (k+3) = 3k + 5\) এবং ডানপক্ষের ঘাত \(3 - 1 = 2\)। \(3k + 5 = 2\) সমাধান করলে \(k = -1\) পাওয়া যায়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = -3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(k = -1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q06 - Solving a matrix equation using inverses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix} \cdot A \cdot \begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\), then \(A =\)</p><hr/><p>যদি \(\begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix} \cdot A \cdot \begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\) হয়, তবে \(A =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the matrix equation \(P A Q = I\), where \(P = \begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix}\), \(Q = \begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix}\), and \(I = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Matrix multiplication is associative, and both \(P\) and \(Q\) must be invertible if their product with \(A\) equals the identity matrix \(I\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(P A Q = I\), then pre-multiplying by \(P^{-1}\) and post-multiplying by \(Q^{-1}\) yields \(A = P^{-1} Q^{-1}\). For a \(2 \times 2\) matrix \(M = \begin{bmatrix} a & b \\ c & d \end{bmatrix}\) with \(\det(M) = ad - bc \neq 0\), the inverse is \(M^{-1} = \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find \(P^{-1}\):<br/>\(\det(P) = (2)(2) - (1)(3) = 4 - 3 = 1\), so \(P^{-1} = \begin{bmatrix} 2 & -1 \\ -3 & 2 \end{bmatrix}\).<br/>Find \(Q^{-1}\):<br/>\(\det(Q) = (-3)(-3) - (2)(5) = 9 - 10 = -1\), so \(Q^{-1} = \frac{1}{-1} \begin{bmatrix} -3 & -2 \\ -5 & -3 \end{bmatrix} = \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix}\).<br/>Compute \(A = P^{-1} Q^{-1}\):<br/>\(A = \begin{bmatrix} 2 & -1 \\ -3 & 2 \end{bmatrix} \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix} = \begin{bmatrix} 2(3) + (-1)(5) & 2(2) + (-1)(3) \\ (-3)(3) + 2(5) & (-3)(2) + 2(3) \end{bmatrix} = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check: \(P A = \begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix}\begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix} = \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix}\), and \(\begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix}\begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\). Hence \(A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত ম্যাট্রিক্স সমীকরণটি হলো \(P A Q = I\), যেখানে \(P = \begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix}\), \(Q = \begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix}\) এবং \(I = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ম্যাট্রিক্স গুণন সংযোগ বিধি মেনে চলে এবং \(P\) ও \(Q\) উভয়ই বিপরীতযোগ্য।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(P A Q = I\) হলে, বামদিকে \(P^{-1}\) এবং ডানদিকে \(Q^{-1}\) দিয়ে গুণ করে পাই \(A = P^{-1} Q^{-1}\)। একটি \(2 \times 2\) ম্যাট্রিক্স \(M = \begin{bmatrix} a & b \\ c & d \end{bmatrix}\)-এর \(\det(M) = ad - bc \neq 0\) হলে, \(M^{-1} = \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(P^{-1}\) নির্ণয়:<br/>\(\det(P) = (2)(2) - (1)(3) = 4 - 3 = 1\), সুতরাং \(P^{-1} = \begin{bmatrix} 2 & -1 \\ -3 & 2 \end{bmatrix}\)।<br/>\(Q^{-1}\) নির্ণয়:<br/>\(\det(Q) = (-3)(-3) - (2)(5) = 9 - 10 = -1\), সুতরাং \(Q^{-1} = \frac{1}{-1} \begin{bmatrix} -3 & -2 \\ -5 & -3 \end{bmatrix} = \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix}\)।<br/>এখন \(A = P^{-1} Q^{-1}\) নির্ণয় করে পাই:<br/>\(A = \begin{bmatrix} 2 & -1 \\ -3 & 2 \end{bmatrix} \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix} = \begin{bmatrix} 2(3) + (-1)(5) & 2(2) + (-1)(3) \\ (-3)(3) + 2(5) & (-3)(2) + 2(3) \end{bmatrix} = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যাচাই: \(P A = \begin{bmatrix} 2 & 1 \\ 3 & 2 \end{bmatrix}\begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix} = \begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix}\) এবং \(\begin{bmatrix} 3 & 2 \\ 5 & 3 \end{bmatrix}\begin{bmatrix} -3 & 2 \\ 5 & -3 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}\)। অতএব \(A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 & 0 \\ 1 & 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q07 - Limit of a trigonometric determinant function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \begin{vmatrix} \cos x & x & 1 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\), then \(\lim_{x \rightarrow 0} \frac{f(x)}{x^2} =\)</p><hr/><p>যদি \(f(x) = \begin{vmatrix} \cos x & x & 1 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\), তবে \(\lim_{x \rightarrow 0} \frac{f(x)}{x^2} =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \begin{vmatrix} \cos x & x & 1 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\) and need to evaluate \(\lim_{x \rightarrow 0} \frac{f(x)}{x^2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x\) in a punctured neighbourhood of \(0\), \(x \neq 0\) and \(\tan x\) is well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Subtracting one row from another does not change the value of a determinant. Also, \(\cos 0 = 1\) and \(\tan 0 = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the row operation \(R_1 \rightarrow R_1 - R_3\):<br/>\(f(x) = \begin{vmatrix} \cos x - \tan x & 0 & 0 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\).<br/>Expanding along the first row:<br/>\(f(x) = (\cos x - \tan x)(x^3 \cdot 1 - 2x \cdot x) = (\cos x - \tan x)(x^3 - 2x^2) = x^2 (\cos x - \tan x)(x - 2)\).<br/>Dividing by \(x^2\) for \(x \neq 0\):<br/>\(\frac{f(x)}{x^2} = (\cos x - \tan x)(x - 2)\).<br/>Taking the limit as \(x \rightarrow 0\):<br/>\(\lim_{x \rightarrow 0} \frac{f(x)}{x^2} = (\cos 0 - \tan 0)(0 - 2) = (1 - 0)(-2) = -2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Near \(x = 0\), \(\cos x - \tan x = 1 - x + O(x^2)\), so \(f(x) = -2x^2 + O(x^3)\), which gives \(\lim_{x \rightarrow 0} \frac{f(x)}{x^2} = -2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত আছে \(f(x) = \begin{vmatrix} \cos x & x & 1 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\) এবং আমাদের \(\lim_{x \rightarrow 0} \frac{f(x)}{x^2}\) নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(0\)-এর নিকটবর্তী ব্যবধিতে \(x \neq 0\) এবং \(\tan x\) সংজ্ঞাত।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কোনো নির্ণায়কের একটি সারি থেকে অন্য সারি বিয়োগ করলে নির্ণায়কের মান অপরিবর্তিত থাকে। এছাড়া \(\cos 0 = 1\) এবং \(\tan 0 = 0\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সারি প্রক্রিয়া \(R_1 \rightarrow R_1 - R_3\) প্রয়োগ করে পাই:<br/>\(f(x) = \begin{vmatrix} \cos x - \tan x & 0 & 0 \\ 2 \sin x & x^3 & 2x \\ \tan x & x & 1 \end{vmatrix}\)।<br/>প্রথম সারি বরাবর বিস্তৃত করে পাই:<br/>\(f(x) = (\cos x - \tan x)(x^3 \cdot 1 - 2x \cdot x) = (\cos x - \tan x)(x^3 - 2x^2) = x^2 (\cos x - \tan x)(x - 2)\)<br/>\(x \neq 0\) এর জন্য \(x^2\) দিয়ে ভাগ করে পাই:<br/>\(\frac{f(x)}{x^2} = (\cos x - \tan x)(x - 2)\)<br/>\(x \rightarrow 0\) সীমা নিয়ে পাই:<br/>\(\lim_{x \rightarrow 0} \frac{f(x)}{x^2} = (\cos 0 - \tan 0)(0 - 2) = (1 - 0)(-2) = -2\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 0\)-এর নিকটে \(\cos x - \tan x = 1 - x + O(x^2)\), তাই \(f(x) = -2x^2 + O(x^3)\), যা থেকে \(\lim_{x \rightarrow 0} \frac{f(x)}{x^2} = -2\) নিশ্চিত হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q08 - Properties of a quadratic relation on reals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In \(\mathbb{R}\), a relation \(p\) is defined as follows :<br/>\(\forall a, b \in \mathbb{R}, a\ p\ b\) holds iff \(a^2 - 4ab + 3b^2 = 0\). Then</p><hr/><p>\(\mathbb{R}\)-এ \(p\) সম্পর্কটি নিম্নভাবে সংজ্ঞাত আছে :<br/>সকল \(a, b \in \mathbb{R}\)-এর জন্য \(a\ p\ b\) হবে যদি ও কেবলমাত্র যদি \(a^2 - 4ab + 3b^2 = 0\) হয়। যেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A relation \(p\) on \(\mathbb{R}\) is defined by \(a\ p\ b \iff a^2 - 4ab + 3b^2 = 0\) for all \(a, b \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We test the three standard properties of a relation on \(\mathbb{R}\): reflexivity, symmetry, and transitivity.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Factoring the quadratic expression: \(a^2 - 4ab + 3b^2 = (a - b)(a - 3b)\). Thus, \(a\ p\ b \iff a = b \text{ or } a = 3b\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Reflexivity: For every \(a \in \mathbb{R}\), \(a^2 - 4a(a) + 3a^2 = 0\), so \(a\ p\ a\) holds. Hence \(p\) is reflexive.<br/>2. Symmetry: Take \(a = 3\) and \(b = 1\). Since \(3^2 - 4(3)(1) + 3(1)^2 = 9 - 12 + 3 = 0\), we have \(3\ p\ 1\). However, \(1^2 - 4(1)(3) + 3(3)^2 = 1 - 12 + 27 = 16 \neq 0\), so \(1\ p\ 3\) does not hold. Hence \(p\) is not symmetric.<br/>3. Transitivity: Take \(a = 9\), \(b = 3\), and \(c = 1\). We have \(9\ p\ 3\) (since \(9 = 3 \cdot 3\)) and \(3\ p\ 1\) (since \(3 = 3 \cdot 1\)). However, \(9^2 - 4(9)(1) + 3(1)^2 = 81 - 36 + 3 = 48 \neq 0\), so \(9\ p\ 1\) does not hold. Hence \(p\) is not transitive.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(p\) is reflexive, not symmetric, and not transitive, \(p\) is only reflexive.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(\mathbb{R}\)-এর ওপর \(p\) সম্পর্কটি সংজ্ঞাত আছে \(a\ p\ b \iff a^2 - 4ab + 3b^2 = 0\) দ্বারা, যেখানে সকল \(a, b \in \mathbb{R}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>আমরা \(\mathbb{R}\)-এর ওপর সম্পর্কের তিনটি মূল ধর্ম—স্বসম (reflexive), প্রতিসম (symmetric) ও সংক্রমণ (transitive)—পরীক্ষা করব।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দ্বিঘাত রাশিটিকে উৎপাদকে বিশ্লেষণ করে পাই: \(a^2 - 4ab + 3b^2 = (a - b)(a - 3b)\)। অর্থাৎ \(a\ p\ b \iff a = b \text{ অথবা } a = 3b\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>১. স্বসমতা: প্রতিটি \(a \in \mathbb{R}\)-এর জন্য \(a^2 - 4a(a) + 3a^2 = 0\), তাই \(a\ p\ a\) সত্য। সুতরাং \(p\) স্বসম সম্পর্ক।<br/>২. প্রতিসমতা: \(a = 3\) এবং \(b = 1\) নিলে, \(3^2 - 4(3)(1) + 3(1)^2 = 9 - 12 + 3 = 0\), অর্থাৎ \(3\ p\ 1\) সত্য। কিন্তু \(1^2 - 4(1)(3) + 3(3)^2 = 1 - 12 + 27 = 16 \neq 0\), তাই \(1\ p\ 3\) সত্য নয়। সুতরাং \(p\) প্রতিসম নয়।<br/>৩. সংক্রমণতা: \(a = 9\), \(b = 3\) এবং \(c = 1\) নিলে, \(9\ p\ 3\) (কারণ \(9 = 3 \cdot 3\)) এবং \(3\ p\ 1\) (কারণ \(3 = 3 \cdot 1\)) সত্য। কিন্তু \(9^2 - 4(9)(1) + 3(1)^2 = 81 - 36 + 3 = 48 \neq 0\), তাই \(9\ p\ 1\) সত্য নয়। সুতরাং \(p\) সংক্রমণ নয়।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(p\) স্বসম, কিন্তু প্রতিসম ও সংক্রমণ নয়, তাই \(p\) শুধুমাত্র স্বসম সম্পর্ক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\) is only symmetric</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p\) is only reflexive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\) is only transitive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q09 - Injectivity and surjectivity of exponential function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be a function defined by \(f(x) = \frac{e^{|x|} - e^{-x}}{e^x + e^{-x}}\), then</p><hr/><p>যদি \(f : \mathbb{R} \rightarrow \mathbb{R}\) যেখানে \(f(x) = \frac{e^{|x|} - e^{-x}}{e^x + e^{-x}}\), তবে \(f\) অপেক্ষকটি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f : \mathbb{R} \rightarrow \mathbb{R}\) defined by \(f(x) = \frac{e^{|x|} - e^{-x}}{e^x + e^{-x}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Split the domain \(\mathbb{R}\) into \(x \lt 0\) and \(x \ge 0\) using the definition of absolute value: \(|x| = -x\) for \(x \lt 0\) and \(|x| = x\) for \(x \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if its range equals the codomain \(\mathbb{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x \lt 0\):<br/>\(f(x) = \frac{e^{-x} - e^{-x}}{e^x + e^{-x}} = 0\).<br/>Since \(f(-1) = f(-2) = 0\) while \(-1 \neq -2\), \(f\) is not one-one.<br/>For \(x \ge 0\):<br/>\(f(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}} = 1 - \frac{2e^{-x}}{e^x + e^{-x}}\).<br/>Because \(e^x \ge e^{-x} \gt 0\) for \(x \ge 0\), we have \(0 \le e^x - e^{-x} \lt e^x + e^{-x}\), which gives \(0 \le f(x) \lt 1\).<br/>Combining both cases, the range of \(f\) is \([0, 1)\), which is a proper subset of the codomain \(\mathbb{R}\). Therefore, \(f\) is not onto.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f\) fails both injectivity and surjectivity, \(f\) is neither one-one nor onto.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত অপেক্ষক \(f : \mathbb{R} \rightarrow \mathbb{R}\) এর সংজ্ঞা হলো \(f(x) = \frac{e^{|x|} - e^{-x}}{e^x + e^{-x}}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরম মানের সংজ্ঞা অনুযায়ী \(x \lt 0\) হলে \(|x| = -x\) এবং \(x \ge 0\) হলে \(|x| = x\) ধরে ডোমেন \(\mathbb{R}\)-কে দুটি অংশে ভাগ করা হলো।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কোনো অপেক্ষক একেক (one-one) হয় যদি \(f(x_1) = f(x_2) \implies x_1 = x_2\) হয় এবং উপরি চিত্রণ (onto) হয় যদি অপেক্ষকটির পাল্লা (range) তার সহ-ডোমেন \(\mathbb{R}\)-এর সমান হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x \lt 0\) এর জন্য:<br/>\(f(x) = \frac{e^{-x} - e^{-x}}{e^x + e^{-x}} = 0\)।<br/>যেহেতু \(f(-1) = f(-2) = 0\) অথচ \(-1 \neq -2\), তাই \(f\) একেক নয়।<br/>\(x \ge 0\) এর জন্য:<br/>\(f(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}} = 1 - \frac{2e^{-x}}{e^x + e^{-x}}\)।<br/>যেহেতু \(x \ge 0\)-এর জন্য \(e^x \ge e^{-x} \gt 0\), তাই \(0 \le e^x - e^{-x} \lt e^x + e^{-x}\), অর্থাৎ \(0 \le f(x) \lt 1\)।<br/>উভয় ক্ষেত্র মিলিয়ে \(f\)-এর পাল্লা হলো \([0, 1)\), যা সহ-ডোমেন \(\mathbb{R}\)-এর একটি প্রকৃত উপসেট। সুতরাং \(f\) উপরি চিত্রণ নয়।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(f\) একেক এবং উপরি চিত্রণ কোনটিই নয়, তাই এটি একেক বা উপরি চিত্রণ কোনটিই নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is both one-one and onto</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is one-one but not onto</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is onto but not one-one</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is neither one-one nor onto</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_MCQ_Q10 - Number of relations between two finite sets</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) be the set of even natural numbers that are \(\lt 8\) &amp; \(B\) be the set of prime integers that are \(\lt 7\). The number of relations from \(A\) to \(B\) are</p><hr/><p>\(A\) সেইসব যুগ্ম স্বাভাবিক সংখ্যার সেট যারা \(\lt 8\) ও \(B\) সেইসব মৌলিক সংখ্যার সেট যারা \(\lt 7\)। \(A\) থেকে \(B\)-তে সংজ্ঞাত হতে পারে এমন সম্পর্কের সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) is the set of even natural numbers less than \(8\), and \(B\) is the set of prime integers less than \(7\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Natural numbers are \(\{1, 2, 3, \dots\}\), and prime integers are positive integers greater than \(1\) with only two positive divisors.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A relation from set \(A\) to set \(B\) is any subset of the Cartesian product \(A \times B\). If \(n(A) = p\) and \(n(B) = q\), then \(n(A \times B) = pq\), and the number of relations from \(A\) to \(B\) is \(2^{pq}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>List the elements of both sets:<br/>\(A = \{2, 4, 6\} \implies n(A) = 3\).<br/>\(B = \{2, 3, 5\} \implies n(B) = 3\).<br/>The number of elements in \(A \times B\) is \(n(A \times B) = 3 \times 3 = 9\).<br/>Therefore, the number of relations from \(A\) to \(B\) is \(2^9\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(A\) and \(B\) have \(3\) elements each, giving \(9\) ordered pairs in \(A \times B\) and \(2^9\) subsets. Hence, the number of relations is \(2^9\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(A\) হলো \(8\)-এর চেয়ে ছোট যুগ্ম স্বাভাবিক সংখ্যার সেট এবং \(B\) হলো \(7\)-এর চেয়ে ছোট মৌলিক সংখ্যার সেট।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>স্বাভাবিক সংখ্যা বলতে \(\{1, 2, 3, \dots\}\) এবং মৌলিক সংখ্যা বলতে \(1\)-এর চেয়ে বড় যেসব ধনাত্মক পূর্ণসংখ্যার কেবল দুটি ধনাত্মক উৎপাদক আছে তাদের বোঝানো হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(A\) থেকে \(B\)-তে একটি সম্পর্ক হলো কার্তেসীয় গুণফল \(A \times B\)-এর যেকোনো একটি উপসেট। যদি \(n(A) = p\) এবং \(n(B) = q\) হয়, তবে \(n(A \times B) = pq\) এবং \(A\) থেকে \(B\)-তে মোট সম্পর্কের সংখ্যা \(2^{pq}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সেট দুটির পদগুলি তালিকাভুক্ত করে পাই:<br/>\(A = \{2, 4, 6\} \implies n(A) = 3\)।<br/>\(B = \{2, 3, 5\} \implies n(B) = 3\)।<br/>সুতরাং \(A \times B\)-তে পদের সংখ্যা \(n(A \times B) = 3 \times 3 = 9\)।<br/>অতএব, \(A\) থেকে \(B\)-তে সংজ্ঞাত সম্পর্কের সংখ্যা \(2^9\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A\) এবং \(B\) উভয় সেটেই \(3\) টি করে পদ থাকায় \(A \times B\)-তে \(9\) টি ক্রমজোড় ও \(2^9\) টি উপসেট রয়েছে। সুতরাং নির্ণেয় সম্পর্কের সংখ্যা \(2^9\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^{9-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2^9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

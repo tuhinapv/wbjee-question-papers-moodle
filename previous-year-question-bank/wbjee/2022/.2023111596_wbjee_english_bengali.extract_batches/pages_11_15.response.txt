@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_Q24 - Maximum series resistance for Zener voltage regulator</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A Zener diode having break down voltage \(V_z = 6\text{ V}\) is used in a voltage regulator circuit as shown in the figure. The minimum current required to pass through the Zener to act as a voltage regulator is \(10\text{ mA}\) and maximum allowed current through Zener is \(40\text{ mA}\). The maximum value of \(R_s\) for Zener to act as a voltage regulator is</p><p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Zener diode voltage regulator circuit" /></p><hr/><p>প্রদত্ত চিত্রে \(6\text{ V}\) বৈকল্য বিভবের একটি জেনার ডায়োডকে ভোল্টেজ নিয়ন্ত্রক হিসাবে ব্যবহার করা হয়েছে। জেনারটিকে ভোল্টেজ নিয়ন্ত্রক হিসাবে ব্যবহার করার জন্য জেনারের মধ্যে দিয়ে প্রয়োজনীয় সর্বনিম্ন প্রবাহমাত্রা হল \(10\text{ mA}\) এবং জেনারের মধ্যে দিয়ে সর্বোচ্চ \(40\text{ mA}\) প্রবাহ পাঠানো যেতে পারে। জেনারটিকে ভোল্টেজ নিয়ন্ত্রক হিসাবে ব্যবহার করতে \(R_s\)-এর সর্বোচ্চ মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the circuit diagram, input supply voltage \(V_{\text{in}} = 10\text{ V}\), Zener breakdown voltage \(V_z = 6\text{ V}\), minimum Zener current \(I_{z,\min} = 10\text{ mA} = 10 \times 10^{-3}\text{ A}\), and maximum Zener current \(I_{z,\max} = 40\text{ mA}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The load resistance \(R_L\) is variable. For the series resistance \(R_s\) to have its maximum possible value, the total current \(I_s\) through \(R_s\) must be at its minimum possible value while still keeping the Zener in breakdown (\(I_z \ge I_{z,\min}\)). This limiting case occurs under no-load condition (\(R_L \to \infty\), so load current \(I_L = 0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Ohm's law across the series resistor \(R_s\):<br/>\[I_s = \frac{V_{\text{in}} - V_z}{R_s} = I_z + I_L\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>With \(I_L = 0\) and \(I_z = I_{z,\min} = 10\text{ mA}\), the minimum current through \(R_s\) is \(I_{s,\min} = 10\text{ mA}\). Therefore, the maximum value of \(R_s\) is:<br/>\[R_{s,\max} = \frac{V_{\text{in}} - V_z}{I_{z,\min}} = \frac{10\text{ V} - 6\text{ V}}{10 \times 10^{-3}\text{ A}} = \frac{4}{0.01}\,\Omega = 400\,\Omega\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(R_s &gt; 400\,\Omega\), then even with zero load current, \(I_z &lt; 10\text{ mA}\) and the Zener fails to regulate. Thus, the maximum value of \(R_s\) is \(400\,\Omega\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বর্তনী চিত্র থেকে, সরবরাহ ভোল্টেজ \(V_{\text{in}} = 10\text{ V}\), জেনার বৈকল্য বিভব \(V_z = 6\text{ V}\), জেনারের মধ্যে দিয়ে সর্বনিম্ন প্রবাহ \(I_{z,\min} = 10\text{ mA} = 10 \times 10^{-3}\text{ A}\) এবং সর্বোচ্চ অনুমোদিত প্রবাহ \(I_{z,\max} = 40\text{ mA}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>লোড রোধ \(R_L\) পরিবর্তনশীল। \(R_s\)-এর মান সর্বোচ্চ হতে হলে \(R_s\)-এর মধ্য দিয়ে প্রবাহমাত্রা \(I_s\) সর্বনিম্ন হতে হবে, যাতে জেনারটি ভোল্টেজ নিয়ন্ত্রক হিসাবে কাজ করতে পারে (\(I_z \ge I_{z,\min}\))। এই সীমাস্থ অবস্থাটি ঘটে যখন লোড প্রবাহ শূন্য হয় (\(R_L \to \infty\), অর্থাৎ \(I_L = 0\))।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>শ্রেণী রোধ \(R_s\)-এর ক্ষেত্রে ওহমের সূত্র অনুযায়ী:<br/>\[I_s = \frac{V_{\text{in}} - V_z}{R_s} = I_z + I_L\]</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(I_L = 0\) এবং \(I_z = I_{z,\min} = 10\text{ mA}\) হলে \(R_s\)-এর মধ্য দিয়ে সর্বনিম্ন প্রবাহ \(I_{s,\min} = 10\text{ mA}\)। সুতরাং \(R_s\)-এর সর্বোচ্চ মান:<br/>\[R_{s,\max} = \frac{V_{\text{in}} - V_z}{I_{z,\min}} = \frac{10\text{ V} - 6\text{ V}}{10 \times 10^{-3}\text{ A}} = \frac{4}{0.01}\,\Omega = 400\,\Omega\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(R_s &gt; 400\,\Omega\) হলে শূন্য লোড প্রবাহের ক্ষেত্রেও \(I_z &lt; 10\text{ mA}\) হবে এবং জেনার ভোল্টেজ নিয়ন্ত্রণ করতে পারবে না। অতএব, \(R_s\)-এর সর্বোচ্চ মান \(400\,\Omega\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>100 \(\Omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>400 \(\Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0.4 \(\Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>950 \(\Omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:semiconductor-electronics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_Q25 - Simplification of Boolean algebra expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The expression \(\bar{A}(A+B)+(B+AA)(A+\bar{B})\) simplifies to</p><hr/><p>\(\bar{A}(A+B)+(B+AA)(A+\bar{B})\)-এর সরলীকরণ করলে হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Boolean expression: \(Y = \bar{A}(A+B) + (B+AA)(A+\bar{B})\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(A\) and \(B\) are Boolean variables taking values \(0\) or \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard Boolean identities: \(A \cdot A = A\), \(A \cdot \bar{A} = 0\), \(A + \bar{A} = 1\), and \(1 + X = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, simplify \(AA = A\) and expand the terms:<br/>\[Y = \bar{A}A + \bar{A}B + (B+A)(A+\bar{B})\]<br/>\[Y = 0 + \bar{A}B + BA + B\bar{B} + AA + A\bar{B}\]<br/>Using \(B\bar{B} = 0\) and \(AA = A\):<br/>\[Y = \bar{A}B + AB + A + A\bar{B}\]<br/>Factoring \(B\) from the first two terms and \(A\) from the last two terms:<br/>\[Y = B(\bar{A} + A) + A(1 + \bar{B})\]<br/>Since \(\bar{A} + A = 1\) and \(1 + \bar{B} = 1\):<br/>\[Y = B(1) + A(1) = A + B\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(A=0, B=0\) gives \(1(0) + 0(1) = 0\), and any case with \(A=1\) or \(B=1\) gives \(1\). Thus, the simplified expression is \(A + B\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বুলিয়ান রাশিমালা: \(Y = \bar{A}(A+B) + (B+AA)(A+\bar{B})\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(A\) ও \(B\) হল বুলিয়ান চলরাশি, যাদের মান \(0\) অথবা \(1\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রচলিত বুলিয়ান অভেদসমূহ: \(A \cdot A = A\), \(A \cdot \bar{A} = 0\), \(A + \bar{A} = 1\) এবং \(1 + X = 1\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>প্রথমে \(AA = A\) বসিয়ে এবং গুণ করে পাই:<br/>\[Y = \bar{A}A + \bar{A}B + (B+A)(A+\bar{B})\]<br/>\[Y = 0 + \bar{A}B + BA + B\bar{B} + AA + A\bar{B}\]<br/>\(B\bar{B} = 0\) এবং \(AA = A\) ব্যবহার করে:<br/>\[Y = \bar{A}B + AB + A + A\bar{B}\]<br/>প্রথম দুটি পদ থেকে \(B\) এবং শেষ দুটি পদ থেকে \(A\) কমন নিয়ে পাই:<br/>\[Y = B(\bar{A} + A) + A(1 + \bar{B})\]<br/>যেহেতু \(\bar{A} + A = 1\) এবং \(1 + \bar{B} = 1\):<br/>\[Y = B(1) + A(1) = A + B\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A=0, B=0\) বসালে \(1(0)+0(1)=0\) এবং \(A=1\) বা \(B=1\) হলে মান \(1\) পাওয়া যায়। অতএব, সরলীকৃত রাশিমালাটি হল \(A + B\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A+B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(AB\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\bar{A}+\bar{B}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\bar{A}+\bar{B}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:semiconductor-electronics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_Q26 - Largest visible wavelength in modified Bohr atom</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose in a hypothetical world the angular momentum is quantized to be even integral multiples of \(\frac{h}{2\pi}\). The largest possible wavelength emitted by hydrogen atoms in visible range in a world according to Bohr's model will be, (Consider \(hc = 1242\text{ MeV}\cdot\text{fm}\))</p><hr/><p>মনে কর কোনো কাল্পনিক বিশ্বে কৌণিক ভরবেগ সর্বদাই \(\frac{h}{2\pi}\)-এর জোড় পূর্ণসংখ্যার গুণিতক হয়। বোর-এর তত্ত্ব অনুযায়ী সেখানে হাইড্রোজেন পরমাণু থেকে নিঃসৃত দৃশ্যমান সর্বাধিক তরঙ্গদৈর্ঘ্য হবে, (ধরে নাও \(hc = 1242\text{ MeV}\cdot\text{fm}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In the hypothetical world, angular momentum is quantized as \(L = (2k)\frac{h}{2\pi}\) where \(k = 1, 2, 3, \dots\) (even integral multiples of \(\frac{h}{2\pi}\)). Given \(hc = 1242\text{ MeV}\cdot\text{fm} = 1242\text{ eV}\cdot\text{nm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The visible spectrum spans approximately \(380\text{ nm}\) to \(750\text{ nm}\). All other postulates of Bohr's model for the hydrogen atom remain unchanged, so the allowed energy levels correspond to even principal quantum numbers \(n = 2, 4, 6, \dots\) of the standard Bohr atom.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Energy of the \(n\)-th Bohr orbit of hydrogen is \(E_n = -\frac{13.6\text{ eV}}{n^2}\). The wavelength emitted in a transition from \(n_i\) to \(n_f\) is \(\lambda = \frac{hc}{E_{n_i} - E_{n_f}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Allowed energy levels (\(n = 2, 4, 6, \dots\)):<br/>\[E_2 = -\frac{13.6}{2^2} = -3.40\text{ eV}, \quad E_4 = -\frac{13.6}{4^2} = -0.85\text{ eV}\]<br/>For the largest wavelength (smallest energy transition) ending at \(n_f = 2\), we consider the transition from \(n_i = 4\) to \(n_f = 2\):<br/>\[\Delta E = E_4 - E_2 = -0.85 - (-3.40) = 2.55\text{ eV}\]<br/>\[\lambda = \frac{hc}{\Delta E} = \frac{1242\text{ eV}\cdot\text{nm}}{2.55\text{ eV}} \approx 487.06\text{ nm} \approx 487\text{ nm}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(487\text{ nm}\) lies in the visible range (while transitions ending at \(n_f = 4\) have \(\Delta E \le 0.85\text{ eV}\), corresponding to \(\lambda \ge 1461\text{ nm}\) in the infrared), the largest possible visible wavelength is \(487\text{ nm}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>কাল্পনিক বিশ্বে কৌণিক ভরবেগের কোয়ান্টায়ন শর্ত \(L = (2k)\frac{h}{2\pi}\), যেখানে \(k = 1, 2, 3, \dots\) (\(\frac{h}{2\pi}\)-এর জোড় পূর্ণসংখ্যার গুণিতক)। প্রদত্ত \(hc = 1242\text{ MeV}\cdot\text{fm} = 1242\text{ eV}\cdot\text{nm}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>দৃশ্যমান আলোর তরঙ্গদৈর্ঘ্য প্রায় \(380\text{ nm}\) থেকে \(750\text{ nm}\)। হাইড্রোজেন পরমাণুর জন্য বোর-এর অন্যান্য স্বীকার্য অপরিবর্তিত থাকায় অনুমোদিত শক্তিস্তরগুলি প্রচলিত বোর পরমাণুর কেবল জোড় মুখ্য কোয়ান্টাম সংখ্যা \(n = 2, 4, 6, \dots\)-এর অনুরূপ হবে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>হাইড্রোজেনের \(n\)-তম বোর কক্ষের শক্তি \(E_n = -\frac{13.6\text{ eV}}{n^2}\)। \(n_i\) থেকে \(n_f\) স্তরে সংক্রমণে নিঃসৃত তরঙ্গদৈর্ঘ্য \(\lambda = \frac{hc}{E_{n_i} - E_{n_f}}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>অনুমোদিত শক্তিস্তরসমূহ (\(n = 2, 4, 6, \dots\)):<br/>\[E_2 = -\frac{13.6}{2^2} = -3.40\text{ eV}, \quad E_4 = -\frac{13.6}{4^2} = -0.85\text{ eV}\]<br/>\(n_f = 2\) স্তরে সমাপ্ত সংক্রমণগুলির মধ্যে সর্বাধিক তরঙ্গদৈর্ঘ্যের (সর্বনিম্ন শক্তি পার্থক্যের) জন্য \(n_i = 4\) থেকে \(n_f = 2\) সংক্রমণ বিবেচনা করি:<br/>\[\Delta E = E_4 - E_2 = -0.85 - (-3.40) = 2.55\text{ eV}\]<br/>\[\lambda = \frac{hc}{\Delta E} = \frac{1242\text{ eV}\cdot\text{nm}}{2.55\text{ eV}} \approx 487.06\text{ nm} \approx 487\text{ nm}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(487\text{ nm}\) দৃশ্যমান অঞ্চলের মধ্যে অবস্থিত (যেখানে \(n_f = 4\)-এ সমাপ্ত সংক্রমণের \(\Delta E \le 0.85\text{ eV}\), যা অবলোহিত অঞ্চলে \(\lambda \ge 1461\text{ nm}\) দেয়)। অতএব, দৃশ্যমান সর্বাধিক তরঙ্গদৈর্ঘ্য \(487\text{ nm}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>153 nm</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>409 nm</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>121 nm</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>487 nm</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:atoms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_Q27 - Relative percentage error in physical quantity Z</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given : The percentage error in the measurements of \(A, B, C\) and \(D\) are respectively, \(4\%, 2\%, 3\%\) and \(1\%\). The relative error in \(Z = \frac{A^4 B^{\frac{1}{3}}}{CD^{\frac{3}{2}}}\) is</p><hr/><p>\(A, B, C\) ও \(D\) এর পরিমাপের শতকরা ত্রুটি যথাক্রমে \(4\%, 2\%, 3\%\) ও \(1\%\) হলে \(Z = \frac{A^4 B^{\frac{1}{3}}}{CD^{\frac{3}{2}}}\) এর আপেক্ষিক ত্রুটি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Percentage errors: \(\frac{\Delta A}{A}\% = 4\%\), \(\frac{\Delta B}{B}\% = 2\%\), \(\frac{\Delta C}{C}\% = 3\%\), \(\frac{\Delta D}{D}\% = 1\%\). Expression: \(Z = \frac{A^4 B^{1/3}}{C D^{3/2}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>To find the maximum possible relative percentage error, the individual error contributions are added with positive signs.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(Z = \frac{A^p B^q}{C^r D^s}\), the maximum percentage error is:<br/>\[\frac{\Delta Z}{Z}\% = p\left(\frac{\Delta A}{A}\%\right) + q\left(\frac{\Delta B}{B}\%\right) + r\left(\frac{\Delta C}{C}\%\right) + s\left(\frac{\Delta D}{D}\%\right)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(p = 4\), \(q = \frac{1}{3}\), \(r = 1\), \(s = \frac{3}{2}\):<br/>\[\frac{\Delta Z}{Z}\% = 4(4\%) + \frac{1}{3}(2\%) + 1(3\%) + \frac{3}{2}(1\%)\]<br/>\[= 16\% + \frac{2}{3}\% + 3\% + \frac{3}{2}\% = 19\% + \frac{4 + 9}{6}\% = 19\% + \frac{13}{6}\% = \frac{114 + 13}{6}\% = \frac{127}{6}\%\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(\frac{127}{6}\% \approx 21.17\%\), which is greater than the largest single contribution \(16\%\) as expected. Thus, the relative error is \(\frac{127}{6}\%\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>শতকরা ত্রুটি: \(\frac{\Delta A}{A}\% = 4\%\), \(\frac{\Delta B}{B}\% = 2\%\), \(\frac{\Delta C}{C}\% = 3\%\), \(\frac{\Delta D}{D}\% = 1\%\)। রাশিমালা: \(Z = \frac{A^4 B^{1/3}}{C D^{3/2}}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সর্বোচ্চ সম্ভাব্য আপেক্ষিক শতকরা ত্রুটি নির্ণয়ের জন্য প্রতিটি রাশির ত্রুটির অবদান ধনাত্মক চিহ্নসহ যোগ করা হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(Z = \frac{A^p B^q}{C^r D^s}\) হলে সর্বোচ্চ শতকরা ত্রুটি:<br/>\[\frac{\Delta Z}{Z}\% = p\left(\frac{\Delta A}{A}\%\right) + q\left(\frac{\Delta B}{B}\%\right) + r\left(\frac{\Delta C}{C}\%\right) + s\left(\frac{\Delta D}{D}\%\right)\]</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(p = 4\), \(q = \frac{1}{3}\), \(r = 1\), \(s = \frac{3}{2}\) বসিয়ে পাই:<br/>\[\frac{\Delta Z}{Z}\% = 4(4\%) + \frac{1}{3}(2\%) + 1(3\%) + \frac{3}{2}(1\%)\]<br/>\[= 16\% + \frac{2}{3}\% + 3\% + \frac{3}{2}\% = 19\% + \frac{4 + 9}{6}\% = 19\% + \frac{13}{6}\% = \frac{114 + 13}{6}\% = \frac{127}{6}\%\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{127}{6}\% \approx 21.17\%\), যা একক বৃহত্তম অবদান \(16\%\)-এর চেয়ে বেশি। অতএব, \(Z\)-এর আপেক্ষিক ত্রুটি \(\frac{127}{6}\%\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{127}{2}\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{127}{5}\%\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{127}{6}\%\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{127}{7}\%\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:units-and-measurements</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_Q28 - Dimension of constant beta in black hole entropy</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The Entropy (\(S\)) of a black hole can be written as \(S = \beta k_B A\), where \(k_B\) is the Boltzmann constant and \(A\) is the area of the black hole. Then \(\beta\) has dimension of</p><hr/><p>একটি কৃষ্ণবিবরের (ব্ল্যাক হোলের) এনট্রপি (\(S\)) কে \(S = \beta k_B A\) সূত্রদ্বারা প্রকাশ করা যায় (যেখানে \(k_B\) হ'ল বোলটজম্যান ধ্রুবক এবং \(A\) হ'ল কৃষ্ণবিবরের ক্ষেত্রফল)। সেক্ষেত্রে \(\beta\)-এর মাত্রা হ'ল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Formula for black hole entropy: \(S = \beta k_B A\), where \(S\) is entropy, \(k_B\) is Boltzmann constant, and \(A\) is area.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Dimensional analysis uses fundamental dimensions \([M]\), \([L]\), \([T]\), and \([K]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From statistical mechanics, \(S = k_B \ln \Omega\) (or from thermodynamics, \([S] = [\text{Energy}]/[\text{Temperature}]\) and \([k_B] = [\text{Energy}]/[\text{Temperature}]\)), so \(S\) and \(k_B\) have identical dimensions: \([S] = [k_B] = [M L^2 T^{-2} K^{-1}]\). Area has dimension \([A] = [L^2]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rearranging the given equation for \(\beta\):<br/>\[[\beta] = \frac{[S]}{[k_B][A]} = \frac{[M L^2 T^{-2} K^{-1}]}{[M L^2 T^{-2} K^{-1}][L^2]} = [L^{-2}]\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\beta A\) must be dimensionless, \(\beta\) must have the reciprocal dimension of area, which is \(L^{-2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>কৃষ্ণবিবরের এনট্রপির সূত্র: \(S = \beta k_B A\), যেখানে \(S\) এনট্রপি, \(k_B\) বোলটজম্যান ধ্রুবক এবং \(A\) ক্ষেত্রফল।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>মাত্রিক বিশ্লেষণে মৌলিক মাত্রা হিসাবে \([M]\), \([L]\), \([T]\) ও \([K]\) ব্যবহৃত হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>তাপগতিবিদ্যা ও পরিসংখ্যান বলবিদ্যা থেকে, \(S\) এবং \(k_B\)-এর মাত্রা অভিন্ন: \([S] = [k_B] = [M L^2 T^{-2} K^{-1}]\)। ক্ষেত্রফলের মাত্রা \([A] = [L^2]\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(\beta\)-এর মাত্রা নির্ণয় করে পাই:<br/>\[[\beta] = \frac{[S]}{[k_B][A]} = \frac{[M L^2 T^{-2} K^{-1}]}{[M L^2 T^{-2} K^{-1}][L^2]} = [L^{-2}]\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\beta A\) মাত্রাহীন হতে হবে বলে \(\beta\)-এর মাত্রা ক্ষেত্রফলের মাত্রার অনোন্যক অর্থাৎ \(L^{-2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(L^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(ML^2 T^{-1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(L^{-2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>dimensionless</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:units-and-measurements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_Q29 - Force on particle from kinetic energy position graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The kinetic energy (\(E_k\)) of a particle moving along X-axis varies with its position (\(X\)) as shown in the figure. The force acting on the particle at \(X = 10\text{ m}\) is</p><p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Graph of kinetic energy Ek versus position X" /></p><hr/><p>X-অক্ষ বরাবর গতিশীল একটি কণার অবস্থান (\(X\))-এর সাথে গতিশক্তির (\(E_k\)) পরিবর্তন চিত্রে দেখানো হয়েছে যখন \(X = 10\text{ m}\), তখন কণাটির ওপর ক্রিয়াশীল বল হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the \(E_k\) versus \(X\) graph, in the region from \(X = 8\text{ m}\) to \(X = 12\text{ m}\), the kinetic energy \(E_k\) decreases linearly from \(40\text{ J}\) to \(20\text{ J}\). We need the force at \(X = 10\text{ m}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The particle moves along the X-axis, with unit vector \(\hat{i}\) along the positive X-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the work-energy theorem, \(dE_k = dW = F_x\,dX\), so the force along the X-axis is the slope of the \(E_k\)–\(X\) graph:<br/>\[F_x = \frac{dE_k}{dX}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(X = 10\text{ m}\) lies on the straight-line segment between \((8\text{ m}, 40\text{ J})\) and \((12\text{ m}, 20\text{ J})\):<br/>\[F_x = \frac{20\text{ J} - 40\text{ J}}{12\text{ m} - 8\text{ m}} = \frac{-20}{4}\text{ N} = -5\text{ N}\]<br/>In vector form, \(\vec{F} = -5\hat{i}\text{ N}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Kinetic energy is decreasing as \(X\) increases, so the force opposes the motion along \(+X\) and must be negative. Thus, the force at \(X = 10\text{ m}\) is \(-5\hat{i}\text{ N}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(E_k\) বনাম \(X\) লেখচিত্র থেকে, \(X = 8\text{ m}\) থেকে \(X = 12\text{ m}\) অংশে গতিশক্তি \(E_k\) রৈখিকভাবে \(40\text{ J}\) থেকে \(20\text{ J}\)-এ হ্রাস পায়। \(X = 10\text{ m}\) অবস্থানে বল নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>কণাটি X-অক্ষ বরাবর গতিশীল এবং ধনাত্মক X-অক্ষ বরাবর একক ভেক্টর \(\hat{i}\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কার্য-শক্তি উপপাদ্য অনুসারে, \(dE_k = dW = F_x\,dX\), অর্থাৎ X-অক্ষ বরাবর বল হল \(E_k\)–\(X\) লেখচিত্রের নতির সমান:<br/>\[F_x = \frac{dE_k}{dX}\]</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>যেহেতু \(X = 10\text{ m}\) বিন্দুটি \((8\text{ m}, 40\text{ J})\) এবং \((12\text{ m}, 20\text{ J})\) বিন্দুগামী সরলরেখার ওপর অবস্থিত:<br/>\[F_x = \frac{20\text{ J} - 40\text{ J}}{12\text{ m} - 8\text{ m}} = \frac{-20}{4}\text{ N} = -5\text{ N}\]<br/>ভেক্টর রূপে, \(\vec{F} = -5\hat{i}\text{ N}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(X\) বৃদ্ধির সাথে গতিশক্তি হ্রাস পাওয়ায় বল গতির বিপরীতে অর্থাৎ ঋণাত্মক X-অক্ষ বরাবর ক্রিয়া করবে। অতএব, \(X = 10\text{ m}\)-এ ক্রিয়াশীল বল \(-5\hat{i}\text{ N}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\hat{i}\text{ N}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 N</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(97.5\hat{i}\text{ N}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-5\hat{i}\text{ N}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:work-energy-and-power</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT1_Q30 - Direction of cross product p cross L in elliptical orbit</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Particle moving counter-clockwise in an elliptical orbit" /></p><p>A particle is moving in an elliptical orbit as shown in figure. If \(\vec{p}\), \(\vec{L}\) and \(\vec{r}\) denote the linear momentum, angular momentum and position vector of the particle (from focus \(O\)) respectively at a point \(A\), then the direction of \(\vec{\alpha} = \vec{p} \times \vec{L}\) is along.</p><hr/><p>উপবৃত্তাকার কক্ষপথে একটি কণা গতিশীল (চিত্র)। যদি \(A\) বিন্দুতে \(\vec{p}\), \(\vec{L}\) এবং \(\vec{r}\) যথাক্রমে রৈখিক ভরবেগ, কৌণিক ভরবেগ এবং কণাটির অবস্থান ভেক্টর (ফোকাস \(O\) বিন্দু থেকে) সূচিত করে, তাহলে \(\vec{\alpha} = \vec{p} \times \vec{L}\) এর দিক হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the figure, the particle moves counter-clockwise in the \(x\)–\(y\) plane along an elliptical orbit. Point \(A\) lies on the positive \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Unit vectors \(\hat{i}\), \(\hat{j}\), and \(\hat{k}\) are along the \(+x\), \(+y\), and \(+z\) axes respectively, forming a right-handed coordinate system.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Angular momentum about focus \(O\) is \(\vec{L} = \vec{r} \times \vec{p}\). Also, \(\hat{i} \times \hat{j} = \hat{k}\) and \(\hat{j} \times \hat{k} = \hat{i}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At point \(A\):<br/>- Position vector \(\vec{r}\) is along \(+x\) (\(\hat{i}\)).<br/>- Due to counter-clockwise motion, the tangent velocity (and linear momentum \(\vec{p}\)) at \(A\) is along \(+y\) (\(\hat{j}\)).<br/>- Therefore, \(\vec{L} = \vec{r} \times \vec{p}\) is along \(\hat{i} \times \hat{j} = \hat{k}\) (\(+z\)-axis).<br/>- Now, \(\vec{\alpha} = \vec{p} \times \vec{L}\) is along \(\hat{j} \times \hat{k} = \hat{i}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The unit vector \(\hat{i}\) points along the positive \(x\)-axis. Thus, the direction of \(\vec{\alpha} = \vec{p} \times \vec{L}\) is along the \(+\)ve x axis.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>চিত্র অনুযায়ী, কণাটি \(x\)–\(y\) তলে ঘড়ির কাঁটার বিপরীত দিকে একটি উপবৃত্তাকার কক্ষপথে গতিশীল। \(A\) বিন্দুটি ধনাত্মক \(x\)-অক্ষের ওপর অবস্থিত।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(+x\), \(+y\) এবং \(+z\) অক্ষ বরাবর একক ভেক্টর যথাক্রমে \(\hat{i}\), \(\hat{j}\) এবং \(\hat{k}\) (ডান-হাতি নির্দেশতন্ত্র)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ফোকাস \(O\)-এর সাপেক্ষে কৌণিক ভরবেগ \(\vec{L} = \vec{r} \times \vec{p}\)। এছাড়া, \(\hat{i} \times \hat{j} = \hat{k}\) এবং \(\hat{j} \times \hat{k} = \hat{i}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(A\) বিন্দুতে:<br/>- অবস্থান ভেক্টর \(\vec{r}\) হল \(+x\) (\(\hat{i}\)) বরাবর।<br/>- ঘড়ির কাঁটার বিপরীত দিকে গতির জন্য \(A\) বিন্দুতে স্পর্শকীয় রৈখিক ভরবেগ \(\vec{p}\) হল \(+y\) (\(\hat{j}\)) বরাবর।<br/>- সুতরাং, \(\vec{L} = \vec{r} \times \vec{p}\) এর দিক হল \(\hat{i} \times \hat{j} = \hat{k}\) (\(+z\)-অক্ষ)।<br/>- অতএব, \(\vec{\alpha} = \vec{p} \times \vec{L}\) এর দিক হল \(\hat{j} \times \hat{k} = \hat{i}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>একক ভেক্টর \(\hat{i}\) ধনাত্মক \(x\)-অক্ষ নির্দেশ করে। অতএব, \(\vec{\alpha} = \vec{p} \times \vec{L}\) এর দিক হবে ধনাত্মক \(x\) অক্ষের দিকে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>+ve x axis</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-ve x axis</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>+ve y axis</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-ve y axis</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_Q31 - Heat absorbed in polytropic expansion of ideal gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of an ideal monoatomic gas expands along the polytrope \(PV^3 = \text{constant}\) from \(V_1\) to \(V_2\) at a constant pressure \(P_1\). The temperature during the process is such that molar specific heat \(C_v = \frac{3R}{2}\). The total heat absorbed during the process can be expressed as</p><hr/><p>এক মোল আদর্শ একপরমাণুক গ্যাস \(PV^3 = \text{ধ্রুবক}\), এই সূত্র মেনে প্রসারিত হওয়ার ফলে তার আয়তন \(V_1\) থেকে \(V_2\) হয়, যখন চাপ ধ্রুবক থাকে (\(P_1\))। এই অবস্থান্তরের সময় তাপমাত্রা এমন থাকে যাহাতে মোলার আপেক্ষিক তাপ \(C_v = \frac{3R}{2}\)। এই অবস্থান্তরের জন্য মোট যে তাপ শোষণ হবে তা যে সূত্র দিয়ে প্রকাশ করা যায় তা হল,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles \(n = 1\), polytropic process \(PV^3 = \text{constant}\) (so polytropic index \(x = 3\)), initial volume \(V_1\), initial pressure \(P_1\), final volume \(V_2\), and molar specific heat at constant volume \(C_v = \frac{3R}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Heat absorbed by the gas \(Q\) is positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a polytropic process \(PV^x = \text{constant}\), the molar specific heat is:<br/>\[C = C_v + \frac{R}{1 - x}\]<br/>And the heat absorbed is \(Q = n C (T_2 - T_1)\), where \(nRT = PV\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(C_v = \frac{3R}{2}\) and \(x = 3\):<br/>\[C = \frac{3R}{2} + \frac{R}{1 - 3} = \frac{3R}{2} - \frac{R}{2} = R\]<br/>Thus, the heat absorbed is:<br/>\[Q = 1 \cdot R (T_2 - T_1) = P_2 V_2 - P_1 V_1\]<br/>Using the polytropic relation \(P_1 V_1^3 = P_2 V_2^3 \implies P_2 = P_1 \frac{V_1^3}{V_2^3}\):<br/>\[Q = \left(P_1 \frac{V_1^3}{V_2^3}\right) V_2 - P_1 V_1 = P_1 V_1 \left(\frac{V_1^2}{V_2^2} - 1\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(V_2 &gt; V_1\), \(\frac{V_1^2}{V_2^2} - 1 &lt; 0\), meaning heat is actually released during this polytropic expansion (\(C = R &gt; 0\) while \(T\) decreases). The expression for total heat absorbed is \(P_1 V_1 \left(\frac{V_1^2}{V_2^2} - 1\right)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>মোল সংখ্যা \(n = 1\), পলিট্রপিক প্রক্রিয়া \(PV^3 = \text{ধ্রুবক}\) (পলিট্রপিক সূচক \(x = 3\)), প্রাথমিক আয়তন \(V_1\), প্রাথমিক চাপ \(P_1\), অন্তিম আয়তন \(V_2\) এবং স্থির আয়তনে মোলার আপেক্ষিক তাপ \(C_v = \frac{3R}{2}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>গ্যাস দ্বারা শোষিত তাপ \(Q\) ধনাত্মক ধরা হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(PV^x = \text{ধ্রুবক}\) পলিট্রপিক প্রক্রিয়ার মোলার আপেক্ষিক তাপ:<br/>\[C = C_v + \frac{R}{1 - x}\]<br/>এবং শোষিত তাপ \(Q = n C (T_2 - T_1)\), যেখানে \(nRT = PV\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>\(C_v = \frac{3R}{2}\) এবং \(x = 3\) বসিয়ে পাই:<br/>\[C = \frac{3R}{2} + \frac{R}{1 - 3} = \frac{3R}{2} - \frac{R}{2} = R\]<br/>সুতরাং, শোষিত তাপ:<br/>\[Q = 1 \cdot R (T_2 - T_1) = P_2 V_2 - P_1 V_1\]<br/>\(P_1 V_1^3 = P_2 V_2^3 \implies P_2 = P_1 \frac{V_1^3}{V_2^3}\) ব্যবহার করে:<br/>\[Q = \left(P_1 \frac{V_1^3}{V_2^3}\right) V_2 - P_1 V_1 = P_1 V_1 \left(\frac{V_1^2}{V_2^2} - 1\right)\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>রাশিমালাটির মাত্রা শক্তির মাত্রার (চাপ \(\times\) আয়তন) সমান। অতএব, শোষিত মোট তাপ \(P_1 V_1 \left(\frac{V_1^2}{V_2^2} - 1\right)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P_1 V_1 \left( \frac{V_1^2}{V_2^2} + 1 \right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P_1 V_1 \left( \frac{V_1^2}{V_2^2} - 1 \right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P_1 V_1 \left( \frac{V_1^3}{V_2^2} - 1 \right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P_1 V_1 \left( \frac{V_1}{V_2^2} - 1 \right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_Q32 - Potential of middle shell among concentric metallic shells</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three concentric metallic shells \(A\), \(B\) and \(C\) of radii \(a\), \(b\) and \(c\) (\(a &lt; b &lt; c\)) have surface charge densities \(+\sigma\), \(-\sigma\) and \(+\sigma\) respectively. The potential of shell \(B\) is</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Three concentric metallic shells A, B, and C of radii a, b, and c" /></p><hr/><p>\(a, b\) ও \(c\) (\(a &lt; b &lt; c\)) ব্যাসার্ধের তিনটি সমকেন্দ্রিক ধাতব খোলক \(A, B, C\) নেওয়া হল। \(A, B, C\) খোলক তিনটির আধানের তলমাত্রিক ঘনত্ব যথাক্রমে \(+\sigma, -\sigma, +\sigma\)। \(B\) খোলকের বিভব হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three concentric spherical shells \(A, B, C\) with radii \(a &lt; b &lt; c\) and surface charge densities \(\sigma_A = +\sigma\), \(\sigma_B = -\sigma\), \(\sigma_C = +\sigma\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Electric potential at infinity is zero. By superposition, the potential on shell \(B\) is the algebraic sum of potentials due to each shell at distance \(b\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A spherical shell of radius \(R\) and charge \(Q\) produces potential \(V = \frac{1}{4\pi\epsilon_0}\frac{Q}{r}\) outside (\(r \ge R\)) and \(V = \frac{1}{4\pi\epsilon_0}\frac{Q}{R}\) inside (\(r \le R\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Charges on the three shells are:<br/>\[q_A = 4\pi a^2 \sigma, \quad q_B = -4\pi b^2 \sigma, \quad q_C = 4\pi c^2 \sigma\]<br/>Since \(a &lt; b &lt; c\), shell \(B\) lies outside \(A\), on \(B\), and inside \(C\). Thus, the potential of shell \(B\) is:<br/>\[V_B = \frac{1}{4\pi\epsilon_0}\left(\frac{q_A}{b} + \frac{q_B}{b} + \frac{q_C}{c}\right)\]<br/>\[V_B = \frac{1}{4\pi\epsilon_0}\left(\frac{4\pi a^2 \sigma}{b} - \frac{4\pi b^2 \sigma}{b} + \frac{4\pi c^2 \sigma}{c}\right) = \left(\frac{a^2}{b} - b + c\right)\frac{\sigma}{\epsilon_0}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each term inside the parenthesis has dimension of length, and \(\frac{\sigma L}{\epsilon_0}\) has the dimension of electric potential. Thus, the potential of shell \(B\) is \(\left(\frac{a^2}{b} - b + c\right)\frac{\sigma}{\epsilon_0}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(a &lt; b &lt; c\) ব্যাসার্ধের তিনটি সমকেন্দ্রিক ধাতব খোলক \(A, B, C\)-এর আধানের তলমাত্রিক ঘনত্ব যথাক্রমে \(\sigma_A = +\sigma\), \(\sigma_B = -\sigma\) এবং \(\sigma_C = +\sigma\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>অসীমে বিভব শূন্য ধরা হয়। উপরিপাতন নীতি অনুযায়ী, \(B\) খোলকের বিভব হল প্রতিটি খোলকের জন্য \(b\) দূরত্বে সৃষ্ট বিভবের বীজগাণিতিক যোগফল।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(R\) ব্যাসার্ধ ও \(Q\) আধানযুক্ত গোলীয় খোলকের জন্য বাইরে (\(r \ge R\)) বিভব \(V = \frac{1}{4\pi\epsilon_0}\frac{Q}{r}\) এবং ভিতরে (\(r \le R\)) বিভব \(V = \frac{1}{4\pi\epsilon_0}\frac{Q}{R}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>তিনটি খোলকের আধান:<br/>\[q_A = 4\pi a^2 \sigma, \quad q_B = -4\pi b^2 \sigma, \quad q_C = 4\pi c^2 \sigma\]<br/>যেহেতু \(a &lt; b &lt; c\), তাই \(B\) খোলকটি \(A\)-এর বাইরে, \(B\)-এর পৃষ্ঠে এবং \(C\)-এর ভিতরে অবস্থিত। সুতরাং \(B\) খোলকের বিভব:<br/>\[V_B = \frac{1}{4\pi\epsilon_0}\left(\frac{q_A}{b} + \frac{q_B}{b} + \frac{q_C}{c}\right)\]<br/>\[V_B = \frac{1}{4\pi\epsilon_0}\left(\frac{4\pi a^2 \sigma}{b} - \frac{4\pi b^2 \sigma}{b} + \frac{4\pi c^2 \sigma}{c}\right) = \left(\frac{a^2}{b} - b + c\right)\frac{\sigma}{\epsilon_0}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বন্ধনীর ভিতরের প্রতিটি পদের মাত্রা দৈর্ঘ্যের মাত্রার সমান এবং \(\frac{\sigma L}{\epsilon_0}\) তড়িৎবিভবের মাত্রা নির্দেশ করে। অতএব, \(B\) খোলকের বিভব \(\left(\frac{a^2}{b} - b + c\right)\frac{\sigma}{\epsilon_0}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((a + b + c) \frac{\sigma}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sigma c}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left( \frac{a^2}{c} - \frac{b^2}{c} + c \right) \frac{\sigma}{\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left( \frac{a^2}{b} - b + c \right) \frac{\sigma}{\epsilon_0}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_Q33 - Force on each spring supporting semi-circular wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A horizontal semi-circular wire of radius \(r\) is connected to a battery through two similar springs \(X\) and \(Y\) to an electric cell, which sends current \(I\) through it. A vertically downward uniform magnetic field \(B\) is applied on the wire, as shown in the figure. What is the force acting on each spring?</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Semi-circular wire connected to springs X and Y in magnetic field B" /></p><hr/><p>ছবিতে যেমন দেখানো হয়েছে, একটি অনুভূমিক \(r\) ব্যাসার্ধের অর্ধবৃত্তাকার তারের সঙ্গে \(X\) ও \(Y\) দুটি অনুরূপ স্প্রিংয়ের সাহায্যে একটি তড়িৎ কোষের সংযোগ স্থাপন করা হয়েছে। তারটির মধ্য দিয়ে \(I\) তড়িৎ প্রবাহ হয়। এই অবস্থায়, \(B\) মানের একটি সুষম চৌম্বক ক্ষেত্র উলম্বভাবে নিচের দিকে প্রয়োগ করা হল। এর ফলে প্রতিটি স্প্রিংয়ের ওপর কত বল কাজ করবে?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A horizontal semi-circular wire of radius \(r\) carries current \(I\) in a vertically downward uniform magnetic field \(B\). The two ends of the semi-circle are supported by two identical springs \(X\) and \(Y\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In equilibrium, the total magnetic force acting horizontally on the semi-circular wire is balanced equally by the restoring forces of the two identical springs.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic force on any curved current-carrying wire in a uniform magnetic field \(\vec{B}\) depends only on its effective displacement vector \(\vec{L}_{\text{eff}}\) connecting its endpoints:<br/>\[\vec{F}_B = I (\vec{L}_{\text{eff}} \times \vec{B})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The distance between the two endpoints of the semi-circular wire of radius \(r\) is the diameter \(L_{\text{eff}} = 2r\). Since \(\vec{L}_{\text{eff}}\) lies in the horizontal plane and \(\vec{B}\) is vertically downward (perpendicular to \(\vec{L}_{\text{eff}}\)), the magnitude of the total magnetic force on the wire is:<br/>\[F_B = I (2r) B = 2 B I r\]<br/>By symmetry, the two identical springs \(X\) and \(Y\) share this force equally, so the force acting on each spring is:<br/>\[F_{\text{spring}} = \frac{F_B}{2} = \frac{2 B I r}{2} = B I r\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(BIr\) has dimensions of force (\(\text{T}\cdot\text{A}\cdot\text{m} = \text{N}\)). Therefore, the force acting on each spring is \(BIr\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(r\) ব্যাসার্ধের একটি অনুভূমিক অর্ধবৃত্তাকার তারের মধ্য দিয়ে \(I\) তড়িৎ প্রবাহিত হচ্ছে এবং উলম্বভাবে নিচের দিকে \(B\) মানের সুষম চৌম্বক ক্ষেত্র প্রয়োগ করা হয়েছে। তারটির দুই প্রান্ত \(X\) ও \(Y\) দুটি অনুরূপ স্প্রিংয়ের সাথে যুক্ত।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সাম্যাবস্থায়, অর্ধবৃত্তাকার তারের ওপর অনুভূমিকভাবে প্রযুক্ত মোট চৌম্বক বল দুটি অভিন্ন স্প্রিংয়ের মধ্যে সমানভাবে বণ্টিত হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সুষম চৌম্বক ক্ষেত্র \(\vec{B}\)-তে অবস্থিত যেকোনো বক্র তড়িৎবাহী তারের ওপর প্রযুক্ত চৌম্বক বল কেবল তার দুই প্রান্তবিন্দুর সংযোগকারী সরণ ভেক্টর \(\vec{L}_{\text{eff}}\)-এর ওপর নির্ভর করে:<br/>\[\vec{F}_B = I (\vec{L}_{\text{eff}} \times \vec{B})\]</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>অর্ধবৃত্তাকার তারের দুই প্রান্তবিন্দুর মধ্যবর্তী দূরত্ব ব্যাসের সমান, অর্থাৎ \(L_{\text{eff}} = 2r\)। যেহেতু \(\vec{L}_{\text{eff}}\) অনুভূমিক তলে এবং \(\vec{B}\) উলম্বভাবে নিচের দিকে (পরস্পর লম্ব), তাই তারটির ওপর প্রযুক্ত মোট চৌম্বক বল:<br/>\[F_B = I (2r) B = 2 B I r\]<br/>প্রতিসাম্য অনুযায়ী, দুটি অনুরূপ স্প্রিং \(X\) ও \(Y\) এই বল সমানভাবে ভাগ করে নেয়। সুতরাং প্রতিটি স্প্রিংয়ের ওপর প্রযুক্ত বল:<br/>\[F_{\text{spring}} = \frac{F_B}{2} = \frac{2 B I r}{2} = B I r\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(BIr\)-এর মাত্রা বলের মাত্রার (\(\text{T}\cdot\text{A}\cdot\text{m} = \text{N}\)) সমান। অতএব, প্রতিটি স্প্রিংয়ের ওপর ক্রিয়াশীল বল \(BIr\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\pi rBI\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\pi rBI\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(BIr\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2BIr\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:magnetic-effects-of-current</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_Q34 - Equivalent capacitance of three capacitors network</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Find the equivalent capacitance between \(A\) and \(B\) of the following arrangement :</p><p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Network of three capacitors C with connecting wires between A and B" /></p><hr/><p>চিত্রে প্রদর্শিত সমবায়টির \(A\) ও \(B\)-এর মধ্যে তুল্য ধারকত্ব কত?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three identical capacitors, each of capacitance \(C\), are connected with ideal conducting wires between terminals \(A\) and \(B\) as shown in the figure.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Connecting wires have zero resistance, so all points joined by a direct wire are at the same electric potential.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(n\) capacitors connected in parallel, the equivalent capacitance is \(C_{\text{eq}} = C_1 + C_2 + \dots + C_n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Labeling the potentials at the four nodes between the plates from left to right:<br/>- The leftmost node is at potential \(V_A\). The bottom wire connects \(V_A\) directly to the junction between the second and third capacitors, so that junction is also at potential \(V_A\).<br/>- The rightmost node is at potential \(V_B\). The top wire connects \(V_B\) directly to the junction between the first and second capacitors, so that junction is also at potential \(V_B\).<br/>Therefore, each of the three capacitors has one plate connected to potential \(V_A\) and the other plate connected to potential \(V_B\), meaning all three capacitors are in parallel between \(A\) and \(B\):<br/>\[C_{\text{eq}} = C + C + C = 3C\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All three capacitors experience the full potential difference \(V_A - V_B\), confirming the parallel combination. Thus, the equivalent capacitance is \(3C\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>চিত্রে প্রদর্শিত তিনটি অভিন্ন ধারক (প্রতিটির ধারকত্ব \(C\)) \(A\) ও \(B\) প্রান্তের মধ্যে পরিবাহী তার দ্বারা যুক্ত আছে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সংযোগকারী তারগুলির রোধ শূন্য, তাই সরাসরি তার দ্বারা যুক্ত সমস্ত বিন্দু সমবিভবে থাকে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমান্তরাল সমবায়ে যুক্ত \(n\)টি ধারকের তুল্য ধারকত্ব \(C_{\text{eq}} = C_1 + C_2 + \dots + C_n\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>বাম থেকে ডানে চারটি সংযোগ বিন্দুর বিভব চিহ্নিত করে পাই:<br/>- সর্ববামের বিন্দুটি \(V_A\) বিভবে আছে। নিচের তারটি \(V_A\)-কে সরাসরি দ্বিতীয় ও তৃতীয় ধারকের সংযোগস্থলে যুক্ত করেছে, তাই ওই সংযোগস্থলটিও \(V_A\) বিভবে আছে।<br/>- সর্বডানের বিন্দুটি \(V_B\) বিভবে আছে। উপরের তারটি \(V_B\)-কে সরাসরি প্রথম ও দ্বিতীয় ধারকের সংযোগস্থলে যুক্ত করেছে, তাই ওই সংযোগস্থলটিও \(V_B\) বিভবে আছে।<br/>সুতরাং, তিনটি ধারকেরই একটি পাত \(V_A\) বিভবে এবং অপর পাত \(V_B\) বিভবে যুক্ত আছে, অর্থাৎ তিনটি ধারকই \(A\) ও \(B\)-এর মধ্যে সমান্তরাল সমবায়ে যুক্ত:<br/>\[C_{\text{eq}} = C + C + C = 3C\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রতিটি ধারকের দুই প্রান্তে সম্পূর্ণ বিভব প্রভেদ \(V_A - V_B\) বজায় থাকায় এটি সমান্তরাল সমবায়। অতএব, তুল্য ধারকত্ব \(3C\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(C\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3C\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2C}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3C}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2022_CAT2_Q35 - Initial force on golf ball from linear impulse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A golf ball of mass \(50\text{ gm}\) placed on a tee, is struck by a golf-club. The speed of the golf ball as it leaves the tee is \(100\text{ m/s}\), the time of contact on the ball is \(0.02\text{ s}\). If the force decreases to zero linearly with time, then the force at the beginning of the contact is</p><hr/><p>টি (tee) এর উপর অবস্থিত \(50\text{ gm}\) ভরের একটি গলফ বলকে, গলফক্লাব দ্বারা আঘাত করা হল। টি ত্যাগ করার সময় গলফ বলের বেগ \(100\text{ m/s}\) এবং আঘাতের সংস্পর্শ কাল \(0.02\text{ s}\)। যদি বলের মান সময়ের সাথে রৈখিক ভাবে কমে শূন্য হয়, তবে শুরুতে প্রযুক্ত বলের মান ছিল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the golf ball \(m = 50\text{ g} = 0.05\text{ kg}\), initial speed \(u = 0\), final speed \(v = 100\text{ m/s}\), time of contact \(\Delta t = 0.02\text{ s}\). The force decreases linearly from \(F_0\) at \(t = 0\) to \(0\) at \(t = \Delta t\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion is along a straight line in the direction of the applied impulse.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the impulse-momentum theorem, the impulse \(J\) equals the change in linear momentum and is also the area under the force–time (\(F\)–\(t\)) graph:<br/>\[J = \int_{0}^{\Delta t} F(t)\,dt = m(v - u)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Change in momentum:<br/>\[\Delta p = m(v - u) = 0.05\text{ kg} \times (100\text{ m/s} - 0) = 5\text{ N}\cdot\text{s}\]<br/>Since \(F(t)\) decreases linearly from \(F_0\) to \(0\) over \(\Delta t\), the \(F\)–\(t\) graph is a right triangle of height \(F_0\) and base \(\Delta t\):<br/>\[J = \frac{1}{2} F_0 \Delta t = \Delta p\]<br/>\[\frac{1}{2} F_0 (0.02\text{ s}) = 5\text{ N}\cdot\text{s} \implies 0.01 F_0 = 5 \implies F_0 = 500\text{ N}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The average force is \(F_{\text{avg}} = \frac{\Delta p}{\Delta t} = \frac{5}{0.02} = 250\text{ N}\), and for a linear decrease to zero, \(F_0 = 2 F_{\text{avg}} = 500\text{ N}\). Thus, the force at the beginning of contact is \(500\text{ N}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>গলফ বলের ভর \(m = 50\text{ g} = 0.05\text{ kg}\), প্রাথমিক বেগ \(u = 0\), অন্তিম বেগ \(v = 100\text{ m/s}\), সংস্পর্শ কাল \(\Delta t = 0.02\text{ s}\)। বলের মান \(t = 0\)-তে \(F_0\) থেকে রৈখিকভাবে কমে \(t = \Delta t\)-তে \(0\) হয়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>গতিটি প্রযুক্ত ঘাতের অভিমুখে সরলরৈখিক।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ঘাত-ভরবেগ উপপাদ্য অনুসারে, বলের ঘাত \(J\) রৈখিক ভরবেগের পরিবর্তনের সমান এবং এটি বল–সময় (\(F\)–\(t\)) লেখচিত্রের নিচের ক্ষেত্রফলের সমান:<br/>\[J = \int_{0}^{\Delta t} F(t)\,dt = m(v - u)\]</p><p><strong>ধাপ ৪: ধাপে ধাপে গণনা</strong><br/>ভরবেগের পরিবর্তন:<br/>\[\Delta p = m(v - u) = 0.05\text{ kg} \times (100\text{ m/s} - 0) = 5\text{ N}\cdot\text{s}\]<br/>যেহেতু \(F(t)\) রৈখিকভাবে \(F_0\) থেকে \(0\)-তে নামে, তাই \(F\)–\(t\) লেখচিত্রটি \(F_0\) উচ্চতা ও \(\Delta t\) ভূমির একটি ত্রিভুজ:<br/>\[J = \frac{1}{2} F_0 \Delta t = \Delta p\]<br/>\[\frac{1}{2} F_0 (0.02\text{ s}) = 5\text{ N}\cdot\text{s} \implies 0.01 F_0 = 5 \implies F_0 = 500\text{ N}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>গড় বল \(F_{\text{avg}} = \frac{\Delta p}{\Delta t} = \frac{5}{0.02} = 250\text{ N}\), এবং শূন্যে রৈখিক হ্রাসের জন্য \(F_0 = 2 F_{\text{avg}} = 500\text{ N}\)। অতএব, শুরুতে প্রযুক্ত বলের মান \(500\text{ N}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>100 N</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>200 N</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>250 N</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>500 N</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:laws-of-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

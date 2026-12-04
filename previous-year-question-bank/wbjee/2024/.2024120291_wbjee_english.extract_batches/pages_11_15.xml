@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q27 - Number of real solutions of exponential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(2^x + 5^x = 3^x + 4^x\) has</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the exponential equation \(2^x + 5^x = 3^x + 4^x\) for \(x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the equation as \(f(x) = (5^x - 4^x) - (3^x - 2^x) = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Mean Value Theorem (or monotonicity of \(g(t) = (t + 1)^x - t^x\)), for \(t > 0\), the derivative is \(g'(t) = x\big((t + 1)^{x - 1} - t^{x - 1}\big)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>By direct substitution, \(x = 0\) gives \(1 + 1 = 1 + 1\) and \(x = 1\) gives \(2 + 5 = 3 + 4\), so \(x = 0\) and \(x = 1\) are solutions.<br/>Now examine \(g'(t) = x\big((t + 1)^{x - 1} - t^{x - 1}\big)\) on \(t > 0\):<br/>- For \(x > 1\): \(x > 0\) and \(x - 1 > 0\), so \((t + 1)^{x - 1} > t^{x - 1}\), meaning \(g'(t) > 0\). Hence \(g(4) > g(2)\), so \(5^x - 4^x > 3^x - 2^x\), giving \(f(x) > 0\).<br/>- For \(0 < x < 1\): \(x > 0\) and \(x - 1 < 0\), so \((t + 1)^{x - 1} < t^{x - 1}\), meaning \(g'(t) < 0\). Hence \(g(4) < g(2)\), giving \(f(x) < 0\).<br/>- For \(x < 0\): \(x < 0\) and \(x - 1 < 0\), so \((t + 1)^{x - 1} < t^{x - 1}\), and multiplying by \(x < 0\) gives \(g'(t) > 0\). Hence \(g(4) > g(2)\), giving \(f(x) > 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus \(f(x) = 0\) has no solutions other than \(x = 0\) and \(x = 1\). Therefore, the equation has only one non-zero real solution.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no real solution</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>only one non-zero real solution</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinitely many solutions</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>only three non-negative real solutions</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:exponential-equations</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q28 - Existence of root using Rolles theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f(x) = (x - 2) \log_e x\). Then the equation \(x \log_e x = 2 - x\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's Theorem states that if a function \(f\) is continuous on a closed interval \([a, b]\), differentiable on \((a, b)\), and satisfies \(f(a) = f(b)\), then there exists at least one \(c \in (a, b)\) such that \(f'(c) = 0\).</p><p><strong>Step 2: Evaluation</strong><br/>Consider \(f(x) = (x - 2)\log_e x\) on the interval \([1, 2]\). Since \(x > 0\) on \([1, 2]\), \(f(x)\) is continuous on \([1, 2]\) and differentiable on \((1, 2)\). Evaluating at the endpoints:<br/>\[f(1) = (1 - 2)\log_e 1 = 0, \quad f(2) = (2 - 2)\log_e 2 = 0\]<br/>Thus \(f(1) = f(2) = 0\).</p><p><strong>Step 3: Application</strong><br/>Differentiating \(f(x)\) using the product rule:<br/>\[f'(x) = \log_e x + \frac{x - 2}{x} = \frac{x\log_e x + x - 2}{x}\]<br/>By Rolle's Theorem, there is at least one \(c \in (1, 2)\) such that \(f'(c) = 0\). Since \(c \neq 0\), \(f'(c) = 0\) is equivalent to:<br/>\[c\log_e c + c - 2 = 0 \iff c\log_e c = 2 - c\]</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the equation \(x \log_e x = 2 - x\) has at least one root in \((1, 2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>has at least one root in \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>has no root in \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is not at all solvable</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>has infinitely many roots in \((-2, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:mean-value-theorems</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q29 - Trigonometric limit at quadratic root</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\alpha, \beta\) are the roots of the equation \(ax^2 + bx + c = 0\) then</p><p>\[\lim_{x \rightarrow \beta} \frac{1 - \cos(ax^2 + bx + c)}{(x - \beta)^2} \text{ is}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are the roots of the quadratic equation \(ax^2 + bx + c = 0\), and we need to evaluate \(\lim_{x \to \beta} \frac{1 - \cos(ax^2 + bx + c)}{(x - \beta)^2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the deleted neighbourhood of \(\beta\), \(x \neq \beta\). Note that if \(\alpha = \beta\), the limit equals \(0\), which is consistent with \(\frac{a^2}{2}(\alpha - \beta)^2 = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Factor theorem for a quadratic: \(ax^2 + bx + c = a(x - \alpha)(x - \beta)\).<br/>2. Standard trigonometric limit: \(\lim_{u \to 0} \frac{1 - \cos u}{u^2} = \frac{1}{2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the quadratic as \(a(x - \alpha)(x - \beta)\). As \(x \to \beta\), \(a(x - \alpha)(x - \beta) \to 0\).<br/>Multiply and divide by \(a^2(x - \alpha)^2\):<br/>\[\lim_{x \to \beta} \frac{1 - \cos\big(a(x - \alpha)(x - \beta)\big)}{(x - \beta)^2} = \lim_{x \to \beta} \frac{1 - \cos\big(a(x - \alpha)(x - \beta)\big)}{\big[a(x - \alpha)(x - \beta)\big]^2} \cdot a^2(x - \alpha)^2\]<br/>Evaluating the limits:<br/>\[= \frac{1}{2} \cdot a^2(\beta - \alpha)^2 = \frac{a^2}{2}(\alpha - \beta)^2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using \(1 - \cos u = 2\sin^2\left(\frac{u}{2}\right)\), the expression is \(2 \left(\frac{\sin\left(\frac{a(x-\alpha)(x-\beta)}{2}\right)}{x-\beta}\right)^2 \to 2\left(\frac{a(\beta-\alpha)}{2}\right)^2 = \frac{a^2}{2}(\alpha - \beta)^2\). Thus, the limit is \(\frac{a^2}{2}(\alpha - \beta)^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((\alpha - \beta)^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}(\alpha - \beta)^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{a^2}{4}(\alpha - \beta)^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{a^2}{2}(\alpha - \beta)^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>chapter:limits-and-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q30 - Ratio of definite integrals using symmetry</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = \frac{e^x}{1+e^x}\), \(I_1 = \int_{f(-a)}^{f(a)} x g(x(1-x)) \, dx\) and \(I_2 = \int_{f(-a)}^{f(a)} g(x(1-x)) \, dx\), then the value of \(\frac{I_2}{I_1}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \frac{e^x}{1 + e^x}\), \(I_1 = \int_{f(-a)}^{f(a)} x \, g(x(1 - x)) \, dx\), and \(I_2 = \int_{f(-a)}^{f(a)} g(x(1 - x)) \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a \neq 0\) and \(I_1 \neq 0\) so that \(\frac{I_2}{I_1}\) is well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the definite integral reflection property (King's property), \(\int_A^B h(x) \, dx = \int_A^B h(A + B - x) \, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the sum of the limits of integration:<br/>\[f(-a) + f(a) = \frac{e^{-a}}{1 + e^{-a}} + \frac{e^a}{1 + e^a} = \frac{1}{e^a + 1} + \frac{e^a}{1 + e^a} = \frac{1 + e^a}{1 + e^a} = 1\]<br/>Applying \(\int_A^B h(x) \, dx = \int_A^B h(1 - x) \, dx\) to \(I_1\):<br/>\[I_1 = \int_{f(-a)}^{f(a)} (1 - x) \, g\big((1 - x)(1 - (1 - x))\big) \, dx = \int_{f(-a)}^{f(a)} (1 - x) \, g(x(1 - x)) \, dx\]<br/>Splitting the integral:<br/>\[I_1 = \int_{f(-a)}^{f(a)} g(x(1 - x)) \, dx - \int_{f(-a)}^{f(a)} x \, g(x(1 - x)) \, dx = I_2 - I_1\]<br/>Rearranging gives \(2I_1 = I_2\), so:<br/>\[\frac{I_2}{I_1} = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(g(t) = 1\), \(I_2 = f(a) - f(-a)\) and \(I_1 = \frac{1}{2}\big(f(a)^2 - f(-a)^2\big) = \frac{1}{2}\big(f(a) + f(-a)\big)\big(f(a) - f(-a)\big) = \frac{1}{2} I_2\), confirming \(\frac{I_2}{I_1} = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q31 - Limit of definite integral with differentiable function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be a differentiable function and \(f(1) = 4\). Then the value of \(\lim_{x \rightarrow 1} \int_4^{f(x)} \frac{2t}{x-1} \, dt\), if \(f'(1) = 2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) is differentiable with \(f(1) = 4\) and \(f'(1) = 2\). We need to find \(\lim_{x \to 1} \int_4^{f(x)} \frac{2t}{x - 1} \, dt\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(t\) is the variable of integration, \(\frac{1}{x - 1}\) is constant with respect to \(t\) and can be factored out of the integral for \(x \neq 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Fundamental Theorem of Calculus: \(\int_a^b 2t \, dt = b^2 - a^2\).<br/>2. Definition of derivative: \(\lim_{x \to 1} \frac{g(x) - g(1)}{x - 1} = g'(1)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Factor out \(\frac{1}{x - 1}\) and evaluate the integral:<br/>\[\int_4^{f(x)} \frac{2t}{x - 1} \, dt = \frac{1}{x - 1} \left[ t^2 \right]_4^{f(x)} = \frac{(f(x))^2 - 4^2}{x - 1} = \frac{(f(x))^2 - (f(1))^2}{x - 1}\]<br/>Taking the limit as \(x \to 1\), this is the derivative of \(g(x) = (f(x))^2\) at \(x = 1\):<br/>\[\lim_{x \to 1} \frac{(f(x))^2 - (f(1))^2}{x - 1} = \left. \frac{d}{dx} \big(f(x)^2\big) \right|_{x=1} = 2 f(1) f'(1)\]<br/>Substituting \(f(1) = 4\) and \(f'(1) = 2\):<br/>\[2 \times 4 \times 2 = 16\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, factoring \((f(x))^2 - (f(1))^2 = (f(x) - f(1))(f(x) + f(1))\) gives \(\lim_{x \to 1} \frac{f(x) - f(1)}{x - 1} \cdot (f(x) + f(1)) = f'(1) \cdot 2f(1) = 2 \times 8 = 16\). Thus, the value of the limit is \(16\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q32 - Indefinite integral by logarithmic substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\int \frac{\log_e (x + \sqrt{1+x^2})}{\sqrt{1+x^2}} \, dx = f(g(x)) + c\) then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the indefinite integral \(\int \frac{\log_e (x + \sqrt{1 + x^2})}{\sqrt{1 + x^2}} \, dx = f(g(x)) + c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Note that \(x + \sqrt{1 + x^2} > 0\) for all \(x \in \mathbb{R}\), so the logarithm is well-defined everywhere.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The derivative of \(\sinh^{-1}(x) = \log_e(x + \sqrt{1 + x^2})\) is \(\frac{1}{\sqrt{1 + x^2}}\). Also \(\int u \, du = \frac{u^2}{2} + c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = g(x) = \log_e(x + \sqrt{1 + x^2})\). Differentiating with respect to \(x\):<br/>\[\frac{du}{dx} = \frac{1}{x + \sqrt{1 + x^2}} \left(1 + \frac{x}{\sqrt{1 + x^2}}\right) = \frac{1}{x + \sqrt{1 + x^2}} \cdot \frac{\sqrt{1 + x^2} + x}{\sqrt{1 + x^2}} = \frac{1}{\sqrt{1 + x^2}}\]<br/>Hence \(du = \frac{dx}{\sqrt{1 + x^2}}\), and the integral becomes:<br/>\[\int u \, du = \frac{u^2}{2} + c = \frac{1}{2}\big(\log_e(x + \sqrt{1 + x^2})\big)^2 + c\]<br/>Comparing this with \(f(g(x)) + c\) yields \(f(x) = \frac{x^2}{2}\) and \(g(x) = \log_e(x + \sqrt{1 + x^2})\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{1}{2}\big(\log_e(x + \sqrt{1 + x^2})\big)^2\) with respect to \(x\) gives \(\log_e(x + \sqrt{1 + x^2}) \cdot \frac{1}{\sqrt{1 + x^2}}\), which matches the integrand. Thus, \(f(x) = \frac{x^2}{2}\) and \(g(x) = \log_e(x + \sqrt{1 + x^2})\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x) = \frac{x^2}{2}\), \(g(x) = \log_e (x + \sqrt{1+x^2})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \log_e (x + \sqrt{1+x^2})\), \(g(x) = \frac{x^2}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = x^2\), \(g(x) = \log_e (x + \sqrt{1+x^2})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \log_e (x - \sqrt{1+x^2})\), \(g(x) = x^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:indefinite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q33 - Definite integral using odd symmetry about pi</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any integer \(n\), \(\int_0^\pi e^{\cos^2 x} \cdot \cos^3 (2n+1) x \, dx\) has the value</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(I = \int_0^\pi e^{\cos^2 x} \cos^3((2n + 1)x) \, dx\), where \(n\) is any integer.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(n\) is an integer, \(2n + 1\) is an odd integer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the definite integral property \(\int_0^\pi h(x) \, dx = \int_0^\pi h(\pi - x) \, dx\), along with \(\cos(\pi - x) = -\cos x\) and \(\cos\big((2n + 1)\pi - \theta\big) = -\cos\theta\) for any odd integer \(2n + 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Replace \(x\) with \(\pi - x\) in the integral \(I\):<br/>\[I = \int_0^\pi e^{\cos^2(\pi - x)} \cos^3\big((2n + 1)(\pi - x)\big) \, dx\]<br/>Since \(\cos^2(\pi - x) = (-\cos x)^2 = \cos^2 x\) and \(\cos\big((2n + 1)\pi - (2n + 1)x\big) = -\cos((2n + 1)x)\), cubing gives:<br/>\[\cos^3\big((2n + 1)(\pi - x)\big) = -\cos^3((2n + 1)x)\]<br/>Thus:<br/>\[I = -\int_0^\pi e^{\cos^2 x} \cos^3((2n + 1)x) \, dx = -I\]<br/>Adding \(I\) to both sides gives \(2I = 0\), so \(I = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The integrand is antisymmetric about \(x = \frac{\pi}{2}\) on \([0, \pi]\), so the positive and negative contributions cancel out exactly. Therefore, the value of the integral is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3\pi}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q34 - Linear differential equation with asymptotic condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a differentiable function with \(\lim_{x \rightarrow \infty} f(x) = 0\). If \(y' + yf'(x) - f(x)f'(x) = 0\), \(\lim_{x \rightarrow \infty} y(x) = 0\) then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the first-order differential equation \(y' + y f'(x) = f(x) f'(x)\), with boundary conditions \(\lim_{x \to \infty} f(x) = 0\) and \(\lim_{x \to \infty} y(x) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(y' = \frac{dy}{dx}\), and \(f\) is differentiable on the domain considered.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution is \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(P(x) = f'(x)\), so the integrating factor is:<br/>\[\text{IF} = e^{\int f'(x)\,dx} = e^{f(x)}\]<br/>Multiplying the differential equation by \(e^{f(x)}\):<br/>\[\frac{d}{dx}\big(y e^{f(x)}\big) = f(x) e^{f(x)} f'(x)\]<br/>Integrating both sides using the substitution \(u = f(x)\), \(du = f'(x)\,dx\):<br/>\[y e^{f(x)} = \int u e^u \, du = u e^u - e^u + C = f(x) e^{f(x)} - e^{f(x)} + C\]<br/>Dividing by \(e^{f(x)}\):<br/>\[y = f(x) - 1 + C e^{-f(x)}\]<br/>Taking the limit as \(x \to \infty\) and using \(\lim_{x \to \infty} f(x) = 0\) and \(\lim_{x \to \infty} y(x) = 0\):<br/>\[0 = 0 - 1 + C e^0 \implies C = 1\]<br/>Substituting \(C = 1\) gives:<br/>\[y = f(x) - 1 + e^{-f(x)} \implies y + 1 = e^{-f(x)} + f(x)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(y = f(x) - 1 + e^{-f(x)}\) gives \(y' = f'(x) - f'(x)e^{-f(x)} = f'(x)\big(1 - (y + 1 - f(x))\big) = (f(x) - y)f'(x)\), so \(y' + yf'(x) - f(x)f'(x) = 0\). Thus, \(y + 1 = e^{-f(x)} + f(x)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + 1 = e^{f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y + 1 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + 2 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y - 1 = e^{-f(x)} + f(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q35 - First-order linear differential equation limit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(xy' + y - e^x = 0\), \(y(a) = b\), then \(\lim_{x \rightarrow 1} y(x)\) is \(\left(y' = \frac{dy}{dx}\right)\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \(xy' + y - e^x = 0\) with the condition \(y(a) = b\), and we need \(\lim_{x \to 1} y(x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a \neq 0\) and \(y(x)\) is continuous at \(x = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the product rule of differentiation, \(\frac{d}{dx}(xy) = xy' + y\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the differential equation as:<br/>\[\frac{d}{dx}(xy) = e^x\]<br/>Integrating both sides with respect to \(x\):<br/>\[xy = e^x + C\]<br/>Using the initial condition \(y(a) = b\):<br/>\[ab = e^a + C \implies C = ab - e^a\]<br/>Thus, for \(x \neq 0\):<br/>\[y(x) = \frac{e^x + ab - e^a}{x}\]<br/>Taking the limit as \(x \to 1\):<br/>\[\lim_{x \to 1} y(x) = \frac{e^1 + ab - e^a}{1} = e + ab - e^a\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(a = 1\), then \(y(1) = b\), and the expression gives \(e + 1 \cdot b - e^1 = b\), which is consistent. Thus, \(\lim_{x \to 1} y(x) = e + ab - e^a\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e + 2ab - e^a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^2 + ab - e^{-a}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e - ab + e^a\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e + ab - e^a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q36 - Interval of a from definite integral inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>All values of \(a\) for which the inequality \(\frac{1}{\sqrt{a}} \int_1^a \left( \frac{3}{2}\sqrt{x} + 1 - \frac{1}{\sqrt{x}} \right) dx < 4\) is satisfied, lie in the interval</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need all values of \(a\) satisfying \(\frac{1}{\sqrt{a}} \int_1^a \left(\frac{3}{2}\sqrt{x} + 1 - \frac{1}{\sqrt{x}}\right) dx < 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\sqrt{a}\) in the denominator to be real and non-zero, we must have \(a > 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Power rule for integration: \(\int x^n \, dx = \frac{x^{n+1}}{n+1}\) for \(n \neq -1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the definite integral:<br/>\[\int_1^a \left(\frac{3}{2} x^{1/2} + 1 - x^{-1/2}\right) dx = \left[ x^{3/2} + x - 2x^{1/2} \right]_1^a\]<br/>\[= \big(a^{3/2} + a - 2\sqrt{a}\big) - (1 + 1 - 2) = a^{3/2} + a - 2\sqrt{a}\]<br/>Divide by \(\sqrt{a}\):<br/>\[\frac{a^{3/2} + a - 2\sqrt{a}}{\sqrt{a}} = a + \sqrt{a} - 2\]<br/>Substitute into the inequality:<br/>\[a + \sqrt{a} - 2 < 4 \implies a + \sqrt{a} - 6 < 0\]<br/>Let \(t = \sqrt{a} > 0\):<br/>\[t^2 + t - 6 < 0 \implies (t + 3)(t - 2) < 0\]<br/>Since \(t > 0\), \(t + 3 > 0\), so we require \(t - 2 < 0\), which gives \(0 < t < 2\). Squaring gives \(0 < a < 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(a = 1\), the left-hand side is \(0 < 4\). At \(a = 4\), the left-hand side is \(4 + 2 - 2 = 4\), which is not strictly less than \(4\). Thus, all solutions lie in \((0, 4)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((0, 3)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((0, 4)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((1, 4)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q37 - Area bounded by parabola and Y-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area bounded by the curves \(x = 4 - y^2\) and the Y-axis is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the area of the region bounded by the parabola \(x = 4 - y^2\) and the Y-axis (\(x = 0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Between the intersection points with the Y-axis, \(x = 4 - y^2 \ge 0\), so the region lies in the right half-plane \(x \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area bounded by \(x = f(y) \ge 0\) and \(x = 0\) between \(y = c\) and \(y = d\) is \(A = \int_c^d f(y) \, dy\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection with the Y-axis by setting \(x = 0\):<br/>\[4 - y^2 = 0 \implies y = -2 \text{ and } y = 2\]<br/>Using symmetry about the X-axis:<br/>\[A = \int_{-2}^{2} (4 - y^2) \, dy = 2 \int_{0}^{2} (4 - y^2) \, dy\]<br/>\[A = 2 \left[ 4y - \frac{y^3}{3} \right]_0^2 = 2 \left(8 - \frac{8}{3}\right) = 2 \left(\frac{16}{3}\right) = \frac{32}{3} \text{ sq. units}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>By Archimedes' formula for a parabolic segment, \(\text{Area} = \frac{2}{3} \times \text{base} \times \text{height} = \frac{2}{3} \times 4 \times 4 = \frac{32}{3}\) sq. units. Thus, the area is \(\frac{32}{3}\) sq. unit.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(16\) sq. unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{32}{3}\) sq. unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{16}{3}\) sq. unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(32\) sq. unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>chapter:applications-of-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q38 - Monotonicity of cosine and quadratic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(f(x) = \cos x - 1 + \frac{x^2}{2!}, x \in \mathbb{R}\). Then \(f(x)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A differentiable function \(f(x)\) on \(\mathbb{R}\) is increasing if \(f'(x) \ge 0\) for all \(x \in \mathbb{R}\), and decreasing if \(f'(x) \le 0\) for all \(x \in \mathbb{R}\). If \(f'(x)\) changes sign across \(\mathbb{R}\), then \(f(x)\) is neither increasing nor decreasing on \(\mathbb{R}\).</p><p><strong>Step 2: Evaluation</strong><br/>Differentiate \(f(x) = \cos x - 1 + \frac{x^2}{2}\) with respect to \(x\):<br/>\[f'(x) = -\sin x + x = x - \sin x\]</p><p><strong>Step 3: Application</strong><br/>For \(x > 0\), it is a standard inequality that \(\sin x < x\), so \(f'(x) = x - \sin x > 0\) (meaning \(f\) is strictly increasing on \([0, \infty)\)).<br/>For \(x < 0\), \(\sin x > x\), so \(f'(x) = x - \sin x < 0\) (meaning \(f\) is strictly decreasing on \((-\infty, 0]\)).<br/>Alternatively, note that \(f(-x) = f(x)\) (an even function) with \(f(0) = 0\) and \(f(\pi) = \frac{\pi^2}{2} - 2 > 0\), so it decreases to \(0\) and then increases.</p><p><strong>Step 4: Final Conclusion</strong><br/>Since \(f(x)\) decreases on \((-\infty, 0]\) and increases on \([0, \infty)\), on \(\mathbb{R}\) it is neither increasing nor decreasing.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>decreasing function</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>increasing function</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>neither increasing nor decreasing</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>constant \(\forall x > 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:monotonicity</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q39 - Extremum distance from fixed point to curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y = f(x)\) be any curve on the X-Y plane &amp; \(P\) be a point on the curve. Let \(C\) be a fixed point not on the curve. The length \(PC\) is either a maximum or a minimum, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>When the distance from a fixed point \(C(x_0, y_0)\) to a differentiable curve \(y = f(x)\) attains a local extremum (maximum or minimum) at a point \(P(x, f(x))\), the first derivative of the squared distance function \(D(x) = PC^2\) with respect to \(x\) vanishes at \(P\).</p><p><strong>Step 2: Evaluation</strong><br/>Let \(D(x) = (x - x_0)^2 + (f(x) - y_0)^2\). Differentiating with respect to \(x\) and setting \(D'(x) = 0\):<br/>\[2(x - x_0) + 2\big(f(x) - y_0\big) f'(x) = 0\]<br/>Dividing by \(2(x - x_0)\) (assuming \(x \neq x_0\)):<br/>\[\frac{f(x) - y_0}{x - x_0} \cdot f'(x) = -1\]</p><p><strong>Step 3: Application</strong><br/>Here, \(m_{PC} = \frac{f(x) - y_0}{x - x_0}\) is the slope of the line segment \(PC\), and \(m_{\text{tangent}} = f'(x)\) is the slope of the tangent to the curve at \(P\). Since \(m_{PC} \cdot m_{\text{tangent}} = -1\), the line \(PC\) is perpendicular to the tangent at \(P\). (If \(x = x_0\), then \(y \neq y_0\) since \(C\) is not on the curve, forcing \(f'(x) = 0\), so the tangent is horizontal while \(PC\) is vertical—still perpendicular.)</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(PC\) is perpendicular to the tangent at \(P\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(PC\) is perpendicular to the tangent at \(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PC\) is parallel to the tangent at \(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PC\) meets the tangent at an angle of \(45^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PC\) meets the tangent at an angle of \(60^\circ\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:tangents-and-normals</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q40 - Distance between turning points of particle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If a particle moves in a straight line according to the law \(x = a \sin (\sqrt{\lambda} t + b)\), then the particle will come to rest at two points whose distance is [symbols have their usual meaning]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The position of a particle moving in a straight line at time \(t\) is given by \(x = a \sin(\sqrt{\lambda} t + b)\), where \(a > 0\) and \(\lambda > 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The particle comes to rest instantaneously when its velocity \(v = \frac{dx}{dt}\) equals zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Velocity is the first derivative of displacement with respect to time: \(v = \frac{dx}{dt}\). Also, \(\sin^2\theta + \cos^2\theta = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(x\) with respect to \(t\):<br/>\[v = \frac{dx}{dt} = a\sqrt{\lambda} \cos(\sqrt{\lambda} t + b)\]<br/>Setting \(v = 0\):<br/>\[\cos(\sqrt{\lambda} t + b) = 0 \implies \sin(\sqrt{\lambda} t + b) = \pm 1\]<br/>Substituting into the position equation gives the two extreme positions where the particle comes to rest:<br/>\[x_1 = a, \quad x_2 = -a\]<br/>The distance between these two points is:<br/>\[|x_1 - x_2| = |a - (-a)| = 2a\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>In simple harmonic motion of amplitude \(a\), the particle oscillates between \(x = -a\) and \(x = a\), coming to rest at both extremes separated by a total path span of \(2a\). Thus, the distance is \(2a\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{a}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:rate-of-change</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q41 - Vector in XY-plane making given angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A unit vector in XY-plane making an angle \(45^\circ\) with \(\hat{i} + \hat{j}\) and an angle \(60^\circ\) with \(3\hat{i} - 4\hat{j}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(\vec{u} = x\hat{i} + y\hat{j}\) be a vector in the XY-plane with unit magnitude (\(\|\vec{u}\| = 1\)) making an angle of \(45^\circ\) with \(\vec{a} = \hat{i} + \hat{j}\) and an angle of \(60^\circ\) with \(\vec{b} = 3\hat{i} - 4\hat{j}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the dot product angle formula assuming \(\|\vec{u}\| = 1\) to form a linear system in \(x\) and \(y\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two vectors \(\vec{u}\) and \(\vec{v}\), \(\vec{u} \cdot \vec{v} = \|\vec{u}\| \|\vec{v}\| \cos\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the \(45^\circ\) angle with \(\vec{a} = \hat{i} + \hat{j}\) (where \(\|\vec{a}\| = \sqrt{2}\)):<br/>\[\vec{u} \cdot \vec{a} = (1)(\sqrt{2})\cos 45^\circ \implies x + y = \sqrt{2} \cdot \frac{1}{\sqrt{2}} = 1\]<br/>From the \(60^\circ\) angle with \(\vec{b} = 3\hat{i} - 4\hat{j}\) (where \(\|\vec{b}\| = \sqrt{3^2 + (-4)^2} = 5\)):<br/>\[\vec{u} \cdot \vec{b} = (1)(5)\cos 60^\circ \implies 3x - 4y = 5 \cdot \frac{1}{2} = \frac{5}{2}\]<br/>Substitute \(y = 1 - x\) into \(3x - 4y = \frac{5}{2}\):<br/>\[3x - 4(1 - x) = \frac{5}{2} \implies 7x - 4 = \frac{5}{2} \implies 7x = \frac{13}{2} \implies x = \frac{13}{14}\]<br/>Then:<br/>\[y = 1 - \frac{13}{14} = \frac{1}{14}\]<br/>Hence \(\vec{u} = \frac{13}{14}\hat{i} + \frac{1}{14}\hat{j}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Solving the two dot-product equations directly yields \(\frac{13}{14}\hat{i} + \frac{1}{14}\hat{j}\) (note that the three conditions \(x+y=1\), \(3x-4y=\frac{5}{2}\), and \(x^2+y^2=1\) are slightly overdetermined, as \(\left(\frac{13}{14}\right)^2 + \left(\frac{1}{14}\right)^2 = \frac{170}{196} \neq 1\)). The resulting vector from the angle conditions is \(\frac{13}{14}\hat{i} + \frac{1}{14}\hat{j}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{13}{14} \hat{i} + \frac{1}{14} \hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{14} \hat{i} + \frac{13}{14} \hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{13}{14} \hat{i} - \frac{1}{14} \hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{14} \hat{i} - \frac{13}{14} \hat{j}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>chapter:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q42 - Local extrema of absolute quadratic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be given by \(f(x) = |x^2 - 1|\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f\) has a local minimum at \(c\) if \(f(x) \ge f(c)\) for all \(x\) in some open neighbourhood of \(c\), and a local maximum at \(c\) if \(f(x) \le f(c)\) for all \(x\) in some open neighbourhood of \(c\).</p><p><strong>Step 2: Evaluation</strong><br/>Write \(f(x) = |x^2 - 1|\) piecewise:<br/>- For \(|x| \le 1\): \(f(x) = 1 - x^2\).<br/>- For \(|x| > 1\): \(f(x) = x^2 - 1\).</p><p><strong>Step 3: Application</strong><br/>1. <em>At \(x = \pm 1\):</em> \(f(\pm 1) = 0\), while \(f(x) = |x^2 - 1| > 0\) for all \(x \neq \pm 1\). Hence \(f\) attains local minima at \(x = 1\) and \(x = -1\).<br/>2. <em>At \(x = 0\):</em> On the open interval \((-1, 1)\), \(f(x) = 1 - x^2 \le 1 = f(0)\). Hence \(f\) attains a local maximum at \(x = 0\).</p><p><strong>Step 4: Final Conclusion</strong><br/>The function \(f\) has local minima at \(x = \pm 1\) and a local maximum at \(x = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has a local minima at \(x = \pm 1\) but no local maxima</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has a local maxima at \(x = 0\); but no local minima</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) has a local minima at \(x = \pm 1\) and a local maxima at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has neither any local maxima nor any local minima</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

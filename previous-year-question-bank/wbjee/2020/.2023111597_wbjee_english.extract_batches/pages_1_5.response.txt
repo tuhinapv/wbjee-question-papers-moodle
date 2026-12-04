@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q01 - Mapping of non-singular 2x2 matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f : S \rightarrow \mathbb{R}\) where \(S\) is the set of all non-singular matrices of order \(2\) over \(\mathbb{R}\) and \(f\left[\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\right] = ad - bc\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : S \rightarrow \mathbb{R}\) is one-one (injective) if distinct elements in the domain \(S\) map to distinct elements in the codomain \(\mathbb{R}\). It is onto (surjective) if the range of \(f\) equals the entire codomain \(\mathbb{R}\). A \(2 \times 2\) matrix \(\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\) is non-singular if and only if its determinant \(ad - bc \neq 0\).</p>
+<p><strong>Step 2: Evaluation of Surjectivity (Onto)</strong><br/>Since \(S\) consists exclusively of non-singular \(2 \times 2\) matrices over \(\mathbb{R}\), every matrix in \(S\) satisfies \(ad - bc \neq 0\). Consequently, the image \(f(A)\) can never equal \(0\) for any \(A \in S\). Because \(0 \in \mathbb{R}\) has no pre-image in \(S\), the range of \(f\) is \(\mathbb{R} \setminus \{0\}\), which is a proper subset of \(\mathbb{R}\). Thus, \(f\) is not onto.</p>
+<p><strong>Step 3: Evaluation of Injectivity (One-One)</strong><br/>Consider two distinct non-singular matrices in \(S\), such as \(A = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}\) and \(B = \begin{pmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{pmatrix}\). Evaluating \(f\) at both matrices gives \(f(A) = 1 \cdot 1 - 0 \cdot 0 = 1\) and \(f(B) = 1 \cdot 1 - 1 \cdot 0 = 1\). Since \(A \neq B\) while \(f(A) = f(B)\), \(f\) is not one-one.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The mapping \(f\) is neither one-one nor onto.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is bijective mapping.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is one-one but not onto.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is onto but not one-one.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is neither one-one nor onto.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q02 - Properties of relation defined by irrational difference</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the relation \(\rho\) be defined on \(\mathbb{R}\) by \(a \rho b\) holds if and only if \(a - b\) is zero or irrational, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on a set \(\mathbb{R}\) is reflexive if \(a \rho a\) for all \(a \in \mathbb{R}\), symmetric if \(a \rho b \implies b \rho a\) for all \(a, b \in \mathbb{R}\), and transitive if \(a \rho b\) and \(b \rho c \implies a \rho c\) for all \(a, b, c \in \mathbb{R}\). An equivalence relation satisfies all three properties.</p>
+<p><strong>Step 2: Evaluation of Reflexivity and Symmetry</strong><br/>For any \(a \in \mathbb{R}\), \(a - a = 0\), which satisfies the condition of being zero or irrational. Hence \(a \rho a\) holds for all \(a \in \mathbb{R}\), so \(\rho\) is reflexive.<br/>Suppose \(a \rho b\) holds. Then \(a - b\) is either \(0\) or an irrational number. If \(a - b = 0\), then \(b - a = 0\). If \(a - b\) is irrational, then \(b - a = -(a - b)\) is also irrational because the negative of an irrational number is irrational. Therefore \(b \rho a\) holds, so \(\rho\) is symmetric.</p>
+<p><strong>Step 3: Application to Transitivity</strong><br/>To test transitivity, take \(a = \sqrt{2}\), \(b = 1\), and \(c = \sqrt{2} + 2\).<br/>Here \(a - b = \sqrt{2} - 1\), which is irrational, so \(a \rho b\) holds.<br/>Also \(b - c = 1 - (\sqrt{2} + 2) = -1 - \sqrt{2}\), which is irrational, so \(b \rho c\) holds.<br/>However, \(a - c = \sqrt{2} - (\sqrt{2} + 2) = -2\), which is a non-zero rational number, so \(a \rho c\) does not hold. Thus \(\rho\) is not transitive.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The relation \(\rho\) is reflexive and symmetric, but is not transitive.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is equivalence relation.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive &amp; symmetric but is not transitive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and transitive but is not symmetric.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive only.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:relations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q03 - Unit vector in ZOX plane making angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The unit vector in \(ZOX\) plane, making angles \(45^\circ\) and \(60^\circ\) respectively with \(\vec{\alpha} = 2\hat{i} + 2\hat{j} - \hat{k}\) and \(\vec{\beta} = \hat{j} - \hat{k}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two vectors \(\vec{\alpha} = 2\hat{i} + 2\hat{j} - \hat{k}\) and \(\vec{\beta} = \hat{j} - \hat{k}\). The required vector \(\hat{u}\) is a unit vector lying in the \(ZOX\) plane, making an angle of \(45^\circ\) with \(\vec{\alpha}\) and \(60^\circ\) with \(\vec{\beta}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any vector in the \(ZOX\) plane has zero \(\hat{j}\)-component, so we represent the unit vector as \(\hat{u} = x\hat{i} + z\hat{k}\), where \(|\hat{u}| = \sqrt{x^2 + z^2} = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The dot product of two vectors \(\vec{p}\) and \(\vec{q}\) making an angle \(\theta\) is \(\vec{p} \cdot \vec{q} = |\vec{p}||\vec{q}|\cos\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the magnitudes of \(\vec{\alpha}\) and \(\vec{\beta}\):<br/>\[|\vec{\alpha}| = \sqrt{2^2 + 2^2 + (-1)^2} = \sqrt{4 + 4 + 1} = 3\]<br/>\[|\vec{\beta}| = \sqrt{0^2 + 1^2 + (-1)^2} = \sqrt{2}\]<br/>Using the angle \(60^\circ\) between \(\hat{u}\) and \(\vec{\beta}\):<br/>\[\hat{u} \cdot \vec{\beta} = |\hat{u}||\vec{\beta}|\cos 60^\circ \implies -z = 1 \cdot \sqrt{2} \cdot \frac{1}{2} = \frac{1}{\sqrt{2}} \implies z = -\frac{1}{\sqrt{2}}\]<br/>Using the angle \(45^\circ\) between \(\hat{u}\) and \(\vec{\alpha}\):<br/>\[\hat{u} \cdot \vec{\alpha} = |\hat{u}||\vec{\alpha}|\cos 45^\circ \implies 2x - z = 1 \cdot 3 \cdot \frac{1}{\sqrt{2}} = \frac{3}{\sqrt{2}}\]<br/>Substitute \(z = -\frac{1}{\sqrt{2}}\) into this equation:<br/>\[2x - \left(-\frac{1}{\sqrt{2}}\right) = \frac{3}{\sqrt{2}} \implies 2x = \frac{2}{\sqrt{2}} \implies x = \frac{1}{\sqrt{2}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the unit vector condition: \(x^2 + z^2 = \left(\frac{1}{\sqrt{2}}\right)^2 + \left(-\frac{1}{\sqrt{2}}\right)^2 = \frac{1}{2} + \frac{1}{2} = 1\).<br/>Therefore, the required unit vector is \(\frac{1}{\sqrt{2}}\hat{i} - \frac{1}{\sqrt{2}}\hat{k}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\hat{i} + \frac{1}{\sqrt{2}}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\hat{i} - \frac{1}{\sqrt{2}}\hat{k}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\hat{i} - \frac{1}{\sqrt{2}}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\hat{i} + \frac{1}{\sqrt{2}}\hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q04 - Probability of winning a dice game</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Four persons \(A, B, C\) and \(D\) throw an unbiased die, turn by turn, in succession till one gets an even number and win the game. What is the probability that \(A\) wins if \(A\) begins ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four players \(A, B, C, D\) throw an unbiased six-sided die in cyclic succession starting with \(A\). The first player to roll an even number wins.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each throw is independent. On a fair die, the even outcomes are \(\{2, 4, 6\}\) and the odd outcomes are \(\{1, 3, 5\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The probability of success (even number) in one throw is \(p = \frac{3}{6} = \frac{1}{2}\), and the probability of failure (odd number) is \(q = 1 - p = \frac{1}{2}\). The sum of an infinite geometric series with first term \(a\) and common ratio \(|r| &lt; 1\) is \(S_\infty = \frac{a}{1 - r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Player \(A\) wins if \(A\) rolls an even number on the \(1\text{st}\) throw, or after all four fail in the first round and \(A\) succeeds on the \(5\text{th}\) throw, or after two full rounds of failure on the \(9\text{th}\) throw, and so on:<br/>\[P(A\text{ wins}) = p + q^4 p + q^8 p + \dots\]<br/>Substituting \(p = \frac{1}{2}\) and \(q = \frac{1}{2}\):<br/>\[P(A\text{ wins}) = \frac{1}{2} + \left(\frac{1}{2}\right)^5 + \left(\frac{1}{2}\right)^9 + \dots\]<br/>This is an infinite geometric progression with first term \(a = \frac{1}{2}\) and common ratio \(r = \left(\frac{1}{2}\right)^4 = \frac{1}{16}\):<br/>\[P(A\text{ wins}) = \frac{\frac{1}{2}}{1 - \frac{1}{16}} = \frac{\frac{1}{2}}{\frac{15}{16}} = \frac{1}{2} \times \frac{16}{15} = \frac{8}{15}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(A\) throws first, \(P(A) &gt; P(B) &gt; P(C) &gt; P(D)\) and \(P(A) + P(B) + P(C) + P(D) = 1\), so \(\frac{8}{15} &gt; \frac{1}{4}\) is physically plausible. The probability that \(A\) wins is \(\frac{8}{15}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{7}{12}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{8}{15}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q05 - Minimum rounds to hit a distant target</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A rifleman is firing at a distant target and has only \(10\%\) chance of hitting it. The least number of rounds he must fire to have more than \(50\%\) chance of hitting it at least once, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The probability of hitting the target in a single round is \(p = 10\% = 0.1\). We want the least positive integer \(n\) (number of rounds fired) such that the probability of hitting the target at least once is strictly greater than \(50\%\) (\(0.5\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each shot is an independent Bernoulli trial with constant probability of success \(p = 0.1\) and probability of failure (missing) \(q = 1 - p = 0.9\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the complement rule, the probability of hitting the target at least once in \(n\) independent shots is:<br/>\[P(\text{at least one hit}) = 1 - P(\text{all } n \text{ shots miss}) = 1 - q^n\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Set up the inequality:<br/>\[1 - (0.9)^n &gt; 0.5 \implies (0.9)^n &lt; 0.5\]<br/>Test consecutive integer values of \(n\):<br/>For \(n = 6\): \((0.9)^6 = 0.531441 &gt; 0.5\).<br/>For \(n = 7\): \((0.9)^7 = 0.4782969 &lt; 0.5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(n = 6\), the probability of at least one hit is \(1 - 0.531441 = 46.86\% &lt; 50\%\), whereas at \(n = 7\) it is \(1 - 0.4782969 = 52.17\% &gt; 50\%\). Therefore, the least number of rounds required is \(7\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(11\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q06 - Real solutions of a trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\cos(2x + 7) = a(2 - \sin x)\) can have a real solution for</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the trigonometric equation \(\cos(2x + 7) = a(2 - \sin x)\), where \(x \in \mathbb{R}\) and \(a\) is a real parameter.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all \(x \in \mathbb{R}\), the trigonometric functions are bounded by \(-1 \le \sin x \le 1\) and \(-1 \le \cos(2x + 7) \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From \(-1 \le \sin x \le 1\), we obtain \(1 \le 2 - \sin x \le 3\). Since \(2 - \sin x \ge 1 &gt; 0\) for all real \(x\), we can isolate \(a\) as \(a = \frac{\cos(2x + 7)}{2 - \sin x}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking absolute values:<br/>\[|a| = \frac{|\cos(2x + 7)|}{2 - \sin x} \le \frac{1}{1} = 1\]<br/>Thus, any value of \(a\) for which a real solution exists must satisfy \(a \in [-1, 1]\). In particular, when \(a = 0\), the equation becomes \(\cos(2x + 7) = 0\), which has real solutions \(x = \frac{(2k+1)\frac{\pi}{2} - 7}{2}\) for \(k \in \mathbb{Z}\). Conversely, for any \(a\) with \(|a| &gt; 1\) (such as \(a = -2\) or \(a = 2\)), \(|a(2 - \sin x)| \ge |a| &gt; 1 \ge |\cos(2x+7)|\), so no real solution exists.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/><strong>FLAGGED FOR REVIEW:</strong> None of the printed answer choices matches the exact mathematical solution set (which is a subset of \([-1, 1]\) and includes \(a = 0\)). In particular, \((-\infty, 2) \setminus \{0\}\) includes values such as \(a = -2\) for which no real solution exists and excludes \(a = 0\) where a solution does exist. The answer key designation of \((-\infty, 2) \setminus \{0\}\) is retained provisionally from published keys pending review.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>all real values of \(a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a \in [2, 6]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a \in (-\infty, 2) \setminus \{0\}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a \in (0, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q07 - Differential equation of exponential trigonometric family</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The differential equation of the family of curves \(y = e^x (A \cos x + B \sin x)\) where \(A, B\) are arbitrary constants is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the two-parameter family of curves \(y = e^x(A \cos x + B \sin x)\), where \(A\) and \(B\) are arbitrary constants.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since there are two independent arbitrary constants \(A\) and \(B\), the resulting differential equation will be of second order.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Apply the product rule for differentiation: \(\frac{d}{dx}[u(x)v(x)] = u'(x)v(x) + u(x)v'(x)\), along with \(\frac{d}{dx}(\cos x) = -\sin x\) and \(\frac{d}{dx}(\sin x) = \cos x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(y = e^x(A \cos x + B \sin x)\) with respect to \(x\):<br/>\[\frac{dy}{dx} = e^x(A \cos x + B \sin x) + e^x(-A \sin x + B \cos x)\]<br/>Using \(y = e^x(A \cos x + B \sin x)\), we get:<br/>\[\frac{dy}{dx} = y + e^x(-A \sin x + B \cos x) \implies e^x(-A \sin x + B \cos x) = \frac{dy}{dx} - y\]<br/>Differentiate once more with respect to \(x\):<br/>\[\frac{d^2y}{dx^2} = \frac{dy}{dx} + e^x(-A \sin x + B \cos x) + e^x(-A \cos x - B \sin x)\]<br/>Substitute \(e^x(-A \sin x + B \cos x) = \frac{dy}{dx} - y\) and \(e^x(-A \cos x - B \sin x) = -y\):<br/>\[\frac{d^2y}{dx^2} = \frac{dy}{dx} + \left(\frac{dy}{dx} - y\right) - y = 2\frac{dy}{dx} - 2y\]<br/>Rearranging all terms to one side gives:<br/>\[\frac{d^2y}{dx^2} - 2\frac{dy}{dx} + 2y = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The characteristic equation \(m^2 - 2m + 2 = 0\) has roots \(m = 1 \pm i\), which corresponds to the general solution \(y = e^x(A \cos x + B \sin x)\). Thus, the required differential equation is \(\frac{d^2y}{dx^2} - 2\frac{dy}{dx} + 2y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} - 9x = 13\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} - 2\frac{dy}{dx} + 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} + 3y = 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{dy}{dx}\right)^2 + \frac{dy}{dx} - xy = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_Q08 - Geometric curve represented by polar equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(r \cos\left(\theta - \frac{\pi}{3}\right) = 2\) represents</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polar equation \(r \cos\left(\theta - \frac{\pi}{3}\right) = 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard polar-to-Cartesian coordinate transformations are \(x = r \cos\theta\) and \(y = r \sin\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the trigonometric difference identity \(\cos(\theta - \alpha) = \cos\theta\cos\alpha + \sin\theta\sin\alpha\), we can convert the polar equation into Cartesian form.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expand \(\cos\left(\theta - \frac{\pi}{3}\right)\):<br/>\[r\left(\cos\theta\cos\frac{\pi}{3} + \sin\theta\sin\frac{\pi}{3}\right) = 2\]<br/>Substitute \(\cos\frac{\pi}{3} = \frac{1}{2}\) and \(\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\):<br/>\[\frac{1}{2}(r\cos\theta) + \frac{\sqrt{3}}{2}(r\sin\theta) = 2\]<br/>Replace \(r\cos\theta\) with \(x\) and \(r\sin\theta\) with \(y\):<br/>\[\frac{1}{2}x + \frac{\sqrt{3}}{2}y = 2 \implies x + \sqrt{3}y = 4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The equation \(x + \sqrt{3}y = 4\) is of first degree in \(x\) and \(y\) (and matches the normal form \(x\cos\alpha + y\sin\alpha = p\) with \(p = 2\) and \(\alpha = \frac{\pi}{3}\)). Therefore, it represents a straight line.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

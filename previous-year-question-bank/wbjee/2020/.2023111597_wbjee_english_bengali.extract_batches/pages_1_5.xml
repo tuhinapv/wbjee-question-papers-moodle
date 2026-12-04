@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q01 - Nature of determinant mapping on non-singular matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f : S \rightarrow \mathbb{R}\) where \(S\) is the set of all non-singular matrices of order \(2\) over \(\mathbb{R}\) and \(f \left[ \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix} \right] = ad - bc\), then</p><hr/><p>মনে কর \(f : S \rightarrow \mathbb{R}\) যেখানে \(S\), \(\mathbb{R}\)-উপাদান সহ দ্বিতীয়ক্রমের অবশিষ্ট ম্যাট্রিক্সের সেট এবং \(f \left[ \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix} \right] = ad - bc\) সেক্ষেত্রে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : S \rightarrow \mathbb{R}\) is one-one (injective) if distinct elements in \(S\) always map to distinct values in \(\mathbb{R}\). It is onto (surjective) if every element in the codomain \(\mathbb{R}\) has at least one pre-image in the domain \(S\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Here, \(S\) consists of all \(2 \times 2\) non-singular matrices over \(\mathbb{R}\). By definition, a matrix \(\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\) is non-singular if and only if its determinant \(ad - bc \neq 0\). Thus, \(f(M) \neq 0\) for every \(M \in S\).</p>
+<p><strong>Step 3: Application</strong><br/>Since \(0 \in \mathbb{R}\) has no pre-image in \(S\), the range of \(f\) is \(\mathbb{R} \setminus \{0\} \neq \mathbb{R}\), so \(f\) is not onto. Furthermore, consider two distinct matrices in \(S\), such as \(\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}\) and \(\begin{pmatrix} 2 &amp; 0 \\ 0 &amp; \frac{1}{2} \end{pmatrix}\). Both have determinant \(1\), so \(f\) maps two distinct matrices to the same real number. Hence, \(f\) is not one-one.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The mapping \(f\) is neither one-one nor onto.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>একটি অপেক্ষক \(f : S \rightarrow \mathbb{R}\) একেক (injective) হবে যদি \(S\)-এর ভিন্ন ভিন্ন পদ সর্বদা \(\mathbb{R}\)-এর ভিন্ন ভিন্ন মানে চিত্রিত হয়। এটি উপরিচিত্রণ (surjective) হবে যদি উপক্ষেত্র \(\mathbb{R}\)-এর প্রতিটি পদের জন্য ক্ষেত্র \(S\)-এ অন্তত একটি প্রাক্‌-প্রতিবিম্ব থাকে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>এখানে, \(S\) হল \(\mathbb{R}\)-এর ওপর সমস্ত \(2 \times 2\) অবশিষ্ট (non-singular) ম্যাট্রিক্সের সেট। সংজ্ঞানুসারে, কোনো ম্যাট্রিক্স \(\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\) অবশিষ্ট হবে যদি এবং কেবলমাত্র যদি তার নির্ণায়ক \(ad - bc \neq 0\) হয়। সুতরাং, প্রতিটি \(M \in S\)-এর জন্য \(f(M) \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>যেহেতু \(0 \in \mathbb{R}\)-এর কোনো প্রাক্‌-প্রতিবিম্ব \(S\)-এ নেই, তাই \(f\)-এর পাল্লা হল \(\mathbb{R} \setminus \{0\} \neq \mathbb{R}\), অর্থাৎ \(f\) উপরিচিত্রণ নয়। আবার, \(S\)-এর দুটি ভিন্ন ম্যাট্রিক্স \(\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}\) এবং \(\begin{pmatrix} 2 &amp; 0 \\ 0 &amp; \frac{1}{2} \end{pmatrix}\) বিবেচনা করলে দেখা যায় উভয়েরই নির্ণায়ক \(1\), অর্থাৎ \(f\) দুটি ভিন্ন ম্যাট্রিক্সকে একই বাস্তব সংখ্যায় চিত্রিত করে। অতএব, \(f\) একেক চিত্রণ নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(f\) চিত্রণটি একেক-ও নয়, উপরিচিত্রণও নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is bijective mapping.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is one-one but not onto.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is onto but not one-one.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is neither one-one nor onto.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q02 - Properties of relation defined by zero or irrational difference</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the relation \(\rho\) be defined on \(\mathbb{R}\) by \(a \rho b\) holds if and only if \(a - b\) is zero or irrational, then</p><hr/><p>মনে কর \(\mathbb{R}\)-এ সম্বন্ধ \(\rho\) এভাবে সংজ্ঞায়িত আছে যে \(a \rho b\) হবে যদি এবং কেবলমাত্র যদি \(a - b\) শূণ্য বা অমূলদ হয়। সেক্ষেত্রে,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is reflexive if \(a \rho a\) for all \(a \in \mathbb{R}\); symmetric if \(a \rho b \implies b \rho a\); and transitive if \(a \rho b\) and \(b \rho c \implies a \rho c\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. <em>Reflexivity:</em> For any \(a \in \mathbb{R}\), \(a - a = 0\). Since \(0\) satisfies the condition, \(a \rho a\) holds for all \(a \in \mathbb{R}\). Thus, \(\rho\) is reflexive.<br/>2. <em>Symmetry:</em> If \(a \rho b\), then \(a - b\) is either \(0\) or irrational. Consequently, \(b - a = -(a - b)\) is also either \(0\) or irrational. Hence, \(b \rho a\) holds, so \(\rho\) is symmetric.</p>
+<p><strong>Step 3: Application</strong><br/>3. <em>Transitivity:</em> Choose \(a = \sqrt{2}\), \(b = 0\), and \(c = \sqrt{2} + 1\). Here, \(a - b = \sqrt{2}\) is irrational, so \(a \rho b\) holds. Also, \(b - c = -(\sqrt{2} + 1)\) is irrational, so \(b \rho c\) holds. However, \(a - c = \sqrt{2} - (\sqrt{2} + 1) = -1\), which is a non-zero rational number. Therefore, \(a \rho c\) does not hold, proving that \(\rho\) is not transitive.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The relation \(\rho\) is reflexive and symmetric, but it is not transitive.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\(\mathbb{R}\)-এর ওপর কোনো সম্বন্ধ \(\rho\) স্বসম হবে যদি সমস্ত \(a \in \mathbb{R}\)-এর জন্য \(a \rho a\) হয়; প্রতিসম হবে যদি \(a \rho b \implies b \rho a\) হয়; এবং সংক্রমণশীল হবে যদি \(a \rho b\) ও \(b \rho c \implies a \rho c\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>১. <em>স্বসমতা:</em> যেকোনো \(a \in \mathbb{R}\)-এর জন্য \(a - a = 0\)। যেহেতু \(0\) শর্তটি পূরণ করে, তাই সমস্ত \(a \in \mathbb{R}\)-এর জন্য \(a \rho a\) সত্য। সুতরাং, \(\rho\) স্বসম সম্বন্ধ।<br/>২. <em>প্রতিসমতা:</em> যদি \(a \rho b\) হয়, তবে \(a - b\) হয় \(0\) অথবা অমূলদ। ফলে \(b - a = -(a - b)\)-ও হয় \(0\) অথবা অমূলদ হবে। অতএব, \(b \rho a\) সত্য, অর্থাৎ \(\rho\) প্রতিসম সম্বন্ধ।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>৩. <em>সংক্রমণশীলতা:</em> ধরি \(a = \sqrt{2}\), \(b = 0\) এবং \(c = \sqrt{2} + 1\)। এখানে, \(a - b = \sqrt{2}\) অমূলদ, তাই \(a \rho b\) সত্য। আবার, \(b - c = -(\sqrt{2} + 1)\) অমূলদ, তাই \(b \rho c\) সত্য। কিন্তু \(a - c = \sqrt{2} - (\sqrt{2} + 1) = -1\), যা একটি অশূন্য মূলদ সংখ্যা। সুতরাং, \(a \rho c\) সত্য নয়, যা প্রমাণ করে যে \(\rho\) সংক্রমণ সম্বন্ধ নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(\rho\) সম্বন্ধটি স্বসম সম্বন্ধ ও প্রতিসম সম্বন্ধ কিন্তু সংক্রমণ সম্বন্ধ নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is equivalence relation.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive &amp; symmetric but is not transitive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and transitive but is not symmetric.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive only.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q03 - Unit vector in ZOX plane making given angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The unit vector in \(ZOX\) plane, making angles \(45^\circ\) and \(60^\circ\) respectively with \(\vec{\alpha} = 2\hat{i} + 2\hat{j} - \hat{k}\) and \(\vec{\beta} = \hat{j} - \hat{k}\) is</p><hr/><p>\(ZOX\) তলে একক ভেক্টর যথাক্রমে \(45^\circ\) ও \(60^\circ\) কোণ উৎপন্ন করে \(\vec{\alpha}\) ও \(\vec{\beta}\) এর সঙ্গে যেখানে \(\vec{\alpha} = 2\hat{i} + 2\hat{j} - \hat{k}\) এবং \(\vec{\beta} = \hat{j} - \hat{k}\) । সেক্ষেত্রে উক্ত একক ভেক্টরটি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let the required unit vector be \(\hat{u}\). It lies in the \(ZOX\) plane, makes an angle of \(45^\circ\) with \(\vec{\alpha} = 2\hat{i} + 2\hat{j} - \hat{k}\), and makes an angle of \(60^\circ\) with \(\vec{\beta} = \hat{j} - \hat{k}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\hat{u}\) lies in the \(ZOX\) plane, its \(\hat{j}\)-component is zero. Thus, we can write \(\hat{u} = x\hat{i} + z\hat{k}\), where \(x^2 + z^2 = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The dot product between two vectors \(\vec{u}\) and \(\vec{v}\) separated by an angle \(\theta\) is given by \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the magnitudes of \(\vec{\alpha}\) and \(\vec{\beta}\):<br/>\(|\vec{\alpha}| = \sqrt{2^2 + 2^2 + (-1)^2} = \sqrt{9} = 3\)<br/>\(|\vec{\beta}| = \sqrt{0^2 + 1^2 + (-1)^2} = \sqrt{2}\)<br/>Using the angle condition with \(\vec{\beta}\):<br/>\(\hat{u} \cdot \vec{\beta} = |\hat{u}||\vec{\beta}|\cos 60^\circ \implies -z = (1)(\sqrt{2})\left(\frac{1}{2}\right) = \frac{1}{\sqrt{2}} \implies z = -\frac{1}{\sqrt{2}}\)<br/>Using the angle condition with \(\vec{\alpha}\):<br/>\(\hat{u} \cdot \vec{\alpha} = |\hat{u}||\vec{\alpha}|\cos 45^\circ \implies 2x - z = (1)(3)\left(\frac{1}{\sqrt{2}}\right) = \frac{3}{\sqrt{2}}\)<br/>Substituting \(z = -\frac{1}{\sqrt{2}}\):<br/>\(2x - \left(-\frac{1}{\sqrt{2}}\right) = \frac{3}{\sqrt{2}} \implies 2x = \frac{2}{\sqrt{2}} = \sqrt{2} \implies x = \frac{1}{\sqrt{2}}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the unit magnitude condition: \(x^2 + z^2 = \left(\frac{1}{\sqrt{2}}\right)^2 + \left(-\frac{1}{\sqrt{2}}\right)^2 = \frac{1}{2} + \frac{1}{2} = 1\). Therefore, the required unit vector is \(\frac{1}{\sqrt{2}}\hat{i} - \frac{1}{\sqrt{2}}\hat{k}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>ধরি নির্ণেয় একক ভেক্টরটি \(\hat{u}\)। এটি \(ZOX\) তলে অবস্থিত এবং \(\vec{\alpha} = 2\hat{i} + 2\hat{j} - \hat{k}\) ও \(\vec{\beta} = \hat{j} - \hat{k}\) ভেক্টরদ্বয়ের সাথে যথাক্রমে \(45^\circ\) এবং \(60^\circ\) কোণ উৎপন্ন করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(\hat{u}\) ভেক্টরটি \(ZOX\) তলে অবস্থিত, তাই এর \(\hat{j}\)-উপাংশ শূন্য। সুতরাং, \(\hat{u} = x\hat{i} + z\hat{k}\), যেখানে \(x^2 + z^2 = 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\theta\) কোণে অবস্থিত দুটি ভেক্টর \(\vec{u}\) ও \(\vec{v}\)-এর স্কেলার গুণফল হল \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(\vec{\alpha}\) ও \(\vec{\beta}\)-এর মান নির্ণয় করি:<br/>\(|\vec{\alpha}| = \sqrt{2^2 + 2^2 + (-1)^2} = \sqrt{9} = 3\)<br/>\(|\vec{\beta}| = \sqrt{0^2 + 1^2 + (-1)^2} = \sqrt{2}\)<br/>\(\vec{\beta}\)-এর সাথে কোণের শর্ত ব্যবহার করে:<br/>\(\hat{u} \cdot \vec{\beta} = |\hat{u}||\vec{\beta}|\cos 60^\circ \implies -z = (1)(\sqrt{2})\left(\frac{1}{2}\right) = \frac{1}{\sqrt{2}} \implies z = -\frac{1}{\sqrt{2}}\)<br/>\(\vec{\alpha}\)-এর সাথে কোণের শর্ত ব্যবহার করে:<br/>\(\hat{u} \cdot \vec{\alpha} = |\hat{u}||\vec{\alpha}|\cos 45^\circ \implies 2x - z = (1)(3)\left(\frac{1}{\sqrt{2}}\right) = \frac{3}{\sqrt{2}}\)<br/>\(z = -\frac{1}{\sqrt{2}}\) বসিয়ে পাই:<br/>\(2x - \left(-\frac{1}{\sqrt{2}}\right) = \frac{3}{\sqrt{2}} \implies 2x = \frac{2}{\sqrt{2}} = \sqrt{2} \implies x = \frac{1}{\sqrt{2}}\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>একক মানের শর্ত যাচাই করে পাই: \(x^2 + z^2 = \left(\frac{1}{\sqrt{2}}\right)^2 + \left(-\frac{1}{\sqrt{2}}\right)^2 = \frac{1}{2} + \frac{1}{2} = 1\)। অতএব, নির্ণেয় একক ভেক্টরটি হল \(\frac{1}{\sqrt{2}}\hat{i} - \frac{1}{\sqrt{2}}\hat{k}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\hat{i} + \frac{1}{\sqrt{2}}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\hat{i} - \frac{1}{\sqrt{2}}\hat{k}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\hat{i} - \frac{1}{\sqrt{2}}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\hat{i} + \frac{1}{\sqrt{2}}\hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q04 - Probability of A winning a die-throwing game</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Four persons \(A\), \(B\), \(C\) and \(D\) throw an unbiased die, turn by turn, in succession till one gets an even number and win the game. What is the probability that \(A\) wins if \(A\) begins?</p><hr/><p>\(A\), \(B\), \(C\) ও \(D\) চারজন একটি পক্ষপাতহীন ছক্কা পরপর নিক্ষেপ করবে এবং যে প্রথম জোড় সংখ্যা নিক্ষেপ করবে সে জিতবে, যদি \(A\) প্রথম নিক্ষেপ করে তবে তার জেতার সম্ভাবনা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four players \(A, B, C, D\) throw an unbiased six-sided die in the cyclic order \(A, B, C, D, A, \dots\) until one gets an even number and wins. Player \(A\) throws first.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each throw of the unbiased die is independent. Let \(p\) be the probability of getting an even number (success) and \(q = 1 - p\) be the probability of getting an odd number (failure).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an infinite geometric series \(a + ar + ar^2 + \dots\) with \(|r| &lt; 1\), the sum is \(\frac{a}{1 - r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>On an unbiased die with faces \(\{1, 2, 3, 4, 5, 6\}\), the even numbers are \(\{2, 4, 6\}\). Thus:<br/>\(p = \frac{3}{6} = \frac{1}{2}\) and \(q = 1 - \frac{1}{2} = \frac{1}{2}\).<br/>Player \(A\) wins if \(A\) succeeds on the \(1\text{st}\) throw, or if all four fail in the first round and \(A\) succeeds on the \(5\text{th}\) throw, or if all fail in the first two rounds and \(A\) succeeds on the \(9\text{th}\) throw, and so on:<br/>\(P(A \text{ wins}) = p + q^4 p + q^8 p + \dots\)<br/>This is an infinite geometric progression with first term \(p\) and common ratio \(q^4\):<br/>\(P(A \text{ wins}) = \frac{p}{1 - q^4} = \frac{\frac{1}{2}}{1 - \left(\frac{1}{2}\right)^4} = \frac{\frac{1}{2}}{1 - \frac{1}{16}} = \frac{\frac{1}{2}}{\frac{15}{16}} = \frac{8}{15}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(A\) throws first, \(A\) has the highest probability of winning among the four players, which exceeds the average \(\frac{1}{4}\), and \(\frac{8}{15} \approx 0.533 \in (0, 1)\). Thus, the probability that \(A\) wins is \(\frac{8}{15}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>চারজন খেলোয়াড় \(A, B, C, D\) একটি পক্ষপাতহীন ছক্কা পরপর \(A, B, C, D, A, \dots\) ক্রমে নিক্ষেপ করে যতক্ষণ না কেউ একটি জোড় সংখ্যা পেয়ে জয়ী হয়। \(A\) প্রথম নিক্ষেপ করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পক্ষপাতহীন ছক্কার প্রতিটি নিক্ষেপ স্বাধীন। ধরি জোড় সংখ্যা পাওয়ার সম্ভাবনা (সাফল্য) \(p\) এবং বিজোড় সংখ্যা পাওয়ার সম্ভাবনা (ব্যর্থতা) \(q = 1 - p\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(|r| &lt; 1\) শর্তে একটি অসীম গুণোত্তর প্রগতি \(a + ar + ar^2 + \dots\)-এর সমষ্টি হল \(\frac{a}{1 - r}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>একটি ছক্কার \(\{1, 2, 3, 4, 5, 6\}\) তলগুলির মধ্যে জোড় সংখ্যাগুলি হল \(\{2, 4, 6\}\)। সুতরাং:<br/>\(p = \frac{3}{6} = \frac{1}{2}\) এবং \(q = 1 - \frac{1}{2} = \frac{1}{2}\)।<br/>\(A\) জিতবে যদি \(A\) ১ম নিক্ষেপে সফল হয়, অথবা প্রথম চক্রে চারজনই ব্যর্থ হয়ে \(A\) ৫ম নিক্ষেপে সফল হয়, অথবা প্রথম দুটি চক্রে সবাই ব্যর্থ হয়ে \(A\) ৯ম নিক্ষেপে সফল হয়, ইত্যাদি:<br/>\(P(A \text{ জিতবে}) = p + q^4 p + q^8 p + \dots\)<br/>এটি একটি অসীম গুণোত্তর প্রগতি যার প্রথম পদ \(p\) এবং সাধারণ অনুপাত \(q^4\):<br/>\(P(A \text{ জিতবে}) = \frac{p}{1 - q^4} = \frac{\frac{1}{2}}{1 - \left(\frac{1}{2}\right)^4} = \frac{\frac{1}{2}}{1 - \frac{1}{16}} = \frac{\frac{1}{2}}{\frac{15}{16}} = \frac{8}{15}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(A\) প্রথমে নিক্ষেপ করে, তাই চারজনের মধ্যে \(A\)-এর জেতার সম্ভাবনা সবচেয়ে বেশি (গড় \(\frac{1}{4}\)-এর চেয়ে বেশি), এবং \(\frac{8}{15} \approx 0.533 \in (0, 1)\)। অতএব, \(A\)-এর জেতার সম্ভাবনা হল \(\frac{8}{15}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{7}{12}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{8}{15}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q05 - Least rounds for more than 50 percent hit probability</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A rifleman is firing at a distant target and has only \(10\%\) chance of hitting it. The least number of rounds he must fire to have more than \(50\%\) chance of hitting it at least once, is</p><hr/><p>এক বন্দুক চালকের লক্ষ্যে আঘাত করার সম্ভাবনা \(10\%\)। লক্ষ্যে অন্তত একবার আঘাত করার সম্ভাবনা \(50\%\) এর বেশি হওয়ার জন্য কমপক্ষে যতবার গুলি ছুঁড়তে হবে তার সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Probability of hitting the target in a single round: \(p = 10\% = 0.1\). Required probability of hitting the target at least once in \(n\) rounds: \(P(\text{at least one hit}) &gt; 50\% = 0.5\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each round fired is an independent Bernoulli trial with constant probability of success \(p = 0.1\) and failure \(q = 1 - p = 0.9\). Here \(n\) must be a positive integer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the complement rule for independent trials, \(P(\text{at least one hit in } n \text{ rounds}) = 1 - P(\text{no hits in } n \text{ rounds}) = 1 - q^n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>We require:<br/>\(1 - (0.9)^n &gt; 0.5\)<br/>\((0.9)^n &lt; 0.5\)<br/>Evaluate \((0.9)^n\) for consecutive positive integers:<br/>For \(n = 5\): \((0.9)^5 = 0.59049 &gt; 0.5\)<br/>For \(n = 6\): \((0.9)^6 = 0.531441 &gt; 0.5\)<br/>For \(n = 7\): \((0.9)^7 = 0.4782969 &lt; 0.5\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(n = 7\), \(1 - (0.9)^7 = 1 - 0.4782969 = 0.5217031 &gt; 0.5\), while at \(n = 6\) it is \(0.468559 &lt; 0.5\). Thus, the least number of rounds required is \(7\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>একবার গুলি ছুঁড়ে লক্ষ্যে আঘাত করার সম্ভাবনা: \(p = 10\% = 0.1\)। \(n\) বার গুলি ছুঁড়ে অন্তত একবার আঘাত করার প্রয়োজনীয় সম্ভাবনা: \(P(\text{অন্তত একবার আঘাত}) &gt; 50\% = 0.5\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিটি গুলি ছোঁড়া একটি স্বাধীন বার্নৌলি পরীক্ষা যেখানে সাফল্যের সম্ভাবনা \(p = 0.1\) এবং ব্যর্থতার সম্ভাবনা \(q = 1 - p = 0.9\)। এখানে \(n\) একটি ধনাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>স্বাধীন পরীক্ষার পূরক নিয়ম অনুযায়ী, \(P(n \text{ বারে অন্তত একবার আঘাত}) = 1 - P(n \text{ বারে কোনো আঘাত না হওয়া}) = 1 - q^n\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>শর্তানুসারে:<br/>\(1 - (0.9)^n &gt; 0.5\)<br/>\((0.9)^n &lt; 0.5\)<br/>ক্রমিক ধনাত্মক পূর্ণসংখ্যার জন্য \((0.9)^n\)-এর মান নির্ণয় করি:<br/>\(n = 5\)-এর জন্য: \((0.9)^5 = 0.59049 &gt; 0.5\)<br/>\(n = 6\)-এর জন্য: \((0.9)^6 = 0.531441 &gt; 0.5\)<br/>\(n = 7\)-এর জন্য: \((0.9)^7 = 0.4782969 &lt; 0.5\)</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 7\) হলে, \(1 - (0.9)^7 = 1 - 0.4782969 = 0.5217031 &gt; 0.5\), যেখানে \(n = 6\)-এর জন্য মানটি \(0.468559 &lt; 0.5\)। অতএব, কমপক্ষে \(7\) বার গুলি ছুঁড়তে হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(11\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q06 - Real solution condition for trigonometric equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\(\cos(2x + 7) = a(2 - \sin x)\) can have a real solution for&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\cos(2x + 7) = a(2 - \sin x)\)-এর বাস্তব সমাধান থাকবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;As printed, \(a=\cos(2x+7)/(2-\sin x)\). Since \(2-\sin x\ge1\), every attainable \(a\) lies in \([-1,1]\); \(a=0\) is attainable. None of the listed sets is the set of attainable values. Option C includes values below \(-1\) and excludes \(0\). &lt;/p&gt;&lt;p&gt;The additional choice stating that none of the original options is correct is an editorial addition, not part of the printed paper.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;মুদ্রিত সমীকরণে \(a=\cos(2x+7)/(2-\sin x)\) এবং \(2-\sin x\ge1\); তাই সম্ভবপর \(a\) অবশ্যই \([-1,1]\)-এ থাকে এবং \(a=0\)-ও সম্ভব। কোনো মুদ্রিত সেট সম্পূর্ণ সঠিক নয়। C বিকল্পে \(-1\)-এর কম মান আছে ও \(0\) বাদ পড়েছে।&lt;/p&gt;&lt;p&gt;মূল বিকল্পগুলির কোনোটিই সঠিক নয়—এই অতিরিক্ত বিকল্পটি সম্পাদকীয় সংযোজন; এটি মুদ্রিত প্রশ্নপত্রের অংশ নয়।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;all real values of \(a\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a \in [2, 6]\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a \in (-\infty, 2) \setminus \{0\}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(a \in (0, \infty)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;None of the original options is correct.&lt;/p&gt;&lt;p&gt;মূল বিকল্পগুলির কোনোটিই সঠিক নয়।&lt;/p&gt;</text></answer><tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q07 - Differential equation of exponential trigonometric family</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The differential equation of the family of curves \(y = e^x (A \cos x + B \sin x)\) where \(A\), \(B\) are arbitrary constants is</p><hr/><p>বক্ররেখা-পরিবার \(y = e^x (A \cos x + B \sin x)\) (\(A\) ও \(B\) যদৃচ্ছ ধ্রুবক) এর অবকল সমীকরণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The family of curves is given by \(y = e^x (A \cos x + B \sin x)\), where \(A\) and \(B\) are two arbitrary constants.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since there are two independent arbitrary constants \(A\) and \(B\), the corresponding differential equation will be of order \(2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the product rule of differentiation, \(\frac{d}{dx}[e^x f(x)] = e^x [f(x) + f'(x)]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y = e^x (A \cos x + B \sin x)\) with respect to \(x\):<br/>\(\frac{dy}{dx} = e^x (A \cos x + B \sin x) + e^x (-A \sin x + B \cos x)\)<br/>\(\frac{dy}{dx} = y + e^x (-A \sin x + B \cos x)\)<br/>Thus, \(e^x (-A \sin x + B \cos x) = \frac{dy}{dx} - y\).<br/>Differentiating again with respect to \(x\):<br/>\(\frac{d^2y}{dx^2} = \frac{dy}{dx} + e^x (-A \sin x + B \cos x) + e^x (-A \cos x - B \sin x)\)<br/>Substitute \(e^x (-A \sin x + B \cos x) = \frac{dy}{dx} - y\) and \(e^x (A \cos x + B \sin x) = y\):<br/>\(\frac{d^2y}{dx^2} = \frac{dy}{dx} + \left(\frac{dy}{dx} - y\right) - y = 2\frac{dy}{dx} - 2y\)<br/>Rearranging the terms gives:<br/>\(\frac{d^2y}{dx^2} - 2\frac{dy}{dx} + 2y = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The characteristic equation \(m^2 - 2m + 2 = 0\) has roots \(m = 1 \pm i\), whose general solution is indeed \(y = e^x(A\cos x + B\sin x)\). Thus, the required differential equation is \(\frac{d^2y}{dx^2} - 2\frac{dy}{dx} + 2y = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বক্ররেখা-পরিবারটি হল \(y = e^x (A \cos x + B \sin x)\), যেখানে \(A\) এবং \(B\) দুটি যদৃচ্ছ ধ্রুবক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু দুটি স্বাধীন যদৃচ্ছ ধ্রুবক \(A\) ও \(B\) রয়েছে, তাই সংশ্লিষ্ট অবকল সমীকরণের ক্রম হবে \(2\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অবকলনের গুণফল সূত্রানুসারে, \(\frac{d}{dx}[e^x f(x)] = e^x [f(x) + f'(x)]\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = e^x (A \cos x + B \sin x)\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(\frac{dy}{dx} = e^x (A \cos x + B \sin x) + e^x (-A \sin x + B \cos x)\)<br/>\(\frac{dy}{dx} = y + e^x (-A \sin x + B \cos x)\)<br/>সুতরাং, \(e^x (-A \sin x + B \cos x) = \frac{dy}{dx} - y\)।<br/>পুনরায় \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(\frac{d^2y}{dx^2} = \frac{dy}{dx} + e^x (-A \sin x + B \cos x) + e^x (-A \cos x - B \sin x)\)<br/>\(e^x (-A \sin x + B \cos x) = \frac{dy}{dx} - y\) এবং \(e^x (A \cos x + B \sin x) = y\) বসিয়ে পাই:<br/>\(\frac{d^2y}{dx^2} = \frac{dy}{dx} + \left(\frac{dy}{dx} - y\right) - y = 2\frac{dy}{dx} - 2y\)<br/>পদগুলি সাজিয়ে লিখলে পাওয়া যায়:<br/>\(\frac{d^2y}{dx^2} - 2\frac{dy}{dx} + 2y = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সহায়ক সমীকরণ \(m^2 - 2m + 2 = 0\)-এর বীজগুলি হল \(m = 1 \pm i\), যার সাধারণ সমাধান হল \(y = e^x(A\cos x + B\sin x)\)। অতএব, নির্ণেয় অবকল সমীকরণটি হল \(\frac{d^2y}{dx^2} - 2\frac{dy}{dx} + 2y = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} - 9x = 13\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} - 2\frac{dy}{dx} + 2y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} + 3y = 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{dy}{dx}\right)^2 + \frac{dy}{dx} - xy = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2020_CAT1_MCQ_Q08 - Curve represented by polar equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(r \cos\left(\theta - \frac{\pi}{3}\right) = 2\) represents</p><hr/><p>\(r \cos\left(\theta - \frac{\pi}{3}\right) = 2\) সমীকরণটি সূচিত করে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given polar equation is \(r \cos\left(\theta - \frac{\pi}{3}\right) = 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We convert from polar coordinates \((r, \theta)\) to Cartesian coordinates \((x, y)\) using the standard transformation \(x = r \cos\theta\) and \(y = r \sin\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The trigonometric difference identity is \(\cos(A - B) = \cos A \cos B + \sin A \sin B\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expand \(\cos\left(\theta - \frac{\pi}{3}\right)\):<br/>\(r \left(\cos\theta \cos\frac{\pi}{3} + \sin\theta \sin\frac{\pi}{3}\right) = 2\)<br/>Substitute \(\cos\frac{\pi}{3} = \frac{1}{2}\) and \(\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\):<br/>\((r\cos\theta)\left(\frac{1}{2}\right) + (r\sin\theta)\left(\frac{\sqrt{3}}{2}\right) = 2\)<br/>Substituting \(x = r\cos\theta\) and \(y = r\sin\theta\):<br/>\(\frac{x}{2} + \frac{\sqrt{3}y}{2} = 2 \implies x + \sqrt{3}y = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The resulting Cartesian equation \(x + \sqrt{3}y = 4\) is linear in \(x\) and \(y\), which represents a straight line (at perpendicular distance \(2\) from the origin, with normal inclined at \(\frac{\pi}{3}\) to the positive \(x\)-axis). Thus, the equation represents a straight line.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত পোলার সমীকরণটি হল \(r \cos\left(\theta - \frac{\pi}{3}\right) = 2\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পোলার স্থানাঙ্ক \((r, \theta)\) থেকে কার্তেসীয় স্থানাঙ্ক \((x, y)\)-তে রূপান্তর করার জন্য আমরা \(x = r \cos\theta\) এবং \(y = r \sin\theta\) ব্যবহার করি।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>ত্রিকোণমিতিক বিয়োগফলের অভেদ হল \(\cos(A - B) = \cos A \cos B + \sin A \sin B\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\cos\left(\theta - \frac{\pi}{3}\right)\)-কে বিস্তৃত করে পাই:<br/>\(r \left(\cos\theta \cos\frac{\pi}{3} + \sin\theta \sin\frac{\pi}{3}\right) = 2\)<br/>\(\cos\frac{\pi}{3} = \frac{1}{2}\) এবং \(\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\) বসিয়ে:<br/>\((r\cos\theta)\left(\frac{1}{2}\right) + (r\sin\theta)\left(\frac{\sqrt{3}}{2}\right) = 2\)<br/>\(x = r\cos\theta\) এবং \(y = r\sin\theta\) বসিয়ে পাই:<br/>\(\frac{x}{2} + \frac{\sqrt{3}y}{2} = 2 \implies x + \sqrt{3}y = 4\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রাপ্ত কার্তেসীয় সমীকরণ \(x + \sqrt{3}y = 4\) হল \(x\) ও \(y\)-এর একটি একঘাত সমীকরণ, যা একটি সরলরেখাকে সূচিত করে (মূলবিন্দু থেকে যার লম্ব দূরত্ব \(2\) এবং অভিলম্বটি ধনাত্মক \(x\)-অক্ষের সাথে \(\frac{\pi}{3}\) কোণে আনত)। অতএব, সমীকরণটি একটি সরলরেখা সূচিত করে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q01 - Binomial coefficient identity simplification</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((2 \leq r \leq n)\), then \({}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2}\) is equal to</p><hr/><p>যদি \((2 \leq r \leq n)\) হয়, তবে \({}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2}\) এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the condition \(2 \leq r \leq n\) and the expression \({}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2}\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Here \({}^nC_k\) denotes the binomial coefficient \(\frac{n!}{k!(n-k)!}\) for non-negative integers \(n\) and \(k\) with \(0 \leq k \leq n\) (or extended via Pascal's rule for \(k > n\) if \(r+2 > n\), though Pascal's identity holds algebraically for all integers \(k \geq 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Pascal's Identity: \({}^nC_k + {}^nC_{k+1} = {}^{n+1}C_{k+1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Split the middle term \(2 \cdot {}^nC_{r+1}\) into \({}^nC_{r+1} + {}^nC_{r+1}\):<br/>\[{}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2} = \left({}^nC_r + {}^nC_{r+1}\right) + \left({}^nC_{r+1} + {}^nC_{r+2}\right)\]<br/>Apply Pascal's identity to each grouped pair:<br/>\[= {}^{n+1}C_{r+1} + {}^{n+1}C_{r+2}\]<br/>Apply Pascal's identity once more:<br/>\[= {}^{n+2}C_{r+2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(n = 3, r = 2\): \({}^3C_2 + 2 \cdot {}^3C_3 + {}^3C_4 = 3 + 2(1) + 0 = 5\), and \({}^{3+2}C_{2+2} = {}^5C_4 = 5\). Thus, the expression simplifies to \({}^{n+2}C_{r+2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>এখানে শর্ত দেওয়া আছে \(2 \leq r \leq n\) এবং প্রদত্ত রাশিমালাটি হলো \({}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2}\)।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>এখানে \({}^nC_k\) দ্বারা দ্বিপদ সহগ \(\frac{n!}{k!(n-k)!}\) বোঝানো হয়েছে, যেখানে \(n\) এবং \(k\) অঋণাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্যাসকেলের অভেদ (Pascal's Identity): \({}^nC_k + {}^nC_{k+1} = {}^{n+1}C_{k+1}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>মাঝের পদ \(2 \cdot {}^nC_{r+1}\)-কে \({}^nC_{r+1} + {}^nC_{r+1}\) আকারে ভেঙে পাই:<br/>\[{}^nC_r + 2 \cdot {}^nC_{r+1} + {}^nC_{r+2} = \left({}^nC_r + {}^nC_{r+1}\right) + \left({}^nC_{r+1} + {}^nC_{r+2}\right)\]<br/>প্রতিটি জোড়ায় প্যাসকেলের অভেদ প্রয়োগ করে পাই:<br/>\[= {}^{n+1}C_{r+1} + {}^{n+1}C_{r+2}\]<br/>পুনরায় প্যাসকেলের অভেদ প্রয়োগ করে পাই:<br/>\[= {}^{n+2}C_{r+2}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(n = 3, r = 2\) বসিয়ে যাচাই করলে পাই: \({}^3C_2 + 2 \cdot {}^3C_3 + {}^3C_4 = 3 + 2(1) + 0 = 5\), এবং \({}^{5}C_4 = 5\)। সুতরাং, প্রদত্ত রাশিমালাটির মান হলো \({}^{n+2}C_{r+2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 \cdot {}^nC_{r+2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{n+1}C_{r+1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\({}^{n+2}C_{r+2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{n+1}C_r\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q02 - Divisibility of binomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number \((101)^{100} - 1\) is divisible by</p><hr/><p>\((101)^{100} - 1\) সংখ্যাটি নীচের কোনটি দ্বারা বিভাজ্য ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the integer \((101)^{100} - 1\) and asked to determine which power of \(10\) divides it.</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>We rewrite \(101\) as \(1 + 100 = 1 + 10^2\) so that we can expand \((1 + 10^2)^{100}\) using the binomial theorem for positive integer indices.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Binomial Theorem: \((1 + x)^n = 1 + {}^nC_1 x + {}^nC_2 x^2 + {}^nC_3 x^3 + \dots + {}^nC_n x^n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = 100 = 10^2\) and \(n = 100\):<br/>\[(101)^{100} - 1 = (1 + 100)^{100} - 1\]<br/>\[= {}^{100}C_1 (100) + {}^{100}C_2 (100)^2 + {}^{100}C_3 (100)^3 + \dots + (100)^{100}\]<br/>Evaluate the first few terms:<br/>First term: \(100 \times 100 = 10^4\).<br/>Second term: \(\frac{100 \times 99}{2} \times 10^4 = 50 \times 99 \times 10^4 = 495 \times 10^5\).<br/>Every subsequent term for \(k \geq 3\) contains \((100)^k = 10^{2k}\) with \(2k \geq 6\), so all terms from \(k \geq 2\) onward are divisible by \(10^5\), and in particular by \(10^4\).<br/>Factoring out \(10^4\):<br/>\[(101)^{100} - 1 = 10^4 \left(1 + 4950 + 10^2 \cdot M\right)\]<br/>where \(M\) is an integer. Since \(1 + 4950 + 100M \equiv 1 \pmod{10}\), it is not divisible by \(10\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The highest power of \(10\) that divides \((101)^{100} - 1\) is \(10^4\). Therefore, \((101)^{100} - 1\) is divisible by \(10^4\) (and not by \(10^6, 10^8,\) or \(10^{12}\)).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>প্রদত্ত সংখ্যাটি হলো \((101)^{100} - 1\) এবং আমাদের নির্ণয় করতে হবে এটি \(10\)-এর কোন ঘাত দ্বারা বিভাজ্য।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>\(101\)-কে \(1 + 100 = 1 + 10^2\) আকারে লিখে ধনাত্মক পূর্ণসংখ্যার সূচকের জন্য দ্বিপদ উপপাদ্য প্রয়োগ করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দ্বিপদ উপপাদ্য: \((1 + x)^n = 1 + {}^nC_1 x + {}^nC_2 x^2 + {}^nC_3 x^3 + \dots + {}^nC_n x^n\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 100 = 10^2\) এবং \(n = 100\) বসিয়ে পাই:<br/>\[(101)^{100} - 1 = (1 + 100)^{100} - 1\]<br/>\[= {}^{100}C_1 (100) + {}^{100}C_2 (100)^2 + {}^{100}C_3 (100)^3 + \dots + (100)^{100}\]<br/>প্রথম কয়েকটি পদ নির্ণয় করে পাই:<br/>প্রথম পদ: \(100 \times 100 = 10^4\)।<br/>দ্বিতীয় পদ: \(\frac{100 \times 99}{2} \times 10^4 = 50 \times 99 \times 10^4 = 495 \times 10^5\)।<br/>\(k \geq 3\) এর জন্য পরবর্তী প্রতিটি পদে \((100)^k = 10^{2k}\) রয়েছে যেখানে \(2k \geq 6\), তাই দ্বিতীয় পদ থেকে শুরু করে সমস্ত পদ \(10^5\) দ্বারা এবং অবশ্যই \(10^4\) দ্বারা বিভাজ্য।<br/>\(10^4\) সাধারণ (common) নিয়ে পাই:<br/>\[(101)^{100} - 1 = 10^4 \left(1 + 4950 + 10^2 \cdot M\right)\]<br/>যেখানে \(M\) একটি পূর্ণসংখ্যা। যেহেতু \(1 + 4950 + 100M\) সংখ্যাটি \(10\) দ্বারা বিভাজ্য নয় (এককের অঙ্ক \(1\)), তাই এর চেয়ে বড় কোনো \(10\)-এর ঘাত সংখ্যাটিকে ভাগ করতে পারবে না।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\((101)^{100} - 1\) সংখ্যাটি বিভাজ্যকারী \(10\)-এর সর্বোচ্চ ঘাত হলো \(10^4\)। সুতরাং, সংখ্যাটি \(10^4\) দ্বারা বিভাজ্য।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10^4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^{12}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q03 - Greatest term and greatest coefficient condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(n\) is even positive integer, then the condition that the greatest term in the expansion of \((1 + x)^n\) may also have the greatest coefficient is</p><hr/><p>\(n\) একটি যুগ্ম ধনাত্মক অখণ্ড সংখ্যা হলে \((1 + x)^n\) এর বিস্তৃতির বৃহত্তম পদের সহগ বৃহত্তম হবে যখন</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the binomial expansion of \((1 + x)^n\) where \(n\) is an even positive integer. The greatest term in the expansion must also have the greatest binomial coefficient.</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Assume \(x > 0\) so that all terms are positive and the greatest term is uniquely compared by magnitude. Since \(n\) is even, there is a unique middle term, which has the greatest binomial coefficient.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. In \((1 + x)^n\) for even \(n\), the greatest binomial coefficient is \({}^nC_{n/2}\), belonging to the term \(T_{\frac{n}{2}+1} = {}^nC_{n/2} x^{n/2}\).<br/>2. The ratio of consecutive terms is \(\frac{T_{r+1}}{T_r} = \frac{n - r + 1}{r} x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(T_{\frac{n}{2}+1}\) to be the greatest term, it must be greater than both its preceding term \(T_{\frac{n}{2}}\) and its succeeding term \(T_{\frac{n}{2}+2}\).<br/>First, compare \(T_{\frac{n}{2}+1}\) with \(T_{\frac{n}{2}}\) (set \(r = \frac{n}{2}\)):<br/>\[\frac{T_{\frac{n}{2}+1}}{T_{\frac{n}{2}}} = \frac{n - \frac{n}{2} + 1}{\frac{n}{2}} x = \frac{\frac{n}{2} + 1}{\frac{n}{2}} x = \frac{n+2}{n} x > 1 \implies x > \frac{n}{n+2}\]<br/>Second, compare \(T_{\frac{n}{2}+2}\) with \(T_{\frac{n}{2}+1}\) (set \(r = \frac{n}{2} + 1\)):<br/>\[\frac{T_{\frac{n}{2}+2}}{T_{\frac{n}{2}+1}} = \frac{n - \left(\frac{n}{2} + 1\right) + 1}{\frac{n}{2} + 1} x = \frac{\frac{n}{2}}{\frac{n}{2} + 1} x = \frac{n}{n+2} x < 1 \implies x < \frac{n+2}{n}\]<br/>Combining both inequalities gives:<br/>\[\frac{n}{n+2} < x < \frac{n+2}{n}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(n = 2\): the terms of \((1 + x)^2\) are \(1, 2x, x^2\). The middle term \(2x\) is strictly greater than \(1\) and \(x^2\) when \(2x > 1 \implies x > \frac{1}{2}\) and \(2x > x^2 \implies x < 2\), matching \(\frac{2}{4} < x < \frac{4}{2}\). Thus, the required condition is \(\frac{n}{n+2} < x < \frac{n+2}{n}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\((1 + x)^n\) এর বিস্তৃতিতে \(n\) একটি যুগ্ম ধনাত্মক পূর্ণসংখ্যা। বিস্তৃতির বৃহত্তম পদের সহগও বৃহত্তম হতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>ধরি \(x > 0\), যাতে প্রতিটি পদ ধনাত্মক হয়। যেহেতু \(n\) যুগ্ম, তাই বিস্তৃতিতে একটি মাত্র মধ্যপদ থাকে এবং তার সহগই বৃহত্তম।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. যুগ্ম \(n\)-এর জন্য \((1 + x)^n\) বিস্তৃতিতে বৃহত্তম দ্বিপদ সহগ হলো \({}^nC_{n/2}\), যা \(T_{\frac{n}{2}+1} = {}^nC_{n/2} x^{n/2}\) পদের সহগ।<br/>২. পরপর দুটি পদের অনুপাত: \(\frac{T_{r+1}}{T_r} = \frac{n - r + 1}{r} x\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(T_{\frac{n}{2}+1}\) বৃহত্তম পদ হওয়ার জন্য এটি তার পূর্ববর্তী পদ \(T_{\frac{n}{2}}\) এবং পরবর্তী পদ \(T_{\frac{n}{2}+2}\) উভয়ের থেকেই বড় হতে হবে।<br/>প্রথমে \(T_{\frac{n}{2}+1}\) ও \(T_{\frac{n}{2}}\)-এর তুলনা করে (\(r = \frac{n}{2}\) বসিয়ে):<br/>\[\frac{T_{\frac{n}{2}+1}}{T_{\frac{n}{2}}} = \frac{n - \frac{n}{2} + 1}{\frac{n}{2}} x = \frac{n+2}{n} x > 1 \implies x > \frac{n}{n+2}\]<br/>দ্বিতীয়ত, \(T_{\frac{n}{2}+2}\) ও \(T_{\frac{n}{2}+1}\)-এর তুলনা করে (\(r = \frac{n}{2} + 1\) বসিয়ে):<br/>\[\frac{T_{\frac{n}{2}+2}}{T_{\frac{n}{2}+1}} = \frac{n - \left(\frac{n}{2} + 1\right) + 1}{\frac{n}{2} + 1} x = \frac{n}{n+2} x < 1 \implies x < \frac{n+2}{n}\]<br/>উভয় অসমতাকে একত্রিত করে পাই:<br/>\[\frac{n}{n+2} < x < \frac{n+2}{n}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(n = 2\) বসিয়ে পরীক্ষা করলে \((1+x)^2 = 1 + 2x + x^2\)। মধ্যপদ \(2x\) বৃহত্তম হবে যখন \(2x > 1\) এবং \(2x > x^2\), অর্থাৎ \(\frac{1}{2} < x < 2\), যা \(\frac{2}{4} < x < \frac{4}{2}\)-এর সাথে মিলে যায়। সুতরাং নির্ণেয় শর্তটি হলো \(\frac{n}{n+2} < x < \frac{n+2}{n}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{n}{n+2} < x < \frac{n+2}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n}{n+1} < x < \frac{n+1}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n+1}{n+2} < x < \frac{n+2}{n+1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n+2}{n+3} < x < \frac{n+3}{n+2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q04 - Determinant of cofactor matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\begin{vmatrix} -1 & 7 & 0 \\ 2 & 1 & -3 \\ 3 & 4 & 1 \end{vmatrix} = A\), then \(\begin{vmatrix} 13 & -11 & 5 \\ -7 & -1 & 25 \\ -21 & -3 & -15 \end{vmatrix}\) is</p><p>(\(I_3\) denotes the det of the identity matrix of order 3)</p><hr/><p>যদি \(A = \begin{vmatrix} -1 & 7 & 0 \\ 2 & 1 & -3 \\ 3 & 4 & 1 \end{vmatrix}\) হয়, তবে \(\begin{vmatrix} 13 & -11 & 5 \\ -7 & -1 & 25 \\ -21 & -3 & -15 \end{vmatrix}\) এর মান হবে</p><p>(\(I_3\) এখানে 3 ক্রমের ম্যাট্রিক্সের নির্ণায়ক বুঝায়)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(A = \det(M)\), where \(M = \begin{pmatrix} -1 & 7 & 0 \\ 2 & 1 & -3 \\ 3 & 4 & 1 \end{pmatrix}\), and we need to evaluate \(D = \begin{vmatrix} 13 & -11 & 5 \\ -7 & -1 & 25 \\ -21 & -3 & -15 \end{vmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>We check the relationship between the entries of \(D\) and the cofactors \(C_{ij}\) of the matrix \(M\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an \(n \times n\) matrix \(M\), the determinant of its cofactor matrix \(\text{cof}(M)\) equals the determinant of its adjugate matrix \(\text{adj}(M) = (\text{cof}(M))^T\), which satisfies:<br/>\[\det(\text{cof}(M)) = \det(\text{adj}(M)) = (\det M)^{n-1}\]<br/>For \(n = 3\), \(\det(\text{cof}(M)) = (\det M)^2 = A^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the cofactors of \(M\):<br/>\(C_{11} = \begin{vmatrix} 1 & -3 \\ 4 & 1 \end{vmatrix} = 1 + 12 = 13\), \(\quad C_{12} = -\begin{vmatrix} 2 & -3 \\ 3 & 1 \end{vmatrix} = -(2 + 9) = -11\), \(\quad C_{13} = \begin{vmatrix} 2 & 1 \\ 3 & 4 \end{vmatrix} = 8 - 3 = 5\).<br/>\(C_{21} = -\begin{vmatrix} 7 & 0 \\ 4 & 1 \end{vmatrix} = -7\), \(\quad C_{22} = \begin{vmatrix} -1 & 0 \\ 3 & 1 \end{vmatrix} = -1\), \(\quad C_{23} = -\begin{vmatrix} -1 & 7 \\ 3 & 4 \end{vmatrix} = -(-4 - 21) = 25\).<br/>\(C_{31} = \begin{vmatrix} 7 & 0 \\ 1 & -3 \end{vmatrix} = -21\), \(\quad C_{32} = -\begin{vmatrix} -1 & 0 \\ 2 & -3 \end{vmatrix} = -3\), \(\quad C_{33} = \begin{vmatrix} -1 & 7 \\ 2 & 1 \end{vmatrix} = -1 - 14 = -15\).<br/>Every entry of the second determinant matches \(C_{ij}\) of \(M\). Hence, \(D = \det(\text{cof}(M)) = A^2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Evaluating directly: \(A = -1(13) - 7(11) = -90\), so \(A^2 = 8100\). Expanding \(D\): \(13(15 + 75) + 11(105 + 525) + 5(21 - 21) = 13(90) + 11(630) = 1170 + 6930 = 8100 = A^2\). Thus, the value of the determinant is \(A^2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>প্রদত্ত \(A = \det(M)\), যেখানে \(M = \begin{pmatrix} -1 & 7 & 0 \\ 2 & 1 & -3 \\ 3 & 4 & 1 \end{pmatrix}\), এবং আমাদের \(D = \begin{vmatrix} 13 & -11 & 5 \\ -7 & -1 & 25 \\ -21 & -3 & -15 \end{vmatrix}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>আমরা যাচাই করব যে দ্বিতীয় নির্ণায়কের পদগুলি \(M\) ম্যাট্রিক্সের সহগুণনীয়ক (cofactor) \(C_{ij}\)-এর সাথে সম্পর্কিত কি না।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একটি \(n \times n\) ম্যাট্রিক্স \(M\)-এর সহগুণনীয়ক ম্যাট্রিক্স \(\text{cof}(M)\)-এর নির্ণায়কের মান তার অ্যাডজুগেট ম্যাট্রিক্স \(\text{adj}(M)\)-এর নির্ণায়কের সমান:<br/>\[\det(\text{cof}(M)) = \det(\text{adj}(M)) = (\det M)^{n-1}\]<br/>\(n = 3\)-এর জন্য, \(\det(\text{cof}(M)) = (\det M)^2 = A^2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(M\)-এর সহগুণনীয়কগুলি নির্ণয় করে পাই:<br/>\(C_{11} = 1 + 12 = 13\), \(\quad C_{12} = -(2 + 9) = -11\), \(\quad C_{13} = 8 - 3 = 5\)।<br/>\(C_{21} = -7\), \(\quad C_{22} = -1\), \(\quad C_{23} = -(-4 - 21) = 25\)।<br/>\(C_{31} = -21\), \(\quad C_{32} = -3\), \(\quad C_{33} = -1 - 14 = -15\)।<br/>দেখা যাচ্ছে দ্বিতীয় নির্ণায়কটি হলো \(M\)-এর সহগুণনীয়ক ম্যাট্রিক্সের নির্ণায়ক। অতএব, \(D = \det(\text{cof}(M)) = A^2\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>সরাসরি মান বের করে পাই \(A = -1(13) - 7(11) = -90\), অর্থাৎ \(A^2 = 8100\)। এবং \(D = 13(90) + 11(630) + 0 = 1170 + 6930 = 8100 = A^2\)। সুতরাং নির্ণায়কটির মান \(A^2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A^2 - A + I_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A^2 - 3A - I_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3A^2 - 5A - 4I_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q05 - Determinant with ninth roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a_r = (\cos 2r\pi + i \sin 2r\pi)^{1/9}\), then the value of \(\begin{vmatrix} a_1 & a_2 & a_3 \\ a_4 & a_5 & a_6 \\ a_7 & a_8 & a_9 \end{vmatrix}\) is</p><hr/><p>যদি \(a_r = (\cos 2r\pi + i \sin 2r\pi)^{1/9}\) হয়, তবে \(\begin{vmatrix} a_1 & a_2 & a_3 \\ a_4 & a_5 & a_6 \\ a_7 & a_8 & a_9 \end{vmatrix}\) এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(a_r = (\cos 2r\pi + i \sin 2r\pi)^{1/9}\) and asked to find the determinant \(\begin{vmatrix} a_1 & a_2 & a_3 \\ a_4 & a_5 & a_6 \\ a_7 & a_8 & a_9 \end{vmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Using the principal value of the fractional power via De Moivre's theorem, we express \(a_r\) as powers of a primitive 9th root of unity \(\omega\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. De Moivre's Theorem: \((\cos \theta + i \sin \theta)^{1/n} = \cos \frac{\theta}{n} + i \sin \frac{\theta}{n} = e^{i \theta / n}\).<br/>2. If two rows (or columns) of a determinant are identical or proportional, the determinant is zero.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(\omega = \cos \frac{2\pi}{9} + i \sin \frac{2\pi}{9} = e^{i 2\pi / 9}\). Then:<br/>\[a_r = \cos \frac{2r\pi}{9} + i \sin \frac{2r\pi}{9} = \omega^r\]<br/>Substituting \(a_r = \omega^r\) into the determinant:<br/>\[\begin{vmatrix} \omega & \omega^2 & \omega^3 \\ \omega^4 & \omega^5 & \omega^6 \\ \omega^7 & \omega^8 & \omega^9 \end{vmatrix}\]<br/>Factor out \(\omega\) from the first row, \(\omega^4\) from the second row, and \(\omega^7\) from the third row:<br/>\[= \omega \cdot \omega^4 \cdot \omega^7 \begin{vmatrix} 1 & \omega & \omega^2 \\ 1 & \omega & \omega^2 \\ 1 & \omega & \omega^2 \end{vmatrix}\]<br/>Since all three rows are identical, the value of the determinant is \(0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Even if we use \(\omega^9 = 1\) directly, the third row is \((\omega^7, \omega^8, 1) = \omega^6 (\omega, \omega^2, \omega^3)\), which is proportional to the first row. Hence, the determinant is \(0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>দেওয়া আছে \(a_r = (\cos 2r\pi + i \sin 2r\pi)^{1/9}\) এবং আমাদের \(\begin{vmatrix} a_1 & a_2 & a_3 \\ a_4 & a_5 & a_6 \\ a_7 & a_8 & a_9 \end{vmatrix}\) নির্ণায়কটির মান বের করতে হবে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>ডি ময়ভারের উপপাদ্য (De Moivre's theorem) ব্যবহার করে \(a_r\)-কে এককের নবম মূল \(\omega\)-এর ঘাত আকারে প্রকাশ করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. ডি ময়ভারের উপপাদ্য: \((\cos \theta + i \sin \theta)^{1/n} = \cos \frac{\theta}{n} + i \sin \frac{\theta}{n} = e^{i \theta / n}\)।<br/>২. কোনো নির্ণায়কের দুটি সারি বা স্তম্ভ অভিন্ন বা সমানুপাতিক হলে নির্ণায়কটির মান শূন্য হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(\omega = \cos \frac{2\pi}{9} + i \sin \frac{2\pi}{9} = e^{i 2\pi / 9}\)। তাহলে:<br/>\[a_r = \cos \frac{2r\pi}{9} + i \sin \frac{2r\pi}{9} = \omega^r\]<br/>নির্ণায়কে \(a_r = \omega^r\) বসিয়ে পাই:<br/>\[\begin{vmatrix} \omega & \omega^2 & \omega^3 \\ \omega^4 & \omega^5 & \omega^6 \\ \omega^7 & \omega^8 & \omega^9 \end{vmatrix}\]<br/>প্রথম সারি থেকে \(\omega\), দ্বিতীয় সারি থেকে \(\omega^4\) এবং তৃতীয় সারি থেকে \(\omega^7\) সাধারণ নিয়ে পাই:<br/>\[= \omega \cdot \omega^4 \cdot \omega^7 \begin{vmatrix} 1 & \omega & \omega^2 \\ 1 & \omega & \omega^2 \\ 1 & \omega & \omega^2 \end{vmatrix}\]<br/>যেহেতু তিনটি সারিই অভিন্ন, তাই নির্ণায়কটির মান \(0\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(\omega^9 = 1\) ব্যবহার করলেও দেখা যায় সারিগুলি পরস্পর সমানুপাতিক। সুতরাং, নির্ণায়কটির চূড়ান্ত মান \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q06 - Summation of determinants independence check</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(S_r = \begin{vmatrix} 2r & x & n(n+1) \\ 6r^2 - 1 & y & n^2(2n+3) \\ 4r^3 - 2nr & z & n^3(n+1) \end{vmatrix}\) then the value of \(\sum_{r=1}^n S_r\) is independent of</p><hr/><p>যদি \(S_r = \begin{vmatrix} 2r & x & n(n+1) \\ 6r^2 - 1 & y & n^2(2n+3) \\ 4r^3 - 2nr & z & n^3(n+1) \end{vmatrix}\) হয়, তবে \(\sum_{r=1}^n S_r\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the determinant \(S_r = \begin{vmatrix} 2r & x & n(n+1) \\ 6r^2 - 1 & y & n^2(2n+3) \\ 4r^3 - 2nr & z & n^3(n+1) \end{vmatrix}\) and asked what variables \(\sum_{r=1}^n S_r\) is independent of.</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Notice that only the first column depends on the summation index \(r\), while the second and third columns are independent of \(r\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Linearity of determinants: The sum of determinants differing in only one column equals the determinant whose corresponding column is the sum of those columns.<br/>2. Standard summation formulae:<br/>\(\sum_{r=1}^n r = \frac{n(n+1)}{2}\), \(\quad \sum_{r=1}^n r^2 = \frac{n(n+1)(2n+1)}{6}\), \(\quad \sum_{r=1}^n r^3 = \frac{n^2(n+1)^2}{4}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>By linearity:<br/>\[\sum_{r=1}^n S_r = \begin{vmatrix} \sum_{r=1}^n 2r & x & n(n+1) \\ \sum_{r=1}^n (6r^2 - 1) & y & n^2(2n+3) \\ \sum_{r=1}^n (4r^3 - 2nr) & z & n^3(n+1) \end{vmatrix}\]<br/>Evaluate each sum in the first column:<br/>1. \(\sum_{r=1}^n 2r = 2 \cdot \frac{n(n+1)}{2} = n(n+1)\).<br/>2. \(\sum_{r=1}^n (6r^2 - 1) = 6 \cdot \frac{n(n+1)(2n+1)}{6} - n = n\left[(n+1)(2n+1) - 1\right] = n(2n^2 + 3n) = n^2(2n+3)\).<br/>3. \(\sum_{r=1}^n (4r^3 - 2nr) = 4 \cdot \frac{n^2(n+1)^2}{4} - 2n \cdot \frac{n(n+1)}{2} = n^2(n+1)^2 - n^2(n+1) = n^2(n+1)(n+1-1) = n^3(n+1)\).<br/>Thus, the first column is identical to the third column:<br/>\[\sum_{r=1}^n S_r = \begin{vmatrix} n(n+1) & x & n(n+1) \\ n^2(2n+3) & y & n^2(2n+3) \\ n^3(n+1) & z & n^3(n+1) \end{vmatrix} = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sum_{r=1}^n S_r = 0\) identically for all values of \(x, y, z,\) and \(n\), the sum is independent of \(x, y, z\) and \(n\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>দেওয়া আছে \(S_r = \begin{vmatrix} 2r & x & n(n+1) \\ 6r^2 - 1 & y & n^2(2n+3) \\ 4r^3 - 2nr & z & n^3(n+1) \end{vmatrix}\) এবং আমাদের নির্ণয় করতে হবে \(\sum_{r=1}^n S_r\) কোন কোন চলরাশির ওপর নির্ভর করে না।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>লক্ষ্য করি কেবল প্রথম স্তম্ভটি সূচক \(r\)-এর ওপর নির্ভরশীল, কিন্তু দ্বিতীয় এবং তৃতীয় স্তম্ভ \(r\)-নিরপেক্ষ।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. নির্ণায়কের যোগফল ধর্ম: কেবল একটি স্তম্ভে ভিন্ন এমন নির্ণায়কগুলির সমষ্টি একটি একক নির্ণায়কের সমান হয় যার ওই স্তম্ভটি প্রদত্ত স্তম্ভগুলির যোগফল।<br/>২. সমষ্টির সূত্র:<br/>\(\sum_{r=1}^n r = \frac{n(n+1)}{2}\), \(\quad \sum_{r=1}^n r^2 = \frac{n(n+1)(2n+1)}{6}\), \(\quad \sum_{r=1}^n r^3 = \frac{n^2(n+1)^2}{4}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>নির্ণায়কের সমষ্টি ধর্ম প্রয়োগ করে পাই:<br/>\[\sum_{r=1}^n S_r = \begin{vmatrix} \sum_{r=1}^n 2r & x & n(n+1) \\ \sum_{r=1}^n (6r^2 - 1) & y & n^2(2n+3) \\ \sum_{r=1}^n (4r^3 - 2nr) & z & n^3(n+1) \end{vmatrix}\]<br/>প্রথম স্তম্ভের প্রতিটি সমষ্টি নির্ণয় করি:<br/>১. \(\sum_{r=1}^n 2r = 2 \cdot \frac{n(n+1)}{2} = n(n+1)\)।<br/>২. \(\sum_{r=1}^n (6r^2 - 1) = 6 \cdot \frac{n(n+1)(2n+1)}{6} - n = n\left[(n+1)(2n+1) - 1\right] = n(2n^2 + 3n) = n^2(2n+3)\)।<br/>৩. \(\sum_{r=1}^n (4r^3 - 2nr) = 4 \cdot \frac{n^2(n+1)^2}{4} - 2n \cdot \frac{n(n+1)}{2} = n^2(n+1)^2 - n^2(n+1) = n^3(n+1)\)।<br/>সুতরাং, প্রথম স্তম্ভ এবং তৃতীয় স্তম্ভ সম্পূর্ণ অভিন্ন:<br/>\[\sum_{r=1}^n S_r = \begin{vmatrix} n(n+1) & x & n(n+1) \\ n^2(2n+3) & y & n^2(2n+3) \\ n^3(n+1) & z & n^3(n+1) \end{vmatrix} = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>যেহেতু \(x, y, z\) ও \(n\)-এর যেকোনো মানের জন্য \(\sum_{r=1}^n S_r = 0\), তাই মানটি \(x, y, z\) ও \(n\) নিরপেক্ষ।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x\) only</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y\) only</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\) only</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x, y, z\) and \(n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q07 - Non-trivial solution of homogeneous linear equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the following three linear equations have a non-trivial solution, then</p><p>\[x + 4ay + az = 0\]</p><p>\[x + 3by + bz = 0\]</p><p>\[x + 2cy + cz = 0\]</p><hr/><p>যদি নীচের তিনটি রৈখিক সমীকরণের অশূন্য সমাধান থাকে, তবে</p><p>\[x + 4ay + az = 0\]</p><p>\[x + 3by + bz = 0\]</p><p>\[x + 2cy + cz = 0\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a system of three homogeneous linear equations in \(x, y, z\):<br/>\(x + 4ay + az = 0\)<br/>\(x + 3by + bz = 0\)<br/>\(x + 2cy + cz = 0\)<br/>The system has a non-trivial solution.</p>
+<p><strong>Step 2: Assumptions and Mathematical Model</strong><br/>Assume \(a, b, c\) are non-zero real numbers (consistent with progression definitions).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A homogeneous linear system \(AX = 0\) has a non-trivial solution if and only if \(\det(A) = 0\).<br/>2. Three non-zero numbers \(a, b, c\) are in Harmonic Progression (H.P.) if \(\frac{2}{b} = \frac{1}{a} + \frac{1}{c}\), or equivalently \(2ac = ab + bc\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Set the determinant of the coefficient matrix to zero:<br/>\[\begin{vmatrix} 1 & 4a & a \\ 1 & 3b & b \\ 1 & 2c & c \end{vmatrix} = 0\]<br/>Apply row operations \(R_2 \to R_2 - R_1\) and \(R_3 \to R_3 - R_1\):<br/>\[\begin{vmatrix} 1 & 4a & a \\ 0 & 3b - 4a & b - a \\ 0 & 2c - 4a & c - a \end{vmatrix} = 0\]<br/>Expand along the first column:<br/>\[(3b - 4a)(c - a) - (b - a)(2c - 4a) = 0\]<br/>Expand both products:<br/>\[(3bc - 3ab - 4ac + 4a^2) - (2bc - 4ab - 2ac + 4a^2) = 0\]<br/>Simplify:<br/>\[bc + ab - 2ac = 0 \implies ab + bc = 2ac\]<br/>Divide both sides by \(abc\):<br/>\[\frac{1}{c} + \frac{1}{a} = \frac{2}{b}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The relation \(\frac{2}{b} = \frac{1}{a} + \frac{1}{c}\) shows that \(\frac{1}{a}, \frac{1}{b}, \frac{1}{c}\) are in A.P., which means \(a, b, c\) are in H.P.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলি</strong><br/>\(x, y, z\) চলরাশির তিনটি সমমাত্রিক রৈখিক সমীকরণ দেওয়া আছে:<br/>\(x + 4ay + az = 0\)<br/>\(x + 3by + bz = 0\)<br/>\(x + 2cy + cz = 0\)<br/>সমীকরণগুলির অশূন্য (non-trivial) সমাধান রয়েছে।</p>
+<p><strong>ধাপ ২: গাণিতিক মডেল ও ধারণা</strong><br/>ধরি \(a, b, c\) অশূন্য বাস্তব সংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. একটি সমমাত্রিক রৈখিক সমীকরণ জোটের অশূন্য সমাধান থাকবে যদি এবং কেবলমাত্র যদি সহগ ম্যাট্রিক্সের নির্ণায়ক শূন্য হয়।<br/>২. তিনটি অশূন্য সংখ্যা \(a, b, c\) বিপরীত প্রগতিতে (H.P.) থাকে যখন \(\frac{2}{b} = \frac{1}{a} + \frac{1}{c}\) বা \(2ac = ab + bc\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সহগ নির্ণায়কটি শূন্য ধরে পাই:<br/>\[\begin{vmatrix} 1 & 4a & a \\ 1 & 3b & b \\ 1 & 2c & c \end{vmatrix} = 0\]<br/>সারি প্রক্রিয়া \(R_2 \to R_2 - R_1\) এবং \(R_3 \to R_3 - R_1\) প্রয়োগ করে পাই:<br/>\[\begin{vmatrix} 1 & 4a & a \\ 0 & 3b - 4a & b - a \\ 0 & 2c - 4a & c - a \end{vmatrix} = 0\]<br/>প্রথম স্তম্ভ বরাবর বিস্তার করে পাই:<br/>\[(3b - 4a)(c - a) - (b - a)(2c - 4a) = 0\]<br/>গুণ করে সরলীকরণ করলে পাই:<br/>\[(3bc - 3ab - 4ac + 4a^2) - (2bc - 4ab - 2ac + 4a^2) = 0\]<br/>\[bc + ab - 2ac = 0 \implies ab + bc = 2ac\]<br/>উভয় পক্ষকে \(abc\) দ্বারা ভাগ করে পাই:<br/>\[\frac{1}{c} + \frac{1}{a} = \frac{2}{b}\]</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(\frac{2}{b} = \frac{1}{a} + \frac{1}{c}\) সম্পর্কটি নির্দেশ করে যে \(\frac{1}{a}, \frac{1}{b}, \frac{1}{c}\) সমান্তর প্রগতিতে আছে, অর্থাৎ \(a, b, c\) বিপরীত প্রগতিতে (H.P.) থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) are in A.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a, b, c\) are in G.P.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a, b, c\) are in H.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a + b + c = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_CAT1_Q08 - Equivalence properties of irrational difference relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On \(\mathbb{R}\), a relation \(\rho\) is defined by \(x \rho y\) if and only if \(x - y\) is zero or irrational. Then</p><hr/><p>সেট \(\mathbb{R}\)-এ একটি সম্বন্ধ \(\rho\) এমনভাবে সংজ্ঞায়িত আছে যে \(x \rho y\) হবে যদি এবং কেবলমাত্র যদি \(x - y\) শূন্য বা অমূলদ হয়। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on a set \(\mathbb{R}\) is:<br/>1. Reflexive if \(x \rho x\) holds for every \(x \in \mathbb{R}\).<br/>2. Symmetric if whenever \(x \rho y\), we also have \(y \rho x\).<br/>3. Transitive if whenever \(x \rho y\) and \(y \rho z\), we also have \(x \rho z\).</p>
+<p><strong>Step 2: Evaluation of Reflexivity</strong><br/>For any real number \(x \in \mathbb{R}\), \(x - x = 0\). Since \(0\) satisfies the condition that \(x - y\) is zero or irrational, \(x \rho x\) holds for all \(x \in \mathbb{R}\). Therefore, \(\rho\) is reflexive.</p>
+<p><strong>Step 3: Evaluation of Symmetry</strong><br/>Suppose \(x \rho y\), so \(x - y\) is either \(0\) or an irrational number. Then \(y - x = -(x - y)\). If \(x - y = 0\), then \(y - x = 0\). If \(x - y\) is irrational, then \(-(x - y)\) is also irrational. In either case, \(y \rho x\) holds. Therefore, \(\rho\) is symmetric.</p>
+<p><strong>Step 4: Evaluation of Transitivity</strong><br/>Consider the three real numbers \(x = 1\), \(y = \sqrt{2}\), and \(z = 2\).<br/>- \(x - y = 1 - \sqrt{2}\), which is irrational, so \(x \rho y\) holds.<br/>- \(y - z = \sqrt{2} - 2\), which is irrational, so \(y \rho z\) holds.<br/>- However, \(x - z = 1 - 2 = -1\), which is neither zero nor irrational (it is a non-zero rational number), so \(x \rho z\) does not hold.<br/>Thus, \(\rho\) is not transitive.</p>
+<p><strong>Step 5: Final Conclusion</strong><br/>The relation \(\rho\) is reflexive and symmetric, but not transitive.</p>
+<hr/>
+<p><strong>ধাপ ১: মৌলিক নীতি</strong><br/>বাস্তব সংখ্যার সেট \(\mathbb{R}\)-এর ওপর একটি সম্বন্ধ \(\rho\):<br/>১. স্বসম (Reflexive) হবে যদি প্রতিটি \(x \in \mathbb{R}\)-এর জন্য \(x \rho x\) হয়।<br/>২. প্রতিসম (Symmetric) হবে যদি \(x \rho y\) হলে \(y \rho x\) হয়।<br/>৩. সংক্রমণশীল (Transitive) হবে যদি \(x \rho y\) এবং \(y \rho z\) হলে \(x \rho z\) হয়।</p>
+<p><strong>ধাপ ২: স্বসমতার যাচাই</strong><br/>যেকোনো বাস্তব সংখ্যা \(x \in \mathbb{R}\)-এর জন্য \(x - x = 0\)। যেহেতু \(x - y\) শূন্য বা অমূলদ হওয়ার শর্তটি \(0\)-এর ক্ষেত্রে সিদ্ধ হয়, তাই সকল \(x \in \mathbb{R}\)-এর জন্য \(x \rho x\) সত্য। অতএব, \(\rho\) স্বসম।</p>
+<p><strong>ধাপ ৩: প্রতিসমতার যাচাই</strong><br/>ধরি \(x \rho y\), অর্থাৎ \(x - y\) হলো \(0\) অথবা অমূলদ সংখ্যা। এখন \(y - x = -(x - y)\)। যদি \(x - y = 0\) হয়, তবে \(y - x = 0\) হবে। আবার যদি \(x - y\) অমূলদ হয়, তবে \(-(x - y)\)-ও অমূলদ হবে। উভয় ক্ষেত্রেই \(y \rho x\) সত্য। অতএব, \(\rho\) প্রতিসম।</p>
+<p><strong>ধাপ ৪: সংক্রমণশীলতার যাচাই</strong><br/>তিনটি বাস্তব সংখ্যা \(x = 1\), \(y = \sqrt{2}\) এবং \(z = 2\) বিবেচনা করি।<br/>- \(x - y = 1 - \sqrt{2}\) অমূলদ, তাই \(x \rho y\) সত্য।<br/>- \(y - z = \sqrt{2} - 2\) অমূলদ, তাই \(y \rho z\) সত্য।<br/>- কিন্তু \(x - z = 1 - 2 = -1\), যা শূন্য নয় এবং অমূলদও নয় (একটি অশূন্য মূলদ সংখ্যা), তাই \(x \rho z\) সত্য নয়।<br/>সুতরাং, \(\rho\) সংক্রমণশীল নয়।</p>
+<p><strong>ধাপ ৫: চূড়ান্ত সিদ্ধান্ত</strong><br/>সম্বন্ধ \(\rho\) স্বসম ও প্রতিসম, কিন্তু সংক্রমণশীল নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive but neither symmetric nor transitive</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive &amp; symmetric but not transitive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is symmetric &amp; transitive but not reflexive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>code:m-2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "2023111515.pdf",
+  "source_sha256": "c6b7cb4772ace4ebf12a9d441d6f54c82c6f62273081f7f3b3e452bc4a9a2b57",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english",
+      "bengali"
+    ],
+    "standards": "wbjee",
+    "tags": "year:2015",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "d5873eb0391b4bd6ed0a32248ad53239590cb15a426ab05d6425eeabd6817496",
+    "category_path": "$module$/top/previous-year-question-bank/wbjee/2015/2023111515/english_bengali",
+    "grading_profile_markdown_sha256": "815f3dde0a926a2e825c9b018a41630cb3b0dbd3872b376fc1da031cb1b6d234"
+  },
+  "output_file": "2023111515_wbjee_english_bengali.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_20",
+    "pages_21_25",
+    "pages_26_30",
+    "pages_31_32"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 9,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 14,
+      "error": null,
+      "attempt_count": 3
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 18,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_16_20",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 20,
+      "response_file": "pages_16_20.response.txt",
+      "questions_file": "pages_16_20.xml",
+      "question_count": 16,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_21_25",
+      "status": "completed",
+      "page_start": 21,
+      "page_end": 25,
+      "response_file": "pages_21_25.response.txt",
+      "questions_file": "pages_21_25.xml",
+      "question_count": 13,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_26_30",
+      "status": "completed",
+      "page_start": 26,
+      "page_end": 30,
+      "response_file": "pages_26_30.response.txt",
+      "questions_file": "pages_26_30.xml",
+      "question_count": 10,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_31_32",
+      "status": "completed",
+      "page_start": 31,
+      "page_end": 32,
+      "response_file": "pages_31_32.response.txt",
+      "questions_file": "pages_31_32.xml",
+      "question_count": 0,
+      "error": null,
+      "attempt_count": 1
+    }
+  ],
+  "final_sha256": "c6681334c20efac68073c58508174d175ef0cafb97ee760329588a9be0ebb759",
+  "manual_corrections": {
+    "description": "Reconciled category tags, category-III option fractions, and duplicated questions with saved batches. Restored questions [77, 78, 79, 80] from English, translating question and answer text to Bengali; retained English feedback and original scoring. Appended Bengali explanations to the restored questions' English general feedback; retained original scoring. Scoring and OCR corrections checked against the original paper; disputed answers are noted in feedback. Added an editorial no-correct-original-option answer to verified questions [29, 32] and applied the paper's scoring.",
+    "source": "English extraction and manual Bengali translation"
+  }
+}

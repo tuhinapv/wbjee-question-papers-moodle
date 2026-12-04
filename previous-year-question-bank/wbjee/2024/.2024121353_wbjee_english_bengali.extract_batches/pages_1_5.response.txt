@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q01 - Velocity-time graph from acceleration-time graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The acceleration-time graph of a particle moving in a straight line is shown in the figure. If the initial velocity of the particle is zero then the velocity-time graph of the particle will be</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Acceleration-time graph" /></p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Velocity-time graph options" /></p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Velocity-time graph options" /></p><hr/><p>সরলরেখায় গতিশীল একটি কণার ত্বরণ-সময় লেখচিত্রটি চিত্রে দেখানো হয়েছে। যদি কণাটির প্রারম্ভিক বেগ শূন্য হয় তাহলে কণাটির গতিবেগ-সময় লেখচিত্র হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle moves in a straight line with initial velocity \(v(0) = 0\). From the acceleration-time (\(f\)-\(t\)) graph, the acceleration \(f(t)\) starts at \(0\) at \(t = 0\), increases linearly to a positive maximum at \(t = \frac{T}{2}\), and then decreases linearly back to \(0\) at \(t = T\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Positive acceleration \(f > 0\) indicates that the velocity \(v(t)\) increases with time along the positive direction of motion. The slope of the \(v\)-\(t\) graph at any instant equals the acceleration \(f(t)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[f(t) = \frac{dv}{dt} \implies v(t) = v(0) + \int_{0}^{t} f(t')\,dt'\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(0 \le t \le \frac{T}{2}\), \(f(t) = kt\) where \(k > 0\). Integrating gives \(v(t) = \frac{1}{2}kt^2\), which is an upward-opening parabola (concave upwards) starting with zero slope at \(t = 0\) and increasing in slope up to \(t = \frac{T}{2}\).<br/>For \(\frac{T}{2} \le t \le T\), \(f(t) = k(T - t) > 0\). Because \(f(t)\) remains positive, the velocity \(v(t)\) continues to increase, reaching its maximum value at \(t = T\). However, since \(\frac{df}{dt} = \frac{d^2v}{dt^2} = -k < 0\), the curve is concave downwards from \(t = \frac{T}{2}\) to \(t = T\), with the slope becoming zero at \(t = T\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\) and \(t = T\), the slope of the \(v\)-\(t\) graph is zero, and at \(t = \frac{T}{2}\) there is an inflection point where the concavity changes from upward to downward while the velocity increases monotonically from \(0\) to its maximum at \(t = T\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি কণা সরলরেখায় গতিশীল এবং এর প্রারম্ভিক বেগ \(v(0) = 0\)। ত্বরণ-সময় (\(f\)-\(t\)) লেখচিত্র অনুযায়ী, \(t = 0\) সময়ে ত্বরণ \(f(t) = 0\), \(t = \frac{T}{2}\) পর্যন্ত এটি রৈখিকভাবে বৃদ্ধি পেয়ে ধনাত্মক সর্বোচ্চ মানে পৌঁছায় এবং তারপর \(t = T\) সময়ে রৈখিকভাবে হ্রাস পেয়ে \(0\) হয়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধনাত্মক ত্বরণ \(f > 0\) নির্দেশ করে যে কণাটির বেগ \(v(t)\) সময়ের সাথে বৃদ্ধি পাচ্ছে। যেকোনো মুহূর্তে \(v\)-\(t\) লেখচিত্রের নতি ত্বরণ \(f(t)\)-এর সমান।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\[f(t) = \frac{dv}{dt} \implies v(t) = v(0) + \int_{0}^{t} f(t')\,dt'\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(0 \le t \le \frac{T}{2}\) সময়কালে \(f(t) = kt\) (যেখানে \(k > 0\))। সমাকলন করে পাই \(v(t) = \frac{1}{2}kt^2\), যা একটি ঊর্ধ্বমুখী অবতল (concave upwards) পরাবৃত্ত; \(t = 0\) সময়ে এর নতি শূন্য এবং \(t = \frac{T}{2}\) পর্যন্ত নতি বৃদ্ধি পায়।<br/>\(\frac{T}{2} \le t \le T\) সময়কালে \(f(t) = k(T - t) > 0\)। যেহেতু \(f(t)\) ধনাত্মক, তাই বেগ \(v(t)\) ক্রমাগত বাড়তে থাকে এবং \(t = T\) সময়ে সর্বোচ্চ মানে পৌঁছায়। কিন্তু \(\frac{df}{dt} = \frac{d^2v}{dt^2} = -k < 0\) হওয়ায় \(t = \frac{T}{2}\) থেকে \(t = T\) পর্যন্ত লেখচিত্রটি নিম্নমুখী অবতল (concave downwards) হয় এবং \(t = T\) সময়ে নতি শূন্য হয়।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(t = 0\) এবং \(t = T\) সময়ে \(v\)-\(t\) লেখচিত্রের নতি শূন্য এবং \(t = \frac{T}{2}\) বিন্দুতে অবতলতার পরিবর্তন হয়; বেগ \(0\) থেকে ক্রমাগত বৃদ্ধি পেয়ে \(t = T\) সময়ে সর্বোচ্চ হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (A)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (B)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (C)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Graph (D)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:kinematics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q02 - Variation of angular momentum with angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The position vector of a particle of mass \(m\) moving with a constant velocity \(\vec{v}\) is given by \(\vec{r} = x(t)\hat{i} + b\hat{j}\), where \(b\) is a constant. At an instant, \(\vec{r}\) makes an angle \(\theta\) with the \(x\)-axis as shown in the figure. The variation of the angular momentum of the particle about the origin with \(\theta\) will be</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Position and velocity vector diagram" /></p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Angular momentum vs angle graph options" /></p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Angular momentum vs angle graph options" /></p><hr/><p>\(\vec{v}\) স্থির বেগে গতিশীল \(m\) ভরের একটি কণার অবস্থান ভেক্টর হল \(\vec{r} = x(t)\hat{i} + b\hat{j}\), যেখানে \(b\) একটি ধ্রুবক। চিত্রে যেমন দেখানো হয়েছে, কোনো এক মুহূর্তে \(\vec{r}\) ভেক্টর \(x\)-অক্ষের সহিত \(\theta\) কোণ করে। \(\theta\)-এর সহিত মূলবিন্দুর সাপেক্ষে কণাটির কৌণিক ভরবেগের লেখচিত্রটি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) moves with constant velocity \(\vec{v}\). Its position vector is \(\vec{r} = x(t)\hat{i} + b\hat{j}\), where \(b\) is a constant, and \(\vec{r}\) makes an angle \(\theta\) with the \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the \(y\)-coordinate \(b\) is constant, the velocity \(\vec{v} = \frac{d\vec{r}}{dt}\) is purely along the \(x\)-axis, i.e., \(\vec{v} = v\hat{i}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angular momentum of the particle about the origin is:
+\[\vec{L} = \vec{r} \times \vec{p} = m(\vec{r} \times \vec{v})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(\vec{r} = x(t)\hat{i} + b\hat{j}\) and \(\vec{v} = v\hat{i}\):
+\[\vec{L} = m\left[(x(t)\hat{i} + b\hat{j}) \times (v\hat{i})\right] = m\left[x(t)v(\hat{i} \times \hat{i}) + bv(\hat{j} \times \hat{i})\right] = -mbv\hat{k}\]
+Taking the magnitude:
+\[|\vec{L}| = mbv\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(m\), \(b\), and \(v\) are all constants, \(|\vec{L}|\) is independent of \(\theta\). Therefore, the graph of \(|\vec{L}|\) versus \(\theta\) is a horizontal straight line at a constant positive value.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(m\) ভরের একটি কণা \(\vec{v}\) স্থির বেগে গতিশীল। এর অবস্থান ভেক্টর \(\vec{r} = x(t)\hat{i} + b\hat{j}\), যেখানে \(b\) একটি ধ্রুবক এবং \(\vec{r}\) ভেক্টর \(x\)-অক্ষের সাথে \(\theta\) কোণ করে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(y\)-স্থানাঙ্ক \(b\) একটি ধ্রুবক, তাই বেগ \(\vec{v} = \frac{d\vec{r}}{dt}\) কেবল \(x\)-অক্ষ বরাবর ক্রিয়াশীল, অর্থাৎ \(\vec{v} = v\hat{i}\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মূলবিন্দুর সাপেক্ষে কণাটির কৌণিক ভরবেগ হল:
+\[\vec{L} = \vec{r} \times \vec{p} = m(\vec{r} \times \vec{v})\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\vec{r} = x(t)\hat{i} + b\hat{j}\) এবং \(\vec{v} = v\hat{i}\) বসিয়ে পাই:
+\[\vec{L} = m\left[(x(t)\hat{i} + b\hat{j}) \times (v\hat{i})\right] = m\left[x(t)v(\hat{i} \times \hat{i}) + bv(\hat{j} \times \hat{i})\right] = -mbv\hat{k}\]
+কৌণিক ভরবেগের মান:
+\[|\vec{L}| = mbv\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(m\), \(b\) এবং \(v\) সবাই ধ্রুবক, তাই \(|\vec{L}|\) কোণ \(\theta\)-এর ওপর নির্ভরশীল নয়। সুতরাং \(|\vec{L}|\) বনাম \(\theta\) লেখচিত্রটি \(\theta\)-অক্ষের সমান্তরাল একটি সরলরেখা হবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Graph (A)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (B)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (C)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Graph (D)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q03 - Peak voltage across inductor in LCR circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Series LCR circuit" /></p><p>In a series LCR circuit, the rms voltage across the resistor and the capacitor are \(30\text{ V}\) and \(90\text{ V}\) respectively. If the applied voltage is \(50\sqrt{2}\sin\omega t\), then the peak voltage across the inductor is</p><hr/><p>একটি শ্রেণী LCR বর্তনীতে, রোধক ও ধারকের প্রান্তীয় rms ভোল্টেজ যথাক্রমে \(30\text{ V}\) ও \(90\text{ V}\)। যদি উৎসে \(50\sqrt{2}\sin\omega t\) ভোল্টেজ প্রয়োগ করা হয় তাহলে আবেশকের প্রান্তীয় ভোল্টেজের শীর্ষ (peak) মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In a series LCR circuit:<br/>RMS voltage across the resistor, \(V_R = 30\text{ V}\)<br/>RMS voltage across the capacitor, \(V_C = 90\text{ V}\)<br/>Applied instantaneous voltage, \(V = 50\sqrt{2}\sin\omega t\text{ V}\), so peak applied voltage \(V_0 = 50\sqrt{2}\text{ V}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All circuit elements are ideal and connected in series, so the same alternating current flows through them. The inductor voltage leads the resistor voltage by \(90^\circ\) and the capacitor voltage lags by \(90^\circ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The applied RMS voltage is \(V_{\text{rms}} = \frac{V_0}{\sqrt{2}}\).<br/>In a series LCR circuit:
+\[V_{\text{rms}}^2 = V_R^2 + (V_L - V_C)^2\]
+The peak voltage across the inductor is \(V_{L,\text{peak}} = \sqrt{2}V_L\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the applied RMS voltage:
+\[V_{\text{rms}} = \frac{50\sqrt{2}}{\sqrt{2}} = 50\text{ V}\]
+Substitute into the LCR voltage relation:
+\[50^2 = 30^2 + (V_L - 90)^2\]
+\[2500 = 900 + (V_L - 90)^2\]
+\[(V_L - 90)^2 = 1600 \implies V_L - 90 = \pm 40\]
+This gives \(V_L = 130\text{ V}\) or \(V_L = 50\text{ V}\).<br/>Taking \(V_L = 50\text{ V}\), the peak voltage across the inductor is:
+\[V_{L,\text{peak}} = 50\sqrt{2}\text{ V}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(V_L = 50\text{ V}\): \(\sqrt{30^2 + (50 - 90)^2} = \sqrt{900 + 1600} = 50\text{ V}\), which matches \(V_{\text{rms}}\). Thus, the peak voltage across the inductor is \(50\sqrt{2}\text{ V}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি শ্রেণী LCR বর্তনীতে:<br/>রোধকের প্রান্তীয় rms ভোল্টেজ, \(V_R = 30\text{ V}\)<br/>ধারকের প্রান্তীয় rms ভোল্টেজ, \(V_C = 90\text{ V}\)<br/>প্রযুক্ত তাৎক্ষণিক ভোল্টেজ, \(V = 50\sqrt{2}\sin\omega t\text{ V}\), অর্থাৎ উৎসের শীর্ষ ভোল্টেজ \(V_0 = 50\sqrt{2}\text{ V}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বর্তনীর উপাদানগুলি আদর্শ এবং শ্রেণী সমবায়ে যুক্ত, তাই এদের মধ্য দিয়ে একই পরিবর্তী প্রবাহ প্রবাহিত হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রযুক্ত rms ভোল্টেজ \(V_{\text{rms}} = \frac{V_0}{\sqrt{2}}\)।<br/>শ্রেণী LCR বর্তনীর ক্ষেত্রে:
+\[V_{\text{rms}}^2 = V_R^2 + (V_L - V_C)^2\]
+আবেশকের প্রান্তীয় শীর্ষ ভোল্টেজ হল \(V_{L,\text{peak}} = \sqrt{2}V_L\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে প্রযুক্ত rms ভোল্টেজ নির্ণয় করি:
+\[V_{\text{rms}} = \frac{50\sqrt{2}}{\sqrt{2}} = 50\text{ V}\]
+এখন LCR ভোল্টেজ সমীকরণে মান বসিয়ে পাই:
+\[50^2 = 30^2 + (V_L - 90)^2\]
+\[2500 = 900 + (V_L - 90)^2\]
+\[(V_L - 90)^2 = 1600 \implies V_L - 90 = \pm 40\]
+অর্থাৎ \(V_L = 130\text{ V}\) অথবা \(V_L = 50\text{ V}\)।<br/>\(V_L = 50\text{ V}\) ধরলে, আবেশকের প্রান্তীয় শীর্ষ ভোল্টেজ হয়:
+\[V_{L,\text{peak}} = 50\sqrt{2}\text{ V}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(V_L = 50\text{ V}\) হলে \(\sqrt{30^2 + (50 - 90)^2} = \sqrt{900 + 1600} = 50\text{ V}\), যা \(V_{\text{rms}}\)-এর সমান। সুতরাং আবেশকের প্রান্তীয় ভোল্টেজের শীর্ষ মান \(50\sqrt{2}\text{ V}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(70\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(50\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(70\sqrt{2}\text{ V}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(50\sqrt{2}\text{ V}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:alternating-current</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q04 - Torque on conical pendulum about circle centre</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Conical pendulum diagram" /></p><p>A small ball of mass \(m\) is suspended from the ceiling of a floor by a string of length \(L\). The ball moves along a horizontal circle with constant angular velocity \(\omega\) as shown in the figure. The torque about the centre (\(O\)) of the horizontal circle is</p><hr/><p>\(m\) ভরের একটি ছোট বল ছাদের সিলিং থেকে \(L\) দৈর্ঘ্যের একটি সুতার সাহায্যে ঝোলানো আছে। বলটি অনুভূমিক তলে বৃত্তপথে ঘুরছে। বলটির কৌণিক বেগ \(\omega\)। অনুভূমিক তলে বৃত্তপথের কেন্দ্রের সাপেক্ষে টর্ক হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A ball of mass \(m\) attached to a string of length \(L\) moves in a horizontal circle of centre \(O\) with constant angular velocity \(\omega\), while the string makes an angle \(\theta\) with the vertical.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The circle lies in a horizontal plane, so the position vector \(\vec{r}\) from \(O\) to the ball is horizontal with magnitude \(r = L\sin\theta\). The upward vertical direction is taken as the \(+z\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The net torque about \(O\) equals the rate of change of angular momentum about \(O\):
+\[\vec{\tau}_O = \frac{d\vec{L}_O}{dt}, \quad \vec{L}_O = \vec{r} \times m\vec{v}\]
+Equivalently, \(\vec{\tau}_O = \vec{r} \times \vec{F}_{\text{net}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the ball moves in a horizontal circle at constant angular velocity \(\omega\), its speed \(v = r\omega\) is constant and \(\vec{v}\) is always perpendicular to \(\vec{r}\) in the horizontal plane. Thus, the angular momentum about \(O\) is:
+\[\vec{L}_O = m r v \hat{k} = m r^2 \omega \hat{k}\]
+Because \(m\), \(r\), \(\omega\), and the direction \(\hat{k}\) are all constant, \(\vec{L}_O\) is a constant vector.<br/>Therefore:
+\[\vec{\tau}_O = \frac{d\vec{L}_O}{dt} = 0\]
+(Equivalently, the vertical component of tension \(T\cos\theta = mg\) balances the weight, so their torques about \(O\) cancel, while the horizontal component \(T\sin\theta\) passes through \(O\) and produces zero torque.)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the angular momentum about the centre \(O\) is constant in both magnitude and direction, the net torque about \(O\) is \(0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(L\) দৈর্ঘ্যের সুতার সাহায্যে ঝোলানো \(m\) ভরের একটি বল অনুভূমিক বৃত্তাকার পথে (কেন্দ্র \(O\)) স্থির কৌণিক বেগ \(\omega\)-তে ঘুরছে এবং সুতাটি উল্লম্বের সাথে \(\theta\) কোণ করে আছে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বৃত্তপথটি অনুভূমিক তলে অবস্থিত হওয়ায় \(O\) থেকে বলটির অবস্থান ভেক্টর \(\vec{r}\) অনুভূমিক এবং এর মান \(r = L\sin\theta\)। ঊর্ধ্বমুখী উল্লম্ব দিককে \(+z\)-অক্ষ ধরা হল।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(O\) বিন্দুর সাপেক্ষে মোট টর্ক ওই বিন্দুর সাপেক্ষে কৌণিক ভরবেগের পরিবর্তনের হারের সমান:
+\[\vec{\tau}_O = \frac{d\vec{L}_O}{dt}, \quad \vec{L}_O = \vec{r} \times m\vec{v}\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বলটি স্থির কৌণিক বেগ \(\omega\)-তে অনুভূমিক বৃত্তপথে ঘুরছে, তাই এর দ্রুতি \(v = r\omega\) ধ্রুবক এবং অনুভূমিক তলে \(\vec{v}\) সর্বদা \(\vec{r}\)-এর সাথে লম্ব। সুতরাং \(O\) বিন্দুর সাপেক্ষে কৌণিক ভরবেগ:
+\[\vec{L}_O = m r v \hat{k} = m r^2 \omega \hat{k}\]
+যেহেতু \(m\), \(r\), \(\omega\) এবং দিক \(\hat{k}\) সবই ধ্রুবক, তাই \(\vec{L}_O\) একটি ধ্রুবক ভেক্টর।<br/>অতএব:
+\[\vec{\tau}_O = \frac{d\vec{L}_O}{dt} = 0\]
+(একইভাবে, টানের উল্লম্ব উপাংশ \(T\cos\theta = mg\) ওজনকে প্রতিমিত করে বলে তাদের টর্ক পরস্পরকে নাকচ করে, আর অনুভূমিক উপাংশ \(T\sin\theta\) কেন্দ্র \(O\) দিয়ে যাওয়ায় কোনো টর্ক সৃষ্টি করে না।)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু কেন্দ্র \(O\)-এর সাপেক্ষে কৌণিক ভরবেগের মান ও দিক উভয়ই অপরিবর্তিত থাকে, তাই \(O\) বিন্দুর সাপেক্ষে মোট টর্ক \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(mgL\sin\theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(mgL\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(mgL\cos\theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q05 - Centre of mass of L-shaped uniform plate</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Uniform L-shaped plate" /></p><p>The position of the centre of mass of the uniform plate as shown in the figure is</p><hr/><p>চিত্রে প্রদর্শিত সুষম পাতটির ভরকেন্দ্রের অবস্থান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform L-shaped plate is shown with the origin \((0,0)\) at the inner corner. The full bounding rectangle has width \(2a\) (from \(x = -a\) to \(x = a\)) and height \(2b\) (from \(y = -b\) to \(y = b\)), with the first quadrant rectangle of width \(a\) and height \(b\) (\(x \in [0, a]\), \(y \in [0, b]\)) removed.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the plate is uniform, its mass is proportional to its area. We use the subtraction (cavity) method, treating the cut-out rectangle as negative area.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[x_{\text{cm}} = \frac{A_1 x_1 - A_2 x_2}{A_1 - A_2}, \quad y_{\text{cm}} = \frac{A_1 y_1 - A_2 y_2}{A_1 - A_2}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the full \(2a \times 2b\) rectangle:
+\[A_1 = (2a)(2b) = 4ab, \quad (x_1, y_1) = (0, 0)\]
+For the removed \(a \times b\) rectangle in the first quadrant:
+\[A_2 = ab, \quad (x_2, y_2) = \left(\frac{a}{2}, \frac{b}{2}\right)\]
+Calculating the centre of mass coordinates:
+\[x_{\text{cm}} = \frac{4ab(0) - ab\left(\frac{a}{2}\right)}{4ab - ab} = \frac{-\frac{a^2 b}{2}}{3ab} = -\frac{a}{6}\]
+\[y_{\text{cm}} = \frac{4ab(0) - ab\left(\frac{b}{2}\right)}{4ab - ab} = \frac{-\frac{ab^2}{2}}{3ab} = -\frac{b}{6}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since mass was removed from the first quadrant, the centre of mass shifts into the third quadrant (both coordinates negative). Thus, the centre of mass is at \(\left(-\frac{a}{6}, -\frac{b}{6}\right)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি সুষম L-আকৃতির পাতের ভেতরের কোণে মূলবিন্দু \((0,0)\) অবস্থিত। সম্পূর্ণ আয়তক্ষেত্রটির প্রস্থ \(2a\) (\(x = -a\) থেকে \(x = a\)) এবং উচ্চতা \(2b\) (\(y = -b\) থেকে \(y = b\)), যেখান থেকে প্রথম পাদের \(a \times b\) (\(x \in [0, a]\), \(y \in [0, b]\)) অংশটি কেটে নেওয়া হয়েছে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পাতটি সুষম হওয়ায় এর ভর ক্ষেত্রফলের সমানুপাতিক। বিয়োজন (ঋণাত্মক ক্ষেত্রফল) পদ্ধতি ব্যবহার করা হয়েছে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\[x_{\text{cm}} = \frac{A_1 x_1 - A_2 x_2}{A_1 - A_2}, \quad y_{\text{cm}} = \frac{A_1 y_1 - A_2 y_2}{A_1 - A_2}\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সম্পূর্ণ \(2a \times 2b\) আয়তক্ষেত্রের জন্য:
+\[A_1 = (2a)(2b) = 4ab, \quad (x_1, y_1) = (0, 0)\]
+কেটে নেওয়া \(a \times b\) অংশের জন্য:
+\[A_2 = ab, \quad (x_2, y_2) = \left(\frac{a}{2}, \frac{b}{2}\right)\]
+ভরকেন্দ্রের স্থানাঙ্ক:
+\[x_{\text{cm}} = \frac{4ab(0) - ab\left(\frac{a}{2}\right)}{4ab - ab} = \frac{-\frac{a^2 b}{2}}{3ab} = -\frac{a}{6}\]
+\[y_{\text{cm}} = \frac{4ab(0) - ab\left(\frac{b}{2}\right)}{4ab - ab} = \frac{-\frac{ab^2}{2}}{3ab} = -\frac{b}{6}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রথম পাদ থেকে অংশ কেটে নেওয়ায় ভরকেন্দ্র তৃতীয় পাদে সরে যাবে (উভয় স্থানাঙ্ক ঋণাত্মক)। সুতরাং ভরকেন্দ্রের অবস্থান \(\left(-\frac{a}{6}, -\frac{b}{6}\right)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(-\frac{a}{2}, -\frac{b}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{a}{8}, \frac{b}{8}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(-\frac{b}{6}, -\frac{a}{6}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(-\frac{a}{6}, -\frac{b}{6}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q06 - Vector relation for reflected ray unit vector</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\hat{n}_1\), \(\hat{n}_2\) and \(\hat{t}\) represent unit vectors along the incident ray, reflected ray and normal to the surface respectively, then</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Incident ray, reflected ray, and normal unit vectors" /></p><hr/><p>যদি আপতিত রশ্মি, প্রতিফলিত রশ্মি এবং তলের অভিলম্ব বরাবর একক ভেক্টর যথাক্রমে \(\hat{n}_1\), \(\hat{n}_2\) এবং \(\hat{t}\) হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\hat{n}_1\), \(\hat{n}_2\), and \(\hat{t}\) are unit vectors along the incident ray (directed towards the reflecting surface), the reflected ray (directed away from the surface), and the outward normal to the surface, respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the laws of reflection, the incident ray, reflected ray, and normal are coplanar, and the angle of incidence equals the angle of reflection.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Any vector \(\hat{n}_1\) can be resolved into a component parallel to the reflecting surface (\(\vec{n}_{1\parallel}\)) and a component perpendicular to the surface along \(\hat{t}\):
+\[\hat{n}_1 = \vec{n}_{1\parallel} + (\hat{n}_1 \cdot \hat{t})\hat{t}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>During reflection at the surface, the component parallel to the surface remains unchanged, whereas the component perpendicular to the surface reverses its direction:
+\[\hat{n}_2 = \vec{n}_{1\parallel} - (\hat{n}_1 \cdot \hat{t})\hat{t}\]
+Substituting \(\vec{n}_{1\parallel} = \hat{n}_1 - (\hat{n}_1 \cdot \hat{t})\hat{t}\):
+\[\hat{n}_2 = \left[\hat{n}_1 - (\hat{n}_1 \cdot \hat{t})\hat{t}\right] - (\hat{n}_1 \cdot \hat{t})\hat{t} = \hat{n}_1 - 2(\hat{n}_1 \cdot \hat{t})\hat{t}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Taking the dot product with \(\hat{t}\) gives \(\hat{n}_2 \cdot \hat{t} = \hat{n}_1 \cdot \hat{t} - 2(\hat{n}_1 \cdot \hat{t}) = -(\hat{n}_1 \cdot \hat{t})\), confirming equal angles with the normal and opposite normal components. Hence, \(\hat{n}_2 = \hat{n}_1 - 2(\hat{n}_1 \cdot \hat{t})\hat{t}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(\hat{n}_1\), \(\hat{n}_2\) এবং \(\hat{t}\) যথাক্রমে আপতিত রশ্মি (প্রতিফলক তলের দিকে), প্রতিফলিত রশ্মি (তল থেকে বাইরের দিকে) এবং তলের বহির্মুখী অভিলম্ব বরাবর একক ভেক্টর।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিফলনের সূত্র অনুযায়ী, আপতিত রশ্মি, প্রতিফলিত রশ্মি ও অভিলম্ব একই সমতলে থাকে এবং আপতন কোণ ও প্রতিফলন কোণ সমান হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\hat{n}_1\) ভেক্টরটিকে তলের সমান্তরাল উপাংশ (\(\vec{n}_{1\parallel}\)) এবং তলের অভিলম্ব \(\hat{t}\) বরাবর উপাংশে বিভক্ত করা যায়:
+\[\hat{n}_1 = \vec{n}_{1\parallel} + (\hat{n}_1 \cdot \hat{t})\hat{t}\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রতিফলনের ফলে তলের সমান্তরাল উপাংশটি অপরিবর্তিত থাকে, কিন্তু তলের অভিলম্ব উপাংশটির দিক বিপরীত হয়ে যায়:
+\[\hat{n}_2 = \vec{n}_{1\parallel} - (\hat{n}_1 \cdot \hat{t})\hat{t}\]
+এখানে \(\vec{n}_{1\parallel} = \hat{n}_1 - (\hat{n}_1 \cdot \hat{t})\hat{t}\) বসিয়ে পাই:
+\[\hat{n}_2 = \left[\hat{n}_1 - (\hat{n}_1 \cdot \hat{t})\hat{t}\right] - (\hat{n}_1 \cdot \hat{t})\hat{t} = \hat{n}_1 - 2(\hat{n}_1 \cdot \hat{t})\hat{t}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\hat{t}\)-এর সাথে ডট গুণন করে পাই \(\hat{n}_2 \cdot \hat{t} = -(\hat{n}_1 \cdot \hat{t})\), যা অভিলম্ব উপাংশের দিক পরিবর্তন ও সমান কোণ নিশ্চিত করে। সুতরাং, \(\hat{n}_2 = \hat{n}_1 - 2(\hat{n}_1 \cdot \hat{t})\hat{t}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\hat{n}_2 = \hat{n}_1 - 2(\hat{n}_1 \cdot \hat{t})\hat{t}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{n}_2 = \hat{n}_1 + 2(\hat{n}_1 \cdot \hat{t})\hat{t}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{n}_2 = -\hat{n}_1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{n}_2 = 2\hat{n}_1 - (\hat{n}_1 \times \hat{t}) \cdot \hat{n}_1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q07 - Graph of B squared versus inverse wavelength</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A beam of light of wavelength \(\lambda\) falls on a metal having work function \(\phi\) placed in a magnetic field \(B\). The most energetic electrons, perpendicular to the field are bent in circular arcs of radius \(R\). If the experiment is performed for different values of \(\lambda\), then \(B^2\) vs. \(\frac{1}{\lambda}\) graph will look like (keeping all other quantities constant)</p><hr/><p>\(B\) চৌম্বকক্ষেত্রে থাকা \(\phi\) কার্য অপেক্ষকবিশিষ্ট একটি ধাতুর উপর \(\lambda\) তরঙ্গদৈর্ঘ্যের আলো আপতিত হয়। সর্বাধিক শক্তিসম্পন্ন ইলেকট্রনগুলি চৌম্বকক্ষেত্রের অভিলম্বে নির্গত হয় এবং \(R\) ব্যাসার্ধের একটি বৃত্তাকার পথে গমন করে। যদি পরীক্ষাটি বিভিন্ন তরঙ্গদৈর্ঘ্যের জন্য করা হয় তবে \(B^2\) বনাম \(\frac{1}{\lambda}\) লেখচিত্রটি হবে (ধরে নাও অন্যান্য সমস্ত রাশি ধ্রুবক আছে)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Light of wavelength \(\lambda\) falls on a metal of work function \(\phi\) in a magnetic field \(B\). The most energetic photoelectrons move perpendicular to \(B\) in a circular arc of constant radius \(R\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Non-relativistic kinematics is used for the emitted photoelectrons of mass \(m\) and charge magnitude \(e\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Einstein's photoelectric equation for maximum kinetic energy \(K_{\max}\):
+\[K_{\max} = \frac{hc}{\lambda} - \phi\]
+2. Radius of the circular path in a perpendicular magnetic field:
+\[R = \frac{mv}{eB} = \frac{\sqrt{2mK_{\max}}}{eB}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Squaring the radius expression and solving for \(B^2\):
+\[R^2 = \frac{2mK_{\max}}{e^2 B^2} \implies B^2 = \frac{2m}{e^2 R^2} K_{\max}\]
+Substituting \(K_{\max} = \frac{hc}{\lambda} - \phi\):
+\[B^2 = \left(\frac{2mhc}{e^2 R^2}\right) \frac{1}{\lambda} - \frac{2m\phi}{e^2 R^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>This is a linear equation of the form \(y = mx + c\) with \(y = B^2\) and \(x = \frac{1}{\lambda}\). It represents a straight line with a positive slope \(\frac{2mhc}{e^2 R^2}\) and a negative intercept \(-\frac{2m\phi}{e^2 R^2}\) on the \(B^2\)-axis (and a positive intercept on the \(\frac{1}{\lambda}\)-axis).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(B\) চৌম্বকক্ষেত্রে থাকা \(\phi\) কার্য অপেক্ষকের একটি ধাতুর ওপর \(\lambda\) তরঙ্গদৈর্ঘ্যের আলো আপতিত হয়। সর্বাধিক শক্তিসম্পন্ন ফটোইলেকট্রনগুলি চৌম্বকক্ষেত্রের লম্বদিকে নির্গত হয়ে \(R\) ধ্রুবক ব্যাসার্ধের বৃত্তাকার পথে ঘোরে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(m\) ভর ও \(e\) আধানবিশিষ্ট নির্গত ইলেকট্রনগুলির ক্ষেত্রে চিরায়ত (non-relativistic) গতিবিদ্যা প্রযোজ্য।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. সর্বাধিক গতিশক্তি \(K_{\max}\)-এর জন্য আইনস্টাইনের আলোক-তড়িৎ সমীকরণ:
+\[K_{\max} = \frac{hc}{\lambda} - \phi\]
+২. লম্ব চৌম্বকক্ষেত্রে বৃত্তাকার পথের ব্যাসার্ধ:
+\[R = \frac{mv}{eB} = \frac{\sqrt{2mK_{\max}}}{eB}\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ব্যাসার্ধের সমীকরণটিকে বর্গ করে \(B^2\)-এর মান বের করি:
+\[R^2 = \frac{2mK_{\max}}{e^2 B^2} \implies B^2 = \frac{2m}{e^2 R^2} K_{\max}\]
+এখানে \(K_{\max} = \frac{hc}{\lambda} - \phi\) বসিয়ে পাই:
+\[B^2 = \left(\frac{2mhc}{e^2 R^2}\right) \frac{1}{\lambda} - \frac{2m\phi}{e^2 R^2}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>এটি \(y = mx + c\) আকারের একটি সরলরেখার সমীকরণ যেখানে \(y = B^2\) এবং \(x = \frac{1}{\lambda}\)। এর নতি \(\frac{2mhc}{e^2 R^2}\) ধনাত্মক এবং \(B^2\)-অক্ষের ছেদিতাংশ \(-\frac{2m\phi}{e^2 R^2}\) ঋণাত্মক (এবং \(\frac{1}{\lambda}\)-অক্ষের ছেদিতাংশ ধনাত্মক)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Option A graph" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Option B graph" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Option C graph" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Option D graph" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:photoelectric-effect</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q08 - Magnetic field from velocity and Lorentz force</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charged particle moving with a velocity \(\vec{v} = v_1 \hat{i} + v_2 \hat{j}\) in a magnetic field \(\vec{B}\) experiences a force \(\vec{F} = F_1 \hat{i} + F_2 \hat{j}\). Here \(v_1, v_2, F_1, F_2\) all are constants. Then \(\vec{B}\) can be</p><hr/><p>একটি আহিত কণা \(\vec{B}\) চৌম্বকক্ষেত্রে \(\vec{v} = v_1 \hat{i} + v_2 \hat{j}\) বেগে গমন করলে \(\vec{F} = F_1 \hat{i} + F_2 \hat{j}\) বল অনুভব করে। এখানে \(v_1, v_2, F_1, F_2\) সবাই ধ্রুবক। তাহলে চৌম্বকক্ষেত্র \(\vec{B}\) হতে পারে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Velocity of the charged particle: \(\vec{v} = v_1\hat{i} + v_2\hat{j}\).<br/>Magnetic force experienced: \(\vec{F} = F_1\hat{i} + F_2\hat{j}\), where \(v_1, v_2, F_1, F_2\) are constants.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the magnetic field be \(\vec{B} = B_1\hat{i} + B_2\hat{j} + B_3\hat{k}\), and let \(q\) be the charge of the particle.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic Lorentz force is given by:
+\[\vec{F} = q(\vec{v} \times \vec{B})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the cross product \(\vec{v} \times \vec{B}\):
+\[\vec{v} \times \vec{B} = (v_1\hat{i} + v_2\hat{j}) \times (B_1\hat{i} + B_2\hat{j} + B_3\hat{k})\]
+\[= v_2 B_3 \hat{i} - v_1 B_3 \hat{j} + (v_1 B_2 - v_2 B_1)\hat{k}\]
+Since \(\vec{F} = F_1\hat{i} + F_2\hat{j}\) has no \(\hat{k}\)-component, the \(\hat{k}\)-component of \(\vec{v} \times \vec{B}\) must be zero:
+\[v_1 B_2 - v_2 B_1 = 0 \implies \frac{v_1}{v_2} = \frac{B_1}{B_2}\]
+Additionally, for a non-zero force in the \(xy\)-plane (\(F_1 = q v_2 B_3\) and \(F_2 = -q v_1 B_3\)), the \(z\)-component \(B_3\) must be present.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the magnetic field can be \(\vec{B} = B_1\hat{i} + B_2\hat{j} + B_3\hat{k}\) with \(\frac{v_1}{v_2} = \frac{B_1}{B_2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আহিত কণার বেগ: \(\vec{v} = v_1\hat{i} + v_2\hat{j}\)।<br/>অনুভূত চৌম্বক বল: \(\vec{F} = F_1\hat{i} + F_2\hat{j}\), যেখানে \(v_1, v_2, F_1, F_2\) সবাই ধ্রুবক।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি চৌম্বকক্ষেত্র \(\vec{B} = B_1\hat{i} + B_2\hat{j} + B_3\hat{k}\) এবং কণাটির আধান \(q\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>চৌম্বক লরেন্টজ বলের সমীকরণ:
+\[\vec{F} = q(\vec{v} \times \vec{B})\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\vec{v} \times \vec{B}\) ক্রস গুণফল নির্ণয় করে পাই:
+\[\vec{v} \times \vec{B} = (v_1\hat{i} + v_2\hat{j}) \times (B_1\hat{i} + B_2\hat{j} + B_3\hat{k})\]
+\[= v_2 B_3 \hat{i} - v_1 B_3 \hat{j} + (v_1 B_2 - v_2 B_1)\hat{k}\]
+যেহেতু \(\vec{F} = F_1\hat{i} + F_2\hat{j}\)-এর কোনো \(\hat{k}\)-উপাংশ নেই, তাই \(\vec{v} \times \vec{B}\)-এর \(\hat{k}\)-উপাংশ শূন্য হতে হবে:
+\[v_1 B_2 - v_2 B_1 = 0 \implies \frac{v_1}{v_2} = \frac{B_1}{B_2}\]
+এছাড়া, \(xy\)-তলে অশূন্য বল (\(F_1 = q v_2 B_3\) এবং \(F_2 = -q v_1 B_3\)) পাওয়ার জন্য \(z\)-উপাংশ \(B_3\) থাকা প্রয়োজন।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, চৌম্বকক্ষেত্র \(\vec{B} = B_1\hat{i} + B_2\hat{j} + B_3\hat{k}\) হতে পারে যেখানে \(\frac{v_1}{v_2} = \frac{B_1}{B_2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{B} = B_1\hat{i} + B_2\hat{j}\) with \(\frac{v_1}{v_2} = \frac{B_1}{B_2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\vec{B} = B_1\hat{i} + B_2\hat{j} + B_3\hat{k}\) with \(\frac{v_1}{v_2} = \frac{B_1}{B_2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{B} = B_3\hat{j}\) with \(B_1 = B_2 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{B} = B_1\hat{j} + B_2\hat{k}\) with \(\frac{B_1}{B_2} = \frac{v_1}{v_2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2024_CAT1_Q09 - Induced emf in moving bar on V-shaped rails</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two straight conducting plates form an angle \(\theta\) where their ends are joined. A conducting bar in contact with the plates and forming an isosceles triangle with them starts at the vertex at time \(t = 0\) and moves with constant velocity \(\vec{v}\) to the right as shown in figure. A magnetic field \(\vec{B}\) points out of the page. The magnitude of emf induced at \(t = 1\text{ second}\) will be</p><p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Conducting bar moving on V-shaped conducting plates in magnetic field" /></p><hr/><p>দুটি সরল সুপরিবাহী পাত \(\theta\) কোণে সংযুক্ত আছে, একটি সুপরিবাহী দণ্ড পাতের সাথে সংযুক্ত থেকে সমদ্বিবাহু ত্রিভুজ তৈরি করে এবং ত্রিভুজের শীর্ষবিন্দু থেকে \(t = 0\) সময়ে যাত্রা শুরু করে ও \(\vec{v}\) সুষম গতিবেগে চিত্রে যেমন দেখানো আছে সেভাবে ডানদিকে এগিয়ে যায়। চৌম্বকক্ষেত্র \(\vec{B}\) পাতার অভিলম্বে বাইরের দিকে আছে। \(t = 1\text{ s}\) সময়ে আবিষ্ট তড়িচ্চালক বলের মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two straight conducting plates meet at an angle \(\theta\). A conducting bar starts at the vertex at \(t = 0\) and moves to the right with constant velocity \(v\) along the angle bisector, forming an isosceles triangle. A uniform magnetic field \(B\) points perpendicularly out of the page. We need the induced emf at \(t = 1\text{ s}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The bar remains perpendicular to the velocity vector \(\vec{v}\), and the magnetic field \(\vec{B}\) is perpendicular to both the bar and \(\vec{v}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Motional emf induced across a conductor of length \(L\) moving perpendicular to both its length and a uniform magnetic field \(B\) at speed \(v\):
+\[|\mathcal{E}| = B L v\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At time \(t\), the distance of the bar from the vertex along the bisector is \(x = vt\).<br/>Since the half-angle at the vertex is \(\frac{\theta}{2}\), the effective length \(L(t)\) of the bar between the two plates is:
+\[L(t) = 2 x \tan\frac{\theta}{2} = 2 v t \tan\frac{\theta}{2}\]
+Therefore, the magnitude of the induced emf at time \(t\) is:
+\[|\mathcal{E}(t)| = B L(t) v = B \left(2 v t \tan\frac{\theta}{2}\right) v = 2 B v^2 t \tan\frac{\theta}{2}\]
+At \(t = 1\text{ s}\):
+\[|\mathcal{E}| = 2 B v^2 \tan\frac{\theta}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>By Faraday's law, the area is \(A(t) = \frac{1}{2} x L(t) = v^2 t^2 \tan\frac{\theta}{2}\), so \(\left|\frac{d(BA)}{dt}\right| = 2 B v^2 t \tan\frac{\theta}{2}\), which at \(t = 1\text{ s}\) gives \(2 B v^2 \tan\frac{\theta}{2}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>দুটি সরল সুপরিবাহী পাত পরস্পরের সাথে \(\theta\) কোণে যুক্ত আছে। একটি সুপরিবাহী দণ্ড \(t = 0\) সময়ে শীর্ষবিন্দু থেকে যাত্রা শুরু করে কোণের সমদ্বিখণ্ডক বরাবর \(v\) সুষম বেগে ডানদিকে এগিয়ে যায় এবং একটি সমদ্বিবাহু ত্রিভুজ গঠন করে। সুষম চৌম্বকক্ষেত্র \(B\) পাতার অভিলম্বে বাইরের দিকে ক্রিয়াশীল। \(t = 1\text{ s}\) সময়ে আবিষ্ট তড়িচ্চালক বল নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>দণ্ডটি বেগ \(\vec{v}\)-এর সাথে লম্বভাবে থাকে এবং চৌম্বকক্ষেত্র \(\vec{B}\) দণ্ড ও বেগ উভয়ের সাথেই লম্ব।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সুষম চৌম্বকক্ষেত্র \(B\)-এর সাথে লম্বভাবে \(v\) বেগে গতিশীল \(L\) দৈর্ঘ্যের পরিবাহীতে আবিষ্ট গতীয় তড়িচ্চালক বল:
+\[|\mathcal{E}| = B L v\]</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(t\) সময়ে শীর্ষবিন্দু থেকে সমদ্বিখণ্ডক বরাবর দণ্ডটির দূরত্ব \(x = vt\)।<br/>শীর্ষবিন্দুতে অর্ধকোণ \(\frac{\theta}{2}\) হওয়ায় পাত দুটির মধ্যে দণ্ডটির কার্যকর দৈর্ঘ্য \(L(t)\):
+\[L(t) = 2 x \tan\frac{\theta}{2} = 2 v t \tan\frac{\theta}{2}\]
+সুতরাং \(t\) সময়ে আবিষ্ট তড়িচ্চালক বলের মান:
+\[|\mathcal{E}(t)| = B L(t) v = B \left(2 v t \tan\frac{\theta}{2}\right) v = 2 B v^2 t \tan\frac{\theta}{2}\]
+\(t = 1\text{ s}\) সময়ে:
+\[|\mathcal{E}| = 2 B v^2 \tan\frac{\theta}{2}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>ফ্যারাডের সূত্র অনুযায়ী ক্ষেত্রফল \(A(t) = \frac{1}{2} x L(t) = v^2 t^2 \tan\frac{\theta}{2}\), তাই \(\left|\frac{d(BA)}{dt}\right| = 2 B v^2 t \tan\frac{\theta}{2}\), যা \(t = 1\text{ s}\) সময়ে \(2 B v^2 \tan\frac{\theta}{2}\) হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(B v \tan\frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 B v^2 \tan\frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 B v^2 \cot\frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 B v^2 \sin\frac{\theta}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q51 - Properties of union of two relations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On set \(A = \{1, 2, 3\}\), relations \(R\) and \(S\) are given by<br/>\[R = \{(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)\}\]<br/>\[S = \{(1, 1), (2, 2), (3, 3), (1, 3), (3, 1)\}\]<br/>Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>On the set \(A = \{1, 2, 3\}\), we have:<br/>\(R = \{(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)\}\) and \(S = \{(1, 1), (2, 2), (3, 3), (1, 3), (3, 1)\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The union \(R \cup S\) contains all ordered pairs belonging to \(R\) or \(S\) (or both).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a relation \(T\) on \(A = \{1, 2, 3\}\):<br/>- Reflexive: \((a, a) \in T\) for all \(a \in A\).<br/>- Symmetric: \((a, b) \in T \implies (b, a) \in T\).<br/>- Transitive: \((a, b) \in T\) and \((b, c) \in T \implies (a, c) \in T\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Form the union:<br/>\[R \cup S = \{(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (1, 3), (3, 1)\}\]<br/>1. <em>Reflexivity</em>: Since \((1, 1), (2, 2), (3, 3) \in R \cup S\), it is reflexive.<br/>2. <em>Symmetry</em>: For every \((a, b) \in R \cup S\), \((b, a)\) is also in \(R \cup S\) (both \((1, 2), (2, 1)\) and \((1, 3), (3, 1)\) are present), so it is symmetric.<br/>3. <em>Transitivity</em>: Note that \((2, 1) \in R \cup S\) and \((1, 3) \in R \cup S\), but \((2, 3) \notin R \cup S\). Thus, \(R \cup S\) is not transitive.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The missing pair \((2, 3)\) (and \((3, 2)\)) breaks transitivity. Therefore, \(R \cup S\) is reflexive and symmetric, but not transitive.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R \cup S\) is an equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R \cup S\) is reflexive and transitive but not symmetric</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(R \cup S\) is reflexive and symmetric but not transitive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R \cup S\) is symmetric and transitive but not reflexive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q52 - Radius of circle with diameter chord</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If one of the diameters of the curve \(x^2 + y^2 - 4x - 6y + 9 = 0\) is a chord of a circle with centre \((1, 1)\), the radius of this circle is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The curve is \(x^2 + y^2 - 4x - 6y + 9 = 0\). One of its diameters serves as a chord of a second circle whose centre is \(O(1, 1)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C\) be the centre of the first circle and \(r\) be its radius. Let \(AB\) be the diameter of the first circle that forms a chord of the second circle with centre \(O(1, 1)\) and radius \(R\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x^2 + y^2 + 2gx + 2fy + c = 0\), the centre is \((-g, -f)\) and radius is \(r = \sqrt{g^2 + f^2 - c}\).<br/>2. Since \(C\) is the midpoint of the diameter \(AB\), \(OC\) is perpendicular to the chord \(AB\). By the Pythagorean theorem in \(\triangle OCA\), \(R^2 = OC^2 + CA^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the square for \(x^2 + y^2 - 4x - 6y + 9 = 0\):<br/>\[(x - 2)^2 + (y - 3)^2 = 4 + 9 - 9 = 4\]<br/>Thus, the first circle has centre \(C(2, 3)\) and radius \(r = 2\), so half the chord length is \(CA = r = 2\).<br/>The distance between the centres \(O(1, 1)\) and \(C(2, 3)\) is:<br/>\[OC = \sqrt{(2 - 1)^2 + (3 - 1)^2} = \sqrt{1^2 + 2^2} = \sqrt{5}\]<br/>Applying the Pythagorean theorem to the right triangle \(\triangle OCA\):<br/>\[R^2 = OC^2 + CA^2 = (\sqrt{5})^2 + 2^2 = 5 + 4 = 9 \implies R = 3\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(R = 3 &gt; r = 2\), the second circle is larger than the first and can indeed contain a diameter of the first circle as a chord. Therefore, the radius of the circle is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q53 - Locus of point with double base angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A(-1, 0)\) and \(B(2, 0)\) be two points. A point \(M\) moves in the plane in such a way that \(\angle MBA = 2 \angle MAB\). Then the point \(M\) moves along</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The fixed points are \(A(-1, 0)\) and \(B(2, 0)\), both lying on the \(x\)-axis. A moving point \(M(x, y)\) satisfies \(\angle MBA = 2 \angle MAB\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(M = (x, y)\) with \(y \neq 0\) (and by symmetry across the \(x\)-axis, assume \(y &gt; 0\)). Let \(\angle MAB = \theta\), so \(\angle MBA = 2\theta\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. In the right triangles formed by dropping a perpendicular from \(M(x, y)\) to the \(x\)-axis at \(N(x, 0)\), \(\tan\theta = \frac{y}{x + 1}\) and \(\tan 2\theta = \frac{y}{2 - x}\).<br/>2. Double-angle identity: \(\tan 2\theta = \frac{2\tan\theta}{1 - \tan^2\theta}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\tan\theta = \frac{y}{x + 1}\) and \(\tan 2\theta = \frac{y}{2 - x}\) into the double-angle identity:<br/>\[\frac{y}{2 - x} = \frac{2\left(\frac{y}{x + 1}\right)}{1 - \left(\frac{y}{x + 1}\right)^2} = \frac{2y(x + 1)}{(x + 1)^2 - y^2}\]<br/>Since \(y \neq 0\), divide both sides by \(y\) and cross-multiply:<br/>\[(x + 1)^2 - y^2 = 2(x + 1)(2 - x)\]<br/>\[x^2 + 2x + 1 - y^2 = 2(2 + x - x^2) = 4 + 2x - 2x^2\]<br/>Rearranging terms:<br/>\[3x^2 - y^2 = 3 \implies x^2 - \frac{y^2}{3} = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The equation \(x^2 - \frac{y^2}{3} = 1\) has opposite signs for the \(x^2\) and \(y^2\) terms, which is the standard equation of a hyperbola. Therefore, the point \(M\) moves along a hyperbola.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q54 - Definite integral of absolute value function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = \int_{-1}^x |t| \, dt\), then for any \(x \ge 0\), \(f(x)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \int_{-1}^x |t| \, dt\) with \(x \ge 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By definition of absolute value, \(|t| = -t\) for \(t &lt; 0\) and \(|t| = t\) for \(t \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Additivity of definite integrals: \(\int_a^b g(t) \, dt = \int_a^c g(t) \, dt + \int_c^b g(t) \, dt\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Split the integral at \(t = 0\) (since \(x \ge 0\)):<br/>\[f(x) = \int_{-1}^0 |t| \, dt + \int_0^x |t| \, dt\]<br/>\[f(x) = \int_{-1}^0 (-t) \, dt + \int_0^x t \, dt\]<br/>Evaluate each integral:<br/>\[f(x) = \left[-\frac{t^2}{2}\right]_{-1}^0 + \left[\frac{t^2}{2}\right]_0^x = \left(0 - \left(-\frac{1}{2}\right)\right) + \left(\frac{x^2}{2} - 0\right) = \frac{1}{2} + \frac{x^2}{2} = \frac{1}{2}(1 + x^2)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(f(0) = \int_{-1}^0 (-t) \, dt = \frac{1}{2}\), and \(\frac{1}{2}(1 + 0^2) = \frac{1}{2}\). Also \(f'(x) = |x| = x\) for \(x \ge 0\). Thus, \(f(x) = \frac{1}{2}(1 + x^2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}(1 - x^2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 - x^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}(1 + x^2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 + x^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q55 - Functional property of exponential limit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let for all \(x &gt; 0\), \(f(x) = \lim_{n \to \infty} n\left(x^{\frac{1}{n}} - 1\right)\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For all \(x &gt; 0\), \(f(x) = \lim_{n \to \infty} n\left(x^{\frac{1}{n}} - 1\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(t = \frac{1}{n}\). As \(n \to \infty\), \(t \to 0^+\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard limit: \(\lim_{t \to 0} \frac{x^t - 1}{t} = \ln x\) for \(x &gt; 0\), and the logarithmic product rule \(\ln(xy) = \ln x + \ln y\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(t = \frac{1}{n}\):<br/>\[f(x) = \lim_{t \to 0^+} \frac{x^t - 1}{t}\]<br/>This is a \(\frac{0}{0}\) indeterminate form. Applying L'Hôpital's rule with respect to \(t\):<br/>\[f(x) = \lim_{t \to 0^+} \frac{x^t \ln x}{1} = \ln x\]<br/>Therefore, for any \(x, y &gt; 0\):<br/>\[f(xy) = \ln(xy) = \ln x + \ln y = f(x) + f(y)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Also note \(f(x) + f(1/x) = \ln x + \ln(1/x) = 0 \neq 1\). Hence, \(f(xy) = f(x) + f(y)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) + f\left(\frac{1}{x}\right) = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(xy) = f(x) + f(y)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(xy) = x f(y) + y f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(xy) = x f(x) + y f(y)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:limits-and-continuity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q56 - Periodic definite integral of trigonometric radical</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I = \int_0^{100\pi} \sqrt{(1 - \cos 2x)} \, dx\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(I = \int_0^{100\pi} \sqrt{1 - \cos 2x} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal square root is always non-negative, so \(\sqrt{\sin^2 x} = |\sin x|\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Trigonometric identity: \(1 - \cos 2x = 2\sin^2 x\).<br/>2. \(|\sin x|\) is periodic with period \(\pi\), and \(\int_0^{n\pi} |\sin x| \, dx = n \int_0^\pi |\sin x| \, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the integrand:<br/>\[\sqrt{1 - \cos 2x} = \sqrt{2\sin^2 x} = \sqrt{2} |\sin x|\]<br/>Using periodicity of \(|\sin x|\) with period \(\pi\):<br/>\[I = \sqrt{2} \int_0^{100\pi} |\sin x| \, dx = 100\sqrt{2} \int_0^\pi |\sin x| \, dx\]<br/>On \([0, \pi]\), \(\sin x \ge 0\), so \(|\sin x| = \sin x\):<br/>\[I = 100\sqrt{2} \int_0^\pi \sin x \, dx = 100\sqrt{2} \left[-\cos x\right]_0^\pi = 100\sqrt{2}\big(-(-1) - (-1)\big) = 100\sqrt{2}(2) = 200\sqrt{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand is non-negative and positive almost everywhere, \(I &gt; 0\). Each arch of \(\sqrt{2}|\sin x|\) has area \(2\sqrt{2}\), and there are \(100\) arches, giving \(200\sqrt{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I = 200\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I = \pi\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I = 100\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q57 - Area bounded by two parabolas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the figure bounded by the parabolas \(x = -2y^2\) and \(x = 1 - 3y^2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region is bounded by the two parabolas \(x = -2y^2\) and \(x = 1 - 3y^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both curves are expressed as functions of \(y\), so we integrate with respect to \(y\) between their intersection ordinates.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area bounded by \(x = f(y)\) and \(x = g(y)\) between \(y = y_1\) and \(y = y_2\) (where \(f(y) \ge g(y)\)) is \(\int_{y_1}^{y_2} [f(y) - g(y)] \, dy\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection by equating \(x\):<br/>\[-2y^2 = 1 - 3y^2 \implies y^2 = 1 \implies y = \pm 1\]<br/>For \(y \in [-1, 1]\), \(y^2 \le 1\), so \((1 - 3y^2) - (-2y^2) = 1 - y^2 \ge 0\).<br/>Compute the area:<br/>\[\text{Area} = \int_{-1}^1 \big[(1 - 3y^2) - (-2y^2)\big] \, dy = \int_{-1}^1 (1 - y^2) \, dy\]<br/>Using symmetry of the even integrand:<br/>\[= 2 \int_0^1 (1 - y^2) \, dy = 2 \left[y - \frac{y^3}{3}\right]_0^1 = 2\left(1 - \frac{1}{3}\right) = \frac{4}{3} \text{ square units}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The vertices are \((0, 0)\) and \((1, 0)\), and the intersections are \((-2, \pm 1)\), forming a symmetric lens-shaped region of width \(1\) along the \(x\)-axis and height \(2\) along the \(y\)-axis; \(\frac{2}{3} \times 1 \times 2 = \frac{4}{3}\) square units.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4}{3}\) square units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{3}\) square units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{7}\) square units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{6}{7}\) square units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:applications-of-integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q58 - Area of quadrilateral formed by ellipse tangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Tangents are drawn to the ellipse \(\frac{x^2}{9} + \frac{y^2}{5} = 1\) at the ends of both latusrectum. The area of the quadrilateral so formed is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ellipse is \(\frac{x^2}{9} + \frac{y^2}{5} = 1\). Tangents are drawn at all four endpoints of its two latera recta.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(a^2 = 9\) and \(b^2 = 5\), so \(a = 3 &gt; b = \sqrt{5}\). By symmetry of the ellipse about both coordinate axes, the four tangents form a rhombus with vertices on the \(x\)- and \(y\)-axes.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Eccentricity of an ellipse: \(e = \sqrt{1 - \frac{b^2}{a^2}}\).<br/>2. Endpoints of the latera recta: \(\left(\pm ae, \pm \frac{b^2}{a}\right)\).<br/>3. Tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(\frac{xx_1}{a^2} + \frac{yy_1}{b^2} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the eccentricity \(e\):<br/>\[e = \sqrt{1 - \frac{5}{9}} = \sqrt{\frac{4}{9}} = \frac{2}{3}\]<br/>The endpoint of the latus rectum in the first quadrant is:<br/>\[(x_1, y_1) = \left(ae, \frac{b^2}{a}\right) = \left(3 \cdot \frac{2}{3}, \frac{5}{3}\right) = \left(2, \frac{5}{3}\right)\]<br/>The equation of the tangent at \(\left(2, \frac{5}{3}\right)\) is:<br/>\[\frac{2x}{9} + \frac{(5/3)y}{5} = 1 \implies \frac{2x}{9} + \frac{y}{3} = 1\]<br/>Its \(x\)-intercept is \(\frac{9}{2}\) and its \(y\)-intercept is \(3\).<br/>The area of the right triangle formed by this tangent and the positive coordinate axes in the first quadrant is:<br/>\[\Delta = \frac{1}{2} \times \frac{9}{2} \times 3 = \frac{27}{4}\]<br/>By symmetry across all four quadrants, the total area of the quadrilateral is:<br/>\[\text{Area} = 4 \times \frac{27}{4} = 27 \text{ sq. units}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using the general formula \(\frac{2a^2}{e}\) for the area of the rhombus formed by tangents at the ends of the latera recta: \(\frac{2(9)}{2/3} = 27\) sq. units. Thus, the area is \(27\) sq. units.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>27 sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{13}{2}\) sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{15}{4}\) sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>45 sq. units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q59 - Condition for strictly decreasing trigonometric function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(K\) in order that \(f(x) = \sin x - \cos x - Kx + 5\) decreases for all positive real values of \(x\) is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f(x) = \sin x - \cos x - Kx + 5\) decreases for all \(x &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A differentiable function \(f(x)\) is strictly decreasing on \((0, \infty)\) if \(f'(x) &lt; 0\) for all \(x &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Derivative: \(\frac{d}{dx}(\sin x - \cos x - Kx + 5) = \cos x + \sin x - K\).<br/>2. Maximum value of \(a\cos x + b\sin x\) over \(x &gt; 0\) is \(\sqrt{a^2 + b^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\) with respect to \(x\):<br/>\[f'(x) = \cos x + \sin x - K\]<br/>For \(f(x)\) to decrease for all \(x &gt; 0\), we require:<br/>\[\cos x + \sin x - K &lt; 0 \implies K &gt; \cos x + \sin x \quad \text{for all } x &gt; 0\]<br/>Rewrite \(\cos x + \sin x\) in amplitude-phase form:<br/>\[\cos x + \sin x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\]<br/>Since \(\sin\left(x + \frac{\pi}{4}\right)\) attains its maximum value of \(1\) at \(x = \frac{\pi}{4} &gt; 0\), the maximum value of \(\cos x + \sin x\) on \((0, \infty)\) is \(\sqrt{2}\).<br/>Therefore, \(K &gt; \sqrt{2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(K \le 1\) or \(K &lt; \sqrt{2}\), then at \(x = \frac{\pi}{4}\), \(f'\left(\frac{\pi}{4}\right) = \sqrt{2} - K &gt; 0\), so \(f\) would increase near \(\frac{\pi}{4}\). Hence, \(K &gt; \sqrt{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(K &lt; 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(K \ge 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(K &gt; \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(K &lt; \sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q60 - Sum of squared cross products with basis vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any vector \(\vec{x}\), the value of \((\vec{x} \times \hat{i})^2 + (\vec{x} \times \hat{j})^2 + (\vec{x} \times \hat{k})^2\) is equal to<br/>Where \(\hat{i}, \hat{j}, \hat{k}\) have their usual meanings.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{x}\) is an arbitrary vector in 3D space, and \(\hat{i}, \hat{j}, \hat{k}\) are the standard mutually orthogonal unit vectors. We want to simplify \((\vec{x} \times \hat{i})^2 + (\vec{x} \times \hat{j})^2 + (\vec{x} \times \hat{k})^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\vec{x} = x_1 \hat{i} + x_2 \hat{j} + x_3 \hat{k}\), so that \(|\vec{x}|^2 = x_1^2 + x_2^2 + x_3^2\). Here \(\vec{v}^2\) denotes \(|\vec{v}|^2 = \vec{v} \cdot \vec{v}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard cyclic cross products: \(\hat{i} \times \hat{i} = \vec{0}\), \(\hat{j} \times \hat{i} = -\hat{k}\), \(\hat{k} \times \hat{i} = \hat{j}\), etc.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute each cross product:<br/>\[\vec{x} \times \hat{i} = (x_1 \hat{i} + x_2 \hat{j} + x_3 \hat{k}) \times \hat{i} = -x_2 \hat{k} + x_3 \hat{j}\]<br/>\[\vec{x} \times \hat{j} = (x_1 \hat{i} + x_2 \hat{j} + x_3 \hat{k}) \times \hat{j} = x_1 \hat{k} - x_3 \hat{i}\]<br/>\[\vec{x} \times \hat{k} = (x_1 \hat{i} + x_2 \hat{j} + x_3 \hat{k}) \times \hat{k} = -x_1 \hat{j} + x_2 \hat{i}\]<br/>Take the squared magnitude of each:<br/>\[(\vec{x} \times \hat{i})^2 = x_2^2 + x_3^2\]<br/>\[(\vec{x} \times \hat{j})^2 = x_1^2 + x_3^2\]<br/>\[(\vec{x} \times \hat{k})^2 = x_1^2 + x_2^2\]<br/>Add all three:<br/>\[(\vec{x} \times \hat{i})^2 + (\vec{x} \times \hat{j})^2 + (\vec{x} \times \hat{k})^2 = 2(x_1^2 + x_2^2 + x_3^2) = 2|\vec{x}|^2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(\vec{x} = \hat{i}\) (so \(|\vec{x}|^2 = 1\)): \((\hat{i} \times \hat{i})^2 + (\hat{i} \times \hat{j})^2 + (\hat{i} \times \hat{k})^2 = 0 + 1 + 1 = 2 = 2|\vec{x}|^2\). Thus, the expression equals \(2|\vec{x}|^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|\vec{x}|^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2|\vec{x}|^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3|\vec{x}|^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4|\vec{x}|^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q61 - Magnitude of difference of two unit vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the sum of two unit vectors is a unit vector, then the magnitude of their difference is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two vectors \(\hat{a}\) and \(\hat{b}\) are unit vectors (\(|\hat{a}| = 1\), \(|\hat{b}| = 1\)), and their sum \(\hat{a} + \hat{b}\) is also a unit vector (\(|\hat{a} + \hat{b}| = 1\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Magnitudes are non-negative real numbers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Parallelogram law for vector magnitudes:<br/>\[|\vec{u} + \vec{v}|^2 + |\vec{u} - \vec{v}|^2 = 2\left(|\vec{u}|^2 + |\vec{v}|^2\right)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\vec{u} = \hat{a}\) and \(\vec{v} = \hat{b}\) into the parallelogram identity:<br/>\[|\hat{a} + \hat{b}|^2 + |\hat{a} - \hat{b}|^2 = 2\left(|\hat{a}|^2 + |\hat{b}|^2\right)\]<br/>Using \(|\hat{a}| = |\hat{b}| = |\hat{a} + \hat{b}| = 1\):<br/>\[1^2 + |\hat{a} - \hat{b}|^2 = 2(1^2 + 1^2) = 4\]<br/>\[|\hat{a} - \hat{b}|^2 = 4 - 1 = 3 \implies |\hat{a} - \hat{b}| = \sqrt{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>From \(|\hat{a} + \hat{b}|^2 = 1 + 1 + 2\cos\theta = 1\), we get \(\cos\theta = -\frac{1}{2}\) (\(\theta = 120^\circ\)). Then \(|\hat{a} - \hat{b}| = \sqrt{1 + 1 - 2\cos 120^\circ} = \sqrt{2 + 1} = \sqrt{3}\) units.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{2}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2 units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{3}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{5}\) units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q62 - Sum of powers of complex cube roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be the roots of \(x^2 + x + 1 = 0\). If \(n\) be positive integer, then \(\alpha^n + \beta^n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are the roots of the quadratic equation \(x^2 + x + 1 = 0\), and \(n\) is a positive integer.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Express the complex roots in polar (Euler) form.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Quadratic formula: \(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\).<br/>2. De Moivre's / Euler's formula: \(e^{i\theta} + e^{-i\theta} = 2\cos\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Solve \(x^2 + x + 1 = 0\):<br/>\[x = \frac{-1 \pm \sqrt{1 - 4}}{2} = -\frac{1}{2} \pm i\frac{\sqrt{3}}{2}\]<br/>Writing these in polar form (noting \(\cos\frac{2\pi}{3} = -\frac{1}{2}\) and \(\sin\frac{2\pi}{3} = \frac{\sqrt{3}}{2}\)):<br/>\[\alpha = e^{i\frac{2\pi}{3}}, \quad \beta = e^{-i\frac{2\pi}{3}}\]<br/>Raising each to the \(n\)-th power and adding:<br/>\[\alpha^n + \beta^n = e^{i\frac{2n\pi}{3}} + e^{-i\frac{2n\pi}{3}} = 2\cos\frac{2n\pi}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\): \(\alpha + \beta = -1\), and \(2\cos\frac{2\pi}{3} = 2\left(-\frac{1}{2}\right) = -1\). For \(n = 3\): \(\alpha^3 + \beta^3 = 1 + 1 = 2\), and \(2\cos 2\pi = 2\). Thus, \(\alpha^n + \beta^n = 2\cos\frac{2n\pi}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 \cos \frac{2n\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 \sin \frac{2n\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 \cos \frac{n\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 \sin \frac{n\pi}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT2_MCQ_Q63 - Greatest value of rational quadratic expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For real \(x\), the greatest value of \(\frac{x^2 + 2x + 4}{2x^2 + 4x + 9}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We want the greatest value of \(y = \frac{x^2 + 2x + 4}{2x^2 + 4x + 9}\) for \(x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Complete the square in the denominator: \(2x^2 + 4x + 9 = 2(x + 1)^2 + 7 \ge 7 &gt; 0\), so the expression is well-defined for all real \(x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a rational function \(y = \frac{P(x)}{Q(x)}\), rewriting in terms of a single completed-square variable \(u = x + 1\) or applying the quadratic discriminant condition \(\Delta \ge 0\) determines the bounds of \(y\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = x + 1\), so \(x^2 + 2x = u^2 - 1\). Then:<br/>\[y = \frac{u^2 + 3}{2u^2 + 7} = \frac{\frac{1}{2}(2u^2 + 7) - \frac{1}{2}}{2u^2 + 7} = \frac{1}{2} - \frac{1}{2(2u^2 + 7)}\]<br/>Equivalently, cross-multiplying \(y = \frac{x^2 + 2x + 4}{2x^2 + 4x + 9}\) gives:<br/>\[(2y - 1)x^2 + 2(2y - 1)x + (9y - 4) = 0\]<br/>For \(2y - 1 \neq 0\), real \(x\) requires the discriminant to be non-negative:<br/>\[4(2y - 1)^2 - 4(2y - 1)(9y - 4) \ge 0\]<br/>\[4(2y - 1)(2y - 1 - 9y + 4) \ge 0 \implies 4(2y - 1)(3 - 7y) \ge 0 \implies (2y - 1)(7y - 3) \le 0\]<br/>This gives \(\frac{3}{7} \le y &lt; \frac{1}{2}\) (with \(y \to \frac{1}{2}\) as \(|x| \to \infty\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The least value is \(\frac{3}{7}\) (at \(x = -1\)), and the expression approaches its supremum \(\frac{1}{2}\) as \(|x| \to \infty\). Among the given values, the greatest value (supremum) is \(\frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q68 - Third vertex of isosceles triangle from base</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(ABC\) is an isosceles triangle and the coordinates of the base points are \(B(1, 3)\) and \(C(-2, 7)\). The coordinates of \(A\) can be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In isosceles triangle \(ABC\), the base is \(BC\) with \(B(1, 3)\) and \(C(-2, 7)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(BC\) is the base, \(AB = AC\), and \(A\) must not be collinear with \(B\) and \(C\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The locus of all points equidistant from \(B\) and \(C\) is the perpendicular bisector of segment \(BC\). The midpoint of \((x_1, y_1)\) and \((x_2, y_2)\) is \(\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)\), and perpendicular lines with non-zero slopes satisfy \(m_1 m_2 = -1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Midpoint of \(BC\):<br/>\[M = \left(\frac{1 + (-2)}{2}, \frac{3 + 7}{2}\right) = \left(-\frac{1}{2}, 5\right)\]<br/>Slope of \(BC\):<br/>\[m_{BC} = \frac{7 - 3}{-2 - 1} = -\frac{4}{3}\]<br/>Thus, the slope of the perpendicular bisector is \(m = \frac{3}{4}\). Its equation is:<br/>\[y - 5 = \frac{3}{4}\left(x + \frac{1}{2}\right) \implies 4y - 20 = 3x + \frac{3}{2} \implies 6x - 8y + 43 = 0\]<br/>Testing candidate points in \(6x - 8y + 43 = 0\):<br/>- For \(\left(\frac{5}{6}, 6\right)\): \(6\left(\frac{5}{6}\right) - 8(6) + 43 = 5 - 48 + 43 = 0\).<br/>- For \(\left(-7, \frac{1}{8}\right)\): \(6(-7) - 8\left(\frac{1}{8}\right) + 43 = -42 - 1 + 43 = 0\).<br/>- Neither \((1, 6)\) nor \(\left(-\frac{1}{8}, 5\right)\) satisfies \(6x - 8y + 43 = 0\) (giving \(1\) and \(\frac{9}{4}\) respectively).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Neither \(\left(\frac{5}{6}, 6\right)\) nor \(\left(-7, \frac{1}{8}\right)\) coincides with the midpoint \(\left(-\frac{1}{2}, 5\right)\), so both form non-degenerate isosceles triangles with \(B\) and \(C\). Thus, the coordinates of \(A\) can be \(\left(\frac{5}{6}, 6\right)\) or \(\left(-7, \frac{1}{8}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((1, 6)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\left(-\frac{1}{8}, 5\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(\frac{5}{6}, 6\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(-7, \frac{1}{8}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q69 - Equations of diagonals of tilted square</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A square with each side equal to '\(a\)' above the \(x\)-axis and has one vertex at the origin. One of the sides passing through the origin makes an angle \(\alpha\) \(\left(0 < \alpha < \frac{\pi}{4}\right)\) with the positive direction of the \(x\)-axis. Equation of the diagonals of the square</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A square \(OABC\) of side length \(a\) lies above the \(x\)-axis with vertex \(O\) at \((0, 0)\). Side \(OA\) makes an angle \(\alpha \in \left(0, \frac{\pi}{4}\right)\) with the positive \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the square lies above the \(x\)-axis and \(0 < \alpha < \frac{\pi}{4}\), the adjacent side \(OC\) makes an angle \(\alpha + \frac{\pi}{2}\) with the positive \(x\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The vertices in polar-to-Cartesian form are \(A(a\cos\alpha, a\sin\alpha)\), \(C\left(a\cos\left(\alpha + \frac{\pi}{2}\right), a\sin\left(\alpha + \frac{\pi}{2}\right)\right) = (-a\sin\alpha, a\cos\alpha)\), and \(B = A + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Diagonal \(OB\):</em><br/>The coordinates of \(B\) are \(\big(a(\cos\alpha - \sin\alpha),\, a(\sin\alpha + \cos\alpha)\big)\). Since \(OB\) passes through \((0, 0)\) and \(B\), its equation is:<br/>\[\frac{y}{x} = \frac{\sin\alpha + \cos\alpha}{\cos\alpha - \sin\alpha} \implies y(\cos\alpha - \sin\alpha) = x(\sin\alpha + \cos\alpha)\]<br/>2. <em>Diagonal \(AC\):</em><br/>Since the diagonals of a square are perpendicular, \(AC\) is perpendicular to \(OB\), so its equation has the form:<br/>\[y(\sin\alpha + \cos\alpha) + x(\cos\alpha - \sin\alpha) = k\]<br/>Substituting the coordinates of \(A(a\cos\alpha, a\sin\alpha)\):<br/>\[k = a\sin\alpha(\sin\alpha + \cos\alpha) + a\cos\alpha(\cos\alpha - \sin\alpha) = a(\sin^2\alpha + \cos^2\alpha) = a\]<br/>Hence the equation of \(AC\) is:<br/>\[y(\sin\alpha + \cos\alpha) + x(\cos\alpha - \sin\alpha) = a\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(C(-a\sin\alpha, a\cos\alpha)\) into \(y(\sin\alpha + \cos\alpha) + x(\cos\alpha - \sin\alpha)\) gives \(a\cos\alpha(\sin\alpha + \cos\alpha) - a\sin\alpha(\cos\alpha - \sin\alpha) = a\), confirming \(AC\). Thus, the equations of the two diagonals are \(y(\cos\alpha - \sin\alpha) = x(\sin\alpha + \cos\alpha)\) and \(y(\sin\alpha + \cos\alpha) + x(\cos\alpha - \sin\alpha) = a\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y(\cos\alpha - \sin\alpha) = x(\sin\alpha + \cos\alpha)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(y(\cos\alpha + \sin\alpha) = x(\cos\alpha - \sin\alpha)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y(\sin\alpha + \cos\alpha) + x(\cos\alpha - \sin\alpha) = a\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(y(\cos\alpha - \sin\alpha) + x(\cos\alpha + \sin\alpha) = a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q70 - Periodicity of trigonometric and algebraic functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Choose the correct statement :</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(h(x)\) is periodic if there exists a constant \(T > 0\) such that \(h(x + T) = h(x)\) for all \(x\) in its domain. In particular, a continuous periodic function on \(\mathbb{R}\) must be bounded, and the spacing between consecutive zeros of a periodic function must repeat periodically.</p><p><strong>Step 2: Evaluation</strong><br/>1. Consider \(f(x) = x + \sin 2x\). Since \(|\sin 2x| \le 1\), we have \(f(x) \ge x - 1 \to \infty\) as \(x \to \infty\). Because \(f(x)\) is unbounded, it cannot be periodic.<br/>2. Consider \(g(x) = \cos(\sqrt{x} + 1)\) for \(x \ge 0\). Its zeros occur when \(\sqrt{x} + 1 = (2n + 1)\frac{\pi}{2}\), so \(x_n = \left((2n + 1)\frac{\pi}{2} - 1\right)^2\) for \(n \ge 0\).</p><p><strong>Step 3: Application</strong><br/>For \(g(x)\), the distance between consecutive zeros is:<br/>\[x_{n+1} - x_n = \pi\big((2n + 2)\frac{\pi}{2} - 1\big) = \pi^2(n + 1) - \pi\]<br/>which grows unboundedly as \(n \to \infty\). If \(g(x)\) had a period \(T > 0\), the zeros would repeat at intervals of \(T\), which is impossible since \(x_{n+1} - x_n \to \infty\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Both \(x + \sin 2x\) and \(\cos(\sqrt{x} + 1)\) are non-periodic functions.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(x + \sin 2x\) is a periodic function</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x + \sin 2x\) is not a periodic function</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\cos(\sqrt{x} + 1)\) is a periodic function</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\cos(\sqrt{x} + 1)\) is not a periodic function</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:trigonometric-functions</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q71 - Points of extremum of definite integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The points of extremum of \(\int_0^{x^2} \frac{t^2 - 5t + 4}{2 + e^t} \, dt\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(F(x) = \int_0^{x^2} \frac{t^2 - 5t + 4}{2 + e^t} \, dt\). We need to find the points of local extremum of \(F(x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand \(\frac{t^2 - 5t + 4}{2 + e^t}\) is continuous everywhere on \(\mathbb{R}\), so \(F(x)\) is differentiable everywhere on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Leibniz's rule for differentiation under the integral sign:<br/>\[\frac{d}{dx} \int_0^{g(x)} h(t) \, dt = h(g(x)) \cdot g'(x)\]<br/>A point \(c\) is a point of local extremum if \(F'(c) = 0\) and \(F'(x)\) changes sign at \(c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(F(x)\) with respect to \(x\):<br/>\[F'(x) = \frac{(x^2)^2 - 5x^2 + 4}{2 + e^{x^2}} \cdot \frac{d}{dx}(x^2) = \frac{2x(x^2 - 1)(x^2 - 4)}{2 + e^{x^2}}\]<br/>\[F'(x) = \frac{2x(x - 1)(x + 1)(x - 2)(x + 2)}{2 + e^{x^2}}\]<br/>Since \(2 + e^{x^2} > 0\) for all \(x \in \mathbb{R}\), the roots of \(F'(x) = 0\) are \(x = 0, \pm 1, \pm 2\). Each is a simple root, so \(F'(x)\) changes sign across every one of them.</p><p><strong>Step 5: Check and Final Answer</strong><br/>All of \(0, \pm 1, \pm 2\) are points of local extremum; among the listed choices, \(\pm 1\) and \(\pm 2\) are points of extremum.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\pm 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\pm 2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\pm 3\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\pm \sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q72 - Tangent and asymptote properties of exponential curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\Gamma\) be the curve \(y = be^{-x/a}\) &amp; \(L\) be the straight line \(\frac{x}{a} + \frac{y}{b} = 1\) where \(a, b \in \mathbb{R}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A line \(L\) touches (is tangent to) a differentiable curve \(\Gamma\) at a point \(P\) if \(P\) lies on both \(\Gamma\) and \(L\), and the slope of \(L\) equals the derivative \(\frac{dy}{dx}\) of \(\Gamma\) at \(P\).</p><p><strong>Step 2: Evaluation</strong><br/>Assume \(a \neq 0, b \neq 0\) so both \(\Gamma\) and \(L\) are well-defined.<br/>1. <em>Intersection with the \(y\)-axis (\(x = 0\)):</em><br/>On \(\Gamma: y = be^{-x/a}\), setting \(x = 0\) gives \(y = b\), so \(\Gamma\) crosses the \(y\)-axis at \(P(0, b)\).<br/>On \(L: \frac{x}{a} + \frac{y}{b} = 1\), setting \(x = 0\) gives \(y = b\), so \(L\) also passes through \(P(0, b)\).<br/>2. <em>Slopes at \(P(0, b)\):</em><br/>For \(\Gamma\), \(\frac{dy}{dx} = -\frac{b}{a} e^{-x/a}\), so at \(x = 0\), the slope is \(-\frac{b}{a}\).<br/>For \(L\), rewriting as \(y = -\frac{b}{a}x + b\) shows its slope is also \(-\frac{b}{a}\).</p><p><strong>Step 3: Application</strong><br/>Hence \(L\) touches \(\Gamma\) at \((0, b)\), where \(\Gamma\) crosses the \(y\)-axis.<br/>Next, check whether \(\Gamma\) touches the \(x\)-axis (\(y = 0\)): since \(e^{-x/a} > 0\) for all \(x \in \mathbb{R}\) and \(b \neq 0\), \(y = be^{-x/a}\) is never zero. Therefore, \(\Gamma\) never intersects or touches the \(x\)-axis.</p><p><strong>Step 4: Final Conclusion</strong><br/>\(L\) touches the curve \(\Gamma\) at the point where the curve crosses the \(y\)-axis, and \(\Gamma\) never touches the \(x\)-axis.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(L\) touches the curve \(\Gamma\) at the point where the curve crosses the axis of \(y\).</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(L\) does not touch the curve at the point where the curve crosses the axis of \(y\).</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\Gamma\) touches the axis of \(x\) at a point.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\Gamma\) never touches the axis of \(x\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:tangents-and-normals</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q73 - Maximum velocity and time from acceleration</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The acceleration \(f \text{ ft/sec}^2\) of a particle after a time \(t \text{ sec}\) starting from rest is given by \(f = 6 - \sqrt{1.2t}\). Then the maximum velocity \(v\) and time \(T\) to attain this velocity are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle starts from rest (\(v(0) = 0\)) with acceleration \(f(t) = \frac{dv}{dt} = 6 - \sqrt{1.2t}\ \text{ft/sec}^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Velocity increases while \(f(t) > 0\) and decreases once \(f(t) < 0\), so maximum velocity occurs when \(f(T) = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Velocity is obtained by integrating acceleration: \(v(T) = v(0) + \int_0^T f(t)\,dt\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Set \(f(T) = 0\):<br/>\[6 - \sqrt{1.2T} = 0 \implies \sqrt{1.2T} = 6 \implies 1.2T = 36 \implies T = \frac{36}{1.2} = 30 \text{ sec}\]<br/>Now integrate \(f(t)\) from \(t = 0\) to \(t = 30\):<br/>\[v = \int_0^{30} \big(6 - \sqrt{1.2}\, t^{1/2}\big)\,dt = \left[ 6t - \frac{2}{3}\sqrt{1.2}\, t^{3/2} \right]_0^{30}\]<br/>\[v = 6(30) - \frac{2}{3}\sqrt{1.2 \times 30} \cdot 30 = 180 - \frac{2}{3}\sqrt{36} \cdot 30 = 180 - 2(6)(10) = 180 - 120 = 60 \text{ ft/sec}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 30\), \(f'(30) < 0\), confirming a maximum. Thus, \(T = 30 \text{ sec}\) and \(v = 60 \text{ ft/sec}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(T = 20 \text{ sec}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(v = 60 \text{ ft/sec}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(T = 30 \text{ sec}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(v = 40 \text{ ft/sec}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q74 - Coefficient inequalities from location of quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the quadratic equation \(ax^2 + bx + c = 0\) (\(a > 0\)) has two roots \(\alpha\) and \(\beta\) such that \(\alpha < -2\) and \(\beta > 2\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The quadratic \(f(x) = ax^2 + bx + c\) with \(a > 0\) has real roots \(\alpha\) and \(\beta\) satisfying \(\alpha < -2\) and \(\beta > 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a > 0\), the parabola \(y = f(x)\) opens upwards.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an upward-opening parabola \(f(x) = ax^2 + bx + c\) (\(a > 0\)) with roots \(\alpha < \beta\), we have \(f(x) < 0\) for all \(x\) in the open interval \((\alpha, \beta)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\alpha < -2 < -1 < 0 < 1 < 2 < \beta\), the points \(x = 0\), \(x = 1\), and \(x = -1\) all lie strictly inside \((\alpha, \beta)\). Therefore:<br/>- \(f(0) = c < 0\)<br/>- \(f(1) = a + b + c < 0\)<br/>- \(f(-1) = a - b + c < 0\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>For example, \(x^2 - 9 = 0\) has \(a = 1 > 0\), roots \(\pm 3\) (\(-3 < -2\) and \(3 > 2\)), with \(c = -9 < 0\), \(a + b + c = -8 < 0\), and \(a - b + c = -8 < 0\). Thus, \(c < 0\) and \(a - b + c < 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(c < 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a + b + c > 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a - b + c < 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a - b + c > 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT3_Q75 - Weighted sum of binomial coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(n\) is a positive integer, the value of \((2n + 1){}^nC_0 + (2n - 1){}^nC_1 + (2n - 3){}^nC_2 + \dots + 1 \cdot {}^nC_n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the value of \(S = \sum_{r=0}^{n} (2n + 1 - 2r) \binom{n}{r}\) for a positive integer \(n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \({}^nC_r = \binom{n}{r}\) denotes the binomial coefficient.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Symmetry of binomial coefficients: \(\binom{n}{r} = \binom{n}{n - r}\).<br/>2. Sum of binomial coefficients: \(\sum_{r=0}^{n} \binom{n}{r} = 2^n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Write \(S\) in reverse order using \(\binom{n}{r} = \binom{n}{n - r}\):<br/>\[S = \sum_{r=0}^{n} (2n + 1 - 2r)\binom{n}{r}\]<br/>\[S = \sum_{r=0}^{n} \big(2n + 1 - 2(n - r)\big)\binom{n}{n - r} = \sum_{r=0}^{n} (2r + 1)\binom{n}{r}\]<br/>Adding the two expressions for \(S\):<br/>\[2S = \sum_{r=0}^{n} \big((2n + 1 - 2r) + (2r + 1)\big)\binom{n}{r} = \sum_{r=0}^{n} (2n + 2)\binom{n}{r} = 2(n + 1) \cdot 2^n\]<br/>Dividing by \(2\) gives:<br/>\[S = (n + 1)2^n\]<br/>Also, for \(f(x) = x^{n+1}\), its derivative is \(f'(x) = (n + 1)x^n\), so \(f'(2) = (n + 1)2^n = S\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\): \(3\binom{1}{0} + 1\binom{1}{1} = 4\), and \((1 + 1)2^1 = 4\). For \(n = 2\): \(5(1) + 3(2) + 1(1) = 12\), and \((2 + 1)2^2 = 12\). Thus, the value is \((n + 1)2^n\), which also equals \(f'(2)\) where \(f(x) = x^{n+1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((n + 1) 2^n\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(3^n\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f'(2)\) where \(f(x) = x^{n+1}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((n + 1) 2^{n+1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>chapter:binomial-theorem</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-3</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

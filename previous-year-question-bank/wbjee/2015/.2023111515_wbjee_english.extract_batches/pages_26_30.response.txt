@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q71 - Linear combinations of sine and cosine solutions of homogeneous ODE</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\cos x\) and \(\sin x\) are solutions of the differential equation</p><p>\(a_0 \frac{d^2y}{dx^2} + a_1 \frac{dy}{dx} + a_2 y = 0\),</p><p>where \(a_0, a_1, a_2\) are real constants then which of the followings is/are always true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Both \(y_1(x) = \cos x\) and \(y_2(x) = \sin x\) are solutions of the second-order homogeneous linear differential equation \(a_0 \frac{d^2y}{dx^2} + a_1 \frac{dy}{dx} + a_2 y = 0\), where \(a_0, a_1, a_2 \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(L[y] = a_0 y'' + a_1 y' + a_2 y\) denote the linear differential operator. Given \(L[\cos x] = 0\) and \(L[\sin x] = 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Superposition Principle for homogeneous linear differential equations, any linear combination \(c_1 y_1(x) + c_2 y_2(x)\) (\(c_1, c_2 \in \mathbb{R}\)) is also a solution, since \(L[c_1 y_1 + c_2 y_2] = c_1 L[y_1] + c_2 L[y_2] = 0\). Also, \(\cos(x + \phi) = \cos\phi\cos x - \sin\phi\sin x\) and \(\sin(x - \phi) = \cos\phi\sin x - \sin\phi\cos x\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>- \(A\cos x + B\sin x\) is directly a linear combination of \(\cos x\) and \(\sin x\), so it is always a solution.<br/>- \(A\cos\left(x + \frac{\pi}{4}\right) = \frac{A}{\sqrt{2}}\cos x - \frac{A}{\sqrt{2}}\sin x\), which is a linear combination of \(\cos x\) and \(\sin x\), so it is always a solution.<br/>- \(A\cos x\sin x = \frac{A}{2}\sin 2x\). Taking \(a_0 = 1, a_1 = 0, a_2 = 1\) (which has \(\cos x\) and \(\sin x\) as solutions since \(y'' + y = 0\)), we get \(\frac{d^2}{dx^2}(\sin 2x) + \sin 2x = -3\sin 2x \neq 0\), so \(A\cos x\sin x\) is not always a solution.<br/>- \(A\cos\left(x + \frac{\pi}{4}\right) + B\sin\left(x - \frac{\pi}{4}\right) = \frac{A - B}{\sqrt{2}}\cos x - \frac{A - B}{\sqrt{2}}\sin x\), which is a linear combination of \(\cos x\) and \(\sin x\), so it is always a solution.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>All three valid expressions are linear combinations of \(\cos x\) and \(\sin x\), whereas \(A\cos x\sin x\) fails for \(y'' + y = 0\) (\(A \neq 0\)). Thus, the statements for \(A\cos x + B\sin x\), \(A\cos\left(x + \frac{\pi}{4}\right)\), and \(A\cos\left(x + \frac{\pi}{4}\right) + B\sin\left(x - \frac{\pi}{4}\right)\) are always true.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(A \cos x + B \sin x\) is a solution, where \(A\) and \(B\) are real constants.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(A \cos\left(x + \frac{\pi}{4}\right)\) is a solution, where \(A\) is real constant.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(A \cos x \sin x\) is a solution, where \(A\) is real constant.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(A \cos\left(x + \frac{\pi}{4}\right) + B \sin\left(x - \frac{\pi}{4}\right)\) is a solution, where \(A\) and \(B\) are real constants.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q72 - Cosine concavity inequalities for fractional angle multiples</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following statements is/are correct for \(0 &lt; \theta &lt; \frac{\pi}{2}\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(\theta \in \left(0, \frac{\pi}{2}\right)\). We are comparing \(\cos(\alpha\theta)\) with \((\cos\theta)^\alpha\) for \(\alpha \in \left\{\frac{1}{2}, \frac{3}{4}, \frac{5}{6}, \frac{7}{8}\right\}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\theta \in \left[0, \frac{\pi}{2}\right)\), \(\cos\theta \in (0, 1]\), so \(\ln(\cos\theta)\) is well-defined and real.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If a function \(f\) is strictly concave on \([a, b]\) (\(f''(x) &lt; 0\)), then for any \(\alpha \in (0, 1)\), \(f(\alpha x + (1 - \alpha)y) &gt; \alpha f(x) + (1 - \alpha)f(y)\) for distinct \(x, y \in [a, b]\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Define \(f(t) = \ln(\cos t)\) for \(t \in \left[0, \frac{\pi}{2}\right)\).<br/>Differentiate twice:<br/>\(f'(t) = -\tan t\) and \(f''(t) = -\sec^2 t &lt; 0\).<br/>Hence, \(f(t)\) is strictly concave on \(\left[0, \frac{\pi}{2}\right)\).<br/>Applying Jensen's inequality with \(x = \theta \in \left(0, \frac{\pi}{2}\right)\), \(y = 0\), and any \(\alpha \in (0, 1)\):<br/>\(f(\alpha\theta) &gt; \alpha f(\theta) + (1 - \alpha)f(0)\).<br/>Since \(f(0) = \ln(\cos 0) = \ln 1 = 0\):<br/>\(\ln(\cos(\alpha\theta)) &gt; \alpha\ln(\cos\theta) = \ln\left((\cos\theta)^\alpha\right)\).<br/>Because \(\ln\) is strictly increasing, exponentiating both sides gives:<br/>\(\cos(\alpha\theta) &gt; (\cos\theta)^\alpha\) for all \(\alpha \in (0, 1)\) and \(\theta \in \left(0, \frac{\pi}{2}\right)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\cos(\alpha\theta) &gt; (\cos\theta)^\alpha\) holds for every \(\alpha \in (0, 1)\), the inequalities \((\cos\theta)^{1/2} \le \cos\frac{\theta}{2}\) and \(\cos\frac{5\theta}{6} \ge (\cos\theta)^{5/6}\) are correct, whereas \((\cos\theta)^{3/4} \ge \cos\frac{3\theta}{4}\) and \(\cos\frac{7\theta}{8} \le (\cos\theta)^{7/8}\) are false.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((\cos \theta)^{1/2} \leq \cos \frac{\theta}{2}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\((\cos \theta)^{3/4} \geq \cos \frac{3\theta}{4}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\cos \frac{5\theta}{6} \geq (\cos \theta)^{5/6}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\cos \frac{7\theta}{8} \leq (\cos \theta)^{7/8}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q73 - Root nature of quadratic equations with rational, real, or irrational coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following is/are always false?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>For a quadratic equation \(ax^2 + bx + c = 0\) (\(a \neq 0\)), the sum of the roots is \(-\frac{b}{a}\) and the product is \(\frac{c}{a}\). Moreover, if \(a, b, c \in \mathbb{R}\), non-real complex roots occur in conjugate pairs.</p>
+      <p><strong>Step 2: Evaluation of Each Statement</strong><br/>- For rational coefficients (\(a, b, c \in \mathbb{Q}\)): the sum of the roots \(-\frac{b}{a}\) is rational. If one root is irrational, the other must be \(-\frac{b}{a} - r_1\), which is also irrational. Thus, there are either \(0\) or \(2\) irrational roots (always true).<br/>- For real coefficients (\(a, b, c \in \mathbb{R}\)): non-real roots occur in conjugate pairs \(p \pm qi\) (\(q \neq 0\)), so there are either \(0\) or \(2\) non-real roots (always true).<br/>- For irrational coefficients: consider \(\sqrt{3}x^2 - \sqrt{3}(1 + \sqrt{2})x + \sqrt{6} = 0\). All three coefficients are irrational, yet its roots are \(1\) (rational) and \(\sqrt{2}\) (irrational), giving exactly \(1\) rational root. Thus, the claim that a quadratic equation with irrational coefficients has zero or two rational roots is false.<br/>- For integer coefficients (\(a, b, c \in \mathbb{Z} \subset \mathbb{Q}\)): just as with rational coefficients, it has \(0\) or \(2\) irrational roots (always true).</p>
+      <p><strong>Step 3: Application and Final Conclusion</strong><br/>Only the statement regarding quadratic equations with irrational coefficients having zero or two rational roots fails as a general rule.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>A quadratic equation with rational coefficients has zero or two irrational roots</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>A quadratic equation with real coefficients has zero or two non-real roots</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>A quadratic equation with irrational coefficients has zero or two rational roots</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>A quadratic equation with integer coefficients has zero or two irrational roots</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q74 - Impossible parameter signs for normal to rectangular hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the straight line \((a - 1)x - by + 4 = 0\) is normal to the hyperbola \(xy = 1\) then which of the followings does not hold?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The line \((a - 1)x - by + 4 = 0\) is normal to the rectangular hyperbola \(xy = 1\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any point on \(xy = 1\) can be parameterized as \(\left(t, \frac{1}{t}\right)\) for some \(t \in \mathbb{R} \setminus \{0\}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of the tangent to \(y = \frac{1}{x}\) at \(x = t\) is \(m_{\text{tan}} = -\frac{1}{t^2}\). Thus, the slope of the normal is \(m_{\text{norm}} = -\frac{1}{m_{\text{tan}}} = t^2\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(t \neq 0\), the slope of any normal to \(xy = 1\) is strictly positive: \(m_{\text{norm}} = t^2 &gt; 0\).<br/>The slope of the line \((a - 1)x - by + 4 = 0\) is \(\frac{a - 1}{b}\) (note \(b \neq 0\) because a vertical line has undefined slope and cannot be normal to \(xy = 1\)).<br/>Equating slopes:<br/>\(\frac{a - 1}{b} = t^2 &gt; 0\).<br/>For \(\frac{a - 1}{b} &gt; 0\), \((a - 1)\) and \(b\) must have the same sign:<br/>- Either \(a - 1 &gt; 0\) and \(b &gt; 0\) (i.e., \(a &gt; 1, b &gt; 0\)),<br/>- Or \(a - 1 &lt; 0\) and \(b &lt; 0\) (i.e., \(a &lt; 1, b &lt; 0\)).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Conversely, opposite signs for \((a - 1)\) and \(b\) make the slope negative, which is impossible for a normal to \(xy = 1\). Thus, \(a &gt; 1, b &lt; 0\) and \(a &lt; 1, b &gt; 0\) do not hold.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a &gt; 1, b &gt; 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a &gt; 1, b &lt; 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a &lt; 1, b &lt; 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a &lt; 1, b &gt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q75 - Existence of zeros of first and second derivatives by Rolle theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be any continuously differentiable function on \([a, b]\) and twice differentiable on \((a, b)\) such that \(f(a) = f'(a) = 0\) and \(f(b) = 0\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's Theorem states that if a function \(g\) is continuous on \([u, v]\), differentiable on \((u, v)\), and \(g(u) = g(v)\), then there exists \(c \in (u, v)\) such that \(g'(c) = 0\).</p>
+      <p><strong>Step 2: Evaluation of First Derivative</strong><br/>Since \(f\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(f(a) = f(b) = 0\), applying Rolle's Theorem to \(f\) on \([a, b]\) guarantees the existence of \(c_1 \in (a, b)\) such that \(f'(c_1) = 0\).</p>
+      <p><strong>Step 3: Evaluation of Second Derivative and Counterexamples</strong><br/>Next, \(f'\) is continuous on \([a, c_1]\) (since \(f\) is continuously differentiable on \([a, b]\)), differentiable on \((a, c_1)\) (since \(f\) is twice differentiable on \((a, b)\)), and \(f'(a) = f'(c_1) = 0\). Applying Rolle's Theorem to \(f'\) on \([a, c_1]\) guarantees the existence of \(c_2 \in (a, c_1) \subset (a, b)\) such that \(f''(c_2) = 0\).<br/>On the other hand, \(f''(a) = 0\) need not hold: for \(f(x) = (x - a)^2(x - b)\), we have \(f(a) = f'(a) = f(b) = 0\), but \(f''(a) = 2(a - b) \neq 0\). Also, \(f'''(x)\) is not even guaranteed to exist on \((a, b)\).</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>Both \(f'(x) = 0\) for some \(x \in (a, b)\) and \(f''(x) = 0\) for some \(x \in (a, b)\) are necessarily true.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f''(a) = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f'(x) = 0\) for some \(x \in (a, b)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f''(x) = 0\) for some \(x \in (a, b)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f'''(x) = 0\) for some \(x \in (a, b)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q76 - Properties of relation xy greater than zero on real numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A relation \(\rho\) on the set of real number \(R\) is defined as follows:<br/>\(x \rho y\) if and only if \(xy &gt; 0\). Then which of the followings is/are true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is reflexive if \(x\rho x\) for all \(x \in \mathbb{R}\), symmetric if \(x\rho y \implies y\rho x\), and transitive if \(x\rho y\) and \(y\rho z \implies x\rho z\). It is an equivalence relation if it satisfies all three properties.</p>
+      <p><strong>Step 2: Evaluation of Reflexivity, Symmetry, and Transitivity</strong><br/>- Reflexivity: For \(x = 0 \in \mathbb{R}\), \(0 \cdot 0 = 0 \not&gt; 0\), so \(0 \not\rho 0\). Thus, \(\rho\) is not reflexive.<br/>- Symmetry: If \(x\rho y\), then \(xy &gt; 0\), so \(yx = xy &gt; 0\), which means \(y\rho x\). Thus, \(\rho\) is symmetric.<br/>- Transitivity: If \(x\rho y\) and \(y\rho z\), then \(xy &gt; 0\) and \(yz &gt; 0\). Multiplying these positive numbers gives \(xy^2z &gt; 0\). Since \(y \neq 0\) implies \(y^2 &gt; 0\), dividing by \(y^2\) yields \(xz &gt; 0\), so \(x\rho z\). Thus, \(\rho\) is transitive.<br/>- Equivalence: Because \(\rho\) is not reflexive, it is not an equivalence relation.</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>The relation \(\rho\) is symmetric and transitive, but not reflexive.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and symmetric</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\rho\) is symmetric but not reflexive</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\rho\) is symmetric and transitive</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\rho\) is an equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q77 - Number of parts for defect probability at least one half</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose a machine produces metal parts that contain some defective parts with probability \(0.05\). How many parts should be produced in order that the probability of at least one part being defective is \(1/2\) or more? (Given \(\log_{10}95 = 1.977\) and \(\log_{10}2 = 0.3\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Probability of a single part being defective is \(p = 0.05\), so the probability of being non-defective is \(1 - p = 0.95\). Given \(\log_{10} 95 = 1.977\) and \(\log_{10} 2 = 0.3\). We need the number of parts \(n\) such that \(P(\text{at least one defective}) \ge \frac{1}{2}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each part is defective independently with probability \(0.05\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(P(\text{at least one defective}) = 1 - P(\text{no defective}) = 1 - (0.95)^n\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Set up the inequality:<br/>\(1 - (0.95)^n \ge \frac{1}{2} \implies (0.95)^n \le \frac{1}{2}\).<br/>Take \(\log_{10}\) on both sides (since \(\log_{10}\) is strictly increasing):<br/>\(n \log_{10}(0.95) \le -\log_{10} 2\).<br/>Note that \(\log_{10}(0.95) = \log_{10}\left(\frac{95}{100}\right) = \log_{10} 95 - 2 = 1.977 - 2 = -0.023\).<br/>Substitute into the inequality:<br/>\(-0.023 n \le -0.3 \implies n \ge \frac{0.3}{0.023} = \frac{300}{23} \approx 13.043\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(n\) must be an integer satisfying \(n \ge 13.043\), every integer \(n \ge 14\) satisfies the condition. Among the given choices, both \(14\) and \(15\) satisfy \(n \ge 14\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(11\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(12\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(15\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(14\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q78 - Functional equation f(2x-1)=f(x) with continuity at x=1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: R \rightarrow R\) be such that \(f(2x - 1) = f(x)\) for all \(x \in R\). If \(f\) is continuous at \(x = 1\) and \(f(1) = 1\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \rightarrow \mathbb{R}\) satisfies \(f(2x - 1) = f(x)\) for all \(x \in \mathbb{R}\). Also, \(f\) is continuous at \(x = 1\) and \(f(1) = 1\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Shift the variable around \(x = 1\) by setting \(x = 1 + t\) for \(t \in \mathbb{R}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Continuity at \(x = 1\) means \(\lim_{h \rightarrow 0} f(1 + h) = f(1) = 1\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = 1 + t\) into \(f(2x - 1) = f(x)\):<br/>\(f(2(1 + t) - 1) = f(1 + t) \implies f(1 + 2t) = f(1 + t)\) for all \(t \in \mathbb{R}\).<br/>Replacing \(t\) by \(\frac{t}{2}\) repeatedly, by induction for any \(n \in \mathbb{N}\):<br/>\(f(1 + t) = f\left(1 + \frac{t}{2}\right) = f\left(1 + \frac{t}{2^2}\right) = \dots = f\left(1 + \frac{t}{2^n}\right)\).<br/>Taking the limit as \(n \rightarrow \infty\), since \(\frac{t}{2^n} \rightarrow 0\) and \(f\) is continuous at \(1\):<br/>\(f(1 + t) = \lim_{n \rightarrow \infty} f\left(1 + \frac{t}{2^n}\right) = f(1) = 1\) for all \(t \in \mathbb{R}\).<br/>Hence, \(f(x) = 1\) identically for all \(x \in \mathbb{R}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x) = 1\) everywhere on \(\mathbb{R}\), we have \(f(2) = 1\), and \(f\) is continuous at all points of \(\mathbb{R}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(2) = 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(2) = 2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f\) is continuous only at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is continuous at all points</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q79 - Properties of shifted hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(16x^2 - 3y^2 - 32x - 12y = 44\) represent a hyperbola. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the hyperbola is \(16x^2 - 3y^2 - 32x - 12y = 44\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Complete the square in \(x\) and \(y\) to convert the equation into standard form \(\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1\):<br/>- Length of transverse axis \(= 2a\).<br/>- Length of latus rectum \(= \frac{2b^2}{a}\).<br/>- Eccentricity \(e = \sqrt{1 + \frac{b^2}{a^2}}\).<br/>- Equations of directrices: \(x - h = \pm \frac{a}{e}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the squares:<br/>\(16(x^2 - 2x) - 3(y^2 + 4y) = 44\)<br/>\(16\big((x - 1)^2 - 1\big) - 3\big((y + 2)^2 - 4\big) = 44\)<br/>\(16(x - 1)^2 - 3(y + 2)^2 = 44 + 16 - 12 = 48\).<br/>Divide by \(48\):<br/>\(\frac{(x - 1)^2}{3} - \frac{(y + 2)^2}{16} = 1\).<br/>Here \(h = 1\), \(k = -2\), \(a^2 = 3 \implies a = \sqrt{3}\), and \(b^2 = 16 \implies b = 4\).<br/>Compute each property:<br/>- Length of transverse axis \(= 2a = 2\sqrt{3}\).<br/>- Length of each latus rectum \(= \frac{2b^2}{a} = \frac{2(16)}{\sqrt{3}} = \frac{32}{\sqrt{3}}\).<br/>- Eccentricity \(e = \sqrt{1 + \frac{16}{3}} = \sqrt{\frac{19}{3}}\).<br/>- Directrices: \(x - 1 = \pm \frac{\sqrt{3}}{\sqrt{19/3}} = \pm \frac{3}{\sqrt{19}} \implies x = 1 \pm \frac{3}{\sqrt{19}}\), which does not match \(x = \frac{\sqrt{19}}{3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The length of the transverse axis is \(2\sqrt{3}\), the length of each latus rectum is \(\frac{32}{\sqrt{3}}\), and the eccentricity is \(\sqrt{19/3}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>length of the transverse axis is \(2\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>length of each latus rectum is \(32/\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>eccentricity is \(\sqrt{19/3}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>equation of a directrix is \(x = \frac{\sqrt{19}}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYIII_Q80 - Domain and range of greatest integer reciprocal function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For the function \(f(x) = \left[\frac{1}{x}\right]\), where \([x]\) denotes the greatest integer less than or equal to \(x\), which of the following statements are true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \left[\frac{1}{x}\right]\), where \([u]\) denotes the greatest integer less than or equal to \(u\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The expression \(\frac{1}{x}\) is defined for all real numbers \(x \neq 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The domain of \(f\) is the set of all \(x \in \mathbb{R}\) for which \(\frac{1}{x}\) is real. As \(x\) varies over \(\mathbb{R} \setminus \{0\}\), \(\frac{1}{x}\) takes every nonzero real value.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>- Domain: \(x \neq 0\), so the domain is \(\mathbb{R} \setminus \{0\} = (-\infty, 0) \cup (0, \infty)\). Neither \((-\infty, \infty)\) nor \((-\infty, 0) \cup [1, \infty)\) equals this domain.<br/>- Range: For any integer \(k \in \mathbb{Z} \setminus \{0\}\), taking \(x = \frac{1}{k}\) gives \(f(x) = [k] = k\). For \(x &gt; 1\), \(0 &lt; \frac{1}{x} &lt; 1\), giving \(f(x) = 0\). Thus, the range of \(f\) is all integers \(\mathbb{Z}\), not \(\{0, -1, 1\}\) or \(\{0, 1\}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>None of the four printed statements holds for \(f(x) = \left[\frac{1}{x}\right]\). This question is flagged for review due to a discrepancy in the source paper options.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The domain is \((-\infty, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The range is \(\{0\} \cup \{-1\} \cup \{1\}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The domain is \((-\infty, 0) \cup [1, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The range is \(\{0\} \cup \{1\}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

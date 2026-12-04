@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q24 - Upper bound of a definite integral</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(I = \int_{10}^{19} \frac{\sin x}{1+x^8} \, dx\). Then,&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;মনে কর \(I = \int_{10}^{19} \frac{\sin x}{1+x^8} \, dx\) তবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \int_{10}^{19} \frac{\sin x}{1+x^8} \, dx\), with lower limit \(10\) and upper limit \(19\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For all real \(x\), \(|\sin x| \le 1\). Over the interval \([10, 19]\), \(x \ge 10 &gt; 0\), so the denominator \(1 + x^8\) is strictly positive and strictly greater than \(x^8 \ge 10^8\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the triangle inequality for definite integrals, \(\left|\int_a^b f(x)\,dx\right| \le \int_a^b |f(x)|\,dx\) for \(a &amp;lt; b\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the integral inequality:&lt;br/&gt;
+\(|I| = \left|\int_{10}^{19} \frac{\sin x}{1+x^8} \, dx\right| \le \int_{10}^{19} \frac{|\sin x|}{1+x^8} \, dx \le \int_{10}^{19} \frac{1}{1+x^8} \, dx\).&lt;br/&gt;
+Since \(1 + x^8 &amp;gt; x^8 \ge 10^8\) for all \(x \in [10, 19]\), we have \(\frac{1}{1+x^8} &amp;lt; 10^{-8}\).&lt;br/&gt;
+Integrating this constant upper bound over \([10, 19]\) gives:&lt;br/&gt;
+\(|I| &amp;lt; \int_{10}^{19} 10^{-8} \, dx = 10^{-8} \times (19 - 10) = 9 \times 10^{-8}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(9 \times 10^{-8} &amp;lt; 10 \times 10^{-8} = 10^{-7}\), we conclude that \(|I| &amp;lt; 10^{-7}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;আমাদের প্রদত্ত নির্দিষ্ট সমাকলটি হল \(I = \int_{10}^{19} \frac{\sin x}{1+x^8} \, dx\), যার নিম্নসীমা \(10\) এবং ঊর্ধ্বসীমা \(19\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;যেকোনো বাস্তব \(x\)-এর জন্য \(|\sin x| \le 1\)। \([10, 19]\) অন্তরালে \(x \ge 10 &gt; 0\), তাই হর \(1 + x^8\) ধনাত্মক এবং সর্বদা \(x^8 \ge 10^8\) অপেক্ষা বৃহত্তর।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;নির্দিষ্ট সমাকলের ত্রিভুজ অসমতা অনুযায়ী, \(a &amp;lt; b\) হলে \(\left|\int_a^b f(x)\,dx\right| \le \int_a^b |f(x)|\,dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;সমাকলের অসমতা প্রয়োগ করে পাই:&lt;br/&gt;
+\(|I| = \left|\int_{10}^{19} \frac{\sin x}{1+x^8} \, dx\right| \le \int_{10}^{19} \frac{|\sin x|}{1+x^8} \, dx \le \int_{10}^{19} \frac{1}{1+x^8} \, dx\)।&lt;br/&gt;
+যেহেতু সকল \(x \in [10, 19]\)-এর জন্য \(1 + x^8 &amp;gt; x^8 \ge 10^8\), তাই \(\frac{1}{1+x^8} &amp;lt; 10^{-8}\)।&lt;br/&gt;
+\([10, 19]\) অন্তরালে এই ঊর্ধ্বসীমাটি সমাকলন করে পাই:&lt;br/&gt;
+\(|I| &amp;lt; \int_{10}^{19} 10^{-8} \, dx = 10^{-8} \times (19 - 10) = 9 \times 10^{-8}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(9 \times 10^{-8} &amp;lt; 10 \times 10^{-8} = 10^{-7}\), তাই সিদ্ধান্তে আসা যায় যে \(|I| &amp;lt; 10^{-7}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(|I| &amp;lt; 10^{-9}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(|I| &amp;lt; 10^{-7}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(|I| &amp;lt; 10^{-5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(|I| &amp;gt; 10^{-7}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q25 - Ratio of integrals of integral and fractional parts</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(I_1 = \int_0^n [x] \, dx\) and \(I_2 = \int_0^n \{x\} \, dx\), where \([x]\) and \(\{x\}\) are integral and fractional parts of \(x\) and \(n \in \mathbb{N} - \{1\}\). Then \(I_1/I_2\) is equal to&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;মনে কর \(I_1 = \int_0^n [x] \, dx\) ও \(I_2 = \int_0^n \{x\} \, dx\), যেখানে \([x]\) ও \(\{x\}\) যথাক্রমে \(x\) - এর পূর্ণ অংশ ও \(x\) - এর ভগ্নাংশ সূচিত করে ও \(n \in \mathbb{N} - \{1\}\) সেক্ষেত্রে \(I_1/I_2\) হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(I_1 = \int_0^n [x] \, dx\) and \(I_2 = \int_0^n \{x\} \, dx\), where \([x]\) is the greatest integer function, \(\{x\} = x - [x]\) is the fractional part function, and \(n \in \mathbb{N} - \{1\}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On each unit interval \([k, k+1)\) for an integer \(k\), \([x] = k\) and \(\{x\} = x - k\). Also, \(\{x\}\) is periodic with period \(1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the additivity of definite integrals over unit intervals and the periodicity property \(\int_0^n f(x)\,dx = n \int_0^1 f(x)\,dx\) for a function with period \(1\), plus \(\sum_{k=0}^{n-1} k = \frac{n(n-1)}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Evaluating \(I_1\):&lt;br/&gt;
+\(I_1 = \sum_{k=0}^{n-1} \int_k^{k+1} k \, dx = \sum_{k=0}^{n-1} k = 0 + 1 + 2 + \dots + (n-1) = \frac{n(n-1)}{2}\).&lt;br/&gt;
+Evaluating \(I_2\):&lt;br/&gt;
+\(I_2 = n \int_0^1 \{x\} \, dx = n \int_0^1 x \, dx = n \left[\frac{x^2}{2}\right]_0^1 = \frac{n}{2}\).&lt;br/&gt;
+Taking the ratio:&lt;br/&gt;
+\(\frac{I_1}{I_2} = \frac{\frac{n(n-1)}{2}}{\frac{n}{2}} = n - 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(n \ge 2\), both \(I_1\) and \(I_2\) are positive and \(n - 1 \ge 1\). Thus, \(I_1/I_2 = n - 1\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রদত্ত আছে \(I_1 = \int_0^n [x] \, dx\) এবং \(I_2 = \int_0^n \{x\} \, dx\), যেখানে \([x]\) হল বৃহত্তম পূর্ণসংখ্যা অপেক্ষক, \(\{x\} = x - [x]\) হল ভগ্নাংশ অংশ অপেক্ষক, এবং \(n \in \mathbb{N} - \{1\}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;যেকোনো পূর্ণসংখ্যা \(k\)-এর জন্য \([k, k+1)\) একক অন্তরালে \([x] = k\) এবং \(\{x\} = x - k\)। তাছাড়া, \(\{x\}\) একটি পর্যায়বৃত্ত অপেক্ষক যার পর্যায়কাল \(1\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;একক অন্তরালগুলিতে নির্দিষ্ট সমাকলের যোগযোগ্যতা ধর্ম, \(1\) পর্যায়কালবিশিষ্ট অপেক্ষকের জন্য \(\int_0^n f(x)\,dx = n \int_0^1 f(x)\,dx\) ধর্ম এবং \(\sum_{k=0}^{n-1} k = \frac{n(n-1)}{2}\) সূত্র ব্যবহার করা হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(I_1\)-এর মান নির্ণয়:&lt;br/&gt;
+\(I_1 = \sum_{k=0}^{n-1} \int_k^{k+1} k \, dx = \sum_{k=0}^{n-1} k = 0 + 1 + 2 + \dots + (n-1) = \frac{n(n-1)}{2}\)।&lt;br/&gt;
+\(I_2\)-এর মান নির্ণয়:&lt;br/&gt;
+\(I_2 = n \int_0^1 \{x\} \, dx = n \int_0^1 x \, dx = n \left[\frac{x^2}{2}\right]_0^1 = \frac{n}{2}\)।&lt;br/&gt;
+অনুপাত নির্ণয়:&lt;br/&gt;
+\(\frac{I_1}{I_2} = \frac{\frac{n(n-1)}{2}}{\frac{n}{2}} = n - 1\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(n \ge 2\), তাই \(I_1\) এবং \(I_2\) উভয়ই ধনাত্মক এবং \(n - 1 \ge 1\)। সুতরাং, \(I_1/I_2 = n - 1\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{n-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{n}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(n\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(n-1\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q26 - Limit of a sum as definite integral</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The value of \(\lim_{n \rightarrow \infty} \left[ \frac{n}{n^2+1^2} + \frac{n}{n^2+2^2} + \dots + \frac{1}{2n} \right]\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\lim_{n \rightarrow \infty} \left[ \frac{n}{n^2+1^2} + \frac{n}{n^2+2^2} + \dots + \frac{1}{2n} \right]\) এর মান হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the limit \(L = \lim_{n \to \infty} \left[ \frac{n}{n^2+1^2} + \frac{n}{n^2+2^2} + \dots + \frac{1}{2n} \right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Note that the last term \(\frac{1}{2n}\) can be written as \(\frac{n}{n^2+n^2}\), so the sum has \(n\) terms indexed from \(r = 1\) to \(r = n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A Riemann sum of the form \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} f\left(\frac{r}{n}\right)\) equals the definite integral \(\int_0^1 f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewriting the series in summation form and factoring out \(\frac{1}{n}\):&lt;br/&gt;
+\(L = \lim_{n \to \infty} \sum_{r=1}^{n} \frac{n}{n^2 + r^2} = \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \frac{1}{1 + \left(\frac{r}{n}\right)^2}\).&lt;br/&gt;
+Converting to a definite integral with \(x = \frac{r}{n}\):&lt;br/&gt;
+\(L = \int_0^1 \frac{1}{1+x^2} \, dx = \left[\tan^{-1} x\right]_0^1 = \tan^{-1}(1) - \tan^{-1}(0) = \frac{\pi}{4} - 0 = \frac{\pi}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each term is positive and bounded between \(\frac{1}{2n}\) and \(\frac{1}{n}\), so the limit lies in \(\left[\frac{1}{2}, 1\right]\); indeed \(\frac{\pi}{4} \approx 0.785\). The value of the limit is \(\frac{\pi}{4}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;আমাদের \(L = \lim_{n \to \infty} \left[ \frac{n}{n^2+1^2} + \frac{n}{n^2+2^2} + \dots + \frac{1}{2n} \right]\) সীমাটির মান নির্ণয় করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;লক্ষ্য করুন যে শেষ পদ \(\frac{1}{2n}\)-কে \(\frac{n}{n^2+n^2}\) আকারে লেখা যায়, অর্থাৎ সমষ্টিটিতে \(r = 1\) থেকে \(r = n\) পর্যন্ত মোট \(n\) সংখ্যক পদ রয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;সমাকলের সংজ্ঞানুসারে, \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} f\left(\frac{r}{n}\right) = \int_0^1 f(x)\,dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;শ্রেণিটিকে সমষ্টি আকারে লিখে \(\frac{1}{n}\) কমন নিয়ে পাই:&lt;br/&gt;
+\(L = \lim_{n \to \infty} \sum_{r=1}^{n} \frac{n}{n^2 + r^2} = \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \frac{1}{1 + \left(\frac{r}{n}\right)^2}\)।&lt;br/&gt;
+\(x = \frac{r}{n}\) ধরে নির্দিষ্ট সমাকলে রূপান্তর করে পাই:&lt;br/&gt;
+\(L = \int_0^1 \frac{1}{1+x^2} \, dx = \left[\tan^{-1} x\right]_0^1 = \tan^{-1}(1) - \tan^{-1}(0) = \frac{\pi}{4} - 0 = \frac{\pi}{4}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;প্রতিটি পদ ধনাত্মক এবং সমষ্টির মান \(\frac{1}{2}\) ও \(1\)-এর মধ্যে অবস্থিত; \(\frac{\pi}{4} \approx 0.785\) এই সীমার মধ্যেই পড়ে। সুতরাং, সীমাটির মান \(\frac{\pi}{4}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{n\pi}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{\pi}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{\pi}{4n}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{\pi}{2n}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q27 - Comparison bound of exponential definite integral</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The value of the integral \(\int_0^1 e^{x^2} \, dx\)&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;সমকাল \(\int_0^1 e^{x^2} \, dx\) - এর মান&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;By the monotonicity property of definite integrals, if \(f(x) &amp;gt; g(x)\) on an interval \((a, b)\) with \(f(x) \ge g(x)\) on \([a, b]\) and both functions are continuous, then \(\int_a^b f(x)\,dx &amp;gt; \int_a^b g(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;For \(x \in (0, 1]\), we have \(x^2 &amp;gt; 0\). Since the exponential function \(e^t\) is strictly increasing, \(e^{x^2} &amp;gt; e^0 = 1\) for all \(x \in (0, 1]\), and \(e^{x^2} = 1\) at \(x = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Integrating over \([0, 1]\) gives:&lt;br/&gt;
+\(\int_0^1 e^{x^2} \, dx &amp;gt; \int_0^1 1 \, dx = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, the value of the integral \(\int_0^1 e^{x^2} \, dx\) is greater than \(1\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: ধারণাগত নীতি&lt;/strong&gt;&lt;br/&gt;নির্দিষ্ট সমাকলের একদিষ্টতা ধর্ম অনুযায়ী, যদি \([a, b]\) অন্তরালে \(f(x)\) ও \(g(x)\) সন্তত হয় এবং \((a, b)\) অন্তরালে \(f(x) &amp;gt; g(x)\) ও \([a, b]\)-তে \(f(x) \ge g(x)\) হয়, তবে \(\int_a^b f(x)\,dx &amp;gt; \int_a^b g(x)\,dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: মূল্যায়ন&lt;/strong&gt;&lt;br/&gt;\(x \in (0, 1]\)-এর জন্য \(x^2 &amp;gt; 0\)। যেহেতু সূচকীয় অপেক্ষক \(e^t\) একটি কঠোরভাবে বর্ধিষ্ণু অপেক্ষক, তাই সকল \(x \in (0, 1]\)-এর জন্য \(e^{x^2} &amp;gt; e^0 = 1\), এবং \(x = 0\) বিন্দুতে \(e^{x^2} = 1\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রয়োগ&lt;/strong&gt;&lt;br/&gt;\([0, 1]\) অন্তরালে সমাকলন করে পাই:&lt;br/&gt;
+\(\int_0^1 e^{x^2} \, dx &amp;gt; \int_0^1 1 \, dx = 1\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: চূড়ান্ত সিদ্ধান্ত&lt;/strong&gt;&lt;br/&gt;অতএব, \(\int_0^1 e^{x^2} \, dx\) সমাকলটির মান \(1\)-এর চেয়ে বড়।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;is less than 1&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;is greater than 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;is less than or equal to 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;lies in the closed interval \([1, e]\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q28 - Definite integral of exponential fractional part</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\(\int_0^{100} e^{x - [x]} \, dx =\)&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;সমকাল \(\int_0^{100} e^{x - [x]} \, dx =\) - এর মান&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the definite integral \(I = \int_0^{100} e^{x - [x]} \, dx\), where \([x]\) denotes the greatest integer less than or equal to \(x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The expression \(x - [x] = \{x\}\) is the fractional part of \(x\), which is periodic with fundamental period \(1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a function \(f(x)\) with period \(T\), \(\int_0^{nT} f(x)\,dx = n \int_0^T f(x)\,dx\) for any positive integer \(n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(e^{x - [x]} = e^{\{x\}}\) has period \(T = 1\) and the upper limit is \(100 = 100 \times 1\):&lt;br/&gt;
+\(I = 100 \int_0^1 e^{x - [x]} \, dx\).&lt;br/&gt;
+On the interval \([0, 1)\), \([x] = 0\), so \(e^{x - [x]} = e^x\).&lt;br/&gt;
+Thus:&lt;br/&gt;
+\(I = 100 \int_0^1 e^x \, dx = 100 \left[e^x\right]_0^1 = 100(e^1 - e^0) = 100(e - 1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(e^x \in [1, e)\) on \([0, 1)\), the average value over each unit interval is \(e - 1 &amp;gt; 0\), and over \(100\) unit intervals the integral is \(100(e - 1)\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;আমাদের \(I = \int_0^{100} e^{x - [x]} \, dx\) নির্দিষ্ট সমাকলটির মান নির্ণয় করতে হবে, যেখানে \([x]\) হল \(x\)-এর পূর্ণ অংশ।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(x - [x] = \{x\}\) হল \(x\)-এর ভগ্নাংশ অংশ, যা \(1\) পর্যায়কালবিশিষ্ট একটি পর্যায়বৃত্ত অপেক্ষক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;যদি \(f(x)\) অপেক্ষকের পর্যায়কাল \(T\) হয়, তবে যেকোনো ধনাত্মক পূর্ণসংখ্যা \(n\)-এর জন্য \(\int_0^{nT} f(x)\,dx = n \int_0^T f(x)\,dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;যেহেতু \(e^{x - [x]} = e^{\{x\}}\)-এর পর্যায়কাল \(T = 1\) এবং ঊর্ধ্বসীমা \(100 = 100 \times 1\):&lt;br/&gt;
+\(I = 100 \int_0^1 e^{x - [x]} \, dx\)।&lt;br/&gt;
+\([0, 1)\) অন্তরালে \([x] = 0\), তাই \(e^{x - [x]} = e^x\)।&lt;br/&gt;
+সুতরাং:&lt;br/&gt;
+\(I = 100 \int_0^1 e^x \, dx = 100 \left[e^x\right]_0^1 = 100(e^1 - e^0) = 100(e - 1)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\([0, 1)\) অন্তরালে \(e^x\)-এর মান \([1, e)\)-এর মধ্যে থাকায় প্রতিটি একক অন্তরালে সমাকলের মান \(e - 1\), এবং \(100\)টি একক অন্তরালে মোট মান \(100(e - 1)\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{e^{100} - 1}{100}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{e^{100} - 1}{e - 1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(100(e - 1)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{e - 1}{100}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q29 - General solution of separable differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Solution of \((x + y)^2 \frac{dy}{dx} = a^2\) ('\(a\)' being a constant) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\((x + y)^2 \frac{dy}{dx} = a^2\) (\(a\) একটি ধ্রুবক) - এর সমাধান&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((x + y)^2 \frac{dy}{dx} = a^2\), where \(a\) is a constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Assume \(a \neq 0\) and introduce the substitution \(z = x + y\) to reduce the equation to variable-separable form.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Differentiating \(z = x + y\) with respect to \(x\) gives \(\frac{dz}{dx} = 1 + \frac{dy}{dx}\), and \(\int \frac{1}{z^2 + a^2} \, dz = \frac{1}{a} \tan^{-1}\left(\frac{z}{a}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(\frac{dy}{dx} = \frac{dz}{dx} - 1\) into the differential equation:&lt;br/&gt;
+\(z^2 \left(\frac{dz}{dx} - 1\right) = a^2 \implies \frac{dz}{dx} - 1 = \frac{a^2}{z^2} \implies \frac{dz}{dx} = \frac{z^2 + a^2}{z^2}\).&lt;br/&gt;
+Separating the variables and integrating:&lt;br/&gt;
+\(\int \frac{z^2}{z^2 + a^2} \, dz = \int dx\).&lt;br/&gt;
+Rewriting \(\frac{z^2}{z^2 + a^2} = 1 - \frac{a^2}{z^2 + a^2}\):&lt;br/&gt;
+\(\int \left(1 - \frac{a^2}{z^2 + a^2}\right) dz = x + c_1 \implies z - a \tan^{-1}\left(\frac{z}{a}\right) = x + c_1\).&lt;br/&gt;
+Substituting back \(z = x + y\):&lt;br/&gt;
+\(x + y - a \tan^{-1}\left(\frac{x+y}{a}\right) = x + c_1 \implies y - c_1 = a \tan^{-1}\left(\frac{x+y}{a}\right)\).&lt;br/&gt;
+Taking \(c = -c_1\) as an arbitrary constant:&lt;br/&gt;
+\(\frac{y + c}{a} = \tan^{-1}\left(\frac{x+y}{a}\right) \implies \frac{x + y}{a} = \tan \frac{y + c}{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(\frac{x+y}{a} = \tan\frac{y+c}{a}\) with respect to \(x\) gives \(\frac{1 + y'}{a} = \frac{y'}{a}\sec^2\frac{y+c}{a} = \frac{y'}{a}\left(1 + \frac{(x+y)^2}{a^2}\right)\), which simplifies to \((x+y)^2 y' = a^2\). Thus, the solution is \(\frac{(x + y)}{a} = \tan \frac{y + c}{a}\), where \(c\) is an arbitrary constant.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রদত্ত প্রথম ক্রমের অবকল সমীকরণটি হল \((x + y)^2 \frac{dy}{dx} = a^2\), যেখানে \(a\) একটি ধ্রুবক।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;\(a \neq 0\) ধরে সমীকরণটিকে চল-পৃথকীকরণযোগ্য আকারে আনার জন্য \(z = x + y\) প্রতিস্থাপন করি।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(z = x + y\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই \(\frac{dz}{dx} = 1 + \frac{dy}{dx}\), এবং আদর্শ সমাকল \(\int \frac{1}{z^2 + a^2} \, dz = \frac{1}{a} \tan^{-1}\left(\frac{z}{a}\right)\) ব্যবহার করি।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;অবকল সমীকরণটিতে \(\frac{dy}{dx} = \frac{dz}{dx} - 1\) বসিয়ে পাই:&lt;br/&gt;
+\(z^2 \left(\frac{dz}{dx} - 1\right) = a^2 \implies \frac{dz}{dx} - 1 = \frac{a^2}{z^2} \implies \frac{dz}{dx} = \frac{z^2 + a^2}{z^2}\)।&lt;br/&gt;
+চল পৃথক করে সমাকলন করি:&lt;br/&gt;
+\(\int \frac{z^2}{z^2 + a^2} \, dz = \int dx\)।&lt;br/&gt;
+\(\frac{z^2}{z^2 + a^2} = 1 - \frac{a^2}{z^2 + a^2}\) আকারে লিখে:&lt;br/&gt;
+\(\int \left(1 - \frac{a^2}{z^2 + a^2}\right) dz = x + c_1 \implies z - a \tan^{-1}\left(\frac{z}{a}\right) = x + c_1\)।&lt;br/&gt;
+\(z = x + y\) বসিয়ে পাই:&lt;br/&gt;
+\(x + y - a \tan^{-1}\left(\frac{x+y}{a}\right) = x + c_1 \implies y - c_1 = a \tan^{-1}\left(\frac{x+y}{a}\right)\)।&lt;br/&gt;
+\(c = -c_1\) একটি যদৃচ্ছ ধ্রুবক ধরলে:&lt;br/&gt;
+\(\frac{y + c}{a} = \tan^{-1}\left(\frac{x+y}{a}\right) \implies \frac{x + y}{a} = \tan \frac{y + c}{a}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(\frac{x+y}{a} = \tan\frac{y+c}{a}\)-কে \(x\)-এর সাপেক্ষে অবকলন করলে প্রদত্ত অবকল সমীকরণ \((x+y)^2 \frac{dy}{dx} = a^2\) ফিরে পাওয়া যায়। সুতরাং, নির্ণেয় সমাধান হল \(\frac{(x + y)}{a} = \tan \frac{y + c}{a}\), যেখানে \(c\) একটি যদৃচ্ছ ধ্রুবক।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{(x + y)}{a} = \tan \frac{y + c}{a}\), \(c\) is an arbitrary constant&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(xy = a \tan cx\), \(c\) is an arbitrary constant&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{x}{a} = \tan \frac{y}{c}\), \(c\) is an arbitrary constant&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(xy = \tan (x + c)\), \(c\) is an arbitrary constant&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q30 - Integrating factor of linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The integrating factor of the first order differential equation \(x^2(x^2 - 1) \frac{dy}{dx} + x(x^2 + 1)y = x^2 - 1\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;প্রথম ধাতের অবকল সমীকরণ \(x^2(x^2 - 1) \frac{dy}{dx} + x(x^2 + 1)y = x^2 - 1\) - এর অবকল গুণাঙ্ক হল&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order linear differential equation \(x^2(x^2 - 1) \frac{dy}{dx} + x(x^2 + 1)y = x^2 - 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Assume \(x \neq 0\) and \(x \neq \pm 1\) so that we can divide through by \(x^2(x^2 - 1)\) to obtain the standard linear form.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{I.F.} = e^{\int P(x)\,dx}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing both sides by \(x^2(x^2 - 1)\):&lt;br/&gt;
+\(\frac{dy}{dx} + \frac{x^2 + 1}{x(x^2 - 1)} y = \frac{1}{x^2}\).&lt;br/&gt;
+Here, \(P(x) = \frac{x^2 + 1}{x(x^2 - 1)}\). Decomposing \(P(x)\) into simpler fractions:&lt;br/&gt;
+\(P(x) = \frac{2x^2 - (x^2 - 1)}{x(x^2 - 1)} = \frac{2x}{x^2 - 1} - \frac{1}{x}\).&lt;br/&gt;
+Integrating \(P(x)\) with respect to \(x\):&lt;br/&gt;
+\(\int P(x) \, dx = \int \left(\frac{2x}{x^2 - 1} - \frac{1}{x}\right) dx = \ln|x^2 - 1| - \ln|x| = \ln\left|\frac{x^2 - 1}{x}\right| = \ln\left|x - \frac{1}{x}\right|\).&lt;br/&gt;
+Therefore, the integrating factor is:&lt;br/&gt;
+\(\text{I.F.} = e^{\ln\left|x - \frac{1}{x}\right|} = x - \frac{1}{x}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Multiplying \(\frac{dy}{dx} + \frac{x^2+1}{x(x^2-1)}y\) by \(\left(x - \frac{1}{x}\right) = \frac{x^2-1}{x}\) gives \(\frac{x^2-1}{x}\frac{dy}{dx} + \frac{x^2+1}{x^2}y = \frac{d}{dx}\left[\left(x - \frac{1}{x}\right)y\right]\), confirming that the integrating factor is \(x - \frac{1}{x}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রদত্ত প্রথম ক্রমের রৈখিক অবকল সমীকরণটি হল \(x^2(x^2 - 1) \frac{dy}{dx} + x(x^2 + 1)y = x^2 - 1\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সমীকরণটিকে আদর্শ রৈখিক আকারে আনার জন্য \(x \neq 0\) এবং \(x \neq \pm 1\) ধরে উভয় পক্ষকে \(x^2(x^2 - 1)\) দিয়ে ভাগ করি।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(\frac{dy}{dx} + P(x)y = Q(x)\) আকারের রৈখিক অবকল সমীকরণের অবকল গুণাঙ্ক (I.F.) হল \(e^{\int P(x)\,dx}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;উভয় পক্ষকে \(x^2(x^2 - 1)\) দিয়ে ভাগ করে পাই:&lt;br/&gt;
+\(\frac{dy}{dx} + \frac{x^2 + 1}{x(x^2 - 1)} y = \frac{1}{x^2}\)।&lt;br/&gt;
+এখানে \(P(x) = \frac{x^2 + 1}{x(x^2 - 1)}\)। \(P(x)\)-কে আংশিক ভগ্নাংশে বিশ্লেষণ করে পাই:&lt;br/&gt;
+\(P(x) = \frac{2x^2 - (x^2 - 1)}{x(x^2 - 1)} = \frac{2x}{x^2 - 1} - \frac{1}{x}\)।&lt;br/&gt;
+\(x\)-এর সাপেক্ষে \(P(x)\)-কে সমাকলন করে পাই:&lt;br/&gt;
+\(\int P(x) \, dx = \int \left(\frac{2x}{x^2 - 1} - \frac{1}{x}\right) dx = \ln|x^2 - 1| - \ln|x| = \ln\left|\frac{x^2 - 1}{x}\right| = \ln\left|x - \frac{1}{x}\right|\)।&lt;br/&gt;
+অতএব, অবকল গুণাঙ্ক হল:&lt;br/&gt;
+\(\text{I.F.} = e^{\ln\left|x - \frac{1}{x}\right|} = x - \frac{1}{x}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(\frac{dy}{dx} + \frac{x^2+1}{x(x^2-1)}y\)-কে \(\left(x - \frac{1}{x}\right)\) দ্বারা গুণ করলে \(\frac{d}{dx}\left[\left(x - \frac{1}{x}\right)y\right]\) পাওয়া যায়। সুতরাং, নির্ণেয় অবকল গুণাঙ্ক হল \(x - \frac{1}{x}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(e^x\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(x - \frac{1}{x}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(x + \frac{1}{x}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{1}{x^2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q31 - Common ratio of a positive geometric progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a G.P. series consisting of positive terms, each term is equal to the sum of next two terms. Then the common ratio of this G.P. series is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;ধনাত্মক পদবিশিষ্ট একটি গুণোত্তর প্রগতি এরূপ যে তার প্রতিটি পদ পরবর্তী দু'টি পদের সমষ্টির সমান। গুণোত্তর প্রগতিটির সাধারণ অনুপাত হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a geometric progression (G.P.) of positive terms where each term equals the sum of the next two consecutive terms.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the first term be \(a &amp;gt; 0\) and the common ratio be \(r\). Since all terms are positive, we must have \(r &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The \(k\)-th term of a G.P. is \(t_k = ar^{k-1}\), and the roots of the quadratic equation \(r^2 + r - 1 = 0\) are given by the quadratic formula.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;By the given condition, for any \(k \ge 1\):&lt;br/&gt;
+\(t_k = t_{k+1} + t_{k+2} \implies ar^{k-1} = ar^k + ar^{k+1}\).&lt;br/&gt;
+Dividing both sides by \(ar^{k-1} &amp;gt; 0\):&lt;br/&gt;
+\(1 = r + r^2 \implies r^2 + r - 1 = 0\).&lt;br/&gt;
+Solving for \(r\):&lt;br/&gt;
+\(r = \frac{-1 \pm \sqrt{1^2 - 4(1)(-1)}}{2} = \frac{-1 \pm \sqrt{5}}{2}\).&lt;br/&gt;
+Since \(r &amp;gt; 0\), we discard the negative root \(\frac{-1 - \sqrt{5}}{2}\) and keep \(r = \frac{\sqrt{5} - 1}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(r = \frac{\sqrt{5}-1}{2} \approx 0.618 &amp;gt; 0\), we have \(r + r^2 = 1\), so every term is indeed positive and equals the sum of the next two terms. The common ratio is \(\frac{\sqrt{5}-1}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;ধনাত্মক পদবিশিষ্ট একটি গুণোত্তর প্রগতি (G.P.)-তে প্রতিটি পদ তার পরবর্তী দুটি পদের সমষ্টির সমান।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;ধরি প্রথম পদ \(a &amp;gt; 0\) এবং সাধারণ অনুপাত \(r\)। যেহেতু প্রগতির সব পদ ধনাত্মক, তাই \(r &amp;gt; 0\) হতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;গুণোত্তর প্রগতির \(k\)-তম পদ \(t_k = ar^{k-1}\) এবং দ্বিঘাত সমীকরণ \(r^2 + r - 1 = 0\)-এর বীজ দ্বিঘাত সূত্রের সাহায্যে নির্ণয় করা যায়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;প্রদত্ত শর্তানুযায়ী, যেকোনো \(k \ge 1\)-এর জন্য:&lt;br/&gt;
+\(t_k = t_{k+1} + t_{k+2} \implies ar^{k-1} = ar^k + ar^{k+1}\)।&lt;br/&gt;
+উভয় পক্ষকে \(ar^{k-1} &amp;gt; 0\) দিয়ে ভাগ করে পাই:&lt;br/&gt;
+\(1 = r + r^2 \implies r^2 + r - 1 = 0\)।&lt;br/&gt;
+\(r\)-এর জন্য সমাধান করে পাই:&lt;br/&gt;
+\(r = \frac{-1 \pm \sqrt{1^2 - 4(1)(-1)}}{2} = \frac{-1 \pm \sqrt{5}}{2}\)।&lt;br/&gt;
+যেহেতু \(r &amp;gt; 0\), তাই ঋণাত্মক মান \(\frac{-1 - \sqrt{5}}{2}\) বর্জন করে পাই \(r = \frac{\sqrt{5} - 1}{2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(r = \frac{\sqrt{5}-1}{2} \approx 0.618 &amp;gt; 0\) হলে \(r + r^2 = 1\) সিদ্ধ হয় এবং প্রতিটি পদ ধনাত্মক থাকে। সুতরাং, সাধারণ অনুপাতটি হল \(\frac{\sqrt{5}-1}{2}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\sqrt{5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{\sqrt{5}-1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{\sqrt{5}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{\sqrt{5}+1}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q32 - Solving logarithmic equation using change of base</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \((\log_5 x)(\log_x 3x)(\log_{3x} y) = \log_x x^3\), then \(y\) equals&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;যদি \((\log_5 x)(\log_x 3x)(\log_{3x} y) = \log_x x^3\) হয়, তবে \(y\) হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the logarithmic equation \((\log_5 x)(\log_x 3x)(\log_{3x} y) = \log_x x^3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the logarithms and their bases to be well-defined, we require \(x &amp;gt; 0, x \neq 1, 3x \neq 1\), and \(y &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the change-of-base formula, \(\log_a b = \frac{\ln b}{\ln a}\) (for \(a &amp;gt; 0, a \neq 1, b &amp;gt; 0\)), and \(\log_x x^3 = 3 \log_x x = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the change-of-base formula to the left-hand side:&lt;br/&gt;
+\(\left(\frac{\ln x}{\ln 5}\right) \left(\frac{\ln 3x}{\ln x}\right) \left(\frac{\ln y}{\ln 3x}\right) = 3\).&lt;br/&gt;
+Cancelling \(\ln x\) and \(\ln 3x\) (both nonzero under the domain conditions):&lt;br/&gt;
+\(\frac{\ln y}{\ln 5} = 3 \implies \log_5 y = 3\).&lt;br/&gt;
+Converting from logarithmic to exponential form:&lt;br/&gt;
+\(y = 5^3 = 125\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(y = 125 &amp;gt; 0\), it is valid in the domain of \(\log_{3x} y\). Thus, \(y = 125\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রদত্ত লগারিদমিক সমীকরণটি হল \((\log_5 x)(\log_x 3x)(\log_{3x} y) = \log_x x^3\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;লগারিদম ও তাদের নিধান সংজ্ঞায়িত হওয়ার জন্য \(x &amp;gt; 0, x \neq 1, 3x \neq 1\) এবং \(y &amp;gt; 0\) হতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;নিধান পরিবর্তনের সূত্র অনুযায়ী \(\log_a b = \frac{\ln b}{\ln a}\) (যেখানে \(a &amp;gt; 0, a \neq 1, b &amp;gt; 0\)) এবং \(\log_x x^3 = 3 \log_x x = 3\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;বামপক্ষে নিধান পরিবর্তনের সূত্র প্রয়োগ করে পাই:&lt;br/&gt;
+\(\left(\frac{\ln x}{\ln 5}\right) \left(\frac{\ln 3x}{\ln x}\right) \left(\frac{\ln y}{\ln 3x}\right) = 3\)।&lt;br/&gt;
+\(\ln x\) ও \(\ln 3x\) লব ও হর থেকে অপসারণ করে পাই:&lt;br/&gt;
+\(\frac{\ln y}{\ln 5} = 3 \implies \log_5 y = 3\)।&lt;br/&gt;
+সূচকীয় আকারে প্রকাশ করে পাই:&lt;br/&gt;
+\(y = 5^3 = 125\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(y = 125 &amp;gt; 0\), তাই এটি প্রদত্ত সমীকরণের ক্ষেত্রে বৈধ। সুতরাং, \(y\)-এর মান \(125\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;125&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;25&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;5/3&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;243&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:logarithms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q33 - Simplification of complex exponential expression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The expression \(\frac{(1+i)^n}{(1-i)^{n-2}}\) equals&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\(\frac{(1+i)^n}{(1-i)^{n-2}}\) রাশিটি হল&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to simplify the complex expression \(E = \frac{(1+i)^n}{(1-i)^{n-2}}\), where \(i = \sqrt{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard algebraic properties of complex numbers and the identity \(i^2 = -1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Rationalizing the quotient \(\frac{1+i}{1-i}\) gives \(\frac{(1+i)^2}{1^2 - i^2} = \frac{1 + 2i + i^2}{1 + 1} = \frac{2i}{2} = i\), and \((1+i)^2 = 2i\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Splitting the numerator \((1+i)^n = (1+i)^{n-2} (1+i)^2\):&lt;br/&gt;
+\(E = \left(\frac{1+i}{1-i}\right)^{n-2} (1+i)^2 = i^{n-2} \cdot (2i) = 2 i^{n-1}\).&lt;br/&gt;
+Rewriting \(i^{n-1}\) using \(i^{-2} = -1\):&lt;br/&gt;
+\(2 i^{n-1} = 2 i^{n+1} \cdot i^{-2} = -2 i^{n+1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing for \(n = 2\): \(\frac{(1+i)^2}{(1-i)^0} = 2i\), and \(-2 i^{2+1} = -2 i^3 = -2(-i) = 2i\), which matches. Therefore, the expression equals \(-2i^{n+1}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;আমাদের \(E = \frac{(1+i)^n}{(1-i)^{n-2}}\) জটিল রাশিটির সরলীকৃত মান নির্ণয় করতে হবে, যেখানে \(i = \sqrt{-1}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;জটিল সংখ্যার সাধারণ বীজগাণিতিক ধর্ম এবং \(i^2 = -1\) অভেদটি ব্যবহার করা হয়েছে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(\frac{1+i}{1-i}\)-এর হর করণী নিরসন করে পাই \(\frac{(1+i)^2}{1^2 - i^2} = \frac{1 + 2i + i^2}{1 + 1} = \frac{2i}{2} = i\), এবং \((1+i)^2 = 2i\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;লব \((1+i)^n\)-কে \((1+i)^{n-2} (1+i)^2\) আকারে ভেঙে পাই:&lt;br/&gt;
+\(E = \left(\frac{1+i}{1-i}\right)^{n-2} (1+i)^2 = i^{n-2} \cdot (2i) = 2 i^{n-1}\)।&lt;br/&gt;
+\(i^{-2} = -1\) ব্যবহার করে \(i^{n-1}\)-কে পুনরায় লিখে পাই:&lt;br/&gt;
+\(2 i^{n-1} = 2 i^{n+1} \cdot i^{-2} = -2 i^{n+1}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(n = 2\) বসিয়ে পরীক্ষা করলে পাই \(\frac{(1+i)^2}{(1-i)^0} = 2i\), এবং \(-2 i^{2+1} = -2 i^3 = 2i\), যা মিলে যায়। অতএব, রাশিটির মান \(-2i^{n+1}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(-i^{n+1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(i^{n-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(-2i^{n+1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q34 - Locus of complex number for purely imaginary quotient</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z = x + iy\), where \(x\) and \(y\) are real. The points \((x, y)\) in the X-Y plane for which \(\frac{z+i}{z-i}\) is purely imaginary lie on&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;মনে কর \(z = x + iy\) যেখানে \(x\) ও \(y\) বাস্তব রাশি। X-Y তলে \((x, y)\) বিন্দুগুলির জন্য \(\frac{z+i}{z-i}\) পুরোপুরি কাল্পনিক রাশি হলে, বিন্দুগুলি থাকবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(z = x + iy\) with \(x, y \in \mathbb{R}\), and the complex expression \(w = \frac{z+i}{z-i}\) is purely imaginary (with \(z \neq i\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A nonzero complex number \(w\) is purely imaginary if and only if its real part is zero: \(\operatorname{Re}(w) = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Rationalizing the denominator by multiplying numerator and denominator by the complex conjugate of \(z - i = x + i(y - 1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(z = x + iy\):&lt;br/&gt;
+\(w = \frac{x + i(y+1)}{x + i(y-1)} = \frac{[x + i(y+1)][x - i(y-1)]}{x^2 + (y-1)^2}\).&lt;br/&gt;
+Expanding the real part of the numerator:&lt;br/&gt;
+\(\operatorname{Re}(w) = \frac{x^2 + (y+1)(y-1)}{x^2 + (y-1)^2} = \frac{x^2 + y^2 - 1}{x^2 + (y-1)^2}\).&lt;br/&gt;
+Setting \(\operatorname{Re}(w) = 0\) (with \((x, y) \neq (0, 1)\)):&lt;br/&gt;
+\(x^2 + y^2 - 1 = 0 \implies x^2 + y^2 = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The equation \(x^2 + y^2 = 1\) represents a circle centered at the origin \((0, 0)\) with radius \(1\). Thus, the points \((x, y)\) lie on a circle.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রদত্ত আছে \(z = x + iy\) যেখানে \(x, y \in \mathbb{R}\), এবং \(w = \frac{z+i}{z-i}\) জটিল রাশিটি সম্পূর্ণ কাল্পনিক (যেখানে \(z \neq i\))।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;একটি অশূন্য জটিল সংখ্যা \(w\) সম্পূর্ণ কাল্পনিক হবে যদি এবং কেবল যদি এর বাস্তব অংশ শূন্য হয়, অর্থাৎ \(\operatorname{Re}(w) = 0\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;লব ও হরকে \(z - i = x + i(y - 1)\)-এর অনুবন্ধী জটিল সংখ্যা দ্বারা গুণ করে হরকে বাস্তব রাশিতে পরিণত করি।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(z = x + iy\) বসিয়ে পাই:&lt;br/&gt;
+\(w = \frac{x + i(y+1)}{x + i(y-1)} = \frac{[x + i(y+1)][x - i(y-1)]}{x^2 + (y-1)^2}\)।&lt;br/&gt;
+লবের বাস্তব অংশ বিস্তৃত করে পাই:&lt;br/&gt;
+\(\operatorname{Re}(w) = \frac{x^2 + (y+1)(y-1)}{x^2 + (y-1)^2} = \frac{x^2 + y^2 - 1}{x^2 + (y-1)^2}\)।&lt;br/&gt;
+\(\operatorname{Re}(w) = 0\) বসিয়ে পাই (যেখানে \((x, y) \neq (0, 1)\)):&lt;br/&gt;
+\(x^2 + y^2 - 1 = 0 \implies x^2 + y^2 = 1\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;\(x^2 + y^2 = 1\) সমীকরণটি \((0, 0)\) কেন্দ্র ও \(1\) ব্যাসার্ধবিশিষ্ট একটি বৃত্তকে নির্দেশ করে। সুতরাং, বিন্দুগুলি একটি বৃত্তে থাকবে।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;a straight line&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;an ellipse&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;a hyperbola&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;a circle&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q35 - Nature of roots of quadratic with odd integer coefficients</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(p, q\) are odd integers, then the roots of the equation \(2px^2 + (2p + q)x + q = 0\) are&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;যদি \(p, q\) অযুগ্ম পূর্ণসংখ্যা হয়, তবে \(2px^2 + (2p + q)x + q = 0\) সমীকরণের বীজগুলি হবে&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the quadratic equation \(2px^2 + (2p + q)x + q = 0\), where \(p\) and \(q\) are odd integers (so in particular \(p \neq 0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a quadratic equation \(ax^2 + bx + c = 0\) with rational coefficients (\(a \neq 0\)), the roots are rational if and only if the discriminant \(D = b^2 - 4ac\) is the square of a rational number.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Discriminant \(D = b^2 - 4ac\), with \(a = 2p\), \(b = 2p + q\), and \(c = q\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Computing the discriminant:&lt;br/&gt;
+\(D = (2p + q)^2 - 4(2p)(q) = 4p^2 + 4pq + q^2 - 8pq = 4p^2 - 4pq + q^2 = (2p - q)^2\).&lt;br/&gt;
+Since \(p\) and \(q\) are integers, \(2p - q\) is an integer, so \(D = (2p - q)^2\) is a perfect square.&lt;br/&gt;
+Explicitly factoring the quadratic gives \((2px + q)(x + 1) = 0\), whose roots are \(x = -1\) and \(x = -\frac{q}{2p}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(p, q\) are odd integers, \(2p \neq 0\), so both \(-1\) and \(-\frac{q}{2p}\) are rational numbers. (Moreover, if \(2p = q\) were possible, they would be equal, but \(2p\) is even while \(q\) is odd, so the roots are always distinct and rational.) Therefore, the roots are rational.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;প্রদত্ত দ্বিঘাত সমীকরণটি হল \(2px^2 + (2p + q)x + q = 0\), যেখানে \(p\) ও \(q\) অযুগ্ম পূর্ণসংখ্যা (সুতরাং \(p \neq 0\))।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;মূলদ সহগবিশিষ্ট \(ax^2 + bx + c = 0\) (\(a \neq 0\)) দ্বিঘাত সমীকরণের বীজগুলি মূলদ হবে যদি এবং কেবল যদি নিরূপক \(D = b^2 - 4ac\) একটি পূর্ণবর্গ মূলদ সংখ্যা হয়।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;নিরূপক \(D = b^2 - 4ac\), যেখানে \(a = 2p\), \(b = 2p + q\) এবং \(c = q\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;নিরূপক নির্ণয় করে পাই:&lt;br/&gt;
+\(D = (2p + q)^2 - 4(2p)(q) = 4p^2 + 4pq + q^2 - 8pq = 4p^2 - 4pq + q^2 = (2p - q)^2\)।&lt;br/&gt;
+যেহেতু \(p\) ও \(q\) পূর্ণসংখ্যা, তাই \(2p - q\) একটি পূর্ণসংখ্যা এবং \(D = (2p - q)^2\) একটি পূর্ণবর্গ রাশি।&lt;br/&gt;
+সমীকরণটিকে উৎপাদকে বিশ্লেষণ করলে পাই \((2px + q)(x + 1) = 0\), যার বীজগুলি হল \(x = -1\) এবং \(x = -\frac{q}{2p}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;যেহেতু \(p, q\) অযুগ্ম পূর্ণসংখ্যা, তাই \(2p \neq 0\) এবং \(2p \neq q\)। ফলে \(-1\) ও \(-\frac{q}{2p}\) দুটিই অসমান মূলদ সংখ্যা। অতএব, সমীকরণের বীজগুলি মূলদ।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;rational&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;irrational&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;non-real&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;equal&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q36 - Counting words formed from consonants and vowels</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Out of 7 consonants and 4 vowels, words are formed each having 3 consonants and 2 vowels. The number of such words that can be formed is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;7 টি ব্যঞ্জনবর্ণ ও 4 টি স্বরবর্ণ থেকে এমন সমস্ত শব্দ গঠন করা হবে যার প্রতিটিতে 3 টি ব্যঞ্জনবর্ণ ও 2 টি স্বরবর্ণ থাকবে। এভাবে প্রণীত শব্দসংখ্যা হল&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(7\) distinct consonants and \(4\) distinct vowels. Each word must consist of \(3\) consonants and \(2\) vowels (total \(5\) letters).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All \(7\) consonants and \(4\) vowels are distinct, and any arrangement of the \(5\) chosen letters counts as a distinct word.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of ways to choose \(r\) items from \(n\) distinct items is \(\binom{n}{r} = \frac{n!}{r!(n-r)!}\), and the number of permutations of \(k\) distinct items is \(k!\). By the fundamental principle of counting, we multiply the number of choices and arrangements.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Number of ways to select \(3\) consonants out of \(7\):&lt;br/&gt;
+\(\binom{7}{3} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35\).&lt;br/&gt;
+Number of ways to select \(2\) vowels out of \(4\):&lt;br/&gt;
+\(\binom{4}{2} = \frac{4 \times 3}{2 \times 1} = 6\).&lt;br/&gt;
+Number of ways to arrange the \(3 + 2 = 5\) selected distinct letters:&lt;br/&gt;
+\(5! = 5 \times 4 \times 3 \times 2 \times 1 = 120\).&lt;br/&gt;
+Total number of words formed:&lt;br/&gt;
+\(35 \times 6 \times 120 = 210 \times 120 = 25200\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Check arithmetic: \(35 \times 6 = 210\), and \(210 \times 120 = 25200\). Thus, the number of words that can be formed is \(25200\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি&lt;/strong&gt;&lt;br/&gt;আমাদের কাছে \(7\)টি ভিন্ন ব্যঞ্জনবর্ণ এবং \(4\)টি ভিন্ন স্বরবর্ণ রয়েছে। প্রতিটি শব্দে \(3\)টি ব্যঞ্জনবর্ণ এবং \(2\)টি স্বরবর্ণ (মোট \(5\)টি বর্ণ) থাকতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ২: অনুমান ও চিহ্ন প্রথা&lt;/strong&gt;&lt;br/&gt;সবকটি \(7\)টি ব্যঞ্জনবর্ণ ও \(4\)টি স্বরবর্ণ পরস্পর ভিন্ন এবং নির্বাচিত \(5\)টি বর্ণের যেকোনো বিন্যাসকে একটি পৃথক শব্দ হিসেবে গণ্য করা হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি&lt;/strong&gt;&lt;br/&gt;\(n\)টি ভিন্ন বস্তু থেকে \(r\)টি বস্তু নির্বাচনের উপায় সংখ্যা \(\binom{n}{r} = \frac{n!}{r!(n-r)!}\) এবং \(k\)টি ভিন্ন বস্তুর বিন্যাস সংখ্যা \(k!\)। গণনার মৌলিক নীতি অনুযায়ী নির্বাচন ও বিন্যাসের সংখ্যা গুণ করতে হবে।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৪: ধাপে ধাপে সমাধান&lt;/strong&gt;&lt;br/&gt;\(7\)টি থেকে \(3\)টি ব্যঞ্জনবর্ণ নির্বাচনের উপায়:&lt;br/&gt;
+\(\binom{7}{3} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35\)।&lt;br/&gt;
+\(4\)টি থেকে \(2\)টি স্বরবর্ণ নির্বাচনের উপায়:&lt;br/&gt;
+\(\binom{4}{2} = \frac{4 \times 3}{2 \times 1} = 6\)।&lt;br/&gt;
+নির্বাচিত \(3 + 2 = 5\)টি ভিন্ন বর্ণকে সাজানোর উপায়:&lt;br/&gt;
+\(5! = 5 \times 4 \times 3 \times 2 \times 1 = 120\)।&lt;br/&gt;
+মোট গঠিত শব্দের সংখ্যা:&lt;br/&gt;
+\(35 \times 6 \times 120 = 210 \times 120 = 25200\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর&lt;/strong&gt;&lt;br/&gt;হিসাব যাচাই: \(35 \times 6 = 210\), এবং \(210 \times 120 = 25200\)। সুতরাং, মোট \(25200\)টি শব্দ গঠন করা যাবে।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;210&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;25200&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;2520&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;302400&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+</quiz>

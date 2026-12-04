@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q01 - Probability of owning car or house only</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a certain town, \(60\%\) of the families own a car, \(30\%\) own a house and \(20\%\) own both a car and a house. If a family is randomly chosen, what is the probability that this family owns a car or a house but not both?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Percentage of families owning a car \(= 60\%\). Percentage of families owning a house \(= 30\%\). Percentage of families owning both a car and a house \(= 20\%\). One family is chosen uniformly at random.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(C\) denote the event that the randomly chosen family owns a car, and let \(H\) denote the event that the family owns a house. Probabilities are expressed as decimals in \([0, 1]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two events \(C\) and \(H\), the probability of their symmetric difference (owning a car or a house, but not both) is given by:<br/>\(P((C \cup H) \setminus (C \cap H)) = P(C) + P(H) - 2P(C \cap H)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the given percentages:<br/>\(P(C) = 0.6\), \(P(H) = 0.3\), and \(P(C \cap H) = 0.2\).<br/>Substitute these values into the formula:<br/>\(P(\text{car or house, not both}) = 0.6 + 0.3 - 2(0.2) = 0.9 - 0.4 = 0.5\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, owning only a car has probability \(0.6 - 0.2 = 0.4\), and owning only a house has probability \(0.3 - 0.2 = 0.1\). Their sum is \(0.4 + 0.1 = 0.5\), which lies in \([0, 1]\). Thus, the required probability is \(0.5\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q02 - Permutations of COCHIN before itself</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The letters of the word COCHIN are permuted and all the permutations are arranged in alphabetical order as in English dictionary. The number of words that appear before the word COCHIN is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The given word is COCHIN, which consists of \(6\) letters: C, O, C, H, I, N. All distinct permutations of these letters are arranged in alphabetical (dictionary) order.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In dictionary order, words are compared letter by letter from left to right according to the standard English alphabet. Identical letters (the two C's) are indistinguishable.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of distinct permutations of \(n\) objects where all \(n\) objects are distinct is \(n!\). If \(r\) objects are identical, the number of permutations is \(\frac{n!}{r!}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Arrange the letters of COCHIN in alphabetical order: C, C, H, I, N, O.<br/>1. First letter: The alphabetically first letter is C, which matches the first letter of COCHIN. Hence, no word appears before those starting with C.<br/>2. Second letter: With C fixed in the first position, the remaining \(5\) letters are C, H, I, N, O (all distinct). In dictionary order, any word with C, H, I, or N in the second position appears before words starting with CO. For each of these \(4\) choices for the second position, the remaining \(4\) distinct letters can be arranged in \(4! = 24\) ways. Thus, the number of such words is \(4 \times 4! = 4 \times 24 = 96\).<br/>3. Remaining letters after fixing CO: The remaining letters are C, H, I, N, which are already in alphabetical order. Therefore, COCHIN is the very first word starting with CO.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>No other words precede COCHIN. Thus, the total number of words appearing before COCHIN is \(96\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(360\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(192\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(96\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(48\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q03 - Continuous function satisfying integral equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : R \rightarrow R\) be a continuous function which satisfies \(f(x) = \int_0^x f(t)dt\). Then the value of \(f(\log_e 5)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \rightarrow \mathbb{R}\) is a continuous function satisfying \(f(x) = \int_0^x f(t)\,dt\) for all \(x \in \mathbb{R}\). We need to find \(f(\log_e 5)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is continuous on \(\mathbb{R}\), the definite integral \(\int_0^x f(t)\,dt\) is differentiable everywhere on \(\mathbb{R}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus, \(\frac{d}{dx} \int_0^x f(t)\,dt = f(x)\). Also, \(\int_0^0 f(t)\,dt = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating both sides of \(f(x) = \int_0^x f(t)\,dt\) with respect to \(x\) gives:<br/>\(f'(x) = f(x)\).<br/>This is a first-order linear differential equation, \(f'(x) - f(x) = 0\). Multiplying by the integrating factor \(e^{-x}\), we obtain \(\frac{d}{dx}\left(f(x)e^{-x}\right) = 0\), which implies \(f(x) = C e^x\) for some constant \(C \in \mathbb{R}\).<br/>Substituting \(x = 0\) into the original equation gives \(f(0) = \int_0^0 f(t)\,dt = 0\).<br/>Since \(f(0) = C e^0 = C\), we get \(C = 0\). Therefore, \(f(x) = 0\) for all \(x \in \mathbb{R}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(x = \log_e 5\) into \(f(x) = 0\) yields \(f(\log_e 5) = 0\). Checking the original equation, \(\int_0^x 0\,dt = 0 = f(x)\), which holds identically. Thus, the value is \(0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q04 - Limit of definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lim_{x \rightarrow 2} \int_2^x \frac{3t^2}{x-2} dt\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit \(\lim_{x \rightarrow 2} \int_2^x \frac{3t^2}{x-2}\,dt\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x - 2\) is independent of the integration variable \(t\), it can be factored outside the integral for \(x \neq 2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\int t^2\,dt = \frac{t^3}{3}\), and \(a^3 - b^3 = (a - b)(a^2 + ab + b^2)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring out \(\frac{1}{x-2}\) from the integral:<br/>\(\lim_{x \rightarrow 2} \frac{1}{x-2} \int_2^x 3t^2\,dt = \lim_{x \rightarrow 2} \frac{\left[t^3\right]_2^x}{x-2} = \lim_{x \rightarrow 2} \frac{x^3 - 8}{x - 2}\).<br/>Factoring the numerator:<br/>\(\lim_{x \rightarrow 2} \frac{(x - 2)(x^2 + 2x + 4)}{x - 2} = \lim_{x \rightarrow 2} (x^2 + 2x + 4) = 2^2 + 2(2) + 4 = 4 + 4 + 4 = 12\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, by L'Hôpital's rule and the Fundamental Theorem of Calculus, \(\lim_{x \rightarrow 2} \frac{3x^2}{1} = 3(2)^2 = 12\). Thus, the value of the limit is \(12\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(12\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q05 - Trigonometric identity for parameter k</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\cot \frac{2x}{3} + \tan \frac{x}{3} = \csc \frac{kx}{3}\), then the value of \(k\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Given the trigonometric identity \(\cot \frac{2x}{3} + \tan \frac{x}{3} = \csc \frac{kx}{3}\). We need to determine the value of \(k\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x\) is in the domain where all terms are defined (\(\sin \frac{2x}{3} \neq 0\), \(\cos \frac{x}{3} \neq 0\)). Let \(\theta = \frac{x}{3}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\cot A = \frac{\cos A}{\sin A}\), \(\tan B = \frac{\sin B}{\cos B}\), \(\cos(A - B) = \cos A \cos B + \sin A \sin B\), and \(\csc A = \frac{1}{\sin A}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\theta = \frac{x}{3}\) into the left-hand side:<br/>\(\cot 2\theta + \tan \theta = \frac{\cos 2\theta}{\sin 2\theta} + \frac{\sin \theta}{\cos \theta} = \frac{\cos 2\theta \cos \theta + \sin 2\theta \sin \theta}{\sin 2\theta \cos \theta}\).<br/>Using \(\cos(2\theta - \theta) = \cos 2\theta \cos \theta + \sin 2\theta \sin \theta\):<br/>\(= \frac{\cos \theta}{\sin 2\theta \cos \theta} = \frac{1}{\sin 2\theta} = \csc 2\theta\).<br/>Substituting back \(\theta = \frac{x}{3}\), the left-hand side becomes \(\csc \frac{2x}{3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(\csc \frac{2x}{3}\) with \(\csc \frac{kx}{3}\), we get \(k = 2\). (Note that \(\csc(-2x/3) = -\csc(2x/3) \neq \csc(2x/3)\), so \(k = -2\) does not satisfy the identity.) Thus, \(k = 2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q06 - Simplifying trigonometric expression in second and third quadrants</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), then the value of \(\sqrt{4\cos^4 \theta + \sin^2 2\theta} + 4\cot \theta \cos^2 \left(\frac{\pi}{4} - \frac{\theta}{2}\right)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), and the expression is \(\sqrt{4\cos^4 \theta + \sin^2 2\theta} + 4\cot \theta \cos^2 \left(\frac{\pi}{4} - \frac{\theta}{2}\right)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), \(\theta\) lies in the second or third quadrant (or on the negative x-axis at \(\theta = \pi\)), where \(\cos \theta &lt; 0\). Therefore, \(\sqrt{\cos^2 \theta} = |\cos \theta| = -\cos \theta\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\sin 2\theta = 2\sin\theta\cos\theta\), \(\sin^2\theta + \cos^2\theta = 1\), \(2\cos^2 A = 1 + \cos 2A\), and \(\cos\left(\frac{\pi}{2} - \theta\right) = \sin \theta\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the first term:<br/>\(\sqrt{4\cos^4 \theta + \sin^2 2\theta} = \sqrt{4\cos^4 \theta + 4\sin^2\theta\cos^2\theta} = \sqrt{4\cos^2\theta(\cos^2\theta + \sin^2\theta)} = \sqrt{4\cos^2\theta} = 2|\cos\theta| = -2\cos\theta\).<br/>Simplify the second term:<br/>\(4\cot\theta \cos^2\left(\frac{\pi}{4} - \frac{\theta}{2}\right) = 2\cot\theta \cdot \left[2\cos^2\left(\frac{\pi}{4} - \frac{\theta}{2}\right)\right] = 2\cot\theta \left[1 + \cos\left(\frac{\pi}{2} - \theta\right)\right] = 2\cot\theta (1 + \sin\theta)\).<br/>Expanding this gives:<br/>\(2\cot\theta + 2\left(\frac{\cos\theta}{\sin\theta}\right)\sin\theta = 2\cot\theta + 2\cos\theta\).<br/>Adding the two simplified terms:<br/>\((-2\cos\theta) + (2\cot\theta + 2\cos\theta) = 2\cot\theta\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Testing at \(\theta = \frac{3\pi}{4}\) (where \(\cot\theta = -1\) and \(\cos\theta = -\frac{1}{\sqrt{2}}\)): first term is \(2\left(\frac{1}{\sqrt{2}}\right) = \sqrt{2}\), second term is \(2(-1)(1 + \frac{1}{\sqrt{2}}) = -2 - \sqrt{2}\), sum is \(-2 = 2\cot\left(\frac{3\pi}{4}\right)\). Thus, the value of the expression is \(2\cot\theta\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2\cot \theta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\cot \theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\cos \theta\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sin \theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q07 - Number of real solutions of trigonometric-algebraic equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of real solutions of the equation \((\sin x - x)(\cos x - x^2) = 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of real solutions of \((\sin x - x)(\cos x - x^2) = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A product of two real-valued factors is zero if and only if at least one factor is zero. We count the distinct real roots of \(\sin x - x = 0\) and \(\cos x - x^2 = 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Monotonicity via the first derivative test, the Intermediate Value Theorem, and symmetry of even functions.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(\sin x - x = 0\).<br/>Let \(g(x) = \sin x - x\). Then \(g'(x) = \cos x - 1 \le 0\) for all \(x \in \mathbb{R}\), with equality holding only at isolated points \(x = 2n\pi\). Hence \(g(x)\) is strictly decreasing on \(\mathbb{R}\). Since \(g(0) = 0\), \(x = 0\) is the unique real solution to \(\sin x - x = 0\).<br/>Case 2: \(\cos x - x^2 = 0\).<br/>Let \(h(x) = x^2 - \cos x\). Note that \(h(-x) = h(x)\), so \(h\) is an even function. At \(x = 0\), \(h(0) = 0 - 1 = -1 \neq 0\), so \(x = 0\) is not a root.<br/>For \(x &gt; 0\), \(h'(x) = 2x + \sin x\). For \(x \in (0, \pi]\), \(2x &gt; 0\) and \(\sin x \ge 0\), so \(h'(x) &gt; 0\). For \(x &gt; \pi\), \(2x &gt; 2\pi &gt; 1 \ge |\sin x|\), so \(h'(x) &gt; 0\). Thus \(h(x)\) is strictly increasing on \((0, \infty)\).<br/>Since \(h(0) = -1 &lt; 0\) and \(h(\pi/2) = \frac{\pi^2}{4} &gt; 0\), by the Intermediate Value Theorem and strict monotonicity, \(h(x) = 0\) has exactly one root in \((0, \infty)\).<br/>Because \(h(x)\) is even, there is also exactly one root in \((-\infty, 0)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Combining both cases, the root \(x = 0\) from \(\sin x = x\) and the two nonzero symmetric roots from \(\cos x = x^2\) are all distinct. Hence, the total number of real solutions is \(1 + 2 = 3\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q08 - System of linear equations with no solution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lambda\), such that the following system of equations has no solution, is</p><p>\(2x - y - 2z = 2\)<br/>\(x - 2y + z = -4\)<br/>\(x + y + \lambda z = 4\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The system of linear equations is:<br/>\(2x - y - 2z = 2\)<br/>\(x - 2y + z = -4\)<br/>\(x + y + \lambda z = 4\)<br/>We need to find \(\lambda\) for which the system has no solution.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write the system in matrix form \(AX = B\). A necessary condition for a \(3 \times 3\) linear system to have no solution is that the determinant of the coefficient matrix \(A\) is zero, i.e., \(\Delta = \det(A) = 0\), and the resulting equations must be inconsistent.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a \(3 \times 3\) system \(AX = B\), if \(\Delta \neq 0\), there is a unique solution. If \(\Delta = 0\), the system either has infinitely many solutions or no solution (inconsistent).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the determinant \(\Delta\) of the coefficient matrix:<br/>\(\Delta = \begin{vmatrix} 2 &amp; -1 &amp; -2 \\ 1 &amp; -2 &amp; 1 \\ 1 &amp; 1 &amp; \lambda \end{vmatrix}\)<br/>Expanding along the first row:<br/>\(\Delta = 2(-2\lambda - 1) - (-1)(\lambda - 1) + (-2)(1 + 2)\)<br/>\(\Delta = -4\lambda - 2 + \lambda - 1 - 6 = -3\lambda - 9\).<br/>Setting \(\Delta = 0\):<br/>\(-3\lambda - 9 = 0 \implies \lambda = -3\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Substitute \(\lambda = -3\) into the third equation to verify inconsistency: adding the second equation \((x - 2y + z = -4)\) and the third equation \((x + y - 3z = 4)\) gives \(2x - y - 2z = 0\), which contradicts the first equation \(2x - y - 2z = 2\). Hence, the system has no solution when \(\lambda = -3\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q09 - Evaluation of 3x3 polynomial determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If</p><p>\(f(x) = \begin{vmatrix} 1 &amp; x &amp; x+1 \\ 2x &amp; x(x-1) &amp; (x+1)x \\ 3x(x-1) &amp; x(x-1)(x-2) &amp; (x+1)x(x-1) \end{vmatrix}\)</p><p>Then \(f(100)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) determinant:<br/>\(f(x) = \begin{vmatrix} 1 &amp; x &amp; x+1 \\ 2x &amp; x(x-1) &amp; (x+1)x \\ 3x(x-1) &amp; x(x-1)(x-2) &amp; (x+1)x(x-1) \end{vmatrix}\)<br/>We need to find \(f(100)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Elementary column operations of the form \(C_i \rightarrow C_i - C_j\) (\(i \neq j\)) leave the value of a determinant unchanged.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If any two columns (or rows) of a determinant are identical, the value of the determinant is zero.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the column operation \(C_3 \rightarrow C_3 - C_2\):<br/>- First row, third column entry: \((x + 1) - x = 1\).<br/>- Second row, third column entry: \((x + 1)x - x(x - 1) = x[(x + 1) - (x - 1)] = 2x\).<br/>- Third row, third column entry: \((x + 1)x(x - 1) - x(x - 1)(x - 2) = x(x - 1)[(x + 1) - (x - 2)] = 3x(x - 1)\).<br/>Thus, the determinant becomes:<br/>\(f(x) = \begin{vmatrix} 1 &amp; x &amp; 1 \\ 2x &amp; x(x-1) &amp; 2x \\ 3x(x-1) &amp; x(x-1)(x-2) &amp; 3x(x-1) \end{vmatrix}\).<br/>Since the first and third columns are identical, \(f(x) = 0\) for all \(x \in \mathbb{R}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x)\) is identically zero for every real value of \(x\), substituting \(x = 100\) gives \(f(100) = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(100\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

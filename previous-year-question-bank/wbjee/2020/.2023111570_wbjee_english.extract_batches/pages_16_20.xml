@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CAT2_Q33 - Initial angle between two charged pith balls</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two pith balls, each carrying charge \(+q\) are hung from a hook by two strings. It is found that when each charge is tripled, angle between the strings double. What was the initial angle between the strings ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two identical pith balls each carry an initial charge \(+q\) and are suspended from a common hook by two strings of equal length \(L\). When the charge on each ball is tripled to \(3q\), the angle between the two strings doubles.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let each pith ball have mass \(m\). By symmetry, if the angle between the two strings is \(2\theta\), each string makes an angle \(\theta\) with the vertical. Both balls are in static equilibrium under gravity, string tension \(T\), and electrostatic repulsion \(F_e\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>At equilibrium, resolving forces vertically and horizontally gives:<br/>\(T\cos\theta = mg\) and \(T\sin\theta = F_e = \frac{1}{4\pi\varepsilon_0}\frac{q^2}{r^2}\)<br/>where the separation between the balls is \(r = 2L\sin\theta\). Dividing the two equations yields:<br/>\(\tan\theta = \frac{q^2}{16\pi\varepsilon_0 m g L^2 \sin^2\theta} \implies \sin^2\theta\tan\theta = \frac{q^2}{16\pi\varepsilon_0 m g L^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Initially, with charge \(q\) and half-angle \(\theta\), we have:<br/>\(\sin^2\theta\tan\theta = k q^2\) (where \(k = \frac{1}{16\pi\varepsilon_0 m g L^2}\)).<br/>When the charge becomes \(3q\), the angle between the strings doubles from \(2\theta\) to \(4\theta\), so the new half-angle with the vertical is \(2\theta\). Thus:<br/>\(\sin^2(2\theta)\tan(2\theta) = k (3q)^2 = 9 k q^2 = 9 \sin^2\theta\tan\theta\).<br/>Testing \(\theta = 30^\circ\):<br/>Left-hand side: \(\sin^2(60^\circ)\tan(60^\circ) = \left(\frac{\sqrt{3}}{2}\right)^2 \sqrt{3} = \frac{3\sqrt{3}}{4}\).<br/>Right-hand side: \(9\sin^2(30^\circ)\tan(30^\circ) = 9\left(\frac{1}{2}\right)^2 \frac{1}{\sqrt{3}} = \frac{9}{4\sqrt{3}} = \frac{3\sqrt{3}}{4}\).<br/>Both sides match, so \(\theta = 30^\circ\), and the initial angle between the strings is \(2\theta = 60^\circ\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(2\theta = 60^\circ\), doubling the angle gives \(120^\circ\) (\(&lt; 180^\circ\)), which is physically valid. Therefore, the initial angle between the strings was \(60^\circ\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(30^\circ\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(60^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(45^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(90^\circ\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:coulombs-law-and-equilibrium</text></tag>
+      <tag><text>chapter:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-ii</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CAT2_Q34 - Net charge flowing through conducting circular loop</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A conducting circular loop of resistance \(20\ \Omega\) and cross-sectional area \(20 \times 10^{-2}\text{ m}^2\) is placed perpendicular to a spatially uniform magnetic field \(B\), which varies with time \(t\) as \(B = 2 \sin(50\pi t)\text{ T}\). Find the net charge flowing through the loop in \(20\text{ ms}\) starting from \(t = 0\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Resistance of the loop, \(R = 20\ \Omega\).<br/>Cross-sectional area, \(A = 20 \times 10^{-2}\text{ m}^2 = 0.2\text{ m}^2\).<br/>Magnetic field perpendicular to the loop plane: \(B(t) = 2\sin(50\pi t)\text{ T}\).<br/>Time interval: from \(t_1 = 0\text{ s}\) to \(t_2 = 20\text{ ms} = 0.02\text{ s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The area vector \(\vec{A}\) is parallel to \(\vec{B}\), so the magnetic flux is \(\Phi(t) = B(t)A\). Net charge flowing means the algebraic integral of induced current over the given time interval.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Faraday's law, induced EMF is \(\mathcal{E} = -\frac{d\Phi}{dt}\), and induced current is \(I = \frac{\mathcal{E}}{R} = -\frac{1}{R}\frac{d\Phi}{dt}\).<br/>Net charge flowing between \(t_1\) and \(t_2\) is:<br/>\(q = \int_{t_1}^{t_2} I\,dt = \frac{\Phi(t_1) - \Phi(t_2)}{R} = \frac{A\,[B(t_1) - B(t_2)]}{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t_1 = 0\): \(B(0) = 2\sin(0) = 0\text{ T}\).<br/>At \(t_2 = 0.02\text{ s}\): \(50\pi t_2 = 50\pi(0.02) = \pi\text{ rad}\), so \(B(0.02) = 2\sin(\pi) = 0\text{ T}\).<br/>Substituting into the net charge formula:<br/>\(q = \frac{0.2 \times (0 - 0)}{20} = 0\text{ C}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>During the first \(10\text{ ms}\) (\(0\) to \(\pi/2\) phase), flux increases and current flows in one direction; during the next \(10\text{ ms}\) (\(\pi/2\) to \(\pi\) phase), flux decreases symmetrically back to zero and an equal charge flows in the opposite direction. Hence, the net charge flowing through the loop is \(0\text{ C}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.5\text{ C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.2\text{ C}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\text{ C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.14\text{ C}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:faradays-law-and-induced-charge</text></tag>
+      <tag><text>chapter:electromagnetic-induction</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-ii</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CAT2_Q35 - Deflection angle of electron beam between plates</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A pair of parallel metal plates are kept with a separation '\(d\)'. One plate is at a potential \(+V\) and the other is at ground potential. A narrow beam of electrons enters the space between the plates with a velocity \(v_0\) and in a direction parallel to the plates. What will be the angle of the beam with the plates after it travels an axial distance \(L\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Plate separation \(= d\), potential difference between plates \(= V\), initial velocity of electrons parallel to the plates \(= v_0\), axial distance travelled \(= L\). Let \(e\) and \(m\) be the magnitude of charge and mass of an electron, respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the axial direction (parallel to the plates) as the \(x\)-axis and the direction perpendicular to the plates (towards the \(+V\) plate) as the \(y\)-axis. Neglect edge effects and gravity.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The uniform electric field between the plates has magnitude \(E = \frac{V}{d}\).<br/>The electrostatic force on an electron is \(F_y = eE = \frac{eV}{d}\), producing a constant transverse acceleration \(a_y = \frac{eV}{md}\), while the axial acceleration is \(a_x = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Time taken to travel axial distance \(L\) at constant horizontal velocity \(v_x = v_0\) is:<br/>\(t = \frac{L}{v_0}\).<br/>The transverse velocity acquired by the electron after time \(t\) is:<br/>\(v_y = a_y t = \left(\frac{eV}{md}\right)\left(\frac{L}{v_0}\right) = \frac{eVL}{mdv_0}\).<br/>If \(\theta\) is the angle of the beam with the plates (the \(x\)-axis), then:<br/>\('\tan\theta = \frac{v_y}{v_x} = \frac{eVL/(mdv_0)}{v_0} = \frac{eVL}{mdv_0^2}\)<br/>\(\theta = \tan^{-1}\left(\frac{eVL}{mdv_0^2}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\frac{eV}{md}\) has dimensions of acceleration \([\text{L T}^{-2}]\), so \(\frac{eVL}{mdv_0^2}\) is dimensionless as required for the argument of \(\tan^{-1}\). The angle of the beam with the plates is \(\tan^{-1}\left(\frac{eVL}{mdv_0^2}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\tan^{-1}\left(\frac{eVL}{mdv_0}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\tan^{-1}\left(\frac{eVL}{mdv_0^2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sin^{-1}\left(\frac{eVL}{mdv_0}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos^{-1}\left(\frac{eVL}{mdv_0^2}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-ii</text></tag>
+      <tag><text>topic:motion-of-charged-particle-in-electric-field</text></tag>
+      <tag><text>chapter:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-ii</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CAT3_Q36 - Synchronous motion of pendulum and uniform bar</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A simple pendulum of length \(\ell\) is displaced so that its taught string is horizontal and then released. A uniform bar pivoted at one end is simultaneously released from its horizontal position. If their motions are synchronous, what is the length of the bar?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A simple pendulum of length \(\ell\) and a uniform bar of length \(L\) pivoted at one end are both released simultaneously from rest in a horizontal position. Their subsequent motions are synchronous (identical angular position \(\theta(t)\) at all times \(t\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta\) be the angle made by either system with the downward vertical at time \(t\), starting from \(\theta(0) = \frac{\pi}{2}\) with \(\dot{\theta}(0) = 0\). Neglect air resistance and pivot friction.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For rotational motion about a fixed pivot, \(\tau = I\alpha\), where \(\tau\) is the restoring gravitational torque and \(I\) is the moment of inertia about the pivot.<br/>For the simple pendulum of bob mass \(m\): \(I_1 = m\ell^2\) and \(\tau_1 = -mg\ell\sin\theta\).<br/>For the uniform bar of mass \(M\) and length \(L\) pivoted at one end: \(I_2 = \frac{1}{3}ML^2\) and \(\tau_2 = -Mg\frac{L}{2}\sin\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The angular acceleration of the simple pendulum is:<br/>\(\alpha_1 = \frac{\tau_1}{I_1} = -\frac{g}{\ell}\sin\theta\).<br/>The angular acceleration of the uniform bar is:<br/>\(\alpha_2 = \frac{\tau_2}{I_2} = -\frac{Mg(L/2)\sin\theta}{(1/3)ML^2} = -\frac{3g}{2L}\sin\theta\).<br/>For their motions to be synchronous from identical initial conditions, their equations of motion must be identical (\(\alpha_1 = \alpha_2\) for all \(\theta\)):<br/>\(\frac{g}{\ell} = \frac{3g}{2L} \implies L = \frac{3\ell}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The equivalent length of a physical pendulum (uniform rod pivoted at one end) is \(L_{\text{eq}} = \frac{I}{Md_{\text{cm}}} = \frac{ML^2/3}{ML/2} = \frac{2L}{3}\). Setting \(L_{\text{eq}} = \ell\) gives \(L = \frac{3\ell}{2}\). Thus, the length of the bar is \(\frac{3\ell}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3\ell}{2}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\ell\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(2\ell\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{2\ell}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:physical-pendulum-and-rotational-dynamics</text></tag>
+      <tag><text>chapter:oscillations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-iii</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CAT3_Q37 - Peak electrostatic energy of capacitor in LCR circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A \(400\ \Omega\) resistor, a \(250\text{ mH}\) inductor and a \(2.5\ \mu\text{F}\) capacitor are connected in series with an AC source of peak voltage \(5\text{ V}\) and angular frequency \(2\text{ kHz}\). What is the peak value of the electrostatic energy of the capacitor?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Resistance, \(R = 400\ \Omega\).<br/>Inductance, \(L = 250\text{ mH} = 0.25\text{ H}\).<br/>Capacitance, \(C = 2.5\ \mu\text{F} = 2.5 \times 10^{-6}\text{ F}\).<br/>Peak source voltage, \(V_0 = 5\text{ V}\).<br/>Angular frequency, \(\omega = 2\text{ kHz} = 2000\text{ rad s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The circuit is in steady-state sinusoidal AC operation. The stated angular frequency \(2\text{ kHz}\) represents \(\omega = 2 \times 10^3\text{ rad s}^{-1}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inductive reactance: \(X_L = \omega L\).<br/>Capacitive reactance: \(X_C = \frac{1}{\omega C}\).<br/>Series LCR impedance: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\).<br/>Peak current: \(I_0 = \frac{V_0}{Z}\).<br/>Peak voltage across capacitor: \(V_{C0} = I_0 X_C\).<br/>Peak electrostatic energy stored in the capacitor: \(U_{C,\max} = \frac{1}{2} C V_{C0}^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\(X_L = 2000 \times 0.25 = 500\ \Omega\).<br/>\(X_C = \frac{1}{2000 \times 2.5 \times 10^{-6}} = \frac{1}{5 \times 10^{-3}} = 200\ \Omega\).<br/>\(Z = \sqrt{400^2 + (500 - 200)^2} = \sqrt{400^2 + 300^2} = 500\ \Omega\).<br/>\(I_0 = \frac{5}{500} = 0.01\text{ A}\).<br/>\(V_{C0} = 0.01 \times 200 = 2\text{ V}\).<br/>\(U_{C,\max} = \frac{1}{2} \times (2.5 \times 10^{-6}) \times 2^2 = 5 \times 10^{-6}\text{ J} = 5\ \mu\text{J}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The peak capacitor voltage \(2\text{ V}\) is less than the source peak voltage \(5\text{ V}\), which is physically consistent. The peak electrostatic energy of the capacitor is \(5\ \mu\text{J}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(2\ \mu\text{J}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(2.5\ \mu\text{J}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(3.33\ \mu\text{J}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5\ \mu\text{J}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:series-lcr-circuit</text></tag>
+      <tag><text>chapter:alternating-current</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-iii</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CAT3_Q38 - Charged particle moving with constant velocity in fields</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charged particle moves with constant velocity in a region where no effect of gravity is felt but an electrostatic field \(\vec{E}\) together with a magnetic field \(\vec{B}\) may be present. Then which of the following cases are possible ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A charged particle of charge \(q \neq 0\) moving with velocity \(\vec{v}\) in an electric field \(\vec{E}\) and magnetic field \(\vec{B}\) experiences the Lorentz force \(\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})\). For the particle to move with constant velocity (zero acceleration), the net force must be zero: \(\vec{E} + \vec{v} \times \vec{B} = \vec{0}\).</p>
+<p><strong>Step 2: Evaluation of Each Field Configuration</strong><br/>1. When \(\vec{E} \neq \vec{0}\) and \(\vec{B} \neq \vec{0}\): The electric and magnetic forces can balance each other if \(\vec{E} = -\vec{v} \times \vec{B}\) (for example, crossed fields with \(v = E/B\)). Hence, this case is possible.<br/>2. When \(\vec{E} \neq \vec{0}\) and \(\vec{B} = \vec{0}\): The net force is \(\vec{F} = q\vec{E} \neq \vec{0}\), so the particle must accelerate and cannot have a constant velocity. Hence, this case is impossible.<br/>3. When \(\vec{E} = \vec{0}\) and \(\vec{B} = \vec{0}\): The net force is \(\vec{F} = \vec{0}\), so the particle continues to move with constant velocity. Hence, this case is possible.<br/>4. When \(\vec{E} = \vec{0}\) and \(\vec{B} \neq \vec{0}\): The net force is \(\vec{F} = q(\vec{v} \times \vec{B})\). If \(\vec{v}\) is parallel or antiparallel to \(\vec{B}\), then \(\vec{v} \times \vec{B} = \vec{0}\), giving zero force and constant velocity. Hence, this case is possible.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The possible field configurations are \(\vec{E} \neq 0, \vec{B} \neq 0\); \(\vec{E} = 0, \vec{B} = 0\); and \(\vec{E} = 0, \vec{B} \neq 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{E} \neq 0, \vec{B} \neq 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\vec{E} \neq 0, \vec{B} = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{E} = 0, \vec{B} = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{E} = 0, \vec{B} \neq 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:lorentz-force</text></tag>
+      <tag><text>chapter:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-iii</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CAT3_Q39 - Effect of doubling source distance in photoelectric effect</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A point source of light is used in an experiment of photo-electric effects. If the distance between the source and the photo-electric surface is doubled, which of the following may result ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For a point source of light, the intensity \(I\) at a distance \(r\) obeys the inverse-square law: \(I \propto \frac{1}{r^2}\). According to Einstein's photoelectric equation, \(K_{\max} = eV_s = h\nu - \phi_0\), where \(\nu\) is the frequency of incident light, \(\phi_0\) is the work function of the surface, \(K_{\max}\) is the maximum kinetic energy of emitted photoelectrons, and \(V_s\) is the stopping potential.</p>
+<p><strong>Step 2: Evaluation</strong><br/>When the distance \(r\) between the point source and the photosensitive surface is doubled, the intensity of light falling on the surface decreases to one-fourth of its initial value. Since the number of photons incident per unit area per unit time is proportional to the intensity, fewer photoelectrons are emitted per second, causing the photoelectric current to decrease.</p>
+<p><strong>Step 3: Application to Energy and Stopping Potential</strong><br/>Changing the distance from the source alters only the intensity of light, not its frequency \(\nu\) or the energy \(h\nu\) of individual photons. Therefore, the maximum kinetic energy of photoelectrons and the stopping potential remain unchanged.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Doubling the distance between the point source and the photoelectric surface causes the photoelectric current to decrease.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Stopping potential will be halved.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Photo-electric current will decrease.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Maximum kinetic energy of photo-electrons will decrease.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Stopping potential will increase slightly.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:photoelectric-effect</text></tag>
+      <tag><text>chapter:dual-nature-of-radiation-and-matter</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-iii</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CAT3_Q40 - Two metallic spheres with equal radii and moments of inertia</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two metallic spheres of equal outer radii are found to have same moment of inertia about their respective diameters. Then which of the following statement(s) is/are true ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The moment of inertia \(I\) of a sphere about a diameter depends on both its mass and how that mass is distributed radially (for instance, whether it is solid or hollow with some inner radius). The rotational kinetic energy of a rigid body rotating with angular speed \(\omega\) about an axis is \(K_{\text{rot}} = \frac{1}{2}I\omega^2\).</p>
+<p><strong>Step 2: Evaluation of Mass and Material Statements</strong><br/>Because the inner radii of the two metallic spheres are not specified, they could both be solid (having equal masses and possibly made of the same material), or one could be hollow/thick-shelled and the other solid (having different masses and possibly the same or different materials). Thus, neither equal masses, nor a specific mass ratio of \(1.67 : 1\), nor different materials is necessarily true.</p>
+<p><strong>Step 3: Application to Rotational Kinetic Energy</strong><br/>Since the two spheres are given to have the same moment of inertia \(I\) about their respective diameters, when both are rotated with the same uniform angular speed \(\omega\) about those diameters, their rotational kinetic energies \(K_{\text{rot}} = \frac{1}{2}I\omega^2\) must be equal.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The only statement that is necessarily true is that their rotational kinetic energies will be equal when rotated with equal uniform angular speed about their respective diameters.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The two spheres have equal masses</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The ratio of their masses is nearly \(1.67 : 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The spheres are made of different materials</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Their rotational kinetic energies will be equal when rotated with equal uniform angular speed about their respective diameters</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>topic:moment-of-inertia-and-rotational-kinetic-energy</text></tag>
+      <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>category:category-iii</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q41 - Most effective ion for flocculation of ferric hydroxide sol</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Among the following, the ion which will be more effective for flocculation of \(\text{Fe(OH)}_3\) sol. is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to the Hardy-Schulze rule, the coagulation (flocculation) of a colloidal sol is brought about by ions carrying a charge opposite to that of the colloidal particles, and the flocculating power of an ion increases markedly with the magnitude of its valency (charge).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Ferric hydroxide, \(\text{Fe(OH)}_3\), forms a positively charged sol (due to preferential adsorption of \(\text{Fe}^{3+}\) ions). Therefore, anions (negatively charged ions) are responsible for its flocculation.</p>
+<p><strong>Step 3: Application</strong><br/>Comparing the negative charges on the given anions: \(\text{NO}_3^-\) has charge \(-1\), \(\text{SO}_3^{2-}\) and \(\text{SO}_4^{2-}\) each have charge \(-2\), and \(\text{PO}_4^{3-}\) has charge \(-3\). Since \(\text{PO}_4^{3-}\) has the highest valency among these anions, it has the greatest flocculating power.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The ion most effective for the flocculation of \(\text{Fe(OH)}_3\) sol is \(\text{PO}_4^{3-}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{PO}_4^{3-}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{SO}_4^{2-}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{SO}_3^{2-}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{NO}_3^-\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:coagulation-and-hardy-schulze-rule</text></tag>
+      <tag><text>chapter:surface-chemistry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q42 - Molality of aqueous ethanol from mole fraction</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The mole fraction of ethanol in water is \(0.08\). Its molality is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mole fraction of ethanol (solute), \(x_{\text{ethanol}} = 0.08\).<br/>Solvent is water (\(\text{H}_2\text{O}\)), with molar mass \(M_{\text{water}} = 18\text{ g mol}^{-1} = 0.018\text{ kg mol}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The solution is a binary mixture of ethanol and water, so the sum of mole fractions is unity: \(x_{\text{ethanol}} + x_{\text{water}} = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Molality \(m\) is defined as the number of moles of solute per kilogram of solvent:<br/>\(m = \frac{n_{\text{solute}}}{W_{\text{solvent (in kg)}}} = \frac{x_{\text{solute}}}{x_{\text{solvent}} \times M_{\text{solvent (in kg mol}^{-1}\text{)}}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\(x_{\text{water}} = 1 - 0.08 = 0.92\).<br/>Substituting into the molality relation:<br/>\(m = \frac{0.08}{0.92 \times 0.018} = \frac{80}{0.92 \times 18} = \frac{80}{16.56} \approx 4.83\text{ mol kg}^{-1}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0.08\text{ mol}\) of ethanol is present with \(0.92\text{ mol}\) (\(16.56\text{ g}\)) of water, scaling \(16.56\text{ g}\) to \(1000\text{ g}\) gives slightly less than \(5\text{ mol}\). Thus, the molality is \(4.83\text{ mol kg}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6.32\text{ mol kg}^{-1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4.83\text{ mol kg}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3.82\text{ mol kg}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2.84\text{ mol kg}^{-1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:concentration-terms</text></tag>
+      <tag><text>chapter:solutions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q43 - Amount of lead iodide precipitated on mixing</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(5\text{ ml}\) of \(0.1\text{ M}\ \text{Pb(NO}_3)_2\) is mixed with \(10\text{ ml}\) of \(0.02\text{ M}\ \text{KI}\). The amount of \(\text{PbI}_2\) precipitated will be about</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Volume of \(\text{Pb(NO}_3)_2 = 5\text{ mL} = 5 \times 10^{-3}\text{ L}\), molarity \(= 0.1\text{ M}\).<br/>Volume of \(\text{KI} = 10\text{ mL} = 10 \times 10^{-3}\text{ L}\), molarity \(= 0.02\text{ M}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume complete precipitation of \(\text{PbI}_2\) governed by the limiting reagent, neglecting the tiny amount of \(\text{PbI}_2\) remaining dissolved due to its solubility product.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Balanced chemical equation:<br/>\(\text{Pb(NO}_3)_2 + 2\,\text{KI} \rightarrow \text{PbI}_2 \downarrow + 2\,\text{KNO}_3\).<br/>Number of moles \(= \text{Molarity} \times \text{Volume (in L)}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Moles of \(\text{Pb(NO}_3)_2 = 0.1 \times 5 \times 10^{-3} = 5 \times 10^{-4}\text{ mol}\).<br/>Moles of \(\text{KI} = 0.02 \times 10 \times 10^{-3} = 2 \times 10^{-4}\text{ mol}\).<br/>From stoichiometry, \(1\text{ mol}\) of \(\text{Pb(NO}_3)_2\) requires \(2\text{ mol}\) of \(\text{KI}\). Thus, \(5 \times 10^{-4}\text{ mol}\) of \(\text{Pb(NO}_3)_2\) would require \(10 \times 10^{-4}\text{ mol}\) of \(\text{KI}\), which exceeds the available \(2 \times 10^{-4}\text{ mol}\). Hence, \(\text{KI}\) is the limiting reagent.<br/>Moles of \(\text{PbI}_2\) precipitated \(= \frac{1}{2} \times \text{moles of KI} = \frac{1}{2} \times 2 \times 10^{-4}\text{ mol} = 10^{-4}\text{ mol}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The amount of \(\text{PbI}_2\) precipitated is about \(10^{-4}\text{ mol}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^{-2}\text{ mol}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10^{-4}\text{ mol}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 \times 10^{-4}\text{ mol}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(10^{-3}\text{ mol}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:limiting-reagent-and-stoichiometry</text></tag>
+      <tag><text>chapter:some-basic-concepts-of-chemistry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q44 - Identification of gas from STP density</text></name>
+    <questiontext format="html"><text><![CDATA[<p>At \(273\text{ K}\) temperature and \(76\text{ cm Hg}\) pressure, the density of a gas is \(1.964\text{ g L}^{-1}\). The gas is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Temperature, \(T = 273\text{ K}\).<br/>Pressure, \(P = 76\text{ cm Hg} = 1\text{ atm}\).<br/>Density of the gas, \(\rho = 1.964\text{ g L}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The gas is assumed to behave ideally under standard temperature and pressure (STP: \(273\text{ K}\) and \(1\text{ atm}\)), where the molar volume is \(V_m = 22.4\text{ L mol}^{-1}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From the ideal gas law \(PV = nRT = \frac{m}{M}RT\), the molar mass \(M\) is:<br/>\(M = \frac{\rho R T}{P} = \rho V_m\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\(M = 1.964\text{ g L}^{-1} \times 22.4\text{ L mol}^{-1} \approx 43.99\text{ g mol}^{-1} \approx 44\text{ g mol}^{-1}\).<br/>Comparing molar masses: \(\text{CH}_4 = 16\text{ g mol}^{-1}\), \(\text{CO} = 28\text{ g mol}^{-1}\), \(\text{He} = 4\text{ g mol}^{-1}\), and \(\text{CO}_2 = 12 + 2(16) = 44\text{ g mol}^{-1}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The calculated molar mass of \(44\text{ g mol}^{-1}\) matches carbon dioxide. Thus, the gas is \(\text{CO}_2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{CH}_4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{CO}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{He}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{CO}_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:ideal-gas-equation-and-density</text></tag>
+      <tag><text>chapter:states-of-matter</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q45 - Partial pressure fraction of hydrogen in mixture</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Equal masses of ethane and hydrogen are mixed in an empty container at \(298\text{ K}\). The fraction of total pressure exerted by hydrogen is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Equal masses (let each be \(w\text{ g}\)) of ethane (\(\text{C}_2\text{H}_6\)) and hydrogen (\(\text{H}_2\)) are mixed at \(298\text{ K}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both gases are assumed to behave as ideal gases and obey Dalton's law of partial pressures.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Dalton's law, the partial pressure fraction of a gas in a mixture equals its mole fraction:<br/>\(\frac{P_{\text{H}_2}}{P_{\text{total}}} = x_{\text{H}_2} = \frac{n_{\text{H}_2}}{n_{\text{H}_2} + n_{\text{C}_2\text{H}_6}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Molar mass of \(\text{C}_2\text{H}_6 = 2(12) + 6(1) = 30\text{ g mol}^{-1}\).<br/>Molar mass of \(\text{H}_2 = 2(1) = 2\text{ g mol}^{-1}\).<br/>Number of moles: \(n_{\text{C}_2\text{H}_6} = \frac{w}{30}\) and \(n_{\text{H}_2} = \frac{w}{2}\).<br/>Fraction of total pressure exerted by hydrogen:<br/>\(x_{\text{H}_2} = \frac{w/2}{w/2 + w/30} = \frac{1/2}{1/2 + 1/30} = \frac{15}{15 + 1} = \frac{15}{16}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\text{H}_2\) has a much smaller molar mass than \(\text{C}_2\text{H}_6\), equal masses correspond to \(15\) times as many moles of \(\text{H}_2\), so it exerts \(\frac{15}{16}\) (or \(15:16\)) of the total pressure.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(15:16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1:1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1:4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1:6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:daltons-law-of-partial-pressures</text></tag>
+      <tag><text>chapter:states-of-matter</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q46 - Adiabatic free expansion of an ideal gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An ideal gas expands adiabatically against vacuum. Which of the following is correct for the given process ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Expansion against vacuum is a free expansion where the external opposing pressure is zero (\(P_{\text{ext}} = 0\)). By the first law of thermodynamics, the change in internal energy is \(\Delta U = q + W\), where \(q\) is heat exchanged and \(W = -\int P_{\text{ext}}\,dV\) is work done on the gas.</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. Because the expansion is against vacuum, \(P_{\text{ext}} = 0\), so the work done is \(W = 0\).<br/>2. Because the process is adiabatic, there is no heat exchange with the surroundings, so \(q = 0\).<br/>3. Consequently, \(\Delta U = q + W = 0 + 0 = 0\).</p>
+<p><strong>Step 3: Application to Other State Functions</strong><br/>For an ideal gas, internal energy depends only on temperature, so \(\Delta U = 0\) implies \(\Delta T = 0\). As volume increases at constant temperature, pressure decreases (\(\Delta P &lt; 0\)), and since free expansion is spontaneous and irreversible, entropy increases (\(\Delta S &gt; 0\)).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>For the adiabatic expansion of an ideal gas against vacuum, \(\Delta U = 0\) is correct.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\Delta S = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\Delta T = -ve\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\Delta U = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\Delta P = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:first-law-of-thermodynamics-free-expansion</text></tag>
+      <tag><text>chapter:thermodynamics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q47 - Freezing point of ethylene glycol aqueous solution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(K_f\) (water) \(= 1.86\text{ K kg mol}^{-1}\). The temperature at which ice begins to separate from a mixture of \(10\) mass % ethylene glycol is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Cryoscopic constant of water, \(K_f = 1.86\text{ K kg mol}^{-1}\).<br/>Concentration of ethylene glycol (\(\text{HOCH}_2\text{CH}_2\text{OH}\), i.e., \(\text{C}_2\text{H}_6\text{O}_2\)) \(= 10\%\) by mass.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Ethylene glycol is a non-electrolyte (van 't Hoff factor \(i = 1\)). Normal freezing point of pure water is \(T_f^\circ = 0^\circ\text{C}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Depression in freezing point: \(\Delta T_f = K_f \cdot m\), where molality \(m = \frac{\text{moles of solute}}{\text{mass of solvent in kg}}\).<br/>Freezing point of solution: \(T_f = T_f^\circ - \Delta T_f\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In \(100\text{ g}\) of solution, mass of ethylene glycol \(= 10\text{ g}\) and mass of water \(= 90\text{ g} = 0.09\text{ kg}\).<br/>Molar mass of \(\text{C}_2\text{H}_6\text{O}_2 = 2(12) + 6(1) + 2(16) = 62\text{ g mol}^{-1}\).<br/>Moles of ethylene glycol \(= \frac{10}{62}\text{ mol}\).<br/>Molality, \(m = \frac{10/62}{0.09} = \frac{1000}{558}\text{ mol kg}^{-1}\).<br/>\(\Delta T_f = 1.86 \times \frac{1000}{558} = \frac{1860}{558} = \frac{10}{3} \approx 3.3\text{ K}\) (or \(3.3^\circ\text{C}\)).<br/>\(T_f = 0^\circ\text{C} - 3.3^\circ\text{C} = -3.3^\circ\text{C}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Ice begins to separate from the solution at \(-3.3^\circ\text{C}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1.86^\circ\text{C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-3.72^\circ\text{C}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-3.3^\circ\text{C}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-3^\circ\text{C}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:depression-in-freezing-point</text></tag>
+      <tag><text>chapter:solutions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q48 - Velocity of electron in first Bohr orbit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The radius of the first Bohr orbit of a hydrogen atom is \(0.53 \times 10^8\text{ cm}\). The velocity of the electron in the first Bohr orbit is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For the first Bohr orbit (\(n = 1\)) of a hydrogen atom (\(Z = 1\)), the standard Bohr radius is \(r_1 = 0.53 \times 10^{-8}\text{ cm}\) (note that the printed exponent \(10^8\) is a typographical slip for \(10^{-8}\)).<br/>Mass of an electron, \(m_e = 9.109 \times 10^{-28}\text{ g}\); Planck's constant, \(h = 6.626 \times 10^{-27}\text{ erg s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use Bohr's quantization condition for angular momentum in CGS units.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>According to Bohr's postulate, the angular momentum of the electron in the \(n\)-th orbit is:<br/>\(m_e v_n r_n = \frac{nh}{2\pi} \implies v_1 = \frac{h}{2\pi m_e r_1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the values for \(n = 1\):<br/>\(v_1 = \frac{6.626 \times 10^{-27}}{2 \times 3.1416 \times 9.109 \times 10^{-28} \times 0.53 \times 10^{-8}}\)<br/>\(v_1 \approx \frac{6.626 \times 10^{-27}}{3.033 \times 10^{-35}} \approx 2.185 \times 10^8\text{ cm s}^{-1} \approx 2.188 \times 10^8\text{ cm s}^{-1}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The speed \(2.188 \times 10^8\text{ cm s}^{-1} \approx \frac{c}{137}\) is the well-known speed of an electron in the ground state of hydrogen. Thus, the velocity is \(2.188 \times 10^8\text{ cm s}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2.188 \times 10^8\text{ cm s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4.376 \times 10^8\text{ cm s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1.094 \times 10^8\text{ cm s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2.188 \times 10^9\text{ cm s}^{-1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:bohr-model-of-hydrogen-atom</text></tag>
+      <tag><text>chapter:structure-of-atom</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_CHEMISTRY_2020_CAT1_Q49 - Properties of fluorine in reaction with water</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following statements is not true for the reaction \(2\text{F}_2 + 2\text{H}_2\text{O} \rightarrow 4\text{HF} + \text{O}_2\) ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Fluorine (\(\text{F}\)) is the most electronegative element in the periodic table (Pauling electronegativity \(\approx 4.0\), higher than oxygen's \(\approx 3.44\)), and \(\text{F}_2\) is the strongest chemical oxidising agent, capable of oxidising water to oxygen.</p>
+<p><strong>Step 2: Evaluation of Each Statement</strong><br/>1. \(\text{F}_2\) is more strongly oxidising than \(\text{O}_2\): True, as \(\text{F}_2\) displaces \(\text{O}_2\) from \(\text{H}_2\text{O}\).<br/>2. The \(\text{F}-\text{F}\) single bond is weaker than the \(\text{O}=\text{O}\) double bond: True, due to small atomic size and lone-pair–lone-pair repulsion in \(\text{F}_2\) (bond enthalpy \(\approx 159\text{ kJ mol}^{-1}\) vs \(\approx 498\text{ kJ mol}^{-1}\) for \(\text{O}_2\)).<br/>3. The \(\text{H}-\text{F}\) bond is stronger than the \(\text{H}-\text{O}\) bond: True (bond enthalpy \(\approx 565\text{ kJ mol}^{-1}\) vs \(\approx 463\text{ kJ mol}^{-1}\)).<br/>4. \(\text{F}\) is less electronegative than \(\text{O}\): False, because fluorine is more electronegative than oxygen.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The statement that is not true is that \(\text{F}\) is less electronegative than \(\text{O}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{F}_2\) is more strongly oxidising than \(\text{O}_2\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{F}-\text{F}\) bond is weaker than \(\text{O}=\text{O}\) bond.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\text{H}-\text{F}\) bond is stronger than \(\text{H}-\text{O}\) bond</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{F}\) is less electronegative than \(\text{O}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:properties-of-halogens-and-electronegativity</text></tag>
+      <tag><text>chapter:the-p-block-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-i</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q07 - Electric field along x-axis due to two positive point charges</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Point charges q1 at origin and q2 at (10, 0) on the x-axis" /></p><p>As shown in the figure, a point charge \(q_1 = +1 \times 10^{-6}\text{ C}\) is placed at the origin in x-y plane and another point charge \(q_2 = +3 \times 10^{-6}\text{ C}\) is placed at the co-ordinate \((10, 0)\). In that case, which of the following graph(s) shows most correctly the electric field vector in \(E_x\) in x-direction?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Point charge \(q_1 = +1 \times 10^{-6}\text{ C}\) is at \((0, 0)\). Point charge \(q_2 = +3 \times 10^{-6}\text{ C}\) is at \((10, 0)\). Both charges are positive, with \(q_2 &gt; q_1\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Electric field \(E_x\) is positive when directed along the \(+x\) direction and negative when directed along the \(-x\) direction. A positive charge produces an electric field pointing radially outward from itself.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Coulomb's law and the principle of superposition, the net electric field along the \(x\)-axis is:<br/>\(E_x(x) = \frac{1}{4\pi\varepsilon_0} \left( \frac{q_1 x}{|x|^3} + \frac{q_2 (x - 10)}{|x - 10|^3} \right)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Analyze the three regions along the \(x\)-axis:<br/>1. For \(x &lt; 0\): Both \(q_1\) and \(q_2\) produce fields in the \(-x\) direction, so \(E_x &lt; 0\). As \(x \to 0^-\), \(E_x \to -\infty\), and as \(x \to -\infty\), \(E_x \to 0^-\).<br/>2. For \(0 &lt; x &lt; 10\): \(q_1\) produces a field in the \(+x\) direction and \(q_2\) produces a field in the \(-x\) direction. Near \(x = 0^+\), \(E_x \to +\infty\); near \(x = 10^-\), \(E_x \to -\infty\). The null point where \(E_x = 0\) satisfies \(\frac{q_1}{x^2} = \frac{q_2}{(10 - x)^2} \implies x = \frac{10}{1 + \sqrt{3}} \approx 3.66\), which is closer to the origin than to \((10, 0)\).<br/>3. For \(x &gt; 10\): Both \(q_1\) and \(q_2\) produce fields in the \(+x\) direction, so \(E_x &gt; 0\). As \(x \to 10^+\), \(E_x \to +\infty\), and as \(x \to +\infty\), \(E_x \to 0^+\).<br/>In all regions, \(E_x\) varies nonlinearly (inverse-square dependence), not linearly.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The correct graph has curved branches that are negative for \(x &lt; 0\), transition smoothly from \(+\infty\) to \(-\infty\) across a zero closer to \(x = 0\) for \(0 &lt; x &lt; 10\), and remain positive for \(x &gt; 10\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Curved graph of Ex negative for x less than 0, positive to negative between 0 and 10, positive for x greater than 10" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Graph showing Ex positive for x less than 0" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Graph with inverted signs for Ex across all regions" /></p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Graph showing piecewise straight-line segments for Ex" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q08 - Kinetic energy of four identical charges released from square corners</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Four identical point masses, each of mass \(m\) and carrying charge \(+q\) are placed at the corners of a square of sides '\(a\)' on a frictionless plain surface. If the particles are released simultaneously, the kinetic energy of the system when they are infinitely far apart is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Four identical particles, each of mass \(m\) and charge \(+q\), are placed at the four corners of a square of side \(a\) on a frictionless horizontal surface. They are released simultaneously from rest and move apart to infinite separation.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No external forces do work on the system (frictionless surface). The expressions in the problem use CGS electrostatic units (where Coulomb's constant \(k_e = 1\)), and the electrostatic potential energy at infinite separation is taken as zero.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Electrostatic potential energy of a pair of charges \(q_i, q_j\) separated by \(r_{ij}\) in CGS units: \(U_{ij} = \frac{q_i q_j}{r_{ij}}\).<br/>Conservation of mechanical energy: \(K_i + U_i = K_f + U_f\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Initially, the particles are at rest, so \(K_i = 0\).<br/>Among the 4 charges, there are \(\binom{4}{2} = 6\) pairs:<br/>- 4 pairs along the sides of the square, each separated by \(a\).<br/>- 2 pairs along the diagonals of the square, each separated by \(\sqrt{2}a\).<br/>Total initial potential energy:<br/>\(U_i = 4 \left(\frac{q^2}{a}\right) + 2 \left(\frac{q^2}{\sqrt{2}a}\right) = \frac{q^2}{a} (4 + \sqrt{2})\).<br/>When the particles are infinitely far apart, \(U_f = 0\).<br/>By conservation of energy:<br/>\(K_f = U_i - U_f = \frac{q^2}{a}(\sqrt{2} + 4)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since all charges have the same sign, they repel each other and convert all initial electrostatic potential energy into kinetic energy. The total kinetic energy at infinite separation is \(\frac{q^2}{a}(\sqrt{2} + 4)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{q^2}{a}(2\sqrt{2}+1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{q^2}{a}(\sqrt{2}+2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{q^2}{a}(\sqrt{2}+4)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{q^2}{a}(\sqrt{2}+1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q09 - Electric field inside uniformly charged dielectric solid cylinder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A very long charged solid cylinder of radius '\(a\)' contains a uniform charge density \(\rho\). Dielectric constant of the material of the cylinder is \(k\). What will be the magnitude of electric field at a radial distance '\(x\)' (\(x &lt; a\)) from the axis of the cylinder?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A very long solid cylinder of radius \(a\) has uniform volume charge density \(\rho\) and dielectric constant \(k\). We need the electric field magnitude at a radial distance \(x &lt; a\) from the axis.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the cylinder is very long and the charge distribution is axially symmetric, the electric field is purely radial and depends only on the radial distance \(x\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Gauss's law in a linear isotropic dielectric medium of dielectric constant \(k\):<br/>\(\oint \vec{E} \cdot d\vec{A} = \frac{Q_{\text{enc}}}{k\varepsilon_0}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Construct a coaxial cylindrical Gaussian surface of radius \(x\) (\(x &lt; a\)) and length \(L\).<br/>The flux passes only through the curved surface of area \(2\pi x L\):<br/>\(\Phi_E = E (2\pi x L)\).<br/>The free charge enclosed inside this Gaussian cylinder is:<br/>\(Q_{\text{enc}} = \rho (\pi x^2 L)\).<br/>Applying Gauss's law:<br/>\(E (2\pi x L) = \frac{\rho \pi x^2 L}{k\varepsilon_0}\)<br/>\(E = \frac{\rho x}{2k\varepsilon_0}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The electric field inside the uniformly charged cylinder increases linearly with \(x\) and is reduced by the factor \(k\) due to polarization of the dielectric. The magnitude of the electric field is \(\frac{\rho x}{2k\varepsilon_0}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho x}{\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\rho x}{2k\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho x^2}{2a\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\rho x}{2k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q10 - Full-scale deflection current of galvanometer from voltmeter and ammeter conversions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A galvanometer can be converted to a voltmeter of full-scale deflection \(V_0\) by connecting a series resistance \(R_1\) and can be converted to an ammeter of full-scale deflection \(I_0\) by connecting a shunt resistance \(R_2\). What is the current flowing through the galvanometer at its full-scale deflection?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Voltmeter full-scale range: \(V_0\) with series resistance \(R_1\).<br/>Ammeter full-scale range: \(I_0\) with shunt resistance \(R_2\).<br/>Let \(I_g\) be the full-scale deflection current and \(G\) be the internal resistance of the galvanometer.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The galvanometer resistance \(G\) and full-scale deflection current \(I_g\) remain constant in both configurations.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Voltmeter conversion: \(V_0 = I_g (G + R_1)\).<br/>Ammeter conversion: \(I_g G = (I_0 - I_g) R_2\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the voltmeter equation, express \(G\):<br/>\(G = \frac{V_0}{I_g} - R_1\).<br/>Rewrite the ammeter equation:<br/>\(I_g (G + R_2) = I_0 R_2\).<br/>Substitute \(G\) into this equation:<br/>\(I_g \left(\frac{V_0}{I_g} - R_1 + R_2\right) = I_0 R_2\)<br/>\(V_0 - I_g (R_1 - R_2) = I_0 R_2\)<br/>\(I_g (R_1 - R_2) = V_0 - I_0 R_2\)<br/>\(I_g = \frac{V_0 - I_0 R_2}{R_1 - R_2}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The numerator has dimensions of voltage (\(\text{V}\)) and the denominator has dimensions of resistance (\(\Omega\)), yielding current (\(\text{A}\)). The full-scale deflection current through the galvanometer is \(\frac{V_0 - I_0 R_2}{R_1 - R_2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{V_0 - I_0 R_2}{R_1 - R_2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{V_0 + I_0 R_2}{R_1 + R_2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{V_0 - I_0 R_1}{R_2 - R_1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{V_0 + I_0 R_1}{R_1 + R_2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q11 - Magnetic field at common centre of concentric square and circular loop</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Concentric square of side a and circle of radius r connected by a gap G and battery B" /></p><p>As shown in the figure, a single conducting wire is bent to form a loop in the form of a circle of radius '\(r\)' concentrically inside a square of side '\(a\)', where \(a : r = 8 : \pi\). A battery B drives a current through the wire. If the battery B and the gap G are of negligible sizes, determine the strength of magnetic field at the common centre O.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A single conducting wire forms an outer square of side \(a\) and a concentric inner circle of radius \(r\), with \(a : r = 8 : \pi\), i.e., \(r = \frac{\pi a}{8}\). Current \(I\) flows through the wire driven by battery B, and the gap G and battery B have negligible sizes.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Tracing the current from the positive terminal of battery B, it flows counter-clockwise around the outer square, enters the inner circle at the top of gap G, flows clockwise around the circle, and exits at the bottom of gap G back to the square. By the right-hand thumb rule, the counter-clockwise square produces a magnetic field directed out of the page, while the clockwise circle produces a magnetic field directed into the page. The two short radial leads at gap G pass along a line through O and produce zero magnetic field at O.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic field at perpendicular distance \(d\) from a finite straight wire subtending angles \(\theta_1, \theta_2\): \(B = \frac{\mu_0 I}{4\pi d} (\sin\theta_1 + \sin\theta_2)\).<br/>Magnetic field at the centre of a circular loop of radius \(r\): \(B_{\text{circle}} = \frac{\mu_0 I}{2r}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For the square of side \(a\), each of the 4 sides is at perpendicular distance \(d = \frac{a}{2}\) from O and subtends \(\theta_1 = \theta_2 = 45^\circ\):<br/>\(B_{\text{square}} = 4 \times \frac{\mu_0 I}{4\pi (a/2)} (\sin 45^\circ + \sin 45^\circ) = \frac{2\mu_0 I}{\pi a} \left(\frac{2}{\sqrt{2}}\right) = \frac{2\sqrt{2}\mu_0 I}{\pi a}\).<br/>For the circle of radius \(r = \frac{\pi a}{8}\):<br/>\(B_{\text{circle}} = \frac{\mu_0 I}{2r} = \frac{\mu_0 I}{2(\pi a / 8)} = \frac{4\mu_0 I}{\pi a}\).<br/>Since the two fields are in opposite directions and \(4 &gt; 2\sqrt{2}\), the net magnetic field magnitude at O is:<br/>\(B_{\text{net}} = B_{\text{circle}} - B_{\text{square}} = \frac{\mu_0 I}{\pi a} (4 - 2\sqrt{2}) = \frac{\mu_0 I}{\pi a} 2\sqrt{2}(\sqrt{2} - 1)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sqrt{2} - 1 &gt; 0\), the result is positive and has the correct dimensions of magnetic field. The strength of the magnetic field at O is \(\frac{\mu_0 I}{\pi a}2\sqrt{2}(\sqrt{2}-1)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\mu_0 I}{2\pi a}\sqrt{2}(\sqrt{2}-1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\mu_0 I}{2\pi a}(\sqrt{2}+1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\mu_0 I}{\pi a}2\sqrt{2}(\sqrt{2}+1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\mu_0 I}{\pi a}2\sqrt{2}(\sqrt{2}-1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:magnetic-effects-of-current</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q12 - Magnetic force on closed D-shaped current loop in uniform magnetic field</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="D-shaped closed current loop of radius R in a uniform magnetic field into the page" /></p><p>As shown in the figure, a wire is bent to form a D-shaped closed loop, carrying current \(I\), where the curved part is a semi-circle of radius \(R\). The loop is placed in a uniform magnetic field \(B\), which is directed into the plane of the paper. The magnetic force felt by the closed loop is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A closed D-shaped conducting loop (semi-circle of radius \(R\) and straight diameter of length \(2R\)) carries steady current \(I\) in a uniform magnetic field \(\vec{B}\) directed into the plane of the paper.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The magnetic field \(\vec{B}\) is spatially uniform across the entire loop.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The net magnetic force on a current-carrying wire in a uniform magnetic field \(\vec{B}\) is:<br/>\(\vec{F} = I \left(\oint d\vec{l}\right) \times \vec{B}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For any closed loop, the vector sum of all infinitesimal displacement elements around the loop is zero:<br/>\(\oint d\vec{l} = \vec{0}\).<br/>(Equivalently, the force on the semi-circular arc of effective displacement \(2R\) to the right is \(2IRB\) upward, while the force on the straight diameter of length \(2R\) carrying current to the left is \(2IRB\) downward, so they cancel.)<br/>Therefore, \(\vec{F} = I (\vec{0}) \times \vec{B} = \vec{0}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The net magnetic force on any closed current-carrying loop in a uniform magnetic field is always zero. The magnetic force felt by the closed loop is \(0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(IRB\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2IRB\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}IRB\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:magnetic-effects-of-current</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q13 - Equivalent resistance of infinite resistive ladder network</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Infinite resistive ladder network with series 2R and shunt R resistors" /></p><p>What will be the equivalent resistance between the terminals A and B of the infinite resistive network shown in the figure?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>An infinite ladder network of resistors between terminals A and B, where each repeating section consists of a series resistor \(2R\) along the top rail and a parallel (shunt) resistor \(R\) connected to the bottom rail.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the ladder extends to infinity, removing the first repeating section (one \(2R\) and one \(R\) resistor) leaves an identical infinite network whose equivalent resistance is also \(R_{\text{eq}}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Series combination: \(R_s = R_1 + R_2\).<br/>Parallel combination: \(R_p = \frac{R_1 R_2}{R_1 + R_2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>The equivalent resistance \(R_{\text{eq}}\) of the remaining infinite network is in parallel with the first shunt resistor \(R\), and this parallel combination is in series with the first \(2R\) resistor:<br/>\(R_{\text{eq}} = 2R + \frac{R \cdot R_{\text{eq}}}{R + R_{\text{eq}}}\).<br/>Multiply both sides by \((R + R_{\text{eq}})\):<br/>\(R_{\text{eq}}(R + R_{\text{eq}}) = 2R(R + R_{\text{eq}}) + R \cdot R_{\text{eq}}\)<br/>\(R \cdot R_{\text{eq}} + R_{\text{eq}}^2 = 2R^2 + 2R \cdot R_{\text{eq}} + R \cdot R_{\text{eq}}\)<br/>\(R_{\text{eq}}^2 - 2R \cdot R_{\text{eq}} - 2R^2 = 0\).<br/>Solve the quadratic equation for \(R_{\text{eq}}\):<br/>\(R_{\text{eq}} = \frac{2R \pm \sqrt{4R^2 + 8R^2}}{2} = \frac{2R \pm 2\sqrt{3}R}{2} = (1 \pm \sqrt{3})R\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since resistance must be positive, we discard \((1 - \sqrt{3})R &lt; 0\). Also, \(R_{\text{eq}}\) must lie between \(2R\) and \(3R\), and \((\sqrt{3} + 1)R \approx 2.732R\) satisfies this bound. The equivalent resistance between A and B is \((\sqrt{3}+1)R\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{(\sqrt{3}+1)R}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{(\sqrt{3}-1)R}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\frac{R}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((\sqrt{3}+1)R\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q14 - Identifying circuit elements from DC current growth curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Circuit with DC source, switch, ammeter, and closed box" /></p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Graph of current I versus time t rising from zero to a constant value" /></p><p>When a DC voltage is applied at the two ends of a circuit kept in a closed box, it is observed that the current gradually increases from zero to a certain value and then remains constant. What do you think that the circuit contains?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>An inductor opposes any sudden change in current through it by inducing a back EMF (\(e = -L \frac{dI}{dt}\)), whereas a resistor limits the steady-state current according to Ohm's law (\(I_{\text{steady}} = \frac{V}{R}\)).</p>
+      <p><strong>Step 2: Evaluation of Circuit Types</strong><br/>- A resistor alone allows the current to jump instantaneously to \(\frac{V}{R}\) at \(t = 0\).<br/>- A capacitor alone or a resistor and capacitor in series allows an initial current at \(t = 0\) that decays exponentially to zero as the capacitor charges, blocking steady DC.<br/>- A resistor and an inductor in series (an \(R\)-\(L\) circuit) connected to a DC voltage \(V\) follows \(I(t) = \frac{V}{R}\left(1 - e^{-Rt/L}\right)\).</p>
+      <p><strong>Step 3: Application to the Observed Graph</strong><br/>In the \(R\)-\(L\) series circuit, at \(t = 0\), \(I(0) = 0\); as \(t\) increases, the current rises gradually and asymptotically approaches the constant steady-state value \(\frac{V}{R}\), matching the observed \(I\)-\(t\) curve.</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>The closed box contains a resistor and an inductor in series.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>A resistor alone</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>A capacitor alone</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>A resistor and an inductor in series</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>A resistor and a capacitor in series</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q15 - Steady-state current in RC network with multiple cells</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Two-loop circuit with 2 V cells, 4 ohm, 2 ohm, 8 ohm resistors, and a 2 microfarad capacitor" /></p><p>Consider the circuit shown. If all the cells have negligible internal resistance, what will be the current through the \(2\ \Omega\) resistor when steady state is reached?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A two-loop circuit contains three \(2\text{ V}\) cells of negligible internal resistance, resistors of \(4\ \Omega\), \(2\ \Omega\), and \(8\ \Omega\) in the left loop, and an \(8\ \Omega\) resistor, a \(2\ \mu\text{F}\) capacitor, and a \(2\text{ V}\) cell in the right branch.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the steady state for a DC circuit, a fully charged capacitor acts as an open circuit, so zero current flows in the right-hand branch containing the \(2\ \mu\text{F}\) capacitor. We trace the left loop clockwise using Kirchhoff's Voltage Law (KVL).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kirchhoff's Voltage Law: \(\sum \Delta V = 0\) around any closed loop.<br/>Steady-state capacitor condition: \(I_{\text{capacitor branch}} = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(I\) be the steady-state clockwise current in the left loop. In the left loop, the vertical \(2\text{ V}\) cell has its positive terminal at the top and the bottom-left \(2\text{ V}\) cell has its positive terminal on the right, so they oppose each other around the loop.<br/>Applying KVL clockwise around the left loop:<br/>\(+2\text{ V} - I(4\ \Omega) - I(2\ \Omega) - I(8\ \Omega) - 2\text{ V} = 0\)<br/>\(-14I = 0 \implies I = 0\text{ A}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Because the net EMF in the only closed conducting loop is \(2\text{ V} - 2\text{ V} = 0\text{ V}\), no current flows in steady state. The current through the \(2\ \Omega\) resistor is \(0\text{ A}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.66\text{ A}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.29\text{ A}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\text{ A}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0.14\text{ A}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q16 - Mutual inductance of concentric circular and small square loop</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a conducting wire of length \(L\) bent in the form of a circle of radius \(R\) and another conductor of length '\(a\)' (\(a \ll R\)) is bent in the form of a square. The two loops are then placed in same plane such that the square loop is exactly at the centre of the circular loop. What will be the mutual inductance between the two loops?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Total length of the circular wire is \(L\), forming a circle of radius \(R\). Total length of the second wire is \(a\) (\(a \ll R\)), bent into a square placed coplanarly at the centre of the circular loop.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(a \ll R\), the magnetic field produced by a current in the outer circular loop is essentially uniform over the entire area of the small inner square loop and equal to its value at the centre.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic field at the centre of a circular loop of radius \(R\) carrying current \(I\): \(B = \frac{\mu_0 I}{2R}\).<br/>Magnetic flux through a planar loop of area \(A\) perpendicular to \(\vec{B}\): \(\Phi = B A\).<br/>Mutual inductance: \(M = \frac{\Phi}{I}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the circumference of the circle:<br/>\(2\pi R = L \implies R = \frac{L}{2\pi}\).<br/>The magnetic field at the centre due to current \(I\) in the circular loop is:<br/>\(B = \frac{\mu_0 I}{2(L / 2\pi)} = \frac{\mu_0 \pi I}{L}\).<br/>Since the wire of length \(a\) is bent into a square, each side of the square has length \(s = \frac{a}{4}\), so the area of the square loop is:<br/>\(A = s^2 = \left(\frac{a}{4}\right)^2 = \frac{a^2}{16}\).<br/>The magnetic flux linked with the square loop is:<br/>\(\Phi = B A = \left(\frac{\mu_0 \pi I}{L}\right) \left(\frac{a^2}{16}\right) = \mu_0 \frac{\pi a^2}{16L} I\).<br/>Therefore, the mutual inductance is:<br/>\(M = \frac{\Phi}{I} = \mu_0 \frac{\pi a^2}{16L}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions of \(\mu_0 \frac{a^2}{L}\) are \([\mu_0] \cdot \text{L}\), which are the dimensions of inductance. The mutual inductance between the two loops is \(\mu_0 \frac{\pi a^2}{16L}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\mu_0 \frac{\pi a^2}{L}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mu_0 \frac{\pi a^2}{16L}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\mu_0 \frac{\pi a^2}{4L}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\mu_0 \frac{a^2}{4\pi L}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2020_CATEGORYI_MCQ_Q17 - Plane mirror distance for no parallax with convex mirror image</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An object is placed \(60\text{ cm}\) in front of a convex mirror of focal length \(30\text{ cm}\). A plane mirror is now placed facing the object in between the object and the convex mirror such that it covers lower half of the convex mirror. What should be the distance of the plane mirror from the object so that there will be no parallax between the images formed by the two mirrors?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Object distance in front of the convex mirror, \(u = -60\text{ cm}\). Focal length of the convex mirror, \(f = +30\text{ cm}\). A plane mirror is placed between the object and the convex mirror at an unknown distance \(d\) from the object.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the New Cartesian Sign Convention with the pole of the convex mirror as origin and the incident light direction (from object to mirror) as positive. For no parallax between the two images, the virtual image formed by the plane mirror must coincide in position with the virtual image formed by the convex mirror.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Mirror formula: \(\frac{1}{v} + \frac{1}{u} = \frac{1}{f}\).<br/>Plane mirror property: the image is formed as far behind the plane mirror as the object is in front of it.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Find the image position \(v\) for the convex mirror:<br/>\(\frac{1}{v} + \frac{1}{-60} = \frac{1}{30}\)<br/>\(\frac{1}{v} = \frac{1}{30} + \frac{1}{60} = \frac{3}{60} = \frac{1}{20} \implies v = +20\text{ cm}\).<br/>Thus, the image formed by the convex mirror is \(20\text{ cm}\) behind the convex mirror, so its distance from the object is:<br/>\(D = 60\text{ cm} + 20\text{ cm} = 80\text{ cm}\).<br/>For the plane mirror placed at distance \(d\) from the object, its image is formed at distance \(d\) behind the plane mirror, so the distance from the object to the plane mirror's image is \(2d\).<br/>Equating the two image positions for no parallax:<br/>\(2d = 80\text{ cm} \implies d = 40\text{ cm}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(40\text{ cm} &lt; 60\text{ cm}\), the plane mirror lies between the object and the convex mirror (\(20\text{ cm}\) in front of the convex mirror), and its image lies \(40 - 20 = 20\text{ cm}\) behind the convex mirror, coinciding exactly with the convex mirror's image. The distance of the plane mirror from the object is \(40\text{ cm}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(40\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(30\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(20\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(15\text{ cm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

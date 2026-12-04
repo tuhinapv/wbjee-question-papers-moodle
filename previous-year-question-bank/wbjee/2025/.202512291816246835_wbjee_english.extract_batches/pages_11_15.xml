@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q36 - Adjugate of matrix product with inverses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\operatorname{adj} B = A\), \(|P| = |Q| = 1\), then \(\operatorname{adj}(Q^{-1}BP^{-1}) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\operatorname{adj} B = A\) and \(|P| = |Q| = 1\) for square matrices \(P, Q, B\) of the same order.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(|P| = |Q| = 1 \neq 0\), both \(P\) and \(Q\) are invertible.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For invertible matrices \(X, Y, Z\) of the same order, \(\operatorname{adj}(XYZ) = (\operatorname{adj} Z)(\operatorname{adj} Y)(\operatorname{adj} X)\). Also, for any invertible matrix \(M\), \(\operatorname{adj}(M) = |M|M^{-1}\), so \(\operatorname{adj}(M^{-1}) = |M^{-1}|(M^{-1})^{-1} = \frac{1}{|M|}M\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the reversal law for the adjugate: \[\operatorname{adj}(Q^{-1}BP^{-1}) = \operatorname{adj}(P^{-1}) \cdot \operatorname{adj}(B) \cdot \operatorname{adj}(Q^{-1}).\] Since \(|P| = 1\) and \(|Q| = 1\), we have \(\operatorname{adj}(P^{-1}) = \frac{1}{1}P = P\) and \(\operatorname{adj}(Q^{-1}) = \frac{1}{1}Q = Q\). Substituting \(\operatorname{adj} B = A\): \[\operatorname{adj}(Q^{-1}BP^{-1}) = PAQ.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(B\) is invertible, \(|Q^{-1}BP^{-1}| = |B|\) and \(\operatorname{adj}(Q^{-1}BP^{-1}) = |B|PB^{-1}Q = P(|B|B^{-1})Q = PAQ\). Thus, the result is \(PAQ\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PQ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(QAP\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(PAQ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(PA^{-1}Q\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q37 - Continuity and differentiability of absolute value function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = |1 - 2x|\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f\) is continuous at \(c\) if \(\lim_{x \to c} f(x) = f(c)\), and differentiable at \(c\) if the left-hand derivative \(f'(c^-)\) equals the right-hand derivative \(f'(c^+)\).</p><p><strong>Step 2: Evaluation</strong><br/>We can write \(f(x) = |1 - 2x|\) in piecewise form around \(x = \frac{1}{2}\): \[f(x) = \begin{cases} 1 - 2x, & x \lt \frac{1}{2} \\ 2x - 1, & x \ge \frac{1}{2} \end{cases}\]</p><p><strong>Step 3: Application</strong><br/>At \(x = \frac{1}{2}\), \(\lim_{x \to \frac{1}{2}^-} f(x) = 0\), \(\lim_{x \to \frac{1}{2}^+} f(x) = 0\), and \(f\left(\frac{1}{2}\right) = 0\), so \(f(x)\) is continuous at \(x = \frac{1}{2}\). However, the one-sided derivatives are: \[f'\left(\frac{1}{2}^-\right) = -2, \quad f'\left(\frac{1}{2}^+\right) = 2.\] Since \(f'\left(\frac{1}{2}^-\right) \neq f'\left(\frac{1}{2}^+\right)\), \(f(x)\) is not differentiable at \(x = \frac{1}{2}\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f(x)\) is continuous but not differentiable at \(x = \frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x)\) is continuous but not differentiable at \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is differentiable but not continuous at \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is both continuous and differentiable at \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is neither differentiable nor continuous at \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q38 - Sum of even-indexed coefficients in polynomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((1 + x - 2x^2)^6 = 1 + a_1x + a_2x^2 + \dots + a_{12}x^{12}\), then the value of \(a_2 + a_4 + a_6 + \dots + a_{12}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial identity \(P(x) = (1 + x - 2x^2)^6 = 1 + a_1 x + a_2 x^2 + \dots + a_{12} x^{12}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Evaluating \(P(x)\) at \(x = 1\) and \(x = -1\) isolates the sum of even-degree and odd-degree coefficients.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{P(1) + P(-1)}{2} = 1 + a_2 + a_4 + a_6 + \dots + a_{12}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = 1\): \[P(1) = (1 + 1 - 2)^6 = 0^6 = 0 = 1 + a_1 + a_2 + \dots + a_{12}.\] Substituting \(x = -1\): \[P(-1) = (1 - 1 - 2)^6 = (-2)^6 = 64 = 1 - a_1 + a_2 - a_3 + \dots + a_{12}.\] Adding the two equations: \[2(1 + a_2 + a_4 + \dots + a_{12}) = 0 + 64 = 64 \implies 1 + a_2 + a_4 + \dots + a_{12} = 32.\] Subtracting \(1\) from both sides gives: \[a_2 + a_4 + a_6 + \dots + a_{12} = 32 - 1 = 31.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The constant term \(1\) was excluded from the requested sum, leaving \(32 - 1 = 31\). Thus, the value is \(31\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(21\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(31\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(32\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(64\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q39 - Minimum modulus squared with cube roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\omega(\neq 1)\) be a cubic root of unity. Then the minimum value of the set \(\left\{ |a + b\omega + c\omega^2|^2;\ a, b, c \text{ are distinct non-zero integers} \right\}\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\omega \neq 1\) is a complex cube root of unity, and \(a, b, c\) are distinct non-zero integers.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Without loss of generality, by symmetry among \(a, b, c\), we may order the distinct integers as \(a \lt b \lt c\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a non-real cube root of unity \(\omega\), \(\bar{\omega} = \omega^2\), \(\omega^3 = 1\), and \(\omega + \omega^2 = -1\). Also, \(|z|^2 = z\bar{z}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(|a + b\omega + c\omega^2|^2\): \[|a + b\omega + c\omega^2|^2 = (a + b\omega + c\omega^2)(a + b\omega^2 + c\omega)\] \[= a^2 + b^2 + c^2 + (ab + bc + ca)(\omega + \omega^2) = a^2 + b^2 + c^2 - (ab + bc + ca)\] \[= \frac{1}{2}\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right].\] Since \(a \lt b \lt c\) are integers, \(b - a \ge 1\), \(c - b \ge 1\), and \(c - a \ge 2\). Therefore: \[|a + b\omega + c\omega^2|^2 \ge \frac{1}{2}(1^2 + 1^2 + 2^2) = \frac{6}{2} = 3.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Choosing the distinct non-zero integers \(a = 1, b = 2, c = 3\) gives \(\frac{1}{2}\left[(-1)^2 + (-1)^2 + 2^2\right] = 3\). Thus, the minimum value is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(15\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q40 - Divisibility of exponential expression using binomial theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The expression \(2^{4n} - 15n - 1\), where \(n \in \mathbb{N}\) (the set of natural numbers) is divisible by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the expression \(E(n) = 2^{4n} - 15n - 1\) for \(n \in \mathbb{N}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite \(2^{4n} = (2^4)^n = 16^n = (1 + 15)^n\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the binomial theorem, \((1 + x)^n = 1 + nx + \binom{n}{2}x^2 + \binom{n}{3}x^3 + \dots + x^n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \((1 + 15)^n\): \[2^{4n} - 15n - 1 = (1 + 15)^n - 15n - 1 = \left[1 + 15n + \binom{n}{2}15^2 + \binom{n}{3}15^3 + \dots + 15^n\right] - 15n - 1\] \[= 15^2\left[\binom{n}{2} + \binom{n}{3}15 + \dots + 15^{n-2}\right] = 225k,\] where \(k\) is a non-negative integer for all \(n \ge 1\) (with \(k = 0\) when \(n = 1\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(E(1) = 16 - 15 - 1 = 0\), and for \(n = 2\), \(E(2) = 256 - 30 - 1 = 225\). Thus, the expression is divisible by \(225\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(125\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(225\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(325\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(425\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q41 - Expressing unit vector via cross product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a}, \vec{b}, \vec{c}\) be unit vectors. Suppose \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 0\) and the angle between \(\vec{b}\) and \(\vec{c}\) is \(\frac{\pi}{6}\). Then \(\vec{a}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{a}, \vec{b}, \vec{c}\) are unit vectors (\(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\)), \(\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c} = 0\), and the angle between \(\vec{b}\) and \(\vec{c}\) is \(\frac{\pi}{6}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\vec{a}\) is perpendicular to both \(\vec{b}\) and \(\vec{c}\), and \(\vec{b}\) is not parallel to \(\vec{c}\) (angle \(\frac{\pi}{6}\)), \(\vec{a}\) is parallel to \(\vec{b} \times \vec{c}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A unit vector parallel to \(\vec{b} \times \vec{c}\) is \(\pm\frac{\vec{b} \times \vec{c}}{|\vec{b} \times \vec{c}|}\), where \(|\vec{b} \times \vec{c}| = |\vec{b}||\vec{c}|\sin\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the magnitude of the cross product: \[|\vec{b} \times \vec{c}| = (1)(1)\sin\frac{\pi}{6} = \frac{1}{2}.\] Therefore, \[\vec{a} = \pm\frac{\vec{b} \times \vec{c}}{1/2} = \pm 2(\vec{b} \times \vec{c}).\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Taking the magnitude confirms \(|\pm 2(\vec{b} \times \vec{c})| = 2 \cdot \frac{1}{2} = 1 = |\vec{a}|\). Thus, \(\vec{a} = \pm 2(\vec{b} \times \vec{c})\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{b} \times \vec{c}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{c} \times \vec{b}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{b} + \vec{c}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm 2(\vec{b} \times \vec{c})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q42 - Area of parallelogram from adjacent vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\vec{\alpha} = 3\vec{i} - \vec{k}\), \(|\vec{\beta}| = \sqrt{5}\) and \(\vec{\alpha} \cdot \vec{\beta} = 3\), then the area of the parallelogram for which \(\vec{\alpha}\) and \(\vec{\beta}\) are adjacent sides is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\vec{\alpha} = 3\vec{i} - \vec{k}\), \(|\vec{\beta}| = \sqrt{5}\), and \(\vec{\alpha} \cdot \vec{\beta} = 3\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The area of a parallelogram with adjacent sides \(\vec{\alpha}\) and \(\vec{\beta}\) is \(|\vec{\alpha} \times \vec{\beta}|\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Lagrange's identity for vectors, \(|\vec{\alpha} \times \vec{\beta}|^2 = |\vec{\alpha}|^2 |\vec{\beta}|^2 - (\vec{\alpha} \cdot \vec{\beta})^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(|\vec{\alpha}|^2\): \[|\vec{\alpha}|^2 = 3^2 + 0^2 + (-1)^2 = 9 + 1 = 10.\] Substituting into Lagrange's identity: \[|\vec{\alpha} \times \vec{\beta}|^2 = (10)(\sqrt{5})^2 - 3^2 = 10 \cdot 5 - 9 = 50 - 9 = 41.\] Taking the positive square root gives the area \(|\vec{\alpha} \times \vec{\beta}| = \sqrt{41}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(|\vec{\alpha} \cdot \vec{\beta}| = 3 \lt \sqrt{50} = |\vec{\alpha}||\vec{\beta}|\), the vectors are not collinear and the area is \(\sqrt{41}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{17}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{14}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{7}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{41}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q43 - Lagrange identity for cross and dot products</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If '\(\theta\)' is the angle between two vectors \(\vec{a}\) and \(\vec{b}\) such that \(|\vec{a}| = 7\), \(|\vec{b}| = 1\) and \(|\vec{a} \times \vec{b}|^2 = k^2 - (\vec{a} \cdot \vec{b})^2\), then the values of \(k\) and \(\theta\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two vectors \(\vec{a}\) and \(\vec{b}\) have magnitudes \(|\vec{a}| = 7\) and \(|\vec{b}| = 1\), with angle \(\theta\) between them, and satisfy \(|\vec{a} \times \vec{b}|^2 = k^2 - (\vec{a} \cdot \vec{b})^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The angle \(\theta\) between two non-zero vectors lies in \([0, \pi]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\) and \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\), Lagrange's identity gives \(|\vec{a} \times \vec{b}|^2 + (\vec{a} \cdot \vec{b})^2 = |\vec{a}|^2 |\vec{b}|^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the given equation: \[k^2 = |\vec{a} \times \vec{b}|^2 + (\vec{a} \cdot \vec{b})^2 = |\vec{a}|^2 |\vec{b}|^2(\sin^2\theta + \cos^2\theta) = |\vec{a}|^2 |\vec{b}|^2.\] Substituting \(|\vec{a}| = 7\) and \(|\vec{b}| = 1\): \[k^2 = 7^2 \cdot 1^2 = 49 \implies k = 7 \text{ (or } -7\text{)}.\] Since \(\sin^2\theta + \cos^2\theta = 1\) holds identically for every angle \(\theta\), \(\theta\) is completely arbitrary.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(k = 7\) and \(\theta\) is arbitrary.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 1\), \(\theta = 45^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 7\), \(\theta = 60^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(k = 49\), \(\theta = 90^\circ\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(k = 7\) and \(\theta\) is arbitrary</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q44 - Derivative of inverse function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If '\(f\)' is the inverse function of '\(g\)' and \(g'(x) = \frac{1}{1+x^n}\), then the value of \(f'(x)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is the inverse function of \(g\), and \(g'(x) = \frac{1}{1 + x^n}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f = g^{-1}\), the composition satisfies \(g(f(x)) = x\) on the domain of \(f\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the inverse function theorem and chain rule, differentiating \(g(f(x)) = x\) with respect to \(x\) gives \(g'(f(x)) \cdot f'(x) = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Solving for \(f'(x)\): \[f'(x) = \frac{1}{g'(f(x))}.\] Substituting \(f(x)\) into \(g'(u) = \frac{1}{1 + u^n}\): \[g'(f(x)) = \frac{1}{1 + \{f(x)\}^n}.\] Taking the reciprocal gives: \[f'(x) = 1 + \{f(x)\}^n.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f'(x) = 1 + \{f(x)\}^n\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 + \{f(x)\}^n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 - \{f(x)\}^n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\{1 + f(x)\}^n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\{f(x)\}^n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q45 - Telescoping trigonometric product with secant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f_n(x) = \tan \frac{x}{2}(1 + \sec x)(1 + \sec 2x) \dots (1 + \sec 2^n x)\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f_n(x) = \tan\frac{x}{2}(1 + \sec x)(1 + \sec 2x)\dots(1 + \sec 2^n x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We simplify the product factor by factor, assuming all trigonometric terms are defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(\sec\theta = \frac{1}{\cos\theta}\) and \(1 + \cos\theta = 2\cos^2\frac{\theta}{2}\): \[\tan\frac{\theta}{2}(1 + \sec\theta) = \frac{\sin\frac{\theta}{2}}{\cos\frac{\theta}{2}} \cdot \frac{1 + \cos\theta}{\cos\theta} = \frac{\sin\frac{\theta}{2}}{\cos\frac{\theta}{2}} \cdot \frac{2\cos^2\frac{\theta}{2}}{\cos\theta} = \frac{2\sin\frac{\theta}{2}\cos\frac{\theta}{2}}{\cos\theta} = \frac{\sin\theta}{\cos\theta} = \tan\theta.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying this identity repeatedly from left to right: \[\tan\frac{x}{2}(1 + \sec x) = \tan x,\] \[\tan x(1 + \sec 2x) = \tan 2x,\] and continuing through \((1 + \sec 2^n x)\) yields: \[f_n(x) = \tan(2^n x).\] Evaluating at \(x = \frac{\pi}{16}\): \[f_n\left(\frac{\pi}{16}\right) = \tan\left(\frac{2^n \pi}{16}\right).\] For \(n = 2\), \(f_2\left(\frac{\pi}{16}\right) = \tan\left(\frac{4\pi}{16}\right) = \tan\frac{\pi}{4} = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 3\), \(\tan\frac{\pi}{2}\) is undefined; for \(n = 4\), \(\tan\pi = 0\); and for \(n = 5\), \(\tan 2\pi = 0\). Thus, \(f_2\left(\frac{\pi}{16}\right) = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_5\left(\frac{\pi}{16}\right) = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_4\left(\frac{\pi}{16}\right) = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f_3\left(\frac{\pi}{16}\right) = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f_2\left(\frac{\pi}{16}\right) = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q46 - Limit involving greatest integer of negative pi squared</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{x \to 0} \frac{\tan\left([-\pi^2]x^2\right) - x^2 \tan\left([-\pi^2]\right)}{\sin^2 x}\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\lim_{x \to 0} \frac{\tan([-\pi^2]x^2) - x^2\tan([-\pi^2])}{\sin^2 x}\), where \([\cdot]\) is the greatest integer function.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\pi \approx 3.14159\), \(\pi^2 \approx 9.8696\), so \(-\pi^2 \approx -9.8696\). Thus \([-\pi^2] = -10\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the standard trigonometric limits \(\lim_{u \to 0} \frac{\tan u}{u} = 1\) and \(\lim_{x \to 0} \frac{x}{\sin x} = 1\), along with \(\tan(-a) = -\tan a\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \([-\pi^2] = -10\): \[L = \lim_{x \to 0} \frac{\tan(-10x^2) - x^2\tan(-10)}{\sin^2 x} = \lim_{x \to 0} \frac{-\tan(10x^2) + x^2\tan 10}{\sin^2 x}.\] Dividing numerator and denominator by \(x^2\): \[L = \lim_{x \to 0} \frac{-10 \cdot \frac{\tan(10x^2)}{10x^2} + \tan 10}{\left(\frac{\sin x}{x}\right)^2} = \frac{-10(1) + \tan 10}{1^2} = \tan 10 - 10.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the limit equals \(\tan 10 - 10\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\tan 10 - 10\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\tan 9 - 9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q47 - Finding parameters from extreme points of logarithmic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x = -1\) and \(x = 2\) are extreme points of \(f(x) = \alpha \log |x| + \beta x^2 + x\), \((x \neq 0)\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \alpha \log|x| + \beta x^2 + x\) for \(x \neq 0\) has extreme points at \(x = -1\) and \(x = 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \neq 0\), \(\frac{d}{dx}(\log|x|) = \frac{1}{x}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>At any interior extreme point \(c\) where \(f\) is differentiable, \(f'(c) = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\): \[f'(x) = \frac{\alpha}{x} + 2\beta x + 1.\] Setting \(f'(-1) = 0\) and \(f'(2) = 0\): \[f'(-1) = -\alpha - 2\beta + 1 = 0 \implies \alpha + 2\beta = 1,\] \[f'(2) = \frac{\alpha}{2} + 4\beta + 1 = 0 \implies \alpha + 8\beta = -2.\] Subtracting the first equation from the second: \[6\beta = -3 \implies \beta = -\frac{1}{2}.\] Substituting \(\beta = -\frac{1}{2}\) into \(\alpha + 2\beta = 1\): \[\alpha + 2\left(-\frac{1}{2}\right) = 1 \implies \alpha - 1 = 1 \implies \alpha = 2.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(\alpha = 2\) and \(\beta = -\frac{1}{2}\), \(f'(x) = \frac{2}{x} - x + 1\), which equals \(0\) at both \(x = -1\) and \(x = 2\). Thus, \(\alpha = 2, \beta = -\frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = -6, \beta = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = -6, \beta = -\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\alpha = 2, \beta = -\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha = 2, \beta = \frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q48 - Product of focal-like chord segments on parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The line \(y - \sqrt{3}x + 3 = 0\) cuts the parabola \(y^2 = x + 2\) at the points \(P\) and \(Q\). If the co-ordinates of the point \(X\) are \((\sqrt{3}, 0)\), then the value of \(XP \cdot XQ\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line \(y - \sqrt{3}x + 3 = 0\) intersects the parabola \(y^2 = x + 2\) at \(P\) and \(Q\), and \(X\) is the point \((\sqrt{3}, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>First note that \(0 - \sqrt{3}(\sqrt{3}) + 3 = 0\), so \(X(\sqrt{3}, 0)\) lies on the line. The line has slope \(\sqrt{3} = \tan 60^\circ\), so its inclination angle is \(\theta = 60^\circ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In parametric form, any point on the line at signed distance \(r\) from \(X(\sqrt{3}, 0)\) is \((x, y) = (\sqrt{3} + r\cos 60^\circ,\ 0 + r\sin 60^\circ) = \left(\sqrt{3} + \frac{r}{2},\ \frac{\sqrt{3}}{2}r\right)\). If \(r_1, r_2\) are the roots of the resulting quadratic in \(r\), then \(XP \cdot XQ = |r_1 r_2|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the parametric coordinates into \(y^2 = x + 2\): \[\left(\frac{\sqrt{3}}{2}r\right)^2 = \sqrt{3} + \frac{r}{2} + 2 \implies \frac{3}{4}r^2 - \frac{r}{2} - (2 + \sqrt{3}) = 0.\] Multiplying by \(4\): \[3r^2 - 2r - 4(2 + \sqrt{3}) = 0.\] By Vieta's formulas, the product of the roots is \(r_1 r_2 = -\frac{4(2 + \sqrt{3})}{3}\). Hence: \[XP \cdot XQ = |r_1 r_2| = \frac{4(2 + \sqrt{3})}{3}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The discriminant is \((-2)^2 - 4(3)(-4(2+\sqrt{3})) \gt 0\), confirming two real intersections \(P\) and \(Q\). Thus, \(XP \cdot XQ = \frac{4(2+\sqrt{3})}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4(2+\sqrt{3})}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4(2-\sqrt{3})}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5(2+\sqrt{3})}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5(2-\sqrt{3})}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q49 - Bounding function value using Mean Value Theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) be continuous on \([0, 5]\) and differentiable in \((0, 5)\). If \(f(0) = 0\) and \(|f'(x)| \le \frac{1}{5}\) for all \(x\) in \((0, 5)\), then \(\forall x\) in \([0, 5]\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) is continuous on \([0, 5]\), differentiable on \((0, 5)\), \(f(0) = 0\), and \(|f'(x)| \le \frac{1}{5}\) for all \(x \in (0, 5)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x = 0\), \(|f(0)| = 0 \le 1\). For \(x \in (0, 5]\), \(f\) satisfies the hypotheses of Lagrange's Mean Value Theorem on \([0, x]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Lagrange's Mean Value Theorem, for any \(x \in (0, 5]\), there exists \(c \in (0, x)\) such that \(\frac{f(x) - f(0)}{x - 0} = f'(c)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(f(0) = 0\), we have \(f(x) = x f'(c)\). Taking absolute values: \[|f(x)| = |x| \cdot |f'(c)| \le 5 \cdot \frac{1}{5} = 1.\] This inequality also holds at \(x = 0\). Thus \(|f(x)| \le 1\) for all \(x \in [0, 5]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(f(x) = 0\) satisfies all hypotheses, so \(f(x)\) does not have to equal \(\frac{x}{5}\). The sharp bound valid for all \(x \in [0, 5]\) is \(|f(x)| \le 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(|f(x)| \le 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|f(x)| \le \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \frac{x}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|f(x)| \ge 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT1_Q50 - Lower bound on function using Mean Value Theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be a function which is differentiable for all real \(x\). If \(f(2) = -4\) and \(f'(x) \ge 6\) for all \(x \in [2, 4]\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is differentiable for all \(x \in \mathbb{R}\), \(f(2) = -4\), and \(f'(x) \ge 6\) for all \(x \in [2, 4]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is differentiable everywhere, it is continuous on \([2, 4]\) and differentiable on \((2, 4)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Lagrange's Mean Value Theorem on \([2, 4]\), there exists \(c \in (2, 4)\) such that \(\frac{f(4) - f(2)}{4 - 2} = f'(c)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(f(2) = -4\) and using \(f'(c) \ge 6\): \[\frac{f(4) - (-4)}{2} = f'(c) \ge 6 \implies f(4) + 4 \ge 12 \implies f(4) \ge 8.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For the linear function \(f(x) = 6x - 16\), \(f(2) = -4\), \(f'(x) = 6\), and \(f(4) = 8\), showing equality is attainable. Thus, \(f(4) \ge 8\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(4) \lt 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(4) \ge 12\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(4) \ge 8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(4) \lt 12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q51 - Limit of binomial constant term ratio</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a_n\) denote the term independent of \(x\) in the expansion of \(\left[x + \frac{\sin(1/n)}{x^2}\right]^{3n}\), then \(\lim_{n\to\infty} \frac{(a_n)n!}{{}^{3n}P_n}\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_n\) is the term independent of \(x\) in \(\left[x + \frac{\sin(1/n)}{x^2}\right]^{3n}\), and we need \(\lim_{n \to \infty} \frac{(a_n)n!}{{}^{3n}P_n}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n\) is a positive integer tending to \(\infty\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The general term in \((A + B)^N\) is \(T_{r+1} = {}^NC_r A^{N-r} B^r\), and \({}^{3n}C_n = \frac{{}^{3n}P_n}{n!}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Writing the \((r + 1)\)-th term: \[T_{r+1} = {}^{3n}C_r x^{3n - r} \left(\frac{\sin(1/n)}{x^2}\right)^r = {}^{3n}C_r \left(\sin\frac{1}{n}\right)^r x^{3n - 3r}.\] For the term independent of \(x\), set \(3n - 3r = 0 \implies r = n\). Thus: \[a_n = {}^{3n}C_n \left(\sin\frac{1}{n}\right)^n = \frac{{}^{3n}P_n}{n!} \left(\sin\frac{1}{n}\right)^n.\] Substituting into the limit expression: \[\lim_{n\to\infty} \frac{(a_n)n!}{{}^{3n}P_n} = \lim_{n\to\infty} \left(\sin\frac{1}{n}\right)^n.\] As \(n \to \infty\), \(\frac{1}{n} \to 0\), so \(\sin\frac{1}{n} \to 0^+\) and the exponent \(n \to \infty\), giving \(0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For large \(n\), \(0 \lt \sin\frac{1}{n} \lt \frac{1}{n} \le \frac{1}{2}\), so \(0 \lt \left(\sin\frac{1}{n}\right)^n \lt \left(\frac{1}{2}\right)^n \to 0\). Thus, the limit is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e/\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q52 - Maximum number of common normals to parabolas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The maximum number of common normals of \(y^2 = 4ax\) and \(x^2 = 4by\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two standard parabolas: \(y^2 = 4ax\) and \(x^2 = 4by\) (with \(a \neq 0, b \neq 0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(m\) be the slope of a common normal to both parabolas (note that \(m \neq 0\) since no vertical or horizontal line is normal to both, or equivalently \(x = 0\) and \(y = 0\) are not common normals unless \(a\) or \(b\) is zero).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of a normal of slope \(m\) to \(y^2 = 4ax\) is \(y = mx - 2am - am^3\). For \(x^2 = 4by\), interchanging \(x \leftrightarrow y\) and \(a \leftrightarrow b\) gives the normal in terms of \(m_1 = \frac{1}{m}\) as \(x = m_1 y - 2bm_1 - bm_1^3\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the normal to \(x^2 = 4by\) in slope-intercept form with \(m_1 = \frac{1}{m}\): \[x = \frac{y}{m} - \frac{2b}{m} - \frac{b}{m^3} \implies y = mx + 2b + \frac{b}{m^2}.\] For this line to coincide with \(y = mx - 2am - am^3\), their \(y\)-intercepts must be equal: \[-2am - am^3 = 2b + \frac{b}{m^2} \implies am^5 + 2am^3 + 2bm^2 + b = 0.\] This is a polynomial equation of degree \(5\) in \(m\), which can have at most \(5\) distinct real roots.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since each real root \(m\) corresponds to at most one common normal, the maximum number of common normals is \(5\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q53 - Area of equilateral triangle on unit circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(|Z_1| = |Z_2| = |Z_3| = 1\) and \(Z_1 + Z_2 + Z_3 = 0\), then the area of the triangle whose vertices are \(Z_1, Z_2, Z_3\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(Z_1, Z_2, Z_3\) are complex numbers satisfying \(|Z_1| = |Z_2| = |Z_3| = 1\) and \(Z_1 + Z_2 + Z_3 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Geometrically, \(|Z_1| = |Z_2| = |Z_3| = 1\) means the vertices lie on the unit circle centered at the origin, so the circumcenter is \(O(0, 0)\) and the circumradius is \(R = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The centroid of \(\triangle Z_1 Z_2 Z_3\) is \(\frac{Z_1 + Z_2 + Z_3}{3} = 0\), which coincides with the circumcenter. A triangle whose circumcenter and centroid coincide is equilateral. For an equilateral triangle inscribed in a circle of radius \(R\), the side length is \(s = \sqrt{3}R\) and the area is \(\frac{\sqrt{3}}{4}s^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>With \(R = 1\), the side length of the equilateral triangle is \(s = \sqrt{3}(1) = \sqrt{3}\). Therefore, its area is: \[\text{Area} = \frac{\sqrt{3}}{4}(\sqrt{3})^2 = \frac{3\sqrt{3}}{4}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Taking \(Z_1 = 1, Z_2 = \omega, Z_3 = \omega^2\) gives side length \(|1 - \omega| = \sqrt{3}\) and area \(\frac{3\sqrt{3}}{4}\). Thus, the area of the triangle is \(\frac{3\sqrt{3}}{4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3\sqrt{3}}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT2_Q54 - Number of solutions to inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of solutions of \(\sin^{-1} x + \sin^{-1}(1-x) = \cos^{-1} x\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(\sin^{-1} x + \sin^{-1}(1 - x) = \cos^{-1} x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\sin^{-1} x\) and \(\sin^{-1}(1 - x)\) to be defined, we require \(x \in [-1, 1]\) and \(1 - x \in [-1, 1]\), which restricts the domain to \(x \in [0, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x \in [-1, 1]\), \(\sin^{-1} x + \cos^{-1} x = \frac{\pi}{2}\). Also, \(\sin\left(\frac{\pi}{2} - \theta\right) = \cos\theta\) and \(\cos(2\sin^{-1} x) = 1 - 2x^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the equation using \(\cos^{-1} x = \frac{\pi}{2} - \sin^{-1} x\): \[\sin^{-1}(1 - x) = \frac{\pi}{2} - 2\sin^{-1} x.\] Taking the sine of both sides: \[1 - x = \sin\left(\frac{\pi}{2} - 2\sin^{-1} x\right) = \cos(2\sin^{-1} x) = 1 - 2x^2.\] Rearranging gives: \[2x^2 - x = 0 \implies x(2x - 1) = 0 \implies x = 0 \text{ or } x = \frac{1}{2}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking both candidates in the original equation:<br/>For \(x = 0\): \(\sin^{-1}(0) + \sin^{-1}(1) = 0 + \frac{\pi}{2} = \frac{\pi}{2} = \cos^{-1}(0)\). Valid.<br/>For \(x = \frac{1}{2}\): \(\sin^{-1}\left(\frac{1}{2}\right) + \sin^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{6} + \frac{\pi}{6} = \frac{\pi}{3} = \cos^{-1}\left(\frac{1}{2}\right)\). Valid.<br/>Thus, there are \(2\) solutions.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

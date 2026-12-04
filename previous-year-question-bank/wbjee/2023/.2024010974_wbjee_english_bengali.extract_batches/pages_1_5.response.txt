@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q01 - Sum of determinants of two by two matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the matrix \(M_r\) is given by \(M_r = \begin{pmatrix} r & r-1 \\ r-1 & r \end{pmatrix}\) for \(r = 1, 2, 3, \dots\) then</p><p>\[\det(M_1) + \det(M_2) + \dots + \det(M_{2008}) =\]</p><hr/><p>ম্যাট্রিক্স \(M_r = \begin{pmatrix} r & r-1 \\ r-1 & r \end{pmatrix},\ r = 1, 2, 3, \dots\) দেওয়া আছে। সেক্ষেত্রে</p><p>\[\det(M_1) + \det(M_2) + \dots + \det(M_{2008}) =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For each natural number \(r = 1, 2, 3, \dots\), the matrix is defined as \(M_r = \begin{pmatrix} r & r-1 \\ r-1 & r \end{pmatrix}\). We need to evaluate the sum \(\sum_{r=1}^{2008} \det(M_r)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The determinant of a \(2 \times 2\) matrix \(\begin{pmatrix} a & b \\ c & d \end{pmatrix}\) is \(ad - bc\) using standard matrix algebra.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\det(M_r) = r^2 - (r-1)^2\)<br/>2. Algebraic identity: \(x^2 - y^2 = (x - y)(x + y)\)<br/>3. Sum of the first \(n\) odd natural numbers: \(\sum_{r=1}^{n} (2r - 1) = n^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the determinant of \(M_r\):<br/>\[\det(M_r) = r \cdot r - (r-1)(r-1) = r^2 - (r-1)^2 = (r - (r-1))(r + (r-1)) = 2r - 1\]<br/>Now sum \(\det(M_r)\) from \(r = 1\) to \(r = 2008\):<br/>\[\sum_{r=1}^{2008} \det(M_r) = \sum_{r=1}^{2008} (2r - 1) = 1 + 3 + 5 + \dots + 4015\]<br/>Since the sum of the first \(n\) consecutive odd positive integers is \(n^2\), for \(n = 2008\) we obtain \((2008)^2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(\det(M_1) = 1 = 1^2\); for \(n = 2\), \(\det(M_1) + \det(M_2) = 1 + 3 = 4 = 2^2\). The pattern holds. Thus, the final answer is \((2008)^2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রতিটি স্বাভাবিক সংখ্যা \(r = 1, 2, 3, \dots\)-এর জন্য ম্যাট্রিক্সটি হল \(M_r = \begin{pmatrix} r & r-1 \\ r-1 & r \end{pmatrix}\)। আমাদের \(\sum_{r=1}^{2008} \det(M_r)\)-এর মান নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>সাধারণ ম্যাট্রিক্স বীজগণিত অনুযায়ী একটি \(2 \times 2\) ম্যাট্রিক্স \(\begin{pmatrix} a & b \\ c & d \end{pmatrix}\)-এর নির্ণায়ক হল \(ad - bc\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\det(M_r) = r^2 - (r-1)^2\)<br/>২. বীজগাণিতিক অভেদ: \(x^2 - y^2 = (x - y)(x + y)\)<br/>৩. প্রথম \(n\)-টি বিজোড় স্বাভাবিক সংখ্যার সমষ্টি: \(\sum_{r=1}^{n} (2r - 1) = n^2\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে \(M_r\)-এর নির্ণায়ক নির্ণয় করি:<br/>\[\det(M_r) = r \cdot r - (r-1)(r-1) = r^2 - (r-1)^2 = (r - (r-1))(r + (r-1)) = 2r - 1\]<br/>এখন \(r = 1\) থেকে \(r = 2008\) পর্যন্ত \(\det(M_r)\)-এর সমষ্টি নির্ণয় করি:<br/>\[\sum_{r=1}^{2008} \det(M_r) = \sum_{r=1}^{2008} (2r - 1) = 1 + 3 + 5 + \dots + 4015\]<br/>যেহেতু প্রথম \(n\)-টি ক্রমিক বিজোড় ধনাত্মক পূর্ণসংখ্যার সমষ্টি \(n^2\), তাই \(n = 2008\)-এর জন্য সমষ্টি হবে \((2008)^2\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\)-এর জন্য \(\det(M_1) = 1 = 1^2\) এবং \(n = 2\)-এর জন্য \(\det(M_1) + \det(M_2) = 1 + 3 = 4 = 2^2\)। সুতরাং সূত্রটি সঠিক। অতএব, চূড়ান্ত উত্তর হল \((2008)^2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2007\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2008\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2008)^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2007)^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q02 - Determinant with power sums of quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta\) be the roots of the equation \(ax^2 + bx + c = 0\), \(a, b, c\) real and \(s_n = \alpha^n + \beta^n\) and</p><p>\[\begin{vmatrix} 3 & 1+s_1 & 1+s_2 \\ 1+s_1 & 1+s_2 & 1+s_3 \\ 1+s_2 & 1+s_3 & 1+s_4 \end{vmatrix} = k \frac{(a+b+c)^2}{a^4} \text{ then } k =\]</p><hr/><p>মনে কর, \(\alpha, \beta\) সমীকরণ \(ax^2 + bx + c = 0\)-এর দুটি বীজ, যেখানে \(a, b, c\) বাস্তব এবং \(s_n = \alpha^n + \beta^n\) ও</p><p>\[\begin{vmatrix} 3 & 1+s_1 & 1+s_2 \\ 1+s_1 & 1+s_2 & 1+s_3 \\ 1+s_2 & 1+s_3 & 1+s_4 \end{vmatrix} = k \frac{(a+b+c)^2}{a^4} \text{ তাহলে } k =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta\) are the roots of \(ax^2 + bx + c = 0\) with \(a, b, c \in \mathbb{R}\) (\(a \neq 0\)), and \(s_n = \alpha^n + \beta^n\). We are given \(\Delta = \begin{vmatrix} 3 & 1+s_1 & 1+s_2 \\ 1+s_1 & 1+s_2 & 1+s_3 \\ 1+s_2 & 1+s_3 & 1+s_4 \end{vmatrix} = k \frac{(a+b+c)^2}{a^4}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a \neq 0\) so that the quadratic equation has two roots \(\alpha, \beta\). Standard Vieta's formulas and determinant multiplication properties apply.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\alpha + \beta = -\frac{b}{a}\) and \(\alpha\beta = \frac{c}{a}\)<br/>2. \(\det(PQ) = \det(P)\det(Q)\) and \(\det(P^T) = \det(P)\)<br/>3. Vandermonde determinant: \(\begin{vmatrix} 1 & 1 & 1 \\ 1 & \alpha & \beta \\ 1 & \alpha^2 & \beta^2 \end{vmatrix} = (\alpha - 1)(\beta - 1)(\beta - \alpha)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Write each entry of \(\Delta\) using \(s_n = \alpha^n + \beta^n\) and \(3 = 1 + 1 + 1\):<br/>\[\Delta = \begin{vmatrix} 1+1+1 & 1+\alpha+\beta & 1+\alpha^2+\beta^2 \\ 1+\alpha+\beta & 1+\alpha^2+\beta^2 & 1+\alpha^3+\beta^3 \\ 1+\alpha^2+\beta^2 & 1+\alpha^3+\beta^3 & 1+\alpha^4+\beta^4 \end{vmatrix}\]<br/>This matrix equals \(P P^T\), where \(P = \begin{pmatrix} 1 & 1 & 1 \\ 1 & \alpha & \beta \\ 1 & \alpha^2 & \beta^2 \end{pmatrix}\). Therefore,<br/>\[\Delta = (\det P)^2 = \left[(\alpha - 1)(\beta - 1)(\beta - \alpha)\right]^2 = (\alpha - 1)^2(\beta - 1)^2(\beta - \alpha)^2\]<br/>Compute \((\alpha - 1)(\beta - 1)\):<br/>\[(\alpha - 1)(\beta - 1) = \alpha\beta - (\alpha + \beta) + 1 = \frac{c}{a} + \frac{b}{a} + 1 = \frac{a + b + c}{a}\]<br/>Compute \((\beta - \alpha)^2\):<br/>\[(\beta - \alpha)^2 = (\alpha + \beta)^2 - 4\alpha\beta = \frac{b^2}{a^2} - \frac{4c}{a} = \frac{b^2 - 4ac}{a^2}\]<br/>Multiplying these together gives:<br/>\[\Delta = \frac{(a + b + c)^2}{a^2} \cdot \frac{b^2 - 4ac}{a^2} = (b^2 - 4ac)\frac{(a + b + c)^2}{a^4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(k \frac{(a+b+c)^2}{a^4}\), if \(\alpha = \beta\) (i.e., \(b^2 - 4ac = 0\)), the columns of \(P\) are linearly dependent so \(\Delta = 0\), which matches \(k = 0\). Thus, \(k = b^2 - 4ac\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(ax^2 + bx + c = 0\) (\(a, b, c \in \mathbb{R}, a \neq 0\)) সমীকরণের দুটি বীজ \(\alpha, \beta\) এবং \(s_n = \alpha^n + \beta^n\)। প্রদত্ত আছে \(\Delta = \begin{vmatrix} 3 & 1+s_1 & 1+s_2 \\ 1+s_1 & 1+s_2 & 1+s_3 \\ 1+s_2 & 1+s_3 & 1+s_4 \end{vmatrix} = k \frac{(a+b+c)^2}{a^4}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(a \neq 0\), যাতে দ্বিঘাত সমীকরণটির দুটি বীজ \(\alpha, \beta\) থাকে। ভিয়েতার সূত্র এবং নির্ণায়কের গুণন ধর্ম প্রযোজ্য।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\alpha + \beta = -\frac{b}{a}\) এবং \(\alpha\beta = \frac{c}{a}\)<br/>২. \(\det(PQ) = \det(P)\det(Q)\) এবং \(\det(P^T) = \det(P)\)<br/>৩. ভ্যানডারমন্ডে নির্ণায়ক: \(\begin{vmatrix} 1 & 1 & 1 \\ 1 & \alpha & \beta \\ 1 & \alpha^2 & \beta^2 \end{vmatrix} = (\alpha - 1)(\beta - 1)(\beta - \alpha)\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(s_n = \alpha^n + \beta^n\) এবং \(3 = 1 + 1 + 1\) ব্যবহার করে পাই:<br/>\[\Delta = \begin{vmatrix} 1+1+1 & 1+\alpha+\beta & 1+\alpha^2+\beta^2 \\ 1+\alpha+\beta & 1+\alpha^2+\beta^2 & 1+\alpha^3+\beta^3 \\ 1+\alpha^2+\beta^2 & 1+\alpha^3+\beta^3 & 1+\alpha^4+\beta^4 \end{vmatrix}\]<br/>এই ম্যাট্রিক্সটি \(P P^T\)-এর সমান, যেখানে \(P = \begin{pmatrix} 1 & 1 & 1 \\ 1 & \alpha & \beta \\ 1 & \alpha^2 & \beta^2 \end{pmatrix}\)। অতএব,<br/>\[\Delta = (\det P)^2 = \left[(\alpha - 1)(\beta - 1)(\beta - \alpha)\right]^2 = (\alpha - 1)^2(\beta - 1)^2(\beta - \alpha)^2\]<br/>\((\alpha - 1)(\beta - 1)\)-এর মান নির্ণয় করি:<br/>\[(\alpha - 1)(\beta - 1) = \alpha\beta - (\alpha + \beta) + 1 = \frac{c}{a} + \frac{b}{a} + 1 = \frac{a + b + c}{a}\]<br/>\((\beta - \alpha)^2\)-এর মান নির্ণয় করি:<br/>\[(\beta - \alpha)^2 = (\alpha + \beta)^2 - 4\alpha\beta = \frac{b^2}{a^2} - \frac{4c}{a} = \frac{b^2 - 4ac}{a^2}\]<br/>উভয় মান গুণ করে পাই:<br/>\[\Delta = \frac{(a + b + c)^2}{a^2} \cdot \frac{b^2 - 4ac}{a^2} = (b^2 - 4ac)\frac{(a + b + c)^2}{a^4}\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(k \frac{(a+b+c)^2}{a^4}\)-এর সাথে তুলনা করে দেখা যায়, \(\alpha = \beta\) (অর্থাৎ \(b^2 - 4ac = 0\)) হলে \(P\)-এর স্তম্ভগুলি রৈখিকভাবে নির্ভরশীল হয় এবং \(\Delta = 0\) হয়, যা \(k = 0\)-এর সাথে সামঞ্জস্যপূর্ণ। সুতরাং, \(k = b^2 - 4ac\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(b^2 - 4ac\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b^2 + 4ac\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b^2 + 2ac\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4ac - b^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q03 - Divisibility of determinant of three by three matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 2 & 0 & 3 \\ 4 & 7 & 11 \\ 5 & 4 & 8 \end{pmatrix}\). Then</p><hr/><p>মনে কর, \(A = \begin{pmatrix} 2 & 0 & 3 \\ 4 & 7 & 11 \\ 5 & 4 & 8 \end{pmatrix}\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given \(3 \times 3\) matrix is \(A = \begin{pmatrix} 2 & 0 & 3 \\ 4 & 7 & 11 \\ 5 & 4 & 8 \end{pmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard cofactor expansion along the first row is used to evaluate \(\det A\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(A = \begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix}\), \(\det A = a_{11}(a_{22}a_{33} - a_{23}a_{32}) - a_{12}(a_{21}a_{33} - a_{23}a_{31}) + a_{13}(a_{21}a_{32} - a_{22}a_{31})\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expand along the first row:<br/>\[\det A = 2(7 \cdot 8 - 11 \cdot 4) - 0(4 \cdot 8 - 11 \cdot 5) + 3(4 \cdot 4 - 7 \cdot 5)\]<br/>\[\det A = 2(56 - 44) - 0 + 3(16 - 35)\]<br/>\[\det A = 2(12) + 3(-19) = 24 - 57 = -33\]<br/>Since \(-33 = 11 \times (-3)\), \(\det A\) is a nonzero integer multiple of \(11\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Also note that the columns are not unit vectors (for example, \(2^2 + 4^2 + 5^2 = 45 \neq 1\)), so \(A\) is not orthogonal, and \(\det A = -33 \neq 0\). Therefore, \(\det A\) is divisible by \(11\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত \(3 \times 3\) ম্যাট্রিক্সটি হল \(A = \begin{pmatrix} 2 & 0 & 3 \\ 4 & 7 & 11 \\ 5 & 4 & 8 \end{pmatrix}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>প্রথম সারি বরাবর সহগুণক বিস্তারের মাধ্যমে \(\det A\) নির্ণয় করা হবে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(A = \begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix}\)-এর জন্য \(\det A = a_{11}(a_{22}a_{33} - a_{23}a_{32}) - a_{12}(a_{21}a_{33} - a_{23}a_{31}) + a_{13}(a_{21}a_{32} - a_{22}a_{31})\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম সারি বরাবর বিস্তার করে পাই:<br/>\[\det A = 2(7 \cdot 8 - 11 \cdot 4) - 0(4 \cdot 8 - 11 \cdot 5) + 3(4 \cdot 4 - 7 \cdot 5)\]<br/>\[\det A = 2(56 - 44) - 0 + 3(16 - 35)\]<br/>\[\det A = 2(12) + 3(-19) = 24 - 57 = -33\]<br/>যেহেতু \(-33 = 11 \times (-3)\), তাই \(\det A\) সংখ্যাটি \(11\) দ্বারা বিভাজ্য।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A\)-এর স্তম্ভ ভেক্টরগুলি একক ভেক্টর নয় (\(2^2 + 4^2 + 5^2 = 45 \neq 1\)), তাই \(A\) লম্ব ম্যাট্রিক্স নয় এবং \(\det A = -33 \neq 0\)। অতএব, \(\det A, 11\) দ্বারা বিভাজ্য।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\det A\) is divisible by \(11\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\det A\) is not divisible by \(11\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\det A = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A\) is orthogonal matrix</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q04 - Composition of two transitive relations on a set</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) be a nonvoid set. If \(\rho_1\) and \(\rho_2\) be the transitive relations on \(X\), then</p><p>(\(\circ\) denotes the composition of relations)</p><hr/><p>মনে কর, \(X\) একটি অশূণ্য সেট। যদি \(\rho_1\) ও \(\rho_2\) \(X\)-এর সংজ্ঞাত সংক্রমণ সম্বন্ধ হয়, তবে</p><p>(\(\circ\) সংযোজক সম্বন্ধ বোঝায়)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on a set \(X\) is transitive if \((a, b) \in \rho\) and \((b, c) \in \rho\) imply \((a, c) \in \rho\). The composition \(\rho_1 \circ \rho_2\) is a relation on \(X\) defined by \((a, c) \in \rho_1 \circ \rho_2\) if there exists \(b \in X\) such that \((a, b) \in \rho_2\) and \((b, c) \in \rho_1\) (or vice versa depending on convention; in either case, \(\rho_1 \circ \rho_2 \subseteq X \times X\)).</p><p><strong>Step 2: Evaluation</strong><br/>Since \(\rho_1 \subseteq X \times X\) and \(\rho_2 \subseteq X \times X\), their composition \(\rho_1 \circ \rho_2\) is always a well-defined relation on \(X\). However, \(\rho_1 \circ \rho_2\) is not necessarily transitive (nor necessarily an equivalence relation).</p><p><strong>Step 3: Application (Counterexample)</strong><br/>Let \(X = \{1, 2, 3, 4\}\), \(\rho_1 = \{(1, 2), (3, 4)\}\), and \(\rho_2 = \{(2, 3), (4, 1)\}\). Both \(\rho_1\) and \(\rho_2\) are vacuously transitive because neither contains any pair of the form \((x, y), (y, z)\). Under the composition \(\rho_1 \circ \rho_2\), we have \((2, 3) \in \rho_2\) and \((3, 4) \in \rho_1 \implies (2, 4) \in \rho_1 \circ \rho_2\), and \((4, 1) \in \rho_2\) and \((1, 2) \in \rho_1 \implies (4, 2) \in \rho_1 \circ \rho_2\). Here \((2, 4) \in \rho_1 \circ \rho_2\) and \((4, 2) \in \rho_1 \circ \rho_2\), yet \((2, 2) \notin \rho_1 \circ \rho_2\). Hence \(\rho_1 \circ \rho_2\) is not transitive.</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the composition \(\rho_1 \circ \rho_2\) of two transitive relations on \(X\) is not a transitive relation in general.</p><hr/><p><strong>ধাপ ১: তাত্ত্বিক নীতি</strong><br/>কোনো সেট \(X\)-এর ওপর একটি সম্বন্ধ \(\rho\) সংক্রমণ সম্বন্ধ হবে যদি \((a, b) \in \rho\) এবং \((b, c) \in \rho\) থেকে \((a, c) \in \rho\) পাওয়া যায়। দুটি সম্বন্ধ \(\rho_1\) ও \(\rho_2\)-এর সংযোজন \(\rho_1 \circ \rho_2\) হল \(X\)-এর ওপর একটি সম্বন্ধ, যেখানে \((a, c) \in \rho_1 \circ \rho_2\) হবে যদি এমন একটি \(b \in X\) থাকে যাতে \((a, b) \in \rho_2\) ও \((b, c) \in \rho_1\) হয়।</p><p><strong>ধাপ ২: মূল্যায়ন</strong><br/>যেহেতু \(\rho_1 \subseteq X \times X\) এবং \(\rho_2 \subseteq X \times X\), তাই \(\rho_1 \circ \rho_2\) সর্বদাই \(X\)-এর ওপর একটি সংজ্ঞাত সম্বন্ধ। কিন্তু \(\rho_1 \circ \rho_2\) সর্বদা সংক্রমণ সম্বন্ধ (বা সমতুল্যতা সম্বন্ধ) হয় না।</p><p><strong>ধাপ ৩: প্রয়োগ (প্রতিউদাহরণ)</strong><br/>ধরি \(X = \{1, 2, 3, 4\}\), \(\rho_1 = \{(1, 2), (3, 4)\}\) এবং \(\rho_2 = \{(2, 3), (4, 1)\}\)। উভয় সম্বন্ধই শূন্যভাবে (vacuously) সংক্রমণ সম্বন্ধ কারণ কোনোটিতেই \((x, y), (y, z)\) আকারের ক্রমজোড় নেই। এখন \(\rho_1 \circ \rho_2\)-এর ক্ষেত্রে \((2, 3) \in \rho_2\) ও \((3, 4) \in \rho_1 \implies (2, 4) \in \rho_1 \circ \rho_2\) এবং \((4, 1) \in \rho_2\) ও \((1, 2) \in \rho_1 \implies (4, 2) \in \rho_1 \circ \rho_2\)। কিন্তু \((2, 4)\) এবং \((4, 2)\) থাকলেও \((2, 2) \notin \rho_1 \circ \rho_2\)। সুতরাং \(\rho_1 \circ \rho_2\) সংক্রমণ সম্বন্ধ নয়।</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, দুটি সংক্রমণ সম্বন্ধ \(\rho_1\) ও \(\rho_2\)-এর সংযোজন \(\rho_1 \circ \rho_2\) সাধারণভাবে সংক্রমণ সম্বন্ধ নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_1 \circ \rho_2\) is transitive relation</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho_1 \circ \rho_2\) is not transitive relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_1 \circ \rho_2\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho_1 \circ \rho_2\) is not any relation on \(X\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q05 - Probabilities of two independent events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) and \(B\) are two independent events. The probability that both \(A\) and \(B\) happen is \(\frac{1}{12}\) and probability that neither \(A\) nor \(B\) happen is \(\frac{1}{2}\). Then</p><hr/><p>মনে কর, \(A\) ও \(B\) পরস্পর নির্ভরশীল নয় এমন দুটি ঘটনা। \(A\) ও \(B\) উভয়েই ঘটবে এমন সম্ভাবনা হল \(\frac{1}{12}\) এবং \(A\) ও \(B\)-এর কেউই হবে না এমন সম্ভাবনা হল \(\frac{1}{2}\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) and \(B\) are independent events with \(P(A \cap B) = \frac{1}{12}\) and \(P(\bar{A} \cap \bar{B}) = \frac{1}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P(A) = x\) and \(P(B) = y\), where \(0 \le x, y \le 1\). Since \(A\) and \(B\) are independent, \(\bar{A}\) and \(\bar{B}\) are also independent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(P(A \cap B) = P(A)P(B)\)<br/>2. \(P(\bar{A} \cap \bar{B}) = (1 - P(A))(1 - P(B))\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the given conditions:<br/>\[xy = \frac{1}{12}\]<br/>\[(1 - x)(1 - y) = \frac{1}{2} \implies 1 - (x + y) + xy = \frac{1}{2}\]<br/>Substitute \(xy = \frac{1}{12}\):<br/>\[1 - (x + y) + \frac{1}{12} = \frac{1}{2} \implies x + y = \frac{13}{12} - \frac{6}{12} = \frac{7}{12}\]<br/>Thus \(x\) and \(y\) are the roots of the quadratic equation:<br/>\[t^2 - \frac{7}{12}t + \frac{1}{12} = 0 \implies 12t^2 - 7t + 1 = 0 \implies (3t - 1)(4t - 1) = 0\]<br/>Hence, the two probabilities are \(\frac{1}{3}\) and \(\frac{1}{4}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(\frac{1}{3} \cdot \frac{1}{4} = \frac{1}{12}\) and \(\left(1 - \frac{1}{3}\right)\left(1 - \frac{1}{4}\right) = \frac{2}{3} \cdot \frac{3}{4} = \frac{1}{2}\). Thus, \(P(A) = \frac{1}{3}, P(B) = \frac{1}{4}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(A\) ও \(B\) দুটি স্বাধীন ঘটনা যেখানে \(P(A \cap B) = \frac{1}{12}\) এবং \(P(\bar{A} \cap \bar{B}) = \frac{1}{2}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>ধরি \(P(A) = x\) এবং \(P(B) = y\), যেখানে \(0 \le x, y \le 1\)। যেহেতু \(A\) ও \(B\) স্বাধীন, তাই \(\bar{A}\) ও \(\bar{B}\)-ও স্বাধীন।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(P(A \cap B) = P(A)P(B)\)<br/>২. \(P(\bar{A} \cap \bar{B}) = (1 - P(A))(1 - P(B))\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত শর্ত থেকে পাই:<br/>\[xy = \frac{1}{12}\]<br/>\[(1 - x)(1 - y) = \frac{1}{2} \implies 1 - (x + y) + xy = \frac{1}{2}\]<br/>\(xy = \frac{1}{12}\) বসিয়ে পাই:<br/>\[1 - (x + y) + \frac{1}{12} = \frac{1}{2} \implies x + y = \frac{13}{12} - \frac{6}{12} = \frac{7}{12}\]<br/>সুতরাং \(x\) এবং \(y\) নিম্নলিখিত দ্বিঘাত সমীকরণের বীজ:<br/>\[t^2 - \frac{7}{12}t + \frac{1}{12} = 0 \implies 12t^2 - 7t + 1 = 0 \implies (3t - 1)(4t - 1) = 0\]<br/>অতএব, সম্ভাবনা দুটি হল \(\frac{1}{3}\) এবং \(\frac{1}{4}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যাচাই: \(\frac{1}{3} \cdot \frac{1}{4} = \frac{1}{12}\) এবং \(\left(1 - \frac{1}{3}\right)\left(1 - \frac{1}{4}\right) = \frac{2}{3} \cdot \frac{3}{4} = \frac{1}{2}\)। সুতরাং, \(P(A) = \frac{1}{3}, P(B) = \frac{1}{4}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P(A) = \frac{1}{3}, P(B) = \frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(A) = \frac{1}{2}, P(B) = \frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(A) = \frac{1}{6}, P(B) = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P(A) = \frac{2}{3}, P(B) = \frac{1}{8}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q06 - Validity of set theoretic difference identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A, B, C\) are subsets of set \(X\). Then consider the validity of the following set theoretic statement :</p><hr/><p>মনে কর, \(A, B, C\) সেট \(X\)-এর উপসেট। সেক্ষেত্রে নিম্নলিখিত সেটতাত্ত্বিক বিবৃতিগুলির যথার্থতা নির্ণয় কর :</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For any subsets \(P, Q \subseteq X\), the set difference is defined as \(P \setminus Q = \{x \in X : x \in P \text{ and } x \notin Q\} = P \cap Q^c\), where \(Q^c = X \setminus Q\) is the complement of \(Q\) in \(X\).</p><p><strong>Step 2: Evaluation</strong><br/>Consider the identity \((A \setminus B) \setminus C = A \setminus (B \cup C)\). Using the complement representation and De Morgan's law \((B \cup C)^c = B^c \cap C^c\):<br/>\[(A \setminus B) \setminus C = (A \cap B^c) \cap C^c = A \cap (B^c \cap C^c) = A \cap (B \cup C)^c = A \setminus (B \cup C)\]</p><p><strong>Step 3: Application</strong><br/>Let us also verify why the other statements do not hold in general:<br/>- For \(A \cup (B \setminus C) = (A \cup B) \setminus (A \cup C)\), any element \(x \in A\) belongs to the left-hand side but not to the right-hand side.<br/>- For \((A \cup B) \setminus A = A \setminus B\), the left-hand side equals \(B \setminus A\), which is generally different from \(A \setminus B\).<br/>- For \(A \setminus C = B \setminus C\), this does not hold unless \(A\) and \(B\) agree outside \(C\).</p><p><strong>Step 4: Final Conclusion</strong><br/>The valid set theoretic identity is \((A \setminus B) \setminus C = A \setminus (B \cup C)\).</p><hr/><p><strong>ধাপ ১: তাত্ত্বিক নীতি</strong><br/>যেকোনো উপসেট \(P, Q \subseteq X\)-এর জন্য সেট অন্তর হল \(P \setminus Q = \{x \in X : x \in P \text{ এবং } x \notin Q\} = P \cap Q^c\), যেখানে \(Q^c = X \setminus Q\) হল \(X\)-এ \(Q\)-এর পূরক সেট।</p><p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\((A \setminus B) \setminus C = A \setminus (B \cup C)\) অভেদটি বিবেচনা করি। পূরক সেট এবং ডি মরগ্যানের সূত্র \((B \cup C)^c = B^c \cap C^c\) ব্যবহার করে পাই:<br/>\[(A \setminus B) \setminus C = (A \cap B^c) \cap C^c = A \cap (B^c \cap C^c) = A \cap (B \cup C)^c = A \setminus (B \cup C)\]</p><p><strong>ধাপ ৩: প্রয়োগ</strong><br/>অন্যান্য বিবৃতিগুলি সাধারণভাবে সত্য নয়:<br/>- \(A \cup (B \setminus C) = (A \cup B) \setminus (A \cup C)\)-তে \(x \in A\) বামপক্ষে থাকলেও ডানপক্ষে থাকে না।<br/>- \((A \cup B) \setminus A = A \setminus B\)-এর বামপক্ষ হল \(B \setminus A\), যা সাধারণত \(A \setminus B\)-এর সমান নয়।<br/>- \(A \setminus C = B \setminus C\) সাধারণভাবে সত্য নয়।</p><p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>সুতরাং সঠিক সেটতাত্ত্বিক অভেদটি হল \((A \setminus B) \setminus C = A \setminus (B \cup C)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A \cup (B \setminus C) = (A \cup B) \setminus (A \cup C)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((A \setminus B) \setminus C = A \setminus (B \cup C)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((A \cup B) \setminus A = A \setminus B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A \setminus C = B \setminus C\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sets</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q07 - Trigonometric equation from geometric progression condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\frac{1}{6} \sin \theta\), \(\cos \theta\), \(\tan \theta\) are in G.P, then the solution set of \(\theta\) is</p><p>(Here \(n \in \mathbb{N}\))</p><hr/><p>যদি \(\frac{1}{6} \sin \theta\), \(\cos \theta\), \(\tan \theta\) সমান্তর প্রগতিতে থাকে তবে \(\theta\)-এর সমাধান রাশি হবে</p><p>(এখানে \(n \in \mathbb{N}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>As per the English version (which takes precedence), \(\frac{1}{6}\sin\theta, \cos\theta, \tan\theta\) are in geometric progression (G.P.), with \(n \in \mathbb{N}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\tan\theta\) to be defined and the terms to form a G.P., \(\cos\theta \neq 0\) and \(\sin\theta \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Three numbers \(a, b, c\) are in G.P. if \(b^2 = ac\).<br/>2. \(\sin^2\theta + \cos^2\theta = 1\) and \(\tan\theta = \frac{\sin\theta}{\cos\theta}\).<br/>3. General solution of \(\cos\theta = \cos\alpha\) is \(\theta = 2n\pi \pm \alpha\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the G.P. condition:<br/>\[\cos^2\theta = \left(\frac{1}{6}\sin\theta\right) \tan\theta = \frac{\sin^2\theta}{6\cos\theta}\]<br/>Multiply both sides by \(6\cos\theta\) and substitute \(\sin^2\theta = 1 - \cos^2\theta\):<br/>\[6\cos^3\theta = 1 - \cos^2\theta \implies 6\cos^3\theta + \cos^2\theta - 1 = 0\]<br/>Notice that \(\cos\theta = \frac{1}{2}\) satisfies the equation: \(6\left(\frac{1}{8}\right) + \frac{1}{4} - 1 = \frac{3}{4} + \frac{1}{4} - 1 = 0\). Factoring out \((2\cos\theta - 1)\):<br/>\[(2\cos\theta - 1)(3\cos^2\theta + 2\cos\theta + 1) = 0\]<br/>For the quadratic factor \(3\cos^2\theta + 2\cos\theta + 1 = 0\), the discriminant is \(2^2 - 4(3)(1) = -8 < 0\), so it has no real roots.<br/>Thus, \(\cos\theta = \frac{1}{2} = \cos\frac{\pi}{3}\), which gives \(\theta = 2n\pi \pm \frac{\pi}{3}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{3}\), the terms are \(\frac{\sqrt{3}}{12}, \frac{1}{2}, \sqrt{3}\), which form a G.P. with common ratio \(2\sqrt{3}\). Thus, the solution set is \(2n\pi \pm \frac{\pi}{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>ইংরেজি সংস্করণ অনুযায়ী (যা চূড়ান্ত হিসেবে গণ্য), \(\frac{1}{6}\sin\theta, \cos\theta, \tan\theta\) গুণোত্তর প্রগতিতে (G.P.) রয়েছে, যেখানে \(n \in \mathbb{N}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(\tan\theta\) সংজ্ঞাত হওয়ার জন্য এবং পদগুলি গুণোত্তর প্রগতিতে থাকার জন্য \(\cos\theta \neq 0\) এবং \(\sin\theta \neq 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. তিনটি সংখ্যা \(a, b, c\) গুণোত্তর প্রগতিতে থাকলে \(b^2 = ac\)।<br/>২. \(\sin^2\theta + \cos^2\theta = 1\) এবং \(\tan\theta = \frac{\sin\theta}{\cos\theta}\)।<br/>৩. \(\cos\theta = \cos\alpha\)-এর সাধারণ সমাধান হল \(\theta = 2n\pi \pm \alpha\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>গুণোত্তর প্রগতির শর্ত প্রয়োগ করে পাই:<br/>\[\cos^2\theta = \left(\frac{1}{6}\sin\theta\right) \tan\theta = \frac{\sin^2\theta}{6\cos\theta}\]<br/>উভয় পক্ষকে \(6\cos\theta\) দিয়ে গুণ করে এবং \(\sin^2\theta = 1 - \cos^2\theta\) বসিয়ে পাই:<br/>\[6\cos^3\theta = 1 - \cos^2\theta \implies 6\cos^3\theta + \cos^2\theta - 1 = 0\]<br/>দেখা যায় \(\cos\theta = \frac{1}{2}\) সমীকরণটিকে সিদ্ধ করে: \(6\left(\frac{1}{8}\right) + \frac{1}{4} - 1 = 0\)। উৎপাদকে বিশ্লেষণ করে পাই:<br/>\[(2\cos\theta - 1)(3\cos^2\theta + 2\cos\theta + 1) = 0\]<br/>\(3\cos^2\theta + 2\cos\theta + 1 = 0\) দ্বিঘাত অংশটির নিরূপক \(2^2 - 4(3)(1) = -8 < 0\), তাই এর কোনো বাস্তব বীজ নেই।<br/>সুতরাং, \(\cos\theta = \frac{1}{2} = \cos\frac{\pi}{3}\), অর্থাৎ \(\theta = 2n\pi \pm \frac{\pi}{3}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\theta = \frac{\pi}{3}\) বসালে পদগুলি হয় \(\frac{\sqrt{3}}{12}, \frac{1}{2}, \sqrt{3}\), যা \(2\sqrt{3}\) সাধারণ অনুপাতবিশিষ্ট একটি গুণোত্তর প্রগতি। অতএব, নির্ণেয় সমাধান হল \(2n\pi \pm \frac{\pi}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2n\pi \pm \frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2n\pi \pm \frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\pi + (-1)^n \frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\pi + \frac{\pi}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q08 - Locus represented by polar coordinate equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(r^2 \cos^2 \left( \theta - \frac{\pi}{3} \right) = 2\) represents</p><hr/><p>\(r^2 \cos^2 \left( \theta - \frac{\pi}{3} \right) = 2\) সূচিত করে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given polar equation is \(r^2 \cos^2\left(\theta - \frac{\pi}{3}\right) = 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Convert from polar coordinates \((r, \theta)\) to Cartesian coordinates \((x, y)\) using \(x = r\cos\theta\) and \(y = r\sin\theta\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos(A - B) = \cos A \cos B + \sin A \sin B\)<br/>2. A linear equation \(ax + by + c = 0\) represents a straight line; the product \((ax + by - d)(ax + by + d) = 0\) represents a pair of parallel straight lines.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Take the square root of both sides:<br/>\[r\cos\left(\theta - \frac{\pi}{3}\right) = \pm \sqrt{2}\]<br/>Expand \(\cos\left(\theta - \frac{\pi}{3}\right)\):<br/>\[r\left(\cos\theta\cos\frac{\pi}{3} + \sin\theta\sin\frac{\pi}{3}\right) = \pm \sqrt{2}\]<br/>Substitute \(x = r\cos\theta\), \(y = r\sin\theta\), \(\cos\frac{\pi}{3} = \frac{1}{2}\), and \(\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\):<br/>\[\frac{1}{2}x + \frac{\sqrt{3}}{2}y = \pm \sqrt{2} \implies x + \sqrt{3}y = \pm 2\sqrt{2}\]<br/>Equivalently, \((x + \sqrt{3}y - 2\sqrt{2})(x + \sqrt{3}y + 2\sqrt{2}) = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The two equations \(x + \sqrt{3}y = 2\sqrt{2}\) and \(x + \sqrt{3}y = -2\sqrt{2}\) are distinct parallel straight lines. Therefore, the given equation represents a pair of straight lines.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত মেরু সমীকরণটি হল \(r^2 \cos^2\left(\theta - \frac{\pi}{3}\right) = 2\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(x = r\cos\theta\) এবং \(y = r\sin\theta\) ব্যবহার করে মেরু স্থানাঙ্ক \((r, \theta)\) থেকে কার্তেসীয় স্থানাঙ্ক \((x, y)\)-এ রূপান্তর করা হবে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\cos(A - B) = \cos A \cos B + \sin A \sin B\)<br/>২. একটি রৈখিক সমীকরণ \(ax + by + c = 0\) একটি সরলরেখা নির্দেশ করে; \((ax + by - d)(ax + by + d) = 0\) একজোড়া সমান্তরাল সরলরেখা নির্দেশ করে।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উভয় পক্ষের বর্গমূল করে পাই:<br/>\[r\cos\left(\theta - \frac{\pi}{3}\right) = \pm \sqrt{2}\]<br/>\(\cos\left(\theta - \frac{\pi}{3}\right)\) বিস্তৃত করে পাই:<br/>\[r\left(\cos\theta\cos\frac{\pi}{3} + \sin\theta\sin\frac{\pi}{3}\right) = \pm \sqrt{2}\]<br/>\(x = r\cos\theta\), \(y = r\sin\theta\), \(\cos\frac{\pi}{3} = \frac{1}{2}\) এবং \(\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\) বসিয়ে পাই:<br/>\[\frac{1}{2}x + \frac{\sqrt{3}}{2}y = \pm \sqrt{2} \implies x + \sqrt{3}y = \pm 2\sqrt{2}\]<br/>অর্থাৎ, \((x + \sqrt{3}y - 2\sqrt{2})(x + \sqrt{3}y + 2\sqrt{2}) = 0\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x + \sqrt{3}y = 2\sqrt{2}\) এবং \(x + \sqrt{3}y = -2\sqrt{2}\) দুটি পৃথক সমান্তরাল সরলরেখা। অতএব, সমীকরণটি সরলরেখা যুগল সূচিত করে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a pair of straight lines</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CAT1_MCQ_Q09 - Comparing probabilities of dice product events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) be the sample space of the random experiment of throwing simultaneously two unbiased dice and \(E_k = \{(a, b) \in S : ab = k\}\). If \(p_k = P(E_k)\), then the correct among the following is :</p><hr/><p>দুটি টালহীন ছক্কা গড়িয়ে দেওয়া হল। \(S\) ঘটনা সমূহের নমুনা ক্ষেত্র এবং \(E_k = \{(a, b) \in S : ab = k\}\)। যদি \(p_k = P(E_k)\) হয়, তবে নিম্নের সম্পর্কগুলির কোনটি ঠিক ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two unbiased six-sided dice are thrown simultaneously, so \(S = \{(a, b) : a, b \in \{1, 2, 3, 4, 5, 6\}\}\) and \(|S| = 36\). For each integer \(k\), \(E_k = \{(a, b) \in S : ab = k\}\) and \(p_k = P(E_k)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(36\) ordered pairs \((a, b)\) in \(S\) are equally likely, so \(p_k = \frac{|E_k|}{36}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Classical probability formula: \(P(E_k) = \frac{n(E_k)}{n(S)}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Count the favorable pairs for each relevant value of \(k\):<br/>- For \(k = 1\): \(E_1 = \{(1, 1)\} \implies p_1 = \frac{1}{36}\).<br/>- For \(k = 10\): \(E_{10} = \{(2, 5), (5, 2)\} \implies p_{10} = \frac{2}{36}\).<br/>- For \(k = 4\): \(E_4 = \{(1, 4), (2, 2), (4, 1)\} \implies p_4 = \frac{3}{36}\).<br/>Also checking the other values appearing in the inequalities:<br/>\(p_2 = \frac{2}{36}\), \(p_5 = \frac{2}{36}\), \(p_8 = \frac{2}{36}\), \(p_{14} = 0\), \(p_{16} = \frac{1}{36}\), \(p_{17} = 0\).<br/>Comparing \(p_1, p_{10}, p_4\):<br/>\[\frac{1}{36} < \frac{2}{36} < \frac{3}{36} \implies p_1 < p_{10} < p_4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(p_{14} = p_{17} = 0\) and \(p_{16} = \frac{1}{36} < p_2 = \frac{2}{36}\), only \(p_1 < p_{10} < p_4\) holds. Thus, the correct relation is \(p_1 < p_{10} < p_4\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>দুটি নিরপেক্ষ ছয়-তলবিশিষ্ট ছক্কা একসাথে গড়িয়ে দেওয়া হল, সুতরাং \(S = \{(a, b) : a, b \in \{1, 2, 3, 4, 5, 6\}\}\) এবং \(|S| = 36\)। প্রতিটি পূর্ণসংখ্যা \(k\)-এর জন্য \(E_k = \{(a, b) \in S : ab = k\}\) এবং \(p_k = P(E_k)\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্নরীতি</strong><br/>\(S\)-এর সবকটি \(36\)-টি ক্রমজোড় \((a, b)\) সমসম্ভাব্য, তাই \(p_k = \frac{|E_k|}{36}\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সম্ভাবনার ক্লাসিক্যাল সূত্র: \(P(E_k) = \frac{n(E_k)}{n(S)}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রাসঙ্গিক \(k\)-এর মানগুলির জন্য অনুকূল ফলাফলের সংখ্যা গণনা করি:<br/>- \(k = 1\)-এর জন্য: \(E_1 = \{(1, 1)\} \implies p_1 = \frac{1}{36}\)।<br/>- \(k = 10\)-এর জন্য: \(E_{10} = \{(2, 5), (5, 2)\} \implies p_{10} = \frac{2}{36}\)।<br/>- \(k = 4\)-এর জন্য: \(E_4 = \{(1, 4), (2, 2), (4, 1)\} \implies p_4 = \frac{3}{36}\)।<br/>অন্যান্য মানগুলি: \(p_2 = \frac{2}{36}\), \(p_5 = \frac{2}{36}\), \(p_8 = \frac{2}{36}\), \(p_{14} = 0\), \(p_{16} = \frac{1}{36}\), \(p_{17} = 0\)।<br/>\(p_1, p_{10}, p_4\)-এর তুলনা করে পাই:<br/>\[\frac{1}{36} < \frac{2}{36} < \frac{3}{36} \implies p_1 < p_{10} < p_4\]</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(p_{14} = p_{17} = 0\) এবং \(p_{16} = \frac{1}{36} < p_2 = \frac{2}{36}\), তাই একমাত্র \(p_1 < p_{10} < p_4\) সম্পর্কটিই সঠিক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p_1 < p_{10} < p_4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p_2 < p_8 < p_{14}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p_4 < p_8 < p_{17}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p_2 < p_{16} < p_5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q10 - Vector norm inequalities for perpendicular and parallel vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following is not always true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are asked to identify which of the four vector norm statements is not always true for arbitrary vectors \(\vec{a}, \vec{b}\) and scalar \(\lambda \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(|\vec{a}|\) and \(|\vec{b}|\) denote the Euclidean magnitudes of \(\vec{a}\) and \(\vec{b}\), respectively, and \(\vec{a} \cdot \vec{b}\) denote their dot product.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any two vectors \(\vec{a}\) and \(\vec{b}\) and any scalar \(\lambda \in \mathbb{R}\):<br/>\(|\vec{a} + \lambda \vec{b}|^2 = |\vec{a}|^2 + 2\lambda (\vec{a} \cdot \vec{b}) + \lambda^2 |\vec{b}|^2\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>- If \(\vec{a}\) and \(\vec{b}\) are perpendicular, \(\vec{a} \cdot \vec{b} = 0\). Setting \(\lambda = 1\) gives \(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2\), which is always true.<br/>- If \(\vec{a}\) and \(\vec{b}\) are perpendicular, for any \(\lambda \in \mathbb{R}\), \(|\vec{a} + \lambda \vec{b}|^2 = |\vec{a}|^2 + \lambda^2 |\vec{b}|^2 \ge |\vec{a}|^2\), so \(|\vec{a} + \lambda \vec{b}| \ge |\vec{a}|\) is always true.<br/>- Adding \(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + 2(\vec{a} \cdot \vec{b}) + |\vec{b}|^2\) and \(|\vec{a} - \vec{b}|^2 = |\vec{a}|^2 - 2(\vec{a} \cdot \vec{b}) + |\vec{b}|^2\) gives \(2(|\vec{a}|^2 + |\vec{b}|^2)\) (the parallelogram law), which is always true.<br/>- If \(\vec{a}\) is parallel to \(\vec{b}\), consider a nonzero vector \(\vec{a}\) with \(\vec{b} = \vec{a}\) and \(\lambda = -1\). Then \(|\vec{a} + \lambda \vec{b}| = |\vec{a} - \vec{a}| = 0 &lt; |\vec{a}|\). Thus, \(|\vec{a} + \lambda \vec{b}| \ge |\vec{a}|\) fails.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The counterexample \(\vec{b} = \vec{a} \neq \vec{0}\) with \(\lambda = -1\) shows that \(|\vec{a} + \lambda \vec{b}| \ge |\vec{a}|\) for all \(\lambda \in \mathbb{R}\) when \(\vec{a}\) is parallel to \(\vec{b}\) is not always true.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2\) if \(\vec{a}\) and \(\vec{b}\) are perpendicular to each other</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) for all \(\lambda \in \mathbb{R}\) if \(\vec{a}\) and \(\vec{b}\) are perpendicular to each other</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|\vec{a} + \vec{b}|^2 + |\vec{a} - \vec{b}|^2 = 2(|\vec{a}|^2 + |\vec{b}|^2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(|\vec{a} + \lambda \vec{b}| \geq |\vec{a}|\) for all \(\lambda \in \mathbb{R}\) if \(\vec{a}\) is parallel to \(\vec{b}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q11 - Coplanarity of four points using position vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the four points with position vectors \(-2\hat{i} + \hat{j} + \hat{k}\), \(\hat{i} + \hat{j} + \hat{k}\), \(\hat{j} - \hat{k}\) and \(\lambda \hat{j} + \hat{k}\) are coplanar, then \(\lambda =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Four points \(A, B, C, D\) have position vectors:<br/>\(\vec{a} = -2\hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{c} = \hat{j} - \hat{k}\), and \(\vec{d} = \lambda \hat{j} + \hat{k}\).<br/>The four points are coplanar.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Form three displacement vectors originating from \(A\): \(\overrightarrow{AB} = \vec{b} - \vec{a}\), \(\overrightarrow{AC} = \vec{c} - \vec{a}\), and \(\overrightarrow{AD} = \vec{d} - \vec{a}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Four points \(A, B, C, D\) are coplanar if and only if the scalar triple product \([\overrightarrow{AB}\ \overrightarrow{AC}\ \overrightarrow{AD}] = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the three vectors:<br/>\(\overrightarrow{AB} = (\hat{i} + \hat{j} + \hat{k}) - (-2\hat{i} + \hat{j} + \hat{k}) = 3\hat{i} + 0\hat{j} + 0\hat{k}\)<br/>\(\overrightarrow{AC} = (\hat{j} - \hat{k}) - (-2\hat{i} + \hat{j} + \hat{k}) = 2\hat{i} + 0\hat{j} - 2\hat{k}\)<br/>\(\overrightarrow{AD} = (\lambda \hat{j} + \hat{k}) - (-2\hat{i} + \hat{j} + \hat{k}) = 2\hat{i} + (\lambda - 1)\hat{j} + 0\hat{k}\).<br/>Set the determinant of their components equal to zero:<br/>\(\begin{vmatrix} 3 &amp; 0 &amp; 0 \\ 2 &amp; 0 &amp; -2 \\ 2 &amp; \lambda - 1 &amp; 0 \end{vmatrix} = 0\).<br/>Expanding along the first row:<br/>\(3\big(0 - (-2)(\lambda - 1)\big) = 6(\lambda - 1) = 0 \implies \lambda = 1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>When \(\lambda = 1\), \(\vec{d} = \hat{j} + \hat{k}\). Notice that \(\vec{a}\), \(\vec{b}\), and \(\vec{d}\) all have \(y\)-coordinate \(1\), and \(\vec{c}\) also has \(y\)-coordinate \(1\); thus all four points lie on the plane \(y = 1\). Hence, \(\lambda = 1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q12 - Infinite geometric series inside inverse sine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\sin^{-1}\left(x - \frac{x^2}{2} + \frac{x^3}{4} - \frac{x^4}{8} + \dots\right) = \frac{\pi}{6}\) where \(|x| &lt; 2\) then the value of \(x\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Given \(\sin^{-1}\left(x - \frac{x^2}{2} + \frac{x^3}{4} - \frac{x^4}{8} + \dots\right) = \frac{\pi}{6}\) with \(|x| &lt; 2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The expression inside \(\sin^{-1}\) is an infinite geometric progression with first term \(a = x\) and common ratio \(r = -\frac{x}{2}\). Since \(|x| &lt; 2\), we have \(|r| = \frac{|x|}{2} &lt; 1\), so the series converges.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of a convergent infinite geometric series with first term \(a\) and common ratio \(r\) (\(|r| &lt; 1\)) is \(S = \frac{a}{1 - r}\). Also, \(\sin^{-1}(u) = \frac{\pi}{6} \iff u = \sin\frac{\pi}{6} = \frac{1}{2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Find the sum of the infinite geometric series:<br/>\(S = \frac{x}{1 - \left(-\frac{x}{2}\right)} = \frac{x}{1 + \frac{x}{2}} = \frac{2x}{2 + x}\).<br/>Substitute \(S\) into the given equation:<br/>\(\sin^{-1}\left(\frac{2x}{2 + x}\right) = \frac{\pi}{6} \implies \frac{2x}{2 + x} = \sin\frac{\pi}{6} = \frac{1}{2}\).<br/>Cross-multiplying gives:<br/>\(4x = 2 + x \implies 3x = 2 \implies x = \frac{2}{3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Check the domain condition: \(|x| = \frac{2}{3} &lt; 2\), which is satisfied. Also \(\frac{2(2/3)}{2 + 2/3} = \frac{4/3}{8/3} = \frac{1}{2}\), and \(\sin^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{6}\). Thus, \(x = \frac{2}{3}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q13 - Area bounded by cubic curve, tangent, and x-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region bounded by the curve \(y = x^3\), its tangent at \((1, 1)\) and \(x\)-axis is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The curve is \(y = x^3\), the tangent is drawn at the point \((1, 1)\), and the region is bounded by the curve, this tangent, and the \(x\)-axis (\(y = 0\)).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the first quadrant for \(x \in [0, 1]\), \(y = x^3 \ge 0\). We first find the equation of the tangent at \((1, 1)\) and its \(x\)-intercept.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of the tangent to \(y = f(x)\) at \((x_0, y_0)\) is \(y - y_0 = f'(x_0)(x - x_0)\). The area between two curves \(y = g_1(x)\) and \(y = g_2(x)\) with \(g_1(x) \ge g_2(x)\) on \([a, b]\) is \(\int_a^b (g_1(x) - g_2(x))\,dx\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(y = x^3\): \(\frac{dy}{dx} = 3x^2\). At \((1, 1)\), the slope of the tangent is \(3(1)^2 = 3\).<br/>The equation of the tangent at \((1, 1)\) is:<br/>\(y - 1 = 3(x - 1) \implies y = 3x - 2\).<br/>Setting \(y = 0\) gives the \(x\)-intercept of the tangent: \(3x - 2 = 0 \implies x = \frac{2}{3}\).<br/>For \(x \in [0, 1]\), the curve \(y = x^3\) lies above the \(x\)-axis, and for \(x \in \left[\frac{2}{3}, 1\right]\), \(x^3 \ge 3x - 2\) because \(x^3 - 3x + 2 = (x - 1)^2(x + 2) \ge 0\).<br/>Hence, the required bounded area is the area under \(y = x^3\) from \(x = 0\) to \(x = 1\) minus the area of the right triangle formed by the tangent, the \(x\)-axis, and \(x = 1\):<br/>\(\text{Area} = \int_0^1 x^3\,dx - \frac{1}{2} \times \left(1 - \frac{2}{3}\right) \times 1 = \left[\frac{x^4}{4}\right]_0^1 - \frac{1}{2} \cdot \frac{1}{3} = \frac{1}{4} - \frac{1}{6} = \frac{1}{12}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\frac{1}{4}\) and \(\frac{1}{6}\) are positive and \(\frac{1}{4} &gt; \frac{1}{6}\), giving a positive area \(\frac{1}{12}\) square units. Thus, the area of the bounded region is \(\frac{1}{12}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{12}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{17}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{15}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q14 - Logarithmic inequality with bases less than one</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\log_{0.2}(x-1) &gt; \log_{0.04}(x+5)\) then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Given the logarithmic inequality \(\log_{0.2}(x - 1) &gt; \log_{0.04}(x + 5)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the logarithms to be defined in \(\mathbb{R}\), their arguments must be strictly positive: \(x - 1 &gt; 0\) and \(x + 5 &gt; 0\), which requires \(x &gt; 1\). Also, the base \(0.2\) lies in \((0, 1)\), so \(\log_{0.2}(u)\) is a strictly decreasing function of \(u\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Change of base power rule: \(\log_{a^k}(b) = \frac{1}{k}\log_a(b) = \log_a\left(b^{1/k}\right)\) for \(a &gt; 0, a \neq 1, b &gt; 0\). For \(0 &lt; a &lt; 1\), \(\log_a(u) &gt; \log_a(v) \iff u &lt; v\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(0.04 = (0.2)^2\), rewrite the right-hand side:<br/>\(\log_{0.04}(x + 5) = \frac{1}{2}\log_{0.2}(x + 5) = \log_{0.2}\sqrt{x + 5}\).<br/>Thus, the inequality becomes:<br/>\(\log_{0.2}(x - 1) &gt; \log_{0.2}\sqrt{x + 5}\).<br/>Because the base \(0.2 &lt; 1\), the inequality reverses when removing the logarithm:<br/>\(x - 1 &lt; \sqrt{x + 5}\).<br/>Since \(x &gt; 1\), both sides are positive, so squaring preserves the inequality:<br/>\((x - 1)^2 &lt; x + 5 \implies x^2 - 2x + 1 &lt; x + 5 \implies x^2 - 3x - 4 &lt; 0\).<br/>Factoring gives \((x - 4)(x + 1) &lt; 0\), so \(-1 &lt; x &lt; 4\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Intersecting \(-1 &lt; x &lt; 4\) with the domain condition \(x &gt; 1\) gives \(1 &lt; x &lt; 4\). Testing \(x = 2\): \(\log_{0.2}(1) = 0 &gt; \log_{0.04}(7)\), which is true since \(\log_{0.04}(7) &lt; 0\). Thus, \(1 &lt; x &lt; 4\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1 &lt; x &lt; 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 &lt; x &lt; 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 &lt; x &lt; 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 &lt; x &lt; 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:logarithms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q15 - Number of real roots of logarithmic-linear equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of real roots of equation \(\log_e x + ex = 0\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of real roots of the equation \(\log_e x + ex = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\log_e x\) to be defined as a real number, the domain is \(x \in (0, \infty)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A continuous and strictly monotonic function on \((0, \infty)\) can cross the \(x\)-axis at most once. By the Intermediate Value Theorem, if it changes sign on \((0, \infty)\), it has exactly one real root.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Define \(f(x) = \log_e x + ex\) for \(x &gt; 0\).<br/>Differentiating with respect to \(x\):<br/>\(f'(x) = \frac{1}{x} + e\).<br/>Since \(x &gt; 0\) and \(e &gt; 0\), we have \(f'(x) &gt; 0\) for all \(x \in (0, \infty)\). Hence, \(f(x)\) is strictly increasing on \((0, \infty)\).<br/>Evaluate the limiting behavior and a point value:<br/>\(\lim_{x \rightarrow 0^+} f(x) = -\infty\) and \(f(1) = \log_e 1 + e(1) = e &gt; 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f\) is continuous and strictly increasing on \((0, \infty)\), and takes both negative and positive values, it has exactly one root in \((0, 1)\) and no other roots in \((0, \infty)\). Thus, the number of real roots is \(1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q16 - Existence of real root using Rolle theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For all real values of \(a_0, a_1, a_2, a_3\) satisfying \(a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\), the equation \(a_0 + a_1x + a_2x^2 + a_3x^3 = 0\) has a real root in the interval</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_0, a_1, a_2, a_3 \in \mathbb{R}\) satisfy \(a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\). We want to identify an interval guaranteed to contain a real root of \(a_0 + a_1x + a_2x^2 + a_3x^3 = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Construct an antiderivative polynomial \(F(x)\) whose derivative is \(a_0 + a_1x + a_2x^2 + a_3x^3\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rolle's Theorem: If a function \(F\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(F(a) = F(b)\), then there exists at least one \(c \in (a, b)\) such that \(F'(c) = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Define \(F(x) = a_0 x + \frac{a_1}{2}x^2 + \frac{a_2}{3}x^3 + \frac{a_3}{4}x^4\).<br/>Since \(F(x)\) is a polynomial, it is continuous on \([0, 1]\) and differentiable on \((0, 1)\), with:<br/>\(F'(x) = a_0 + a_1x + a_2x^2 + a_3x^3\).<br/>Evaluating \(F\) at the endpoints of \([0, 1]\):<br/>\(F(0) = 0\), and \(F(1) = a_0 + \frac{a_1}{2} + \frac{a_2}{3} + \frac{a_3}{4} = 0\).<br/>Because \(F(0) = F(1) = 0\), Rolle's Theorem guarantees the existence of at least one \(c \in (0, 1) \subset [0, 1]\) such that \(F'(c) = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>\(F'(c) = 0\) means \(a_0 + a_1c + a_2c^2 + a_3c^3 = 0\) for some \(c \in [0, 1]\). Thus, the equation always has a real root in the interval \([0, 1]\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([0, 1]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([-1, 0]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([1, 2]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\([-2, -1]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q17 - Continuity of piecewise rational-irrational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : R \rightarrow R\) be defined as</p><p>\(f(x) = \begin{cases} 0, &amp; x \text{ is irrational} \\ \sin|x|, &amp; x \text{ is rational} \end{cases}\)</p><p>Then which of the following is true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : \mathbb{R} \rightarrow \mathbb{R}\) is continuous at a point \(c \in \mathbb{R}\) if and only if \(\lim_{x \rightarrow c} f(x) = f(c)\), which requires that for every sequence \(x_n \rightarrow c\), we have \(f(x_n) \rightarrow f(c)\).</p>
+      <p><strong>Step 2: Evaluation of Limits Along Rationals and Irrationals</strong><br/>Both \(\mathbb{Q}\) (rationals) and \(\mathbb{R} \setminus \mathbb{Q}\) (irrationals) are dense in \(\mathbb{R}\). Therefore, for any \(c \in \mathbb{R}\):<br/>1. There exists a sequence of irrational numbers \(u_n \rightarrow c\), along which \(f(u_n) = 0 \rightarrow 0\).<br/>2. There exists a sequence of rational numbers \(r_n \rightarrow c\), along which \(f(r_n) = \sin|r_n| \rightarrow \sin|c|\) (since \(\sin|x|\) is continuous).</p>
+      <p><strong>Step 3: Application to Continuity Condition</strong><br/>For \(\lim_{x \rightarrow c} f(x)\) to exist and equal \(f(c)\), the limits along both sequences must match:<br/>\(\sin|c| = 0 \iff |c| = m\pi\) for some non-negative integer \(m \iff c = k\pi\) for some integer \(k \in \mathbb{Z}\).</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>At \(x = k\pi\) (\(k \in \mathbb{Z}\)), both \(\sin|x|\) and \(0\) approach \(0\), and \(f(k\pi) = 0\) (whether \(k\pi\) is rational, i.e., \(k=0\), or irrational, i.e., \(k \neq 0\)). At all other points, \(\sin|c| \neq 0\), so \(f\) is discontinuous there. Therefore, \(f\) is continuous at \(x = k\pi\), where \(k\) is an integer.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is discontinuous for all \(x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous for all \(x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is discontinuous at \(x = k\pi\), where \(k\) is an integer.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is continuous at \(x = k\pi\), where \(k\) is an integer.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q18 - Vertex of parabola lying between two parallel lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the vertex of the conic \(y^2 - 4y = 4x - 4a\) always lies between the straight lines \(x + y = 3\) and \(2x + 2y - 1 = 0\) then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the conic is \(y^2 - 4y = 4x - 4a\). Its vertex always lies strictly between the straight lines \(x + y = 3\) and \(2x + 2y - 1 = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the conic in standard parabolic form \((y - k)^2 = 4p(x - h)\) to identify the vertex \((h, k)\). The two lines are parallel: \(x + y = 3\) and \(x + y = \frac{1}{2}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A point \((x_0, y_0)\) lies between two parallel lines \(x + y = c_1\) and \(x + y = c_2\) (\(c_1 &lt; c_2\)) if and only if \(c_1 &lt; x_0 + y_0 &lt; c_2\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the square in \(y\) for the conic:<br/>\(y^2 - 4y + 4 = 4x - 4a + 4 \implies (y - 2)^2 = 4\big(x - (a - 1)\big)\).<br/>Thus, the vertex of the parabola is \((h, k) = (a - 1, 2)\).<br/>For \((a - 1, 2)\) to lie between \(x + y = \frac{1}{2}\) and \(x + y = 3\):<br/>\(\frac{1}{2} &lt; (a - 1) + 2 &lt; 3 \implies \frac{1}{2} &lt; a + 1 &lt; 3\).<br/>Subtracting \(1\) from all parts:<br/>\(-\frac{1}{2} &lt; a &lt; 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 0\), the vertex is \((-1, 2)\), giving \(x + y = 1\), which satisfies \(\frac{1}{2} &lt; 1 &lt; 3\). Thus, the range of \(a\) is \(-\frac{1}{2} &lt; a &lt; 2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 &lt; a &lt; 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{1}{2} &lt; a &lt; 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0 &lt; a &lt; 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{2} &lt; a &lt; \frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q19 - Number of intersection points of two ellipses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Number of intersecting points of the conic \(4x^2 + 9y^2 = 1\) and \(4x^2 + y^2 = 4\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two conics (ellipses):<br/>\(4x^2 + 9y^2 = 1\) and \(4x^2 + y^2 = 4\).<br/>We need to find the number of real intersection points.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>An intersection point \((x, y) \in \mathbb{R}^2\) must satisfy both equations simultaneously, with \(x^2 \ge 0\) and \(y^2 \ge 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Solve the system of equations in \(x^2\) and \(y^2\) by elimination.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Subtract the first equation from the second equation:<br/>\((4x^2 + y^2) - (4x^2 + 9y^2) = 4 - 1 \implies -8y^2 = 3 \implies y^2 = -\frac{3}{8}\).<br/>Since \(y^2 \ge 0\) for every real number \(y\), the equation \(y^2 = -\frac{3}{8}\) has no real solution.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, \(4x^2 + 9y^2 = 1\) has semi-axes \(\frac{1}{2}\) and \(\frac{1}{3}\), whereas \(4x^2 + y^2 = 4\) has semi-axes \(1\) and \(2\), so the first ellipse lies strictly inside the second. Hence, the number of intersecting points is \(0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q20 - Condition for straight line to lie on a plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lambda\) for which the straight line \(\frac{x-\lambda}{3} = \frac{y-1}{2+\lambda} = \frac{z-3}{-1}\) may lie on the plane \(x - 2y = 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The straight line is \(\frac{x - \lambda}{3} = \frac{y - 1}{2 + \lambda} = \frac{z - 3}{-1}\), and the plane is \(x - 2y = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>From the symmetric form of the line, it passes through the point \(P(\lambda, 1, 3)\) and has direction vector \(\vec{d} = (3, 2 + \lambda, -1)\). The plane \(x - 2y + 0z = 0\) has normal vector \(\vec{n} = (1, -2, 0)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A line lies completely on a plane if and only if:<br/>1. A point on the line satisfies the equation of the plane.<br/>2. The direction vector of the line is perpendicular to the normal vector of the plane, i.e., \(\vec{d} \cdot \vec{n} = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Condition 1: Substitute \(P(\lambda, 1, 3)\) into \(x - 2y = 0\):<br/>\(\lambda - 2(1) = 0 \implies \lambda = 2\).<br/>Condition 2: Set \(\vec{d} \cdot \vec{n} = 0\):<br/>\(3(1) + (2 + \lambda)(-2) + (-1)(0) = 0 \implies 3 - 4 - 2\lambda = 0 \implies -2\lambda = 1 \implies \lambda = -\frac{1}{2}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\lambda = 2\) and \(\lambda = -\frac{1}{2}\) cannot hold simultaneously, no value of \(\lambda\) satisfies both conditions. Therefore, there is no such \(\lambda\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there is no such \(\lambda\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q21 - Range of determinant function of tan theta</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f : [0, \pi/2) \rightarrow R\) is defined as</p><p>\(f(\theta) = \begin{vmatrix} 1 &amp; \tan \theta &amp; 1 \\ -\tan \theta &amp; 1 &amp; \tan \theta \\ -1 &amp; -\tan \theta &amp; 1 \end{vmatrix}\). Then the range of \(f\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : [0, \pi/2) \rightarrow \mathbb{R}\) is defined by:<br/>\(f(\theta) = \begin{vmatrix} 1 &amp; \tan \theta &amp; 1 \\ -\tan \theta &amp; 1 &amp; \tan \theta \\ -1 &amp; -\tan \theta &amp; 1 \end{vmatrix}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\theta \in [0, \pi/2)\), \(\tan \theta\) is well-defined and takes all values in \([0, \infty)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Expand the \(3 \times 3\) determinant along the first row, and use the trigonometric identity \(1 + \tan^2\theta = \sec^2\theta\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(f(\theta)\) along the first row:<br/>\(f(\theta) = 1(1 + \tan^2\theta) - \tan\theta(-\tan\theta + \tan\theta) + 1(\tan^2\theta + 1)\)<br/>\(f(\theta) = (1 + \tan^2\theta) - 0 + (1 + \tan^2\theta) = 2(1 + \tan^2\theta)\).<br/>Since \(\theta \in [0, \pi/2)\), \(\tan\theta \in [0, \infty)\), which implies \(\tan^2\theta \in [0, \infty)\).<br/>Therefore, \(1 + \tan^2\theta \in [1, \infty)\), and multiplying by \(2\) gives \(f(\theta) \in [2, \infty)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = 0\), \(f(0) = 2(1 + 0) = 2\); as \(\theta \rightarrow \frac{\pi}{2}^-\), \(f(\theta) \rightarrow \infty\). Thus, the range of \(f\) is \([2, \infty)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-\infty, -2]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([2, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-\infty, 2]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q22 - Matrix algebra identity for A squared plus B squared</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(A\) and \(B\) are two matrices such that \(AB = B\) and \(BA = A\), then \(A^2 + B^2\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(A\) and \(B\) are two matrices satisfying \(AB = B\) and \(BA = A\). We need to find \(A^2 + B^2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Matrix multiplication is associative, i.e., \((XY)Z = X(YZ)\), whenever the products are defined.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use associativity of matrix multiplication to simplify \(A^2 = A \cdot A\) and \(B^2 = B \cdot B\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify \(A^2\):<br/>\(A^2 = A \cdot A = A(BA)\) (substituting \(A = BA\))<br/>\(= (AB)A\) (by associativity)<br/>\(= BA\) (since \(AB = B\))<br/>\(= A\) (since \(BA = A\)).<br/>Similarly, simplify \(B^2\):<br/>\(B^2 = B \cdot B = B(AB) = (BA)B = AB = B\).<br/>Adding the two results:<br/>\(A^2 + B^2 = A + B\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(A = B = I\) (identity matrix), \(AB = I = B\), \(BA = I = A\), and \(A^2 + B^2 = 2I = A + B\). Thus, \(A^2 + B^2 = A + B\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2AB\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2BA\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A + B\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(AB\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2015_CATEGORYI_Q23 - Determinant involving imaginary cube root of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\omega\) is an imaginary cube root of unity, then the value of the determinant</p><p>\(\begin{vmatrix} 1+\omega &amp; \omega^2 &amp; -\omega \\ 1+\omega^2 &amp; \omega &amp; -\omega^2 \\ \omega+\omega^2 &amp; \omega &amp; -\omega^2 \end{vmatrix}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(\omega\) is an imaginary cube root of unity, and we need to evaluate:<br/>\(\Delta = \begin{vmatrix} 1+\omega &amp; \omega^2 &amp; -\omega \\ 1+\omega^2 &amp; \omega &amp; -\omega^2 \\ \omega+\omega^2 &amp; \omega &amp; -\omega^2 \end{vmatrix}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard properties of the imaginary cube root of unity \(\omega\) apply.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(1 + \omega + \omega^2 = 0\) and \(\omega^3 = 1\). Also, the column operation \(C_1 \rightarrow C_1 + C_2\) leaves the determinant unchanged.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the column operation \(C_1 \rightarrow C_1 + C_2\):<br/>- Row 1, Col 1: \((1 + \omega) + \omega^2 = 0\).<br/>- Row 2, Col 1: \((1 + \omega^2) + \omega = 0\).<br/>- Row 3, Col 1: \((\omega + \omega^2) + \omega = -1 + \omega = \omega - 1\) (using \(\omega + \omega^2 = -1\)).<br/>Thus, the determinant becomes:<br/>\(\Delta = \begin{vmatrix} 0 &amp; \omega^2 &amp; -\omega \\ 0 &amp; \omega &amp; -\omega^2 \\ \omega - 1 &amp; \omega &amp; -\omega^2 \end{vmatrix}\).<br/>Expanding along the first column:<br/>\(\Delta = (\omega - 1)\big(\omega^2(-\omega^2) - (-\omega)(\omega)\big) = (\omega - 1)(-\omega^4 + \omega^2)\).<br/>Using \(\omega^4 = \omega^3 \cdot \omega = \omega\):<br/>\(\Delta = (\omega - 1)(\omega^2 - \omega) = \omega(\omega - 1)^2 = \omega(\omega^2 - 2\omega + 1)\).<br/>Since \(\omega^2 + 1 = -\omega\):<br/>\(\Delta = \omega(-\omega - 2\omega) = \omega(-3\omega) = -3\omega^2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Using \(\omega = e^{2\pi i/3}\) and \(\omega^2 = e^{4\pi i/3}\), all algebraic steps are exact. Thus, the value of the determinant is \(-3\omega^2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2\omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-3\omega^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0 (zero)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

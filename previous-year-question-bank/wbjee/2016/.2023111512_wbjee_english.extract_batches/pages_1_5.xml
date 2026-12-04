@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q01 - Magnetic field at centre of cubical cage</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The magnetic field intensity at the centre of a cubical cage of identical wires of length ‘a’ due to a current \(I\) flowing as shown in the figure is</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Cubical cage of identical wires with current I entering one corner and leaving the diagonally opposite corner" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A cubical cage is formed by 12 identical conducting wires, each of length \(a\). A steady current \(I\) enters at one corner of the cube and leaves from the diagonally opposite corner.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All 12 edges of the cube have equal electrical resistance because the wires are identical in material, cross-section, and length. The magnetic field contribution from each straight wire segment at the centre of the cube follows the Biot–Savart law.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Biot–Savart law, the magnetic field due to a current element \(I\,d\vec{l}\) at a displacement \(\vec{r}\) is \[d\vec{B} = \frac{\mu_0}{4\pi} \frac{I\,d\vec{l} \times \vec{r}}{r^3}.\] By Kirchhoff's current law and symmetry, equal resistances in symmetric paths carry equal currents.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>At the entry corner, the incoming current \(I\) divides equally among the three identical edges meeting at that vertex, so each carries \(\frac{I}{3}\). At each of the next three vertices, the current \(\frac{I}{3}\) splits equally into two edges, each carrying \(\frac{I}{6}\). Finally, these six edges recombine in pairs into the three edges meeting at the exit corner, each carrying \(\frac{I}{3}\). For every edge carrying current in a given direction, the diametrically opposite edge across the centre of the cube carries an equal current in the same direction. Since the displacement vectors from the centre of the cube to any pair of diametrically opposite edges are equal and opposite (\(\vec{r}_2 = -\vec{r}_1\)) while \(d\vec{l}_2 = d\vec{l}_1\) and \(I_2 = I_1\), their magnetic field contributions at the centre are equal in magnitude and opposite in direction: \[\vec{B}_1 + \vec{B}_2 = \vec{0}.\] Summing over all six pairs of opposite edges gives a net magnetic field of zero.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>By three-fold rotational symmetry about the body diagonal joining the entry and exit corners as well as inversion symmetry of the current distribution, the vector sum at the centre must vanish. Hence, the magnetic field intensity at the centre of the cubical cage is \(0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2I}{a}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{2}I}{a}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{I}{2a}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q02 - Time period of bar magnet oscillation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If a bar magnet of magnetic moment \(M\) is kept in a uniform magnetic field \(B\), its time period of oscillation is \(T\). In the same magnetic field, the time period of another magnet of same dimension and same mass but of moment \(\frac{M}{4}\) is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>First bar magnet: magnetic moment \(M\), uniform magnetic field \(B\), time period \(T\). Second bar magnet: same dimensions and same mass as the first magnet, magnetic moment \(M' = \frac{M}{4}\), placed in the same uniform magnetic field \(B\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The magnets undergo small-amplitude angular oscillations about their equilibrium alignment in the uniform magnetic field, so the motion is simple harmonic.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The time period of oscillation of a bar magnet of moment of inertia \(I\) and magnetic moment \(M\) in a uniform magnetic field \(B\) is \[T = 2\pi \sqrt{\frac{I}{MB}}.\] Because the moment of inertia depends only on mass and dimensions, \(I' = I\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For the second magnet, substituting \(I' = I\) and \(M' = \frac{M}{4}\) gives \[T' = 2\pi \sqrt{\frac{I}{\left(\frac{M}{4}\right)B}} = 2\pi \sqrt{\frac{4I}{MB}} = 2 \left(2\pi \sqrt{\frac{I}{MB}}\right) = 2T.\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>A smaller magnetic moment provides a weaker restoring torque, resulting in a longer time period. The ratio \(\frac{T'}{T} = 2\) is dimensionless and physically consistent. The time period of the second magnet is \(2T\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(T\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2T\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{T}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{T}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q03 - de-Broglie wavelength of accelerated proton</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An electron of mass ‘\(m\)’ is accelerated by a potential difference \(V\) and the corresponding de-Broglie wavelength is \(\lambda\). The de-Broglie wavelength of a proton of mass \(M\) if it is accelerated by the same potential difference is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Electron mass \(= m\), accelerating potential difference \(= V\), electron de-Broglie wavelength \(= \lambda\). Proton mass \(= M\), accelerating potential difference \(= V\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both particles start from rest and are accelerated non-relativistically. The magnitude of charge on both the electron and the proton is the elementary charge \(e\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>When a particle of mass \(m_p\) and charge magnitude \(q\) is accelerated through a potential difference \(V\), its kinetic energy is \(K = qV\) and its momentum is \(p = \sqrt{2m_p K} = \sqrt{2m_p q V}\). The de-Broglie wavelength is \[\lambda = \frac{h}{p} = \frac{h}{\sqrt{2m_p q V}}.\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For the electron: \[\lambda = \frac{h}{\sqrt{2meV}}.\] For the proton: \[\lambda_p = \frac{h}{\sqrt{2MeV}}.\] Taking the ratio of the two wavelengths gives \[\frac{\lambda_p}{\lambda} = \frac{\sqrt{2meV}}{\sqrt{2MeV}} = \sqrt{\frac{m}{M}},\] which yields \[\lambda_p = \lambda \sqrt{\frac{m}{M}}.\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since the proton is much heavier than the electron (\(M &gt; m\)), at the same kinetic energy it has larger momentum and therefore a shorter de-Broglie wavelength, consistent with \(\sqrt{\frac{m}{M}} &lt; 1\). The de-Broglie wavelength of the proton is \(\lambda\sqrt{\frac{m}{M}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\lambda\left(\frac{m}{M}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\lambda\left(\frac{M}{m}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\lambda\sqrt{\frac{m}{M}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\lambda\sqrt{\frac{M}{m}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q04 - Object size from two lens positions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(I_1\) &amp;amp; \(I_2\) be the sizes of real images for two positions of a convex lens between object and screen, then the size of the object is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;The two lens positions interchange object and image distances, so their magnifications are reciprocal. If the object size is \(O\), then \(I_1I_2=O^2\), giving \(O=\sqrt{I_1I_2}\), option C.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{I_1}{I_2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(I_1I_2\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\sqrt{I_1I_2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\sqrt{\frac{I_1}{I_2}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q05 - Impedance of an inductive coil</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Impedance of a coil having inductance \(0.4\text{ H}\) at frequency of \(50\text{ Hz}\) will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Self-inductance of the coil, \(L = 0.4\text{ H}\). Frequency of the AC source, \(f = 50\text{ Hz}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since no ohmic resistance is specified, the coil is treated as a pure inductor (\(R = 0\)).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a pure inductor, the impedance \(Z\) equals its inductive reactance \(X_L\): \[Z = X_L = \omega L = 2\pi f L.\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the given values: \[Z = 2\pi \times 50\text{ Hz} \times 0.4\text{ H} = 100\pi \times 0.4\ \Omega = 40\pi\ \Omega.\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Using \(\text{Hz} = \text{s}^{-1}\) and \(\text{H} = \Omega\cdot\text{s}\), the unit simplifies to \(\Omega\). Therefore, the impedance of the coil is \(40\pi\ \Omega\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(20\pi\ \Omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(40\pi\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\pi\ \Omega\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\pi\ \Omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q06 - Capacitance of combined water drops</text></name>
+    <questiontext format="html"><text><![CDATA[<p>1000 drops of water of radius \(1\text{ cm}\) each carrying a charge of \(10\text{ esu}\) combine to form a single drop. The capacitance increases thereby</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Number of identical spherical water drops, \(n = 1000\); radius of each small drop, \(r = 1\text{ cm}\); charge on each small drop, \(q = 10\text{ esu}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Water is incompressible, so total volume is conserved when the drops coalesce into a single spherical drop of radius \(R\). The drops are isolated in free space.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Volume conservation gives \(\frac{4}{3}\pi R^3 = n \left(\frac{4}{3}\pi r^3\right) \implies R = n^{1/3}r\). The capacitance of an isolated sphere of radius \(r\) is directly proportional to its radius (\(C = r\) in CGS electrostatic units, or \(C = 4\pi\varepsilon_0 r\) in SI).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>With \(n = 1000\): \[R = (1000)^{1/3} r = 10 r.\] Since \(C \propto r\), the ratio of the capacitance of the combined drop \(C_{\text{big}}\) to that of a single small drop \(C_{\text{small}}\) is \[\frac{C_{\text{big}}}{C_{\text{small}}} = \frac{R}{r} = 10.\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Capacitance depends only on geometry (radius), not on the charge carried. Increasing the radius by a factor of \(10\) increases the capacitance by a factor of \(10\). Thus, the capacitance increases \(10\text{ times}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1 time</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>10 times</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>100 times</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1000 times</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q07 - Converting micro-ammeter into voltmeter</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A micro-ammeter gives full scale deflection at \(100\ \mu\text{A}\). Its resistance is \(2\text{ k}\Omega\). The resistance required to convert it to a voltmeter reading \(1\text{ V}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Full-scale deflection current, \(I_g = 100\ \mu\text{A} = 100 \times 10^{-6}\text{ A} = 10^{-4}\text{ A}\). Resistance of the micro-ammeter, \(R_g = 2\text{ k}\Omega = 2000\ \Omega\). Desired voltmeter range, \(V = 1\text{ V}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>To convert a current-measuring meter into a voltmeter of higher range, a high resistance \(R\) must be connected in series with the meter so that the full-scale current \(I_g\) flows when the potential difference across the combination is \(V\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Ohm's law for the series combination: \[V = I_g (R_g + R) \implies R = \frac{V}{I_g} - R_g.\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the given values: \[R = \frac{1\text{ V}}{10^{-4}\text{ A}} - 2000\ \Omega = 10000\ \Omega - 2000\ \Omega = 8000\ \Omega = 8\text{ k}\Omega.\] This resistance must be connected in series.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>With \(8\text{ k}\Omega\) in series, the total resistance is \(2\text{ k}\Omega + 8\text{ k}\Omega = 10\text{ k}\Omega\). At \(1\text{ V}\), the current is \(\frac{1\text{ V}}{10\text{ k}\Omega} = 10^{-4}\text{ A} = 100\ \mu\text{A}\), matching full-scale deflection. Hence, \(8\text{ k}\Omega\) in series is required.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\text{ k}\Omega\) in series</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8\text{ k}\Omega\) in series</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\text{ k}\Omega\) in parallel</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\text{ k}\Omega\) in parallel</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q08 - Ratio of kinetic energies in Bohr orbits</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In Bohr model of an atom, two electrons move round the nucleus in circular orbits of radii in the ratio \(1 : 4\). The ratio of their kinetic energies are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two electrons move in circular Bohr orbits around the same nucleus with radii \(r_1\) and \(r_2\) such that \(\frac{r_1}{r_2} = \frac{1}{4}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The electrostatic attraction between the nucleus of charge \(Ze\) and the electron of charge \(-e\) provides the necessary centripetal force for uniform circular motion.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equating centripetal force to Coulomb attraction: \[\frac{mv^2}{r} = \frac{1}{4\pi\varepsilon_0} \frac{Ze^2}{r^2}.\] The kinetic energy of the electron is \[K = \frac{1}{2}mv^2 = \frac{1}{8\pi\varepsilon_0} \frac{Ze^2}{r}.\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(K\) is inversely proportional to the orbital radius \(r\) (\(K \propto \frac{1}{r}\)): \[\frac{K_1}{K_2} = \frac{r_2}{r_1} = \frac{4}{1}.\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>An electron in a smaller orbit moves faster and has higher kinetic energy than one in a larger orbit, so \(K_1 &gt; K_2\) when \(r_1 &lt; r_2\). The ratio of their kinetic energies is \(4 : 1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : 8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q09 - Fringe width in Young's double slit in water</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If a Young's double slit experiment were conducted inside water instead of air, the fringe width would</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>In Young's double slit experiment, the fringe width \(\beta\) is directly proportional to the wavelength \(\lambda\) of light in the medium: \(\beta = \frac{\lambda D}{d}\), where \(D\) is the slit-to-screen distance and \(d\) is the slit separation.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>When light travels from air into a denser medium of refractive index \(\mu\) (for water, \(\mu \approx 1.33 &gt; 1\)), its frequency remains unchanged while its speed decreases by a factor of \(\mu\). Consequently, the wavelength in water becomes \(\lambda_{\text{water}} = \frac{\lambda_{\text{air}}}{\mu}\), which is smaller than \(\lambda_{\text{air}}\).</p>
+      <p><strong>Step 3: Application</strong><br/>Substituting \(\lambda_{\text{water}}\) into the fringe width formula with \(D\) and \(d\) unchanged gives \[\beta_{\text{water}} = \frac{\lambda_{\text{water}} D}{d} = \frac{\beta_{\text{air}}}{\mu} &lt; \beta_{\text{air}}.\]</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>Because the wavelength of light decreases in water, the fringe width would decrease.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>increase</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>decrease</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>remain same</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>become zero</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q10 - Maximum kinetic energy of emitted photoelectrons</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A photon of energy \(8\text{ eV}\) is incident on a metal plate with threshold frequency \(1.6 \times 10^{15}\text{ Hz}\). The maximum kinetic energy of the emitted photo electrons is (given \(h = 6 \times 10^{-34}\text{ Js}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Incident photon energy, \(E = 8\text{ eV}\). Threshold frequency of the metal, \(\nu_0 = 1.6 \times 10^{15}\text{ Hz}\). Planck's constant, \(h = 6 \times 10^{-34}\text{ J}\cdot\text{s}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the standard electron charge magnitude \(e = 1.6 \times 10^{-19}\text{ C}\) to convert energy from joules to electron-volts (\(1\text{ eV} = 1.6 \times 10^{-19}\text{ J}\)).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The work function of the metal is \(\phi_0 = h\nu_0\). By Einstein's photoelectric equation, the maximum kinetic energy of the emitted photoelectrons is \[K_{\max} = E - \phi_0.\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the work function in joules: \[\phi_0 = (6 \times 10^{-34}\text{ J}\cdot\text{s}) \times (1.6 \times 10^{15}\text{ s}^{-1}) = 9.6 \times 10^{-19}\text{ J}.\] Convert \(\phi_0\) to electron-volts: \[\phi_0 = \frac{9.6 \times 10^{-19}\text{ J}}{1.6 \times 10^{-19}\text{ J/eV}} = 6\text{ eV}.\] Now find the maximum kinetic energy: \[K_{\max} = 8\text{ eV} - 6\text{ eV} = 2\text{ eV}.\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since the incident photon energy (\(8\text{ eV}\)) exceeds the work function (\(6\text{ eV}\)), photoelectric emission occurs and \(K_{\max} &gt; 0\). The maximum kinetic energy of the emitted photoelectrons is \(2\text{ eV}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\text{ eV}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1.6\text{ eV}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1.2\text{ eV}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\text{ eV}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2016_CAT1_MCQ_Q11 - Orientation of fields in electromagnetic wave</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Light is an electromagnetic wave whose</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Light is a transverse electromagnetic wave governed by Maxwell's equations in free space or isotropic media.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>In a plane electromagnetic wave, the oscillating electric field vector \(\vec{E}\) and magnetic field vector \(\vec{B}\) are perpendicular to each other (\(\vec{E} \perp \vec{B}\)). Furthermore, the direction of energy flow and wave propagation is given by the Poynting vector \(\vec{S} = \frac{1}{\mu_0}(\vec{E} \times \vec{B})\), which is perpendicular to both \(\vec{E}\) and \(\vec{B}\).</p>
+      <p><strong>Step 3: Application</strong><br/>Because \(\vec{E} \perp \vec{B}\) and the propagation vector \(\vec{k}\) is parallel to \(\vec{E} \times \vec{B}\), the three vectors—\(\vec{E}\), \(\vec{B}\), and the direction of propagation—form a mutually orthogonal triad.</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(\vec{E}\), \(\vec{B}\), and the direction of propagation are mutually perpendicular.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{E}\) and \(\vec{B}\) are parallel and both are perpendicular to the direction of propagation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{E}\) and \(\vec{B}\) are mutually perpendicular and the direction of propagation is parallel to \(\vec{E}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\vec{E}\) and \(\vec{B}\) and the direction of propagation are mutually perpendicular</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{E}\) and \(\vec{B}\) are mutually perpendicular and the direction of propagation is parallel to \(\vec{B}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

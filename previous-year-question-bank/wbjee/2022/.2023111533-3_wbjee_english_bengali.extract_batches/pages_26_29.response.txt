@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_MCQ_Q69 - Radius maximizing area of circular sector flower bed</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Twenty metres of wire is available to fence off a flower bed in the form of a circular sector. What must the radius of the circle be, if the area of the flower bed be greatest ?</p>
+<hr/>
+<p>বৃত্তখণ্ডের আকারের একটি flower bed বেড়া দেওয়ার জন্য \(20\text{ m}\) বেড়া আছে। বৃত্তের ব্যাসার্ধ কত হলে flower bed-এর ক্ষেত্রফল সর্বোচ্চ হবে ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The total perimeter of the circular sector flower bed is \(P = 20\text{ m}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the radius of the circular sector be \(r\text{ m}\) (\(r > 0\)) and its central angle be \(\theta\) radians (\(0 < \theta < 2\pi\)). The arc length is \(s = r\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Perimeter of a circular sector: \(P = 2r + r\theta\).<br/>2. Area of a circular sector: \(A = \frac{1}{2}r^2\theta = \frac{1}{2}r(r\theta)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the perimeter constraint:
+\[2r + r\theta = 20 \implies r\theta = 20 - 2r\]
+Substitute \(r\theta = 20 - 2r\) into the area formula:
+\[A(r) = \frac{1}{2}r(20 - 2r) = 10r - r^2\]
+Differentiate \(A(r)\) with respect to \(r\) and set to zero:
+\[A'(r) = 10 - 2r = 0 \implies r = 5\text{ m}\]
+Check the second derivative:
+\[A''(r) = -2 < 0\]
+This confirms that \(A(r)\) attains a maximum at \(r = 5\text{ m}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(r = 5\text{ m}\), the central angle is \(\theta = \frac{20 - 10}{5} = 2\text{ rad} \in (0, 2\pi)\), which is physically valid, and the maximum area is \(25\text{ m}^2\). Thus, the radius of the circle must be \(5\text{ m}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বৃত্তখণ্ডাকার ফুলের বাগানের মোট পরিসীমা \(P = 20\text{ m}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি বৃত্তখণ্ডের ব্যাসার্ধ \(r\text{ m}\) (\(r > 0\)) এবং কেন্দ্রস্থ কোণ \(\theta\) রেডিয়ান (\(0 < \theta < 2\pi\))। চাপের দৈর্ঘ্য \(s = r\theta\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. বৃত্তখণ্ডের পরিসীমা: \(P = 2r + r\theta\)।<br/>২. বৃত্তখণ্ডের ক্ষেত্রফল: \(A = \frac{1}{2}r^2\theta = \frac{1}{2}r(r\theta)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>পরিসীমার শর্ত থেকে পাই:
+\[2r + r\theta = 20 \implies r\theta = 20 - 2r\]
+ক্ষেত্রফলের সূত্রে \(r\theta = 20 - 2r\) বসিয়ে পাই:
+\[A(r) = \frac{1}{2}r(20 - 2r) = 10r - r^2\]
+\(r\)-এর সাপেক্ষে অবকলন করে শূন্যের সমান ধরে পাই:
+\[A'(r) = 10 - 2r = 0 \implies r = 5\text{ m}\]
+দ্বিতীয় অবকলজ পরীক্ষা করে পাই \(A''(r) = -2 < 0\), যা \(r = 5\text{ m}\)-তে সর্বোচ্চ ক্ষেত্রফল নির্দেশ করে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(r = 5\text{ m}\) হলে \(\theta = \frac{20 - 10}{5} = 2\text{ rad} \in (0, 2\pi)\), যা বাস্তবসম্মত, এবং সর্বোচ্চ ক্ষেত্রফল \(25\text{ m}^2\)। সুতরাং, বৃত্তের ব্যাসার্ধ হতে হবে \(5\text{ m}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>10 m</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>4 m</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>5 m</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>6 m</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_MCQ_Q70 - Tangency of line to conics</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The line \(y = x + 5\) touches</p>
+<hr/>
+<p>\(y = x + 5\) সরলরেখাটি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the straight line \(y = x + 5\) (with slope \(m = 1\) and \(y\)-intercept \(c = 5\)), and four conic sections: the parabola \(y^2 = 20x\), the ellipse \(9x^2 + 16y^2 = 144\), the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\), and the circle \(x^2 + y^2 = 25\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A line touches a smooth conic if and only if it satisfies the standard tangency condition (unique point of intersection).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the line \(y = mx + c\):<br/>
+- Parabola \(y^2 = 4ax\): tangency condition is \(c = \frac{a}{m}\).<br/>
+- Ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\): tangency condition is \(c^2 = a^2 m^2 + b^2\).<br/>
+- Hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\): tangency condition is \(c^2 = a^2 m^2 - b^2\).<br/>
+- Circle \(x^2 + y^2 = r^2\): tangency condition is \(c^2 = r^2(1 + m^2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(m = 1\) and \(c = 5\):<br/>
+1. For the parabola \(y^2 = 20x\), \(4a = 20 \implies a = 5\). Then \(\frac{a}{m} = \frac{5}{1} = 5 = c\). Thus, the line touches the parabola \(y^2 = 20x\).<br/>
+2. For the ellipse \(9x^2 + 16y^2 = 144 \iff \frac{x^2}{16} + \frac{y^2}{9} = 1\), \(a^2 = 16\) and \(b^2 = 9\). Then \(a^2 m^2 + b^2 = 16(1) + 9 = 25 = c^2\). Thus, the line touches the ellipse \(9x^2 + 16y^2 = 144\).<br/>
+3. For the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\), \(a^2 = 29\) and \(b^2 = 4\). Then \(a^2 m^2 - b^2 = 29(1) - 4 = 25 = c^2\). Thus, the line touches the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\).<br/>
+4. For the circle \(x^2 + y^2 = 25\), \(r^2 = 25\). Then \(r^2(1 + m^2) = 25(2) = 50 \neq 25 = c^2\). Thus, the line does not touch the circle.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The line \(y = x + 5\) touches the parabola \(y^2 = 20x\), the ellipse \(9x^2 + 16y^2 = 144\), and the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত সরলরেখাটি হলো \(y = x + 5\) (নতি \(m = 1\) ও ছেদিতাংশ \(c = 5\)), এবং চারটি কণিক হলো: অধিবৃত্ত \(y^2 = 20x\), উপবৃত্ত \(9x^2 + 16y^2 = 144\), পরাবৃত্ত \(\frac{x^2}{29} - \frac{y^2}{4} = 1\), এবং বৃত্ত \(x^2 + y^2 = 25\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>একটি সরলরেখা কোনো কণিককে স্পর্শ করবে যদি এবং কেবল যদি তা সংশ্লিষ্ট স্পর্শকতার শর্ত সিদ্ধ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y = mx + c\) সরলরেখার জন্য:<br/>
+- অধিবৃত্ত \(y^2 = 4ax\): \(c = \frac{a}{m}\)।<br/>
+- উপবৃত্ত \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\): \(c^2 = a^2 m^2 + b^2\)।<br/>
+- পরাবৃত্ত \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\): \(c^2 = a^2 m^2 - b^2\)।<br/>
+- বৃত্ত \(x^2 + y^2 = r^2\): \(c^2 = r^2(1 + m^2)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>এখানে \(m = 1\) এবং \(c = 5\):<br/>
+১. অধিবৃত্ত \(y^2 = 20x\)-এর ক্ষেত্রে \(a = 5\), তাই \(\frac{a}{m} = 5 = c\)। সুতরাং রেখাটি অধিবৃত্তটিকে স্পর্শ করে।<br/>
+২. উপবৃত্ত \(\frac{x^2}{16} + \frac{y^2}{9} = 1\)-এর ক্ষেত্রে \(a^2 m^2 + b^2 = 16(1) + 9 = 25 = c^2\)। সুতরাং রেখাটি উপবৃত্তটিকে স্পর্শ করে।<br/>
+৩. পরাবৃত্ত \(\frac{x^2}{29} - \frac{y^2}{4} = 1\)-এর ক্ষেত্রে \(a^2 m^2 - b^2 = 29(1) - 4 = 25 = c^2\)। সুতরাং রেখাটি পরাবৃত্তটিকে স্পর্শ করে।<br/>
+৪. বৃত্ত \(x^2 + y^2 = 25\)-এর ক্ষেত্রে \(r^2(1 + m^2) = 50 \neq 25\)। সুতরাং রেখাটি বৃত্তটিকে স্পর্শ করে না।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y = x + 5\) সরলরেখাটি অধিবৃত্ত \(y^2 = 20x\), উপবৃত্ত \(9x^2 + 16y^2 = 144\), এবং পরাবৃত্ত \(\frac{x^2}{29} - \frac{y^2}{4} = 1\)-কে স্পর্শ করে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the parabola \(y^2 = 20x\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the ellipse \(9x^2 + 16y^2 = 144\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the hyperbola \(\frac{x^2}{29} - \frac{y^2}{4} = 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the circle \(x^2 + y^2 = 25\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_MCQ_Q71 - Roots of strictly increasing real polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(p(x)\) be a polynomial with real co-efficients, \(p(0) = 1\) and \(p'(x) > 0\) for all \(x \in \mathbb{R}\). Then</p>
+<hr/>
+<p>বাস্তব সহগ বিশিষ্ট বহুপদরাশি \(p(x)\)-এর ক্ষেত্রে \(p(0) = 1\) ও সকল \(x \in \mathbb{R}\)-এর জন্য \(p'(x) > 0\) । সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A differentiable function \(p : \mathbb{R} \to \mathbb{R}\) with \(p'(x) > 0\) for all \(x \in \mathbb{R}\) is strictly increasing on \(\mathbb{R}\), so it can cross the \(x\)-axis at most once.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Since \(p(x)\) is a polynomial with \(p'(x) > 0\) for all \(x \in \mathbb{R}\), \(p'(x)\) is a non-zero polynomial with no real roots. Every polynomial of odd degree has at least one real root, so \(\deg(p')\) must be even, which implies \(\deg(p)\) is odd (and \(\ge 1\)).</p>
+<p><strong>Step 3: Application</strong><br/>Because \(\deg(p)\) is odd and \(p\) is strictly increasing, \(\lim_{x \to -\infty} p(x) = -\infty\) and \(\lim_{x \to +\infty} p(x) = +\infty\).<br/>
+Also, \(p(0) = 1 > 0\):<br/>
+- For all \(x \ge 0\), \(p(x) \ge p(0) = 1 > 0\), so \(p(x)\) has no positive real roots.<br/>
+- On \((-\infty, 0]\), \(p\) is continuous, strictly increasing, and changes sign from \(-\infty\) to \(1 > 0\), so \(p(x)\) has a unique negative real root (and thus only one real root in total).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The polynomial \(p(x)\) has a unique negative real root, so the statement that \(p(x)\) may have a negative real root is true, while having at least two real roots, a positive real root, or infinitely many real roots are all false.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>সকল \(x \in \mathbb{R}\)-এর জন্য \(p'(x) > 0\) হলে \(p(x)\) কঠোরভাবে বর্ধিষ্ণু, তাই এর সর্বাধিক একটি বাস্তব বীজ থাকতে পারে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>যেহেতু \(p'(x)\)-এর কোনো বাস্তব বীজ নেই, তাই \(p'(x)\)-এর মাত্রা যুগ্ম এবং \(p(x)\)-এর মাত্রা অযুগ্ম (\(\ge 1\)) হবে।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>অযুগ্ম মাত্রা ও কঠোরভাবে বর্ধিষ্ণু হওয়ায় \(\lim_{x \to -\infty} p(x) = -\infty\) এবং \(\lim_{x \to +\infty} p(x) = +\infty\)।<br/>
+যেহেতু \(p(0) = 1 > 0\):<br/>
+- সকল \(x \ge 0\)-এর জন্য \(p(x) \ge 1 > 0\), তাই কোনো ধনাত্মক বাস্তব বীজ নেই।<br/>
+- \((-\infty, 0]\)-এ \(p(x)\) ঋণাত্মক থেকে ধনাত্মক \(1\)-এ যায়, তাই এর একটিমাত্র ঋণাত্মক বাস্তব বীজ আছে।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(p(x)\)-এর একটিমাত্র ঋণাত্মক বাস্তব বীজ থাকতে পারে (বস্তুত থাকে)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(p(x)\) has at least two real roots</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(p(x)\) has only one positive real root</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(p(x)\) may have negative real root</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(p(x)\) has infinitely many real roots</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_MCQ_Q72 - Height of rising balloon when dropped stone hits ground</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From a balloon rising vertically with uniform velocity \(v\text{ ft/sec}\) a piece of stone is let go. The height of the balloon above the ground when the stone reaches the ground after \(4\text{ sec}\) is \([g = 32\text{ ft/sec}^2]\)</p>
+<hr/>
+<p>\(v\text{ ft/sec}\) সমবেগে উল্লম্বভাবে ঊর্ধ্বমুখী একটি বেলুন থেকে একটি প্রস্তরখণ্ড ফেলে দেওয়া হল। \(4\text{ sec}\) পরে যখন প্রস্তরখণ্ডটি ভূমি স্পর্শ করে তখন বেলুনের উচ্চতা হবে \([g = 32\text{ ft/sec}^2]\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The balloon rises vertically at a constant speed \(v\text{ ft/sec}\). A stone is released from it at \(t = 0\), and hits the ground at \(t = 4\text{ sec}\), with \(g = 32\text{ ft/sec}^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the upward direction as positive and the ground as \(y = 0\). Let \(h_0\) be the height of the balloon at the moment the stone is released (\(t = 0\)). At \(t = 0\), the stone inherits the balloon's upward velocity \(v\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For the stone under uniform downward acceleration \(g\): \(y_{\text{stone}}(t) = h_0 + vt - \frac{1}{2}gt^2\).<br/>2. For the balloon moving with uniform upward velocity \(v\): \(y_{\text{balloon}}(t) = h_0 + vt\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = 4\text{ sec}\), the stone reaches the ground (\(y_{\text{stone}}(4) = 0\)):
+\[0 = h_0 + v(4) - \frac{1}{2}(32)(4)^2\]
+\[0 = h_0 + 4v - 16 \times 16 = h_0 + 4v - 256\]
+Therefore,
+\[h_0 + 4v = 256\text{ ft}\]
+At \(t = 4\text{ sec}\), the height of the balloon above the ground is:
+\[y_{\text{balloon}}(4) = h_0 + 4v = 256\text{ ft}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that the result is independent of \(v\), because both the balloon and the stone share the same initial upward velocity \(v\); their vertical separation after \(4\text{ sec}\) is simply \(\frac{1}{2}gt^2 = \frac{1}{2}(32)(16) = 256\text{ ft}\). Thus, the height of the balloon is \(256\text{ ft}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বেলুনটি \(v\text{ ft/sec}\) সমবেগে উপরের দিকে উঠছে। \(t = 0\) সময়ে তা থেকে একটি প্রস্তরখণ্ড ছাড়া হয়, যা \(t = 4\text{ sec}\) পরে ভূমি স্পর্শ করে; \(g = 32\text{ ft/sec}^2\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ঊর্ধ্বমুখী দিককে ধনাত্মক এবং ভূমিকে \(y = 0\) ধরি। ধরি \(t = 0\) সময়ে বেলুনের উচ্চতা \(h_0\)। ছাড়ার মুহূর্তে পাথরটির প্রাথমিক ঊর্ধ্বমুখী বেগ বেলুনের বেগ \(v\)-এর সমান।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. পাথরের অবস্থান: \(y_{\text{stone}}(t) = h_0 + vt - \frac{1}{2}gt^2\)।<br/>২. বেলুনের অবস্থান: \(y_{\text{balloon}}(t) = h_0 + vt\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(t = 4\text{ sec}\)-এ পাথরটি ভূমিতে পৌঁছায় (\(y_{\text{stone}}(4) = 0\)):
+\[0 = h_0 + 4v - \frac{1}{2}(32)(4)^2 \implies h_0 + 4v = 256\text{ ft}\]
+\(t = 4\text{ sec}\)-এ বেলুনের উচ্চতা:
+\[y_{\text{balloon}}(4) = h_0 + 4v = 256\text{ ft}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(4\text{ sec}\) পরে বেলুন ও পাথরের মধ্যবর্তী দূরত্ব \(\frac{1}{2}gt^2 = \frac{1}{2}(32)(16) = 256\text{ ft}\)। সুতরাং, বেলুনের উচ্চতা হলো \(256\text{ ft}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>220 ft</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>240 ft</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>256 ft</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>260 ft</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_MCQ_Q73 - Existence of positive and negative roots of transcendental equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x^2 + x \sin x - \cos x\). Then</p>
+<hr/>
+<p>মনে কর \(f(x) = x^2 + x \sin x - \cos x\) । সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By the Intermediate Value Theorem (IVT), if a continuous function \(f\) changes sign on an interval \([a, b]\), then \(f(x) = 0\) has at least one root in \((a, b)\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>The function \(f(x) = x^2 + x\sin x - \cos x\) is continuous for all \(x \in \mathbb{R}\). Moreover, \(f(-x) = (-x)^2 + (-x)\sin(-x) - \cos(-x) = x^2 + x\sin x - \cos x = f(x)\), so \(f\) is an even function.<br/>
+Evaluate \(f\) at \(x = 0\) and \(x = \pm \frac{\pi}{2}\):
+\[f(0) = 0 + 0 - \cos 0 = -1 < 0\]
+\[f\left(\frac{\pi}{2}\right) = \frac{\pi^2}{4} + \frac{\pi}{2}(1) - 0 = \frac{\pi^2}{4} + \frac{\pi}{2} > 0\]
+\[f\left(-\frac{\pi}{2}\right) = f\left(\frac{\pi}{2}\right) > 0\]</p>
+<p><strong>Step 3: Application</strong><br/>1. Since \(f(0) < 0\) and \(f\left(\frac{\pi}{2}\right) > 0\), by IVT \(f(x) = 0\) has at least one root in \(\left(0, \frac{\pi}{2}\right)\), i.e., at least one positive root.<br/>
+2. Since \(f(0) < 0\) and \(f\left(-\frac{\pi}{2}\right) > 0\), by IVT \(f(x) = 0\) has at least one root in \(\left(-\frac{\pi}{2}, 0\right)\), i.e., at least one negative root.<br/>
+3. Consequently, \(f(x) = 0\) has at least one real root (in fact, at least two real roots).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>\(f(x) = 0\) has at least one real root, at least one positive root, and at least one negative root.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>মধ্যবর্তী মান উপপাদ্য (IVT) অনুসারে, একটি সন্তত অপেক্ষক \(f\) যদি \([a, b]\) ব্যবধির দুই প্রান্তে বিপরীত চিহ্নযুক্ত হয়, তবে \((a, b)\)-তে \(f(x) = 0\)-এর অন্তত একটি বীজ থাকবে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(f(x) = x^2 + x\sin x - \cos x\) সর্বত্র সন্তত এবং এটি একটি যুগ্ম অপেক্ষক (\(f(-x) = f(x)\))।<br/>
+\(x = 0\) এবং \(x = \pm\frac{\pi}{2}\)-তে মান নির্ণয় করে পাই:
+\[f(0) = -1 < 0, \qquad f\left(\frac{\pi}{2}\right) = f\left(-\frac{\pi}{2}\right) = \frac{\pi^2}{4} + \frac{\pi}{2} > 0\]</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>১. \(f(0) < 0\) এবং \(f\left(\frac{\pi}{2}\right) > 0\) হওয়ায় \(\left(0, \frac{\pi}{2}\right)\)-তে অন্তত একটি ধনাত্মক বীজ আছে।<br/>
+২. \(f(0) < 0\) এবং \(f\left(-\frac{\pi}{2}\right) > 0\) হওয়ায় \(\left(-\frac{\pi}{2}, 0\right)\)-তে অন্তত একটি ঋণাত্মক বীজ আছে।<br/>
+৩. ফলস্বরূপ \(f(x) = 0\)-এর অন্তত একটি বাস্তব বীজ (প্রকৃতপক্ষে অন্তত দুটি) আছে।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(f(x) = 0\)-এর কমপক্ষে একটি বাস্তব বীজ, কমপক্ষে একটি ধনাত্মক বীজ এবং কমপক্ষে একটি ঋণাত্মক বীজ থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x) = 0\) has at least one real root</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x) = 0\) has no real root</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x) = 0\) has at least one positive root</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x) = 0\) has at least one negative root</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_MCQ_Q74 - Principal argument identities for complex product and quotient</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z_1\) and \(z_2\) be two non-zero complex numbers. Then</p>
+<hr/>
+<p>মনে কর \(z_1\) ও \(z_2\) দুটি অশূন্য জটিল রাশি। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The principal value of the argument of a non-zero complex number \(z\), denoted \(\operatorname{Arg}(z)\), is defined to lie in the interval \((-\pi, \pi]\). While the multi-valued argument satisfies \(\arg(z_1 z_2) = \arg z_1 + \arg z_2\) modulo \(2\pi\), the principal values satisfy:
+\[\operatorname{Arg}(z_1 z_2) = \operatorname{Arg}(z_1) + \operatorname{Arg}(z_2) + 2k\pi, \qquad \operatorname{Arg}\left(\frac{z_1}{z_2}\right) = \operatorname{Arg}(z_1) - \operatorname{Arg}(z_2) + 2m\pi\]
+where \(k, m \in \{-1, 0, 1\}\) are chosen so that the result lies in \((-\pi, \pi]\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>If \(\operatorname{Arg}(z_1) + \operatorname{Arg}(z_2)\) falls outside \((-\pi, \pi]\), then \(k \neq 0\) and \(\operatorname{Arg}(z_1 z_2) \neq \operatorname{Arg}(z_1) + \operatorname{Arg}(z_2)\). Similarly, if \(\operatorname{Arg}(z_1) - \operatorname{Arg}(z_2)\) falls outside \((-\pi, \pi]\), then \(m \neq 0\) and \(\operatorname{Arg}(z_1/z_2) \neq \operatorname{Arg}(z_1) - \operatorname{Arg}(z_2)\).</p>
+<p><strong>Step 3: Application</strong><br/>Counterexamples:<br/>
+1. Let \(z_1 = z_2 = -1 + i\). Then \(\operatorname{Arg}(z_1) = \operatorname{Arg}(z_2) = \frac{3\pi}{4}\), so \(\operatorname{Arg}(z_1) + \operatorname{Arg}(z_2) = \frac{3\pi}{2} \notin (-\pi, \pi]\), whereas \(z_1 z_2 = -2i\) has \(\operatorname{Arg}(z_1 z_2) = -\frac{\pi}{2}\).<br/>
+2. Let \(z_1 = -1 + i\) (\(\operatorname{Arg}(z_1) = \frac{3\pi}{4}\)) and \(z_2 = -i\) (\(\operatorname{Arg}(z_2) = -\frac{\pi}{2}\)). Then \(\operatorname{Arg}(z_1) - \operatorname{Arg}(z_2) = \frac{5\pi}{4} \notin (-\pi, \pi]\), whereas \(\frac{z_1}{z_2} = -1 - i\) has \(\operatorname{Arg}(z_1/z_2) = -\frac{3\pi}{4}\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The principal value of \(\arg(z_1 z_2)\) may not be equal to \(\arg z_1 + \arg z_2\), and the principal value of \(\arg(z_1/z_2)\) may not be equal to \(\arg z_1 - \arg z_2\).</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>যেকোনো অশূন্য জটিল রাশি \(z\)-এর আর্গুমেন্টের মুখ্যমান \(\operatorname{Arg}(z) \in (-\pi, \pi]\)। মুখ্যমানের ক্ষেত্রে:
+\[\operatorname{Arg}(z_1 z_2) = \operatorname{Arg}(z_1) + \operatorname{Arg}(z_2) + 2k\pi, \qquad \operatorname{Arg}\left(\frac{z_1}{z_2}\right) = \operatorname{Arg}(z_1) - \operatorname{Arg}(z_2) + 2m\pi\]
+যেখানে \(k, m \in \{-1, 0, 1\}\) এমনভাবে নির্বাচিত হয় যাতে মানটি \((-\pi, \pi]\)-এর মধ্যে থাকে।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>যদি \(\operatorname{Arg}(z_1) + \operatorname{Arg}(z_2)\) বা \(\operatorname{Arg}(z_1) - \operatorname{Arg}(z_2)\) ব্যবধি \((-\pi, \pi]\)-এর বাইরে চলে যায়, তবে \(2\pi\)-এর গুণিতক যোগ বা বিয়োগ করতে হয়, ফলে মুখ্যমানগুলি সরাসরি সমান হয় না।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>উদাহরণ:<br/>
+১. \(z_1 = z_2 = -1 + i\) হলে \(\operatorname{Arg}(z_1) = \operatorname{Arg}(z_2) = \frac{3\pi}{4}\), যোগফল \(\frac{3\pi}{2} \notin (-\pi, \pi]\), কিন্তু \(\operatorname{Arg}(z_1 z_2) = \operatorname{Arg}(-2i) = -\frac{\pi}{2}\)।<br/>
+২. \(z_1 = -1 + i\) (\(\frac{3\pi}{4}\)) এবং \(z_2 = -i\) (\(-\frac{\pi}{2}\)) হলে বিয়োগফল \(\frac{5\pi}{4} \notin (-\pi, \pi]\), কিন্তু \(\operatorname{Arg}(z_1/z_2) = \operatorname{Arg}(-1 - i) = -\frac{3\pi}{4}\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>মুখ্যমান \(\arg(z_1 z_2)\), \(\arg z_1 + \arg z_2\)-এর সমান না-ও হতে পারে এবং মুখ্যমান \(\arg(z_1/z_2)\), \(\arg z_1 - \arg z_2\)-এর সমান না-ও হতে পারে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Principal value of \(\arg(z_1 z_2)\) may not be equal to Principal value of \(\arg z_1 + \text{Principal value of } \arg z_2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Principal value of \(\arg(z_1 z_2) = \text{Principal value of } \arg z_1 + \text{Principal value of } \arg z_2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Principal value of \(\arg(z_1/z_2) = \text{Principal value of } \arg z_1 - \text{Principal value of } \arg z_2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Principal value of \(\arg(z_1/z_2)\) may not be \(\arg z_1 - \arg z_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT3_MCQ_Q75 - Evaluation of trigonometric determinant in spherical angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\Delta = \begin{vmatrix} \sin\theta\cos\phi & \sin\theta\sin\phi & \cos\theta \\ \cos\theta\cos\phi & \cos\theta\sin\phi & -\sin\theta \\ -\sin\theta\sin\phi & \sin\theta\cos\phi & 0 \end{vmatrix}\). Then</p>
+<hr/>
+<p>মনে কর \(\Delta = \begin{vmatrix} \sin\theta\cos\phi & \sin\theta\sin\phi & \cos\theta \\ \cos\theta\cos\phi & \cos\theta\sin\phi & -\sin\theta \\ -\sin\theta\sin\phi & \sin\theta\cos\phi & 0 \end{vmatrix}\), সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) trigonometric determinant:
+\[\Delta = \begin{vmatrix} \sin\theta\cos\phi & \sin\theta\sin\phi & \cos\theta \\ \cos\theta\cos\phi & \cos\theta\sin\phi & -\sin\theta \\ -\sin\theta\sin\phi & \sin\theta\cos\phi & 0 \end{vmatrix}\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard determinant expansion and the Pythagorean identity \(\cos^2 x + \sin^2 x = 1\) apply for all \(\theta, \phi \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Cofactor expansion along the third column (which contains a zero) simplifies the computation.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding along the third column:
+\[\Delta = \cos\theta\left(\cos\theta\sin\theta\cos^2\phi + \cos\theta\sin\theta\sin^2\phi\right) - (-\sin\theta)\left(\sin^2\theta\cos^2\phi + \sin^2\theta\sin^2\phi\right) + 0\]
+Factor out \(\cos^2\phi + \sin^2\phi = 1\) in each term:
+\[\Delta = \cos\theta(\cos\theta\sin\theta)(1) + \sin\theta(\sin^2\theta)(1)\]
+\[\Delta = \sin\theta\cos^2\theta + \sin^3\theta = \sin\theta(\cos^2\theta + \sin^2\theta) = \sin\theta\]
+Now check the properties of \(\Delta = \sin\theta\):<br/>
+1. \(\Delta = \sin\theta\) depends on \(\theta\), so it is neither independent of \(\theta\) nor a constant.<br/>
+2. \(\Delta = \sin\theta\) has no \(\phi\) term, so it is independent of \(\phi\).<br/>
+3. Differentiating with respect to \(\theta\): \(\frac{d\Delta}{d\theta} = \cos\theta\). At \(\theta = \frac{\pi}{2}\):
+\[\left(\frac{d\Delta}{d\theta}\right)_{\theta = \frac{\pi}{2}} = \cos\frac{\pi}{2} = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing at \(\theta = \frac{\pi}{2}, \phi = 0\): \(\Delta = \begin{vmatrix} 1 & 0 & 0 \\ 0 & 0 & -1 \\ 0 & 1 & 0 \end{vmatrix} = 1 = \sin\frac{\pi}{2}\). Thus, \(\Delta\) is independent of \(\phi\) and \(\left(\frac{d\Delta}{d\theta}\right)_{\theta = \frac{\pi}{2}} = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত \(3 \times 3\) ত্রিকোণমিতিক নির্ণায়কটি হলো:
+\[\Delta = \begin{vmatrix} \sin\theta\cos\phi & \sin\theta\sin\phi & \cos\theta \\ \cos\theta\cos\phi & \cos\theta\sin\phi & -\sin\theta \\ -\sin\theta\sin\phi & \sin\theta\cos\phi & 0 \end{vmatrix}\]</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল \(\theta, \phi \in \mathbb{R}\)-এর জন্য নির্ণায়কের সাধারণ বিস্তার এবং \(\cos^2 x + \sin^2 x = 1\) অভেদ প্রযোজ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>তৃতীয় স্তম্ভে একটি শূন্য থাকায় তৃতীয় স্তম্ভ বরাবর বিস্তার করলে গণনা সহজ হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>তৃতীয় স্তম্ভ বরাবর বিস্তার করে পাই:
+\[\Delta = \cos\theta\left(\cos\theta\sin\theta\cos^2\phi + \cos\theta\sin\theta\sin^2\phi\right) + \sin\theta\left(\sin^2\theta\cos^2\phi + \sin^2\theta\sin^2\phi\right)\]
+\(\cos^2\phi + \sin^2\phi = 1\) ব্যবহার করে পাই:
+\[\Delta = \sin\theta\cos^2\theta + \sin^3\theta = \sin\theta(\cos^2\theta + \sin^2\theta) = \sin\theta\]
+এখন \(\Delta = \sin\theta\)-এর ধর্মাবলী যাচাই করি:<br/>
+১. \(\Delta = \sin\theta\), \(\theta\)-এর উপর নির্ভরশীল এবং ধ্রুবক নয়।<br/>
+২. \(\Delta = \sin\theta\), \(\phi\)-এর উপর নির্ভরশীল নয়।<br/>
+৩. \(\frac{d\Delta}{d\theta} = \cos\theta\), তাই \(\left(\frac{d\Delta}{d\theta}\right)_{\theta = \frac{\pi}{2}} = \cos\frac{\pi}{2} = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\theta = \frac{\pi}{2}, \phi = 0\)-তে \(\Delta = 1 = \sin\frac{\pi}{2}\)। সুতরাং, \(\Delta\), \(\phi\)-এর উপর নির্ভরশীল নয় এবং \(\left(\frac{d\Delta}{d\theta}\right)_{\theta = \frac{\pi}{2}} = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\Delta\) is independent of \(\theta\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\Delta\) is independent of \(\phi\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\Delta\) is a constant</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(\frac{d\Delta}{d\theta}\right)_{\theta = \frac{\pi}{2}} = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

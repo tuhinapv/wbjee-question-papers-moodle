@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT2_Q31 - Motion of unit negative charge displaced perpendicularly</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A unit negative charge with mass \(M\) resides at the midpoint of the straight line of length \(2a\) adjoining two fixed charges of magnitude \(+Q\) each. If it is given a very small displacement \(x\) (\(x \ll a\)) in a direction perpendicular to the straight line, it will</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two fixed point charges, each of magnitude \(+Q\), are separated by a distance \(2a\).<br/>A charge \(q = -1\) (unit negative charge) of mass \(M\) is placed at the midpoint and displaced by a small distance \(x\) (\(x \ll a\)) perpendicular to the line joining the two \(+Q\) charges.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the perpendicular displacement \(x\) along the positive transverse axis from the midpoint. Restoring forces directed back toward the midpoint are negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Coulomb's law for electrostatic force: \(F_e = \frac{|q_1 q_2|}{4\pi\epsilon_0 r^2}\).<br/>2. Simple harmonic motion (SHM) restoring force: \(F = -M\omega^2 x\), with oscillation frequency \(f = \frac{\omega}{2\pi}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At perpendicular displacement \(x\), the distance from each \(+Q\) charge to the unit negative charge is:<br/>\[r = \sqrt{a^2 + x^2}\]<br/>The attractive force from each \(+Q\) charge has magnitude \(\frac{Q}{4\pi\epsilon_0(a^2 + x^2)}\). The components parallel to the line joining the \(+Q\) charges cancel by symmetry, while the perpendicular components add up toward the midpoint:<br/>\[F = -2 \cdot \frac{Q}{4\pi\epsilon_0(a^2 + x^2)} \cdot \frac{x}{\sqrt{a^2 + x^2}} = -\frac{2Qx}{4\pi\epsilon_0(a^2 + x^2)^{3/2}}\]<br/>For \(x \ll a\), \((a^2 + x^2)^{3/2} \approx a^3\), so:<br/>\[F \approx -\left(\frac{2Q}{4\pi\epsilon_0 a^3}\right) x\]<br/>Since \(F \propto -x\), the charge executes simple harmonic oscillations about the midpoint with angular frequency \(\omega = \sqrt{\frac{2Q}{4\pi\epsilon_0 M a^3}}\) and frequency \(f = \frac{1}{2\pi}\sqrt{\frac{2Q}{4\pi\epsilon_0 M a^3}}\) (note that the source paper prints the oscillatory frequency expression without the factor of \(2\) inside the square root).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because the force is restoring and linear in \(x\) for small displacements, the charge oscillates rather than staying at rest or flying to infinity. Thus, it executes oscillations with the inverse-\(a^{3/2}\) frequency dependence given by \(\frac{1}{2\pi}\sqrt{\frac{Q}{4\pi\epsilon_0 M a^3}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>come back to its original position and stay there</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>execute oscillations with frequency \(\frac{1}{2\pi}\sqrt{\frac{Q}{4\pi\epsilon_0 M a^3}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>fly to infinity</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>execute oscillations with frequency \(\frac{1}{2\pi}\sqrt{\frac{Q}{4\pi\epsilon_0 M a^2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT2_Q32 - Potential difference between points B and C in RC circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Circuit with 3 V battery, 3 kOhm resistor, and parallel branches of capacitors and resistors between A and D" /></p><p>Consider the circuit given here. The potential difference \(V_{BC}\) between the points \(B\) and \(C\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(3\text{ V}\) battery is connected in series with a \(3\text{ k}\Omega\) resistor and a parallel combination between nodes \(A\) and \(D\).<br/>Between \(A\) and \(D\):<br/>- Upper branch has capacitors \(C_1 = 1\text{ }\mu\text{F}\) (between \(A\) and \(C\)) and \(C_2 = 2\text{ }\mu\text{F}\) (between \(C\) and \(D\)) in series.<br/>- Lower branch has resistors \(R_1 = 1\text{ k}\Omega\) (between \(A\) and \(B\)) and \(R_2 = 2\text{ k}\Omega\) (between \(B\) and \(D\)) in series.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The circuit is in steady state, so no DC current flows through the capacitor branch, and both capacitors are initially uncharged. Potential difference \(V_{BC}\) is defined as \(V_B - V_C\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Ohm's law for the resistive loop: \(I = \frac{V}{R_{\text{total}}}\).<br/>2. Equivalent series capacitance: \(\frac{1}{C_{\text{eq}}} = \frac{1}{C_1} + \frac{1}{C_2}\), with equal charge \(q = C_{\text{eq}} V_{AD}\) on each capacitor.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Total resistance in the steady-state resistive loop:<br/>\[R_{\text{total}} = 1\text{ k}\Omega + 2\text{ k}\Omega + 3\text{ k}\Omega = 6\text{ k}\Omega\]<br/>Steady-state current:<br/>\[I = \frac{3\text{ V}}{6\text{ k}\Omega} = 0.5\text{ mA}\]<br/>Potential difference between \(A\) and \(D\):<br/>\[V_{AD} = V_A - V_D = I(1\text{ k}\Omega + 2\text{ k}\Omega) = (0.5\text{ mA})(3\text{ k}\Omega) = 1.5\text{ V}\]<br/>Potential at \(B\) relative to \(D\):<br/>\[V_B - V_D = I(2\text{ k}\Omega) = (0.5\text{ mA})(2\text{ k}\Omega) = 1.0\text{ V}\]<br/>For the capacitor branch, the equivalent capacitance is:<br/>\[C_{\text{eq}} = \frac{1 \times 2}{1 + 2} = \frac{2}{3}\text{ }\mu\text{F}\]<br/>Charge on each capacitor:<br/>\[q = C_{\text{eq}} V_{AD} = \frac{2}{3}\text{ }\mu\text{F} \times 1.5\text{ V} = 1.0\text{ }\mu\text{C}\]<br/>Potential at \(C\) relative to \(D\):<br/>\[V_C - V_D = \frac{q}{C_2} = \frac{1.0\text{ }\mu\text{C}}{2\text{ }\mu\text{F}} = 0.5\text{ V}\]<br/>Therefore, the potential difference \(V_{BC}\) is:<br/>\[V_{BC} = V_B - V_C = (V_B - V_D) - (V_C - V_D) = 1.0\text{ V} - 0.5\text{ V} = 0.5\text{ V}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check across the left-hand elements: \(V_A - V_B = 0.5\text{ V}\) and \(V_A - V_C = 1.0\text{ V}\), giving \(V_B - V_C = 1.0 - 0.5 = 0.5\text{ V}\). Thus, \(V_{BC} = 0.5\text{ V}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\text{ V}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.5\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\text{ V}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\text{ V}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT2_Q33 - Horizontal velocity at lowest point of vertical circular motion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle with charge \(Q\text{ coulomb}\), tied at the end of an inextensible string of length \(R\text{ meter}\), revolves in a vertical plane. At the centre of the circular trajectory there is a fixed charge of magnitude \(Q\text{ coulomb}\). The mass of the moving charge \(M\) is such that \(Mg = \frac{Q^2}{4\pi\epsilon_0 R^2}\). If at the highest position of the particle, the tension of the string just vanishes, the horizontal velocity at the lowest point has to be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Moving particle has mass \(M\) and charge \(Q\), tied to a string of length \(R\) in a vertical circle.<br/>A fixed charge \(Q\) is at the centre of the circle.<br/>Given relation: \(Mg = \frac{Q^2}{4\pi\epsilon_0 R^2}\).<br/>At the highest position, the string tension \(T_{\text{top}} = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is negligible. Because the moving charge remains at a constant distance \(R\) from the fixed central charge, its electrostatic potential energy is constant along the entire circular path.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Radial equation of motion at the highest point (taking inward toward the centre as positive):<br/>\[T_{\text{top}} + Mg - F_e = \frac{M v_{\text{top}}^2}{R}\]<br/>2. Conservation of mechanical energy between the lowest and highest points:<br/>\[\frac{1}{2}M v_{\text{bottom}}^2 = \frac{1}{2}M v_{\text{top}}^2 + Mg(2R)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The outward electrostatic repulsive force is \(F_e = \frac{Q^2}{4\pi\epsilon_0 R^2} = Mg\).<br/>At the highest point, with \(T_{\text{top}} = 0\):<br/>\[0 + Mg - Mg = \frac{M v_{\text{top}}^2}{R} \implies v_{\text{top}} = 0\]<br/>Applying conservation of energy between the lowest and highest points (height difference \(2R\)):<br/>\[\frac{1}{2}M v_{\text{bottom}}^2 = 0 + 2MgR \implies v_{\text{bottom}}^2 = 4gR \implies v_{\text{bottom}} = 2\sqrt{gR}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(F_e = Mg\) balances gravity at the top, the particle can reach the top with zero speed without the string going slack. Thus, the horizontal velocity at the lowest point has to be \(2\sqrt{gR}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\sqrt{gR}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{2gR}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{5gR}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT2_Q34 - Heat generated in perfectly inelastic bullet-block collision</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A bullet of mass \(4.2 \times 10^{-2}\text{ kg}\), moving at a speed of \(300\text{ ms}^{-1}\), gets stuck into a block with a mass \(9\) times that of the bullet. If the block is free to move without any kind of friction, the heat generated in the process will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the bullet, \(m = 4.2 \times 10^{-2}\text{ kg}\).<br/>Initial speed of the bullet, \(v = 300\text{ m s}^{-1}\).<br/>Mass of the stationary block, \(M = 9m\).<br/>Mechanical equivalent of heat, \(J = 4.2\text{ J cal}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The collision is perfectly inelastic, no external horizontal forces act on the bullet-block system, and all lost mechanical kinetic energy is converted into heat.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Conservation of linear momentum: \(mv = (m + M)V\).<br/>2. Kinetic energy lost as heat: \(\Delta K = \frac{1}{2}mv^2 - \frac{1}{2}(m + M)V^2\).<br/>3. Heat in calories: \(Q = \frac{\Delta K}{J}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the common final speed \(V\):<br/>\[mv = (m + 9m)V = 10mV \implies V = \frac{v}{10} = \frac{300}{10} = 30\text{ m s}^{-1}\]<br/>Calculate the loss in kinetic energy:<br/>\[\Delta K = \frac{1}{2}mv^2 - \frac{1}{2}(10m)\left(\frac{v}{10}\right)^2 = \frac{1}{2}mv^2\left(1 - \frac{1}{10}\right) = \frac{9}{20}mv^2\]<br/>Substitute \(m = 4.2 \times 10^{-2}\text{ kg}\) and \(v = 300\text{ m s}^{-1}\):<br/>\[\Delta K = \frac{9}{20} \times (4.2 \times 10^{-2}) \times (300)^2 = \frac{9}{20} \times 4.2 \times 10^{-2} \times 90000 = 1701\text{ J}\]<br/>Convert to calories using \(J = 4.2\text{ J cal}^{-1}\):<br/>\[Q = \frac{1701\text{ J}}{4.2\text{ J cal}^{-1}} = 405\text{ cal}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(90\%\) of the initial kinetic energy is lost in the collision with a stationary mass \(9\) times heavier, \(Q = 0.9 \times \frac{1}{2}(4.2 \times 10^{-2})(90000)/4.2 = 0.9 \times 450 = 405\text{ cal}\). Thus, the heat generated is \(405\text{ cal}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(45\text{ cal}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(405\text{ cal}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(450\text{ cal}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1701\text{ cal}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT2_Q35 - Focal length of parabolic trajectory in uniform electric field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle with charge \(e\) and mass \(m\), moving along the \(X\)-axis with a uniform speed \(u\), enters a region where a uniform electric field \(E\) is acting along the \(Y\)-axis. The particle starts to move in a parabola. Its focal length (neglecting any effect of gravity) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Particle charge = \(e\), mass = \(m\).<br/>Initial velocity = \(u\) along the \(X\)-axis.<br/>Uniform electric field = \(E\) along the \(Y\)-axis; gravity is neglected.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the point of entry into the electric field at \(t = 0\) as the origin \((0, 0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equations of motion under constant acceleration \(a_x = 0\) and \(a_y = \frac{eE}{m}\):<br/>\[x = ut, \quad y = \frac{1}{2}a_y t^2\]<br/>2. Standard form of a parabola with vertex at the origin and focal length \(f\):<br/>\[x^2 = 4fy\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Eliminate \(t = \frac{x}{u}\) from the \(y\)-equation:<br/>\[y = \frac{1}{2}\left(\frac{eE}{m}\right)\left(\frac{x}{u}\right)^2 = \frac{eE}{2mu^2} x^2\]<br/>Rearranging into standard parabolic form:<br/>\[x^2 = \left(\frac{2mu^2}{eE}\right) y\]<br/>Comparing with \(x^2 = 4fy\):<br/>\[4f = \frac{2mu^2}{eE} \implies f = \frac{mu^2}{2eE}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Dimensional check: \(\left[\frac{mu^2}{eE}\right] = \frac{\text{energy}}{\text{force}} = \text{length}\). Thus, the focal length of the parabolic trajectory is \(\frac{mu^2}{2eE}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2mu^2}{eE}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{eE}{2mu^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{mu}{2eE}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{mu^2}{2eE}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT3_Q36 - Scaling relations for Bohr orbits in hydrogen atom</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(v_n\) and \(E_n\) be the respective speed and energy of an electron in the \(n^{\text{th}}\) orbit of radius \(r_n\), in a hydrogen atom, as predicted by Bohr's model. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For an electron in the \(n^{\text{th}}\) Bohr orbit of a hydrogen atom (\(Z = 1\)), \(r_n\) is the orbit radius, \(v_n\) is the orbital speed, and \(E_n\) is the total energy.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Bohr model relations apply relative to the ground state (\(n = 1\)) values \(r_1, v_1, E_1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In Bohr's model for hydrogen:<br/>\[r_n = r_1 n^2, \quad v_n = \frac{v_1}{n}, \quad E_n = \frac{E_1}{n^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Evaluating \(\frac{E_n r_n}{E_1 r_1}\):<br/>\[\frac{E_n r_n}{E_1 r_1} = \frac{(E_1/n^2)(r_1 n^2)}{E_1 r_1} = 1\]<br/>Since this is a constant independent of \(n\), its plot as a function of \(n\) is a horizontal straight line of slope \(0\).<br/><br/>2. Evaluating \(\frac{r_n v_n}{r_1 v_1}\):<br/>\[\frac{r_n v_n}{r_1 v_1} = \frac{(r_1 n^2)(v_1/n)}{r_1 v_1} = n\]<br/>Its plot as a function of \(n\) is a straight line of slope \(1\).<br/><br/>3. Evaluating \(\ln\left(\frac{r_n}{r_1}\right)\):<br/>\[\ln\left(\frac{r_n}{r_1}\right) = \ln(n^2) = 2\ln(n)\]<br/>Its plot as a function of \(\ln(n)\) is a straight line of slope \(2\).<br/><br/>4. Evaluating \(\ln\left(\frac{r_n E_1}{E_n r_1}\right)\):<br/>\[\ln\left(\frac{r_n E_1}{E_n r_1}\right) = \ln\left(\frac{n^2}{1/n^2}\right) = \ln(n^4) = 4\ln(n)\]<br/>Its plot as a function of \(\ln(n)\) is a straight line of slope \(4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All four scaling relations and their corresponding slopes (\(0, 1, 2,\) and \(4\)) hold identically in Bohr's model.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>plot of \(E_n r_n / E_1 r_1\) as a function of \(n\) is a straight line of slope \(0\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>plot of \(r_n v_n / r_1 v_1\) as a function of \(n\) is a straight line of slope \(1\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>plot of \(\ln\left(\frac{r_n}{r_1}\right)\) as a function of \(\ln(n)\) is a straight line of slope \(2\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>plot of \(\ln\left(\frac{r_n E_1}{E_n r_1}\right)\) as a function of \(\ln(n)\) is a straight line of slope \(4\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT3_Q37 - Coefficient of restitution from total bouncing time</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small steel ball bounces on a steel plate held horizontally. On each bounce the speed of the ball arriving at the plate is reduced by a factor \(e\) (coefficient of restitution) in the rebound, so that</p><p>\[V_{\text{upward}} = e V_{\text{downward}}\]</p><p>If the ball is initially dropped from a height of \(0.4\text{ m}\) above the plate and if \(10\text{ seconds}\) later the bouncing ceases, the value of \(e\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial drop height, \(h = 0.4\text{ m}\).<br/>Total time until bouncing ceases, \(T = 10\text{ s}\).<br/>Acceleration due to gravity, \(g = 9.8\text{ m s}^{-2}\).<br/>Rebound speed relation: \(V_{\text{upward}} = e V_{\text{downward}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is neglected and the steel plate is rigid and stationary.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Time of initial fall from height \(h\): \(t_0 = \sqrt{\frac{2h}{g}}\).<br/>2. Each bounce \(k \ge 1\) takes time \(2 e^k t_0\) (ascent plus descent).<br/>3. Sum of an infinite geometric series: \(\sum_{k=1}^{\infty} e^k = \frac{e}{1 - e}\) for \(0 \le e &lt; 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the initial fall time \(t_0\):<br/>\[t_0 = \sqrt{\frac{2 \times 0.4}{9.8}} = \sqrt{\frac{0.8}{9.8}} = \sqrt{\frac{4}{49}} = \frac{2}{7}\text{ s}\]<br/>Total time for all bounces:<br/>\[T = t_0 + 2e t_0 + 2e^2 t_0 + \dots = t_0\left(1 + \frac{2e}{1 - e}\right) = t_0\left(\frac{1 + e}{1 - e}\right)\]<br/>Substitute \(T = 10\text{ s}\) and \(t_0 = \frac{2}{7}\text{ s}\):<br/>\[10 = \frac{2}{7}\left(\frac{1 + e}{1 - e}\right) \implies 35 = \frac{1 + e}{1 - e}\]<br/>\[35(1 - e) = 1 + e \implies 35 - 35e = 1 + e \implies 36e = 34 \implies e = \frac{34}{36} = \frac{17}{18}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; \frac{17}{18} &lt; 1\), the infinite geometric series converges and the value is physically valid for an inelastic collision. Thus, \(e = \frac{17}{18}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2}{7}}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{3}{4}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\frac{13}{18}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{17}{18}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2017_CAT3_Q38 - Dependence of velocity of sound in an ideal gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the pressure, temperature and density of an ideal gas are denoted by \(P\), \(T\) and \(\rho\), respectively, the velocity of sound in the gas is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The speed of sound \(v\) in an ideal gas of molar mass \(M\) and adiabatic index \(\gamma\) is given by Laplace's formula:<br/>\[v = \sqrt{\frac{\gamma P}{\rho}} = \sqrt{\frac{\gamma R T}{M}}\]</p>
+<p><strong>Step 2: Evaluation</strong><br/>- When temperature \(T\) is constant, \(\frac{P}{\rho} = \frac{RT}{M}\) remains constant, so \(v\) is independent of pressure \(P\) (not proportional to \(\sqrt{P}\)).<br/>- Since \(v = \sqrt{\frac{\gamma R T}{M}}\), the speed of sound is directly proportional to \(\sqrt{T}\) (and not to \(T\)).<br/>- From \(v = \sqrt{\frac{\gamma P}{\rho}}\), when density \(\rho\) is held constant, \(v\) is directly proportional to \(\sqrt{P}\).</p>
+<p><strong>Step 3: Application</strong><br/>Combining these evaluations, only the \(\sqrt{T}\) proportionality and the \(\sqrt{P}\) proportionality at constant \(\rho\) are valid.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The velocity of sound in an ideal gas is proportional to \(\sqrt{T}\) and proportional to \(\sqrt{P}\) when \(\rho\) is constant.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>proportional to \(\sqrt{P}\), when \(T\) is constant.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>proportional to \(\sqrt{T}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>proportional to \(\sqrt{P}\), when \(\rho\) is constant.</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>proportional to \(T\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

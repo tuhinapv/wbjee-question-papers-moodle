@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q10 - Concurrency points of a family of lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(4a^2 + 9b^2 - c^2 + 12ab = 0\), then the family of straight lines \(ax + by + c = 0\) is concurrent at</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parameters \(a, b, c\) satisfy \(4a^2 + 9b^2 - c^2 + 12ab = 0\), and the family of straight lines is given by \(ax + by + c = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A family of lines \(ax + by + c = 0\) is concurrent at a fixed point \((x_0, y_0)\) if \(ax_0 + by_0 + c = 0\) holds identically for all admissible values of \(a, b, c\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Algebraic identity: \((p + q)^2 - r^2 = (p + q - r)(p + q + r)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rearranging the given relation:<br/>\(4a^2 + 12ab + 9b^2 - c^2 = 0\)<br/>\((2a + 3b)^2 - c^2 = 0\)<br/>\((2a + 3b - c)(2a + 3b + c) = 0\).<br/>This gives two linear conditions:<br/>Case 1: \(2a + 3b + c = 0\), which matches \(ax + by + c = 0\) at \((x, y) = (2, 3)\).<br/>Case 2: \(2a + 3b - c = 0 \implies -2a - 3b + c = 0\), which matches \(ax + by + c = 0\) at \((x, y) = (-2, -3)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \((2, 3)\) into \(ax + by + c = 0\) gives \(2a + 3b + c = 0\), and substituting \((-2, -3)\) gives \(-2a - 3b + c = 0\). Thus, the family of straight lines is concurrent at \((2, 3)\) or \((-2, -3)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2, 3)\) or \((-2, -3)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-2, 3)\) or \((2, 3)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((3, 2)\) or \((-3, 2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-3, 2)\) or \((2, 3)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q11 - Condition for concurrency of three straight lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The straight lines \(x + 2y - 9 = 0\), \(3x + 5y - 5 = 0\) and \(ax + by - 1 = 0\) are concurrent if the straight line \(35x - 22y + 1 = 0\) passes through the point</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three lines \(x + 2y - 9 = 0\), \(3x + 5y - 5 = 0\), and \(ax + by - 1 = 0\) are concurrent. We need the point through which \(35x - 22y + 1 = 0\) must pass.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Three non-parallel lines in a plane are concurrent if the point of intersection of any two lies on the third line.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Solve the system of two linear equations to find their unique point of intersection \((x_0, y_0)\), then substitute \((x_0, y_0)\) into \(ax + by - 1 = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(x + 2y - 9 = 0\), we have \(x = 9 - 2y\).<br/>Substitute into \(3x + 5y - 5 = 0\):<br/>\(3(9 - 2y) + 5y - 5 = 0 \implies 27 - 6y + 5y - 5 = 0 \implies y = 22\).<br/>Then \(x = 9 - 2(22) = 9 - 44 = -35\).<br/>So the first two lines intersect at \((-35, 22)\).<br/>Since the third line \(ax + by - 1 = 0\) passes through \((-35, 22)\):<br/>\(a(-35) + b(22) - 1 = 0 \implies 35a - 22b + 1 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(35a - 22b + 1 = 0\) with the line \(35x - 22y + 1 = 0\), we see that \((x, y) = (a, b)\) satisfies \(35x - 22y + 1 = 0\). Thus, the line \(35x - 22y + 1 = 0\) passes through \((a, b)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-a, -b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((a, -b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((-a, b)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((a, b)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q12 - Locus of midpoint of perpendicular bisector segment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) be the point \((0, 4)\) in the \(xy\)-plane and let \(B\) be the point \((2t, 0)\). Let \(L\) be the midpoint of \(AB\) and let the perpendicular bisector of \(AB\) meet the \(y\)-axis \(M\). Let \(N\) be the midpoint of \(LM\). Then locus of \(N\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = (0, 4)\) and \(B = (2t, 0)\) in the \(xy\)-plane. \(L\) is the midpoint of \(AB\). The perpendicular bisector of \(AB\) meets the \(y\)-axis at \(M\), and \(N\) is the midpoint of \(LM\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(N = (h, k)\). Assume \(t \neq 0\) initially so \(AB\) is not vertical; the \(t = 0\) case gives \(N = (0, 2)\), which lies on the same locus.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Midpoint of \((x_1, y_1)\) and \((x_2, y_2)\) is \(\left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}\right)\).<br/>2. If a line has slope \(m_1\), a line perpendicular to it has slope \(m_2 = -\frac{1}{m_1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the midpoint \(L\) of \(AB\):<br/>\(L = \left(\frac{0 + 2t}{2}, \frac{4 + 0}{2}\right) = (t, 2)\).<br/>Find the slope of \(AB\):<br/>\(m_{AB} = \frac{0 - 4}{2t - 0} = -\frac{2}{t}\).<br/>Therefore, the slope of the perpendicular bisector of \(AB\) is \(\frac{t}{2}\).<br/>Equation of the perpendicular bisector passing through \(L(t, 2)\):<br/>\(y - 2 = \frac{t}{2}(x - t)\).<br/>It meets the \(y\)-axis (\(x = 0\)) at \(M\):<br/>\(y - 2 = -\frac{t^2}{2} \implies y = 2 - \frac{t^2}{2}\), so \(M = \left(0, 2 - \frac{t^2}{2}\right)\).<br/>Now \(N(h, k)\) is the midpoint of \(L(t, 2)\) and \(M\left(0, 2 - \frac{t^2}{2}\right)\):<br/>\(h = \frac{t + 0}{2} = \frac{t}{2} \implies t = 2h\),<br/>\(k = \frac{2 + 2 - \frac{t^2}{2}}{2} = 2 - \frac{t^2}{4}\).<br/>Eliminating \(t\):<br/>\(k = 2 - \frac{(2h)^2}{4} = 2 - h^2 \implies h^2 = -(k - 2)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Replacing \((h, k)\) with \((x, y)\), the locus of \(N\) is \(x^2 = -(y - 2)\), which is the standard equation of a parabola opening downward with vertex \((0, 2)\). Thus, the locus of \(N\) is a parabola.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q13 - Locus of point dividing parabola focal-vertex chord</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(O\) be the vertex, \(Q\) be any point on the parabola \(x^2 = 8y\). If the point \(P\) divides the line segment \(OQ\) internally in the ratio \(1 : 3\), then the locus of \(P\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(x^2 = 8y\), whose vertex is \(O = (0, 0)\). Point \(Q\) lies on this parabola, and point \(P\) divides \(OQ\) internally in the ratio \(1 : 3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P = (x, y)\) and \(Q = (h, k)\). Since \(Q\) lies on \(x^2 = 8y\), we have \(h^2 = 8k\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Section formula for internal division: If \(P(x, y)\) divides the segment joining \(O(x_1, y_1)\) and \(Q(x_2, y_2)\) internally in the ratio \(m : n\), then \(x = \frac{mx_2 + nx_1}{m + n}\) and \(y = \frac{my_2 + ny_1}{m + n}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>With \(O(0, 0)\), \(Q(h, k)\), and \(m : n = 1 : 3\):<br/>\(x = \frac{1 \cdot h + 3 \cdot 0}{1 + 3} = \frac{h}{4} \implies h = 4x\)<br/>\(y = \frac{1 \cdot k + 3 \cdot 0}{1 + 3} = \frac{k}{4} \implies k = 4y\).<br/>Substitute \(h = 4x\) and \(k = 4y\) into \(h^2 = 8k\):<br/>\((4x)^2 = 8(4y) \implies 16x^2 = 32y \implies x^2 = 2y\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(Q = (4, 2)\) on \(x^2 = 8y\), \(P = (1, \frac{1}{2})\), which satisfies \(x^2 = 1^2 = 1 = 2(\frac{1}{2}) = 2y\). Thus, the locus of \(P\) is \(x^2 = 2y\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 = y\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 = x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y^2 = 2x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 = 2y\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q14 - Minimum product of tangent intercepts on axes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The tangent at point \((a \cos \theta, b \sin \theta), 0 &lt; \theta &lt; \frac{\pi}{2}\), to the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) meets the \(x\)-axis at \(T\) and \(y\)-axis at \(T_1\). Then the value of \(\min_{0 &lt; \theta &lt; \frac{\pi}{2}} (OT)(OT_1)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ellipse is \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) (with \(a, b &gt; 0\)). A tangent is drawn at \((a\cos\theta, b\sin\theta)\) for \(0 &lt; \theta &lt; \frac{\pi}{2}\), meeting the \(x\)-axis at \(T\) and the \(y\)-axis at \(T_1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 &lt; \theta &lt; \frac{\pi}{2}\), both \(\cos\theta &gt; 0\) and \(\sin\theta &gt; 0\), so the intercepts \(OT\) and \(OT_1\) are positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The equation of the tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(\frac{xx_1}{a^2} + \frac{yy_1}{b^2} = 1\).<br/>2. Double-angle identity: \(\sin 2\theta = 2\sin\theta\cos\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The tangent at \((a\cos\theta, b\sin\theta)\) is:<br/>\(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\).<br/>Setting \(y = 0\) gives \(x = \frac{a}{\cos\theta} = a\sec\theta\), so \(OT = a\sec\theta\).<br/>Setting \(x = 0\) gives \(y = \frac{b}{\sin\theta} = b\csc\theta\), so \(OT_1 = b\csc\theta\).<br/>Multiplying the lengths:<br/>\((OT)(OT_1) = \frac{ab}{\sin\theta\cos\theta} = \frac{2ab}{\sin 2\theta}\).<br/>Since \(0 &lt; \theta &lt; \frac{\pi}{2}\), we have \(0 &lt; 2\theta &lt; \pi\), where the maximum value of \(\sin 2\theta\) is \(1\) (attained at \(\theta = \frac{\pi}{4}\)).<br/>Therefore, the minimum value of \((OT)(OT_1)\) is \(\frac{2ab}{1} = 2ab\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{4}\), \(OT = a\sqrt{2}\) and \(OT_1 = b\sqrt{2}\), giving \((OT)(OT_1) = 2ab\). Hence, the minimum value is \(2ab\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(ab\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2ab\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q15 - Inradius of an isosceles triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(ABC\) is an isosceles triangle with an inscribed circle with centre \(O\). Let \(P\) be the midpoint of \(BC\). If \(AB = AC = 15\) and \(BC = 10\), then \(OP\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\triangle ABC\) is an isosceles triangle with \(AB = AC = 15\) units and \(BC = 10\) units. \(O\) is the centre of the inscribed circle (incentre), and \(P\) is the midpoint of \(BC\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In an isosceles triangle with \(AB = AC\), the median \(AP\) to the base \(BC\) is also the altitude and the angle bisector of \(\angle A\). Thus, the incentre \(O\) lies on \(AP\), and \(P\) is the point of tangency of the incircle with \(BC\), making \(OP\) the inradius \(r\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Inradius of a triangle: \(r = \frac{\Delta}{s}\), where \(\Delta\) is the area and \(s = \frac{a + b + c}{2}\) is the semi-perimeter.<br/>2. Pythagoras theorem on right triangle \(APB\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(P\) is the midpoint of \(BC\), \(BP = \frac{10}{2} = 5\) units.<br/>In right-angled \(\triangle APB\):<br/>\(AP = \sqrt{AB^2 - BP^2} = \sqrt{15^2 - 5^2} = \sqrt{225 - 25} = \sqrt{200} = 10\sqrt{2}\) units.<br/>Area of \(\triangle ABC\):<br/>\(\Delta = \frac{1}{2} \times BC \times AP = \frac{1}{2} \times 10 \times 10\sqrt{2} = 50\sqrt{2}\) sq. units.<br/>Semi-perimeter:<br/>\(s = \frac{15 + 15 + 10}{2} = 20\) units.<br/>Therefore, the inradius \(OP\) is:<br/>\(OP = r = \frac{\Delta}{s} = \frac{50\sqrt{2}}{20} = \frac{5\sqrt{2}}{2} = \frac{5}{\sqrt{2}}\) units.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(OP &lt; \frac{1}{2}AP = 5\sqrt{2}\), which is geometrically consistent since \(r &lt; \frac{h}{2}\) in a triangle. Thus, \(OP = \frac{5}{\sqrt{2}}\) unit.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{5}}{\sqrt{2}}\) unit</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{\sqrt{2}}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{5}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\sqrt{2}\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q16 - Eccentricity of ellipse from focal triangle angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the lines joining the focii of the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) where \(a &gt; b\), and an extremity of its minor axis is inclined at an angle \(60^\circ\), then the eccentricity of the ellipse is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ellipse is \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a &gt; b\). The lines joining the two foci to an extremity of the minor axis are inclined at \(60^\circ\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the foci be \(S(ae, 0)\) and \(S'(-ae, 0)\), and let the extremity of the minor axis be \(B(0, b)\), where \(0 &lt; e &lt; 1\) is the eccentricity.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For an ellipse with \(a &gt; b\), \(b^2 = a^2(1 - e^2)\), so \(a^2e^2 + b^2 = a^2\).<br/>2. In an isosceles triangle where the vertex angle is \(60^\circ\), all three angles are \(60^\circ\) (an equilateral triangle).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The distances from \(B(0, b)\) to the foci are:<br/>\(BS = \sqrt{(ae - 0)^2 + (0 - b)^2} = \sqrt{a^2e^2 + b^2} = a\),<br/>\(BS' = \sqrt{(-ae - 0)^2 + (0 - b)^2} = \sqrt{a^2e^2 + b^2} = a\).<br/>Since \(BS = BS' = a\) and the angle between \(BS\) and \(BS'\) is \(60^\circ\), \(\triangle BSS'\) is equilateral.<br/>Therefore, \(SS' = BS\), which gives:<br/>\(2ae = a \implies e = \frac{1}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; \frac{1}{2} &lt; 1\), \(e = \frac{1}{2}\) is a valid eccentricity for an ellipse. Thus, the eccentricity of the ellipse is \(\frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{7}}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q17 - Distance between parallel planes in three dimensions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the distance between the plane \(\alpha x - 2y + z = k\) and the plane containing the lines \(\frac{x-1}{2} = \frac{y-2}{3} = \frac{z-3}{4}\) and \(\frac{x-2}{3} = \frac{y-3}{4} = \frac{z-4}{5}\) is \(\sqrt{6}\), then \(|k|\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>One plane is \(\alpha x - 2y + z = k\). The second plane contains the two lines \(\frac{x-1}{2} = \frac{y-2}{3} = \frac{z-3}{4}\) and \(\frac{x-2}{3} = \frac{y-3}{4} = \frac{z-4}{5}\). The perpendicular distance between the two planes is \(\sqrt{6}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the distance between two planes to be a non-zero finite constant \(\sqrt{6}\), the two planes must be parallel, meaning their normal vectors are proportional.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The normal vector to a plane containing two non-parallel lines with direction vectors \(\vec{d_1}\) and \(\vec{d_2}\) is \(\vec{n} = \vec{d_1} \times \vec{d_2}\).<br/>2. Distance between parallel planes \(ax + by + cz = d_1\) and \(ax + by + cz = d_2\) is \(\frac{|d_1 - d_2|}{\sqrt{a^2 + b^2 + c^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The direction vectors of the two lines are \(\vec{d_1} = (2, 3, 4)\) and \(\vec{d_2} = (3, 4, 5)\).<br/>Their cross product gives a normal vector to the plane containing them:<br/>\(\vec{n} = \vec{d_1} \times \vec{d_2} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & 3 & 4 \\ 3 & 4 & 5 \end{vmatrix} = (15 - 16)\hat{i} - (10 - 12)\hat{j} + (8 - 9)\hat{k} = -\hat{i} + 2\hat{j} - \hat{k}\).<br/>Using the normal vector \((1, -2, 1)\) and the point \((1, 2, 3)\) on the first line, the equation of the plane is:<br/>\(1(x - 1) - 2(y - 2) + 1(z - 3) = 0 \implies x - 2y + z = 0\).<br/>Since \(\alpha x - 2y + z = k\) is parallel to \(x - 2y + z = 0\), comparing coefficients gives \(\alpha = 1\).<br/>Now apply the distance formula between \(x - 2y + z = 0\) and \(x - 2y + z = k\):<br/>\(\frac{|k - 0|}{\sqrt{1^2 + (-2)^2 + 1^2}} = \sqrt{6} \implies \frac{|k|}{\sqrt{6}} = \sqrt{6} \implies |k| = 6\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Point \((2, 3, 4)\) on the second line also satisfies \(2 - 2(3) + 4 = 0\), confirming both lines lie on \(x - 2y + z = 0\). Thus, \(|k| = 6\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(36\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(12\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q18 - Intersection of normals to a hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A(2 \sec \theta, 3 \tan \theta)\) and \(B(2 \sec \phi, 3 \tan \phi)\) where \(\theta + \phi = \frac{\pi}{2}\) be two points on the hyperbola \(\frac{x^2}{4} - \frac{y^2}{9} = 1\). If \((\alpha, \beta)\) is the point of intersection of normals to the hyperbola at \(A\) and \(B\), then \(\beta\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(A(2\sec\theta, 3\tan\theta)\) and \(B(2\sec\phi, 3\tan\phi)\) lie on the hyperbola \(\frac{x^2}{4} - \frac{y^2}{9} = 1\) with \(\theta + \phi = \frac{\pi}{2}\). The normals at \(A\) and \(B\) intersect at \((\alpha, \beta)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(a = 2\) and \(b = 3\), so \(a^2 + b^2 = 4 + 9 = 13\). Assume \(\theta \neq \frac{\pi}{4}\) so the two points are distinct and the normals are not coincident.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equation of the normal to \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) at \((a\sec\theta, b\tan\theta)\) is \(ax\cos\theta + by\cot\theta = a^2 + b^2\).<br/>2. Complementary angle identities: \(\cos\left(\frac{\pi}{2} - \theta\right) = \sin\theta\) and \(\cot\left(\frac{\pi}{2} - \theta\right) = \tan\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The normal at \(A\) is:<br/>\(2x\cos\theta + 3y\cot\theta = 13\).<br/>Since \(\phi = \frac{\pi}{2} - \theta\), the normal at \(B\) is:<br/>\(2x\cos\phi + 3y\cot\phi = 13 \implies 2x\sin\theta + 3y\tan\theta = 13\).<br/>Since \((\alpha, \beta)\) lies on both normals:<br/>\(2\alpha\cos\theta + 3\beta\cot\theta = 13\)  ...(1)<br/>\(2\alpha\sin\theta + 3\beta\tan\theta = 13\)  ...(2)<br/>Multiply equation (1) by \(\sin\theta\) and equation (2) by \(\cos\theta\), then subtract to eliminate \(\alpha\):<br/>\(3\beta(\sin\theta\cot\theta - \cos\theta\tan\theta) = 13(\sin\theta - \cos\theta)\).<br/>Using \(\sin\theta\cot\theta = \cos\theta\) and \(\cos\theta\tan\theta = \sin\theta\):<br/>\(3\beta(\cos\theta - \sin\theta) = 13(\sin\theta - \cos\theta)\)<br/>\(-3\beta(\sin\theta - \cos\theta) = 13(\sin\theta - \cos\theta)\).<br/>Dividing by \(\sin\theta - \cos\theta \neq 0\):<br/>\(-3\beta = 13 \implies \beta = -\frac{13}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(\beta\) is independent of \(\theta\) (equal to \(-\frac{a^2+b^2}{b} = -\frac{13}{3}\)), which is a standard property of complementary eccentric-angle normals on a hyperbola. Thus, \(\beta = -\frac{13}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{12}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{13}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{12}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{13}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q19 - Continuity of greatest integer sine product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = [x^2] \sin \pi x, x &gt; 0\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A product of two functions \(g(x)h(x)\) is continuous at a point \(c\) if both \(g\) and \(h\) are continuous at \(c\), or if a jump discontinuity in \(g(x)\) at \(c\) is multiplied by \(h(c) = 0\) (provided \(h\) is continuous at \(c\)). Here \(\sin\pi x\) is continuous everywhere, while \([x^2]\) has jump discontinuities whenever \(x^2 = n\) is a positive integer.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Let \(x = \sqrt{n}\) where \(n \in \mathbb{Z}^+\). Evaluating the one-sided limits:<br/>\(\lim_{x \to \sqrt{n}^-} [x^2]\sin\pi x = (n - 1)\sin(\pi\sqrt{n})\),<br/>\(\lim_{x \to \sqrt{n}^+} [x^2]\sin\pi x = n\sin(\pi\sqrt{n}) = f(\sqrt{n})\).</p>
+<p><strong>Step 3: Application</strong><br/>For these one-sided limits to be equal at \(x = \sqrt{n}\), we require:<br/>\((n - 1)\sin(\pi\sqrt{n}) = n\sin(\pi\sqrt{n}) \implies \sin(\pi\sqrt{n}) = 0\).<br/>This occurs if and only if \(\sqrt{n}\) is a positive integer, which means \(n\) is a perfect square. Whenever \(n\) is not a perfect square, \(\sin(\pi\sqrt{n}) \neq 0\) and \(f\) is discontinuous at \(x = \sqrt{n}\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Among the points where \([x^2]\) jumps (\(x^2 = n \in \mathbb{Z}^+\)), \(f\) is continuous at only those points which are perfect squares.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is discontinuous everywhere.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous everywhere.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is continuous at only those points which are perfect squares.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous at only those points which are not perfect squares.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q20 - Derivative of n-fold iterated logarithm</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = \log^n x\), where \(\log^n\) means \(\log_e \log_e \log_e \dots\) (repeated \(n\) times), then</p><p>\[x \log x \log^2 x \log^3 x \dots \log^{n-1} x \log^n x \frac{dy}{dx} \text{ is equal to}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(y = \log^n x = \log_e(\log_e(\dots(\log_e x)\dots))\) with \(\log_e\) applied \(n\) times.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x\) is sufficiently large so that \(\log^k x &gt; 0\) for all \(k = 1, 2, \dots, n-1\), ensuring differentiability.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\frac{d}{du}(\log_e u) = \frac{1}{u}\).<br/>2. Chain rule for composite functions.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the chain rule repeatedly to \(y = \log(\log^{n-1} x)\):<br/>\(\frac{dy}{dx} = \frac{1}{\log^{n-1} x} \cdot \frac{d}{dx}(\log^{n-1} x)\)<br/>Continuing down to \(\log x\):<br/>\(\frac{dy}{dx} = \frac{1}{\log^{n-1} x} \cdot \frac{1}{\log^{n-2} x} \cdots \frac{1}{\log x} \cdot \frac{1}{x}\).<br/>Multiply both sides by \(x \log x \log^2 x \dots \log^{n-1} x\):<br/>\(x \log x \log^2 x \dots \log^{n-1} x \frac{dy}{dx} = 1\).<br/>Now multiply both sides by \(\log^n x\):<br/>\(x \log x \log^2 x \dots \log^{n-1} x \log^n x \frac{dy}{dx} = \log^n x\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(y = \log x\), \(\frac{dy}{dx} = \frac{1}{x}\), and \(x \log x \frac{dy}{dx} = \log x = \log^1 x\). For \(n = 2\), \(y = \log(\log x)\), \(\frac{dy}{dx} = \frac{1}{x\log x}\), and \(x\log x \log^2 x \frac{dy}{dx} = \log^2 x\). Thus, the expression equals \(\log^n x\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\log^n x\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q21 - Angle between plane normal and coordinate axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The angle between a normal to the plane \(2x - y + 2z - 1 = 0\) and the X-axis is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The plane is \(2x - y + 2z - 1 = 0\), and we need the angle between a normal to this plane and the X-axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We take the acute angle \(\theta \in \left[0, \frac{\pi}{2}\right]\) between the direction of the normal vector \(\vec{n} = 2\hat{i} - \hat{j} + 2\hat{k}\) and the positive X-axis unit vector \(\hat{i} = (1, 0, 0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angle \(\theta\) between two vectors \(\vec{u}\) and \(\vec{v}\) satisfies \(\cos\theta = \frac{|\vec{u} \cdot \vec{v}|}{|\vec{u}||\vec{v}|}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the dot product and magnitudes:<br/>\(\vec{n} \cdot \hat{i} = (2)(1) + (-1)(0) + (2)(0) = 2\)<br/>\(|\vec{n}| = \sqrt{2^2 + (-1)^2 + 2^2} = \sqrt{4 + 1 + 4} = \sqrt{9} = 3\)<br/>\(|\hat{i}| = 1\).<br/>Therefore:<br/>\(\cos\theta = \frac{2}{3 \cdot 1} = \frac{2}{3} \implies \theta = \cos^{-1}\frac{2}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; \frac{2}{3} &lt; 1\), \(\cos^{-1}\frac{2}{3}\) is a well-defined acute angle. Thus, the required angle is \(\cos^{-1}\frac{2}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\cos^{-1} \frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos^{-1} \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos^{-1} \frac{3}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\cos^{-1} \frac{1}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q22 - Limit at infinity involving nth root product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{x \rightarrow \infty} \left\{ x - \sqrt[n]{(x - a_1)(x - a_2) \dots (x - a_n)} \right\}\) where \(a_1, a_2, \dots, a_n\) are positive rational numbers.</p><p>The limit</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(L = \lim_{x \to \infty} \left\{ x - \sqrt[n]{(x - a_1)(x - a_2)\dots(x - a_n)} \right\}\), where \(a_1, a_2, \dots, a_n\) are positive rational numbers.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to \infty\), \(x &gt; 0\) and \(\frac{1}{x} \to 0^+\). Let \(t = \frac{1}{x}\), so \(t \to 0^+\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Binomial expansion for small \(t\): \((1 - a_k t)^{1/n} = 1 - \frac{a_k}{n}t + O(t^2)\).<br/>2. Product of first-order expansions: \(\prod_{k=1}^{n} (1 - c_k t) = 1 - \left(\sum_{k=1}^{n} c_k\right)t + O(t^2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factor out \(x\) from the \(n\)-th root:<br/>\(x - \sqrt[n]{(x - a_1)(x - a_2)\dots(x - a_n)} = x \left[ 1 - \left(1 - \frac{a_1}{x}\right)^{1/n}\left(1 - \frac{a_2}{x}\right)^{1/n}\dots\left(1 - \frac{a_n}{x}\right)^{1/n} \right]\).<br/>Substitute \(t = \frac{1}{x}\):<br/>\(L = \lim_{t \to 0^+} \frac{1 - \prod_{k=1}^{n} (1 - a_k t)^{1/n}}{t}\).<br/>Using the binomial expansion for each factor as \(t \to 0^+\):<br/>\((1 - a_k t)^{1/n} = 1 - \frac{a_k}{n}t + O(t^2)\).<br/>Multiplying the \(n\) factors together:<br/>\(\prod_{k=1}^{n} (1 - a_k t)^{1/n} = 1 - \frac{a_1 + a_2 + \dots + a_n}{n}t + O(t^2)\).<br/>Substituting back into the limit:<br/>\(L = \lim_{t \to 0^+} \frac{1 - \left(1 - \frac{a_1 + a_2 + \dots + a_n}{n}t + O(t^2)\right)}{t} = \lim_{t \to 0^+} \left(\frac{a_1 + a_2 + \dots + a_n}{n} + O(t)\right) = \frac{a_1 + a_2 + \dots + a_n}{n}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(\lim_{x\to\infty} (x - (x - a_1)) = a_1\), which matches \(\frac{a_1}{1}\). For \(n = 2\), \(\lim_{x\to\infty} (x - \sqrt{(x - a_1)(x - a_2)}) = \frac{a_1 + a_2}{2}\). Thus, the limit is \(\frac{a_1 + a_2 + \dots + a_n}{n}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is \(\frac{a_1 + a_2 + \dots + a_n}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is \(\sqrt[n]{a_1 a_2 \dots a_n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is \(\frac{n}{a_1 + a_2 + \dots + a_n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q23 - Derivative of piecewise exponential and oscillating function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose \(f : \mathbb{R} \rightarrow \mathbb{R}\) be given by</p><p>\[f(x) = \begin{cases} 1, & \text{if } x = 1 \\ e^{(x^{10}-1)} + (x-1)^2 \sin \frac{1}{x-1}, & \text{if } x \neq 1 \end{cases}\]</p><p>then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f : \mathbb{R} \to \mathbb{R}\) is defined by \(f(1) = 1\) and \(f(x) = e^{(x^{10}-1)} + (x-1)^2 \sin\frac{1}{x-1}\) for \(x \neq 1\). We need to determine \(f'(1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is defined piecewise at \(x = 1\), we must use the first-principles limit definition of the derivative at \(x = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Definition of derivative: \(f'(1) = \lim_{x \to 1} \frac{f(x) - f(1)}{x - 1}\).<br/>2. Standard exponential limit: \(\lim_{u \to 0} \frac{e^u - 1}{u} = 1\).<br/>3. Squeeze theorem: if \(|g(x)| \le |x - 1|\), then \(\lim_{x \to 1} g(x) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Set up the difference quotient:<br/>\(f'(1) = \lim_{x \to 1} \frac{e^{(x^{10}-1)} + (x-1)^2\sin\frac{1}{x-1} - 1}{x - 1}\)<br/>\(= \lim_{x \to 1} \left[ \frac{e^{(x^{10}-1)} - 1}{x - 1} + (x - 1)\sin\frac{1}{x - 1} \right]\).<br/>Evaluate the first term:<br/>\(\lim_{x \to 1} \frac{e^{(x^{10}-1)} - 1}{x^{10} - 1} \cdot \frac{x^{10} - 1}{x - 1} = 1 \cdot \left(\lim_{x \to 1} (x^9 + x^8 + \dots + 1)\right) = 1 \cdot 10 = 10\).<br/>Evaluate the second term:<br/>Since \(\left|\sin\frac{1}{x-1}\right| \le 1\) for all \(x \neq 1\), we have \(\left|(x-1)\sin\frac{1}{x-1}\right| \le |x-1| \to 0\) as \(x \to 1\). By the squeeze theorem, \(\lim_{x \to 1} (x-1)\sin\frac{1}{x-1} = 0\).<br/>Adding both limits:<br/>\(f'(1) = 10 + 0 = 10\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both one-sided limits of the difference quotient exist and equal \(10\). Therefore, \(f'(1)\) exists and is \(10\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(1)\) does not exist</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(1)\) exists and is zero</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(1)\) exist and is \(9\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f'(1)\) exists and is \(10\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

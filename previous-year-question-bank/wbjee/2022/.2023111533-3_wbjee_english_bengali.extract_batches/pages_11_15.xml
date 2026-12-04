@@ -1,0 +1,724 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q25 - Limit involving logarithm of square root</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\lim_{x \rightarrow 0} \left( \frac{1}{x} \ln \sqrt{\frac{1+x}{1-x}} \right)\) is</p>
+<hr/>
+<p>\(\lim_{x \rightarrow 0} \left( \frac{1}{x} \ln \sqrt{\frac{1+x}{1-x}} \right)\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit \(L = \lim_{x \to 0} \left( \frac{1}{x} \ln \sqrt{\frac{1+x}{1-x}} \right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x\) in a small deleted neighbourhood of \(0\) (\(|x| < 1, x \neq 0\)), both \(1+x > 0\) and \(1-x > 0\), so the square root and natural logarithm are well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\ln \sqrt{\frac{a}{b}} = \frac{1}{2}\big(\ln a - \ln b\big)\).<br/>2. Standard logarithmic limit: \(\lim_{u \to 0} \frac{\ln(1+u)}{u} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the expression inside the limit:
+\[L = \lim_{x \to 0} \frac{1}{2x} \ln\left(\frac{1+x}{1-x}\right) = \lim_{x \to 0} \frac{1}{2} \left( \frac{\ln(1+x) - \ln(1-x)}{x} \right)\]
+Split into two standard limits:
+\[L = \frac{1}{2} \left[ \lim_{x \to 0} \frac{\ln(1+x)}{x} + \lim_{x \to 0} \frac{\ln(1-x)}{-x} \right]\]
+Applying \(\lim_{u \to 0} \frac{\ln(1+u)}{u} = 1\) to both terms (with \(u = x\) and \(u = -x\)):
+\[L = \frac{1}{2}(1 + 1) = 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, using L'Hôpital's rule on \(\frac{\ln(1+x) - \ln(1-x)}{2x}\) gives \(\lim_{x \to 0} \frac{\frac{1}{1+x} + \frac{1}{1-x}}{2} = \frac{1 + 1}{2} = 1\). Thus, the value of the limit is \(1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(L = \lim_{x \to 0} \left( \frac{1}{x} \ln \sqrt{\frac{1+x}{1-x}} \right)\) সীমাটির মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(0\)-এর একটি ক্ষুদ্র প্রতিবেশে (\(|x| < 1, x \neq 0\)), \(1+x > 0\) এবং \(1-x > 0\), ফলে বর্গমূল ও প্রাকৃতিক লগারিদম সুসংজ্ঞাত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\ln \sqrt{\frac{a}{b}} = \frac{1}{2}\big(\ln a - \ln b\big)\)।<br/>২. আদর্শ লগারিদমিক সীমা: \(\lim_{u \to 0} \frac{\ln(1+u)}{u} = 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সীমার ভেতরের রাশিটিকে সাজিয়ে লিখে পাই:
+\[L = \lim_{x \to 0} \frac{1}{2x} \ln\left(\frac{1+x}{1-x}\right) = \lim_{x \to 0} \frac{1}{2} \left( \frac{\ln(1+x) - \ln(1-x)}{x} \right)\]
+রাশিটিকে দুটি আদর্শ সীমায় বিভক্ত করে পাই:
+\[L = \frac{1}{2} \left[ \lim_{x \to 0} \frac{\ln(1+x)}{x} + \lim_{x \to 0} \frac{\ln(1-x)}{-x} \right]\]
+উভয় পদে \(\lim_{u \to 0} \frac{\ln(1+u)}{u} = 1\) প্রয়োগ করে পাই (\(u = x\) এবং \(u = -x\) ধরে):
+\[L = \frac{1}{2}(1 + 1) = 1\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বিকল্পভাবে, \(\frac{\ln(1+x) - \ln(1-x)}{2x}\)-এ L'Hôpital-এর নিয়ম প্রয়োগ করে পাই \(\lim_{x \to 0} \frac{\frac{1}{1+x} + \frac{1}{1-x}}{2} = \frac{1 + 1}{2} = 1\)। সুতরাং, সীমাটির মান হলো \(1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q26 - Application of Rolle's theorem to exponential product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : [a, b] \rightarrow \mathbb{R}\) be continuous in \([a, b]\), differentiable in \((a, b)\) and \(f(a) = 0 = f(b)\). Then</p>
+<hr/>
+<p>\(f : [a, b] \rightarrow \mathbb{R}\), \([a, b]\)-তে সন্তত, \((a, b)\)-তে অন্তরকলনযোগ্য এবং \(f(a) = 0 = f(b)\) । সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's Theorem states that if a function \(g : [a, b] \to \mathbb{R}\) is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(g(a) = g(b)\), then there exists at least one \(c \in (a, b)\) such that \(g'(c) = 0\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Define the auxiliary function \(g(x) = e^{-x} f(x)\) for \(x \in [a, b]\). Since \(e^{-x}\) is continuous and differentiable everywhere on \(\mathbb{R}\), and \(f\) is continuous on \([a, b]\) and differentiable on \((a, b)\), the product \(g(x)\) is continuous on \([a, b]\) and differentiable on \((a, b)\).</p>
+<p><strong>Step 3: Application</strong><br/>Evaluate \(g\) at the endpoints:
+\[g(a) = e^{-a} f(a) = 0, \qquad g(b) = e^{-b} f(b) = 0\]
+Since \(g(a) = g(b) = 0\), Rolle's Theorem guarantees the existence of at least one point \(c \in (a, b)\) such that \(g'(c) = 0\). Differentiating \(g(x)\) gives:
+\[g'(x) = e^{-x} f'(x) - e^{-x} f(x) = e^{-x}\big(f'(x) - f(x)\big)\]
+At \(x = c\), since \(e^{-c} \neq 0\):
+\[e^{-c}\big(f'(c) - f(c)\big) = 0 \implies f'(c) = f(c)\]</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>There exists at least one point \(c \in (a, b)\) for which \(f'(c) = f(c)\).</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>রোলের উপপাদ্য অনুসারে, যদি কোনো অপেক্ষক \(g : [a, b] \to \mathbb{R}\), \([a, b]\) ব্যবধিতে সন্তত, \((a, b)\) ব্যবধিতে অন্তরকলনযোগ্য হয় এবং \(g(a) = g(b)\) হয়, তবে \((a, b)\)-তে অন্তত একটি বিন্দু \(c\)-এর অস্তিত্ব থাকে যাতে \(g'(c) = 0\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>\(x \in [a, b]\)-এর জন্য একটি সহায়ক অপেক্ষক \(g(x) = e^{-x} f(x)\) সংজ্ঞায়িত করি। যেহেতু \(e^{-x}\) সর্বত্র সন্তত ও অন্তরকলনযোগ্য, এবং \(f\) \([a, b]\)-তে সন্তত ও \((a, b)\)-তে অন্তরকলনযোগ্য, তাই গুণফল \(g(x)\) \([a, b]\)-তে সন্তত এবং \((a, b)\)-তে অন্তরকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>প্রান্তবিন্দুগুলিতে \(g\)-এর মান নির্ণয় করি:
+\[g(a) = e^{-a} f(a) = 0, \qquad g(b) = e^{-b} f(b) = 0\]
+যেহেতু \(g(a) = g(b) = 0\), রোলের উপপাদ্য অনুসারে \((a, b)\)-তে অন্তত একটি বিন্দু \(c\)-এর অস্তিত্ব থাকবে যাতে \(g'(c) = 0\) হয়। \(g(x)\)-কে অবকলন করে পাই:
+\[g'(x) = e^{-x} f'(x) - e^{-x} f(x) = e^{-x}\big(f'(x) - f(x)\big)\]
+\(x = c\) বিন্দুতে, যেহেতু \(e^{-c} \neq 0\):
+\[e^{-c}\big(f'(c) - f(c)\big) = 0 \implies f'(c) = f(c)\]</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অন্তত একটি বিন্দু \(c \in (a, b)\)-এর অস্তিত্ব আছে যার জন্য \(f'(c) = f(c)\) হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there exists at least one point \(c \in (a, b)\) for which \(f'(c) = f(c)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f'(x) = f(x)\) does not hold at any point of \((a, b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at every point of \((a, b)\), \(f'(x) &gt; f(x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at every point of \((a, b)\), \(f'(x) &lt; f(x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q27 - Indefinite integral of cosine of logarithm</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(I = \int \cos(\ln x) \, dx\). Then \(I =\)<br/>(\(c\) denotes constant of integration)</p>
+<hr/>
+<p>\(I = \int \cos(\ln x) \, dx\), সেক্ষেত্রে \(I =\)<br/>(\(c\) সমাকলনের যদৃচ্ছ ধ্রুবক বুঝায়)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the indefinite integral \(I = \int \cos(\ln x) \, dx\), where \(x > 0\) and \(c\) is the constant of integration.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x > 0\) so that \(\ln x\) is real-valued.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Substitution method: let \(t = \ln x\), so \(x = e^t\) and \(dx = e^t \, dt\).<br/>2. Standard integral: \(\int e^{at}\cos(bt)\,dt = \frac{e^{at}}{a^2+b^2}(a\cos(bt) + b\sin(bt)) + c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(t = \ln x\) and \(dx = e^t \, dt\):
+\[I = \int e^t \cos t \, dt\]
+Applying the standard formula with \(a = 1\) and \(b = 1\) (or integrating by parts twice):
+\[I = \frac{e^t}{1^2 + 1^2}(\cos t + \sin t) + c = \frac{e^t}{2}(\cos t + \sin t) + c\]
+Substituting back \(e^t = x\) and \(t = \ln x\):
+\[I = \frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\} + c\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\}\) with respect to \(x\) gives:
+\[\frac{1}{2}\{\cos(\ln x) + \sin(\ln x)\} + \frac{x}{2}\left\{-\frac{\sin(\ln x)}{x} + \frac{\cos(\ln x)}{x}\right\} = \cos(\ln x)\]
+This matches the integrand. Thus, \(I = \frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\} + c\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(I = \int \cos(\ln x) \, dx\) অনির্দিষ্ট সমাকলনটি নির্ণয় করতে হবে, যেখানে \(x > 0\) এবং \(c\) হলো সমাকলন ধ্রুবক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(x > 0\) যাতে \(\ln x\) বাস্তব মানবিশিষ্ট হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. প্রতিস্থাপন পদ্ধতি: \(t = \ln x\) ধরলে \(x = e^t\) এবং \(dx = e^t \, dt\) হয়।<br/>২. আদর্শ সমাকল: \(\int e^{at}\cos(bt)\,dt = \frac{e^{at}}{a^2+b^2}(a\cos(bt) + b\sin(bt)) + c\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(t = \ln x\) এবং \(dx = e^t \, dt\) বসিয়ে পাই:
+\[I = \int e^t \cos t \, dt\]
+\(a = 1\) ও \(b = 1\) ধরে আদর্শ সূত্র প্রয়োগ করে (বা দুবার আংশিক সমাকলন করে) পাই:
+\[I = \frac{e^t}{1^2 + 1^2}(\cos t + \sin t) + c = \frac{e^t}{2}(\cos t + \sin t) + c\]
+\(e^t = x\) এবং \(t = \ln x\) পুনরায় বসিয়ে পাই:
+\[I = \frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\} + c\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\}\)-কে \(x\)-এর সাপেক্ষে অবকলন করলে পাওয়া যায়:
+\[\frac{1}{2}\{\cos(\ln x) + \sin(\ln x)\} + \frac{x}{2}\left\{-\frac{\sin(\ln x)}{x} + \frac{\cos(\ln x)}{x}\right\} = \cos(\ln x)\]
+যা মূল সমাকল্যের সাথে মিলে যায়। সুতরাং, \(I = \frac{x}{2}\{\cos(\ln x) + \sin(\ln x)\} + c\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{x}{2} \{\cos(\ln x) + \sin(\ln x)\} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 \{\cos(\ln x) - \sin(\ln x)\} + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 \sin(\ln x) + c\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x \cos(\ln x) + c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q28 - Existence of point via Rolle's theorem and integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) be derivable in \([0, 1]\), then</p>
+<hr/>
+<p>মনে কর \(f\), \([0, 1]\)-এ অন্তরকলনযোগ্য। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By the Fundamental Theorem of Calculus, if \(f\) is continuous on \([0, 1]\), then \(F(x) = \int_0^x f(t)\,dt\) is differentiable on \([0, 1]\) with \(F'(x) = f(x)\). Combined with Rolle's Theorem, we can establish the existence of a zero of a constructed derivative.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Since \(f\) is derivable on \([0, 1]\), it is continuous on \([0, 1]\). Define an auxiliary function on \([0, 1]\):
+\[g(x) = (1 - x) \int_0^x f(t) \, dt\]
+Because both \((1 - x)\) and \(\int_0^x f(t)\,dt\) are continuous on \([0, 1]\) and differentiable on \((0, 1)\), their product \(g(x)\) is continuous on \([0, 1]\) and differentiable on \((0, 1)\).</p>
+<p><strong>Step 3: Application</strong><br/>Check the endpoint values:
+\[g(0) = (1 - 0) \int_0^0 f(t) \, dt = 0, \qquad g(1) = (1 - 1) \int_0^1 f(t) \, dt = 0\]
+By Rolle's Theorem, there exists at least one \(c \in (0, 1)\) such that \(g'(c) = 0\). Differentiating \(g(x)\) using the product rule and the Fundamental Theorem of Calculus:
+\[g'(x) = (1 - x) f(x) - \int_0^x f(t) \, dt\]
+Setting \(g'(c) = 0\) gives:
+\[(1 - c) f(c) - \int_0^c f(t) \, dt = 0 \implies \int_0^c f(x) \, dx = (1 - c) f(c)\]</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>There exists \(c \in (0, 1)\) such that \(\int_0^c f(x) \, dx = (1 - c) f(c)\).</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>কলনবিদ্যার মৌলিক উপপাদ্য অনুসারে, যদি \(f\) \([0, 1]\)-এ সন্তত হয়, তবে \(F(x) = \int_0^x f(t)\,dt\) অপেক্ষকটি \([0, 1]\)-এ অন্তরকলনযোগ্য এবং \(F'(x) = f(x)\)। রোলের উপপাদ্যের সাথে এর সমন্বয়ে নির্দিষ্ট বিন্দুর অস্তিত্ব প্রমাণ করা যায়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>যেহেতু \(f\) \([0, 1]\)-এ অন্তরকলনযোগ্য, তাই এটি \([0, 1]\)-এ সন্তত। \([0, 1]\)-এ একটি সহায়ক অপেক্ষক সংজ্ঞায়িত করি:
+\[g(x) = (1 - x) \int_0^x f(t) \, dt\]
+যেহেতু \((1 - x)\) এবং \(\int_0^x f(t)\,dt\) উভয়ই \([0, 1]\)-তে সন্তত এবং \((0, 1)\)-তে অন্তরকলনযোগ্য, তাই \(g(x)\) \([0, 1]\)-তে সন্তত এবং \((0, 1)\)-তে অন্তরকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>প্রান্তবিন্দুতে মান যাচাই করি:
+\[g(0) = (1 - 0) \int_0^0 f(t) \, dt = 0, \qquad g(1) = (1 - 1) \int_0^1 f(t) \, dt = 0\]
+রোলের উপপাদ্য অনুসারে, \((0, 1)\)-এ অন্তত একটি \(c\) থাকবে যাতে \(g'(c) = 0\) হয়। গুণের অবকলন সূত্র ও কলনবিদ্যার মৌলিক উপপাদ্য প্রয়োগ করে পাই:
+\[g'(x) = (1 - x) f(x) - \int_0^x f(t) \, dt\]
+\(g'(c) = 0\) বসিয়ে পাই:
+\[(1 - c) f(c) - \int_0^c f(t) \, dt = 0 \implies \int_0^c f(x) \, dx = (1 - c) f(c)\]</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>\((0, 1)\)-এ এমন \(c\) বিন্দুর অস্তিত্ব আছে যাতে \(\int_0^c f(x) \, dx = (1 - c) f(c)\) হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there exists \(c \in (0, 1)\) such that \(\int_0^c f(x) \, dx = (1 - c) f(c)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>there does not exist any point \(d \in (0, 1)\) for which \(\int_0^d f(x) \, dx = (1 - d) f(d)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\int_0^c f(x) \, dx\) does not exist, for any \(c \in (0, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\int_0^c f(x) \, dx\) is independent of \(c\), \(c \in (0, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q29 - Definite integral using symmetry property</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx\) is</p>
+<hr/>
+<p>\(\int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral:
+\[I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left(0, \frac{\pi}{2}\right)\), both \(\sin x > 0\) and \(\cos x > 0\), so the integrand is positive, continuous, and bounded.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the definite integral property \(\int_0^a f(x) \, dx = \int_0^a f(a - x) \, dx\), together with \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\) and \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let
+\[I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx \quad \text{--- (1)}\]
+Replacing \(x\) with \(\frac{\pi}{2} - x\):
+\[I = \int_0^{\pi/2} \frac{\left(\cos\left(\frac{\pi}{2}-x\right)\right)^{\sin\left(\frac{\pi}{2}-x\right)}}{\left(\cos\left(\frac{\pi}{2}-x\right)\right)^{\sin\left(\frac{\pi}{2}-x\right)} + \left(\sin\left(\frac{\pi}{2}-x\right)\right)^{\cos\left(\frac{\pi}{2}-x\right)}} \, dx\]
+\[I = \int_0^{\pi/2} \frac{(\sin x)^{\cos x}}{(\sin x)^{\cos x} + (\cos x)^{\sin x}} \, dx \quad \text{--- (2)}\]
+Adding equations (1) and (2):
+\[2I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x} + (\sin x)^{\cos x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx = \int_0^{\pi/2} 1 \, dx = \frac{\pi}{2}\]
+Dividing by \(2\):
+\[I = \frac{\pi}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand lies strictly between \(0\) and \(1\), the integral must lie between \(0\) and \(\frac{\pi}{2}\), and by symmetry around \(x = \frac{\pi}{4}\) it equals half the interval length, \(\frac{\pi}{4}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের নিচের নির্দিষ্ট সমাকলটির মান নির্ণয় করতে হবে:
+\[I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx\]</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\left(0, \frac{\pi}{2}\right)\) ব্যবধিতে \(\sin x > 0\) এবং \(\cos x > 0\), তাই সমাকল্যটি ধনাত্মক, সন্তত ও সীমাবদ্ধ।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>নির্দিষ্ট সমাকলনের ধর্ম \(\int_0^a f(x) \, dx = \int_0^a f(a - x) \, dx\), এবং \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\), \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\) ব্যবহৃত হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি
+\[I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx \quad \text{--- (1)}\]
+\(x\)-এর স্থলে \(\frac{\pi}{2} - x\) বসিয়ে পাই:
+\[I = \int_0^{\pi/2} \frac{(\sin x)^{\cos x}}{(\sin x)^{\cos x} + (\cos x)^{\sin x}} \, dx \quad \text{--- (2)}\]
+সমীকরণ (1) ও (2) যোগ করে পাই:
+\[2I = \int_0^{\pi/2} \frac{(\cos x)^{\sin x} + (\sin x)^{\cos x}}{(\cos x)^{\sin x} + (\sin x)^{\cos x}} \, dx = \int_0^{\pi/2} 1 \, dx = \frac{\pi}{2}\]
+\(2\) দিয়ে ভাগ করে পাই:
+\[I = \frac{\pi}{4}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু সমাকল্যটির মান \(0\) ও \(1\)-এর মধ্যে এবং \(x = \frac{\pi}{4}\)-এর সাপেক্ষে প্রতিসম, তাই সমাকলটির মান ব্যবধির দৈর্ঘ্যের অর্ধেক অর্থাৎ \(\frac{\pi}{4}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q30 - Finding constants in improper integral identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\lim_{\epsilon \rightarrow 0^+} \int_\epsilon^x \frac{bt \cos 4t - a \sin 4t}{t^2} \, dt = \frac{a \sin 4x}{x} - 1\), \((0 < x < \pi/4)\). Then \(a\) and \(b\) are given by</p>
+<hr/>
+<p>মনে কর \(\lim_{\epsilon \rightarrow 0^+} \int_\epsilon^x \frac{bt \cos 4t - a \sin 4t}{t^2} \, dt = \frac{a \sin 4x}{x} - 1\), \((0 < x < \pi/4)\) । সেক্ষেত্রে \(a\) ও \(b\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the identity \(\lim_{\epsilon \to 0^+} \int_\epsilon^x \frac{bt \cos 4t - a \sin 4t}{t^2} \, dt = \frac{a \sin 4x}{x} - 1\) for all \(x \in \left(0, \frac{\pi}{4}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(0 < \epsilon < x < \frac{\pi}{4}\), the integrand is continuous on \([\epsilon, x]\), and the limit as \(\epsilon \to 0^+\) exists and equals the right-hand side.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. By the Fundamental Theorem of Calculus, differentiating \(\int_\epsilon^x f(t)\,dt\) with respect to \(x\) gives \(f(x)\).<br/>2. Quotient rule: \(\frac{d}{dt}\left(\frac{\sin 4t}{t}\right) = \frac{4t\cos 4t - \sin 4t}{t^2}\).<br/>3. Standard limit: \(\lim_{\epsilon \to 0^+} \frac{\sin 4\epsilon}{\epsilon} = 4\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating both sides with respect to \(x\) (since the limit is independent of \(\epsilon\) and the integral converges):
+\[\frac{bx \cos 4x - a \sin 4x}{x^2} = \frac{d}{dx}\left(\frac{a \sin 4x}{x} - 1\right) = \frac{4ax \cos 4x - a \sin 4x}{x^2}\]
+Comparing the coefficients on both sides for \(0 < x < \frac{\pi}{4}\):
+\[b = 4a\]
+Now substitute \(b = 4a\) back into the integral:
+\[\int_\epsilon^x \frac{4at \cos 4t - a \sin 4t}{t^2} \, dt = a \int_\epsilon^x \frac{d}{dt}\left(\frac{\sin 4t}{t}\right) dt = a \left[ \frac{\sin 4t}{t} \right]_\epsilon^x = \frac{a\sin 4x}{x} - \frac{a\sin 4\epsilon}{\epsilon}\]
+Taking the limit as \(\epsilon \to 0^+\):
+\[\lim_{\epsilon \to 0^+} \left( \frac{a\sin 4x}{x} - \frac{a\sin 4\epsilon}{\epsilon} \right) = \frac{a\sin 4x}{x} - 4a\]
+Equating this to \(\frac{a\sin 4x}{x} - 1\):
+\[4a = 1 \implies a = \frac{1}{4}\]
+Since \(b = 4a\):
+\[b = 4 \cdot \frac{1}{4} = 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = \frac{1}{4}\) and \(b = 1\), the integrand is \(\frac{1}{4}\frac{d}{dt}\left(\frac{\sin 4t}{t}\right)\), which integrates on \([\epsilon, x]\) to \(\frac{\sin 4x}{4x} - \frac{\sin 4\epsilon}{4\epsilon} \to \frac{\sin 4x}{4x} - 1\) as \(\epsilon \to 0^+\). Thus, \(a = \frac{1}{4}, b = 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>সকল \(x \in \left(0, \frac{\pi}{4}\right)\)-এর জন্য প্রদত্ত অভেদটি হলো \(\lim_{\epsilon \to 0^+} \int_\epsilon^x \frac{bt \cos 4t - a \sin 4t}{t^2} \, dt = \frac{a \sin 4x}{x} - 1\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(0 < \epsilon < x < \frac{\pi}{4}\) ব্যবধিতে সমাকল্যটি \([\epsilon, x]\)-এ সন্তত এবং \(\epsilon \to 0^+\) সীমাটির অস্তিত্ব আছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. কলনবিদ্যার মৌলিক উপপাদ্য অনুসারে \(\frac{d}{dx}\int_\epsilon^x f(t)\,dt = f(x)\)।<br/>২. ভাগফলের অবকলন: \(\frac{d}{dt}\left(\frac{\sin 4t}{t}\right) = \frac{4t\cos 4t - \sin 4t}{t^2}\)।<br/>৩. আদর্শ সীমা: \(\lim_{\epsilon \to 0^+} \frac{\sin 4\epsilon}{\epsilon} = 4\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে অবকলন করে পাই:
+\[\frac{bx \cos 4x - a \sin 4x}{x^2} = \frac{d}{dx}\left(\frac{a \sin 4x}{x} - 1\right) = \frac{4ax \cos 4x - a \sin 4x}{x^2}\]
+সহগ তুলনা করে পাই:
+\[b = 4a\]
+সমাকলনে \(b = 4a\) বসিয়ে পাই:
+\[\int_\epsilon^x \frac{4at \cos 4t - a \sin 4t}{t^2} \, dt = a \int_\epsilon^x \frac{d}{dt}\left(\frac{\sin 4t}{t}\right) dt = a \left[ \frac{\sin 4t}{t} \right]_\epsilon^x = \frac{a\sin 4x}{x} - \frac{a\sin 4\epsilon}{\epsilon}\]
+\(\epsilon \to 0^+\) সীমা নিয়ে পাই:
+\[\lim_{\epsilon \to 0^+} \left( \frac{a\sin 4x}{x} - \frac{a\sin 4\epsilon}{\epsilon} \right) = \frac{a\sin 4x}{x} - 4a\]
+ডানপক্ষ \(\frac{a\sin 4x}{x} - 1\)-এর সাথে তুলনা করে পাই:
+\[4a = 1 \implies a = \frac{1}{4}\]
+এবং \(b = 4a = 4 \cdot \frac{1}{4} = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(a = \frac{1}{4}\) ও \(b = 1\) বসালে সমাকল্যটি হয় \(\frac{1}{4}\frac{d}{dt}\left(\frac{\sin 4t}{t}\right)\), যা \([\epsilon, x]\)-এ সমাকলনের পর \(\epsilon \to 0^+\) হলে \(\frac{\sin 4x}{4x} - 1\) দেয়। সুতরাং, \(a = \frac{1}{4}, b = 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 2, b = 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a = \frac{1}{4}, b = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = -1, b = 4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a = 2, b = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q31 - Indefinite integral by substitution to inverse sine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\int \frac{x^{\frac{1}{2}}}{\sqrt{1-x^3}} \, dx = \frac{2}{3} g(f(x)) + c\); then<br/>(\(c\) denotes constant of integration)</p>
+<hr/>
+<p>মনে কর \(\int \frac{x^{\frac{1}{2}}}{\sqrt{1-x^3}} \, dx = \frac{2}{3} g(f(x)) + c\) । সেক্ষেত্রে<br/>(\(c\) সমাকলনের যদৃচ্ছ ধ্রুবক বুঝায়)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\int \frac{x^{1/2}}{\sqrt{1 - x^3}} \, dx = \frac{2}{3} g(f(x)) + c\), where \(0 < x < 1\) and \(c\) is the constant of integration.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(0 < x < 1\) so that \(x^{1/2}\) and \(\sqrt{1 - x^3}\) are real and positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard integral: \(\int \frac{dt}{\sqrt{1 - t^2}} = \sin^{-1} t + c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(t = x^{3/2}\). Differentiating both sides:
+\[dt = \frac{3}{2} x^{1/2} \, dx \implies x^{1/2} \, dx = \frac{2}{3} \, dt\]
+Also, \(x^3 = (x^{3/2})^2 = t^2\). Substituting these into the integral:
+\[\int \frac{x^{1/2}}{\sqrt{1 - x^3}} \, dx = \frac{2}{3} \int \frac{dt}{\sqrt{1 - t^2}} = \frac{2}{3} \sin^{-1}(t) + c = \frac{2}{3} \sin^{-1}\left(x^{3/2}\right) + c\]
+Comparing with \(\frac{2}{3} g(f(x)) + c\):
+\[f(x) = x^{\frac{3}{2}}, \qquad g(x) = \sin^{-1} x\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{2}{3}\sin^{-1}(x^{3/2})\) gives \(\frac{2}{3} \cdot \frac{1}{\sqrt{1 - x^3}} \cdot \frac{3}{2} x^{1/2} = \frac{x^{1/2}}{\sqrt{1 - x^3}}\). Thus, \(f(x) = x^{\frac{3}{2}}\) and \(g(x) = \sin^{-1} x\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত আছে \(\int \frac{x^{1/2}}{\sqrt{1 - x^3}} \, dx = \frac{2}{3} g(f(x)) + c\), যেখানে \(0 < x < 1\) এবং \(c\) হলো সমাকলন ধ্রুবক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(0 < x < 1\) যাতে \(x^{1/2}\) ও \(\sqrt{1 - x^3}\) বাস্তব ও ধনাত্মক হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>আদর্শ সমাকল: \(\int \frac{dt}{\sqrt{1 - t^2}} = \sin^{-1} t + c\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(t = x^{3/2}\)। উভয় পক্ষকে অবকলন করে পাই:
+\[dt = \frac{3}{2} x^{1/2} \, dx \implies x^{1/2} \, dx = \frac{2}{3} \, dt\]
+আবার \(x^3 = (x^{3/2})^2 = t^2\)। সমাকলে বসিয়ে পাই:
+\[\int \frac{x^{1/2}}{\sqrt{1 - x^3}} \, dx = \frac{2}{3} \int \frac{dt}{\sqrt{1 - t^2}} = \frac{2}{3} \sin^{-1}(t) + c = \frac{2}{3} \sin^{-1}\left(x^{3/2}\right) + c\]
+\(\frac{2}{3} g(f(x)) + c\)-এর সাথে তুলনা করে পাই:
+\[f(x) = x^{\frac{3}{2}}, \qquad g(x) = \sin^{-1} x\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{2}{3}\sin^{-1}(x^{3/2})\)-কে অবকলন করলে পাওয়া যায় \(\frac{2}{3} \cdot \frac{1}{\sqrt{1 - x^3}} \cdot \frac{3}{2} x^{1/2} = \frac{x^{1/2}}{\sqrt{1 - x^3}}\)। সুতরাং, \(f(x) = x^{\frac{3}{2}}\) এবং \(g(x) = \sin^{-1} x\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \sqrt{x}, g(x) = x^{\frac{3}{2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x) = x^{\frac{3}{2}}, g(x) = \sin^{-1} x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \sqrt{x}, g(x) = \sin^{-1} x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x) = \sin^{-1} x, g(x) = x^{\frac{3}{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q32 - First-order differential equation with product substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x \frac{dy}{dx} + y = x \frac{f(xy)}{f'(xy)}\), then \(|f(xy)|\) is equal to<br/>where \(C\) is the constant of integration.</p>
+<hr/>
+<p>যদি \(x \frac{dy}{dx} + y = x \frac{f(xy)}{f'(xy)}\), হয়, তবে \(|f(xy)|\) হবে<br/>যেখানে \(C\) সমাকলন ধ্রুবক</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \(x \frac{dy}{dx} + y = x \frac{f(xy)}{f'(xy)}\), where \(f\) is a differentiable function with \(f'(xy) \neq 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(f(xy) \neq 0\) and \(C > 0\) is a positive constant of integration.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Product rule: \(\frac{d}{dx}(xy) = x\frac{dy}{dx} + y\).<br/>2. Variable separable differential equation: \(\int \frac{f'(u)}{f(u)}\,du = \ln|f(u)| + k\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = xy\). Then \(\frac{du}{dx} = x\frac{dy}{dx} + y\). Substituting into the differential equation:
+\[\frac{du}{dx} = x \frac{f(u)}{f'(u)}\]
+Separating variables:
+\[\frac{f'(u)}{f(u)} \, du = x \, dx\]
+Integrating both sides:
+\[\int \frac{f'(u)}{f(u)} \, du = \int x \, dx\]
+\[\ln |f(u)| = \frac{x^2}{2} + k\]
+Exponentiating both sides and setting \(C = e^k\):
+\[|f(xy)| = C e^{x^2/2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\ln|f(xy)| = \frac{x^2}{2} + k\) with respect to \(x\) gives \(\frac{f'(xy)}{f(xy)}\left(x\frac{dy}{dx} + y\right) = x\), which rearranges to the original differential equation. Thus, \(|f(xy)| = C e^{x^2/2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত অবকল সমীকরণটি হলো \(x \frac{dy}{dx} + y = x \frac{f(xy)}{f'(xy)}\), যেখানে \(f\) একটি অন্তরকলনযোগ্য অপেক্ষক এবং \(f'(xy) \neq 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(f(xy) \neq 0\) এবং \(C > 0\) একটি সমাকলন ধ্রুবক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. গুণের অবকলন সূত্র: \(\frac{d}{dx}(xy) = x\frac{dy}{dx} + y\)।<br/>২. চলরাশি পৃথকীকরণ পদ্ধতি: \(\int \frac{f'(u)}{f(u)}\,du = \ln|f(u)| + k\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(u = xy\), তাহলে \(\frac{du}{dx} = x\frac{dy}{dx} + y\)। প্রদত্ত সমীকরণে বসিয়ে পাই:
+\[\frac{du}{dx} = x \frac{f(u)}{f'(u)}\]
+চলরাশি পৃথক করে পাই:
+\[\frac{f'(u)}{f(u)} \, du = x \, dx\]
+উভয় পক্ষকে সমাকলন করে পাই:
+\[\ln |f(u)| = \frac{x^2}{2} + k\]
+সূচক আকারে প্রকাশ করে এবং \(C = e^k\) ধরে পাই:
+\[|f(xy)| = C e^{x^2/2}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\ln|f(xy)| = \frac{x^2}{2} + k\)-কে \(x\)-এর সাপেক্ষে অবকলন করলে পাওয়া যায় \(\frac{f'(xy)}{f(xy)}\left(x\frac{dy}{dx} + y\right) = x\), যা মূল সমীকরণের সমতুল্য। সুতরাং, \(|f(xy)| = C e^{x^2/2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(Ce^{x^2/2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Ce^{x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Ce^{2x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(Ce^{x^2/3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q33 - Curve whose tangent segment is bisected at contact</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A curve passes through the point \((3, 2)\) for which the segment of the tangent line contained between the co-ordinate axes is bisected at the point of contact. The equation of the curve is</p>
+<hr/>
+<p>একটি বক্ররেখা \((3, 2)\) বিন্দুগামী, বক্ররেখাটির একটি বিন্দুতে অঙ্কিত স্পর্শকের অক্ষদ্বয়ের মধ্যেকার ছেদিতাংশ ঐ স্পর্শবিন্দুতে সমদ্বিখণ্ডিত হয়। বক্ররেখাটির সমীকরণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The curve passes through \((3, 2)\), and at any point \(P(x, y)\) on the curve, the segment of the tangent line between the \(x\)-axis and \(y\)-axis is bisected at \(P(x, y)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the tangent at \(P(x, y)\) meet the \(x\)-axis at \(A(a, 0)\) and the \(y\)-axis at \(B(0, b)\), with \(x, y \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Mid-point formula: \(P(x, y) = \left(\frac{a+0}{2}, \frac{0+b}{2}\right)\).<br/>2. Slope of the tangent line: \(\frac{dy}{dx} = \frac{b - 0}{0 - a}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(P(x, y)\) is the mid-point of \(AB\):
+\[x = \frac{a}{2} \implies a = 2x, \qquad y = \frac{b}{2} \implies b = 2y\]
+The slope of the tangent line \(AB\) is:
+\[\frac{dy}{dx} = \frac{2y - 0}{0 - 2x} = -\frac{y}{x}\]
+Separating variables:
+\[\frac{dy}{y} + \frac{dx}{x} = 0\]
+Integrating both sides:
+\[\ln |y| + \ln |x| = \ln |k| \implies xy = k\]
+Since the curve passes through \((3, 2)\):
+\[k = 3 \times 2 = 6\]
+Hence, the equation of the curve is:
+\[xy = 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(xy = 6\), the tangent at \((3, 2)\) is \(\frac{x}{6} + \frac{y}{4} = 1\), which meets the axes at \((6, 0)\) and \((0, 4)\); their mid-point is \((3, 2)\). Thus, the equation of the curve is \(xy = 6\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>বক্ররেখাটি \((3, 2)\) বিন্দুগামী এবং এর যেকোনো বিন্দু \(P(x, y)\)-তে অঙ্কিত স্পর্শকের অক্ষদ্বয়ের মধ্যবর্তী অংশ \(P(x, y)\) বিন্দুতে সমদ্বিখণ্ডিত হয়।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(P(x, y)\) বিন্দুতে অঙ্কিত স্পর্শকটি \(x\)-অক্ষকে \(A(a, 0)\) এবং \(y\)-অক্ষকে \(B(0, b)\) বিন্দুতে ছেদ করে, যেখানে \(x, y \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. মধ্যবিন্দু সূত্র: \(P(x, y) = \left(\frac{a+0}{2}, \frac{0+b}{2}\right)\)।<br/>২. স্পর্শকের নতি: \(\frac{dy}{dx} = \frac{b - 0}{0 - a}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(P(x, y)\) হলো \(AB\)-এর মধ্যবিন্দু, তাই:
+\[x = \frac{a}{2} \implies a = 2x, \qquad y = \frac{b}{2} \implies b = 2y\]
+\(AB\) স্পর্শকের নতি:
+\[\frac{dy}{dx} = \frac{2y - 0}{0 - 2x} = -\frac{y}{x}\]
+চলরাশি পৃথক করে পাই:
+\[\frac{dy}{y} + \frac{dx}{x} = 0\]
+সমাকলন করে পাই:
+\[\ln |y| + \ln |x| = \ln |k| \implies xy = k\]
+যেহেতু বক্ররেখাটি \((3, 2)\) বিন্দুগামী:
+\[k = 3 \times 2 = 6\]
+সুতরাং, বক্ররেখাটির সমীকরণ হলো:
+\[xy = 6\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(xy = 6\)-এর \((3, 2)\) বিন্দুতে স্পর্শক হলো \(\frac{x}{6} + \frac{y}{4} = 1\), যা অক্ষদ্বয়কে \((6, 0)\) ও \((0, 4)\) বিন্দুতে ছেদ করে এবং এদের মধ্যবিন্দু \((3, 2)\)। অতএব, বক্ররেখাটির সমীকরণ হলো \(xy = 6\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = x^2 - 7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x = \frac{y^2}{2} + 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(xy = 6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 5x + 7y + 11 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q34 - Derivative of definite integral using Leibniz rule</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \int_{\sin x}^{\cos x} e^{-t^2} \, dt\). Then \(f'\left(\frac{\pi}{4}\right)\) equals</p>
+<hr/>
+<p>মনে কর \(f(x) = \int_{\sin x}^{\cos x} e^{-t^2} \, dt\) । তবে \(f'\left(\frac{\pi}{4}\right)\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \int_{\sin x}^{\cos x} e^{-t^2} \, dt\), and we need to find \(f'\left(\frac{\pi}{4}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^{-t^2}\) is continuous everywhere and \(\sin x, \cos x\) are differentiable everywhere, Leibniz's rule applies directly.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Leibniz's rule for differentiation under the integral sign:
+\[\frac{d}{dx} \int_{u(x)}^{v(x)} h(t) \, dt = h\big(v(x)\big) v'(x) - h\big(u(x)\big) u'(x)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying Leibniz's rule to \(f(x)\):
+\[f'(x) = e^{-(\cos x)^2} \frac{d}{dx}(\cos x) - e^{-(\sin x)^2} \frac{d}{dx}(\sin x)\]
+\[f'(x) = -e^{-\cos^2 x} \sin x - e^{-\sin^2 x} \cos x\]
+Substitute \(x = \frac{\pi}{4}\), where \(\sin\frac{\pi}{4} = \cos\frac{\pi}{4} = \frac{1}{\sqrt{2}}\) and \(\sin^2\frac{\pi}{4} = \cos^2\frac{\pi}{4} = \frac{1}{2}\):
+\[f'\left(\frac{\pi}{4}\right) = -e^{-1/2}\left(\frac{1}{\sqrt{2}}\right) - e^{-1/2}\left(\frac{1}{\sqrt{2}}\right) = -\frac{2}{\sqrt{2}} e^{-1/2} = -\sqrt{2} \cdot \frac{1}{\sqrt{e}} = -\sqrt{\frac{2}{e}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>As \(x\) increases past \(\frac{\pi}{4}\), the upper limit \(\cos x\) decreases while the lower limit \(\sin x\) increases, and the integrand \(e^{-t^2} > 0\), so \(f'(x) < 0\) at \(x = \frac{\pi}{4}\), confirming the negative sign. Thus, \(f'\left(\frac{\pi}{4}\right) = -\sqrt{\frac{2}{e}}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত আছে \(f(x) = \int_{\sin x}^{\cos x} e^{-t^2} \, dt\), এবং আমাদের \(f'\left(\frac{\pi}{4}\right)\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(e^{-t^2}\) সর্বত্র সন্তত এবং \(\sin x, \cos x\) সর্বত্র অন্তরকলনযোগ্য, তাই এখানে সরাসরি লিবনিজের নিয়ম প্রযোজ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমাকল চিহ্নের অধীনে অবকলনের জন্য লিবনিজের সূত্র:
+\[\frac{d}{dx} \int_{u(x)}^{v(x)} h(t) \, dt = h\big(v(x)\big) v'(x) - h\big(u(x)\big) u'(x)\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(f(x)\)-এ লিবনিজের সূত্র প্রয়োগ করেপাই:
+\[f'(x) = e^{-(\cos x)^2} \frac{d}{dx}(\cos x) - e^{-(\sin x)^2} \frac{d}{dx}(\sin x)\]
+\[f'(x) = -e^{-\cos^2 x} \sin x - e^{-\sin^2 x} \cos x\]
+\(x = \frac{\pi}{4}\) বসিয়ে পাই, যেখানে \(\sin\frac{\pi}{4} = \cos\frac{\pi}{4} = \frac{1}{\sqrt{2}}\) এবং \(\sin^2\frac{\pi}{4} = \cos^2\frac{\pi}{4} = \frac{1}{2}\):
+\[f'\left(\frac{\pi}{4}\right) = -e^{-1/2}\left(\frac{1}{\sqrt{2}}\right) - e^{-1/2}\left(\frac{1}{\sqrt{2}}\right) = -\frac{2}{\sqrt{2}} e^{-1/2} = -\sqrt{2} \cdot \frac{1}{\sqrt{e}} = -\sqrt{\frac{2}{e}}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x\)-এর মান \(\frac{\pi}{4}\) অতিক্রম করে বাড়লে ঊর্ধ্বসীমা \(\cos x\) কমে এবং নিম্নসীমা \(\sin x\) বাড়ে, আর সমাকল্য \(e^{-t^2} > 0\), তাই \(x = \frac{\pi}{4}\)-এ \(f'(x) < 0\) হবে, যা ঋণাত্মক চিহ্নটি নিশ্চিত করে। সুতরাং, \(f'\left(\frac{\pi}{4}\right) = -\sqrt{\frac{2}{e}}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{1}{e}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\sqrt{\frac{2}{e}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2}{e}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\sqrt{\frac{1}{e}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q35 - Point of contact of tangent to parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The point of contact of the tangent to the parabola \(y^2 = 9x\) which passes through the point \((4, 10)\) and makes an angle \(\theta\) with the positive side of the axis of the parabola where \(\tan \theta > 2\), is</p>
+<hr/>
+<p>\(y^2 = 9x\) অধিবৃত্তের উপরিভূত একটি বিন্দুতে অঙ্কিত স্পর্শক \((4, 10)\) বিন্দুগামী এবং অধিবৃত্তের অক্ষের ধনাত্মক দিকের সঙ্গে \(\theta\) কোণ উৎপন্ন করে ও \(\tan \theta > 2\) হয়। সেক্ষেত্রে স্পর্শবিন্দুটি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(y^2 = 9x\). A tangent to this parabola passes through \((4, 10)\) and has slope \(m = \tan \theta > 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing \(y^2 = 9x\) with \(y^2 = 4ax\), we have \(4a = 9 \implies a = \frac{9}{4} > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the parabola \(y^2 = 4ax\), the tangent of slope \(m\) (\(m \neq 0\)) is \(y = mx + \frac{a}{m}\), and its point of contact is \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of the tangent with slope \(m\) is:
+\[y = mx + \frac{9}{4m}\]
+Since it passes through \((4, 10)\):
+\[10 = 4m + \frac{9}{4m}\]
+Multiply both sides by \(4m\):
+\[40m = 16m^2 + 9 \implies 16m^2 - 40m + 9 = 0\]
+Factoring the quadratic:
+\[(4m - 1)(4m - 9) = 0 \implies m = \frac{1}{4} \text{ or } m = \frac{9}{4}\]
+Given \(m = \tan \theta > 2\), we select \(m = \frac{9}{4}\).<br/>
+Now find the point of contact \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\):
+\[x = \frac{9/4}{(9/4)^2} = \frac{4}{9}, \qquad y = \frac{2(9/4)}{9/4} = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The point \(\left(\frac{4}{9}, 2\right)\) lies on \(y^2 = 9x\) since \(2^2 = 9\left(\frac{4}{9}\right) = 4\), and the tangent \(y = \frac{9}{4}x + 1\) passes through \((4, 10)\) since \(\frac{9}{4}(4) + 1 = 10\). Thus, the point of contact is \(\left(\frac{4}{9}, 2\right)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>অধিবৃত্তটির সমীকরণ \(y^2 = 9x\)। এর একটি স্পর্শক \((4, 10)\) বিন্দুগামী এবং তার নতি \(m = \tan \theta > 2\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(y^2 = 9x\)-কে \(y^2 = 4ax\)-এর সাথে তুলনা করে পাই \(4a = 9 \implies a = \frac{9}{4} > 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y^2 = 4ax\) অধিবৃত্তের \(m\) নতিবিশিষ্ট (\(m \neq 0\)) স্পর্শকের সমীকরণ হলো \(y = mx + \frac{a}{m}\), এবং স্পর্শবিন্দুর স্থানাঙ্ক হলো \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(m\) নতিবিশিষ্ট স্পর্শকের সমীকরণ:
+\[y = mx + \frac{9}{4m}\]
+যেহেতু এটি \((4, 10)\) বিন্দুগামী:
+\[10 = 4m + \frac{9}{4m}\]
+উভয় পক্ষকে \(4m\) দিয়ে গুণ করে পাই:
+\[40m = 16m^2 + 9 \implies 16m^2 - 40m + 9 = 0\]
+উৎপাদকে বিশ্লেষণ করে পাই:
+\[(4m - 1)(4m - 9) = 0 \implies m = \frac{1}{4} \text{ অথবা } m = \frac{9}{4}\]
+প্রদত্ত শর্ত \(m = \tan \theta > 2\) অনুসারে \(m = \frac{9}{4}\) গ্রহণযোগ্য।<br/>
+এখন স্পর্শবিন্দু \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) নির্ণয় করি:
+\[x = \frac{9/4}{(9/4)^2} = \frac{4}{9}, \qquad y = \frac{2(9/4)}{9/4} = 2\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\left(\frac{4}{9}, 2\right)\) বিন্দুটি \(y^2 = 9x\)-এর উপর অবস্থিত কারণ \(2^2 = 9\left(\frac{4}{9}\right) = 4\), এবং \(y = \frac{9}{4}x + 1\) স্পর্শকটি \((4, 10)\) বিন্দুগামী কারণ \(\frac{9}{4}(4) + 1 = 10\)। সুতরাং, স্পর্শবিন্দুটি হলো \(\left(\frac{4}{9}, 2\right)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{4}{9}, 2\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((4, 6)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((4, 5)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{1}{4}, \frac{1}{6}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q36 - Nature of critical point of polynomial function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = (x - 2)^{17} (x + 5)^{24}\). Then</p>
+<hr/>
+<p>মনে কর \(f(x) = (x - 2)^{17} (x + 5)^{24}\) । সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial function \(f(x) = (x - 2)^{17} (x + 5)^{24}\) and need to determine the behaviour of \(f\) at \(x = 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(f\) is infinitely differentiable on \(\mathbb{R}\), and we use the first-derivative sign test around \(x = 2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A point \(x = c\) is a critical point if \(f'(c) = 0\). By the first-derivative test, \(f\) has a local extremum at \(x = c\) only if \(f'(x)\) changes sign as \(x\) passes through \(c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\) using the product rule:
+\[f'(x) = 17(x - 2)^{16}(x + 5)^{24} + 24(x - 2)^{17}(x + 5)^{23}\]
+Factor out the common terms:
+\[f'(x) = (x - 2)^{16}(x + 5)^{23}\big[17(x + 5) + 24(x - 2)\big]\]
+\[f'(x) = (x - 2)^{16}(x + 5)^{23}(41x + 37)\]
+At \(x = 2\), \(f'(2) = 0\), so \(x = 2\) is a critical point.<br/>
+Now examine the sign of \(f'(x)\) in a small neighbourhood of \(x = 2\) (for \(x \neq 2\)):<br/>
+- \((x - 2)^{16} > 0\) for both \(x < 2\) and \(x > 2\) (even power).<br/>
+- \((x + 5)^{23} > 0\) near \(x = 2\) (since \(2 + 5 = 7 > 0\)).<br/>
+- \(41x + 37 > 0\) near \(x = 2\) (since \(41(2) + 37 = 119 > 0\)).<br/>
+Thus, \(f'(x) > 0\) on both sides of \(x = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f'(x)\) does not change sign across \(x = 2\) (it remains positive both to the left and to the right of \(2\)), \(f\) is strictly increasing through \(x = 2\). Hence, \(f\) has neither a maximum nor a minimum at \(x = 2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত বহুপদী অপেক্ষকটি হলো \(f(x) = (x - 2)^{17} (x + 5)^{24}\) এবং আমাদের \(x = 2\) বিন্দুতে \(f\)-এর প্রকৃতি নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(f\) সর্বত্র অন্তরকলনযোগ্য এবং আমরা \(x = 2\)-এর প্রতিবেশে প্রথম অবকলজ পরীক্ষা ব্যবহার করব।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(f'(c) = 0\) হলে \(x = c\) একটি সন্ধিবিন্দু। প্রথম অবকলজ পরীক্ষা অনুসারে, \(x = c\) বিন্দুতে চরম মান থাকবে কেবল যদি \(x = c\) অতিক্রম করার সময় \(f'(x)\)-এর চিহ্ন পরিবর্তিত হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>গুণের নিয়ম ব্যবহার করে \(f(x)\)-কে অবকলন করে পাই:
+\[f'(x) = 17(x - 2)^{16}(x + 5)^{24} + 24(x - 2)^{17}(x + 5)^{23}\]
+সাধারণ উৎপাদক কমন নিয়ে পাই:
+\[f'(x) = (x - 2)^{16}(x + 5)^{23}\big[17(x + 5) + 24(x - 2)\big]\]
+\[f'(x) = (x - 2)^{16}(x + 5)^{23}(41x + 37)\]
+\(x = 2\) বিন্দুতে \(f'(2) = 0\), তাই \(x = 2\) একটি সন্ধিবিন্দু।<br/>
+এখন \(x = 2\)-এর ক্ষুদ্র প্রতিবেশে (\(x \neq 2\)) \(f'(x)\)-এর চিহ্ন পরীক্ষা করি:<br/>
+- \(x < 2\) ও \(x > 2\) উভয় ক্ষেত্রেই \((x - 2)^{16} > 0\) (জোড় ঘাত)।<br/>
+- \(x = 2\)-এর কাছে \((x + 5)^{23} > 0\) (যেহেতু \(2 + 5 = 7 > 0\))।<br/>
+- \(x = 2\)-এর কাছে \(41x + 37 > 0\) (যেহেতু \(41(2) + 37 = 119 > 0\))।<br/>
+সুতরাং, \(x = 2\)-এর উভয় পাশেই \(f'(x) > 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(x = 2\) অতিক্রম করার সময় \(f'(x)\)-এর চিহ্ন পরিবর্তিত হয় না (বাম ও ডান উভয় দিকেই ধনাত্মক), তাই \(f\) সর্বদা বর্ধিষ্ণু। অতএব, \(x = 2\) বিন্দুতে \(f\)-এর সর্বোচ্চ বা সর্বনিম্ন মান কোনোটাই নেই।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) does not have a critical point at \(x = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has a minimum at \(x = 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) has neither a maximum nor a minimum at \(x = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) has a maximum at \(x = 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2022_CAT1_MCQ_Q37 - Solution of separable first-order differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The solution of \(\cos y \frac{dy}{dx} = e^{x+\sin y} + x^2 e^{\sin y}\) is \(f(x) + e^{-\sin y} = C\) (\(C\) is arbitrary real constant) where \(f(x)\) is equal to</p>
+<hr/>
+<p>\(\cos y \frac{dy}{dx} = e^{x+\sin y} + x^2 e^{\sin y}\)-এর সমাধান হল \(f(x) + e^{-\sin y} = C\) (\(C\) হল যদৃচ্ছ বাস্তব ধ্রুবক)। সেক্ষেত্রে \(f(x)\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the first-order differential equation \(\cos y \frac{dy}{dx} = e^{x+\sin y} + x^2 e^{\sin y}\), whose general solution is written in the form \(f(x) + e^{-\sin y} = C\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^{\sin y} > 0\) for all real \(y\), we can divide by \(e^{\sin y}\) without losing any solutions.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Variable separable method: rewrite the equation as \(g(y)\,dy = h(x)\,dx\) and integrate both sides.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factor out \(e^{\sin y}\) on the right-hand side:
+\[\cos y \frac{dy}{dx} = e^{\sin y}\left(e^x + x^2\right)\]
+Separating the variables:
+\[e^{-\sin y} \cos y \, dy = \left(e^x + x^2\right) dx\]
+Integrate both sides:
+\[\int e^{-\sin y} \cos y \, dy = \int \left(e^x + x^2\right) dx\]
+For the left-hand side, substitute \(u = -\sin y\), so \(du = -\cos y \, dy\):
+\[\int e^u (-du) = -e^u = -e^{-\sin y}\]
+Thus:
+\[-e^{-\sin y} = e^x + \frac{x^3}{3} - C \implies \left(e^x + \frac{1}{3}x^3\right) + e^{-\sin y} = C\]
+Comparing with \(f(x) + e^{-\sin y} = C\):
+\[f(x) = e^x + \frac{1}{3}x^3\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(e^x + \frac{1}{3}x^3 + e^{-\sin y} = C\) with respect to \(x\) gives \(e^x + x^2 - e^{-\sin y}\cos y \frac{dy}{dx} = 0\), which rearranges to \(\cos y \frac{dy}{dx} = e^{x+\sin y} + x^2 e^{\sin y}\). Thus, \(f(x) = e^x + \frac{1}{3}x^3\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত প্রথম ক্রমের অবকল সমীকরণটি হলো \(\cos y \frac{dy}{dx} = e^{x+\sin y} + x^2 e^{\sin y}\), যার সাধারণ সমাধান \(f(x) + e^{-\sin y} = C\) আকারে দেওয়া আছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল বাস্তব \(y\)-এর জন্য \(e^{\sin y} > 0\), তাই \(e^{\sin y}\) দিয়ে ভাগ করা বৈধ।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>চলরাশি পৃথকীকরণ পদ্ধতি: সমীকরণটিকে \(g(y)\,dy = h(x)\,dx\) আকারে সাজিয়ে উভয় পক্ষ সমাকলন করতে হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ডানপক্ষ থেকে \(e^{\sin y}\) কমন নিয়ে পাই:
+\[\cos y \frac{dy}{dx} = e^{\sin y}\left(e^x + x^2\right)\]
+চলরাশি পৃথক করে পাই:
+\[e^{-\sin y} \cos y \, dy = \left(e^x + x^2\right) dx\]
+উভয় পক্ষকে সমাকলন করে পাই:
+\[\int e^{-\sin y} \cos y \, dy = \int \left(e^x + x^2\right) dx\]
+বামপক্ষের জন্য \(u = -\sin y\) ধরলে \(du = -\cos y \, dy\) হয়:
+\[\int e^u (-du) = -e^u = -e^{-\sin y}\]
+সুতরাং:
+\[-e^{-\sin y} = e^x + \frac{x^3}{3} - C \implies \left(e^x + \frac{1}{3}x^3\right) + e^{-\sin y} = C\]
+\(f(x) + e^{-\sin y} = C\)-এর সাথে তুলনা করে পাই:
+\[f(x) = e^x + \frac{1}{3}x^3\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(e^x + \frac{1}{3}x^3 + e^{-\sin y} = C\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই \(e^x + x^2 - e^{-\sin y}\cos y \frac{dy}{dx} = 0\), যা মূল সমীকরণের সমতুল্য। অতএব, \(f(x) = e^x + \frac{1}{3}x^3\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^x + \frac{1}{2}x^3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{-x} + \frac{1}{3}x^3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^{-x} + \frac{1}{2}x^3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e^x + \frac{1}{3}x^3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

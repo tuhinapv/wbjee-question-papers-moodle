@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_MCQ_Q58 - Intersection of x^2 - 1 and cos x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The graphs of the polynomial \(x^2 - 1\) and \(\cos x\) intersect</p><hr/><p>বহুপদ রাশি \(x^2 - 1\) এর লেখচিত্র এবং \(\cos x\) এর লেখচিত্র</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of intersection points of the curves \(y = x^2 - 1\) and \(y = \cos x\) for \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Intersection points correspond to the real roots of \(f(x) = x^2 - 1 - \cos x = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Symmetry: If \(f(-x) = f(x)\), roots come in symmetric pairs \(\pm x_0\) for \(x_0 &gt; 0\).<br/>2. Intermediate Value Theorem and monotonicity: A continuous strictly increasing function on \([0, \infty)\) has at most one root in \([0, \infty)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Note that \(f(-x) = (-x)^2 - 1 - \cos(-x) = x^2 - 1 - \cos x = f(x)\), so \(f\) is an even function.<br/>Differentiating with respect to \(x\):
+\[f'(x) = 2x + \sin x.\]
+For \(x &gt; 0\):<br/>- If \(0 &lt; x \le \frac{1}{2}\), then \(2x &gt; 0\) and \(\sin x &gt; 0\), so \(f'(x) &gt; 0\).<br/>- If \(x &gt; \frac{1}{2}\), then \(2x &gt; 1 \ge |\sin x|\), so \(f'(x) &gt; 0\).<br/>Thus, \(f(x)\) is strictly increasing on \([0, \infty)\).<br/>Evaluating at \(x = 0\) and \(x = \frac{\pi}{2}\):
+\[f(0) = 0 - 1 - 1 = -2 &lt; 0, \quad f\left(\frac{\pi}{2}\right) = \frac{\pi^2}{4} - 1 - 0 &gt; 0.\]
+By the Intermediate Value Theorem and strict monotonicity, \(f(x) = 0\) has exactly one root in \((0, \infty)\). By even symmetry, it has exactly one root in \((-\infty, 0)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(0) = -2 \neq 0\), \(0\) is not a root. Therefore, the two graphs intersect at exactly two points.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>আমাদের \(y = x^2 - 1\) এবং \(y = \cos x\) লেখচিত্র দুটির ছেদবিন্দুর সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ছেদবিন্দুগুলি \(f(x) = x^2 - 1 - \cos x = 0\) সমীকরণের বাস্তব বীজের সাথে সমতুল্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. প্রতিসাম্য: \(f(-x) = f(x)\) যুগ্ম অপেক্ষক হলে ধনাত্মক প্রতিটি বীজের জন্য একটি করে ঋণাত্মক বীজ থাকে।<br/>২. \([0, \infty)\) অন্তরালে যথার্থ বর্ধিষ্ণু সন্তত অপেক্ষকের সর্বাধিক একটি বীজ থাকতে পারে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(f(x)\) একটি যুগ্ম অপেক্ষক এবং \(f'(x) = 2x + \sin x\)।<br/>সকল \(x &gt; 0\)-এর জন্য \(f'(x) &gt; 0\) (কারণ \(0 &lt; x \le \frac{1}{2}\)-এ উভয় পদ ধনাত্মক এবং \(x &gt; \frac{1}{2}\)-এ \(2x &gt; 1 \ge |\sin x|\))।<br/>সুতরাং \([0, \infty)\)-এ \(f(x)\) যথার্থ বর্ধিষ্ণু।<br/>আবার \(f(0) = -2 &lt; 0\) এবং \(f\left(\frac{\pi}{2}\right) = \frac{\pi^2}{4} - 1 &gt; 0\)।<br/>তাই \((0, \infty)\)-এ ঠিক একটি বীজ এবং প্রতিসাম্য থেকে \((-\infty, 0)\)-এ ঠিক একটি বীজ আছে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, লেখচিত্র দুটি ঠিক দুটি বিন্দুতে পরস্পরকে ছেদ করে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>at exactly two points</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at exactly \(3\) points</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at least \(4\) but at finitely many points</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at infinitely many points</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_MCQ_Q59 - Rate of change of ordinate along hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A point is in motion along a hyperbola \(y = \frac{10}{x}\) so that its abscissa \(x\) increases uniformly at a rate of \(1\) unit per second. Then, the rate of change of its ordinate, when the point passes through \((5, 2)\)</p><hr/><p>একটি বিন্দু, পরাবৃত্ত \(y = \frac{10}{x}\) অনুসারে এমন ভাবে গতিশীল যে তার ভুজ \(x\) সমভাবে প্রতি সেকেন্ডে \(1\) একক হারে বৃদ্ধি পায়। বিন্দুটি \((5, 2)\) দিয়ে অতিক্রমণ কালে তার কোটির বদলের হার</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point moves along \(y = \frac{10}{x}\) with \(\frac{dx}{dt} = 1\text{ unit/s}\). We need \(\frac{dy}{dt}\) at \((x, y) = (5, 2)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A positive rate of change indicates an increase, while a negative rate of change indicates a decrease.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Chain rule of differentiation with respect to time \(t\):
+\[\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y = \frac{10}{x}\) with respect to \(t\):
+\[\frac{dy}{dt} = -\frac{10}{x^2} \frac{dx}{dt}.\]
+Substituting \(x = 5\) and \(\frac{dx}{dt} = 1\):
+\[\frac{dy}{dt} = -\frac{10}{5^2}(1) = -\frac{10}{25} = -\frac{2}{5}\text{ unit/s}.\]
+The negative sign means the ordinate decreases at the rate of \(\frac{2}{5}\) unit per second.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(y = \frac{10}{x}\) is decreasing for \(x &gt; 0\), as \(x\) increases, \(y\) must decrease. Therefore, the ordinate decreases at the rate of \(\frac{2}{5}\) unit per second.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(y = \frac{10}{x}\) পরাবৃত্ত বরাবর গতিশীল বিন্দুর \(\frac{dx}{dt} = 1\text{ একক/সেকেন্ড}\)। \((5, 2)\) বিন্দুতে \(\frac{dy}{dt}\) নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরিবর্তনের হার ধনাত্মক হলে বৃদ্ধি এবং ঋণাত্মক হলে হ্রাস নির্দেশ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সময়ের সাপেক্ষে অবকলনের শৃঙ্খল নিয়ম:
+\[\frac{dy}{dt} = \frac{dy}{dx} \cdot \frac{dx}{dt}।\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = \frac{10}{x}\)-কে \(t\)-এর সাপেক্ষে অবকলন করে পাই:
+\[\frac{dy}{dt} = -\frac{10}{x^2} \frac{dx}{dt}।\]
+\(x = 5\) এবং \(\frac{dx}{dt} = 1\) বসিয়ে পাই:
+\[\frac{dy}{dt} = -\frac{10}{25}(1) = -\frac{2}{5}\text{ একক/সেকেন্ড।}\]
+ঋণাত্মক চিহ্ন নির্দেশ করে যে কোটি প্রতি সেকেন্ডে \(\frac{2}{5}\) একক হারে হ্রাস পাচ্ছে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, কোটি প্রতি সেকেন্ডে \(\frac{2}{5}\) একক হারে হ্রাস পাবে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>increases at the rate of \(\frac{1}{2}\) unit per second</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>decreases at the rate of \(\frac{1}{2}\) unit per second</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>decreases at the rate of \(\frac{2}{5}\) unit per second</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>increases at the rate of \(\frac{2}{5}\) unit per second</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_MCQ_Q60 - Geometric series sum involving quadratic minimum and trigonometric limit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a = \min\{x^2 + 2x + 3 : x \in \mathbb{R}\}\) and \(b = \lim_{\theta \to 0} \frac{1 - \cos\theta}{\theta^2}\). Then \(\sum_{r=0}^n a^r b^{n-r}\) is</p><hr/><p>ধরা যাক \(a = \min\{x^2 + 2x + 3 : x \in \mathbb{R}\}\) এবং \(b = \lim_{\theta \to 0} \frac{1 - \cos\theta}{\theta^2}\) তবে \(\sum_{r=0}^n a^r b^{n-r}\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a = \min\{x^2 + 2x + 3 : x \in \mathbb{R}\}\) and \(b = \lim_{\theta \to 0} \frac{1 - \cos\theta}{\theta^2}\). We need \(\sum_{r=0}^n a^r b^{n-r}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n\) is a non-negative integer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Completing the square: \(x^2 + 2x + 3 = (x + 1)^2 + 2\).<br/>2. Standard trigonometric limit: \(\lim_{\theta \to 0} \frac{1 - \cos\theta}{\theta^2} = \frac{1}{2}\).<br/>3. Sum of a geometric progression: \(\sum_{r=0}^n R^r = \frac{R^{n+1} - 1}{R - 1}\) for \(R \neq 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Finding \(a\):
+\[x^2 + 2x + 3 = (x + 1)^2 + 2 \ge 2,\]
+with equality at \(x = -1\), so \(a = 2\).<br/>Finding \(b\):
+\[b = \lim_{\theta \to 0} \frac{2\sin^2(\theta/2)}{\theta^2} = \frac{1}{2} \lim_{\theta \to 0} \left(\frac{\sin(\theta/2)}{\theta/2}\right)^2 = \frac{1}{2}.\]
+Now evaluating the sum:
+\[\sum_{r=0}^n a^r b^{n-r} = \sum_{r=0}^n 2^r \left(\frac{1}{2}\right)^{n-r} = \frac{1}{2^n} \sum_{r=0}^n 4^r = \frac{1}{2^n} \cdot \frac{4^{n+1} - 1}{4 - 1} = \frac{4^{n+1} - 1}{3 \cdot 2^n}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 0\), the sum is \(a^0 b^0 = 1\), and the formula gives \(\frac{4^1 - 1}{3 \cdot 2^0} = \frac{3}{3} = 1\). For \(n = 1\), \(b + a = \frac{1}{2} + 2 = \frac{5}{2}\), and the formula gives \(\frac{16 - 1}{3 \cdot 2} = \frac{15}{6} = \frac{5}{2}\). Thus, the sum is \(\frac{4^{n+1} - 1}{3 \cdot 2^n}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(a = \min\{x^2 + 2x + 3 : x \in \mathbb{R}\}\) এবং \(b = \lim_{\theta \to 0} \frac{1 - \cos\theta}{\theta^2}\)। \(\sum_{r=0}^n a^r b^{n-r}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(n\) একটি অ-ঋণাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(x^2 + 2x + 3 = (x + 1)^2 + 2\)।<br/>২. \(\lim_{\theta \to 0} \frac{1 - \cos\theta}{\theta^2} = \frac{1}{2}\)।<br/>৩. গুণোত্তর প্রগতির সমষ্টি: \(\sum_{r=0}^n R^r = \frac{R^{n+1} - 1}{R - 1}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(a = \min\{(x+1)^2 + 2\} = 2\) এবং \(b = \frac{1}{2}\)।<br/>সুতরাং:
+\[\sum_{r=0}^n a^r b^{n-r} = \sum_{r=0}^n 2^r \left(\frac{1}{2}\right)^{n-r} = \frac{1}{2^n} \sum_{r=0}^n 4^r = \frac{1}{2^n} \cdot \frac{4^{n+1} - 1}{4 - 1} = \frac{4^{n+1} - 1}{3 \cdot 2^n}।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 0\) ও \(n = 1\)-এর জন্য মান যাচাই করে পাই উত্তর সঠিক। অতএব, নির্ণেয় মান হল \(\frac{4^{n+1} - 1}{3 \cdot 2^n}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^{n+1}-1}{3 \cdot 2^n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^{n+1}+1}{3 \cdot 2^n}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4^{n+1}-1}{3 \cdot 2^n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}(2^n-1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_MCQ_Q61 - Inequality between a^(1/n) - b^(1/n) and (a - b)^(1/n)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a &gt; b &gt; 0\) and \(I(n) = a^{1/n} - b^{1/n}\), \(J(n) = (a - b)^{1/n}\) for all \(n \ge 2\). Then</p><hr/><p>মনে কর \(a &gt; b &gt; 0\) এবং সকল \(n \ge 2\)-এর জন্য \(I(n) = a^{1/n} - b^{1/n}\), \(J(n) = (a - b)^{1/n}\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(a &gt; b &gt; 0\) and \(n \ge 2\), with \(I(n) = a^{1/n} - b^{1/n}\) and \(J(n) = (a - b)^{1/n}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x = \frac{b}{a}\). Since \(a &gt; b &gt; 0\), we have \(0 &lt; x &lt; 1\), and \(a^{1/n} &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any \(t \in (0, 1)\) and \(0 &lt; \frac{1}{n} &lt; 1\) (since \(n \ge 2\)), we have \(t^{1/n} &gt; t\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing both \(I(n)\) and \(J(n)\) by \(a^{1/n} &gt; 0\):
+\[\frac{I(n)}{a^{1/n}} = 1 - x^{1/n}, \quad \frac{J(n)}{a^{1/n}} = (1 - x)^{1/n}.\]
+Since \(0 &lt; x &lt; 1\) and \(0 &lt; 1 - x &lt; 1\), for \(n \ge 2\):
+\[x^{1/n} &gt; x \quad \text{and} \quad (1 - x)^{1/n} &gt; 1 - x.\]
+Adding these two strict inequalities:
+\[x^{1/n} + (1 - x)^{1/n} &gt; x + (1 - x) = 1 \implies 1 - x^{1/n} &lt; (1 - x)^{1/n}.\]
+Multiplying by \(a^{1/n} &gt; 0\) gives:
+\[I(n) &lt; J(n).\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(a = 16, b = 9, n = 2\): \(I(2) = 4 - 3 = 1\) and \(J(2) = \sqrt{7} \approx 2.646\), so \(I(2) &lt; J(2)\). Thus, \(I(n) &lt; J(n)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>প্রদত্ত \(a &gt; b &gt; 0\) এবং \(n \ge 2\)-এর জন্য \(I(n) = a^{1/n} - b^{1/n}\) ও \(J(n) = (a - b)^{1/n}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(x = \frac{b}{a}\), যেখানে \(0 &lt; x &lt; 1\) এবং \(a^{1/n} &gt; 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো \(t \in (0, 1)\) এবং \(n \ge 2\)-এর জন্য \(t^{1/n} &gt; t\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(I(n)\) ও \(J(n)\)-কে \(a^{1/n}\) দিয়ে ভাগ করে পাই:
+\[\frac{I(n)}{a^{1/n}} = 1 - x^{1/n}, \quad \frac{J(n)}{a^{1/n}} = (1 - x)^{1/n}।\]
+যেহেতু \(x^{1/n} &gt; x\) এবং \((1 - x)^{1/n} &gt; 1 - x\), তাই যোগ করে পাই:
+\[x^{1/n} + (1 - x)^{1/n} &gt; 1 \implies 1 - x^{1/n} &lt; (1 - x)^{1/n} \implies I(n) &lt; J(n)।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(I(n) &lt; J(n)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I(n) &lt; J(n)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(n) &gt; J(n)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(n) = J(n)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(n) + J(n) = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:inequalities</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_MCQ_Q62 - Angle between unit vectors from vector triple product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\hat{\alpha}, \hat{\beta}, \hat{\gamma}\) be three unit vectors such that \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma}) = \frac{1}{2}(\hat{\beta} + \hat{\gamma})\) where \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma}) = (\hat{\alpha} \cdot \hat{\gamma})\hat{\beta} - (\hat{\alpha} \cdot \hat{\beta})\hat{\gamma}\). If \(\hat{\beta}\) is not parallel to \(\hat{\gamma}\), then the angle between \(\hat{\alpha}\) and \(\hat{\beta}\) is</p><hr/><p>\(\hat{\alpha}, \hat{\beta}, \hat{\gamma}\) তিনটি একক ভেক্টর এমন যে \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma}) = \frac{1}{2}(\hat{\beta} + \hat{\gamma})\), যেখানে \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma}) = (\hat{\alpha} \cdot \hat{\gamma})\hat{\beta} - (\hat{\alpha} \cdot \hat{\beta})\hat{\gamma}\)। যদি \(\hat{\beta}, \hat{\gamma}\)-এর সমান্তরাল না হয়, তবে \(\hat{\alpha}\) ও \(\hat{\beta}\)-এর মধ্যেকার কোণ হ'ল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\hat{\alpha}, \hat{\beta}, \hat{\gamma}\) are unit vectors (\(|\hat{\alpha}| = |\hat{\beta}| = |\hat{\gamma}| = 1\)), \(\hat{\beta}\) is not parallel to \(\hat{\gamma}\), and:
+\[(\hat{\alpha} \cdot \hat{\gamma})\hat{\beta} - (\hat{\alpha} \cdot \hat{\beta})\hat{\gamma} = \frac{1}{2}\hat{\beta} + \frac{1}{2}\hat{\gamma}.\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta \in [0, \pi]\) be the angle between \(\hat{\alpha}\) and \(\hat{\beta}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Since \(\hat{\beta}\) and \(\hat{\gamma}\) are non-parallel, they are linearly independent, so \(c_1\hat{\beta} + c_2\hat{\gamma} = d_1\hat{\beta} + d_2\hat{\gamma} \implies c_1 = d_1\) and \(c_2 = d_2\).<br/>2. Dot product of unit vectors: \(\hat{\alpha} \cdot \hat{\beta} = |\hat{\alpha}||\hat{\beta}|\cos\theta = \cos\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the coefficients of \(\hat{\beta}\) and \(\hat{\gamma}\) on both sides:
+\[\hat{\alpha} \cdot \hat{\gamma} = \frac{1}{2}, \quad -\hat{\alpha} \cdot \hat{\beta} = \frac{1}{2} \implies \hat{\alpha} \cdot \hat{\beta} = -\frac{1}{2}.\]
+Using \(\hat{\alpha} \cdot \hat{\beta} = \cos\theta\):
+\[\cos\theta = -\frac{1}{2} \implies \theta = \frac{2\pi}{3}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\theta \in [0, \pi]\) and \(\cos\left(\frac{2\pi}{3}\right) = -\frac{1}{2}\), the angle between \(\hat{\alpha}\) and \(\hat{\beta}\) is \(\frac{2\pi}{3}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(\hat{\alpha}, \hat{\beta}, \hat{\gamma}\) তিনটি একক ভেক্টর, \(\hat{\beta}\) ও \(\hat{\gamma}\) সমান্তরাল নয়, এবং:
+\[(\hat{\alpha} \cdot \hat{\gamma})\hat{\beta} - (\hat{\alpha} \cdot \hat{\beta})\hat{\gamma} = \frac{1}{2}\hat{\beta} + \frac{1}{2}\hat{\gamma}।\]</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(\hat{\alpha}\) ও \(\hat{\beta}\)-এর মধ্যবর্তী কোণ \(\theta \in [0, \pi]\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\hat{\beta}\) ও \(\hat{\gamma}\) অ-সমান্তরাল হওয়ায় রৈখিকভাবে স্বাধীন, তাই উভয় পক্ষের সহগ সমান করা যায়।<br/>২. \(\hat{\alpha} \cdot \hat{\beta} = \cos\theta\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\hat{\gamma}\)-এর সহগ সমান করে পাই:
+\[-\hat{\alpha} \cdot \hat{\beta} = \frac{1}{2} \implies \hat{\alpha} \cdot \hat{\beta} = -\frac{1}{2}।\]
+অর্থাৎ \(\cos\theta = -\frac{1}{2} \implies \theta = \frac{2\pi}{3}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(\hat{\alpha}\) ও \(\hat{\beta}\)-এর মধ্যবর্তী কোণ হল \(\frac{2\pi}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2\pi}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_MCQ_Q63 - Coplanarity of four points in 3D</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The position vectors of the points \(A, B, C\) and \(D\) are \(3\hat{i} - 2\hat{j} - \hat{k}\), \(2\hat{i} - 3\hat{j} + 2\hat{k}\), \(5\hat{i} - \hat{j} + 2\hat{k}\) and \(4\hat{i} - \hat{j} + \lambda\hat{k}\) respectively. If the points \(A, B, C\) and \(D\) lie on a plane, the value of \(\lambda\) is</p><hr/><p>\(A, B, C\) ও \(D\) বিন্দুচতুষ্টয়ের অবস্থান ভেক্টর হল যথাক্রমে \(3\hat{i} - 2\hat{j} - \hat{k}\), \(2\hat{i} - 3\hat{j} + 2\hat{k}\), \(5\hat{i} - \hat{j} + 2\hat{k}\), \(4\hat{i} - \hat{j} + \lambda\hat{k}\)। যদি বিন্দুচতুষ্টয় একই তলে থাকে, তবে \(\lambda\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Position vectors of \(A, B, C, D\) are \((3, -2, -1)\), \((2, -3, 2)\), \((5, -1, 2)\), and \((4, -1, \lambda)\) respectively, and the four points are coplanar.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Three vectors \(\overrightarrow{AB}, \overrightarrow{AC}, \overrightarrow{AD}\) drawn from a common point \(A\) are coplanar if and only if their scalar triple product is zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\left[\overrightarrow{AB}\ \overrightarrow{AC}\ \overrightarrow{AD}\right] = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the three vectors:
+\[\overrightarrow{AB} = (2 - 3, -3 - (-2), 2 - (-1)) = (-1, -1, 3),\]
+\[\overrightarrow{AC} = (5 - 3, -1 - (-2), 2 - (-1)) = (2, 1, 3),\]
+\[\overrightarrow{AD} = (4 - 3, -1 - (-2), \lambda - (-1)) = (1, 1, \lambda + 1).\]
+Setting the determinant to zero:
+\[\begin{vmatrix} -1 &amp; -1 &amp; 3 \\ 2 &amp; 1 &amp; 3 \\ 1 &amp; 1 &amp; \lambda + 1 \end{vmatrix} = 0.\]
+Applying \(R_3 \to R_3 + R_1\):
+\[\begin{vmatrix} -1 &amp; -1 &amp; 3 \\ 2 &amp; 1 &amp; 3 \\ 0 &amp; 0 &amp; \lambda + 4 \end{vmatrix} = 0.\]
+Expanding along the third row:
+\[(\lambda + 4)\begin{vmatrix} -1 &amp; -1 \\ 2 &amp; 1 \end{vmatrix} = (\lambda + 4)(-1 + 2) = \lambda + 4 = 0 \implies \lambda = -4.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(\lambda = -4\), \(\overrightarrow{AD} = (1, 1, -3) = -\overrightarrow{AB}\), so \(D\) clearly lies on the plane containing \(A, B, C\). Thus, \(\lambda = -4\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(A, B, C, D\) বিন্দুগুলির অবস্থান ভেক্টর যথাক্রমে \((3, -2, -1)\), \((2, -3, 2)\), \((5, -1, 2)\) এবং \((4, -1, \lambda)\) এবং বিন্দুগুলি একতলীয়।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\overrightarrow{AB}, \overrightarrow{AC}, \overrightarrow{AD}\) ভেক্টর তিনটি একতলীয় হলে তাদের স্কেলার ত্রিগুণফল শূন্য হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\left[\overrightarrow{AB}\ \overrightarrow{AC}\ \overrightarrow{AD}\right] = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\overrightarrow{AB} = (-1, -1, 3)\), \(\overrightarrow{AC} = (2, 1, 3)\), \(\overrightarrow{AD} = (1, 1, \lambda + 1)\)।<br/>নির্ণায়ক শূন্য করে পাই:
+\[\begin{vmatrix} -1 &amp; -1 &amp; 3 \\ 2 &amp; 1 &amp; 3 \\ 1 &amp; 1 &amp; \lambda + 1 \end{vmatrix} = 0।\]
+\(R_3 \to R_3 + R_1\) প্রয়োগ করে বিস্তার করলে পাই:
+\[(\lambda + 4)(-1 + 2) = 0 \implies \lambda = -4।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(\lambda\)-এর মান হল \(-4\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_MCQ_Q64 - Limiting position of particle moving in geometric steps</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle starts at the origin and moves \(1\) unit horizontally to the right and reaches \(P_1\), then it moves \(\frac{1}{2}\) unit vertically up and reaches \(P_2\), then it moves \(\frac{1}{4}\) unit horizontally to right and reaches \(P_3\), then it moves \(\frac{1}{8}\) unit vertically down and reaches \(P_4\), then it moves \(\frac{1}{16}\) unit horizontally to right and reaches \(P_5\) and so on. Let \(P_n = (x_n, y_n)\) and \(\lim_{n \to \infty} x_n = \alpha\) and \(\lim_{n \to \infty} y_n = \beta\). Then \((\alpha, \beta)\) is</p><hr/><p>একটি বস্তুকণা মূলবিন্দু থেকে যাত্রা শুরু করে অনুভূমিক ভাবে ডানদিকে \(1\) একক দূরত্ব গিয়ে \(P_1\)-এ পৌঁছয়। তারপর উল্লম্বভাবে উপর দিকে \(\frac{1}{2}\) একক গিয়ে \(P_2\)-তে পৌঁছয়। অতঃপর আবার অনুভূমিক ভাবে ডানদিকে \(\frac{1}{4}\) একক দূরত্ব গিয়ে \(P_3\)-তে পৌঁছয়। তারপর আবার উল্লম্বভাবে নীচের দিকে \(\frac{1}{8}\) একক গিয়ে \(P_4\)-এ পৌঁছয়। তারপর অনুভূমিক ভাবে ডানদিকে \(\frac{1}{16}\) একক দূরত্ব গিয়ে \(P_5\)-এ পৌঁছয় এবং এই মতো চলতেই থাকে। যদি \(P_n = (x_n, y_n)\) হয় এবং \(\lim_{n \to \infty} x_n = \alpha\) ও \(\lim_{n \to \infty} y_n = \beta\) হয় তবে \((\alpha, \beta)\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Starting at \((0, 0)\), the particle alternates between moving horizontally right (distances \(1, \frac{1}{4}, \frac{1}{16}, \dots\)) and vertically up/down (displacements \(+\frac{1}{2}, -\frac{1}{8}, +\frac{1}{32}, \dots\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rightward and upward displacements are positive; downward displacements are negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of an infinite geometric series with first term \(a\) and common ratio \(r\) (\(|r| &lt; 1\)):
+\[S_\infty = \frac{a}{1 - r}.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The limiting \(x\)-coordinate \(\alpha\) is the sum of all horizontal displacements:
+\[\alpha = 1 + \frac{1}{4} + \frac{1}{16} + \dots = \frac{1}{1 - \frac{1}{4}} = \frac{4}{3}.\]
+The limiting \(y\)-coordinate \(\beta\) is the sum of all vertical displacements:
+\[\beta = \frac{1}{2} - \frac{1}{8} + \frac{1}{32} - \dots = \frac{\frac{1}{2}}{1 - \left(-\frac{1}{4}\right)} = \frac{\frac{1}{2}}{\frac{5}{4}} = \frac{2}{5}.\]
+Hence, \((\alpha, \beta) = \left(\frac{4}{3}, \frac{2}{5}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both series converge since \(|r| = \frac{1}{4} &lt; 1\). Therefore, \((\alpha, \beta) = \left(\frac{4}{3}, \frac{2}{5}\right)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\((0, 0)\) থেকে যাত্রা শুরু করে কণাটি পর্যায়ক্রমে ডানদিকে (\(1, \frac{1}{4}, \frac{1}{16}, \dots\)) এবং উপরে/নীচে (\(+\frac{1}{2}, -\frac{1}{8}, +\frac{1}{32}, \dots\)) সরণ ঘটায়।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ডানদিক ও উপরদিক ধনাত্মক এবং নীচের দিক ঋণাত্মক ধরা হয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অসীম গুণোত্তর শ্রেণীর সমষ্টি: \(S_\infty = \frac{a}{1 - r}\) (\(|r| &lt; 1\))।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\[\alpha = 1 + \frac{1}{4} + \frac{1}{16} + \dots = \frac{1}{1 - \frac{1}{4}} = \frac{4}{3},\]
+\[\beta = \frac{1}{2} - \frac{1}{8} + \frac{1}{32} - \dots = \frac{1/2}{1 - (-1/4)} = \frac{2}{5}।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \((\alpha, \beta) = \left(\frac{4}{3}, \frac{2}{5}\right)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2, 3)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{4}{3}, \frac{2}{5}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{2}{5}, 1\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{4}{3}, 3\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_MCQ_Q65 - Minimum value of |z| + |z - 1|</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any non-zero complex number \(z\), the minimum value of \(|z| + |z - 1|\) is</p><hr/><p>\(z\) যেকোন একটি অশূন্য জটিল রাশি। \(|z| + |z - 1|\)-এর সর্বনিম্ন মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z \in \mathbb{C} \setminus \{0\}\) is any non-zero complex number, and we want the minimum value of \(|z| + |z - 1|\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Geometrically, \(|z| + |z - 1|\) represents the sum of distances from \(z\) to \(0\) and to \(1\) in the Argand plane.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Triangle inequality for complex numbers: \(|u| + |v| \ge |u + v|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the triangle inequality with \(u = z\) and \(v = 1 - z\):
+\[|z| + |z - 1| = |z| + |1 - z| \ge |z + (1 - z)| = |1| = 1.\]
+Equality is achieved whenever \(z\) lies on the line segment joining \(0\) and \(1\), for instance at \(z = \frac{1}{2} \neq 0\), where \(\left|\frac{1}{2}\right| + \left|\frac{1}{2} - 1\right| = \frac{1}{2} + \frac{1}{2} = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the minimum value of \(|z| + |z - 1|\) for \(z \neq 0\) is \(1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(z\) একটি অশূন্য জটিল রাশি এবং \(|z| + |z - 1|\)-এর সর্বনিম্ন মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>জ্যামিতিকভাবে \(|z| + |z - 1|\) হল আর্গ্যান্ড তলে \(z\) বিন্দু থেকে \(0\) এবং \(1\) বিন্দুদ্বয়ের দূরত্বের সমষ্টি।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>জটিল রাশির ত্রিভুজ অসমতা: \(|u| + |v| \ge |u + v|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ত্রিভুজ অসমতা প্রয়োগ করে পাই:
+\[|z| + |z - 1| = |z| + |1 - z| \ge |z + (1 - z)| = |1| = 1।\]
+\(z = \frac{1}{2} \neq 0\) বিন্দুতে \(\left|\frac{1}{2}\right| + \left|\frac{1}{2} - 1\right| = 1\) হয়।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(|z| + |z - 1|\)-এর সর্বনিম্ন মান হল \(1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_MCQ_Q66 - Eigenvalues of 3x3 matrix A</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 3 &amp; 0 &amp; 3 \\ 0 &amp; 3 &amp; 0 \\ 3 &amp; 0 &amp; 3 \end{pmatrix}\). Then the roots of the equation \(\det(A - \lambda I_3) = 0\) (where \(I_3\) is the identity matrix of order \(3\)) are</p><hr/><p>মনে কর \(A = \begin{pmatrix} 3 &amp; 0 &amp; 3 \\ 0 &amp; 3 &amp; 0 \\ 3 &amp; 0 &amp; 3 \end{pmatrix}\) তাহলে সমীকরণ \(\det(A - \lambda I_3) = 0\) (\(I_3\) হল \(3\) ক্রমের একসম ম্যাট্রিক্স)-এর বীজগুলি হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = \begin{pmatrix} 3 &amp; 0 &amp; 3 \\ 0 &amp; 3 &amp; 0 \\ 3 &amp; 0 &amp; 3 \end{pmatrix}\) and we need the roots of \(\det(A - \lambda I_3) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(I_3\) is the \(3 \times 3\) identity matrix.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Expand the characteristic determinant \(\det(A - \lambda I_3) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\[\det(A - \lambda I_3) = \begin{vmatrix} 3 - \lambda &amp; 0 &amp; 3 \\ 0 &amp; 3 - \lambda &amp; 0 \\ 3 &amp; 0 &amp; 3 - \lambda \end{vmatrix} = 0.\]
+Expanding along the second row:
+\[(3 - \lambda)\left[(3 - \lambda)^2 - 9\right] = 0\]
+\[(3 - \lambda)(\lambda^2 - 6\lambda) = 0 \implies \lambda(3 - \lambda)(\lambda - 6) = 0.\]
+Thus, the roots are \(\lambda = 0, 3, 6\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The sum of the roots is \(0 + 3 + 6 = 9 = \operatorname{tr}(A)\), and the product is \(0 = \det(A)\). Therefore, the roots are \(0, 3, 6\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(A = \begin{pmatrix} 3 &amp; 0 &amp; 3 \\ 0 &amp; 3 &amp; 0 \\ 3 &amp; 0 &amp; 3 \end{pmatrix}\) এবং \(\det(A - \lambda I_3) = 0\) সমীকরণের বীজগুলি নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(I_3\) হল \(3 \times 3\) একসম ম্যাট্রিক্স।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>চারিত্রিক নির্ণায়ক \(\det(A - \lambda I_3) = 0\) বিস্তার করে \(\lambda\)-এর মান নির্ণয় করা হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>দ্বিতীয় সারি বরাবর বিস্তার করে পাই:
+\[(3 - \lambda)\left[(3 - \lambda)^2 - 9\right] = 0 \implies \lambda(3 - \lambda)(\lambda - 6) = 0।\]
+সুতরাং বীজগুলি হল \(0, 3, 6\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, সমীকরণটির বীজগুলি হল \(0, 3, 6\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3, 0, 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0, 3, 6\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1, 0, -6\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3, 3, 6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_MCQ_Q67 - Equation of line AC forming isosceles triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Straight lines \(x - y = 7\) and \(x + 4y = 2\) intersect at \(B\). Points \(A\) and \(C\) are so chosen on these two lines such that \(AB = AC\). The equation of line \(AC\) passing through \((2, -7)\) is</p><hr/><p>\(x - y = 7\) ও \(x + 4y = 2\) সরলরেখাদ্বয় \(B\) বিন্দুতে পরস্পরকে ছেদ করে। ঐ দুই রেখার উপর \(A\) ও \(C\) বিন্দু দুটি এমন ভাবে নেওয়া হল যে \(AB = AC\) হয়। \((2, -7)\) বিন্দুগামী \(AC\) রেখার সমীকরণ হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Lines \(L_1: x - y = 7\) and \(L_2: x + 4y = 2\) intersect at \(B\). Points \(A\) on \(L_1\) and \(C\) on \(L_2\) satisfy \(AB = AC\), and line \(AC\) passes through \((2, -7)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(m\) be the slope of line \(AC\). For \(A, B, C\) to form a non-degenerate triangle with \(AB = AC\), \(AC\) cannot be parallel to \(L_1\) or \(L_2\), and the angles opposite to \(AB\) and \(AC\) are equal: \(\angle ACB = \angle ABC\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Angle \(\theta\) between two lines with slopes \(m_1, m_2\): \(\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|\).<br/>2. Point-slope form: \(y - y_1 = m(x - x_1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The slopes of \(L_1\) and \(L_2\) are \(m_1 = 1\) and \(m_2 = -\frac{1}{4}\).<br/>The tangent of the angle \(B\) between \(L_1\) and \(L_2\) is:
+\[\tan B = \left|\frac{1 - \left(-\frac{1}{4}\right)}{1 + (1)\left(-\frac{1}{4}\right)}\right| = \frac{5/4}{3/4} = \frac{5}{3}.\]
+Since \(AB = AC\), we have \(\angle C = \angle B\), so the angle between \(AC\) (slope \(m\)) and \(L_2\) (slope \(-\frac{1}{4}\)) also has tangent \(\frac{5}{3}\):
+\[\left|\frac{m - \left(-\frac{1}{4}\right)}{1 + m\left(-\frac{1}{4}\right)}\right| = \frac{5}{3} \implies \frac{4m + 1}{4 - m} = \pm \frac{5}{3}.\]
+- Taking the \(+\) sign: \(3(4m + 1) = 5(4 - m) \implies 17m = 17 \implies m = 1\). This is parallel to \(L_1\) and does not intersect \(L_1\) at a finite point \(A\), so it is rejected.<br/>- Taking the \(-\) sign: \(3(4m + 1) = -5(4 - m) \implies 12m + 3 = -20 + 5m \implies 7m = -23 \implies m = -\frac{23}{7}\).<br/>Using \((2, -7)\) with \(m = -\frac{23}{7}\):
+\[y + 7 = -\frac{23}{7}(x - 2) \implies 7y + 49 = -23x + 46 \implies 23x + 7y + 3 = 0.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \((2, -7)\), \(23(2) + 7(-7) + 3 = 46 - 49 + 3 = 0\). Thus, the equation of line \(AC\) is \(23x + 7y + 3 = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(L_1: x - y = 7\) এবং \(L_2: x + 4y = 2\) সরলরেখা দুটি \(B\) বিন্দুতে ছেদ করে। \(A \in L_1\) এবং \(C \in L_2\) এমন যে \(AB = AC\), এবং \(AC\) রেখা \((2, -7)\) বিন্দুগামী।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(AC\)-এর প্রবণতা \(m\)। যেহেতু \(AB = AC\), তাই \(\angle C = \angle B\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>দুটি সরলরেখার মধ্যবর্তী কোণের ট্যানজেন্ট: \(\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(m_1 = 1\) এবং \(m_2 = -\frac{1}{4}\)। সুতরাং:
+\[\tan B = \left|\frac{1 + \frac{1}{4}}{1 - \frac{1}{4}}\right| = \frac{5}{3}।\]
+\(\angle C = \angle B\) হওয়ায়:
+\[\left|\frac{m + \frac{1}{4}}{1 - \frac{m}{4}}\right| = \frac{5}{3} \implies \frac{4m + 1}{4 - m} = \pm \frac{5}{3}।\]
+ধনাত্মক চিহ্ন নিলে \(m = 1\) হয় যা \(L_1\)-এর সমান্তরাল (বর্জনীয়)। ঋণাত্মক চিহ্ন নিলে \(7m = -23 \implies m = -\frac{23}{7}\)।<br/>\((2, -7)\) বিন্দুগামী ও \(m = -\frac{23}{7}\) প্রবণতা বিশিষ্ট রেখার সমীকরণ:
+\[y + 7 = -\frac{23}{7}(x - 2) \implies 23x + 7y + 3 = 0।\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(AC\) রেখার সমীকরণ হল \(23x + 7y + 3 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x - y - 9 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(23x + 7y + 3 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2x - y - 11 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(7x - 6y - 56 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_MCQ_Q68 - Tangents to hyperbola 5x^2 - y^2 = 5 from (2, 8)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Equation of a tangent to the hyperbola \(5x^2 - y^2 = 5\) and which passes through an external point \((2, 8)\) is</p><hr/><p>\(5x^2 - y^2 = 5\) পরাবৃত্তের একটি স্পর্শক বহিঃস্থ বিন্দু \((2, 8)\) দিয়ে যায়। ঐ স্পর্শকের সমীকরণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The hyperbola is \(5x^2 - y^2 = 5\) and the tangent passes through \((2, 8)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the hyperbola in standard form \(\frac{x^2}{1} - \frac{y^2}{5} = 1\), so \(a^2 = 1\) and \(b^2 = 5\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equation of a tangent of slope \(m\) to \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\):
+\[y = mx \pm \sqrt{a^2 m^2 - b^2}.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here the tangent is \(y = mx \pm \sqrt{m^2 - 5}\). Since it passes through \((2, 8)\):
+\[8 = 2m \pm \sqrt{m^2 - 5} \implies 8 - 2m = \pm \sqrt{m^2 - 5}.\]
+Squaring both sides:
+\[(8 - 2m)^2 = m^2 - 5 \implies 64 - 32m + 4m^2 = m^2 - 5 \implies 3m^2 - 32m + 69 = 0.\]
+Factoring:
+\[(m - 3)(3m - 23) = 0 \implies m = 3 \quad \text{or} \quad m = \frac{23}{3}.\]
+1. For \(m = 3\): \(8 - 2(3) = 2 &gt; 0\), so we take the \(+\) sign:
+\[y = 3x + \sqrt{9 - 5} = 3x + 2 \implies 3x - y + 2 = 0.\]
+2. For \(m = \frac{23}{3}\): \(8 - 2\left(\frac{23}{3}\right) = -\frac{22}{3} &lt; 0\), so we take the \(-\) sign:
+\[y = \frac{23}{3}x - \sqrt{\frac{529}{9} - 5} = \frac{23}{3}x - \frac{22}{3} \implies 23x - 3y - 22 = 0.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(3x - y + 2 = 0\) and \(23x - 3y - 22 = 0\) pass through \((2, 8)\) and satisfy \(c^2 = a^2 m^2 - b^2\). Therefore, both \(3x - y + 2 = 0\) and \(23x - 3y - 22 = 0\) are correct.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>পরাবৃত্তটি হল \(5x^2 - y^2 = 5\) এবং স্পর্শকটি \((2, 8)\) বিন্দুগামী।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরাবৃত্তের আদর্শ আকার \(\frac{x^2}{1} - \frac{y^2}{5} = 1\), অর্থাৎ \(a^2 = 1\) এবং \(b^2 = 5\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(m\) প্রবণতা বিশিষ্ট স্পর্শকের সমীকরণ: \(y = mx \pm \sqrt{a^2 m^2 - b^2}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>স্পর্শকটি \((2, 8)\) বিন্দু দিয়ে যাওয়ায়:
+\[8 - 2m = \pm \sqrt{m^2 - 5} \implies 3m^2 - 32m + 69 = 0 \implies m = 3, \frac{23}{3}।\]
+১. \(m = 3\) হলে \(y = 3x + 2 \implies 3x - y + 2 = 0\)।<br/>২. \(m = \frac{23}{3}\) হলে \(y = \frac{23}{3}x - \frac{22}{3} \implies 23x - 3y - 22 = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, স্পর্শক দুটির সমীকরণ হল \(3x - y + 2 = 0\) এবং \(23x - 3y - 22 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(3x - y + 2 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3x + y - 14 = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(23x - 3y - 22 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3x - 23y + 178 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_MCQ_Q69 - Rolle's theorem applications to differential equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) and \(g\) be differentiable on the interval \(I\) and let \(a, b \in I, a &lt; b\). Then</p><hr/><p>মনে কর \(f\) ও \(g\) অন্তরাল \(I\)-তে অন্তরকলনযোগ্য এবং \(a, b \in I, a &lt; b\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By Rolle's Theorem, if a function \(h\) is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(h(a) = h(b)\), then there exists at least one \(c \in (a, b)\) such that \(h'(c) = 0\).</p>
+<p><strong>Step 2: Evaluation of the First Condition</strong><br/>Suppose \(f(a) = 0 = f(b)\). Define the auxiliary function:
+\[h(x) = f(x)e^{g(x)}.\]
+Since \(f\) and \(g\) are differentiable on \([a, b]\), \(h\) is continuous on \([a, b]\) and differentiable on \((a, b)\), with \(h(a) = 0\) and \(h(b) = 0\). By Rolle's Theorem, there exists \(c \in (a, b)\) such that:
+\[h'(c) = e^{g(c)}\left(f'(c) + f(c)g'(c)\right) = 0.\]
+Since \(e^{g(c)} &gt; 0\), we get \(f'(c) + f(c)g'(c) = 0\). Thus, \(f'(x) + f(x)g'(x) = 0\) is always solvable in \((a, b)\).</p>
+<p><strong>Step 3: Evaluation of the Second Condition</strong><br/>Suppose \(g(a) = 0 = g(b)\), and let \(k \in \mathbb{R}\). Define:
+\[u(x) = g(x)e^{kx}.\]
+Then \(u(a) = 0 = u(b)\), and \(u\) satisfies the hypotheses of Rolle's Theorem on \([a, b]\). Hence there exists \(c \in (a, b)\) such that:
+\[u'(c) = e^{kc}\left(g'(c) + k g(c)\right) = 0 \implies g'(c) + k g(c) = 0.\]
+Thus, \(g'(x) + k g(x) = 0\) is also always solvable in \((a, b)\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Both the statements asserting solvability in \((a, b)\) are true.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>রোলের উপপাদ্য (Rolle's Theorem) অনুযায়ী, \(h\) যদি \([a, b]\)-এ সন্তত, \((a, b)\)-এ অন্তরকলনযোগ্য এবং \(h(a) = h(b)\) হয়, তবে অন্তত একটি \(c \in (a, b)\) থাকবে যেখানে \(h'(c) = 0\)।</p>
+<p><strong>ধাপ ২: প্রথম শর্তের মূল্যায়ন</strong><br/>যদি \(f(a) = 0 = f(b)\) হয়, তবে \(h(x) = f(x)e^{g(x)}\) ধরি। এখানে \(h(a) = h(b) = 0\)। রোলের উপপাদ্য অনুযায়ী \(c \in (a, b)\)-এ \(h'(c) = e^{g(c)}(f'(c) + f(c)g'(c)) = 0 \implies f'(c) + f(c)g'(c) = 0\)। সুতরাং সমীকরণটি \((a, b)\)-তে সর্বদা সমাধানযোগ্য।</p>
+<p><strong>ধাপ ৩: দ্বিতীয় শর্তের মূল্যায়ন</strong><br/>যদি \(g(a) = 0 = g(b)\) হয়, তবে \(u(x) = g(x)e^{kx}\) ধরলে \(u(a) = u(b) = 0\)। রোলের উপপাদ্য অনুযায়ী \(c \in (a, b)\)-এ \(g'(c) + k g(c) = 0\) হবে। সুতরাং এই সমীকরণটিও \((a, b)\)-তে সর্বদা সমাধানযোগ্য।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, সমাধানযোগ্যতা নির্দেশকারী উভয় বিবৃতিই সত্য।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(f(a) = 0 = f(b)\), the equation \(f'(x) + f(x)g'(x) = 0\) is solvable in \((a, b)\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(f(a) = 0 = f(b)\), the equation \(f'(x) + f(x)g'(x) = 0\) may not be solvable in \((a, b)\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(g(a) = 0 = g(b)\), the equation \(g'(x) + kg(x) = 0\) is solvable in \((a, b), k \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(g(a) = 0 = g(b)\), the equation \(g'(x) + kg(x) = 0\) may not be solvable in \((a, b), k \in \mathbb{R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_MCQ_Q70 - Intermediate value theorem on [-2, 2]</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f(x) = \frac{x^3}{4} - \sin\pi x + 3\)</p><hr/><p>\(f(x) = \frac{x^3}{4} - \sin\pi x + 3\) -অপেক্ষকটি বিবেচনা কর।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x^3}{4} - \sin\pi x + 3\) on the closed interval \([-2, 2]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\frac{x^3}{4}\), \(\sin\pi x\), and \(3\) are continuous everywhere, \(f(x)\) is continuous on \([-2, 2]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Intermediate Value Theorem (IVT): A continuous function on \([a, b]\) attains every value between \(f(a)\) and \(f(b)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(f(x)\) at the endpoints \(x = -2\) and \(x = 2\):
+\[f(-2) = \frac{(-2)^3}{4} - \sin(-2\pi) + 3 = -2 - 0 + 3 = 1,\]
+\[f(2) = \frac{2^3}{4} - \sin(2\pi) + 3 = 2 - 0 + 3 = 5.\]
+By the Intermediate Value Theorem, \(f(x)\) attains every value \(p \in [1, 5]\) on \([-2, 2]\).<br/>Since \(1 &lt; 2\frac{1}{3} &lt; 5\) and \(1 &lt; 3\frac{1}{4} &lt; 5\), \(f(x)\) takes on both \(2\frac{1}{3}\) and \(3\frac{1}{4}\) in \([-2, 2]\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(f(x)\) attains \(2\frac{1}{3}\) and \(3\frac{1}{4}\) in \([-2, 2]\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\([-2, 2]\) বদ্ধ অন্তরালে \(f(x) = \frac{x^3}{4} - \sin\pi x + 3\) দেওয়া আছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(f(x)\) অপেক্ষকটি \([-2, 2]\) অন্তরালে সন্তত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অন্তর্বর্তী মান উপপাদ্য (IVT): সন্তত অপেক্ষক \([a, b]\)-তে \(f(a)\) ও \(f(b)\)-এর মধ্যবর্তী প্রতিটি মান পরিগ্রহ করে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রান্তবিন্দুতে মান:
+\[f(-2) = -2 - 0 + 3 = 1, \quad f(2) = 2 - 0 + 3 = 5।\]
+অতএব, \([-2, 2]\)-তে \(f(x)\), \(1\) ও \(5\)-এর মধ্যবর্তী প্রতিটি মান (যেমন \(2\frac{1}{3}\) এবং \(3\frac{1}{4}\)) পরিগ্রহ করে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সুতরাং, \(f(x)\) অন্তরাল \([-2, 2]\)-তে \(2\frac{1}{3}\) এবং \(3\frac{1}{4}\) উভয় মানই পরিগ্রহ করে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) does not attain value within the interval \([-2, 2]\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) takes on the value \(2\frac{1}{3}\) in the interval \([-2, 2]\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) takes on the value \(3\frac{1}{4}\) in the interval \([-2, 2]\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) takes no value \(p\), \(1 &lt; p &lt; 5\) in the interval \([-2, 2]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_MCQ_Q71 - Reduction formula for integral of x^n arctan(x)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I_n = \int_0^1 x^n \tan^{-1} x \, dx\). If \(a_n I_{n+2} + b_n I_n = c_n\) for all \(n \ge 1\), then</p><hr/><p>মনে কর \(I_n = \int_0^1 x^n \tan^{-1} x \, dx\)। যদি সকল \(n \ge 1\) এর জন্য \(a_n I_{n+2} + b_n I_n = c_n\) হয়, তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I_n = \int_0^1 x^n \tan^{-1} x \, dx\) and \(a_n I_{n+2} + b_n I_n = c_n\) for all \(n \ge 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n \ge 1\) is an integer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Integration by parts: \(\int u\,v\,dx = u\int v\,dx - \int \left(\frac{du}{dx}\int v\,dx\right)dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating \(I_n\) by parts with \(u = \tan^{-1} x\) and \(dv = x^n\,dx\):
+\[I_n = \left[\frac{x^{n+1}}{n + 1}\tan^{-1} x\right]_0^1 - \frac{1}{n + 1}\int_0^1 \frac{x^{n+1}}{1 + x^2}\,dx = \frac{\pi}{4(n + 1)} - \frac{1}{n + 1}\int_0^1 \frac{x^{n+1}}{1 + x^2}\,dx.\]
+Multiplying by \((n + 1)\):
+\[(n + 1)I_n = \frac{\pi}{4} - \int_0^1 \frac{x^{n+1}}{1 + x^2}\,dx.\]
+Replacing \(n\) by \(n + 2\):
+\[(n + 3)I_{n+2} = \frac{\pi}{4} - \int_0^1 \frac{x^{n+3}}{1 + x^2}\,dx.\]
+Adding these two equations gives:
+\[(n + 3)I_{n+2} + (n + 1)I_n = \frac{\pi}{2} - \int_0^1 \frac{x^{n+1}(1 + x^2)}{1 + x^2}\,dx = \frac{\pi}{2} - \int_0^1 x^{n+1}\,dx = \frac{\pi}{2} - \frac{1}{n + 2}.\]
+Comparing with \(a_n I_{n+2} + b_n I_n = c_n\), we have:
+\[a_n = n + 3, \quad b_n = n + 1, \quad c_n = \frac{\pi}{2} - \frac{1}{n + 2}.\]
+Checking the sequences for \(n = 1, 2, 3\):<br/>- \(a_1, a_2, a_3 = 4, 5, 6\), which are in Arithmetic Progression (A.P.).<br/>- \(b_1, b_2, b_3 = 2, 3, 4\), which are also in Arithmetic Progression (A.P.).<br/>- \(c_1, c_2, c_3 = \frac{\pi}{2} - \frac{1}{3}, \frac{\pi}{2} - \frac{1}{4}, \frac{\pi}{2} - \frac{1}{5}\), which are not in H.P.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(a_1, a_2, a_3\) are in A.P. and \(b_1, b_2, b_3\) are in A.P.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলী</strong><br/>\(I_n = \int_0^1 x^n \tan^{-1} x \, dx\) এবং সকল \(n \ge 1\)-এর জন্য \(a_n I_{n+2} + b_n I_n = c_n\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(n \ge 1\) একটি পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>আংশিক সমাকলনের সূত্র প্রয়োগ করা হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(u = \tan^{-1} x\) ও \(dv = x^n\,dx\) ধরে আংশিক সমাকলন করে পাই:
+\[(n + 1)I_n = \frac{\pi}{4} - \int_0^1 \frac{x^{n+1}}{1 + x^2}\,dx।\]
+একইভাবে \((n + 3)I_{n+2} = \frac{\pi}{4} - \int_0^1 \frac{x^{n+3}}{1 + x^2}\,dx\)।<br/>যোগ করে পাই:
+\[(n + 3)I_{n+2} + (n + 1)I_n = \frac{\pi}{2} - \int_0^1 x^{n+1}\,dx = \frac{\pi}{2} - \frac{1}{n + 2}।\]
+অর্থাৎ \(a_n = n + 3\), \(b_n = n + 1\) এবং \(c_n = \frac{\pi}{2} - \frac{1}{n + 2}\)।<br/>সুতরাং \(a_1, a_2, a_3 = 4, 5, 6\) সমান্তর প্রগতিতে (A.P.) আছে এবং \(b_1, b_2, b_3 = 2, 3, 4\)-ও সমান্তর প্রগতিতে (A.P.) আছে।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>অতএব, \(b_1, b_2, b_3\) সমান্তর প্রগতিতে থাকবে এবং \(a_1, a_2, a_3\) সমান্তর প্রগতিতে থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a_1, a_2, a_3\) are in G.P</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(b_1, b_2, b_3\) are in A.P</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(c_1, c_2, c_3\) are in H.P</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a_1, a_2, a_3\) are in A.P</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

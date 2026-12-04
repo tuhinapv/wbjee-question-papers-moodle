@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "2023111523.pdf",
+  "source_sha256": "3c7d3ffbbcee58339b260432e08ac9e58544a7df33eb8c3f21b90a0eaf189422",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english",
+      "bengali"
+    ],
+    "standards": "wbjee",
+    "tags": "year:2014",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "d5873eb0391b4bd6ed0a32248ad53239590cb15a426ab05d6425eeabd6817496",
+    "category_path": "$module$/top/previous-year-question-bank/wbjee/2014/2023111523/english_bengali",
+    "grading_profile_markdown_sha256": "768fdd570db2ae84970e3bfe502a239aa3be97681a180681a80851702a8ee3ff"
+  },
+  "output_file": "2023111523_wbjee_english_bengali.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_20",
+    "pages_21_25",
+    "pages_26_28"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 8,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 12,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 11,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_16_20",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 20,
+      "response_file": "pages_16_20.response.txt",
+      "questions_file": "pages_16_20.xml",
+      "question_count": 15,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_21_25",
+      "status": "completed",
+      "page_start": 21,
+      "page_end": 25,
+      "response_file": "pages_21_25.response.txt",
+      "questions_file": "pages_21_25.xml",
+      "question_count": 13,
+      "error": null,
+      "attempt_count": 4
+    },
+    {
+      "id": "pages_26_28",
+      "status": "completed",
+      "page_start": 26,
+      "page_end": 28,
+      "response_file": "pages_26_28.response.txt",
+      "questions_file": "pages_26_28.xml",
+      "question_count": 1,
+      "error": null,
+      "attempt_count": 1
+    }
+  ],
+  "final_sha256": "a205dbc9e973794ed1685bb16be4707f7319249fd9fcb4235ad9c1da066fd58c"
+}

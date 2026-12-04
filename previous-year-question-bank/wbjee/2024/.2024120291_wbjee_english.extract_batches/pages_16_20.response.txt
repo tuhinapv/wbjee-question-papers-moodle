@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q43 - Progression from constant ratio of differences</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If for the series \(a_1, a_2, a_3, \dots\) etc. \(a_r - a_{r+1}\) bears a constant ratio with \(a_r \cdot a_{r+1}\), then \(a_1, a_2, a_3, \dots\) are in</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For the sequence \(a_1, a_2, a_3, \dots\), the difference \(a_r - a_{r+1}\) bears a constant ratio with the product \(a_r \cdot a_{r+1}\) for all \(r \ge 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a_r \neq 0\) for all \(r\), and let the constant ratio be \(k\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A sequence \(a_1, a_2, a_3, \dots\) is in Harmonic Progression (H.P.) if the reciprocals \(\frac{1}{a_1}, \frac{1}{a_2}, \frac{1}{a_3}, \dots\) form an Arithmetic Progression (A.P.), meaning \(\frac{1}{a_{r+1}} - \frac{1}{a_r}\) is constant.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the given condition:<br/>\[\frac{a_r - a_{r+1}}{a_r \cdot a_{r+1}} = k\]<br/>Splitting the fraction on the left-hand side:<br/>\[\frac{a_r}{a_r \cdot a_{r+1}} - \frac{a_{r+1}}{a_r \cdot a_{r+1}} = k \implies \frac{1}{a_{r+1}} - \frac{1}{a_r} = k\]<br/>Since the difference between consecutive reciprocals is the constant \(k\), the sequence \(\frac{1}{a_1}, \frac{1}{a_2}, \frac{1}{a_3}, \dots\) is an A.P.</p><p><strong>Step 5: Check and Final Answer</strong><br/>By definition, a sequence whose reciprocals are in A.P. is a Harmonic Progression. Therefore, \(a_1, a_2, a_3, \dots\) are in H.P.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>A.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>G.P.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>H.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Any other series</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>chapter:sequences-and-series</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q44 - Comparison of A.P. and G.P. terms</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given an A.P. and a G.P. with positive terms, with the first and second terms of the progressions being equal. If \(a_n\) and \(b_n\) be the \(n^{\text{th}}\) term of A.P. and G.P. respectively then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An A.P. (with \(n^{\text{th}}\) term \(a_n\)) and a G.P. (with \(n^{\text{th}}\) term \(b_n\)) both have positive terms, and \(a_1 = b_1\), \(a_2 = b_2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(a_1 = b_1 = a > 0\) and let the common ratio of the G.P. be \(r > 0\) (\(r \neq 1\) for non-constant progressions). Let \(d\) be the common difference of the A.P.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(a_n = a + (n - 1)d\) and \(b_n = a r^{n-1}\).<br/>2. Bernoulli's inequality: for \(h > -1\), \(h \neq 0\), and integer \(k \ge 2\), \((1 + h)^k > 1 + kh\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(a_2 = b_2\):<br/>\[a + d = ar \implies d = a(r - 1)\]<br/>Thus, for any \(n > 2\) (so \(n - 1 \ge 2\)):<br/>\[a_n = a + (n - 1)a(r - 1) = a\big[1 + (n - 1)(r - 1)\big]\]<br/>\[b_n = a r^{n-1} = a\big[1 + (r - 1)\big]^{n-1}\]<br/>Setting \(h = r - 1 > -1\) (\(h \neq 0\)) and \(k = n - 1 \ge 2\) in Bernoulli's inequality:<br/>\big(1 + (r - 1)\big)^{n-1} > 1 + (n - 1)(r - 1)\]<br/>Multiplying by \(a > 0\) gives \(b_n > a_n\), or \(a_n < b_n\) for all \(n > 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Take \(a = 1, r = 2\): the A.P. is \(1, 2, 3, 4, \dots\) and the G.P. is \(1, 2, 4, 8, \dots\). Clearly \(a_n < b_n\) for all \(n > 2\). Thus, \(a_n < b_n\) for all \(n > 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_n > b_n\) for all \(n > 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a_n < b_n\) for all \(n > 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_n = b_n\) for some \(n > 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_n = b_n\) for some odd \(n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>chapter:sequences-and-series</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q45 - Equilateral triangle with origin and quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(z_1\) and \(z_2\) be two roots of the equation \(z^2 + az + b = 0\), \(a^2 < 4b\), then the origin, \(z_1\) and \(z_2\) form an equilateral triangle if</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z_1\) and \(z_2\) are the roots of \(z^2 + az + b = 0\) with \(a^2 < 4b\), and the points \(0, z_1, z_2\) in the complex plane form an equilateral triangle.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The vertices of the equilateral triangle are \(z_1, z_2,\) and \(z_3 = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Three complex numbers \(z_1, z_2, z_3\) form an equilateral triangle if and only if \(z_1^2 + z_2^2 + z_3^2 = z_1 z_2 + z_2 z_3 + z_3 z_1\).<br/>2. By Vieta's formulas for \(z^2 + az + b = 0\), \(z_1 + z_2 = -a\) and \(z_1 z_2 = b\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(z_3 = 0\) into the equilateral triangle condition gives:<br/>\[z_1^2 + z_2^2 = z_1 z_2\]<br/>Rewrite \(z_1^2 + z_2^2\) as \((z_1 + z_2)^2 - 2z_1 z_2\):<br/>\[(z_1 + z_2)^2 - 2z_1 z_2 = z_1 z_2 \implies (z_1 + z_2)^2 = 3 z_1 z_2\]<br/>Substituting \(z_1 + z_2 = -a\) and \(z_1 z_2 = b\):<br/>\[(-a)^2 = 3b \implies a^2 = 3b\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = \sqrt{3}, b = 1\), \(a^2 = 3 < 4b = 4\), and the roots of \(z^2 + \sqrt{3}z + 1 = 0\) are \(e^{\pm i 5\pi/6}\), which have modulus \(1\) and angle \(\frac{\pi}{3}\) between them, forming an equilateral triangle with the origin. Thus, \(a^2 = 3b\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a^2 = 3b^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a^2 = 3b\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b^2 = 3a\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(b^2 = 3a^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q46 - Sine sum from complex root of polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\cos \theta + i \sin \theta, \theta \in \mathbb{R}\), is a root of the equation</p><p>\[a_0 x^n + a_1 x^{n-1} + \dots + a_{n-1} x + a_n = 0, \quad a_0, a_1, \dots, a_n \in \mathbb{R}, \quad a_0 \neq 0,\]</p><p>then the value of \(a_1 \sin \theta + a_2 \sin 2\theta + \dots + a_n \sin n\theta\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The complex number \(z = \cos\theta + i\sin\theta\) (\(\theta \in \mathbb{R}\)) is a root of \(a_0 x^n + a_1 x^{n-1} + \dots + a_n = 0\), where \(a_0, a_1, \dots, a_n \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using Euler's formula, \(z = e^{i\theta}\) and \(z^{-k} = e^{-ik\theta} = \cos k\theta - i\sin k\theta\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a complex equation \(A + iB = 0\) with \(A, B \in \mathbb{R}\), both the real part \(A = 0\) and the imaginary part \(B = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = e^{i\theta}\) into the polynomial equation:<br/>\[a_0 e^{in\theta} + a_1 e^{i(n-1)\theta} + \dots + a_{n-1} e^{i\theta} + a_n = 0\]<br/>Multiply both sides by \(e^{-in\theta}\):<br/>\[a_0 + a_1 e^{-i\theta} + a_2 e^{-2i\theta} + \dots + a_n e^{-in\theta} = 0\]<br/>Since \(e^{-ik\theta} = \cos k\theta - i\sin k\theta\) and all coefficients \(a_k\) are real, taking the imaginary part of both sides gives:<br/>\[-a_1 \sin\theta - a_2 \sin 2\theta - \dots - a_n \sin n\theta = 0\]<br/>Multiplying by \(-1\):<br/>\[a_1 \sin\theta + a_2 \sin 2\theta + \dots + a_n \sin n\theta = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(x^2 - 2\cos\theta \, x + 1 = 0\), \(a_0 = 1, a_1 = -2\cos\theta, a_2 = 1\). Then \(a_1\sin\theta + a_2\sin 2\theta = -2\cos\theta\sin\theta + \sin 2\theta = 0\). Thus, the value is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n + 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q47 - Solving logarithmic equation for x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((x^2 \log_x 27) \cdot \log_9 x = x + 4\) then the value of \(x\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the logarithmic equation \((x^2 \log_x 27) \cdot \log_9 x = x + 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\log_x 27\) and \(\log_9 x\) to be defined, the base and argument \(x\) must satisfy \(x > 0\) and \(x \neq 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Change of base formula: \(\log_b a = \frac{\ln a}{\ln b}\), and \(\log_b(a^k) = k \log_b a\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the product of logarithms:<br/>\[(\log_x 27)(\log_9 x) = \frac{\ln 27}{\ln x} \cdot \frac{\ln x}{\ln 9} = \frac{\ln(3^3)}{\ln(3^2)} = \frac{3\ln 3}{2\ln 3} = \frac{3}{2}\]<br/>Substitute this into the given equation:<br/>\[\frac{3}{2} x^2 = x + 4 \implies 3x^2 - 2x - 8 = 0\]<br/>Factor the quadratic:<br/>\[(3x + 4)(x - 2) = 0 \implies x = 2 \text{ or } x = -\frac{4}{3}\]<br/>Since \(x > 0\) is required, \(x = -\frac{4}{3}\) is rejected, leaving \(x = 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(x = 2\): \(4 \log_2 27 \cdot \log_9 2 = 4 \cdot \frac{3}{2} = 6\), and \(x + 4 = 2 + 4 = 6\). Thus, the value of \(x\) is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{4}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{4}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:logarithms</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q48 - Real roots of product of two quadratics</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(P(x) = ax^2 + bx + c\) and \(Q(x) = -ax^2 + dx + c\) where \(ac \neq 0\), then \(P(x) \cdot Q(x) = 0\) has (\(a, b, c, d\) are real)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The roots of \(P(x) \cdot Q(x) = 0\) are the union of the roots of \(P(x) = 0\) and \(Q(x) = 0\). A quadratic equation with real coefficients has real roots if and only if its discriminant \(\Delta \ge 0\).</p><p><strong>Step 2: Evaluation</strong><br/>Let \(\Delta_1\) and \(\Delta_2\) be the discriminants of \(P(x) = 0\) and \(Q(x) = 0\), respectively:<br/>\[\Delta_1 = b^2 - 4ac, \quad \Delta_2 = d^2 - 4(-a)c = d^2 + 4ac\]</p><p><strong>Step 3: Application</strong><br/>Adding the two discriminants gives:<br/>\[\Delta_1 + \Delta_2 = b^2 + d^2 \ge 0\]<br/>Since \(ac \neq 0\), \(\Delta_1\) and \(\Delta_2\) cannot both be zero simultaneously (as \(\Delta_1 = \Delta_2 = 0 \implies b = d = 0 \implies 4ac = 0\), a contradiction). Because their sum is non-negative, at least one of \(\Delta_1\) or \(\Delta_2\) must be strictly positive, guaranteeing at least two distinct real roots. (Depending on the values of \(b\) and \(d\), both could be positive, giving up to four real roots.)</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(P(x) \cdot Q(x) = 0\) has at least two real roots.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\) real roots</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>at least two real roots</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\) real roots</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no real root</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q49 - Number of quadratic equations with zero root</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(N\) be the number of quadratic equations with coefficients from \(\{0, 1, 2, \dots, 9\}\) such that \(0\) is a solution of each equation. Then the value of \(N\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We want the number \(N\) of quadratic equations \(ax^2 + bx + c = 0\) with \(a, b, c \in \{0, 1, 2, \dots, 9\}\) such that \(x = 0\) is a solution.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the equation to be quadratic, the leading coefficient must be non-zero (\(a \neq 0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(x = 0\) is a root of \(ax^2 + bx + c = 0\), then \(c = 0\). The fundamental principle of counting gives the total number of valid tuples \((a, b, c)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = 0\) into \(ax^2 + bx + c = 0\) gives \(c = 0\), so there is \(1\) choice for \(c\).<br/>Since \(a \neq 0\) and \(a \in \{0, 1, \dots, 9\}\), there are \(9\) choices for \(a\) (namely \(1, 2, \dots, 9\)).<br/>For \(b\), any element of \(\{0, 1, \dots, 9\}\) is valid, giving \(10\) choices.<br/>Thus, the total number of such quadratic equations is:<br/>\[N = 9 \times 10 \times 1 = 90\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each distinct pair \((a, b) \in \{1, \dots, 9\} \times \{0, \dots, 9\}\) gives a unique quadratic equation \(ax^2 + bx = 0\) with \(0\) as a root, totaling \(90\). Thus, \(N = 90\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^9\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3^9\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(90\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(81\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT1_Q50 - Rational roots of quadratic with odd coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a, b, c\) are distinct odd natural numbers, then the number of rational roots of the equation \(ax^2 + bx + c = 0\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>If a rational number \(x = \frac{p}{q}\) (in lowest terms, so \(\gcd(p, q) = 1\)) is a root of \(ax^2 + bx + c = 0\), then \(ap^2 + bpq + cq^2 = 0\). Parity (even/odd) analysis modulo \(2\) can test whether such integers \(p, q\) can exist.</p><p><strong>Step 2: Evaluation</strong><br/>Since \(a, b, c\) are odd integers, \(a \equiv 1 \pmod 2\), \(b \equiv 1 \pmod 2\), and \(c \equiv 1 \pmod 2\).<br/>Therefore, \(ap^2 + bpq + cq^2 = 0\) implies:<br/>\[p^2 + pq + q^2 \equiv 0 \pmod 2\]</p><p><strong>Step 3: Application</strong><br/>Since \(\gcd(p, q) = 1\), \(p\) and \(q\) cannot both be even. Checking the remaining three parity cases:<br/>- If \(p\) is odd and \(q\) is odd: \(p^2 + pq + q^2 \equiv 1 + 1 + 1 = 3 \equiv 1 \pmod 2\).<br/>- If \(p\) is even and \(q\) is odd: \(p^2 + pq + q^2 \equiv 0 + 0 + 1 \equiv 1 \pmod 2\).<br/>- If \(p\) is odd and \(q\) is even: \(p^2 + pq + q^2 \equiv 1 + 0 + 0 \equiv 1 \pmod 2\).<br/>In every possible case, \(ap^2 + bpq + cq^2\) is odd and therefore cannot equal \(0\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Hence, \(ax^2 + bx + c = 0\) has no rational roots; the number of rational roots must be \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>must be \(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>must be \(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>must be \(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>cannot be determined from the given data</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q51 - Properties of irrational difference relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For the real numbers \(x\) &amp; \(y\), we write \(x\ p\ y\) iff \(x - y + \sqrt{2}\) is an irrational number. Then relation \(p\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(p\) on \(\mathbb{R}\) is reflexive if \(x\ p\ x\) for all \(x \in \mathbb{R}\), symmetric if \(x\ p\ y \implies y\ p\ x\), and transitive if \(x\ p\ y\) and \(y\ p\ z \implies x\ p\ z\).</p><p><strong>Step 2: Evaluation</strong><br/>Check reflexivity: for any \(x \in \mathbb{R}\), \(x - x + \sqrt{2} = \sqrt{2}\), which is always irrational. Hence \(x\ p\ x\) holds for every \(x \in \mathbb{R}\), so \(p\) is reflexive.</p><p><strong>Step 3: Application</strong><br/>- <em>Symmetry:</em> Let \(x = \sqrt{2}\) and \(y = 1\). Then \(x - y + \sqrt{2} = 2\sqrt{2} - 1\) is irrational, so \(\sqrt{2}\ p\ 1\). However, \(y - x + \sqrt{2} = 1 - \sqrt{2} + \sqrt{2} = 1\) is rational, so \(1\ p\ \sqrt{2}\) does not hold. Thus \(p\) is not symmetric.<br/>- <em>Transitivity:</em> Let \(x = \sqrt{2}\), \(y = 1\), and \(z = 2\sqrt{2}\). Then \(x - y + \sqrt{2} = 2\sqrt{2} - 1\) (irrational, so \(x\ p\ y\)) and \(y - z + \sqrt{2} = 1 - \sqrt{2}\) (irrational, so \(y\ p\ z\)), but \(x - z + \sqrt{2} = 0\) (rational, so \(x\ p\ z\) fails). Thus \(p\) is not transitive.</p><p><strong>Step 4: Final Conclusion</strong><br/>Since \(p\) is reflexive but neither symmetric nor transitive, \(p\) is reflexive (and not an equivalence relation).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>reflexive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>symmetric</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>transitive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q52 - Involutory property of anti-diagonal matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{bmatrix} 0 & 0 & -1 \\ 0 & -1 & 0 \\ -1 & 0 & 0 \end{bmatrix}\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) matrix \(A = \begin{bmatrix} 0 & 0 & -1 \\ 0 & -1 & 0 \\ -1 & 0 & 0 \end{bmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(I\) denote the \(3 \times 3\) identity matrix \(\begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A matrix \(A\) is involutory if \(A^2 = I\), skew-symmetric if \(A^T = -A\), and invertible if \(\det(A) \neq 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(A^2\):<br/>\[A^2 = \begin{bmatrix} 0 & 0 & -1 \\ 0 & -1 & 0 \\ -1 & 0 & 0 \end{bmatrix} \begin{bmatrix} 0 & 0 & -1 \\ 0 & -1 & 0 \\ -1 & 0 & 0 \end{bmatrix} = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix} = I\]<br/>Also note that \(A\) has non-zero entries (not a null matrix), \(A^T = A \neq -A\) (symmetric, not skew-symmetric), and \(\det(A) = -(-1) \cdot (-1) \cdot (-1)\) wait: \(\det(A) = -1 \cdot (0 - 1) = -1 \neq 0\) (so \(A^{-1}\) exists and equals \(A\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(A^2 = I\), the correct relation is \(A^2 = I\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A\) is a null matrix</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A\) is skew symmetric matrix</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A^{-1}\) does not exist</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A^2 = I\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q53 - Highest power of 3 in 1000 factorial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(1000! = 3^n \times m\) where \(m\) is an integer not divisible by \(3\), then \(n =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(1000! = 3^n \times m\), where \(m\) is not divisible by \(3\), so \(n\) is the exponent of the prime \(3\) in the prime factorization of \(1000!\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\lfloor x \rfloor\) denotes the greatest integer less than or equal to \(x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Legendre's formula, the highest power of a prime \(p\) dividing \(N!\) is:<br/>\[v_p(N!) = \sum_{k=1}^{\infty} \left\lfloor \frac{N}{p^k} \right\rfloor\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying Legendre's formula for \(N = 1000\) and \(p = 3\) (noting \(3^6 = 729 \le 1000 < 3^7 = 2187\)):<br/>\[n = \left\lfloor \frac{1000}{3} \right\rfloor + \left\lfloor \frac{1000}{9} \right\rfloor + \left\lfloor \frac{1000}{27} \right\rfloor + \left\lfloor \frac{1000}{81} \right\rfloor + \left\lfloor \frac{1000}{243} \right\rfloor + \left\lfloor \frac{1000}{729} \right\rfloor\]<br/>\[n = 333 + 111 + 37 + 12 + 4 + 1 = 498\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Summing sequentially: \(333 + 111 = 444\); \(444 + 37 = 481\); \(481 + 12 = 493\); \(493 + 4 = 497\); \(497 + 1 = 498\). Thus, \(n = 498\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(498\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(298\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(398\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(98\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:number-theory</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q54 - Orthogonal circles passing through two points</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If two circles which pass through the points \((0, a)\) and \((0, -a)\) and touch the line \(y = mx + c\), cut orthogonally then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two circles pass through \((0, a)\) and \((0, -a)\), both touch the line \(y = mx + c\), and intersect each other orthogonally.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since both circles pass through \((0, a)\) and \((0, -a)\), their centers lie on the perpendicular bisector of the segment joining \((0, a)\) and \((0, -a)\), which is the \(x\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A circle with center \((-g, 0)\) passing through \((0, \pm a)\) has equation \(x^2 + y^2 + 2gx - a^2 = 0\) and radius \(r = \sqrt{g^2 + a^2}\).<br/>2. Two circles \(x^2 + y^2 + 2g_1 x + 2f_1 y + c_1 = 0\) and \(x^2 + y^2 + 2g_2 x + 2f_2 y + c_2 = 0\) cut orthogonally if \(2g_1 g_2 + 2f_1 f_2 = c_1 + c_2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the circle \(x^2 + y^2 + 2gx - a^2 = 0\) touches the line \(mx - y + c = 0\), the perpendicular distance from the center \((-g, 0)\) to the line equals the radius \(\sqrt{g^2 + a^2}\):<br/>\[\frac{|-mg + c|}{\sqrt{m^2 + 1}} = \sqrt{g^2 + a^2}\]<br/>Squaring both sides:<br/>\[(mg - c)^2 = (m^2 + 1)(g^2 + a^2)\]<br/>\[m^2 g^2 - 2mcg + c^2 = m^2 g^2 + m^2 a^2 + g^2 + a^2\]<br/>\[g^2 + 2mcg + a^2(1 + m^2) - c^2 = 0\]<br/>The two roots \(g_1, g_2\) of this quadratic correspond to the two circles. By Vieta's formulas:<br/>\[g_1 g_2 = a^2(1 + m^2) - c^2\]<br/>For the two circles to cut orthogonally (with \(f_1 = f_2 = 0\) and \(c_1 = c_2 = -a^2\)):<br/>\[2g_1 g_2 = -a^2 - a^2 \implies g_1 g_2 = -a^2\]<br/>Equating the two expressions for \(g_1 g_2\):<br/>\[a^2(1 + m^2) - c^2 = -a^2 \implies c^2 = a^2(2 + m^2)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(m = 0\) (horizontal tangent \(y = c\)), the two circles must have \(r = |c|\) and centers \((\pm a, 0)\) to be orthogonal, giving \(r = a\sqrt{2}\), so \(c^2 = 2a^2\), which matches \(c^2 = a^2(2 + 0)\). Thus, \(c^2 = a^2(2 + m^2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(c^2 = a^2(1 + m^2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(c^2 = a^2(2 + m^2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(c^2 = a^2(1 + 2m^2)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2c^2 = a^2(1 + m^2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q55 - Locus of midpoints of parallel chords of hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The locus of the midpoint of the system of parallel chords parallel to the line \(y = 2x\) to the hyperbola \(9x^2 - 4y^2 = 36\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the hyperbola \(9x^2 - 4y^2 = 36\) and a system of chords parallel to the line \(y = 2x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \((h, k)\) be the midpoint of a chord with slope \(m = 2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of a chord of \(9x^2 - 4y^2 = 36\) bisected at \((h, k)\) is given by \(T = S_1\):<br/>\[9hx - 4ky - 36 = 9h^2 - 4k^2 - 36\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Simplifying \(T = S_1\):<br/>\[9hx - 4ky = 9h^2 - 4k^2\]<br/>The slope of this chord is \(\frac{9h}{4k}\). Since the chord is parallel to \(y = 2x\), its slope equals \(2\):<br/>\[\frac{9h}{4k} = 2 \implies 9h = 8k \implies 9h - 8k = 0\]<br/>Replacing \((h, k)\) with \((x, y)\), the locus of the midpoints is:<br/>\[9x - 8y = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using the standard diameter formula \(y = \frac{b^2}{a^2 m} x\) for \(\frac{x^2}{4} - \frac{y^2}{9} = 1\) with \(a^2 = 4, b^2 = 9, m = 2\) gives \(y = \frac{9}{8}x\), or \(9x - 8y = 0\). Thus, the locus is \(9x - 8y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8x - 9y = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9x - 8y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8x + 9y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(9x - 4y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q56 - Angle between two space diagonals of a cube</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Angle between two diagonals of a cube will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the acute angle between two space diagonals of a cube.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Place a unit cube in the first octant with one vertex at the origin \((0, 0, 0)\) and edges along the coordinate axes of length \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The acute angle \(\theta\) between two lines with direction vectors \(\vec{d}_1\) and \(\vec{d}_2\) is given by \(\cos\theta = \frac{|\vec{d}_1 \cdot \vec{d}_2|}{\|\vec{d}_1\| \|\vec{d}_2\|}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Two space diagonals of the unit cube are:<br/>- From \((0, 0, 0)\) to \((1, 1, 1)\), giving direction vector \(\vec{d}_1 = \hat{i} + \hat{j} + \hat{k}\).<br/>- From \((1, 0, 0)\) to \((0, 1, 1)\), giving direction vector \(\vec{d}_2 = -\hat{i} + \hat{j} + \hat{k}\).<br/>Compute the dot product and magnitudes:<br/>\[\vec{d}_1 \cdot \vec{d}_2 = (1)(-1) + (1)(1) + (1)(1) = 1\]<br/>\[\|\vec{d}_1\| = \sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}, \quad \|\vec{d}_2\| = \sqrt{(-1)^2 + 1^2 + 1^2} = \sqrt{3}\]<br/>Therefore:<br/>\[\cos\theta = \frac{|1|}{\sqrt{3}\sqrt{3}} = \frac{1}{3} \implies \theta = \cos^{-1}\left(\frac{1}{3}\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>By symmetry, any pair of distinct space diagonals of a cube forms the same acute angle \(\cos^{-1}\left(\frac{1}{3}\right)\). Thus, the angle is \(\cos^{-1}\left(\frac{1}{3}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\cos^{-1}\left(\frac{1}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sin^{-1}\left(\frac{1}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2} - \cos^{-1}\left(\frac{1}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2} - \sin^{-1}\left(\frac{1}{3}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_CAT2_Q57 - Acute angles from trigonometric system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(A\) and \(B\) are acute angles such that \(\sin A = \sin^2 B\) and \(2 \cos^2 A = 3 \cos^2 B\), then \((A, B) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A, B \in \left(0, \frac{\pi}{2}\right)\) are acute angles satisfying \(\sin A = \sin^2 B\) and \(2\cos^2 A = 3\cos^2 B\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(A\) and \(B\) are acute, \(\sin A, \cos A, \sin B, \cos B\) are all strictly between \(0\) and \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Pythagorean identity: \(\sin^2\theta + \cos^2\theta = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\sin A = \sin^2 B\), we have \(\cos^2 B = 1 - \sin^2 B = 1 - \sin A\).<br/>Substitute \(\cos^2 A = 1 - \sin^2 A\) and \(\cos^2 B = 1 - \sin A\) into \(2\cos^2 A = 3\cos^2 B\):<br/>\[2(1 - \sin^2 A) = 3(1 - \sin A)\]<br/>\[2 - 2\sin^2 A = 3 - 3\sin A \implies 2\sin^2 A - 3\sin A + 1 = 0\]<br/>Factoring:<br/>\[(2\sin A - 1)(\sin A - 1) = 0\]<br/>Since \(A\) is acute, \(\sin A \neq 1\), so \(\sin A = \frac{1}{2}\), which gives \(A = \frac{\pi}{6}\).<br/>Now substitute \(\sin A = \frac{1}{2}\) into \(\sin^2 B = \sin A\):<br/>\[\sin^2 B = \frac{1}{2} \implies \sin B = \frac{1}{\sqrt{2}} \implies B = \frac{\pi}{4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(A = \frac{\pi}{6}, B = \frac{\pi}{4}\): \(\sin\frac{\pi}{6} = \frac{1}{2} = \sin^2\frac{\pi}{4}\) and \(2\cos^2\frac{\pi}{6} = 2\left(\frac{3}{4}\right) = \frac{3}{2} = 3\left(\frac{1}{2}\right) = 3\cos^2\frac{\pi}{4}\). Thus, \((A, B) = \left(\frac{\pi}{6}, \frac{\pi}{4}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{\pi}{6}, \frac{\pi}{4}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{\pi}{6}, \frac{\pi}{6}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{\pi}{4}, \frac{\pi}{6}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{\pi}{4}, \frac{\pi}{4}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

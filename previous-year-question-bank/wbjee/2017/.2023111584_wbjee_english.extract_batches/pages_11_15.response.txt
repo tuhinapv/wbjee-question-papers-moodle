@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q24 - Upper bound of a definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I = \int_{10}^{19} \frac{\sin x}{1 + x^8} \, dx\). Then,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the definite integral \(I = \int_{10}^{19} \frac{\sin x}{1 + x^8} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \([10, 19]\), \(x \ge 10 &gt; 0\), so \(1 + x^8 &gt; x^8 \ge 10^8\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Triangle inequality for integrals: \(\left|\int_a^b f(x) \, dx\right| \le \int_a^b |f(x)| \, dx\) for \(a &lt; b\).<br/>2. For all real \(x\), \(|\sin x| \le 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the absolute value of \(I\):<br/>\[|I| = \left|\int_{10}^{19} \frac{\sin x}{1 + x^8} \, dx\right| \le \int_{10}^{19} \frac{|\sin x|}{1 + x^8} \, dx\]<br/>Since \(|\sin x| \le 1\) and \(1 + x^8 &gt; x^8\), we have:<br/>\[|I| &lt; \int_{10}^{19} \frac{1}{x^8} \, dx = \left[-\frac{1}{7x^7}\right]_{10}^{19} = \frac{1}{7}\left(\frac{1}{10^7} - \frac{1}{19^7}\right) &lt; \frac{1}{7 \times 10^7}\]<br/>Even more simply, using \(\frac{1}{1 + x^8} &lt; \frac{1}{10^8}\) on \([10, 19]\):<br/>\[|I| &lt; \int_{10}^{19} \frac{1}{10^8} \, dx = \frac{19 - 10}{10^8} = \frac{9}{10^8} = 9 \times 10^{-8} &lt; 10^{-7}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{1}{7 \times 10^7} \approx 1.43 \times 10^{-8} &lt; 10^{-7}\), the tightest guaranteed upper bound among the given inequalities is \(|I| &lt; 10^{-7}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|I| &lt; 10^{-9}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(|I| &lt; 10^{-7}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|I| &lt; 10^{-5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(|I| &gt; 10^{-7}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q25 - Ratio of integrals of greatest integer and fractional parts</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I_1 = \int_0^n [x] \, dx\) and \(I_2 = \int_0^n \{x\} \, dx\), where \([x]\) and \(\{x\}\) are integral and fractional parts of \(x\) and \(n \in \mathbb{N} - \{1\}\). Then \(I_1 / I_2\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(I_1 = \int_0^n [x] \, dx\) and \(I_2 = \int_0^n \{x\} \, dx\), where \([x]\) is the greatest integer function, \(\{x\} = x - [x]\) is the fractional part of \(x\), and \(n \in \mathbb{N} - \{1\}\) (so \(n \ge 2\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On each unit interval \([k, k + 1)\) for an integer \(k\), \([x] = k\) and \(\{x\} = x - k\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sum of the first \(n - 1\) non-negative integers: \(\sum_{k=0}^{n-1} k = \frac{(n - 1)n}{2}\).<br/>2. Since \(\{x\}\) is periodic with period \(1\), \(\int_0^n \{x\} \, dx = n \int_0^1 x \, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate \(I_1\) by splitting \([0, n]\) into unit intervals:<br/>\[I_1 = \sum_{k=0}^{n-1} \int_k^{k+1} [x] \, dx = \sum_{k=0}^{n-1} \int_k^{k+1} k \, dx = \sum_{k=0}^{n-1} k = \frac{n(n - 1)}{2}\]<br/>Evaluate \(I_2\) using periodicity of \(\{x\}\) (or \(I_2 = \int_0^n (x - [x]) \, dx\)):<br/>\[I_2 = n \int_0^1 x \, dx = n \left[\frac{x^2}{2}\right]_0^1 = \frac{n}{2}\]<br/>Compute the ratio \(\frac{I_1}{I_2}\):<br/>\[\frac{I_1}{I_2} = \frac{\frac{n(n - 1)}{2}}{\frac{n}{2}} = n - 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\): \(I_1 = \int_0^1 0 \, dx + \int_1^2 1 \, dx = 1\), and \(I_2 = 2 \cdot \frac{1}{2} = 1\), so \(\frac{I_1}{I_2} = 1 = 2 - 1\). Therefore, \(\frac{I_1}{I_2} = n - 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{n - 1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(n - 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q26 - Limit of sum as a definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\lim_{n \to \infty} \left[\frac{n}{n^2 + 1^2} + \frac{n}{n^2 + 2^2} + \dots + \frac{1}{2n}\right]\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit of the sum \(S_n = \frac{n}{n^2 + 1^2} + \frac{n}{n^2 + 2^2} + \dots + \frac{1}{2n}\) as \(n \to \infty\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that the last term \(\frac{1}{2n}\) can be written as \(\frac{n}{2n^2} = \frac{n}{n^2 + n^2}\), so the sum has \(n\) terms indexed from \(r = 1\) to \(r = n\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the definition of a Riemann integral as the limit of a sum:<br/>\[\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^n f\left(\frac{r}{n}\right) = \int_0^1 f(x) \, dx\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the \(r\)-th term and factor out \(\frac{1}{n}\):<br/>\[S_n = \sum_{r=1}^n \frac{n}{n^2 + r^2} = \frac{1}{n} \sum_{r=1}^n \frac{1}{1 + \left(\frac{r}{n}\right)^2}\]<br/>Taking the limit as \(n \to \infty\) with \(f(x) = \frac{1}{1 + x^2}\):<br/>\[\lim_{n \to \infty} S_n = \int_0^1 \frac{1}{1 + x^2} \, dx\]<br/>Evaluating the definite integral:<br/>\[\int_0^1 \frac{1}{1 + x^2} \, dx = \left[\tan^{-1} x\right]_0^1 = \tan^{-1}(1) - \tan^{-1}(0) = \frac{\pi}{4} - 0 = \frac{\pi}{4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{1}{1 + x^2}\) decreases from \(1\) to \(\frac{1}{2}\) on \([0, 1]\), the integral must lie between \(0.5\) and \(1\); \(\frac{\pi}{4} \approx 0.785\) satisfies this bound. Thus, the value of the limit is \(\frac{\pi}{4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{n\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q27 - Lower bound of definite integral of exponential</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the integral \(\int_0^1 e^{x^2} \, dx\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We examine the value of the definite integral \(I = \int_0^1 e^{x^2} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \([0, 1]\), \(x^2 \ge 0\), and for all \(x \in (0, 1]\), \(x^2 &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(f(x) &gt; g(x)\) for all \(x \in (a, b]\) and both functions are continuous on \([a, b]\), then \(\int_a^b f(x) \, dx &gt; \int_a^b g(x) \, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(x^2 &gt; 0\) for all \(x \in (0, 1]\) and the exponential function \(e^t\) is strictly increasing:<br/>\[e^{x^2} &gt; e^0 = 1 \quad \text{for all } x \in (0, 1]\]<br/>Integrating both sides over \([0, 1]\):<br/>\[\int_0^1 e^{x^2} \, dx &gt; \int_0^1 1 \, dx = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand \(e^{x^2}\) is strictly greater than \(1\) everywhere on \((0, 1]\), the integral is strictly greater than \(1\). Therefore, the value of the integral is greater than \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is less than \(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is greater than \(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>is less than or equal to \(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>lies in the closed interval \([1, e]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q28 - Periodic definite integral of exponential fractional part</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\int_0^{100} e^{x - [x]} \, dx =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\int_0^{100} e^{x - [x]} \, dx\), where \([x]\) is the greatest integer less than or equal to \(x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The expression \(x - [x] = \{x\}\) is the fractional part of \(x\), which is periodic with period \(T = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For a periodic function \(f(x)\) with period \(T\) and a positive integer \(n\), \(\int_0^{nT} f(x) \, dx = n \int_0^T f(x) \, dx\).<br/>2. On \([0, 1)\), \([x] = 0\), so \(x - [x] = x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(e^{x - [x]}\) has period \(1\) and \(n = 100\):<br/>\[\int_0^{100} e^{x - [x]} \, dx = 100 \int_0^1 e^{x - [x]} \, dx = 100 \int_0^1 e^x \, dx\]<br/>Evaluating the integral:<br/>\[= 100 \left[e^x\right]_0^1 = 100(e^1 - e^0) = 100(e - 1)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(1 \le e^x \le e\) on \([0, 1)\), the integral over one period is \(e - 1 \approx 1.718\), and over \(100\) periods it is \(100(e - 1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{e^{100} - 1}{100}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{e^{100} - 1}{e - 1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(100(e - 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{e - 1}{100}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q29 - General solution of separable differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Solution of \((x + y)^2 \frac{dy}{dx} = a^2\) (\(a\) being a constant) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The first-order differential equation is \((x + y)^2 \frac{dy}{dx} = a^2\), where \(a\) is a constant.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(a \neq 0\) and introduce the substitution \(t = x + y\) to reduce the equation to variable-separable form.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Differentiating \(t = x + y\) with respect to \(x\) gives \(\frac{dt}{dx} = 1 + \frac{dy}{dx}\).<br/>2. Standard integral: \(\int \frac{dt}{a^2 + t^2} = \frac{1}{a} \tan^{-1}\left(\frac{t}{a}\right) + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x + y = t\) and \(\frac{dy}{dx} = \frac{dt}{dx} - 1\) into the differential equation:<br/>\[t^2 \left(\frac{dt}{dx} - 1\right) = a^2\]<br/>\[\frac{dt}{dx} - 1 = \frac{a^2}{t^2} \implies \frac{dt}{dx} = \frac{a^2 + t^2}{t^2}\]<br/>Separating variables:<br/>\[\frac{t^2}{a^2 + t^2} \, dt = dx\]<br/>Rewrite \(\frac{t^2}{a^2 + t^2} = 1 - \frac{a^2}{a^2 + t^2}\) and integrate both sides:<br/>\[\int \left(1 - \frac{a^2}{a^2 + t^2}\right) dt = \int dx\]<br/>\[t - a \tan^{-1}\left(\frac{t}{a}\right) = x - c\]<br/>where \(c\) is an arbitrary constant. Substituting back \(t = x + y\):<br/>\[x + y - a \tan^{-1}\left(\frac{x + y}{a}\right) = x - c\]<br/>\[y + c = a \tan^{-1}\left(\frac{x + y}{a}\right)\]<br/>\[\frac{x + y}{a} = \tan\left(\frac{y + c}{a}\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{x + y}{a} = \tan\left(\frac{y + c}{a}\right)\) implicitly with respect to \(x\) gives \(\frac{1}{a}(1 + y') = \sec^2\left(\frac{y + c}{a}\right)\frac{y'}{a} = \left(1 + \frac{(x+y)^2}{a^2}\right)\frac{y'}{a}\), which simplifies to \(1 = \frac{(x+y)^2}{a^2} y'\), or \((x+y)^2 \frac{dy}{dx} = a^2\). Thus, the solution is \(\frac{x + y}{a} = \tan\frac{y + c}{a}\), where \(c\) is an arbitrary constant.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{(x + y)}{a} = \tan \frac{y + c}{a}\), \(c\) is an arbitrary constant</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(xy = a \tan cx\), \(c\) is an arbitrary constant</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x}{a} = \tan \frac{y}{c}\), \(c\) is an arbitrary constant</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(xy = \tan(x + c)\), \(c\) is an arbitrary constant</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q30 - Integrating factor of linear differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The integrating factor of the first order differential equation \(x^2(x^2 - 1)\frac{dy}{dx} + x(x^2 + 1)y = x^2 - 1\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given first-order differential equation is \(x^2(x^2 - 1)\frac{dy}{dx} + x(x^2 + 1)y = x^2 - 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x \neq 0\) and \(x \neq \pm 1\) so that we can divide through by \(x^2(x^2 - 1)\) to put the equation in standard linear form.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{I.F.} = e^{\int P(x) \, dx}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Divide both sides by \(x^2(x^2 - 1)\):<br/>\[\frac{dy}{dx} + \frac{x^2 + 1}{x(x^2 - 1)} y = \frac{1}{x^2}\]<br/>Here \(P(x) = \frac{x^2 + 1}{x(x^2 - 1)}\). Rewrite \(P(x)\) by noting that \(x^2 + 1 = 2x^2 - (x^2 - 1)\):<br/>\[P(x) = \frac{2x^2 - (x^2 - 1)}{x(x^2 - 1)} = \frac{2x}{x^2 - 1} - \frac{1}{x}\]<br/>Integrate \(P(x)\) with respect to \(x\):<br/>\[\int P(x) \, dx = \int \left(\frac{2x}{x^2 - 1} - \frac{1}{x}\right) dx = \ln|x^2 - 1| - \ln|x| = \ln\left|\frac{x^2 - 1}{x}\right| = \ln\left|x - \frac{1}{x}\right|\]<br/>Therefore, the integrating factor is:<br/>\[\text{I.F.} = e^{\int P(x) \, dx} = x - \frac{1}{x}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Multiplying \(\frac{dy}{dx} + \frac{x^2 + 1}{x(x^2 - 1)} y = \frac{1}{x^2}\) by \(\left(x - \frac{1}{x}\right)\) gives \(\frac{d}{dx}\left[\left(x - \frac{1}{x}\right)y\right] = \frac{1}{x} - \frac{1}{x^3}\), confirming that \(x - \frac{1}{x}\) is the integrating factor.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e^x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x - \frac{1}{x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x + \frac{1}{x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{x^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q31 - Common ratio of positive geometric progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a G.P. series consisting of positive terms, each term is equal to the sum of next two terms. Then the common ratio of this G.P. series is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A geometric progression (G.P.) consists of positive terms, and each term \(T_n\) equals the sum of the next two terms: \(T_n = T_{n+1} + T_{n+2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the first term be \(a &gt; 0\) and the common ratio be \(r\). Since all terms are positive, \(r &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The \(n\)-th term of a G.P. is \(T_n = ar^{n-1}\).<br/>2. Quadratic formula: for \(Ar^2 + Br + C = 0\), \(r = \frac{-B \pm \sqrt{B^2 - 4AC}}{2A}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using \(T_n = T_{n+1} + T_{n+2}\):<br/>\[ar^{n-1} = ar^n + ar^{n+1}\]<br/>Since \(a &gt; 0\) and \(r &gt; 0\), divide both sides by \(ar^{n-1}\):<br/>\[1 = r + r^2 \implies r^2 + r - 1 = 0\]<br/>Solving for \(r\) using the quadratic formula:<br/>\[r = \frac{-1 \pm \sqrt{1^2 - 4(1)(-1)}}{2(1)} = \frac{-1 \pm \sqrt{5}}{2}\]<br/>Since \(r &gt; 0\), we discard the negative root \(\frac{-1 - \sqrt{5}}{2}\) and retain:<br/>\[r = \frac{\sqrt{5} - 1}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check: \(\left(\frac{\sqrt{5} - 1}{2}\right)^2 + \frac{\sqrt{5} - 1}{2} = \frac{6 - 2\sqrt{5}}{4} + \frac{2\sqrt{5} - 2}{4} = \frac{4}{4} = 1\). Thus, the common ratio is \(\frac{\sqrt{5} - 1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sqrt{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{5} - 1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{5}}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{5} + 1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q32 - Logarithmic product equation solving for y</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((\log_5 x)(\log_x 3x)(\log_{3x} y) = \log_x x^3\), then \(y\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the logarithmic equation \((\log_5 x)(\log_x 3x)(\log_{3x} y) = \log_x x^3\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the logarithms and bases to be valid, \(x &gt; 0\), \(x \neq 1\), \(3x \neq 1\), and \(y &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Change-of-base formula: \(\log_a b = \frac{\log b}{\log a}\).<br/>2. Chain property of logarithms: \((\log_a b)(\log_b c) = \log_a c\).<br/>3. Power rule: \(\log_x x^3 = 3 \log_x x = 3\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the change-of-base formula to the left-hand side:<br/>\[(\log_5 x)(\log_x 3x)(\log_{3x} y) = \frac{\log x}{\log 5} \cdot \frac{\log 3x}{\log x} \cdot \frac{\log y}{\log 3x} = \frac{\log y}{\log 5} = \log_5 y\]<br/>On the right-hand side:<br/>\[\log_x x^3 = 3 \log_x x = 3\]<br/>Equating both sides:<br/>\[\log_5 y = 3 \implies y = 5^3 = 125\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value \(y = 125\) is positive and independent of \(x\). Therefore, \(y = 125\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(125\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(25\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5/3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(243\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:logarithms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q33 - Simplification of complex number power ratio</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The expression \(\frac{(1 + i)^n}{(1 - i)^{n - 2}}\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to simplify the complex expression \(\frac{(1 + i)^n}{(1 - i)^{n - 2}}\), where \(i = \sqrt{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use standard complex arithmetic with \(i^2 = -1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\frac{1 + i}{1 - i} = \frac{(1 + i)^2}{(1 - i)(1 + i)} = \frac{1 + 2i - 1}{1 + 1} = i\).<br/>2. \((1 + i)^2 = 1 + 2i + i^2 = 2i\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the given expression by splitting \((1 + i)^n = (1 + i)^{n-2} (1 + i)^2\):<br/>\[\frac{(1 + i)^n}{(1 - i)^{n - 2}} = \left(\frac{1 + i}{1 - i}\right)^{n - 2} (1 + i)^2\]<br/>Substitute \(\frac{1 + i}{1 - i} = i\) and \((1 + i)^2 = 2i\):<br/>\[= i^{n - 2} \cdot (2i) = 2i^{n - 1}\]<br/>Since \(i^2 = -1\), we can write \(i^{n - 1} = \frac{i^{n + 1}}{i^2} = -i^{n + 1}\), which gives:<br/>\[2i^{n - 1} = -2i^{n + 1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Test with \(n = 2\): \(\frac{(1 + i)^2}{(1 - i)^0} = 2i\), while \(-2i^{2+1} = -2i^3 = -2(-i) = 2i\). Both match. Thus, the expression equals \(-2i^{n + 1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-i^{n+1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(i^{n-1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-2i^{n+1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q34 - Locus of complex number for purely imaginary ratio</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z = x + iy\), where \(x\) and \(y\) are real. The points \((x, y)\) in the X-Y plane for which \(\frac{z + i}{z - i}\) is purely imaginary lie on</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z = x + iy\) with \(x, y \in \mathbb{R}\), and the complex number \(w = \frac{z + i}{z - i}\) is purely imaginary.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(w\) to be defined, \(z \neq i\), i.e., \((x, y) \neq (0, 1)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A complex number \(w = u + iv\) is purely imaginary if its real part \(\operatorname{Re}(w) = 0\) (and \(v \neq 0\), or equivalently \(w + \overline{w} = 0\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(z = x + iy\) into \(\frac{z + i}{z - i}\):<br/>\[w = \frac{x + i(y + 1)}{x + i(y - 1)}\]<br/>Multiply numerator and denominator by the conjugate \(x - i(y - 1)\):<br/>\[w = \frac{\big[x + i(y + 1)\big]\big[x - i(y - 1)\big]}{x^2 + (y - 1)^2}\]<br/>\[w = \frac{\big(x^2 + (y + 1)(y - 1)\big) + i\big(x(y + 1) - x(y - 1)\big)}{x^2 + (y - 1)^2}\]<br/>\[w = \frac{(x^2 + y^2 - 1) + i(2x)}{x^2 + (y - 1)^2}\]<br/>Since \(w\) is purely imaginary, its real part must be zero:<br/>\[\frac{x^2 + y^2 - 1}{x^2 + (y - 1)^2} = 0 \implies x^2 + y^2 - 1 = 0 \implies x^2 + y^2 = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The equation \(x^2 + y^2 = 1\) (excluding \((0, 1)\) and \((0, -1)\) where \(w = 0\) or undefined) represents a circle centred at the origin with radius \(1\). Therefore, the points \((x, y)\) lie on a circle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q35 - Nature of roots of quadratic with odd integers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(p, q\) are odd integers, then the roots of the equation \(2px^2 + (2p + q)x + q = 0\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The quadratic equation is \(2px^2 + (2p + q)x + q = 0\), where \(p\) and \(q\) are odd integers (hence \(p \neq 0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(p\) and \(q\) are integers, all coefficients of the quadratic equation are integers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a quadratic equation \(Ax^2 + Bx + C = 0\) with rational coefficients, the discriminant is \(D = B^2 - 4AC\), and the roots are \(x = \frac{-B \pm \sqrt{D}}{2A}\). If \(D\) is the square of a rational number, the roots are rational.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the discriminant \(D\):<br/>\[D = (2p + q)^2 - 4(2p)(q)\]<br/>\[D = 4p^2 + 4pq + q^2 - 8pq = 4p^2 - 4pq + q^2 = (2p - q)^2\]<br/>Since \(p\) and \(q\) are integers, \(2p - q\) is an integer. Moreover, since \(2p\) is even and \(q\) is odd, \(2p - q \neq 0\), so \(D &gt; 0\).<br/>Finding the roots explicitly:<br/>\[x = \frac{-(2p + q) \pm (2p - q)}{4p}\]<br/>Taking the positive sign: \(x = \frac{-2q}{4p} = -\frac{q}{2p}\).<br/>Taking the negative sign: \(x = \frac{-4p}{4p} = -1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(-\frac{q}{2p}\) (since \(p, q \in \mathbb{Z}\), \(p \neq 0\)) and \(-1\) are rational numbers, and they are distinct. Thus, the roots of the equation are rational.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>rational</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>irrational</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>non-real</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>equal</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_CAT1_MCQ_Q36 - Number of words formed from consonants and vowels</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Out of 7 consonants and 4 vowels, words are formed each having 3 consonants and 2 vowels. The number of such words that can be formed is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(7\) distinct consonants and \(4\) distinct vowels. Each word must contain \(3\) consonants and \(2\) vowels (a total of \(5\) letters).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As is standard in such combinatorics problems, all \(7\) consonants and \(4\) vowels are distinct, and any arrangement of the \(5\) selected letters counts as a word.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Number of ways to choose \(r\) items from \(n\) distinct items: \(\binom{n}{r} = \frac{n!}{r!(n - r)!}\).<br/>2. Number of ways to arrange \(k\) distinct items in a row: \(k!\).<br/>3. Fundamental counting principle (multiplication rule).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Number of ways to select \(3\) consonants out of \(7\):<br/>\[\binom{7}{3} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35\]<br/>Number of ways to select \(2\) vowels out of \(4\):<br/>\[\binom{4}{2} = \frac{4 \times 3}{2 \times 1} = 6\]<br/>Number of ways to arrange the \(3 + 2 = 5\) selected letters:<br/>\[5! = 5 \times 4 \times 3 \times 2 \times 1 = 120\]<br/>Total number of words:<br/>\[35 \times 6 \times 120 = 210 \times 120 = 25200\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(210 \times 100 = 21000\) and \(210 \times 20 = 4200\), giving \(21000 + 4200 = 25200\). Hence, \(25200\) such words can be formed.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>210</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>25200</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>2520</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>302400</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

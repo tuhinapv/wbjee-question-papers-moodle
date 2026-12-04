@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_Q58 - Number of intersections of x squared minus 1 and cos x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The graphs of the polynomial \(x^2 - 1\) and \(\cos x\) intersect</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We want to find the number of intersection points of the curves \(y = x^2 - 1\) and \(y = \cos x\), which is the number of real roots of \(h(x) = x^2 - 1 - \cos x = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that \(h(-x) = (-x)^2 - 1 - \cos(-x) = x^2 - 1 - \cos x = h(x)\), so \(h(x)\) is an even function. Thus, the number of positive roots equals the number of negative roots.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x \in \mathbb{R}\), \(\cos x \in [-1, 1]\). By the Intermediate Value Theorem and monotonicity, a continuous strictly increasing function has at most one root in an interval.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, check \(x = 0\): \(h(0) = 0^2 - 1 - \cos 0 = -2 &lt; 0\), so \(x = 0\) is not a root.<br/>Next, for \(x &gt; \sqrt{2}\): \(x^2 - 1 &gt; 1 \ge \cos x\), so \(h(x) &gt; 0\) and there are no roots for \(x &gt; \sqrt{2}\).<br/>Now consider the interval \((0, \sqrt{2}]\) (note \(\sqrt{2} &lt; \frac{\pi}{2}\)). On \((0, \sqrt{2}]\):<br/>\[h'(x) = 2x + \sin x &gt; 0\]<br/>because \(2x &gt; 0\) and \(\sin x &gt; 0\) on \((0, \pi)\). Thus, \(h(x)\) is strictly increasing on \([0, \sqrt{2}]\).<br/>Since \(h(0) = -2 &lt; 0\) and \(h(\sqrt{2}) = 1 - \cos\sqrt{2} &gt; 0\), \(h(x)\) has a unique root in \((0, \sqrt{2})\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>By even symmetry, \(h(x)\) also has a unique root in \((-\sqrt{2}, 0)\). Therefore, the two graphs intersect at exactly two points.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>at exactly two points</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at exactly \(3\) points</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at least \(4\) but at finitely many points</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>at infinitely many points</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_Q59 - Rate of change of ordinate along hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A point is in motion along a hyperbola \(y = \frac{10}{x}\) so that its abscissa \(x\) increases uniformly at a rate of \(1\) unit per second. Then, the rate of change of its ordinate, when the point passes through \((5, 2)\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The point moves along the curve \(y = \frac{10}{x}\). The rate of change of abscissa is \(\frac{dx}{dt} = 1\text{ unit/s}\), and we evaluate \(\frac{dy}{dt}\) at \((x, y) = (5, 2)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A positive rate of change indicates an increase, while a negative rate of change indicates a decrease.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating \(y = 10x^{-1}\) with respect to time \(t\) using the Chain Rule:<br/>\[\frac{dy}{dt} = -\frac{10}{x^2} \frac{dx}{dt}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = 5\) and \(\frac{dx}{dt} = 1\):<br/>\[\frac{dy}{dt} = -\frac{10}{5^2} \times 1 = -\frac{10}{25} = -\frac{2}{5}\text{ unit/s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The negative sign shows that the ordinate is decreasing. Thus, the ordinate decreases at the rate of \(\frac{2}{5}\) unit per second.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>increases at the rate of \(\frac{1}{2}\) unit per second</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>decreases at the rate of \(\frac{1}{2}\) unit per second</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>decreases at the rate of \(\frac{2}{5}\) unit per second</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>increases at the rate of \(\frac{2}{5}\) unit per second</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_Q60 - Geometric sum from minimum and limit values</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a = \min\{x^2 + 2x + 3 : x \in \mathbb{R}\}\) and \(b = \lim_{\theta \to 0} \frac{1 - \cos \theta}{\theta^2}\). Then \(\sum_{r=0}^n a^r b^{n-r}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a = \min\{x^2 + 2x + 3 : x \in \mathbb{R}\}\) and \(b = \lim_{\theta \to 0} \frac{1 - \cos\theta}{\theta^2}\). We need to evaluate \(S = \sum_{r=0}^n a^r b^{n-r}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Factor out \(b^n\) from the sum to express it as a finite geometric series.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Completing the square for a quadratic: \(x^2 + 2x + 3 = (x + 1)^2 + 2\).<br/>2. Standard trigonometric limit: \(\lim_{\theta \to 0} \frac{1 - \cos\theta}{\theta^2} = \frac{1}{2}\).<br/>3. Sum of a finite geometric series: \(\sum_{r=0}^n R^r = \frac{R^{n+1} - 1}{R - 1}\) for \(R \neq 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find \(a\): since \((x + 1)^2 \ge 0\) for all \(x \in \mathbb{R}\), the minimum value of \((x + 1)^2 + 2\) is \(a = 2\) (attained at \(x = -1\)).<br/>Find \(b\):<br/>\[b = \lim_{\theta \to 0} \frac{2\sin^2(\theta/2)}{\theta^2} = \frac{1}{2}\lim_{\theta \to 0} \left(\frac{\sin(\theta/2)}{\theta/2}\right)^2 = \frac{1}{2}\]<br/>Now evaluate the sum:<br/>\[S = \sum_{r=0}^n 2^r \left(\frac{1}{2}\right)^{n-r} = \frac{1}{2^n} \sum_{r=0}^n 2^{2r} = \frac{1}{2^n} \sum_{r=0}^n 4^r\]<br/>\[S = \frac{1}{2^n} \cdot \frac{4^{n+1} - 1}{4 - 1} = \frac{4^{n+1} - 1}{3 \cdot 2^n}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 0\), \(S = a^0 b^0 = 1\), and the formula gives \(\frac{4^1 - 1}{3 \cdot 2^0} = \frac{3}{3} = 1\). Thus, the sum is \(\frac{4^{n+1} - 1}{3 \cdot 2^n}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^{n+1}-1}{3 \cdot 2^n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2^{n+1}+1}{3 \cdot 2^n}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4^{n+1}-1}{3 \cdot 2^n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}(2^n-1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_Q61 - Inequality between nth root differences</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a &gt; b &gt; 0\) and \(I(n) = a^{1/n} - b^{1/n}\), \(J(n) = (a - b)^{1/n}\) for all \(n \ge 2\), Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(a &gt; b &gt; 0\) and \(n \ge 2\), with \(I(n) = a^{1/n} - b^{1/n}\) and \(J(n) = (a - b)^{1/n}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Divide both \(I(n)\) and \(J(n)\) by \(a^{1/n} &gt; 0\), and let \(x = \frac{b}{a}\). Since \(a &gt; b &gt; 0\), we have \(0 &lt; x &lt; 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any real number \(t\) with \(0 &lt; t &lt; 1\) and exponent \(0 &lt; p &lt; 1\), we have \(t^p &gt; t\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(n \ge 2\), we have \(0 &lt; \frac{1}{n} &lt; 1\). Also, \(0 &lt; x &lt; 1\) and \(0 &lt; 1 - x &lt; 1\).<br/>Therefore:<br/>\[x^{1/n} &gt; x \quad \text{and} \quad (1 - x)^{1/n} &gt; 1 - x\]<br/>Adding these two strict inequalities gives:<br/>\[x^{1/n} + (1 - x)^{1/n} &gt; x + (1 - x) = 1\]<br/>Rearranging:<br/>\[1 - x^{1/n} &lt; (1 - x)^{1/n}\]<br/>Multiplying both sides by \(a^{1/n} &gt; 0\) and substituting \(x = \frac{b}{a}\):<br/>\[a^{1/n} - b^{1/n} &lt; (a - b)^{1/n} \implies I(n) &lt; J(n)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 2, b = 1, n = 2\): \(I(2) = \sqrt{2} - 1 \approx 0.414 &lt; 1 = J(2)\). Thus, \(I(n) &lt; J(n)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I(n) &lt; J(n)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(n) &gt; J(n)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(n) = J(n)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(n) + J(n) = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:sets-relations-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_Q62 - Angle between unit vectors from triple product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\hat{\alpha}, \hat{\beta}, \hat{\gamma}\) be three unit vectors such that \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma}) = \frac{1}{2}(\hat{\beta} + \hat{\gamma})\) where \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma}) = (\hat{\alpha} \cdot \hat{\gamma})\hat{\beta} - (\hat{\alpha} \cdot \hat{\beta})\hat{\gamma}\). If \(\hat{\beta}\) is not parallel to \(\hat{\gamma}\), then the angle between \(\hat{\alpha}\) and \(\hat{\beta}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\hat{\alpha}, \hat{\beta}, \hat{\gamma}\) are unit vectors satisfying \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma}) = \frac{1}{2}(\hat{\beta} + \hat{\gamma})\), and \(\hat{\beta}\) is not parallel to \(\hat{\gamma}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta \in [0, \pi]\) be the angle between \(\hat{\alpha}\) and \(\hat{\beta}\). Because \(\hat{\beta}\) and \(\hat{\gamma}\) are non-parallel, they are linearly independent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Vector triple product identity: \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma}) = (\hat{\alpha} \cdot \hat{\gamma})\hat{\beta} - (\hat{\alpha} \cdot \hat{\beta})\hat{\gamma}\).<br/>Dot product of unit vectors: \(\hat{\alpha} \cdot \hat{\beta} = |\hat{\alpha}||\hat{\beta}|\cos\theta = \cos\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the two expressions for \(\hat{\alpha} \times (\hat{\beta} \times \hat{\gamma})\):<br/>\[(\hat{\alpha} \cdot \hat{\gamma})\hat{\beta} - (\hat{\alpha} \cdot \hat{\beta})\hat{\gamma} = \frac{1}{2}\hat{\beta} + \frac{1}{2}\hat{\gamma}\]<br/>Since \(\hat{\beta}\) and \(\hat{\gamma}\) are linearly independent, we equate their coefficients:<br/>\[\hat{\alpha} \cdot \hat{\gamma} = \frac{1}{2} \quad \text{and} \quad -\hat{\alpha} \cdot \hat{\beta} = \frac{1}{2}\]<br/>Thus, \(\hat{\alpha} \cdot \hat{\beta} = -\frac{1}{2}\). Since both are unit vectors:<br/>\[\cos\theta = -\frac{1}{2} \implies \theta = \frac{2\pi}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The angle \(\frac{2\pi}{3}\) lies in \([0, \pi]\). Therefore, the angle between \(\hat{\alpha}\) and \(\hat{\beta}\) is \(\frac{2\pi}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2\pi}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_Q63 - Coplanarity of four points using vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The position vectors of the points \(A, B, C\) and \(D\) are \(3\hat{i} - 2\hat{j} - \hat{k}\), \(2\hat{i} - 3\hat{j} + 2\hat{k}\), \(5\hat{i} - \hat{j} + 2\hat{k}\) and \(4\hat{i} - \hat{j} + \lambda\hat{k}\) respectively. If the points \(A, B, C\) and \(D\) lie on a plane, the value of \(\lambda\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Position vectors of \(A, B, C, D\) are \((3, -2, -1)\), \((2, -3, 2)\), \((5, -1, 2)\), and \((4, -1, \lambda)\), and the four points are coplanar.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Four points \(A, B, C, D\) are coplanar if and only if the three vectors \(\overrightarrow{AB}, \overrightarrow{AC}, \overrightarrow{AD}\) are coplanar.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three vectors are coplanar if and only if their scalar triple product is zero: \([\overrightarrow{AB}\;\overrightarrow{AC}\;\overrightarrow{AD}] = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the three displacement vectors:<br/>\[\overrightarrow{AB} = (2 - 3, -3 - (-2), 2 - (-1)) = (-1, -1, 3)\]<br/>\[\overrightarrow{AC} = (5 - 3, -1 - (-2), 2 - (-1)) = (2, 1, 3)\]<br/>\[\overrightarrow{AD} = (4 - 3, -1 - (-2), \lambda - (-1)) = (1, 1, \lambda + 1)\]<br/>Setting the scalar triple product determinant to zero:<br/>\[\begin{vmatrix} -1 &amp; -1 &amp; 3 \\ 2 &amp; 1 &amp; 3 \\ 1 &amp; 1 &amp; \lambda + 1 \end{vmatrix} = 0\]<br/>Adding Row \(1\) to Row \(3\):<br/>\[\begin{vmatrix} -1 &amp; -1 &amp; 3 \\ 2 &amp; 1 &amp; 3 \\ 0 &amp; 0 &amp; \lambda + 4 \end{vmatrix} = 0\]<br/>Expanding along Row \(3\):<br/>\[(\lambda + 4)\left[(-1)(1) - (-1)(2)\right] = (\lambda + 4)(1) = 0 \implies \lambda = -4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(\lambda = -4\), \(\overrightarrow{AD} = (1, 1, -3) = -\overrightarrow{AB}\), confirming that \(A, B, C, D\) are coplanar. Thus, \(\lambda = -4\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_Q64 - Limiting position of particle moving in geometric steps</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle starts at the origin and moves \(1\) unit horizontally to the right and reaches \(P_1\), then it moves \(\frac{1}{2}\) unit vertically up and reaches \(P_2\), then it moves \(\frac{1}{4}\) unit horizontally to right and reaches \(P_3\), then it moves \(\frac{1}{8}\) unit vertically down and reaches \(P_4\), then it moves \(\frac{1}{16}\) unit horizontally to right and reaches \(P_5\) and so on. Let \(P_n = (x_n, y_n)\) and \(\lim_{n \to \infty} x_n = \alpha\) and \(\lim_{n \to \infty} y_n = \beta\). Then \((\alpha, \beta)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Starting at \((0, 0)\), the particle alternates between horizontal moves (always to the right, changing \(x\)) and vertical moves (alternating up and down, changing \(y\)) with step lengths \(1, \frac{1}{2}, \frac{1}{4}, \frac{1}{8}, \frac{1}{16}, \dots\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rightward and upward movements are positive; downward movements are negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of an infinite geometric series with first term \(a\) and common ratio \(r\) (\(|r| &lt; 1\)) is \(S_\infty = \frac{a}{1 - r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The \(x\)-coordinate receives contributions from the odd-numbered steps (\(1, \frac{1}{4}, \frac{1}{16}, \dots\)):<br/>\[\alpha = \lim_{n \to \infty} x_n = 1 + \frac{1}{4} + \frac{1}{16} + \dots = \frac{1}{1 - \frac{1}{4}} = \frac{4}{3}\]<br/>The \(y\)-coordinate receives contributions from the even-numbered steps (\(\frac{1}{2}, -\frac{1}{8}, \frac{1}{32}, \dots\)):<br/>\[\beta = \lim_{n \to \infty} y_n = \frac{1}{2} - \frac{1}{8} + \frac{1}{32} - \dots = \frac{\frac{1}{2}}{1 - \left(-\frac{1}{4}\right)} = \frac{\frac{1}{2}}{\frac{5}{4}} = \frac{2}{5}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both series converge since \(|r| = \frac{1}{4} &lt; 1\). Thus, \((\alpha, \beta) = \left(\frac{4}{3}, \frac{2}{5}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((2, 3)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{4}{3}, \frac{2}{5}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{2}{5}, 1\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{4}{3}, 3\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT2_Q65 - Minimum value of sum of complex moduli</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any non-zero complex number \(z\), the minimum value of \(|z| + |z - 1|\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z\) is any non-zero complex number, and we want the minimum value of \(|z| + |z - 1|\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Geometrically, \(|z| + |z - 1|\) represents the sum of the distances from the point \(z\) in the Argand plane to \(0\) and \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the triangle inequality for complex numbers, \(|z_1| + |z_2| \ge |z_1 + z_2|\) for all \(z_1, z_2 \in \mathbb{C}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(|z - 1| = |1 - z|\), applying the triangle inequality with \(z_1 = z\) and \(z_2 = 1 - z\) gives:<br/>\[|z| + |z - 1| = |z| + |1 - z| \ge |z + (1 - z)| = |1| = 1\]<br/>Equality is achieved whenever \(z\) lies on the line segment joining \(0\) and \(1\) on the real axis. For example, taking the non-zero complex number \(z = \frac{1}{2}\):<br/>\[\left|\frac{1}{2}\right| + \left|\frac{1}{2} - 1\right| = \frac{1}{2} + \frac{1}{2} = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the lower bound \(1\) is attained at \(z = \frac{1}{2} \neq 0\), the minimum value of \(|z| + |z - 1|\) is \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-2</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q66 - Eigenvalues of 3 by 3 symmetric matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} 3 &amp; 0 &amp; 3 \\ 0 &amp; 3 &amp; 0 \\ 3 &amp; 0 &amp; 3 \end{pmatrix}\). Then the roots of the equation \(\det(A - \lambda I_3) = 0\) (where \(I_3\) is the identity matrix of order \(3\)) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = \begin{pmatrix} 3 &amp; 0 &amp; 3 \\ 0 &amp; 3 &amp; 0 \\ 3 &amp; 0 &amp; 3 \end{pmatrix}\) and we need the roots of the characteristic equation \(\det(A - \lambda I_3) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Compute \(\det(A - \lambda I_3)\) by expanding along the second row or second column, which has only one non-zero entry.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(A - \lambda I_3 = \begin{pmatrix} 3 - \lambda &amp; 0 &amp; 3 \\ 0 &amp; 3 - \lambda &amp; 0 \\ 3 &amp; 0 &amp; 3 - \lambda \end{pmatrix}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(\det(A - \lambda I_3) = 0\) along the second row:<br/>\[(3 - \lambda)\left[(3 - \lambda)^2 - 9\right] = 0\]<br/>\[(3 - \lambda)(\lambda^2 - 6\lambda + 9 - 9) = 0\]<br/>\[(3 - \lambda)\lambda(\lambda - 6) = 0\]<br/>Thus, the roots are \(\lambda = 0, 3, 6\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The sum of the roots is \(0 + 3 + 6 = 9\), which equals \(\operatorname{tr}(A) = 3 + 3 + 3 = 9\), and the product of the roots is \(0\), which matches \(\det(A) = 0\). Thus, the roots are \(0, 3, 6\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(3, 0, 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0, 3, 6\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(1, 0, -6\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(3, 3, 6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q67 - Equation of side AC of isosceles triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Straight lines \(x - y = 7\) and \(x + 4y = 2\) intersect at \(B\). Points \(A\) and \(C\) are so chosen on these two lines such that \(AB = AC\). The equation of line \(AC\) passing through \((2, -7)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(L_1: x - y = 7\) (slope \(m_1 = 1\)) and line \(L_2: x + 4y = 2\) (slope \(m_2 = -\frac{1}{4}\)) intersect at \(B\). Points \(A\) on \(L_1\) and \(C\) on \(L_2\) satisfy \(AB = AC\), and line \(AC\) passes through \((2, -7)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In \(\triangle ABC\), since \(AB = AC\), the base angles are equal: \(\angle B = \angle C\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angle \(\theta\) between two lines of slopes \(m_1\) and \(m_2\) satisfies \(\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|\). Since \(\angle ABC = \angle ACB\), the angle between \(AC\) (slope \(m\)) and \(L_2\) equals the angle between \(L_1\) and \(L_2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, find \(\tan\theta\) between \(L_1\) and \(L_2\):<br/>\[\tan\theta = \left|\frac{1 - \left(-\frac{1}{4}\right)}{1 + 1\left(-\frac{1}{4}\right)}\right| = \frac{\frac{5}{4}}{\frac{3}{4}} = \frac{5}{3}\]<br/>Now, for line \(AC\) of slope \(m\) making angle \(\theta\) with \(L_2\) (slope \(-\frac{1}{4}\)):<br/>\[\frac{m - \left(-\frac{1}{4}\right)}{1 + m\left(-\frac{1}{4}\right)} = \pm \frac{5}{3} \implies \frac{4m + 1}{4 - m} = \pm \frac{5}{3}\]<br/>- Taking the \(+\) sign: \(12m + 3 = 20 - 5m \implies m = 1\), which is parallel to \(L_1\) and therefore cannot intersect \(L_1\) at a finite point \(A\).<br/>- Taking the \(-\) sign: \(12m + 3 = -20 + 5m \implies 7m = -23 \implies m = -\frac{23}{7}\).<br/>Using point-slope form through \((2, -7)\):<br/>\[y + 7 = -\frac{23}{7}(x - 2) \implies 7y + 49 = -23x + 46 \implies 23x + 7y + 3 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that \((2, -7)\) satisfies \(23(2) + 7(-7) + 3 = 46 - 49 + 3 = 0\). Thus, the equation of line \(AC\) is \(23x + 7y + 3 = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(x - y - 9 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(23x + 7y + 3 = 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(2x - y - 11 = 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(7x - 6y - 56 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q68 - Tangents to hyperbola from external point</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Equation of a tangent to the hyperbola \(5x^2 - y^2 = 5\) and which passes through an external point \((2, 8)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The hyperbola is \(5x^2 - y^2 = 5\), and the tangent passes through the external point \((2, 8)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the hyperbola in standard form \(\frac{x^2}{1} - \frac{y^2}{5} = 1\), so \(a^2 = 1\) and \(b^2 = 5\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of a tangent of slope \(m\) to \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) is:<br/>\[y = mx \pm \sqrt{a^2 m^2 - b^2}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Here, \(y = mx \pm \sqrt{m^2 - 5}\). Since it passes through \((2, 8)\):<br/>\[8 - 2m = \pm \sqrt{m^2 - 5}\]<br/>Squaring both sides:<br/>\[(8 - 2m)^2 = m^2 - 5 \implies 64 - 32m + 4m^2 = m^2 - 5 \implies 3m^2 - 32m + 69 = 0\]<br/>Factoring:<br/>\[(m - 3)(3m - 23) = 0 \implies m = 3 \text{ or } m = \frac{23}{3}\]<br/>- For \(m = 3\): \(8 - 2(3) = 2 &gt; 0\), so we use \(+\sqrt{3^2 - 5} = 2\):<br/>\[y = 3x + 2 \implies 3x - y + 2 = 0\]<br/>- For \(m = \frac{23}{3}\): \(8 - 2\left(\frac{23}{3}\right) = -\frac{22}{3} &lt; 0\), so we use \(-\sqrt{\left(\frac{23}{3}\right)^2 - 5} = -\frac{22}{3}\):<br/>\[y = \frac{23}{3}x - \frac{22}{3} \implies 23x - 3y - 22 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both lines pass through \((2, 8)\) and satisfy the tangency condition \(c^2 = a^2 m^2 - b^2\). Thus, the equations of the tangents are \(3x - y + 2 = 0\) and \(23x - 3y - 22 = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(3x - y + 2 = 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(3x + y - 14 = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(23x - 3y - 22 = 0\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(3x - 23y + 178 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q69 - Solvability of differential equations by Rolle's theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) and \(g\) be differentiable on the interval \(I\) and let \(a, b \in I,\; a &lt; b\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Rolle's Theorem states that if a function \(h\) is continuous on \([a, b]\), differentiable on \((a, b)\), and satisfies \(h(a) = h(b)\), then there exists at least one \(c \in (a, b)\) such that \(h'(c) = 0\).</p><p><strong>Step 2: Evaluation of First Statement</strong><br/>Suppose \(f(a) = 0 = f(b)\). Define \(h(x) = f(x)e^{g(x)}\) on \([a, b]\). Since \(f\) and \(g\) are differentiable on \(I\), \(h\) is continuous on \([a, b]\) and differentiable on \((a, b)\), with \(h(a) = 0 = h(b)\).<br/>By Rolle's Theorem, there exists \(c \in (a, b)\) such that:<br/>\[h'(c) = e^{g(c)}\left[f'(c) + f(c)g'(c)\right] = 0\]<br/>Since \(e^{g(c)} &gt; 0\), we get \(f'(c) + f(c)g'(c) = 0\), so the equation is always solvable in \((a, b)\).</p><p><strong>Step 3: Evaluation of Second Statement</strong><br/>Suppose \(g(a) = 0 = g(b)\) and \(k \in \mathbb{R}\). Define \(H(x) = g(x)e^{kx}\) on \([a, b]\). Then \(H\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(H(a) = 0 = H(b)\).<br/>By Rolle's Theorem, there exists \(c \in (a, b)\) such that:<br/>\[H'(c) = e^{kc}\left[g'(c) + kg(c)\right] = 0\]<br/>Since \(e^{kc} &gt; 0\), we get \(g'(c) + kg(c) = 0\), so this equation is also always solvable in \((a, b)\).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, both equations are guaranteed to be solvable in \((a, b)\) under their respective boundary conditions.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(f(a) = 0 = f(b)\), the equation \(f'(x) + f(x)g'(x) = 0\) is solvable in \((a, b)\).</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>If \(f(a) = 0 = f(b)\), the equation \(f'(x) + f(x)g'(x) = 0\) may not be solvable in \((a, b)\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(g(a) = 0 = g(b)\), the equation \(g'(x) + kg(x) = 0\) is solvable in \((a, b),\; k \in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>If \(g(a) = 0 = g(b)\), the equation \(g'(x) + kg(x) = 0\) may not be solvable in \((a, b),\; k \in \mathbb{R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q70 - Values attained by continuous function on closed interval</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f(x) = \frac{x^3}{4} - \sin \pi x + 3\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x^3}{4} - \sin(\pi x) + 3\) is considered on the closed interval \([-2, 2]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As a sum of a polynomial and a sine function, \(f(x)\) is continuous everywhere on \(\mathbb{R}\), and in particular on \([-2, 2]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Intermediate Value Theorem, a continuous function on \([a, b]\) attains every real value between \(f(a)\) and \(f(b)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate \(f(x)\) at the endpoints \(-2\) and \(2\):<br/>\[f(-2) = \frac{(-2)^3}{4} - \sin(-2\pi) + 3 = -2 - 0 + 3 = 1\]<br/>\[f(2) = \frac{2^3}{4} - \sin(2\pi) + 3 = 2 - 0 + 3 = 5\]<br/>Therefore, \(f(x)\) attains every value \(p \in [1, 5]\) on \([-2, 2]\).<br/>In particular, both \(2\frac{1}{3} = \frac{7}{3}\) and \(3\frac{1}{4} = \frac{13}{4}\) lie strictly between \(1\) and \(5\), so both values are attained by \(f(x)\) in \([-2, 2]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f(x)\) takes on the value \(2\frac{1}{3}\) and the value \(3\frac{1}{4}\) in the interval \([-2, 2]\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x)\) does not attain value within the interval \([-2, 2]\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) takes on the value \(2\frac{1}{3}\) in the interval \([-2, 2]\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) takes on the value \(3\frac{1}{4}\) in the interval \([-2, 2]\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x)\) takes no value \(p,\; 1 &lt; p &lt; 5\) in the interval \([-2, 2]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:limits-continuity-differentiability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT3_Q71 - Reduction formula for integral with arctan x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I_n = \int_0^1 x^n \tan^{-1} x \, dx\). If \(a_n I_{n+2} + b_n I_n = c_n\) for all \(n \ge 1\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I_n = \int_0^1 x^n \tan^{-1} x\, dx\), and \(a_n I_{n+2} + b_n I_n = c_n\) for all \(n \ge 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Derive a linear recurrence relation between \(I_{n+2}\) and \(I_n\) using integration by parts.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Integration by parts: \(\int_0^1 u\, dv = [uv]_0^1 - \int_0^1 v\, du\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Take \(u = \tan^{-1} x\) and \(dv = x^n dx\):<br/>\[I_n = \left[\frac{x^{n+1}}{n + 1}\tan^{-1} x\right]_0^1 - \frac{1}{n + 1}\int_0^1 \frac{x^{n+1}}{1 + x^2}\, dx\]<br/>\[(n + 1)I_n = \frac{\pi}{4} - \int_0^1 \frac{x^{n+1}}{1 + x^2}\, dx\]<br/>Replacing \(n\) by \(n + 2\):<br/>\[(n + 3)I_{n+2} = \frac{\pi}{4} - \int_0^1 \frac{x^{n+3}}{1 + x^2}\, dx\]<br/>Adding the two equations:<br/>\[(n + 3)I_{n+2} + (n + 1)I_n = \frac{\pi}{2} - \int_0^1 \frac{x^{n+1}(1 + x^2)}{1 + x^2}\, dx = \frac{\pi}{2} - \int_0^1 x^{n+1}\, dx = \frac{\pi}{2} - \frac{1}{n + 2}\]<br/>Comparing with \(a_n I_{n+2} + b_n I_n = c_n\), we have \(a_n = n + 3\), \(b_n = n + 1\), and \(c_n = \frac{\pi}{2} - \frac{1}{n + 2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1, 2, 3\): \(a_1 = 4, a_2 = 5, a_3 = 6\) (which are in A.P.) and \(b_1 = 2, b_2 = 3, b_3 = 4\) (which are in A.P.). Meanwhile, \(4, 5, 6\) are not in G.P., and \(c_1, c_2, c_3\) are not in H.P. Thus, \(b_1, b_2, b_3\) are in A.P. and \(a_1, a_2, a_3\) are in A.P.</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(a_1, a_2, a_3\) are in G.P</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(b_1, b_2, b_3\) are in A.P</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(c_1, c_2, c_3\) are in H.P</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a_1, a_2, a_3\) are in A.P</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

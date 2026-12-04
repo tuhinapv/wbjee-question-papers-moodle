@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q01 - Product of two order three square matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) and \(B\) be two square matrices of order \(3\) and \(AB = O_3\), where \(O_3\) denotes the null matrix of order \(3\). Then,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In matrix algebra, unlike the algebra of real numbers, the product of two matrices can be the null matrix even when neither of the two matrices is a null matrix. Such matrices are known as zero divisors.</p><p><strong>Step 2: Evaluation</strong><br/>Consider the condition \(AB = O_3\), where \(A\) and \(B\) are \(3 \times 3\) square matrices. While it is true that if \(A = O_3\) or \(B = O_3\) then \(AB = O_3\), the converse is not necessary.</p><p><strong>Step 3: Application with Counterexample</strong><br/>Let \(A = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\) and \(B = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\). Clearly, \(A \neq O_3\) and \(B \neq O_3\), yet their product is \(AB = O_3\). Furthermore, if \(A = O_3\), \(B\) can be either \(O_3\) or a non-null matrix.</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, it may be that \(A \neq O_3\) and \(B \neq O_3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>must be \(A = O_3, B = O_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(A \neq O_3\), must be \(B \neq O_3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>if \(A = O_3\), must be \(B \neq O_3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>may be \(A \neq O_3, B \neq O_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q02 - Intersection of two subsets of the plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) and \(T\) be the subsets of \(X\)-\(Y\) plane defined by</p><p>\(P = \{(x, y) : x &gt; 0, y &gt; 0 \text{ and } x^2 + y^2 = 1\}\)</p><p>\(T = \{(x, y) : x &gt; 0, y &gt; 0 \text{ and } x^8 + y^8 &lt; 1\}\)</p><p>Then \(P \cap T\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two sets in the first quadrant (\(x &gt; 0, y &gt; 0\)): \(P\) consists of points satisfying \(x^2 + y^2 = 1\), and \(T\) consists of points satisfying \(x^8 + y^8 &lt; 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any point \((x, y) \in P\), since \(x &gt; 0\), \(y &gt; 0\), and \(x^2 + y^2 = 1\), both \(x\) and \(y\) must lie strictly between \(0\) and \(1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(0 &lt; t &lt; 1\), raising \(t\) to a higher positive power strictly decreases its value; specifically, \(t^8 &lt; t^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For every \((x, y) \in P\), we have \(0 &lt; x &lt; 1\) and \(0 &lt; y &lt; 1\).<br/>Therefore, \(x^8 &lt; x^2\) and \(y^8 &lt; y^2\).<br/>Adding these two strict inequalities gives:<br/>\[x^8 + y^8 &lt; x^2 + y^2 = 1\]<br/>Thus, every point \((x, y) \in P\) also satisfies the defining inequality of \(T\), which means \(P \subseteq T\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(P \subseteq T\), the intersection \(P \cap T\) is equal to \(P\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>the void set \(\Phi\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(T\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P - T^C\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sets-relations-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q03 - One-one and onto properties of a function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = x^2 - \frac{x^2}{1 + x^2}\) for all \(x \in \mathbb{R}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f : \mathbb{R} \to \mathbb{R}\) is given by \(f(x) = x^2 - \frac{x^2}{1 + x^2}\) for all \(x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function \(f : \mathbb{R} \to \mathbb{R}\) is one-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if its range equals the codomain \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Simplify the algebraic expression for \(f(x)\) to inspect its symmetry and bounds.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Combining the terms:<br/>\[f(x) = \frac{x^2(1 + x^2) - x^2}{1 + x^2} = \frac{x^4}{1 + x^2}\]<br/>First, check injectivity: for any \(x \in \mathbb{R}\), \(f(-x) = \frac{(-x)^4}{1 + (-x)^2} = \frac{x^4}{1 + x^2} = f(x)\). For instance, \(f(1) = \frac{1}{2} = f(-1)\) while \(1 \neq -1\). Hence, \(f\) is not one-one.<br/>Second, check surjectivity: since \(x^4 \ge 0\) and \(1 + x^2 &gt; 0\) for all \(x \in \mathbb{R}\), we have \(f(x) \ge 0\) for all \(x \in \mathbb{R}\). Thus, negative real numbers are not in the range of \(f\), so the range is not \(\mathbb{R}\). Hence, \(f\) is not onto.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(f\) is neither one-one nor onto.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is one – one but not onto mapping</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is onto but not one – one mapping</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is both one – one and onto</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is neither one – one nor onto</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sets-relations-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q04 - Reflexive symmetric and transitive properties of relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the relation \(\rho\) be defined on \(\mathbb{R}\) as \(a\rho b\) iff \(1 + ab &gt; 0\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is reflexive if \(a\rho a\) for all \(a \in \mathbb{R}\), symmetric if \(a\rho b \implies b\rho a\), and transitive if \(a\rho b\) and \(b\rho c \implies a\rho c\).</p><p><strong>Step 2: Evaluation of Reflexivity</strong><br/>For every \(a \in \mathbb{R}\), \(1 + a \cdot a = 1 + a^2 \ge 1 &gt; 0\). Thus \(a\rho a\) holds for all \(a \in \mathbb{R}\), so \(\rho\) is reflexive.</p><p><strong>Step 3: Evaluation of Symmetry</strong><br/>If \(a\rho b\), then \(1 + ab &gt; 0\). Since multiplication of real numbers is commutative, \(1 + ba = 1 + ab &gt; 0\), which implies \(b\rho a\). Thus \(\rho\) is symmetric.</p><p><strong>Step 4: Evaluation of Transitivity</strong><br/>Consider \(a = 1\), \(b = -\frac{1}{2}\), and \(c = -2\).<br/>We have \(1 + ab = 1 + (1)\left(-\frac{1}{2}\right) = \frac{1}{2} &gt; 0\), so \(1 \rho \left(-\frac{1}{2}\right)\).<br/>Also, \(1 + bc = 1 + \left(-\frac{1}{2}\right)(-2) = 2 &gt; 0\), so \(\left(-\frac{1}{2}\right) \rho (-2)\).<br/>However, \(1 + ac = 1 + (1)(-2) = -1 \ngtr 0\), so \(1 \not\rho (-2)\). Thus \(\rho\) is not transitive.</p><p><strong>Step 5: Final Conclusion</strong><br/>Therefore, \(\rho\) is reflexive and symmetric but not transitive.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive only</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is equivalence relation</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and transitive but not symmetric</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and symmetric but not transitive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:sets-relations-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q05 - Probability problem solved by at least one</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A problem in mathematics is given to \(4\) students whose chances of solving individually are \(\frac{1}{2}, \frac{1}{3}, \frac{1}{4}\) and \(\frac{1}{5}\). The probability that the problem will be solved at least by one student is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(E_1, E_2, E_3, E_4\) be the events that the \(1\text{st}, 2\text{nd}, 3\text{rd},\) and \(4\text{th}\) students solve the problem respectively.<br/>\(P(E_1) = \frac{1}{2}\), \(P(E_2) = \frac{1}{3}\), \(P(E_3) = \frac{1}{4}\), \(P(E_4) = \frac{1}{5}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The students attempt the problem independently, so the events \(E_1, E_2, E_3, E_4\) (and their complements) are mutually independent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The probability that at least one student solves the problem is the complement of the event that none of them solves it:<br/>\[P(\text{at least one solves}) = 1 - P(\overline{E_1})P(\overline{E_2})P(\overline{E_3})P(\overline{E_4})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the probability that each student fails to solve the problem:<br/>\(P(\overline{E_1}) = 1 - \frac{1}{2} = \frac{1}{2}\)<br/>\(P(\overline{E_2}) = 1 - \frac{1}{3} = \frac{2}{3}\)<br/>\(P(\overline{E_3}) = 1 - \frac{1}{4} = \frac{3}{4}\)<br/>\(P(\overline{E_4}) = 1 - \frac{1}{5} = \frac{4}{5}\)<br/>Multiplying these probabilities together:<br/>\[P(\text{none solves}) = \frac{1}{2} \times \frac{2}{3} \times \frac{3}{4} \times \frac{4}{5} = \frac{1}{5}\]<br/>Subtracting from \(1\):<br/>\[P(\text{at least one solves}) = 1 - \frac{1}{5} = \frac{4}{5}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The probability lies in \([0, 1]\) and is greater than each individual probability. The required probability is \(\frac{4}{5}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q06 - Standard deviation of a linear transformation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(X\) is a random variable such that \(\sigma(X) = 2.6\), then \(\sigma(1 - 4X)\) is equal to,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(X\) is a random variable with standard deviation \(\sigma(X) = 2.6\). We need to find \(\sigma(1 - 4X)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard deviation is always non-negative (\(\sigma \ge 0\)) and is independent of change of origin, while depending on the magnitude of change of scale.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any constants \(a\) and \(b\), the standard deviation of the linear transformation \(a + bX\) is given by:<br/>\[\sigma(a + bX) = |b|\sigma(X)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Comparing \(1 - 4X\) with \(a + bX\), we have \(a = 1\) and \(b = -4\).<br/>Applying the formula:<br/>\[\sigma(1 - 4X) = |-4| \times \sigma(X) = 4 \times 2.6 = 10.4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since standard deviation cannot be negative, the positive value \(10.4\) is valid. The value of \(\sigma(1 - 4X)\) is \(10.4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(7.8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-10.4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(13\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10.4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:statistics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q07 - Number of real solutions of exponential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(e^{\sin x} - e^{-\sin x} - 4 = 0\), then the number of real values of \(x\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(e^{\sin x} - e^{-\sin x} - 4 = 0\) and asked for the number of real values of \(x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any real \(x\), the exponential function satisfies \(e^{\sin x} &gt; 0\), and the sine function is bounded by \(-1 \le \sin x \le 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Substitute \(t = e^{\sin x}\) to convert the equation into a quadratic equation in \(t\), and solve using the quadratic formula \(t = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(t = e^{\sin x} &gt; 0\). Then the equation becomes:<br/>\[t - \frac{1}{t} - 4 = 0 \implies t^2 - 4t - 1 = 0\]<br/>Solving for \(t\):<br/>\[t = \frac{4 \pm \sqrt{16 + 4}}{2} = 2 \pm \sqrt{5}\]<br/>Since \(t = e^{\sin x} &gt; 0\) and \(2 - \sqrt{5} &lt; 0\), we must have:<br/>\[e^{\sin x} = 2 + \sqrt{5}\]<br/>Taking the natural logarithm on both sides:<br/>\[\sin x = \ln(2 + \sqrt{5})\]<br/>Since \(\sqrt{5} &gt; 2\), we have \(2 + \sqrt{5} &gt; 4 &gt; e\), which implies \(\ln(2 + \sqrt{5}) &gt; \ln(e) = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(\sin x \le 1\) for all \(x \in \mathbb{R}\), the equation \(\sin x = \ln(2 + \sqrt{5}) &gt; 1\) has no real solution. Thus, the number of real values of \(x\) is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q08 - Smallest side of a triangle using circumradius</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The angles of a triangle are in the ratio \(2:3:7\) and the radius of the circumscribed circle is \(10\text{ cm}\). The length of the smallest side is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The angles of a triangle are in the ratio \(2 : 3 : 7\), and the circumradius is \(R = 10\text{ cm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the angles of the triangle be \(A = 2k\), \(B = 3k\), and \(C = 7k\), where \(k &gt; 0\). In any triangle, the smallest side is opposite to the smallest angle.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angle sum property of a triangle states \(A + B + C = 180^\circ\).<br/>By the Law of Sines, \(\frac{a}{\sin A} = 2R\), where \(a\) is the side opposite to angle \(A\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using the angle sum property:<br/>\[2k + 3k + 7k = 180^\circ \implies 12k = 180^\circ \implies k = 15^\circ\]<br/>Thus, the angles are \(A = 30^\circ\), \(B = 45^\circ\), and \(C = 105^\circ\).<br/>The smallest angle is \(A = 30^\circ\), so the smallest side is \(a\):<br/>\[a = 2R \sin A = 2 \times 10 \times \sin 30^\circ = 20 \times \frac{1}{2} = 10\text{ cm}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The length \(10\text{ cm}\) is positive and less than the diameter \(2R = 20\text{ cm}\). The length of the smallest side is \(10\text{ cm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(5\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(7\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10\text{ cm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q09 - Locus of fourth vertex of rectangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A variable line passes through a fixed point \((x_1, y_1)\) &amp; meets the axes at \(A\) and \(B\). If the rectangle \(OAPB\) be completed, the locus of \(P\) is, (\(O\) being the origin of the system of axes)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A variable line passes through a fixed point \((x_1, y_1)\) and meets the coordinate axes at \(A\) (on the x-axis) and \(B\) (on the y-axis). \(OAPB\) is a rectangle with \(O(0, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the intercepts on the x-axis and y-axis be \(a\) and \(b\) respectively (with \(a \neq 0, b \neq 0\)), so that \(A = (a, 0)\) and \(B = (0, b)\). Let the coordinates of \(P\) be \((h, k)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The intercept form of a straight line is \(\frac{x}{a} + \frac{y}{b} = 1\).<br/>In rectangle \(OAPB\), \(OA\) lies along the x-axis and \(OB\) lies along the y-axis, so \(P\) has coordinates \((a, b)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(P(h, k) = (a, b)\), we have \(a = h\) and \(b = k\).<br/>The equation of the line \(AB\) is:<br/>\[\frac{x}{h} + \frac{y}{k} = 1\]<br/>Since this variable line passes through the fixed point \((x_1, y_1)\), substituting \(x = x_1\) and \(y = y_1\) yields:<br/>\[\frac{x_1}{h} + \frac{y_1}{k} = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Replacing \((h, k)\) with \((x, y)\), the locus of \(P\) is \(\frac{x_1}{x} + \frac{y_1}{y} = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((y - y_1)^2 = 4(x - x_1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{x_1}{x} + \frac{y_1}{y} = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 + y^2 = x_1^2 + y_1^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x^2}{2x_1^2} + \frac{y^2}{y_1^2} = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q10 - Equation of line inclined at given angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A straight line through the point \((3, -2)\) is inclined at an angle \(60^\circ\) to the line \(\sqrt{3}x + y = 1\). If it intersects the \(X\)-axis, then its equation will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The required straight line passes through \((3, -2)\), makes an angle of \(60^\circ\) with the line \(\sqrt{3}x + y = 1\), and intersects the \(X\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta\) be the inclination of the given line with the positive \(X\)-axis, and let \(m\) be the slope of the required line.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The slope of a line making an angle \(\alpha\) with a line of inclination \(\theta\) is \(\tan(\theta \pm \alpha)\).<br/>Point-slope form of a line through \((x_1, y_1)\) is \(y - y_1 = m(x - x_1)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the given line in slope-intercept form: \(y = -\sqrt{3}x + 1\).<br/>Its slope is \(m_1 = -\sqrt{3}\), which corresponds to an inclination of \(\theta = 120^\circ\).<br/>The required line is inclined at \(60^\circ\) to this line, so its inclination can be either:<br/>\(120^\circ + 60^\circ = 180^\circ\) (parallel to the \(X\)-axis), or<br/>\(120^\circ - 60^\circ = 60^\circ\).<br/>Since the required line intersects the \(X\)-axis, it cannot be parallel to the \(X\)-axis. Therefore, its inclination is \(60^\circ\), and its slope is \(m = \tan 60^\circ = \sqrt{3}\).<br/>Using the point-slope form with \((3, -2)\):<br/>\[y - (-2) = \sqrt{3}(x - 3) \implies y + 2 = x\sqrt{3} - 3\sqrt{3}\]<br/>\[y - x\sqrt{3} + 2 + 3\sqrt{3} = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \((3, -2)\) gives \(-2 - 3\sqrt{3} + 2 + 3\sqrt{3} = 0\), and setting \(y = 0\) gives a finite \(x\)-intercept \(x = 3 + \frac{2}{\sqrt{3}}\). The equation of the line is \(y - x\sqrt{3} + 2 + 3\sqrt{3} = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y + x\sqrt{3} + 2 + 3\sqrt{3} = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y - x\sqrt{3} + 2 + 3\sqrt{3} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y - x\sqrt{3} - 2 - 2\sqrt{3} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x - x\sqrt{3} + 2 - 3\sqrt{3} = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q11 - Locus of foot of perpendicular from origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A variable line passes through the fixed point \((\alpha, \beta)\). The locus of the foot of the perpendicular from the origin on the line is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A variable line passes through the fixed point \(A(\alpha, \beta)\). Let \(P(h, k)\) be the foot of the perpendicular drawn from the origin \(O(0, 0)\) to this line.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(P\) is the foot of the perpendicular from \(O\) onto the line passing through \(A\) and \(P\), the segment \(OP\) is perpendicular to \(AP\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two perpendicular lines with slopes \(m_1\) and \(m_2\), \(m_1 m_2 = -1\), or equivalently, the angle in a semicircle is a right angle: the locus of \(P\) such that \(\angle OPA = 90^\circ\) is the circle with \(OA\) as diameter, given by:<br/>\[(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using the diameter form with endpoints \(O(0, 0)\) and \(A(\alpha, \beta)\) for \(P(h, k)\):<br/>\[(h - 0)(h - \alpha) + (k - 0)(k - \beta) = 0\]<br/>\[h^2 + k^2 - \alpha h - \beta k = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Replacing \((h, k)\) with \((x, y)\), the locus of the foot of the perpendicular is \(x^2 + y^2 - \alpha x - \beta y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^2 + y^2 - \alpha x - \beta y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 - y^2 + 2\alpha x + 2\beta y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\alpha x + \beta y \pm \sqrt{(\alpha^2 + \beta^2)} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x^2}{\alpha^2} + \frac{y^2}{\beta^2} = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q12 - Intersection of lines in fourth quadrant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the point of intersection of the lines \(2ax + 4ay + c = 0\) and \(7bx + 3by - d = 0\) lies in the \(4^{\text{th}}\) quadrant and is equidistant from the two axes, where \(a, b, c\) and \(d\) are non-zero numbers, then \(ad : bc\) equals to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The lines \(2ax + 4ay + c = 0\) and \(7bx + 3by - d = 0\) intersect at a point in the \(4^{\text{th}}\) quadrant that is equidistant from both coordinate axes, with \(a, b, c, d \neq 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the \(4^{\text{th}}\) quadrant, the \(x\)-coordinate is positive and the \(y\)-coordinate is negative. Since the point is equidistant from both axes, its coordinates can be written as \((k, -k)\) for some \(k &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The point of intersection satisfies the equations of both lines simultaneously.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \((x, y) = (k, -k)\) into the first equation:<br/>\[2ak + 4a(-k) + c = 0 \implies -2ak + c = 0 \implies k = \frac{c}{2a}\]<br/>Substituting \((x, y) = (k, -k)\) into the second equation:<br/>\[7bk + 3b(-k) - d = 0 \implies 4bk - d = 0 \implies k = \frac{d}{4b}\]<br/>Equating the two expressions for \(k\):<br/>\[\frac{c}{2a} = \frac{d}{4b} \implies \frac{ad}{bc} = \frac{4}{2} = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(a, b, c, d\) are non-zero, the ratio is well-defined. Therefore, \(ad : bc = 2 : 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2 : 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1 : 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3 : 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q13 - Locus of other end of circle diameter</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A variable circle passes through the fixed point \(A(p, q)\) and touches \(x\)-axis. The locus of the other end of the diameter through \(A\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A variable circle passes through a fixed point \(A(p, q)\) and touches the \(x\)-axis. We need the locus of the other endpoint \(B\) of the diameter passing through \(A\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the coordinates of the other endpoint of the diameter through \(A\) be \(B(h, k)\). The centre of the circle is the midpoint of \(AB\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Midpoint of \(AB\) is \(C\left(\frac{p + h}{2}, \frac{q + k}{2}\right)\).<br/>Radius \(r = \frac{1}{2}AB = \frac{1}{2}\sqrt{(h - p)^2 + (k - q)^2}\).<br/>Since the circle touches the \(x\)-axis, the radius equals the absolute value of the \(y\)-coordinate of its centre: \(r = \left|\frac{q + k}{2}\right|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating \(r^2\) from both expressions:<br/>\[\frac{(h - p)^2 + (k - q)^2}{4} = \left(\frac{q + k}{2}\right)^2 = \frac{(q + k)^2}{4}\]<br/>Multiplying by \(4\):<br/>\[(h - p)^2 + (k - q)^2 = (q + k)^2\]<br/>\[(h - p)^2 = (q + k)^2 - (k - q)^2 = 4qk\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Replacing \((h, k)\) with \((x, y)\), the locus of the other end of the diameter is \((x - p)^2 = 4qy\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((x - p)^2 = 4qy\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((x - q)^2 = 4py\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((y - p)^2 = 4qx\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((y - q)^2 = 4px\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q14 - Incentre of triangle formed by three points</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(P(0, 0)\), \(Q(1, 0)\) and \(R\left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)\) are three given points, then the centre of the circle for which the lines \(PQ\), \(QR\) and \(RP\) are the tangents is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three points are given: \(P(0, 0)\), \(Q(1, 0)\), and \(R\left(\frac{1}{2}, \frac{\sqrt{3}}{2}\right)\). We need the centre of the circle inscribed in \(\triangle PQR\) (to which \(PQ, QR, RP\) are tangents).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Compute the side lengths of \(\triangle PQR\) using the distance formula to determine its geometric type.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance between \((x_1, y_1)\) and \((x_2, y_2)\) is \(\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\).<br/>For an equilateral triangle, the incentre coincides with the centroid, whose coordinates are \(\left(\frac{x_1 + x_2 + x_3}{3}, \frac{y_1 + y_2 + y_3}{3}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the lengths of the three sides:<br/>\[PQ = \sqrt{(1 - 0)^2 + (0 - 0)^2} = 1\]<br/>\[PR = \sqrt{\left(\frac{1}{2} - 0\right)^2 + \left(\frac{\sqrt{3}}{2} - 0\right)^2} = \sqrt{\frac{1}{4} + \frac{3}{4}} = 1\]<br/>\[QR = \sqrt{\left(\frac{1}{2} - 1\right)^2 + \left(\frac{\sqrt{3}}{2} - 0\right)^2} = \sqrt{\frac{1}{4} + \frac{3}{4}} = 1\]<br/>Since \(PQ = QR = RP = 1\), \(\triangle PQR\) is an equilateral triangle. Thus, the incentre is the centroid:<br/>\[\left(\frac{0 + 1 + \frac{1}{2}}{3}, \frac{0 + 0 + \frac{\sqrt{3}}{2}}{3}\right) = \left(\frac{1}{2}, \frac{\sqrt{3}}{6}\right) = \left(\frac{1}{2}, \frac{1}{2\sqrt{3}}\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The point \(\left(\frac{1}{2}, \frac{1}{2\sqrt{3}}\right)\) lies inside the triangle and is equidistant from all three sides at distance \(\frac{1}{2\sqrt{3}}\). Thus, the centre of the circle is \(\left(\frac{1}{2}, \frac{1}{2\sqrt{3}}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{1}{2}, \frac{1}{4}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{1}{2}, \frac{\sqrt{3}}{4}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{1}{2}, \frac{1}{2\sqrt{3}}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{1}{2}, \frac{-1}{\sqrt{3}}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q15 - Fixed property of a family of hyperbolas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For the hyperbola \(\frac{x^2}{\cos^2 \alpha} - \frac{y^2}{\sin^2 \alpha} = 1\), which of the following remains fixed when \(\alpha\) varies?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the hyperbola is \(\frac{x^2}{\cos^2 \alpha} - \frac{y^2}{\sin^2 \alpha} = 1\), where \(\alpha\) is a varying parameter (with \(\cos\alpha \neq 0, \sin\alpha \neq 0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing with the standard hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), we have \(a^2 = \cos^2 \alpha\) and \(b^2 = \sin^2 \alpha\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the standard hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\):<br/>- Vertices: \((\pm a, 0)\)<br/>- Eccentricity: \(e = \sqrt{1 + \frac{b^2}{a^2}}\), or \(a^2 e^2 = a^2 + b^2\)<br/>- Foci: \((\pm ae, 0)\)<br/>- Directrices: \(x = \pm \frac{a}{e}\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(a^2 e^2\):<br/>\[a^2 e^2 = a^2 + b^2 = \cos^2 \alpha + \sin^2 \alpha = 1\]<br/>Since \(ae &gt; 0\), we get \(ae = 1\), which is independent of \(\alpha\).<br/>Therefore, the foci are \((\pm ae, 0) = (\pm 1, 0)\), which remain fixed as \(\alpha\) varies.<br/>In contrast, the vertices \((\pm |\cos\alpha|, 0)\), eccentricity \(e = |\sec\alpha|\), and directrices \(x = \pm \cos^2\alpha\) all depend on \(\alpha\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The only quantity among the choices that is independent of \(\alpha\) is the foci.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>directrix</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>vertices</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>foci</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>eccentricity</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2019_CAT1_Q16 - Eccentricity of ellipse with equilateral triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(S\) and \(T\) are the foci of an ellipse and \(B\) is the end point of the minor axis. If \(STB\) is equilateral triangle, the eccentricity of the ellipse is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S\) and \(T\) are the foci of an ellipse, \(B\) is an endpoint of its minor axis, and \(\triangle STB\) is an equilateral triangle.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the standard equation of the ellipse be \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a &gt; b &gt; 0\). Then the foci are \(S(ae, 0)\) and \(T(-ae, 0)\), and an endpoint of the minor axis is \(B(0, b)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The distance between the two foci is \(ST = 2ae\).<br/>By the focal property of an ellipse, the sum of distances from any point on the ellipse to the two foci is \(2a\), i.e., \(BS + BT = 2a\). By symmetry of \(B(0, b)\) with respect to the \(y\)-axis, \(BS = BT = a\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\triangle STB\) is an equilateral triangle, all three sides are equal:<br/>\[ST = BS = BT\]<br/>Substituting \(ST = 2ae\) and \(BS = a\):<br/>\[2ae = a\]<br/>Dividing both sides by \(2a\) (since \(a &gt; 0\)):<br/>\[e = \frac{1}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value \(e = \frac{1}{2}\) satisfies \(0 &lt; e &lt; 1\), which is valid for an ellipse. Thus, the eccentricity of the ellipse is \(\frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

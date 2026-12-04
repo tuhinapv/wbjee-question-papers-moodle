@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q51 - Area of quadrilateral formed by circle tangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A\) be the centre of the circle \(x^2 + y^2 - 2x - 4y - 20 = 0\). Let \(B(1, 7)\) and \(D(4, -2)\) be two points on the circle such that tangents at \(B\) and \(D\) meet at \(C\). The area of the quadrilateral \(ABCD\) is</p><hr/><p>\(x^2 + y^2 - 2x - 4y - 20 = 0\) বৃত্তের কেন্দ্র হল \(A\)। মনে কর \(B(1, 7)\), \(D(4, -2)\) ঐ বৃত্তের উপরিস্থ দুটি বিন্দু এমন যে \(B\) ও \(D\) বিন্দুতে অঙ্কিত স্পর্শকদ্বয় \(C\) বিন্দুতে ছেদ করে। চতুর্ভুজ \(ABCD\)-এর ক্ষেত্রফল হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the circle is \(x^2 + y^2 - 2x - 4y - 20 = 0\) with centre \(A\). Points \(B(1, 7)\) and \(D(4, -2)\) lie on the circle, and the tangents at \(B\) and \(D\) intersect at \(C\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the radius drawn to a point of contact is perpendicular to the tangent at that point, \(\angle ABC = \angle ADC = 90^\circ\), dividing quadrilateral \(ABCD\) into two congruent right-angled triangles \(\triangle ABC\) and \(\triangle ADC\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the circle \(x^2 + y^2 + 2gx + 2fy + c = 0\), the centre is \((-g, -f)\), radius is \(r = \sqrt{g^2 + f^2 - c}\), and the tangent at \((x_1, y_1)\) is \(xx_1 + yy_1 + g(x + x_1) + f(y + y_1) + c = 0\). The area of a right triangle is \(\frac{1}{2} \times \text{base} \times \text{height}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(x^2 + y^2 - 2x - 4y - 20 = 0\), we have \(g = -1, f = -2, c = -20\).<br/>Centre \(A = (1, 2)\), and radius \(r = \sqrt{(-1)^2 + (-2)^2 - (-20)} = \sqrt{25} = 5\).<br/>Equation of the tangent at \(B(1, 7)\):<br/>\(x(1) + y(7) - (x + 1) - 2(y + 7) - 20 = 0 \implies 5y - 35 = 0 \implies y = 7\)<br/>Equation of the tangent at \(D(4, -2)\):<br/>\(x(4) + y(-2) - (x + 4) - 2(y - 2) - 20 = 0 \implies 3x - 4y - 20 = 0\)<br/>Solving \(y = 7\) and \(3x - 4y - 20 = 0\) gives \(3x - 28 - 20 = 0 \implies x = 16\). Thus, \(C = (16, 7)\).<br/>Now, \(AB = r = 5\) and \(BC = \sqrt{(16 - 1)^2 + (7 - 7)^2} = 15\).<br/>Area of quadrilateral \(ABCD = 2 \times \text{Area}(\triangle ABC) = 2 \times \left(\frac{1}{2} \times AB \times BC\right) = 5 \times 15 = 75\text{ sq. units}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Also \(CD = \sqrt{(16 - 4)^2 + (7 - (-2))^2} = \sqrt{144 + 81} = 15 = BC\) and \(AD = 5\), confirming congruence. Hence, the area of quadrilateral \(ABCD\) is \(75\text{ sq. units}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>বৃত্তের সমীকরণ \(x^2 + y^2 - 2x - 4y - 20 = 0\) এবং এর কেন্দ্র \(A\)। বৃত্তের উপর অবস্থিত \(B(1, 7)\) এবং \(D(4, -2)\) বিন্দুদুটিতে অঙ্কিত স্পর্শকদ্বয় \(C\) বিন্দুতে ছেদ করে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>স্পর্শবিন্দুতে অঙ্কিত ব্যাসার্ধ স্পর্শকের ওপর লম্ব হওয়ায় \(\angle ABC = \angle ADC = 90^\circ\), যা \(ABCD\) চতুর্ভুজকে দুটি সর্বসম সমকোণী ত্রিভুজ \(\triangle ABC\) ও \(\triangle ADC\)-তে বিভক্ত করে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x^2 + y^2 + 2gx + 2fy + c = 0\) বৃত্তের কেন্দ্র \((-g, -f)\), ব্যাসার্ধ \(r = \sqrt{g^2 + f^2 - c}\) এবং \((x_1, y_1)\) বিন্দুতে স্পর্শকের সমীকরণ হল \(xx_1 + yy_1 + g(x + x_1) + f(y + y_1) + c = 0\)। সমকোণী ত্রিভুজের ক্ষেত্রফল \(= \frac{1}{2} \times \text{ভূমি} \times \text{উচ্চতা}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x^2 + y^2 - 2x - 4y - 20 = 0\) থেকে পাই \(g = -1, f = -2, c = -20\)।<br/>কেন্দ্র \(A = (1, 2)\) এবং ব্যাসার্ধ \(r = \sqrt{(-1)^2 + (-2)^2 - (-20)} = \sqrt{25} = 5\)।<br/>\(B(1, 7)\) বিন্দুতে স্পর্শকের সমীকরণ:<br/>\(x(1) + y(7) - (x + 1) - 2(y + 7) - 20 = 0 \implies 5y - 35 = 0 \implies y = 7\)<br/>\(D(4, -2)\) বিন্দুতে স্পর্শকের সমীকরণ:<br/>\(x(4) + y(-2) - (x + 4) - 2(y - 2) - 20 = 0 \implies 3x - 4y - 20 = 0\)<br/>\(y = 7\) ও \(3x - 4y - 20 = 0\) সমাধান করে পাই \(3x - 28 - 20 = 0 \implies x = 16\)। সুতরাং \(C = (16, 7)\)।<br/>এখন \(AB = r = 5\) এবং \(BC = \sqrt{(16 - 1)^2 + (7 - 7)^2} = 15\)।<br/>চতুর্ভুজ \(ABCD\)-এর ক্ষেত্রফল \(= 2 \times \text{ক্ষেত্রফল}(\triangle ABC) = 2 \times \left(\frac{1}{2} \times AB \times BC\right) = 5 \times 15 = 75\text{ বর্গ একক}\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(CD = \sqrt{(16 - 4)^2 + (7 - (-2))^2} = \sqrt{144 + 81} = 15 = BC\) এবং \(AD = 5\), যা সর্বসমতা নিশ্চিত করে। অতএব, চতুর্ভুজ \(ABCD\)-এর ক্ষেত্রফল হল \(75\text{ বর্গ একক}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>150 sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>50 sq. units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>75 sq. units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>70 sq. units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:tangents-to-circle</text></tag>
+      <tag><text>chapter:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q52 - Continuity of piecewise trigonometric function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \[f(x) = \begin{cases} -2\sin x, & \text{if } x \leq -\frac{\pi}{2} \\ A\sin x + B, & \text{if } -\frac{\pi}{2} < x < \frac{\pi}{2} \\ \cos x, & \text{if } x \geq \frac{\pi}{2} \end{cases}\] Then</p><hr/><p>মনে কর \[f(x) = \begin{cases} -2\sin x, & \text{যদি } x \leq -\frac{\pi}{2} \text{ হয়} \\ A\sin x + B, & \text{যদি } -\frac{\pi}{2} < x < \frac{\pi}{2} \text{ হয়} \\ \cos x, & \text{যদি } x \geq \frac{\pi}{2} \text{ হয়} \end{cases}\] সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A piecewise function \(f(x)\) is defined on \(\mathbb{R}\) with three branches meeting at \(x = -\frac{\pi}{2}\) and \(x = \frac{\pi}{2}\), involving constants \(A\) and \(B\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each branch (\(-2\sin x\), \(A\sin x + B\), and \(\cos x\)) is continuous on its open domain. Therefore, \(f(x)\) is continuous on \(\mathbb{R}\) if and only if it is continuous at \(x = -\frac{\pi}{2}\) and \(x = \frac{\pi}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f(x)\) is continuous at \(x = c\) if and only if \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At \(x = -\frac{\pi}{2}\):<br/>\(\lim_{x \to -\frac{\pi}{2}^-} f(x) = f\left(-\frac{\pi}{2}\right) = -2\sin\left(-\frac{\pi}{2}\right) = 2\)<br/>\(\lim_{x \to -\frac{\pi}{2}^+} f(x) = A\sin\left(-\frac{\pi}{2}\right) + B = -A + B\)<br/>For continuity at \(x = -\frac{\pi}{2}\), we need:<br/>\(-A + B = 2 \quad \text{(Equation 1)}\)<br/>At \(x = \frac{\pi}{2}\):<br/>\(\lim_{x \to \frac{\pi}{2}^-} f(x) = A\sin\left(\frac{\pi}{2}\right) + B = A + B\)<br/>\(\lim_{x \to \frac{\pi}{2}^+} f(x) = f\left(\frac{\pi}{2}\right) = \cos\left(\frac{\pi}{2}\right) = 0\)<br/>For continuity at \(x = \frac{\pi}{2}\), we need:<br/>\(A + B = 0 \quad \text{(Equation 2)}\)<br/>Adding Equations 1 and 2:<br/>\(2B = 2 \implies B = 1\)<br/>Substituting \(B = 1\) into Equation 2:<br/>\(A + 1 = 0 \implies A = -1\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(A = -1\) and \(B = 1\), \(f(x) = -\sin x + 1\) on \((-\pi/2, \pi/2)\), which approaches \(2\) at \(x = -\pi/2\) and \(0\) at \(x = \pi/2\), matching the outer branches. Hence, \(f\) is continuous for \(A = -1\) and \(B = 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>বাস্তব সংখ্যারেখায় একটি খণ্ডিত অপেক্ষক \(f(x)\) প্রদত্ত, যার তিনটি অংশ \(x = -\frac{\pi}{2}\) ও \(x = \frac{\pi}{2}\) বিন্দুতে মিলিত হয় এবং এতে \(A\) ও \(B\) ধ্রুবক রয়েছে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিটি অংশ (\(-2\sin x\), \(A\sin x + B\) এবং \(\cos x\)) নিজ নিজ মুক্ত অঞ্চলে সন্তত। সুতরাং \(f(x)\) সমগ্র \(\mathbb{R}\)-এ সন্তত হবে যদি ও কেবল যদি এটি \(x = -\frac{\pi}{2}\) এবং \(x = \frac{\pi}{2}\) বিন্দুতে সন্তত হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>কোনো অপেক্ষক \(f(x)\), \(x = c\) বিন্দুতে সন্তত হবে যদি ও কেবল যদি \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\) হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = -\frac{\pi}{2}\) বিন্দুতে:<br/>\(\lim_{x \to -\frac{\pi}{2}^-} f(x) = f\left(-\frac{\pi}{2}\right) = -2\sin\left(-\frac{\pi}{2}\right) = 2\)<br/>\(\lim_{x \to -\frac{\pi}{2}^+} f(x) = A\sin\left(-\frac{\pi}{2}\right) + B = -A + B\)<br/>\(x = -\frac{\pi}{2}\) বিন্দুতে সন্ততির জন্য প্রয়োজন:<br/>\(-A + B = 2 \quad \text{(সমীকরণ ১)}\)<br/>\(x = \frac{\pi}{2}\) বিন্দুতে:<br/>\(\lim_{x \to \frac{\pi}{2}^-} f(x) = A\sin\left(\frac{\pi}{2}\right) + B = A + B\)<br/>\(\lim_{x \to \frac{\pi}{2}^+} f(x) = f\left(\frac{\pi}{2}\right) = \cos\left(\frac{\pi}{2}\right) = 0\)<br/>\(x = \frac{\pi}{2}\) বিন্দুতে সন্ততির জন্য প্রয়োজন:<br/>\(A + B = 0 \quad \text{(সমীকরণ ২)}\)<br/>সমীকরণ ১ ও ২ যোগ করে পাই:<br/>\(2B = 2 \implies B = 1\)<br/>সমীকরণ ২-এ \(B = 1\) বসিয়ে পাই:<br/>\(A + 1 = 0 \implies A = -1\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A = -1\) এবং \(B = 1\) হলে \((-\pi/2, \pi/2)\) অন্তরালে \(f(x) = -\sin x + 1\) হয়, যা \(x = -\pi/2\)-এ \(2\) এবং \(x = \pi/2\)-এ \(0\) মানে পৌঁছায়, অর্থাৎ প্রান্তীয় অংশগুলির সাথে মিলে যায়। অতএব, \(A = -1\) ও \(B = 1\)-এর জন্য \(f\) সন্তত।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is discontinuous for all \(A\) and \(B\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is continuous for all \(A = -1\) and \(B = 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous for all \(A = 1\) and \(B = -1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is continuous for all real values of \(A, B\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:continuity</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q53 - Concurrency of three normals to a parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The normals to the curve \(y = x^2 - x + 1\), drawn at the points with the abscissa \(x_1 = 0\), \(x_2 = -1\) and \(x_3 = \frac{5}{2}\)</p><hr/><p>বক্ররেখা \(y = x^2 - x + 1\)-এর যে সব বিন্দুতে ভুজ \(x_1 = 0\), \(x_2 = -1\), \(x_3 = \frac{5}{2}\), সেই বিন্দুগুলিতে অঙ্কিত অভিলম্বত্রয়</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The curve is \(y = x^2 - x + 1\), and normals are drawn at three points with abscissae \(x_1 = 0\), \(x_2 = -1\), and \(x_3 = \frac{5}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The slope of the tangent at any point \((x, y)\) on the curve is \(y' = \frac{dy}{dx}\), and the slope of the normal is \(m_n = -\frac{1}{y'}\) (provided \(y' \neq 0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of the normal to \(y = f(x)\) at \((x_0, y_0)\) is \(y - y_0 = -\frac{1}{f'(x_0)}(x - x_0)\). Three lines are concurrent if the point of intersection of two of them satisfies the third line's equation.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y = x^2 - x + 1\) gives \(\frac{dy}{dx} = 2x - 1\).<br/>1. At \(x_1 = 0\): \(y_1 = 1\), \(y'(0) = -1\), so \(m_1 = 1\).<br/>Normal 1: \(y - 1 = 1(x - 0) \implies y = x + 1\).<br/>2. At \(x_2 = -1\): \(y_2 = (-1)^2 - (-1) + 1 = 3\), \(y'(-1) = -3\), so \(m_2 = \frac{1}{3}\).<br/>Normal 2: \(y - 3 = \frac{1}{3}(x + 1) \implies x - 3y + 10 = 0\).<br/>Finding the intersection of Normal 1 and Normal 2:<br/>\(x - 3(x + 1) + 10 = 0 \implies -2x + 7 = 0 \implies x = \frac{7}{2}\), and \(y = \frac{7}{2} + 1 = \frac{9}{2}\).<br/>3. At \(x_3 = \frac{5}{2}\): \(y_3 = \left(\frac{5}{2}\right)^2 - \frac{5}{2} + 1 = \frac{19}{4}\), \(y'\left(\frac{5}{2}\right) = 4\), so \(m_3 = -\frac{1}{4}\).<br/>Normal 3: \(y - \frac{19}{4} = -\frac{1}{4}\left(x - \frac{5}{2}\right)\).<br/>Substituting \((x, y) = \left(\frac{7}{2}, \frac{9}{2}\right)\) into Normal 3:<br/>LHS \(= \frac{9}{2} - \frac{19}{4} = -\frac{1}{4}\)<br/>RHS \(= -\frac{1}{4}\left(\frac{7}{2} - \frac{5}{2}\right) = -\frac{1}{4}(1) = -\frac{1}{4}\)<br/>Since LHS \(=\) RHS, all three normals pass through \(\left(\frac{7}{2}, \frac{9}{2}\right)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The slopes \(1\), \(\frac{1}{3}\), and \(-\frac{1}{4}\) are neither equal nor pairwise perpendicular, and the three normals intersect at the common point \(\left(\frac{7}{2}, \frac{9}{2}\right)\). Thus, they are concurrent.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>বক্ররেখার সমীকরণ \(y = x^2 - x + 1\) এবং \(x_1 = 0\), \(x_2 = -1\) ও \(x_3 = \frac{5}{2}\) ভুজবিশিষ্ট তিনটি বিন্দুতে অভিলম্ব অঙ্কন করা হয়েছে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>বক্ররেখার যেকোনো \((x, y)\) বিন্দুতে স্পর্শকের নতি \(y' = \frac{dy}{dx}\) এবং অভিলম্বের নতি \(m_n = -\frac{1}{y'}\) (যেখানে \(y' \neq 0\))।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y = f(x)\) বক্রের \((x_0, y_0)\) বিন্দুতে অভিলম্বের সমীকরণ হল \(y - y_0 = -\frac{1}{f'(x_0)}(x - x_0)\)। তিনটি সরলরেখা সমবিন্দু হবে যদি দুটি সরলরেখার ছেদবিন্দু তৃতীয় সরলরেখার সমীকরণকে সিদ্ধ করে।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = x^2 - x + 1\)-কে অবকলন করে পাই \(\frac{dy}{dx} = 2x - 1\)।<br/>১. \(x_1 = 0\) বিন্দুতে: \(y_1 = 1\), \(y'(0) = -1\), তাই \(m_1 = 1\)।<br/>প্রথম অভিলম্ব: \(y - 1 = 1(x - 0) \implies y = x + 1\)।<br/>২. \(x_2 = -1\) বিন্দুতে: \(y_2 = (-1)^2 - (-1) + 1 = 3\), \(y'(-1) = -3\), তাই \(m_2 = \frac{1}{3}\)।<br/>দ্বিতীয় অভিলম্ব: \(y - 3 = \frac{1}{3}(x + 1) \implies x - 3y + 10 = 0\)।<br/>প্রথম ও দ্বিতীয় অভিলম্বের ছেদবিন্দু নির্ণয়:<br/>\(x - 3(x + 1) + 10 = 0 \implies -2x + 7 = 0 \implies x = \frac{7}{2}\), এবং \(y = \frac{7}{2} + 1 = \frac{9}{2}\)।<br/>৩. \(x_3 = \frac{5}{2}\) বিন্দুতে: \(y_3 = \left(\frac{5}{2}\right)^2 - \frac{5}{2} + 1 = \frac{19}{4}\), \(y'\left(\frac{5}{2}\right) = 4\), তাই \(m_3 = -\frac{1}{4}\)।<br/>তৃতীয় অভিলম্ব: \(y - \frac{19}{4} = -\frac{1}{4}\left(x - \frac{5}{2}\right)\)।<br/>তৃতীয় অভিলম্বে \((x, y) = \left(\frac{7}{2}, \frac{9}{2}\right)\) বসিয়ে পাই:<br/>বামপক্ষ \(= \frac{9}{2} - \frac{19}{4} = -\frac{1}{4}\)<br/>ডানপক্ষ \(= -\frac{1}{4}\left(\frac{7}{2} - \frac{5}{2}\right) = -\frac{1}{4}(1) = -\frac{1}{4}\)<br/>যেহেতু বামপক্ষ \(=\) ডানপক্ষ, তাই তিনটি অভিলম্বই \(\left(\frac{7}{2}, \frac{9}{2}\right)\) বিন্দুগামী।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(1\), \(\frac{1}{3}\) এবং \(-\frac{1}{4}\) নতিগুলি সমান নয় বা পরস্পর লম্বও নয়, এবং অভিলম্ব তিনটি \(\left(\frac{7}{2}, \frac{9}{2}\right)\) বিন্দুতে ছেদ করে। অতএব, অভিলম্বত্রয় সমবিন্দু।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>are parallel to each other</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>are pair wise perpendicular</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>are concurrent</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>are not concurrent</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:tangents-and-normals</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q54 - Number of roots of x log x = 3 - x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(x \log x = 3 - x\)</p><hr/><p>\(x \log x = 3 - x\) সমীকরণের</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are asked to analyze the roots of the equation \(x \log x = 3 - x\) on the interval \([1, 3]\) and \((1, 3)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define \(f(x) = x \log x - (3 - x) = x \log x + x - 3\) on \([1, 3]\). Here \(\log x\) denotes the natural logarithm (the reasoning holds identically for base \(10\) as well). On \([1, 3]\), \(f(x)\) is continuous and differentiable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Intermediate Value Theorem (Bolzano's theorem), if \(f\) is continuous on \([a, b]\) and \(f(a)f(b) < 0\), then \(f(x) = 0\) has at least one root in \((a, b)\). If \(f'(x) > 0\) on \((a, b)\), \(f\) is strictly increasing and can have at most one root.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate \(f(x)\) at the endpoints of \([1, 3]\):<br/>\(f(1) = 1 \cdot \log 1 + 1 - 3 = 0 + 1 - 3 = -2 < 0\)<br/>\(f(3) = 3 \log 3 + 3 - 3 = 3 \log 3 > 0\)<br/>Since \(f(1) < 0\) and \(f(3) > 0\), \(f(x) = 0\) has at least one root in \((1, 3)\).<br/>Now differentiate \(f(x)\) with respect to \(x\):<br/>\(f'(x) = \log x + x \cdot \frac{1}{x} + 1 = \log x + 2\)<br/>For all \(x \in (1, 3)\), \(\log x > 0\), so \(f'(x) > 2 > 0\).<br/>Hence, \(f(x)\) is strictly increasing on \([1, 3]\), which implies \(f(x) = 0\) can have at most one root in \((1, 3)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x)\) changes sign on \([1, 3]\) and is strictly increasing, the equation \(x \log x = 3 - x\) has exactly one root in \((1, 3)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আমাদের \([1, 3]\) এবং \((1, 3)\) অন্তরালে \(x \log x = 3 - x\) সমীকরণের বীজের প্রকৃতি বিশ্লেষণ করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\([1, 3]\) অন্তরালে \(f(x) = x \log x - (3 - x) = x \log x + x - 3\) অপেক্ষকটি সংজ্ঞায়িত করি। এখানে \(\log x\) বলতে স্বাভাবিক লগারিদম বোঝানো হয়েছে (যদিও \(10\)-ভিত্তিক লগারিদমের ক্ষেত্রেও যুক্তিটি একই থাকবে)। \([1, 3]\) অন্তরালে \(f(x)\) সন্তত ও অবকলনযোগ্য।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>মধ্যবর্তী মান উপপাদ্য (বোলজানোর উপপাদ্য) অনুযায়ী, যদি \([a, b]\) অন্তরালে \(f\) সন্তত হয় এবং \(f(a)f(b) < 0\) হয়, তবে \((a, b)\) অন্তরালে \(f(x) = 0\)-এর অন্তত একটি বীজ থাকবে। যদি \((a, b)\)-তে \(f'(x) > 0\) হয়, তবে \(f\) যথার্থ ক্রমবর্ধমান এবং এর সর্বাধিক একটি বীজ থাকতে পারে।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\([1, 3]\) অন্তরালের প্রান্তবিন্দুতে \(f(x)\)-এর মান নির্ণয় করে পাই:<br/>\(f(1) = 1 \cdot \log 1 + 1 - 3 = 0 + 1 - 3 = -2 < 0\)<br/>\(f(3) = 3 \log 3 + 3 - 3 = 3 \log 3 > 0\)<br/>যেহেতু \(f(1) < 0\) এবং \(f(3) > 0\), তাই \((1, 3)\) অন্তরালে \(f(x) = 0\)-এর অন্তত একটি বীজ আছে।<br/>এখন \(x\)-এর সাপেক্ষে \(f(x)\)-কে অবকলন করে পাই:<br/>\(f'(x) = \log x + x \cdot \frac{1}{x} + 1 = \log x + 2\)<br/>সকল \(x \in (1, 3)\)-এর জন্য \(\log x > 0\), তাই \(f'(x) > 2 > 0\)।<br/>অর্থাৎ \([1, 3]\) অন্তরালে \(f(x)\) যথার্থ ক্রমবর্ধমান, যার ফলে \((1, 3)\)-তে \(f(x) = 0\)-এর সর্বাধিক একটিই বীজ থাকতে পারে।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(f(x)\) \([1, 3]\) অন্তরালে চিহ্ন পরিবর্তন করে এবং যথার্থ ক্রমবর্ধমান, তাই \(x \log x = 3 - x\) সমীকরণের \((1, 3)\)-তে একটিই বীজ আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>has no root in \((1, 3)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>has exactly one root in \((1, 3)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x \log x - (3 - x) > 0\) in \([1, 3]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x \log x - (3 - x) < 0\) in \([1, 3]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:intermediate-value-theorem</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q55 - Maximum area of triangle inscribed in parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the parabola \(y^2 = 4x\). Let \(P\) and \(Q\) be points on the parabola where \(P(4, -4)\) and \(Q(9, 6)\). Let \(R\) be a point on the arc of the parabola between \(P\) and \(Q\). Then the area of \(\triangle PQR\) is largest when</p><hr/><p>অধিবৃত্ত \(y^2 = 4x\)-টির উপরিস্থ \(P(4, -4)\) ও \(Q(9, 6)\) দুটি বিন্দু। মনে কর অধিবৃত্তের উপরে, \(P\) ও \(Q\)-এর মধ্যবর্তী বক্ররেখায় \(R\) একটি বিন্দু। সেক্ষেত্রে \(\triangle PQR\)-এর ক্ষেত্রফল সর্বোচ্চ হলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have the parabola \(y^2 = 4x\) with two fixed points \(P(4, -4)\) and \(Q(9, 6)\) on it. Point \(R\) lies on the parabolic arc between \(P\) and \(Q\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Along the arc between \(P(4, -4)\) and \(Q(9, 6)\), the \(y\)-coordinate of \(R\) lies in \((-4, 6)\). Since the base \(PQ\) is fixed, maximizing the area of \(\triangle PQR\) is equivalent to maximizing the perpendicular distance from \(R\) to the chord \(PQ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The point on a smooth convex arc at maximum perpendicular distance from a chord is the point where the tangent to the curve is parallel to the chord.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The slope of chord \(PQ\) is:<br/>\(m_{PQ} = \frac{6 - (-4)}{9 - 4} = \frac{10}{5} = 2\)<br/>Differentiating the parabola \(y^2 = 4x\) with respect to \(x\):<br/>\(2y\frac{dy}{dx} = 4 \implies \frac{dy}{dx} = \frac{2}{y}\)<br/>Equating the slope of the tangent at \(R(x, y)\) to \(m_{PQ}\):<br/>\(\frac{2}{y} = 2 \implies y = 1\)<br/>Substituting \(y = 1\) into \(y^2 = 4x\):<br/>\(1^2 = 4x \implies x = \frac{1}{4}\)<br/>Thus, \(R = \left(\frac{1}{4}, 1\right)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(y = 1 \in (-4, 6)\), the point \(R\left(\frac{1}{4}, 1\right)\) indeed lies on the arc between \(P\) and \(Q\). Therefore, the area of \(\triangle PQR\) is largest at \(R\left(\frac{1}{4}, 1\right)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(y^2 = 4x\) অধিবৃত্তের ওপর দুটি নির্দিষ্ট বিন্দু \(P(4, -4)\) এবং \(Q(9, 6)\) অবস্থিত। \(P\) ও \(Q\)-এর মধ্যবর্তী অধিবৃত্তীয় বক্রাংশে \(R\) একটি বিন্দু।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(P(4, -4)\) এবং \(Q(9, 6)\)-এর মধ্যবর্তী বক্রাংশে \(R\) বিন্দুর কোটি \(y \in (-4, 6)\)। যেহেতু ভূমি \(PQ\)-এর দৈর্ঘ্য স্থির, তাই \(\triangle PQR\)-এর ক্ষেত্রফল সর্বোচ্চ হওয়া এবং \(PQ\) জ্যা থেকে \(R\) বিন্দুর লম্ব দূরত্ব সর্বোচ্চ হওয়া সমতুল্য।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>একটি মসৃণ উত্তল বক্রাংশের ওপর অবস্থিত যে বিন্দুতে জ্যা-এর সাথে স্পর্শক সমান্তরাল হয়, সেই বিন্দুটি জ্যা থেকে সর্বাধিক লম্ব দূরত্বে অবস্থান করে।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(PQ\) জ্যা-এর নতি হল:<br/>\(m_{PQ} = \frac{6 - (-4)}{9 - 4} = \frac{10}{5} = 2\)<br/>\(y^2 = 4x\) অধিবৃত্তকে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(2y\frac{dy}{dx} = 4 \implies \frac{dy}{dx} = \frac{2}{y}\)<br/>\(R(x, y)\) বিন্দুতে স্পর্শকের নতিকে \(m_{PQ}\)-এর সমান করে পাই:<br/>\(\frac{2}{y} = 2 \implies y = 1\)<br/>\(y^2 = 4x\) সমীকরণে \(y = 1\) বসিয়ে পাই:<br/>\(1^2 = 4x \implies x = \frac{1}{4}\)<br/>সুতরাং, \(R = \left(\frac{1}{4}, 1\right)\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(y = 1 \in (-4, 6)\), তাই \(R\left(\frac{1}{4}, 1\right)\) বিন্দুটি \(P\) ও \(Q\)-এর মধ্যবর্তী বক্রাংশেই অবস্থিত। অতএব, \(R\left(\frac{1}{4}, 1\right)\) বিন্দুতে \(\triangle PQR\)-এর ক্ষেত্রফল সর্বোচ্চ হয়।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\angle PQR = 90^\circ\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R(4, 4)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(R\left(\frac{1}{4}, 1\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(R\left(1, \frac{1}{4}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q56 - Related rates of sliding ladder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ladder \(20\text{ ft}\) long leans against a vertical wall. The top end slides downwards at the rate of \(2\text{ ft}\) per second. The rate at which the lower end moves on a horizontal floor when it is \(12\text{ ft}\) from the wall is</p><hr/><p>\(20\) ফুট লম্বা একটি মই খাড়া দেওয়ালে হেলান দিয়ে আছে। মইটির শীর্ষবিন্দু সেকেন্ডে \(2\) ফুট হারে নিচের দিকে নামছে। মই-এর নিম্ন প্রান্তবিন্দু যখন দেওয়াল থেকে \(12\) ফুট দূরে তখন তার সরণের হার হ'ল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of the ladder \(L = 20\text{ ft}\). The top end slides down at \(\frac{dy}{dt} = -2\text{ ft/s}\). We want the horizontal speed \(\frac{dx}{dt}\) when the lower end is at \(x = 12\text{ ft}\) from the wall.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x\) be the horizontal distance of the foot of the ladder from the wall and \(y\) be the vertical height of the top of the ladder above the floor, both measured in feet at time \(t\) seconds. Since the top moves downward, \(\frac{dy}{dt} < 0\), and since the bottom moves away from the wall, \(\frac{dx}{dt} > 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Pythagorean theorem, \(x^2 + y^2 = L^2\). Differentiating with respect to time \(t\) gives \(2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>When \(x = 12\text{ ft}\) and \(L = 20\text{ ft}\), the height \(y\) is:<br/>\(y = \sqrt{20^2 - 12^2} = \sqrt{400 - 144} = \sqrt{256} = 16\text{ ft}\)<br/>Differentiating \(x^2 + y^2 = 400\) with respect to \(t\):<br/>\(x\frac{dx}{dt} + y\frac{dy}{dt} = 0\)<br/>Substituting \(x = 12\), \(y = 16\), and \(\frac{dy}{dt} = -2\):<br/>\(12\frac{dx}{dt} + 16(-2) = 0\)<br/>\(12\frac{dx}{dt} = 32 \implies \frac{dx}{dt} = \frac{32}{12} = \frac{8}{3}\text{ ft/s}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>The positive sign confirms the lower end moves away from the wall, and the magnitude \(\frac{8}{3}\text{ ft/s}\) is physically reasonable. Hence, the rate is \(\frac{8}{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>মইটির দৈর্ঘ্য \(L = 20\text{ ফুট}\)। মইটির শীর্ষবিন্দু নিচের দিকে নামার হার \(\frac{dy}{dt} = -2\text{ ফুট/সেকেন্ড}\)। দেওয়াল থেকে নিম্ন প্রান্তের দূরত্ব \(x = 12\text{ ফুট}\) হলে তার সরণের হার \(\frac{dx}{dt}\) নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(t\) সেকেন্ড সময়ে দেওয়াল থেকে মইটির পাদদেশের অনুভূমিক দূরত্ব \(x\) এবং মেঝে থেকে শীর্ষবিন্দুর উল্লম্ব উচ্চতা \(y\) (উভয়ই ফুটে পরিমাপ করা হয়েছে)। শীর্ষবিন্দু নিচে নামায় \(\frac{dy}{dt} < 0\) এবং পাদদেশ দূরে সরায় \(\frac{dx}{dt} > 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>পিথাগোরাসের উপপাদ্য অনুযায়ী, \(x^2 + y^2 = L^2\)। সময়ের \(t\)-এর সাপেক্ষে অবকলন করে পাই \(2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 12\text{ ফুট}\) এবং \(L = 20\text{ ফুট}\) হলে উচ্চতা \(y\) হবে:<br/>\(y = \sqrt{20^2 - 12^2} = \sqrt{400 - 144} = \sqrt{256} = 16\text{ ফুট}\)<br/>\(x^2 + y^2 = 400\)-কে \(t\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(x\frac{dx}{dt} + y\frac{dy}{dt} = 0\)<br/>\(x = 12\), \(y = 16\) এবং \(\frac{dy}{dt} = -2\) বসিয়ে পাই:<br/>\(12\frac{dx}{dt} + 16(-2) = 0\)<br/>\(12\frac{dx}{dt} = 32 \implies \frac{dx}{dt} = \frac{32}{12} = \frac{8}{3}\text{ ফুট/সেকেন্ড}\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>ধনাত্মক চিহ্ন নির্দেশ করে যে নিম্ন প্রান্তবিন্দু দেওয়াল থেকে দূরে সরছে, এবং \(\frac{8}{3}\text{ ফুট/সেকেন্ড}\) মানটি ভৌতভাবে যুক্তিসঙ্গত। অতএব, নির্ণেয় সরণের হার হল \(\frac{8}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{8}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{6}{5}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{17}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:rate-of-change</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q57 - Inequality between (a+b)^p and a^p+b^p</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(0 \leq p \leq 1\) and for any positive \(a, b\); let \(I(p) = (a + b)^p\), \(J(p) = a^p + b^p\), then</p><hr/><p>\(0 \leq p \leq 1\) এবং যে কোন ধনাত্মক রাশি \(a, b\)-এর জন্য মনে কর \(I(p) = (a + b)^p\) এবং \(J(p) = a^p + b^p\), সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 \leq p \leq 1\) and \(a, b > 0\), with \(I(p) = (a + b)^p\) and \(J(p) = a^p + b^p\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a > 0\) and \(b > 0\), we have \(a + b > 0\), so we can divide by \((a + b)^p > 0\) without changing inequality directions.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any \(t \in (0, 1)\) and exponent \(p \in [0, 1]\), \(t^p \geq t\) (with equality when \(p = 1\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = \frac{a}{a + b}\) and \(v = \frac{b}{a + b}\). Since \(a, b > 0\), we have \(0 < u < 1\), \(0 < v < 1\), and \(u + v = 1\).<br/>For \(0 \leq p \leq 1\):<br/>\(u^p \geq u\) and \(v^p \geq v\)<br/>Adding these two inequalities:<br/>\(u^p + v^p \geq u + v = 1\)<br/>Substituting back \(u = \frac{a}{a + b}\) and \(v = \frac{b}{a + b}\):<br/>\(\left(\frac{a}{a + b}\right)^p + \left(\frac{b}{a + b}\right)^p \geq 1\)<br/>Multiplying both sides by \((a + b)^p > 0\):<br/>\(a^p + b^p \geq (a + b)^p \implies I(p) \leq J(p)\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking boundary values: at \(p = 0\), \(I(0) = 1 \leq 2 = J(0)\); at \(p = 1\), \(I(1) = a + b = J(1)\). Thus, \(I(p) \leq J(p)\) holds for all \(0 \leq p \leq 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(0 \leq p \leq 1\) এবং \(a, b > 0\)-এর জন্য \(I(p) = (a + b)^p\) ও \(J(p) = a^p + b^p\) প্রদত্ত।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(a > 0\) ও \(b > 0\), তাই \(a + b > 0\)। ফলে অসমতার দিক পরিবর্তন না করেই \((a + b)^p > 0\) দিয়ে ভাগ বা গুণ করা যায়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো \(t \in (0, 1)\) এবং \(p \in [0, 1]\)-এর জন্য \(t^p \geq t\) হয় (যেখানে \(p = 1\) হলে সমতা চিহ্ন বজায় থাকে)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(u = \frac{a}{a + b}\) এবং \(v = \frac{b}{a + b}\)। যেহেতু \(a, b > 0\), তাই \(0 < u < 1\), \(0 < v < 1\) এবং \(u + v = 1\)।<br/>\(0 \leq p \leq 1\)-এর জন্য:<br/>\(u^p \geq u\) এবং \(v^p \geq v\)<br/>অসমতা দুটি যোগ করে পাই:<br/>\(u^p + v^p \geq u + v = 1\)<br/>\(u = \frac{a}{a + b}\) ও \(v = \frac{b}{a + b}\) বসিয়ে পাই:<br/>\(\left(\frac{a}{a + b}\right)^p + \left(\frac{b}{a + b}\right)^p \geq 1\)<br/>উভয় পক্ষকে \((a + b)^p > 0\) দ্বারা গুণ করে পাই:<br/>\(a^p + b^p \geq (a + b)^p \implies I(p) \leq J(p)\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রান্তীয় মান যাচাই করলে: \(p = 0\) হলে \(I(0) = 1 \leq 2 = J(0)\) এবং \(p = 1\) হলে \(I(1) = a + b = J(1)\)। অতএব, সকল \(0 \leq p \leq 1\)-এর জন্য \(I(p) \leq J(p)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(p) > J(p)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I(p) \leq J(p)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(p) < J(p)\) in \([0, \frac{p}{2}]\) &amp; \(I(p) > J(p)\) in \([\frac{p}{2}, \infty)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I(p) < J(p)\) in \([\frac{p}{2}, \infty)\) &amp; \(J(p) < I(p)\) in \([0, \frac{p}{2}]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:inequalities</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q58 - Coplanar vector with given projection on another vector</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{\alpha} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{\beta} = \hat{i} - \hat{j} - \hat{k}\) and \(\vec{\gamma} = -\hat{i} + \hat{j} - \hat{k}\) be three vectors. A vector \(\vec{\delta}\), in the plane of \(\vec{\alpha}\) and \(\vec{\beta}\), whose projection on \(\vec{\gamma}\) is \(\frac{1}{\sqrt{3}}\), is given by</p><hr/><p>মনে কর \(\vec{\alpha} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{\beta} = \hat{i} - \hat{j} - \hat{k}\), \(\vec{\gamma} = -\hat{i} + \hat{j} - \hat{k}\) তিনটি ভেক্টর। \(\vec{\alpha}\) ও \(\vec{\beta}\)-এর তলে অবস্থিত একটি ভেক্টর \(\vec{\delta}\), যার প্রক্ষেপ \(\vec{\gamma}\)-এর উপর হল \(\frac{1}{\sqrt{3}}\)। \(\vec{\delta}\) হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have three vectors \(\vec{\alpha} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{\beta} = \hat{i} - \hat{j} - \hat{k}\), and \(\vec{\gamma} = -\hat{i} + \hat{j} - \hat{k}\). The vector \(\vec{\delta}\) lies in the plane of \(\vec{\alpha}\) and \(\vec{\beta}\), and its projection on \(\vec{\gamma}\) is \(\frac{1}{\sqrt{3}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\vec{\delta}\) is coplanar with \(\vec{\alpha}\) and \(\vec{\beta}\), it can be written as a linear combination \(\vec{\delta} = \lambda\vec{\alpha} + \mu\vec{\beta}\) for some scalars \(\lambda, \mu \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The scalar projection of \(\vec{\delta}\) on \(\vec{\gamma}\) is given by \(\frac{\vec{\delta} \cdot \vec{\gamma}}{|\vec{\gamma}|}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expressing \(\vec{\delta}\) in terms of \(\vec{\alpha}\) and \(\vec{\beta}\):<br/>\(\vec{\delta} = \lambda(\hat{i} + \hat{j} + \hat{k}) + \mu(\hat{i} - \hat{j} - \hat{k}) = (\lambda + \mu)\hat{i} + (\lambda - \mu)\hat{j} + (\lambda - \mu)\hat{k}\)<br/>Notice that the \(\hat{j}\) and \(\hat{k}\) components of \(\vec{\delta}\) must be equal. Let \(x = \lambda + \mu\) and \(y = \lambda - \mu\), so \(\vec{\delta} = x\hat{i} + y\hat{j} + y\hat{k}\).<br/>Now, \(|\vec{\gamma}| = \sqrt{(-1)^2 + 1^2 + (-1)^2} = \sqrt{3}\).<br/>Using the projection condition:<br/>\(\frac{\vec{\delta} \cdot \vec{\gamma}}{|\vec{\gamma}|} = \frac{1}{\sqrt{3}} \implies \vec{\delta} \cdot \vec{\gamma} = 1\)<br/>Computing the dot product:<br/>\((x)(-1) + (y)(1) + (y)(-1) = 1 \implies -x = 1 \implies x = -1\)<br/>Thus, any vector of the form \(\vec{\delta} = -\hat{i} + y\hat{j} + y\hat{k}\) (\(y \in \mathbb{R}\)) satisfies both conditions.</p><p><strong>Step 5: Check and Final Answer</strong><br/>In particular, taking \(y = -3\) gives \(-\hat{i} - 3\hat{j} - 3\hat{k}\) (with \(\lambda = -2, \mu = 1\)) and taking \(y = 3\) gives \(-\hat{i} + 3\hat{j} + 3\hat{k}\) (with \(\lambda = 1, \mu = -2\)). Both vectors satisfy all given conditions.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>তিনটি ভেক্টর প্রদত্ত: \(\vec{\alpha} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{\beta} = \hat{i} - \hat{j} - \hat{k}\) এবং \(\vec{\gamma} = -\hat{i} + \hat{j} - \hat{k}\)। \(\vec{\delta}\) ভেক্টরটি \(\vec{\alpha}\) ও \(\vec{\beta}\)-এর তলে অবস্থিত এবং \(\vec{\gamma}\)-এর উপর এর প্রক্ষেপ \(\frac{1}{\sqrt{3}}\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(\vec{\delta}\) ভেক্টরটি \(\vec{\alpha}\) ও \(\vec{\beta}\)-এর সমতলীয়, তাই কোনো স্কেলার \(\lambda, \mu \in \mathbb{R}\)-এর জন্য \(\vec{\delta} = \lambda\vec{\alpha} + \mu\vec{\beta}\) আকারে লেখা যায়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\vec{\gamma}\)-এর উপর \(\vec{\delta}\)-এর স্কেলার প্রক্ষেপ হল \(\frac{\vec{\delta} \cdot \vec{\gamma}}{|\vec{\gamma}|}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\vec{\delta}\)-কে \(\vec{\alpha}\) ও \(\vec{\beta}\)-এর মাধ্যমে প্রকাশ করে পাই:<br/>\(\vec{\delta} = \lambda(\hat{i} + \hat{j} + \hat{k}) + \mu(\hat{i} - \hat{j} - \hat{k}) = (\lambda + \mu)\hat{i} + (\lambda - \mu)\hat{j} + (\lambda - \mu)\hat{k}\)<br/>লক্ষ্য করি যে \(\vec{\delta}\)-এর \(\hat{j}\) এবং \(\hat{k}\) উপাংশ দুটি সমান। ধরি \(x = \lambda + \mu\) এবং \(y = \lambda - \mu\), অর্থাৎ \(\vec{\delta} = x\hat{i} + y\hat{j} + y\hat{k}\)।<br/>এখন, \(|\vec{\gamma}| = \sqrt{(-1)^2 + 1^2 + (-1)^2} = \sqrt{3}\)।<br/>প্রক্ষেপের শর্ত প্রয়োগ করে পাই:<br/>\(\frac{\vec{\delta} \cdot \vec{\gamma}}{|\vec{\gamma}|} = \frac{1}{\sqrt{3}} \implies \vec{\delta} \cdot \vec{\gamma} = 1\)<br/>ডট গুণফল নির্ণয় করে পাই:<br/>\((x)(-1) + (y)(1) + (y)(-1) = 1 \implies -x = 1 \implies x = -1\)<br/>সুতরাং, \(\vec{\delta} = -\hat{i} + y\hat{j} + y\hat{k}\) (\(y \in \mathbb{R}\)) আকারের যেকোনো ভেক্টর উভয় শর্তই সিদ্ধ করে।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বিশেষত, \(y = -3\) নিলে \(-\hat{i} - 3\hat{j} - 3\hat{k}\) (\(\lambda = -2, \mu = 1\)) এবং \(y = 3\) নিলে \(-\hat{i} + 3\hat{j} + 3\hat{k}\) (\(\lambda = 1, \mu = -2\)) পাওয়া যায়, এবং উভয় ভেক্টরই প্রদত্ত সকল শর্ত পূরণ করে।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\hat{i} - 3\hat{j} - 3\hat{k}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{i} - 3\hat{j} - 3\hat{k}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\hat{i} + 3\hat{j} + 3\hat{k}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\hat{i} + 3\hat{j} - 3\hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:coplanar-vectors-and-projection</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q59 - Unit vector perpendicular to two given unit vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{\alpha}, \vec{\beta}, \vec{\gamma}\) be three unit vectors such that \(\vec{\alpha} \cdot \vec{\beta} = \vec{\alpha} \cdot \vec{\gamma} = 0\) and the angle between \(\vec{\beta}\) and \(\vec{\gamma}\) is \(30^\circ\). Then \(\vec{\alpha}\) is</p><hr/><p>মনে কর \(\vec{\alpha}, \vec{\beta}, \vec{\gamma}\) তিনটি একক ভেক্টর এমন যে \(\vec{\alpha} \cdot \vec{\beta} = \vec{\alpha} \cdot \vec{\gamma} = 0\) এবং \(\vec{\beta}\) ও \(\vec{\gamma}\)-এর মধ্যেকার কোণ \(30^\circ\)। সেক্ষেত্রে \(\vec{\alpha}\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given three unit vectors \(\vec{\alpha}, \vec{\beta}, \vec{\gamma}\) (so \(|\vec{\alpha}| = |\vec{\beta}| = |\vec{\gamma}| = 1\)) such that \(\vec{\alpha} \cdot \vec{\beta} = 0\), \(\vec{\alpha} \cdot \vec{\gamma} = 0\), and the angle between \(\vec{\beta}\) and \(\vec{\gamma}\) is \(30^\circ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the angle between \(\vec{\beta}\) and \(\vec{\gamma}\) is \(30^\circ \neq 0^\circ, 180^\circ\), \(\vec{\beta}\) and \(\vec{\gamma}\) are non-collinear and their cross product \(\vec{\beta} \times \vec{\gamma}\) is non-zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A vector perpendicular to both \(\vec{\beta}\) and \(\vec{\gamma}\) is parallel to \(\vec{\beta} \times \vec{\gamma}\). The magnitude of the cross product is \(|\vec{\beta} \times \vec{\gamma}| = |\vec{\beta}||\vec{\gamma}|\sin\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\vec{\alpha} \cdot \vec{\beta} = 0\) and \(\vec{\alpha} \cdot \vec{\gamma} = 0\), \(\vec{\alpha}\) is perpendicular to both \(\vec{\beta}\) and \(\vec{\gamma}\). Therefore:<br/>\(\vec{\alpha} = \lambda (\vec{\beta} \times \vec{\gamma})\) for some scalar \(\lambda \in \mathbb{R}\).<br/>Taking magnitudes on both sides:<br/>\(|\vec{\alpha}| = |\lambda| |\vec{\beta} \times \vec{\gamma}| = |\lambda| |\vec{\beta}| |\vec{\gamma}| \sin 30^\circ\)<br/>Substituting \(|\vec{\alpha}| = |\vec{\beta}| = |\vec{\gamma}| = 1\) and \(\sin 30^\circ = \frac{1}{2}\):<br/>\(1 = |\lambda| (1)(1)\left(\frac{1}{2}\right) \implies |\lambda| = 2 \implies \lambda = \pm 2\)<br/>Hence, \(\vec{\alpha} = \pm 2(\vec{\beta} \times \vec{\gamma})\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the magnitude: \(|\pm 2(\vec{\beta} \times \vec{\gamma})| = 2 \cdot 1 \cdot 1 \cdot \frac{1}{2} = 1\), and both signs give vectors perpendicular to \(\vec{\beta}\) and \(\vec{\gamma}\). Thus, \(\vec{\alpha} = \pm 2(\vec{\beta} \times \vec{\gamma})\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>তিনটি একক ভেক্টর \(\vec{\alpha}, \vec{\beta}, \vec{\gamma}\) প্রদত্ত (অর্থাৎ \(|\vec{\alpha}| = |\vec{\beta}| = |\vec{\gamma}| = 1\)), যেখানে \(\vec{\alpha} \cdot \vec{\beta} = 0\), \(\vec{\alpha} \cdot \vec{\gamma} = 0\) এবং \(\vec{\beta}\) ও \(\vec{\gamma}\)-এর মধ্যবর্তী কোণ \(30^\circ\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(\vec{\beta}\) ও \(\vec{\gamma}\)-এর মধ্যবর্তী কোণ \(30^\circ \neq 0^\circ, 180^\circ\), তাই \(\vec{\beta}\) ও \(\vec{\gamma}\) অসমরেখ এবং এদের ভেক্টর গুণফল \(\vec{\beta} \times \vec{\gamma}\) অশূন্য।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\vec{\beta}\) ও \(\vec{\gamma}\) উভয়ের ওপর লম্ব ভেক্টর \(\vec{\beta} \times \vec{\gamma}\)-এর সমান্তরাল হয়। ভেক্টর গুণফলের মান হল \(|\vec{\beta} \times \vec{\gamma}| = |\vec{\beta}||\vec{\gamma}|\sin\theta\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(\vec{\alpha} \cdot \vec{\beta} = 0\) এবং \(\vec{\alpha} \cdot \vec{\gamma} = 0\), তাই \(\vec{\alpha}\) ভেক্টরটি \(\vec{\beta}\) ও \(\vec{\gamma}\) উভয়ের ওপর লম্ব। সুতরাং কোনো স্কেলার \(\lambda \in \mathbb{R}\)-এর জন্য:<br/>\(\vec{\alpha} = \lambda (\vec{\beta} \times \vec{\gamma})\)<br/>উভয় পক্ষের মান নিয়ে পাই:<br/>\(|\vec{\alpha}| = |\lambda| |\vec{\beta} \times \vec{\gamma}| = |\lambda| |\vec{\beta}| |\vec{\gamma}| \sin 30^\circ\)<br/>\(|\vec{\alpha}| = |\vec{\beta}| = |\vec{\gamma}| = 1\) এবং \(\sin 30^\circ = \frac{1}{2}\) বসিয়ে পাই:<br/>\(1 = |\lambda| (1)(1)\left(\frac{1}{2}\right) \implies |\lambda| = 2 \implies \lambda = \pm 2\)<br/>অতএব, \(\vec{\alpha} = \pm 2(\vec{\beta} \times \vec{\gamma})\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>মান যাচাই করলে পাই \(|\pm 2(\vec{\beta} \times \vec{\gamma})| = 2 \cdot 1 \cdot 1 \cdot \frac{1}{2} = 1\), এবং উভয় চিহ্নের ক্ষেত্রেই ভেক্টরটি \(\vec{\beta}\) ও \(\vec{\gamma}\)-এর ওপর লম্ব। অতএব, \(\vec{\alpha} = \pm 2(\vec{\beta} \times \vec{\gamma})\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2(\vec{\beta} \times \vec{\gamma})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-2(\vec{\beta} \times \vec{\gamma})\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm 2(\vec{\beta} \times \vec{\gamma})\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\((\vec{\beta} \times \vec{\gamma})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:cross-product-of-vectors</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q60 - Nature of ratio of sum and difference of equal-modulus complex numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z_1\) and \(z_2\) be complex numbers such that \(z_1 \neq z_2\) and \(|z_1| = |z_2|\). If \(\text{Re}(z_1) > 0\) and \(\text{Im}(z_2) < 0\), then \(\frac{z_1 + z_2}{z_1 - z_2}\) is</p><hr/><p>মনে কর \(z_1\) ও \(z_2\) দুটি জটিল রাশি এমন যে \(z_1 \neq z_2\) ও \(|z_1| = |z_2|\)। যদি \(\text{Re}(z_1) > 0\) ও \(\text{Im}(z_2) < 0\) হয় তবে \(\frac{z_1 + z_2}{z_1 - z_2}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have two complex numbers \(z_1\) and \(z_2\) with \(z_1 \neq z_2\), \(|z_1| = |z_2|\), \(\text{Re}(z_1) > 0\), and \(\text{Im}(z_2) < 0\). We need to determine the nature of \(w = \frac{z_1 + z_2}{z_1 - z_2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(z_1 \neq z_2\), the denominator \(z_1 - z_2 \neq 0\), so \(w\) is well-defined. A complex number \(w\) has \(\overline{w} = -w\) if and only if \(\text{Re}(w) = 0\) (purely imaginary).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any complex number \(z\), \(z\overline{z} = |z|^2\). Also, \(\overline{z_1 \pm z_2} = \overline{z_1} \pm \overline{z_2}\) and \(\overline{\left(\frac{u}{v}\right)} = \frac{\overline{u}}{\overline{v}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply the numerator and denominator of \(w = \frac{z_1 + z_2}{z_1 - z_2}\) by \(\overline{z_1 - z_2} = \overline{z_1} - \overline{z_2}\):<br/>\(w = \frac{(z_1 + z_2)(\overline{z_1} - \overline{z_2})}{|z_1 - z_2|^2} = \frac{z_1\overline{z_1} - z_2\overline{z_2} + z_2\overline{z_1} - z_1\overline{z_2}}{|z_1 - z_2|^2}\)<br/>Using \(z_1\overline{z_1} = |z_1|^2\), \(z_2\overline{z_2} = |z_2|^2\), and \(|z_1| = |z_2|\):<br/>\(|z_1|^2 - |z_2|^2 = 0\)<br/>Thus:<br/>\(w = \frac{z_2\overline{z_1} - z_1\overline{z_2}}{|z_1 - z_2|^2} = \frac{z_2\overline{z_1} - \overline{z_2\overline{z_1}}}{|z_1 - z_2|^2} = \frac{2i\,\text{Im}(z_2\overline{z_1})}{|z_1 - z_2|^2}\)<br/>Since \(\frac{2\,\text{Im}(z_2\overline{z_1})}{|z_1 - z_2|^2}\) is a real number, \(\text{Re}(w) = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For instance, taking \(z_1 = 1 + i\) and \(z_2 = 1 - i\) gives \(|z_1| = |z_2| = \sqrt{2}\), \(\text{Re}(z_1) = 1 > 0\), \(\text{Im}(z_2) = -1 < 0\), and \(\frac{z_1 + z_2}{z_1 - z_2} = \frac{2}{2i} = -i\), which is purely imaginary. Hence, \(\frac{z_1 + z_2}{z_1 - z_2}\) is purely imaginary.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>দুটি জটিল সংখ্যা \(z_1\) ও \(z_2\) এমন যে \(z_1 \neq z_2\), \(|z_1| = |z_2|\), \(\text{Re}(z_1) > 0\) এবং \(\text{Im}(z_2) < 0\)। আমাদের \(w = \frac{z_1 + z_2}{z_1 - z_2}\)-এর প্রকৃতি নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(z_1 \neq z_2\), তাই হর \(z_1 - z_2 \neq 0\), ফলে \(w\) সুসংজ্ঞাত। কোনো জটিল সংখ্যা \(w\)-এর জন্য \(\overline{w} = -w\) হয় যদি ও কেবল যদি \(\text{Re}(w) = 0\) (পুরোপুরি কাল্পনিক) হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যেকোনো জটিল সংখ্যা \(z\)-এর জন্য \(z\overline{z} = |z|^2\)। এছাড়া \(\overline{z_1 \pm z_2} = \overline{z_1} \pm \overline{z_2}\) এবং \(\overline{\left(\frac{u}{v}\right)} = \frac{\overline{u}}{\overline{v}}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(w = \frac{z_1 + z_2}{z_1 - z_2}\)-এর লব ও হরকে \(\overline{z_1 - z_2} = \overline{z_1} - \overline{z_2}\) দ্বারা গুণ করে পাই:<br/>\(w = \frac{(z_1 + z_2)(\overline{z_1} - \overline{z_2})}{|z_1 - z_2|^2} = \frac{z_1\overline{z_1} - z_2\overline{z_2} + z_2\overline{z_1} - z_1\overline{z_2}}{|z_1 - z_2|^2}\)<br/>\(z_1\overline{z_1} = |z_1|^2\), \(z_2\overline{z_2} = |z_2|^2\) এবং \(|z_1| = |z_2|\) ব্যবহার করে পাই:<br/>\(|z_1|^2 - |z_2|^2 = 0\)<br/>সুতরাং:<br/>\(w = \frac{z_2\overline{z_1} - z_1\overline{z_2}}{|z_1 - z_2|^2} = \frac{z_2\overline{z_1} - \overline{z_2\overline{z_1}}}{|z_1 - z_2|^2} = \frac{2i\,\text{Im}(z_2\overline{z_1})}{|z_1 - z_2|^2}\)<br/>যেহেতু \(\frac{2\,\text{Im}(z_2\overline{z_1})}{|z_1 - z_2|^2}\) একটি বাস্তব সংখ্যা, তাই \(\text{Re}(w) = 0\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উদাহরণস্বরূপ, \(z_1 = 1 + i\) এবং \(z_2 = 1 - i\) নিলে \(|z_1| = |z_2| = \sqrt{2}\), \(\text{Re}(z_1) = 1 > 0\), \(\text{Im}(z_2) = -1 < 0\) হয় এবং \(\frac{z_1 + z_2}{z_1 - z_2} = \frac{2}{2i} = -i\), যা পুরোপুরি কাল্পনিক। অতএব, \(\frac{z_1 + z_2}{z_1 - z_2}\) একটি পুরোপুরি কাল্পনিক রাশি।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>One</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>real and positive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>real and negative</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>purely imaginary</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:complex-conjugates-and-modulus</text></tag>
+      <tag><text>chapter:complex-numbers</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q61 - Selecting four non-consecutive numbers from 20 consecutive integers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From a collection of \(20\) consecutive natural numbers, four are selected such that they are not consecutive. The number of such selections is</p><hr/><p>\(20\)টি পরপর স্বাভাবিক সংখ্যার সমষ্টি থেকে চারটি সংখ্যা এমন ভাবে বেছে নেওয়া হল যে সংখ্যাগুলি পরপর ক্রমিক সংখ্যা নয়। এরকম বেছে নেওয়ার সংখ্যা</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have a set of \(20\) consecutive natural numbers (say \(\{1, 2, \dots, 20\}\)), and we need to select \(4\) numbers such that the \(4\) selected numbers are not all consecutive.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the complement counting principle, the number of valid selections equals the total number of \(4\)-element subsets minus the number of \(4\)-element subsets consisting of four consecutive integers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of ways to choose \(r\) items from \(n\) distinct items is \(\binom{n}{r} = \frac{n!}{r!(n - r)!}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of ways to select \(4\) numbers from \(20\):<br/>\(\binom{20}{4} = \frac{20 \times 19 \times 18 \times 17}{4 \times 3 \times 2 \times 1} = 5 \times 19 \times 3 \times 17 = 285 \times 17\)<br/>Number of ways to select \(4\) consecutive numbers from \(\{1, 2, \dots, 20\}\):<br/>The possible consecutive quadruples are \((1, 2, 3, 4), (2, 3, 4, 5), \dots, (17, 18, 19, 20)\), which gives \(17\) selections.<br/>Subtracting the consecutive selections from the total selections:<br/>\(\text{Required number of selections} = 285 \times 17 - 17 = (285 - 1) \times 17 = 284 \times 17\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Factoring out \(17\) cleanly yields \(284 \times 17 = 4828\), which is positive and less than \(\binom{20}{4} = 4845\). Hence, the number of such selections is \(284 \times 17\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(20\)টি পরপর স্বাভাবিক সংখ্যার (যেমন \(\{1, 2, \dots, 20\}\)) সমষ্টি থেকে \(4\)টি সংখ্যা এমনভাবে নির্বাচন করতে হবে যাতে নির্বাচিত \(4\)টি সংখ্যা পরপর ক্রমিক না হয়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পূরক গণনা নীতি ব্যবহার করে, মোট \(4\)-সদস্যের উপসেটের সংখ্যা থেকে পরপর \(4\)টি ক্রমিক সংখ্যাবিশিষ্ট উপসেটের সংখ্যা বিয়োগ করলে নির্ণেয় নির্বাচনের সংখ্যা পাওয়া যাবে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\)টি ভিন্ন বস্তু থেকে \(r\)টি বস্তু নির্বাচনের উপায়ের সংখ্যা হল \(\binom{n}{r} = \frac{n!}{r!(n - r)!}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(20\)টি সংখ্যা থেকে যেকোনো \(4\)টি সংখ্যা নির্বাচনের মোট উপায়:<br/>\(\binom{20}{4} = \frac{20 \times 19 \times 18 \times 17}{4 \times 3 \times 2 \times 1} = 5 \times 19 \times 3 \times 17 = 285 \times 17\)<br/>\(\{1, 2, \dots, 20\}\) থেকে পরপর \(4\)টি ক্রমিক সংখ্যা নির্বাচনের উপায়:<br/>সম্ভাব্য ক্রমিক সংখ্যাচতুষ্টয়গুলি হল \((1, 2, 3, 4), (2, 3, 4, 5), \dots, (17, 18, 19, 20)\), অর্থাৎ মোট \(17\)টি উপায়।<br/>মোট উপায় থেকে ক্রমিক নির্বাচনের সংখ্যা বিয়োগ করে পাই:<br/>\text{নির্ণেয় নির্বাচনের সংখ্যা } = 285 \times 17 - 17 = (285 - 1) \times 17 = 284 \times 17</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(17\) কমন নিলে \(284 \times 17 = 4828\) পাওয়া যায়, যা ধনাত্মক এবং \(\binom{20}{4} = 4845\) অপেক্ষা কম। অতএব, এরকম বেছে নেওয়ার সংখ্যা হল \(284 \times 17\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(284 \times 17\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(285 \times 17\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(284 \times 16\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(285 \times 16\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:combinations</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q62 - Least positive integer power of rotation matrix giving identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The least positive integer \(n\) such that \(\begin{pmatrix} \cos \frac{\pi}{4} & \sin \frac{\pi}{4} \\ -\sin \frac{\pi}{4} & \cos \frac{\pi}{4} \end{pmatrix}^n\) is an identity matrix of order \(2\) is</p><hr/><p>\(n\)-এর যে ক্ষুদ্রতম ধনাত্মক পূর্ণসংখ্যা মানের জন্য \(\begin{pmatrix} \cos \frac{\pi}{4} & \sin \frac{\pi}{4} \\ -\sin \frac{\pi}{4} & \cos \frac{\pi}{4} \end{pmatrix}^n\) একটি \(2\) মাত্রার একসম ম্যাট্রিক্স হবে, তা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(2 \times 2\) matrix \(A = \begin{pmatrix} \cos \frac{\pi}{4} & \sin \frac{\pi}{4} \\ -\sin \frac{\pi}{4} & \cos \frac{\pi}{4} \end{pmatrix}\) and need to find the least positive integer \(n\) such that \(A^n = I_2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n \in \mathbb{N}\) (i.e., \(n \geq 1\)), and \(I_2 = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By mathematical induction and the angle addition formulas for sine and cosine, for \(R(\theta) = \begin{pmatrix} \cos \theta & \sin \theta \\ -\sin \theta & \cos \theta \end{pmatrix}\), we have \(R(\theta)^n = R(n\theta) = \begin{pmatrix} \cos n\theta & \sin n\theta \\ -\sin n\theta & \cos n\theta \end{pmatrix}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the power formula with \(\theta = \frac{\pi}{4}\):<br/>\(A^n = \begin{pmatrix} \cos \frac{n\pi}{4} & \sin \frac{n\pi}{4} \\ -\sin \frac{n\pi}{4} & \cos \frac{n\pi}{4} \end{pmatrix}\)<br/>For \(A^n = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\), we must have:<br/>\(\cos \frac{n\pi}{4} = 1\) and \(\sin \frac{n\pi}{4} = 0\)<br/>These equations hold simultaneously if and only if \(\frac{n\pi}{4} = 2k\pi\) for some integer \(k\), which gives \(n = 8k\).<br/>Since \(n\) must be the least positive integer, taking \(k = 1\) gives \(n = 8\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 4\), \(\cos \pi = -1\), so \(A^4 = -I_2 \neq I_2\). Squaring \(A^4\) gives \(A^8 = (-I_2)^2 = I_2\). Hence, the least positive integer is \(n = 8\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(2 \times 2\) ম্যাট্রিক্স \(A = \begin{pmatrix} \cos \frac{\pi}{4} & \sin \frac{\pi}{4} \\ -\sin \frac{\pi}{4} & \cos \frac{\pi}{4} \end{pmatrix}\) প্রদত্ত এবং আমাদের \(n\)-এর ক্ষুদ্রতম ধনাত্মক পূর্ণসংখ্যা মান নির্ণয় করতে হবে যাতে \(A^n = I_2\) হয়।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(n \in \mathbb{N}\) (অর্থাৎ \(n \geq 1\)), এবং \(I_2 = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>গাণিতিক আরোহ পদ্ধতি ও ত্রিকোণমিতিক যোগফল সূত্রের সাহায্যে, \(R(\theta) = \begin{pmatrix} \cos \theta & \sin \theta \\ -\sin \theta & \cos \theta \end{pmatrix}\) হলে \(R(\theta)^n = R(n\theta) = \begin{pmatrix} \cos n\theta & \sin n\theta \\ -\sin n\theta & \cos n\theta \end{pmatrix}\) হয়।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\theta = \frac{\pi}{4}\) বসিয়ে পাই:<br/>\(A^n = \begin{pmatrix} \cos \frac{n\pi}{4} & \sin \frac{n\pi}{4} \\ -\sin \frac{n\pi}{4} & \cos \frac{n\pi}{4} \end{pmatrix}\)<br/>\(A^n = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\) হওয়ার জন্য প্রয়োজন:<br/>\(\cos \frac{n\pi}{4} = 1\) এবং \(\sin \frac{n\pi}{4} = 0\)<br/>এই সমীকরণ দুটি একত্রে সিদ্ধ হয় যদি ও কেবল যদি কোনো পূর্ণসংখ্যা \(k\)-এর জন্য \(\frac{n\pi}{4} = 2k\pi\) হয়, অর্থাৎ \(n = 8k\)।<br/>যেহেতু \(n\) ক্ষুদ্রতম ধনাত্মক পূর্ণসংখ্যা, তাই \(k = 1\) নিলে \(n = 8\) পাওয়া যায়।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 4\) হলে \(\cos \pi = -1\), অর্থাৎ \(A^4 = -I_2 \neq I_2\)। একে বর্গ করলে \(A^8 = (-I_2)^2 = I_2\) হয়। অতএব, ক্ষুদ্রতম ধনাত্মক পূর্ণসংখ্যা \(n = 8\)।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(12\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:matrix-powers</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-2</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

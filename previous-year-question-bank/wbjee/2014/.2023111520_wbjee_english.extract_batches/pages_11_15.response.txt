@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q28 - Differentiability of modulus function at origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f(x) = a \sin|x| + be^{|x|}\) is differentiable at \(x = 0\) when</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the function \(f(x) = a \sin|x| + be^{|x|}\), and we need the condition on \(a\) and \(b\) for \(f(x)\) to be differentiable at \(x = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \ge 0\), \(|x| = x\), and for \(x &lt; 0\), \(|x| = -x\). Note that \(f(x)\) is continuous at \(x = 0\) for all \(a, b\) since \(\lim_{x \to 0} f(x) = b = f(0)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f(x)\) is differentiable at \(x = 0\) if and only if its right-hand derivative \(f'(0^+)\) and left-hand derivative \(f'(0^-)\) both exist finitely and are equal:<br/>\[f'(0^+) = \lim_{h \to 0^+} \frac{f(h) - f(0)}{h}, \quad f'(0^-) = \lim_{h \to 0^-} \frac{f(h) - f(0)}{h}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x &gt; 0\), \(f(x) = a\sin x + be^x\), so:<br/>\[f'(0^+) = \lim_{h \to 0^+} \frac{a\sin h + b(e^h - 1)}{h} = a(1) + b(1) = a + b\]<br/>For \(x &lt; 0\), \(f(x) = a\sin(-x) + be^{-x} = -a\sin x + be^{-x}\), so:<br/>\[f'(0^-) = \lim_{h \to 0^-} \frac{-a\sin h + b(e^{-h} - 1)}{h} = -a(1) - b(1) = -(a + b)\]<br/>Equating \(f'(0^+) = f'(0^-)\):<br/>\[a + b = -(a + b) \implies 2(a + b) = 0 \implies a + b = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(a + b = 0\), \(f'(0^+) = f'(0^-) = 0\), so the derivative at \(x = 0\) exists and equals \(0\). Therefore, \(f(x)\) is differentiable at \(x = 0\) when \(a + b = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3a + b = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3a - b = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a + b = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a - b = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q29 - Equating coefficients in binomial expansions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the coefficient of \(x^8\) in \(\left(ax^2 + \frac{1}{bx}\right)^{13}\) is equal to the coefficient of \(x^{-8}\) in \(\left(ax - \frac{1}{bx^2}\right)^{13}\) then \(a\) and \(b\) will satisfy the relation</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that the coefficient of \(x^8\) in \(\left(ax^2 + \frac{1}{bx}\right)^{13}\) equals the coefficient of \(x^{-8}\) in \(\left(ax - \frac{1}{bx^2}\right)^{13}\), with \(a, b \neq 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In both binomial expansions, \(r\) and \(k\) denote non-negative integers from \(0\) to \(13\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The general term in the binomial expansion of \((u + v)^n\) is \(T_{r+1} = \binom{n}{r} u^{n-r} v^r\). Also, \(\binom{n}{r} = \binom{n}{n-r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In \(\left(ax^2 + \frac{1}{bx}\right)^{13}\), the \((r+1)\)-th term is:<br/>\[T_{r+1} = \binom{13}{r} (ax^2)^{13-r} \left(\frac{1}{bx}\right)^r = \binom{13}{r} a^{13-r} b^{-r} x^{26 - 3r}\]<br/>Setting \(26 - 3r = 8 \implies 3r = 18 \implies r = 6\). Thus, the coefficient of \(x^8\) is \(\binom{13}{6} a^7 b^{-6}\).<br/>In \(\left(ax - \frac{1}{bx^2}\right)^{13}\), the \((k+1)\)-th term is:<br/>\[T'_{k+1} = \binom{13}{k} (ax)^{13-k} \left(-\frac{1}{bx^2}\right)^k = \binom{13}{k} (-1)^k a^{13-k} b^{-k} x^{13 - 3k}\]<br/>Setting \(13 - 3k = -8 \implies 3k = 21 \implies k = 7\). Thus, the coefficient of \(x^{-8}\) is \(-\binom{13}{7} a^6 b^{-7}\).<br/>Equating the two coefficients and using \(\binom{13}{6} = \binom{13}{7}\):<br/>\[\binom{13}{6} a^7 b^{-6} = -\binom{13}{7} a^6 b^{-7} \implies a^7 b^{-6} = -a^6 b^{-7} \implies ab = -1 \implies ab + 1 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Dividing by \(a^6 b^{-6}\) (valid since \(a, b \neq 0\)) directly yields \(a = -\frac{1}{b}\), or \(ab + 1 = 0\). Therefore, \(a\) and \(b\) satisfy \(ab + 1 = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(ab + 1 = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(ab = 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a = 1 - b\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(a + b = -1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q30 - Interval of parameter for vanishing definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(I = \int_0^2 e^{x^4}(x - \alpha)\,dx = 0\), then \(\alpha\) lies in the interval</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(I = \int_0^2 e^{x^4}(x - \alpha)\,dx = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \([0, 2]\), the exponential factor \(e^{x^4}\) is strictly positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the integral sign property (or the First Mean Value Theorem for integrals), if \(g(x)\) is continuous and \(w(x) &gt; 0\) on \([a, b]\) with \(\int_a^b w(x)g(x)\,dx = 0\), then \(g(x)\) must change sign on \((a, b)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the given equation:<br/>\[\int_0^2 x e^{x^4}\,dx - \alpha \int_0^2 e^{x^4}\,dx = 0 \implies \alpha = \frac{\int_0^2 x e^{x^4}\,dx}{\int_0^2 e^{x^4}\,dx}\]<br/>Since \(e^{x^4} &gt; 0\) on \([0, 2]\) and \(0 &lt; x &lt; 2\) on \((0, 2)\), we have:<br/>\[0 &lt; \int_0^2 x e^{x^4}\,dx &lt; 2 \int_0^2 e^{x^4}\,dx\]<br/>Dividing through by the positive quantity \(\int_0^2 e^{x^4}\,dx\):<br/>\[0 &lt; \alpha &lt; 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(\alpha \le 0\), the integrand \(e^{x^4}(x - \alpha) &gt; 0\) on \((0, 2]\), making \(I &gt; 0\); if \(\alpha \ge 2\), the integrand is negative on \([0, 2)\), making \(I &lt; 0\). Therefore, \(\alpha\) lies in the interval \((0, 2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((0, 2)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((-1, 0)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((2, 3)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((-2, -1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q31 - Solving homogeneous-like first order differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The solution of the differential equation \(y \frac{dy}{dx} = x \left[ \frac{y^2}{x^2} + \frac{\varphi\left(\frac{y^2}{x^2}\right)}{\varphi'\left(\frac{y^2}{x^2}\right)} \right]\) is (where \(c\) is a constant)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \(y \frac{dy}{dx} = x \left[ \frac{y^2}{x^2} + \frac{\varphi\left(\frac{y^2}{x^2}\right)}{\varphi'\left(\frac{y^2}{x^2}\right)} \right]\), where \(c\) is an arbitrary constant.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(x \neq 0\) and \(\varphi(y^2/x^2), \varphi'(y^2/x^2) \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the substitution \(v = \frac{y^2}{x^2}\) (i.e., \(y^2 = vx^2\)) to reduce the equation to a variable-separable form, and then integrate using \(\int \frac{\varphi'(v)}{\varphi(v)}\,dv = \ln|\varphi(v)| + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y^2 = vx^2\) with respect to \(x\):<br/>\[2y\frac{dy}{dx} = 2vx + x^2\frac{dv}{dx} \implies y\frac{dy}{dx} = x\left(v + \frac{x}{2}\frac{dv}{dx}\right)\]<br/>Substituting into the differential equation:<br/>\[x\left(v + \frac{x}{2}\frac{dv}{dx}\right) = x\left(v + \frac{\varphi(v)}{\varphi'(v)}\right)\]<br/>Canceling \(x\) and \(v\):<br/>\[\frac{x}{2}\frac{dv}{dx} = \frac{\varphi(v)}{\varphi'(v)}\]<br/>Separating variables:<br/>\[\frac{\varphi'(v)}{\varphi(v)}\,dv = \frac{2}{x}\,dx\]<br/>Integrating both sides:<br/>\[\ln|\varphi(v)| = 2\ln|x| + \ln|c| = \ln|cx^2|\]<br/>Exponentiating and substituting \(v = \frac{y^2}{x^2}\):<br/>\[\varphi\left(\frac{y^2}{x^2}\right) = cx^2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\varphi(y^2/x^2) = cx^2\) with respect to \(x\) recovers the original differential equation. Therefore, the solution is \(\varphi\left(\frac{y^2}{x^2}\right) = cx^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\varphi\left(\frac{y^2}{x^2}\right) = cx\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(x \varphi\left(\frac{y^2}{x^2}\right) = c\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\varphi\left(\frac{y^2}{x^2}\right) = cx^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(x^2 \varphi\left(\frac{y^2}{x^2}\right) = c\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q32 - Angle of tangent at midpoint of quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose that the equation \(f(x) = x^2 + bx + c = 0\) has two distinct real roots \(\alpha\) and \(\beta\). The angle between the tangent to the curve \(y = f(x)\) at the point \(\left(\frac{\alpha+\beta}{2}, f\left(\frac{\alpha+\beta}{2}\right)\right)\) and the positive direction of the \(x\)-axis is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(f(x) = x^2 + bx + c = 0\) has two distinct real roots \(\alpha\) and \(\beta\), and we want the angle between the tangent to \(y = f(x)\) at \(x_0 = \frac{\alpha + \beta}{2}\) and the positive \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The angle \(\theta\) between a line of slope \(m\) and the positive \(x\)-axis satisfies \(\tan\theta = m\) with \(\theta \in [0^\circ, 180^\circ)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the quadratic equation \(x^2 + bx + c = 0\), the sum of the roots is \(\alpha + \beta = -b\). The slope of the tangent to \(y = f(x)\) at \(x = x_0\) is \(f'(x_0)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using \(\alpha + \beta = -b\), the \(x\)-coordinate of the point of tangency is:<br/>\[x_0 = \frac{\alpha + \beta}{2} = -\frac{b}{2}\]<br/>Differentiating \(f(x) = x^2 + bx + c\):<br/>\[f'(x) = 2x + b\]<br/>Evaluating the slope at \(x = x_0\):<br/>\[\tan\theta = f'\left(-\frac{b}{2}\right) = 2\left(-\frac{b}{2}\right) + b = 0\]<br/>Thus, \(\theta = 0^\circ\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, \(\frac{\alpha+\beta}{2}\) is the vertex of the parabola \(y = x^2 + bx + c\), where the tangent is horizontal. Therefore, the required angle is \(0^\circ\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(30^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(60^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(90^\circ\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q33 - Injectivity and surjectivity of a quadratic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f(x) = x^2 + bx + c\), where \(b\) and \(c\) are real constants, describes</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the real-valued quadratic function \(f: \mathbb{R} \to \mathbb{R}\) defined by \(f(x) = x^2 + bx + c\), where \(b, c \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By standard convention, when the domain and codomain are not explicitly restricted, \(f\) is considered as a mapping from \(\mathbb{R}\) to \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(f: \mathbb{R} \to \mathbb{R}\) is one-to-one (injective) if \(f(x_1) = f(x_2) \implies x_1 = x_2\), and onto (surjective) if its range equals its codomain \(\mathbb{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Completing the square:<br/>\[f(x) = \left(x + \frac{b}{2}\right)^2 + \left(c - \frac{b^2}{4}\right)\]<br/>1. Testing one-to-one: For \(x_1 = -\frac{b}{2} + 1\) and \(x_2 = -\frac{b}{2} - 1\), we have \(x_1 \neq x_2\), but \(f(x_1) = 1 + c - \frac{b^2}{4} = f(x_2)\). Thus, \(f\) is not one-to-one.<br/>2. Testing onto: Since \(\left(x + \frac{b}{2}\right)^2 \ge 0\) for all \(x \in \mathbb{R}\), we have \(f(x) \ge c - \frac{b^2}{4}\). Hence the range of \(f\) is \(\left[c - \frac{b^2}{4}, \infty\right) \neq \mathbb{R}\). Thus, \(f\) is not onto.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f\) fails both injectivity and surjectivity on \(\mathbb{R} \to \mathbb{R}\), it describes neither one-to-one nor onto mapping.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>one-to-one mapping</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>onto mapping</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>not one-to-one but onto mapping</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>neither one-to-one nor onto mapping</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q34 - Powers of a 3x3 rotation matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n \geq 2\) be an integer, \(A = \begin{pmatrix} \cos(2\pi/n) &amp; \sin(2\pi/n) &amp; 0 \\ -\sin(2\pi/n) &amp; \cos(2\pi/n) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) and \(I\) is the identity matrix of order \(3\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given an integer \(n \ge 2\), the \(3 \times 3\) matrix \(A = \begin{pmatrix} \cos(2\pi/n) &amp; \sin(2\pi/n) &amp; 0 \\ -\sin(2\pi/n) &amp; \cos(2\pi/n) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\), and the \(3 \times 3\) identity matrix \(I\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta = \frac{2\pi}{n}\). Since \(n \ge 2\), we have \(0 &lt; \theta \le \pi\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a block-diagonal rotation matrix \(R(\theta) = \begin{pmatrix} \cos\theta &amp; \sin\theta &amp; 0 \\ -\sin\theta &amp; \cos\theta &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\), matrix multiplication corresponds to adding angles: \(R(\alpha)R(\beta) = R(\alpha + \beta)\), so by induction \(R(\theta)^k = R(k\theta)\) for any positive integer \(k\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(k = n\):<br/>\[A^n = R(n\theta) = R(2\pi) = \begin{pmatrix} \cos 2\pi &amp; \sin 2\pi &amp; 0 \\ -\sin 2\pi &amp; \cos 2\pi &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} = I\]<br/>For \(k = n - 1\): since \(n \ge 2\), \(0 &lt; \frac{2(n-1)\pi}{n} &lt; 2\pi\), so \(\cos\left(\frac{2(n-1)\pi}{n}\right) \neq 1\). Hence \(A^{n-1} \neq I\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Also \(\det(A) = \cos^2\theta + \sin^2\theta = 1 \neq 0\), so \(A\) is invertible and \(A^m\) can never be the zero matrix. Therefore, \(A^n = I\) and \(A^{n-1} \neq I\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A^n = I\) and \(A^{n-1} \neq I\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(A^m \neq I\) for any positive integer \(m\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(A\) is not invertible</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(A^m = 0\) for a positive integer \(m\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q35 - Conditional probability of child gender</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Ram is visiting a friend. Ram knows that his friend has 2 children and 1 of them is a boy. Assuming that a child is equally likely to be a boy or a girl, then the probability that the other child is a girl, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The friend has \(2\) children, and it is known that at least one of them is a boy. Each child is equally likely to be a boy (\(B\)) or a girl (\(G\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the ordered pair represent (older child, younger child). The full sample space has \(4\) equally likely outcomes: \(S = \{BB, BG, GB, GG\}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By conditional probability:<br/>\[P(E \mid F) = \frac{P(E \cap F)}{P(F)} = \frac{n(E \cap F)}{n(F)}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(F\) be the event that at least one child is a boy:<br/>\[F = \{BB, BG, GB\}, \quad n(F) = 3\]<br/>Let \(E\) be the event that the other child is a girl (i.e., one boy and one girl):<br/>\[E \cap F = \{BG, GB\}, \quad n(E \cap F) = 2\]<br/>Therefore, the conditional probability is:<br/>\[P(E \mid F) = \frac{2}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The probabilities of the two complementary cases given at least one boy (both boys vs. one boy and one girl) are \(\frac{1}{3}\) and \(\frac{2}{3}\), which sum to \(1\). Therefore, the probability that the other child is a girl is \(2/3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1/2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1/3</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2/3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>7/10</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q36 - Sum of squares of binomial coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the sum \(\left({}^nC_1\right)^2 + \left({}^nC_2\right)^2 + \left({}^nC_3\right)^2 + \dots + \left({}^nC_n\right)^2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the sum \(S = \sum_{r=1}^n \left({}^nC_r\right)^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n\) is a positive integer and \({}^nC_r = \binom{n}{r}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Vandermonde's identity (comparing coefficients of \(x^n\) in \((1+x)^n (x+1)^n = (1+x)^{2n}\)):<br/>\[\sum_{r=0}^n \left({}^nC_r\right)^2 = {}^{2n}C_n\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Separating the \(r = 0\) term from the full sum:<br/>\[^\left({}^nC_0\right)^2 + \sum_{r=1}^n \left({}^nC_r\right)^2 = {}^{2n}C_n\]<br/>Since \({}^nC_0 = 1\), we have:<br/>\[1 + S = {}^{2n}C_n \implies S = {}^{2n}C_n - 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing for \(n = 2\): \(({}^2C_1)^2 + ({}^2C_2)^2 = 2^2 + 1^2 = 5\), and \({}^4C_2 - 1 = 6 - 1 = 5\). Therefore, the value of the sum is \({}^{2n}C_n - 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\left({}^{2n}C_n\right)^2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\({}^{2n}C_n\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\({}^{2n}C_n + 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\({}^{2n}C_n - 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q37 - Remainder of sum of factorials divided by 12</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The remainder obtained when \(1! + 2! + 3! + \dots + 11!\) is divided by \(12\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the remainder when \(S = 1! + 2! + 3! + \dots + 11!\) is divided by \(12\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We work using modular arithmetic modulo \(12\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(k \ge 4\), then \(k! = k(k-1)\cdots 4!\) is a multiple of \(4! = 24 = 2 \times 12\), so \(k! \equiv 0 \pmod{12}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Splitting the sum into terms with \(k &lt; 4\) and \(k \ge 4\):<br/>\[S = (1! + 2! + 3!) + (4! + 5! + \dots + 11!)\]<br/>Since every term in \(4! + 5! + \dots + 11!\) is divisible by \(12\):<br/>\[S \equiv 1! + 2! + 3! \pmod{12}\]<br/>Evaluating \(1! + 2! + 3!\):<br/>\[1 + 2 + 6 = 9\]<br/>Since \(0 \le 9 &lt; 12\), the remainder is \(9\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All factorials from \(4!\) onward contribute \(0\) to the remainder modulo \(12\). Therefore, the remainder is \(9\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>9</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>8</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>6</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:number-theory</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q38 - Forming words from consonants and vowels</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Out of \(7\) consonants and \(4\) vowels, the number of words (not necessarily meaningful) that can be made, each consisting of \(3\) consonants and \(2\) vowels, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(7\) distinct consonants and \(4\) distinct vowels. Each word must consist of \(3\) consonants and \(2\) vowels (a total of \(5\) letters).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No letter is repeated, and all arrangements of the \(5\) chosen letters form distinct words.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the fundamental principle of counting, we first select the letters using combinations \(\binom{n}{r} = \frac{n!}{r!(n-r)!}\), and then arrange the \(5\) selected distinct letters in \(5!\) ways.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Number of ways to select \(3\) consonants out of \(7\):<br/>\[\binom{7}{3} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35\]<br/>Number of ways to select \(2\) vowels out of \(4\):<br/>\[\binom{4}{2} = \frac{4 \times 3}{2 \times 1} = 6\]<br/>Number of ways to arrange the \(5\) selected letters:<br/>\[5! = 120\]<br/>Total number of words:<br/>\[35 \times 6 \times 120 = 210 \times 120 = 25200\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Multiplying \(210 \times 120 = 21 \times 12 \times 100 = 252 \times 100 = 25200\). Therefore, the number of words is \(25200\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>24800</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>25100</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>25200</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>25400</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q39 - Binomial series sum via definite integration</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \frac{2}{1}\,{}^{n}C_0 + \frac{2^2}{2}\,{}^{n}C_1 + \frac{2^3}{3}\,{}^{n}C_2 + \dots + \frac{2^{n+1}}{n+1}\,{}^{n}C_n\). Then \(S\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the finite binomial series \(S = \sum_{r=0}^n \frac{2^{r+1}}{r+1}\,{}^{n}C_r\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n\) is a positive integer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From the binomial theorem:<br/>\[(1 + x)^n = \sum_{r=0}^n {}^{n}C_r x^r\]<br/>Integrating term-by-term from \(0\) to \(2\) produces the factors \(\frac{2^{r+1}}{r+1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating \((1 + x)^n = \sum_{r=0}^n {}^{n}C_r x^r\) with respect to \(x\) from \(0\) to \(2\):<br/>\[\int_0^2 (1 + x)^n\,dx = \sum_{r=0}^n {}^{n}C_r \int_0^2 x^r\,dx\]<br/>Evaluating the left-hand side:<br/>\[\int_0^2 (1 + x)^n\,dx = \left[\frac{(1+x)^{n+1}}{n+1}\right]_0^2 = \frac{3^{n+1} - 1}{n+1}\]<br/>Evaluating the right-hand side:<br/>\[\sum_{r=0}^n {}^{n}C_r \left[\frac{x^{r+1}}{r+1}\right]_0^2 = \sum_{r=0}^n \frac{2^{r+1}}{r+1}\,{}^{n}C_r = S\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing for \(n = 1\): \(S = 2(1) + \frac{4}{2}(1) = 4\), and \(\frac{3^2 - 1}{2} = \frac{8}{2} = 4\). Therefore, \(S = \frac{3^{n+1} - 1}{n+1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2^{n+1}-1}{n+1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3^{n+1}-1}{n+1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3^n-1}{n}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2^n-1}{n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q40 - Mean value theorems for oscillating function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) be the set of all real numbers and \(f: [-1, 1] \to \mathbb{R}\) be defined by</p><p>\[f(x) = \begin{cases} x \sin \frac{1}{x}, &amp; x \neq 0 \\ 0, &amp; x = 0 \end{cases}\]</p><p>Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f: [-1, 1] \to \mathbb{R}\) with \(f(x) = x\sin\frac{1}{x}\) for \(x \neq 0\) and \(f(0) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We check continuity on the closed interval and differentiability on the open interval for both \([-1, 1]\) and \([0, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lagrange's Mean Value Theorem (LMVT) on \([a, b]\) requires \(f\) to be continuous on \([a, b]\) and differentiable on \((a, b)\). Rolle's theorem additionally requires \(f(a) = f(b)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Continuity at \(x = 0\): Since \(\left|x\sin\frac{1}{x}\right| \le |x|\), by the Squeeze Theorem \(\lim_{x \to 0} f(x) = 0 = f(0)\). Thus, \(f\) is continuous on \([-1, 1]\) and hence on \([0, 1]\).<br/>2. Differentiability at \(x = 0\):<br/>\[\lim_{h \to 0} \frac{f(h) - f(0)}{h} = \lim_{h \to 0} \sin\frac{1}{h}\]<br/>This limit does not exist because \(\sin\frac{1}{h}\) oscillates between \(-1\) and \(1\) as \(h \to 0\). Since \(0 \in (-1, 1)\), \(f\) is not differentiable on \((-1, 1)\), so neither Rolle's theorem nor LMVT holds on \([-1, 1]\).<br/>3. On \([0, 1]\): \(f\) is continuous on \([0, 1]\), and for all \(x \in (0, 1)\), \(f(x) = x\sin\frac{1}{x}\) is differentiable. However, \(f(0) = 0 \neq \sin(1) = f(1)\), so Rolle's theorem does not apply on \([0, 1]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f\) is continuous on \([0, 1]\) and differentiable on \((0, 1)\), \(f\) satisfies the conditions of Lagrange's Mean Value Theorem on \([0, 1]\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\) satisfies the conditions of Rolle's theorem on \([-1, 1]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\) satisfies the conditions of Lagrange's Mean Value Theorem on \([-1, 1]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\) satisfies the conditions of Rolle's theorem on \([0, 1]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) satisfies the conditions of Lagrange's Mean Value Theorem on \([0, 1]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q41 - Roots of quadratic equation with logarithmic coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(a, b\) and \(c\) are positive numbers in a G.P., then the roots of the quadratic equation \((\log_e a)x^2 - (2\log_e b)x + (\log_e c) = 0\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(a, b, c &gt; 0\) are in Geometric Progression (G.P.), and we need the roots of \((\log_e a)x^2 - (2\log_e b)x + (\log_e c) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the equation to be quadratic, \(\log_e a \neq 0\), i.e., \(a \neq 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three positive numbers \(a, b, c\) are in G.P. if and only if \(b^2 = ac\). Taking natural logarithms gives \(2\log_e b = \log_e a + \log_e c\). Also, \(\frac{\log_e c}{\log_e a} = \log_a c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(2\log_e b = \log_e a + \log_e c\) into the quadratic equation:<br/>\[(\log_e a)x^2 - (\log_e a + \log_e c)x + \log_e c = 0\]<br/>Grouping terms to factor:<br/>\[(\log_e a)x(x - 1) - (\log_e c)(x - 1) = 0\]<br/>\[(x - 1)\big((\log_e a)x - \log_e c\big) = 0\]<br/>Setting each factor to zero gives:<br/>\[x = 1 \quad \text{and} \quad x = \frac{\log_e c}{\log_e a} = \log_a c\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(x = 1\) gives \(\log_e a - 2\log_e b + \log_e c = \log_e(ac/b^2) = \log_e(1) = 0\), and the product of the roots is \(1 \cdot \frac{\log_e c}{\log_e a} = \frac{\log_e c}{\log_e a}\). Therefore, the roots are \(1\) and \(\log_a c\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-1\) and \(\frac{\log_e c}{\log_e a}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1\) and \(-\frac{\log_e c}{\log_e a}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\) and \(\log_a c\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-1\) and \(\log_c a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

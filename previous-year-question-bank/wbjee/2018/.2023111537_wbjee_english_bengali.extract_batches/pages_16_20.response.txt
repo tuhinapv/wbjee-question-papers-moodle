@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q38 - Bounds of definite integral of sin x over x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I = \int_{\pi/4}^{\pi/3} \frac{\sin x}{x} \, dx\). Then</p><hr/><p>ধরা যাক \(I = \int_{\pi/4}^{\pi/3} \frac{\sin x}{x} \, dx\)। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the definite integral \(I = \int_{\pi/4}^{\pi/3} \frac{\sin x}{x} \, dx\) over the interval \(\left[\frac{\pi}{4}, \frac{\pi}{3}\right]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \(\left[\frac{\pi}{4}, \frac{\pi}{3}\right] \subset \left(0, \frac{\pi}{2}\right)\), both \(\sin x\) and \(x\) are positive and continuous, so the integrand \(f(x) = \frac{\sin x}{x}\) is positive and differentiable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(m \leq f(x) \leq M\) for all \(x \in [a, b]\), then by the comparison property of definite integrals, \(m(b - a) \leq \int_{a}^{b} f(x) \, dx \leq M(b - a)\). Also, for \(x \in \left(0, \frac{\pi}{2}\right)\), \(\tan x > x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x) = \frac{\sin x}{x}\) with respect to \(x\) gives:<br/>\(f'(x) = \frac{x \cos x - \sin x}{x^2} = \frac{\cos x (x - \tan x)}{x^2}\)<br/>Since \(\cos x > 0\) and \(\tan x > x\) for \(x \in \left[\frac{\pi}{4}, \frac{\pi}{3}\right]\), we have \(f'(x) < 0\). Thus, \(f(x)\) is strictly decreasing on \(\left[\frac{\pi}{4}, \frac{\pi}{3}\right]\).<br/>Therefore, for all \(x \in \left[\frac{\pi}{4}, \frac{\pi}{3}\right]\):<br/>\(f\left(\frac{\pi}{3}\right) \leq f(x) \leq f\left(\frac{\pi}{4}\right)\)<br/>Calculating the endpoint values:<br/>\(f\left(\frac{\pi}{3}\right) = \frac{\sin(\pi/3)}{\pi/3} = \frac{\sqrt{3}/2}{\pi/3} = \frac{3\sqrt{3}}{2\pi}\)<br/>\(f\left(\frac{\pi}{4}\right) = \frac{\sin(\pi/4)}{\pi/4} = \frac{1/\sqrt{2}}{\pi/4} = \frac{4}{\sqrt{2}\pi} = \frac{2\sqrt{2}}{\pi}\)<br/>The length of the interval is \(\frac{\pi}{3} - \frac{\pi}{4} = \frac{\pi}{12}\).<br/>Multiplying the bounds by the interval length:<br/>\(\frac{3\sqrt{3}}{2\pi} \cdot \frac{\pi}{12} \leq I \leq \frac{2\sqrt{2}}{\pi} \cdot \frac{\pi}{12}\)<br/>\(\frac{\sqrt{3}}{8} \leq I \leq \frac{\sqrt{2}}{6}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{\sqrt{3}}{8} \approx 0.2165\) and \(\frac{\sqrt{2}}{6} \approx 0.2357\), the lower bound is strictly less than the upper bound, which is consistent. Hence, \(\frac{\sqrt{3}}{8} \leq I \leq \frac{\sqrt{2}}{6}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(\left[\frac{\pi}{4}, \frac{\pi}{3}\right]\) অন্তরালে নির্দিষ্ট সমাকল \(I = \int_{\pi/4}^{\pi/3} \frac{\sin x}{x} \, dx\) প্রদত্ত।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\left[\frac{\pi}{4}, \frac{\pi}{3}\right] \subset \left(0, \frac{\pi}{2}\right)\) অন্তরালে \(\sin x\) এবং \(x\) উভয়ই ধনাত্মক ও সন্তত, তাই সমাকল্য অপেক্ষক \(f(x) = \frac{\sin x}{x}\) ধনাত্মক ও অবকলনযোগ্য।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>যদি সকল \(x \in [a, b]\)-এর জন্য \(m \leq f(x) \leq M\) হয়, তবে নির্দিষ্ট সমাকলের তুলনামূলক ধর্ম অনুযায়ী \(m(b - a) \leq \int_{a}^{b} f(x) \, dx \leq M(b - a)\) হয়। এছাড়া \(x \in \left(0, \frac{\pi}{2}\right)\)-এর জন্য \(\tan x > x\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x\)-এর সাপেক্ষে \(f(x) = \frac{\sin x}{x}\)-কে অবকলন করে পাই:<br/>\(f'(x) = \frac{x \cos x - \sin x}{x^2} = \frac{\cos x (x - \tan x)}{x^2}\)<br/>যেহেতু \(x \in \left[\frac{\pi}{4}, \frac{\pi}{3}\right]\)-এর জন্য \(\cos x > 0\) এবং \(\tan x > x\), তাই \(f'(x) < 0\)। অর্থাৎ \(\left[\frac{\pi}{4}, \frac{\pi}{3}\right]\) অন্তরালে \(f(x)\) যথার্থ ক্রমহ্রাসমান।<br/>সুতরাং সকল \(x \in \left[\frac{\pi}{4}, \frac{\pi}{3}\right]\)-এর জন্য:<br/>\(f\left(\frac{\pi}{3}\right) \leq f(x) \leq f\left(\frac{\pi}{4}\right)\)<br/>প্রান্তবিন্দুগুলিতে মান নির্ণয় করে পাই:<br/>\(f\left(\frac{\pi}{3}\right) = \frac{\sin(\pi/3)}{\pi/3} = \frac{\sqrt{3}/2}{\pi/3} = \frac{3\sqrt{3}}{2\pi}\)<br/>\(f\left(\frac{\pi}{4}\right) = \frac{\sin(\pi/4)}{\pi/4} = \frac{1/\sqrt{2}}{\pi/4} = \frac{4}{\sqrt{2}\pi} = \frac{2\sqrt{2}}{\pi}\)<br/>অন্তরালের দৈর্ঘ্য হল \(\frac{\pi}{3} - \frac{\pi}{4} = \frac{\pi}{12}\)।<br/>সীমাগুলিকে অন্তরালের দৈর্ঘ্য দিয়ে গুণ করে পাই:<br/>\(\frac{3\sqrt{3}}{2\pi} \cdot \frac{\pi}{12} \leq I \leq \frac{2\sqrt{2}}{\pi} \cdot \frac{\pi}{12}\)<br/>\(\frac{\sqrt{3}}{8} \leq I \leq \frac{\sqrt{2}}{6}\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\frac{\sqrt{3}}{8} \approx 0.2165\) এবং \(\frac{\sqrt{2}}{6} \approx 0.2357\), তাই নিম্নসীমা ঊর্ধ্বসীমা অপেক্ষা ক্ষুদ্রতর, যা সঙ্গতিপূর্ণ। অতএব, \(\frac{\sqrt{3}}{8} \leq I \leq \frac{\sqrt{2}}{6}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2} \leq I \leq 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4 \leq I \leq 2\sqrt{30}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}}{8} \leq I \leq \frac{\sqrt{2}}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I \leq I \leq \frac{2\sqrt{3}}{\sqrt{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q39 - Definite integral with inverse tangent and exponentials</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(I = \int_{\pi/2}^{5\pi/2} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx\), is</p><hr/><p>\(I = \int_{\pi/2}^{5\pi/2} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx\)-এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(I = \int_{\pi/2}^{5\pi/2} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand \(f(x) = \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}}\) is continuous everywhere and periodic with period \(2\pi\), because both \(\sin x\) and \(\cos x\) have period \(2\pi\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a periodic function \(f(x)\) with period \(T\), \(\int_{a}^{a+T} f(x) \, dx = \int_{0}^{T} f(x) \, dx\). Also, \(\tan^{-1}(-u) = -\tan^{-1}(u)\) for all \(u \in \mathbb{R}\), and \(\sin(x + \pi) = -\sin x\), \(\cos(x + \pi) = -\cos x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the interval length is \(\frac{5\pi}{2} - \frac{\pi}{2} = 2\pi\), which equals the period of the integrand, we can shift the limits to \([0, 2\pi]\):<br/>\(I = \int_{0}^{2\pi} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx\)<br/>Splitting the integral at \(\pi\):<br/>\(I = \int_{0}^{\pi} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx + \int_{\pi}^{2\pi} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx\)<br/>In the second integral, substitute \(x = t + \pi\) (so \(dx = dt\), and as \(x\) goes from \(\pi\) to \(2\pi\), \(t\) goes from \(0\) to \(\pi\)):<br/>\(\int_{\pi}^{2\pi} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx = \int_{0}^{\pi} \frac{e^{\tan^{-1}(-\sin t)}}{e^{\tan^{-1}(-\sin t)} + e^{\tan^{-1}(-\cos t)}} \, dt = \int_{0}^{\pi} \frac{e^{-\tan^{-1}(\sin t)}}{e^{-\tan^{-1}(\sin t)} + e^{-\tan^{-1}(\cos t)}} \, dt\)<br/>Multiplying the numerator and denominator of this transformed integral by \(e^{\tan^{-1}(\sin t) + \tan^{-1}(\cos t)}\) gives:<br/>\(\int_{0}^{\pi} \frac{e^{\tan^{-1}(\cos t)}}{e^{\tan^{-1}(\cos t)} + e^{\tan^{-1}(\sin t)}} \, dt\)<br/>Combining the two integrals over \([0, \pi]\):<br/>\(I = \int_{0}^{\pi} \frac{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx = \int_{0}^{\pi} 1 \, dx = \pi\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand lies strictly between \(0\) and \(1\) and the interval has length \(2\pi\), the integral must lie between \(0\) and \(2\pi\), and \(\pi\) satisfies this condition. Hence, the value of \(I\) is \(\pi\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আমাদের \(I = \int_{\pi/2}^{5\pi/2} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx\)-এর মান নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সমাকল্য অপেক্ষক \(f(x) = \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}}\) সর্বত্র সন্তত এবং এর পর্যায় \(2\pi\), কারণ \(\sin x\) ও \(\cos x\) উভয়েরই পর্যায় \(2\pi\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(T\) পর্যায়বিশিষ্ট কোনো পর্যাবৃত্ত অপেক্ষক \(f(x)\)-এর জন্য \(\int_{a}^{a+T} f(x) \, dx = \int_{0}^{T} f(x) \, dx\)। এছাড়া সকল \(u \in \mathbb{R}\)-এর জন্য \(\tan^{-1}(-u) = -\tan^{-1}(u)\) এবং \(\sin(x + \pi) = -\sin x\), \(\cos(x + \pi) = -\cos x\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু সমাকলন সীমার দৈর্ঘ্য \(\frac{5\pi}{2} - \frac{\pi}{2} = 2\pi\), যা অপেক্ষকটির পর্যায়ের সমান, তাই সীমা পরিবর্তন করে \([0, 2\pi]\)-এ নিয়ে লিখতে পারি:<br/>\(I = \int_{0}^{2\pi} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx\)<br/>সমাকলটিকে \(\pi\) বিন্দুতে দুটি অংশে ভেঙে পাই:<br/>\(I = \int_{0}^{\pi} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx + \int_{\pi}^{2\pi} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx\)<br/>দ্বিতীয় সমাকলে \(x = t + \pi\) প্রতিস্থাপন করে পাই (\(dx = dt\), এবং \(x\) যখন \(\pi\) থেকে \(2\pi\)-এ যায়, \(t\) তখন \(0\) থেকে \(\pi\)-এ যায়):<br/>\(\int_{\pi}^{2\pi} \frac{e^{\tan^{-1}(\sin x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx = \int_{0}^{\pi} \frac{e^{\tan^{-1}(-\sin t)}}{e^{\tan^{-1}(-\sin t)} + e^{\tan^{-1}(-\cos t)}} \, dt = \int_{0}^{\pi} \frac{e^{-\tan^{-1}(\sin t)}}{e^{-\tan^{-1}(\sin t)} + e^{-\tan^{-1}(\cos t)}} \, dt\)<br/>এই সমাকলের লব ও হরকে \(e^{\tan^{-1}(\sin t) + \tan^{-1}(\cos t)}\) দিয়ে গুণ করে পাই:<br/>\(= \int_{0}^{\pi} \frac{e^{\tan^{-1}(\cos t)}}{e^{\tan^{-1}(\cos t)} + e^{\tan^{-1}(\sin t)}} \, dt\)<br/>\([0, \pi]\) অন্তরালের সমাকল দুটিকে যোগ করে পাই:<br/>\(I = \int_{0}^{\pi} \frac{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}}{e^{\tan^{-1}(\sin x)} + e^{\tan^{-1}(\cos x)}} \, dx = \int_{0}^{\pi} 1 \, dx = \pi\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমাকল্য অপেক্ষকের মান সর্বদা \(0\) ও \(1\)-এর মধ্যে থাকায় \(2\pi\) দৈর্ঘ্যের অন্তরালে সমাকলের মান \(0\) থেকে \(2\pi\)-এর মধ্যে হওয়া উচিত, এবং \(\pi\) এই শর্ত পূরণ করে। অতএব, \(I\)-এর মান হল \(\pi\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(I\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pi/2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q40 - Limit of a sum using definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \[\lim_{n \to \infty} \frac{1}{n} \left\{ \sec^2 \frac{\pi}{4n} + \sec^2 \frac{2\pi}{4n} + \dots + \sec^2 \frac{n\pi}{4n} \right\}\] is</p><hr/><p>\[\lim_{n \to \infty} \frac{1}{n} \left\{ \sec^2 \frac{\pi}{4n} + \sec^2 \frac{2\pi}{4n} + \dots + \sec^2 \frac{n\pi}{4n} \right\}\] -এর মান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are asked to evaluate the limit of the sum:<br/>\(L = \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \sec^2 \left(\frac{r\pi}{4n}\right)\)</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n \in \mathbb{N}\) and as \(n \to \infty\), \(\frac{r}{n}\) samples the interval \([0, 1]\) uniformly. On \([0, 1]\), \(\frac{\pi x}{4} \in \left[0, \frac{\pi}{4}\right]\), where \(\sec^2\left(\frac{\pi x}{4}\right)\) is continuous and bounded.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the definition of a definite integral as the limit of a Riemann sum:<br/>\(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} f\left(\frac{r}{n}\right) = \int_{0}^{1} f(x) \, dx\)<br/>Also, \(\int \sec^2(kx) \, dx = \frac{\tan(kx)}{k} + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the given limit in summation form:<br/>\(L = \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \sec^2 \left(\frac{\pi}{4} \cdot \frac{r}{n}\right)\)<br/>Converting the Riemann sum into a definite integral over \([0, 1]\):<br/>\(L = \int_{0}^{1} \sec^2 \left(\frac{\pi x}{4}\right) dx\)<br/>Evaluating the integral:<br/>\(L = \left[ \frac{\tan\left(\frac{\pi x}{4}\right)}{\pi/4} \right]_{0}^{1} = \frac{4}{\pi} \left( \tan\frac{\pi}{4} - \tan 0 \right) = \frac{4}{\pi} (1 - 0) = \frac{4}{\pi}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sec^2 \theta \in [1, 2]\) for \(\theta \in [0, \pi/4]\), the average value on \([0, 1]\) must lie in \([1, 2]\). Indeed, \(\frac{4}{\pi} \approx 1.273 \in [1, 2]\). Therefore, the value of the limit is \(\frac{4}{\pi}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>আমাদের প্রদত্ত সমষ্টির সীমা নির্ণয় করতে হবে:<br/>\(L = \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \sec^2 \left(\frac{r\pi}{4n}\right)\)</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(n \in \mathbb{N}\) এবং \(n \to \infty\) হলে \(\frac{r}{n}\) রাশিটি \([0, 1]\) অন্তরালকে সুষমভাবে বিভক্ত করে। \([0, 1]\) অন্তরালে \(\frac{\pi x}{4} \in \left[0, \frac{\pi}{4}\right]\), যেখানে \(\sec^2\left(\frac{\pi x}{4}\right)\) সন্তত ও সীমাবদ্ধ।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমষ্টির সীমা হিসাবে নির্দিষ্ট সমাকলের সংজ্ঞা অনুযায়ী:<br/>\(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} f\left(\frac{r}{n}\right) = \int_{0}^{1} f(x) \, dx\)<br/>এছাড়া \(\int \sec^2(kx) \, dx = \frac{\tan(kx)}{k} + C\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সীমাটিকে সমষ্টি আকারে লিখে পাই:<br/>\(L = \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \sec^2 \left(\frac{\pi}{4} \cdot \frac{r}{n}\right)\)<br/>রিমান সমষ্টিকে \([0, 1]\) অন্তরালে নির্দিষ্ট সমাকলে রূপান্তর করে পাই:<br/>\(L = \int_{0}^{1} \sec^2 \left(\frac{\pi x}{4}\right) dx\)<br/>সমাকলন করে পাই:<br/>\(L = \left[ \frac{\tan\left(\frac{\pi x}{4}\right)}{\pi/4} \right]_{0}^{1} = \frac{4}{\pi} \left( \tan\frac{\pi}{4} - \tan 0 \right) = \frac{4}{\pi} (1 - 0) = \frac{4}{\pi}\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(\theta \in [0, \pi/4]\)-এর জন্য \(\sec^2 \theta \in [1, 2]\), তাই \([0, 1]\) অন্তরালে গড় মান \([1, 2]\)-এর মধ্যে থাকা উচিত। প্রকৃতপক্ষে \(\frac{4}{\pi} \approx 1.273 \in [1, 2]\)। অতএব, সীমাটির মান হল \(\frac{4}{\pi}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\log_e 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4}{\pi}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(e\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:limit-of-a-sum</text></tag>
+      <tag><text>chapter:integrals</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q41 - Order and degree of differential equation of curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The differential equation representing the family of curves \(y^2 = 2d(x + \sqrt{d})\) where \(d\) is a parameter, is of</p><hr/><p>যেখানে \(d\) হল প্রচল সেখানে বক্ররেখা-পরিবার \(y^2 = 2d(x + \sqrt{d})\)-এর অবকল সমীকরণটি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given family of curves is \(y^2 = 2d(x + \sqrt{d})\), where \(d > 0\) is a single arbitrary parameter.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(y' = \frac{dy}{dx}\). Since the equation contains only one independent arbitrary parameter \(d\), we differentiate once with respect to \(x\) and eliminate \(d\), then express the resulting differential equation as a polynomial in derivatives without radicals or fractional powers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The order of a differential equation is the order of the highest derivative present. The degree is the highest power (positive integer exponent) of the highest-order derivative after the equation is cleared of radicals and fractions in its derivatives.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y^2 = 2d(x + \sqrt{d})\) with respect to \(x\):<br/>\(2y \frac{dy}{dx} = 2d \implies d = y y'\)<br/>Substituting \(d = y y'\) back into the original equation:<br/>\(y^2 = 2 y y' (x + \sqrt{y y'})\)<br/>For \(y \neq 0\), dividing both sides by \(y\):<br/>\(y = 2x y' + 2y' \sqrt{y y'}\)<br/>Rearranging to isolate the radical term:<br/>\(y - 2x y' = 2y' \sqrt{y y'}\)<br/>Squaring both sides to remove the square root:<br/>\((y - 2x y')^2 = 4(y')^2 (y y')\)<br/>\(y^2 - 4xy y' + 4x^2 (y')^2 = 4y (y')^3\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>The differential equation is free of radicals and fractions in \(y'\). The highest-order derivative is \(y' = \frac{dy}{dx}\) (order \(1\)), and its highest power is \(3\). Therefore, the differential equation is of degree \(3\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত বক্ররেখা-পরিবারের সমীকরণটি হল \(y^2 = 2d(x + \sqrt{d})\), যেখানে \(d > 0\) হল একটিমাত্র স্বতন্ত্র প্রচল।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(y' = \frac{dy}{dx}\)। যেহেতু সমীকরণে একটিমাত্র প্রচল \(d\) রয়েছে, তাই \(x\)-এর সাপেক্ষে একবার অবকলন করে \(d\)-কে অপনয়ন করতে হবে এবং করণী ও ভগ্নাংশ মুক্ত বহুপদী আকারে অবকল সমীকরণটি প্রকাশ করতে হবে।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অবকল সমীকরণের ক্রম হল উপস্থিত সর্বোচ্চ ক্রমের অবকলজের ক্রম। অবকলজগুলির করণী ও ভগ্নাংশ ঘাত মুক্ত করার পর সর্বোচ্চ ক্রমের অবকলজের সর্বোচ্চ ধনাত্মক পূর্ণসংখ্যার ঘাতকে অবকল সমীকরণের ঘাত বলে।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y^2 = 2d(x + \sqrt{d})\)-কে \(x\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(2y \frac{dy}{dx} = 2d \implies d = y y'\)<br/>মূল সমীকরণে \(d = y y'\) বসিয়ে পাই:<br/>\(y^2 = 2 y y' (x + \sqrt{y y'})\)<br/>\(y \neq 0\) ধরে উভয় পক্ষকে \(y\) দিয়ে ভাগ করে পাই:<br/>\(y = 2x y' + 2y' \sqrt{y y'}\)<br/>করণীযুক্ত পদটিকে একদিকে রেখে পাই:<br/>\(y - 2x y' = 2y' \sqrt{y y'}\)<br/>বর্গমূল দূর করতে উভয় পক্ষকে বর্গ করে পাই:<br/>\((y - 2x y')^2 = 4(y')^2 (y y')\)<br/>\(y^2 - 4xy y' + 4x^2 (y')^2 = 4y (y')^3\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>প্রাপ্ত অবকল সমীকরণটি \(y'\)-এর করণী ও ভগ্নাংশ ঘাত থেকে মুক্ত। এতে সর্বোচ্চ ক্রমের অবকলজ হল \(y' = \frac{dy}{dx}\) (ক্রম \(1\)), এবং এর সর্বোচ্চ ঘাত হল \(3\)। অতএব, অবকল সমীকরণটি \(3\) ঘাত বিশিষ্ট।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>order 2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>degree 2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>degree 3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>degree 4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:order-and-degree</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q42 - First-order linear differential equation initial value problem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y(x)\) be a solution of \((1 + x^2) \frac{dy}{dx} + 2xy - 4x^2 = 0\) and \(y(0) = -1\). Then \(y(1)\) is equal to</p><hr/><p>মনে কর \((1 + x^2) \frac{dy}{dx} + 2xy - 4x^2 = 0\) সমীকরণের \(y(x)\) একটি সমাধান এবং \(y(0) = -1\)। তবে \(y(1)\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \((1 + x^2) \frac{dy}{dx} + 2xy - 4x^2 = 0\) with the initial condition \(y(0) = -1\). We need to find \(y(1)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(1 + x^2 \neq 0\) for all \(x \in \mathbb{R}\), the equation is a well-defined first-order linear differential equation on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the product rule of differentiation, \(\frac{d}{dx}\left((1 + x^2)y\right) = (1 + x^2)\frac{dy}{dx} + 2xy\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the differential equation as:<br/>\((1 + x^2)\frac{dy}{dx} + 2xy = 4x^2\)<br/>Notice that the left-hand side is the exact derivative of \((1 + x^2)y\):<br/>\(\frac{d}{dx}\left((1 + x^2)y\right) = 4x^2\)<br/>Integrating both sides with respect to \(x\):<br/>\((1 + x^2)y = \int 4x^2 \, dx = \frac{4x^3}{3} + C\)<br/>Applying the initial condition \(y(0) = -1\):<br/>\((1 + 0^2)(-1) = \frac{4(0)^3}{3} + C \implies C = -1\)<br/>Thus, the particular solution is:<br/>\((1 + x^2)y = \frac{4x^3}{3} - 1\)<br/>Substituting \(x = 1\):<br/>\((1 + 1^2)y(1) = \frac{4(1)^3}{3} - 1 = \frac{4}{3} - 1 = \frac{1}{3}\)<br/>\(2y(1) = \frac{1}{3} \implies y(1) = \frac{1}{6}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(y = \frac{4x^3 - 3}{3(1 + x^2)}\) confirms \((1+x^2)y' + 2xy = 4x^2\) and \(y(0) = -1\). Therefore, \(y(1) = \frac{1}{6}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত অবকল সমীকরণটি হল \((1 + x^2) \frac{dy}{dx} + 2xy - 4x^2 = 0\) এবং প্রারম্ভিক শর্ত হল \(y(0) = -1\)। আমাদের \(y(1)\)-এর মান নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল \(x \in \mathbb{R}\)-এর জন্য \(1 + x^2 \neq 0\) হওয়ায় সমীকরণটি সমগ্র বাস্তব সংখ্যারেখায় একটি সুসংজ্ঞাত প্রথম ক্রমের রৈখিক অবকল সমীকরণ।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অবকলনের গুণফলের সূত্র অনুযায়ী, \(\frac{d}{dx}\left((1 + x^2)y\right) = (1 + x^2)\frac{dy}{dx} + 2xy\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অবকল সমীকরণটিকে সাজিয়ে লিখে পাই:<br/>\((1 + x^2)\frac{dy}{dx} + 2xy = 4x^2\)<br/>বামপক্ষটি হল \((1 + x^2)y\)-এর যথাযথ অবকলজ:<br/>\(\frac{d}{dx}\left((1 + x^2)y\right) = 4x^2\)<br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে সমাকলন করে পাই:<br/>\((1 + x^2)y = \int 4x^2 \, dx = \frac{4x^3}{3} + C\)<br/>প্রারম্ভিক শর্ত \(y(0) = -1\) প্রয়োগ করে পাই:<br/>\((1 + 0^2)(-1) = \frac{4(0)^3}{3} + C \implies C = -1\)<br/>সুতরাং নির্দিষ্ট সমাধানটি হল:<br/>\((1 + x^2)y = \frac{4x^3}{3} - 1\)<br/>\(x = 1\) বসিয়ে পাই:<br/>\((1 + 1^2)y(1) = \frac{4(1)^3}{3} - 1 = \frac{4}{3} - 1 = \frac{1}{3}\)<br/>\(2y(1) = \frac{1}{3} \implies y(1) = \frac{1}{6}\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y = \frac{4x^3 - 3}{3(1 + x^2)}\)-কে অবকলন করলে \((1+x^2)y' + 2xy = 4x^2\) এবং \(y(0) = -1\) সিদ্ধ হয়। অতএব, \(y(1) = \frac{1}{6}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:linear-differential-equations</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q43 - Acceleration from rectilinear motion relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The law of motion of a body moving along a straight line is \(x = \frac{1}{2}vt\), \(x\) being its distance from a fixed point on the line at time \(t\) and \(v\) is its velocity there. Then</p><hr/><p>একটি বস্তুর সরলরেখা বরাবর গতির সূত্র হল \(x = \frac{1}{2}vt\), যেখানে সময় \(t\), \(v\) হল গতিবেগ এবং \(x\) হল সরলরেখার উপরিস্থ একটি নির্দিষ্ট বিন্দু থেকে উহার দূরত্ব। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The law of motion is given by \(x = \frac{1}{2}vt\), where \(x\) is the position at time \(t\) and \(v\) is the velocity.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Velocity is \(v = \frac{dx}{dt}\) and acceleration is \(f = \frac{dv}{dt} = \frac{d^2x}{dt^2}\). We assume \(t > 0\) and \(v(t)\) is differentiable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating with respect to time \(t\) using the product rule: \(\frac{d}{dt}(vt) = v + t\frac{dv}{dt}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(x = \frac{1}{2}vt\) with respect to \(t\):<br/>\(\frac{dx}{dt} = \frac{1}{2}\left(v + t\frac{dv}{dt}\right)\)<br/>Since \(\frac{dx}{dt} = v\) and \(\frac{dv}{dt} = f\):<br/>\(v = \frac{1}{2}v + \frac{1}{2}tf\)<br/>\(\frac{1}{2}v = \frac{1}{2}tf \implies \frac{dv}{dt} = \frac{v}{t}\)<br/>Separating variables to find \(v(t)\):<br/>\(\frac{dv}{v} = \frac{dt}{t}\)<br/>Integrating both sides:<br/>\(\ln |v| = \ln |t| + \ln |c| \implies v = ct\) (for some constant \(c\))<br/>Therefore, the acceleration is:<br/>\(f = \frac{dv}{dt} = c\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(f = c\) (a constant), then \(v = ct\) and \(x = \frac{1}{2}ct^2 = \frac{1}{2}vt\), which matches the given law of motion. Hence, the acceleration \(f\) is constant.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>গতির সূত্রটি হল \(x = \frac{1}{2}vt\), যেখানে \(t\) সময়ে বস্তুটির অবস্থান \(x\) এবং গতিবেগ \(v\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>গতিবেগ \(v = \frac{dx}{dt}\) এবং ত্বরণ \(f = \frac{dv}{dt} = \frac{d^2x}{dt^2}\)। আমরা \(t > 0\) এবং \(v(t)\) অবকলনযোগ্য ধরে নিচ্ছি।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সময়ের সাপেক্ষে গুণফলের অবকলন সূত্র অনুযায়ী: \(\frac{d}{dt}(vt) = v + t\frac{dv}{dt}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = \frac{1}{2}vt\)-কে \(t\)-এর সাপেক্ষে অবকলন করে পাই:<br/>\(\frac{dx}{dt} = \frac{1}{2}\left(v + t\frac{dv}{dt}\right)\)<br/>যেহেতু \(\frac{dx}{dt} = v\) এবং \(\frac{dv}{dt} = f\), তাই:<br/>\(v = \frac{1}{2}v + \frac{1}{2}tf\)<br/>\(\frac{1}{2}v = \frac{1}{2}tf \implies \frac{dv}{dt} = \frac{v}{t}\)<br/>চলরাশি পৃথক করে পাই:<br/>\(\frac{dv}{v} = \frac{dt}{t}\)<br/>উভয় পক্ষকে সমাকলন করে পাই:<br/>\(\ln |v| = \ln |t| + \ln |c| \implies v = ct\) (যেখানে \(c\) একটি ধ্রুবক)<br/>সুতরাং ত্বরণ হল:<br/>\(f = \frac{dv}{dt} = c\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যদি \(f = c\) (ধ্রুবক) হয়, তবে \(v = ct\) এবং \(x = \frac{1}{2}ct^2 = \frac{1}{2}vt\), যা প্রদত্ত গতির সূত্রকে সিদ্ধ করে। অতএব, ত্বরণ \(f\) ধ্রুবক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>acceleration \(f\) varies directly with \(x\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>acceleration \(f\) varies inversely with \(x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>acceleration \(f\) is constant</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>acceleration \(f\) varies directly with \(t\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:rectilinear-motion</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q44 - Number of common tangents to two parabolas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Number of common tangents of \(y = x^2\) and \(y = -x^2 + 4x - 4\) is</p><hr/><p>\(y = x^2\) ও \(y = -x^2 + 4x - 4\)-এর সাধারণ স্পর্শকের সংখ্যা</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two parabolas: \(y = x^2\) and \(y = -x^2 + 4x - 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any tangent to the parabola \(y = x^2\) at a point \((t, t^2)\) can be parameterized by \(t \in \mathbb{R}\). A line is a common tangent if it also touches the second parabola at exactly one point (discriminant equals zero).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of the tangent to \(y = f(x)\) at \((t, f(t))\) is \(y - f(t) = f'(t)(x - t)\). A quadratic equation \(ax^2 + bx + c = 0\) has a repeated root (tangency) if and only if its discriminant \(\Delta = b^2 - 4ac = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(y = x^2\), \(\frac{dy}{dx} = 2x\). Thus, the tangent at \((t, t^2)\) is:<br/>\(y - t^2 = 2t(x - t) \implies y = 2tx - t^2\)<br/>For this line to be tangent to \(y = -x^2 + 4x - 4\), substitute \(y = 2tx - t^2\):<br/>\(2tx - t^2 = -x^2 + 4x - 4\)<br/>\(x^2 + (2t - 4)x + (4 - t^2) = 0\)<br/>Setting the discriminant \(\Delta = 0\):<br/>\((2t - 4)^2 - 4(1)(4 - t^2) = 0\)<br/>\(4(t^2 - 4t + 4) - 4(4 - t^2) = 0\)<br/>\(2t^2 - 4t = 0 \implies 2t(t - 2) = 0\)<br/>This yields two distinct real values: \(t = 0\) and \(t = 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(t = 0\), the common tangent is \(y = 0\); for \(t = 2\), the common tangent is \(y = 4x - 4\). Hence, there are \(2\) common tangents.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>দুটি অধিবৃত্তের সমীকরণ প্রদত্ত: \(y = x^2\) এবং \(y = -x^2 + 4x - 4\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(y = x^2\) অধিবৃত্তের \((t, t^2)\) বিন্দুতে স্পর্শকটি \(t \in \mathbb{R}\) প্রচলের মাধ্যমে প্রকাশিত হতে পারে। একটি সরলরেখা সাধারণ স্পর্শক হবে যদি সেটি দ্বিতীয় অধিবৃত্তকেও একটিমাত্র বিন্দুতে স্পর্শ করে (অর্থাৎ নিরূপক শূন্য হয়)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(y = f(x)\) বক্রের \((t, f(t))\) বিন্দুতে স্পর্শকের সমীকরণ হল \(y - f(t) = f'(t)(x - t)\)। একটি দ্বিঘাত সমীকরণ \(ax^2 + bx + c = 0\)-এর সমান বীজ (স্পর্শকতা) থাকার শর্ত হল নিরূপক \(\Delta = b^2 - 4ac = 0\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = x^2\)-এর জন্য \(\frac{dy}{dx} = 2x\)। সুতরাং \((t, t^2)\) বিন্দুতে স্পর্শকের সমীকরণ:<br/>\(y - t^2 = 2t(x - t) \implies y = 2tx - t^2\)<br/>এই সরলরেখাটি \(y = -x^2 + 4x - 4\)-এর স্পর্শক হওয়ার জন্য \(y = 2tx - t^2\) বসিয়ে পাই:<br/>\(2tx - t^2 = -x^2 + 4x - 4\)<br/>\(x^2 + (2t - 4)x + (4 - t^2) = 0\)<br/>নিরূপক \(\Delta = 0\) বসিয়ে পাই:<br/>\((2t - 4)^2 - 4(1)(4 - t^2) = 0\)<br/>\(4(t^2 - 4t + 4) - 4(4 - t^2) = 0\)<br/>\(2t^2 - 4t = 0 \implies 2t(t - 2) = 0\)<br/>এখান থেকে \(t\)-এর দুটি ভিন্ন বাস্তব মান পাওয়া যায়: \(t = 0\) এবং \(t = 2\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(t = 0\)-এর জন্য সাধারণ স্পর্শক \(y = 0\) এবং \(t = 2\)-এর জন্য সাধারণ স্পর্শক \(y = 4x - 4\)। অতএব, সাধারণ স্পর্শকের সংখ্যা হল \(2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:common-tangents</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q45 - Ratio from equal arithmetic means between pairs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given that \(n\) numbers of A.Ms are inserted between two sets of numbers \(a, 2b\) and \(2a, b\) where \(a, b \in \mathbb{R}\). Suppose further that the \(m^{\text{th}}\) means between these sets of numbers are same, then the ratio \(a : b\) equals</p><hr/><p>\(a, 2b\) এবং \(2a, b\) রাশিমালার মধ্যে \(n\) সংখ্যক সমান্তরীয় মধ্যক অন্তর্ভুক্ত করা হ'ল যেখানে \(a, b \in \mathbb{R}\)। মনে কর ঐ দুই রাশিমালার মধ্যেকার \(m\) তম মধ্যকদ্বয় পরস্পর সমান। সেক্ষেত্রে অনুপাত \(a : b\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n\) arithmetic means (A.Ms) are inserted between \(a\) and \(2b\), and also between \(2a\) and \(b\), where \(a, b \in \mathbb{R}\). The \(m^{\text{th}}\) means (\(1 \leq m \leq n\)) in both progressions are equal.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(d_1\) and \(d_2\) be the common differences of the first and second arithmetic progressions, respectively, and assume \(b \neq 0\) so the ratio \(a : b\) is defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>When \(n\) A.Ms are inserted between \(x\) and \(y\), the sequence has \(n + 2\) terms, so the common difference is \(d = \frac{y - x}{n + 1}\), and the \(m^{\text{th}}\) A.M. is \(A_m = x + md = x + \frac{m(y - x)}{n + 1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first pair \((a, 2b)\), the \(m^{\text{th}}\) A.M. is:<br/>\(A_m^{(1)} = a + \frac{m(2b - a)}{n + 1} = \frac{(n + 1 - m)a + 2mb}{n + 1}\)<br/>For the second pair \((2a, b)\), the \(m^{\text{th}}\) A.M. is:<br/>\(A_m^{(2)} = 2a + \frac{m(b - 2a)}{n + 1} = \frac{2(n + 1 - m)a + mb}{n + 1}\)<br/>Equating \(A_m^{(1)} = A_m^{(2)}\):<br/>\((n + 1 - m)a + 2mb = 2(n + 1 - m)a + mb\)<br/>\(mb = (n + 1 - m)a\)<br/>\(\frac{a}{b} = \frac{m}{n - m + 1}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1, m = 1\), the single A.M.s are \(\frac{a + 2b}{2}\) and \(\frac{2a + b}{2}\), which are equal when \(a = b\), giving \(a : b = 1 : 1 = m : n - m + 1\). Thus, \(a : b = m : n - m + 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(a, 2b\) এবং \(2a, b\) সংখ্যাযুগলের মধ্যে \(n\) সংখ্যক সমান্তরীয় মধ্যক (A.M.) অন্তর্ভুক্ত করা হয়েছে, যেখানে \(a, b \in \mathbb{R}\)। উভয় শ্রেণির \(m\)-তম মধ্যক (\(1 \leq m \leq n\)) পরস্পর সমান।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি প্রথম ও দ্বিতীয় সমান্তর প্রগতির সাধারণ অন্তর যথাক্রমে \(d_1\) ও \(d_2\), এবং \(a : b\) অনুপাত সংজ্ঞায়িত হওয়ার জন্য \(b \neq 0\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x\) ও \(y\)-এর মধ্যে \(n\) সংখ্যক সমান্তরীয় মধ্যক অন্তর্ভুক্ত করলে মোট পদসংখ্যা হয় \(n + 2\), তাই সাধারণ অন্তর \(d = \frac{y - x}{n + 1}\) এবং \(m\)-তম মধ্যক \(A_m = x + md = x + \frac{m(y - x)}{n + 1}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম জোড়া \((a, 2b)\)-এর জন্য \(m\)-তম মধ্যক হল:<br/>\(A_m^{(1)} = a + \frac{m(2b - a)}{n + 1} = \frac{(n + 1 - m)a + 2mb}{n + 1}\)<br/>দ্বিতীয় জোড়া \((2a, b)\)-এর জন্য \(m\)-তম মধ্যক হল:<br/>\(A_m^{(2)} = 2a + \frac{m(b - 2a)}{n + 1} = \frac{2(n + 1 - m)a + mb}{n + 1}\)<br/>\(A_m^{(1)} = A_m^{(2)}\) বসিয়ে পাই:<br/>\((n + 1 - m)a + 2mb = 2(n + 1 - m)a + mb\)<br/>\(mb = (n + 1 - m)a\)<br/>\(\frac{a}{b} = \frac{m}{n - m + 1}\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1, m = 1\) হলে মধ্যক দুটি \(\frac{a + 2b}{2}\) ও \(\frac{2a + b}{2}\) সমান হয় যখন \(a = b\), অর্থাৎ \(a : b = 1 : 1 = m : n - m + 1\)। অতএব, \(a : b = m : n - m + 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n - m + 1 : m\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n - m + 1 : n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n : n - m + 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(m : n - m + 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:arithmetic-progression</text></tag>
+      <tag><text>chapter:sequences-and-series</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q46 - Solving logarithmic and exponential equation for x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(x + \log_{10}(1 + 2^x) = x \log_{10} 5 + \log_{10} 6\) then the value of \(x\) is</p><hr/><p>যদি \(x + \log_{10}(1 + 2^x) = x \log_{10} 5 + \log_{10} 6\) হয়, তবে \(x\)-এর মান হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(x + \log_{10}(1 + 2^x) = x \log_{10} 5 + \log_{10} 6\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all \(x \in \mathbb{R}\), \(1 + 2^x > 0\), \(5^x > 0\), and \(10^x > 0\), so all logarithmic expressions are well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using logarithm properties: \(x = \log_{10}(10^x)\), \(a \log_{10} b = \log_{10}(b^a)\), and \(\log_{10} A + \log_{10} B = \log_{10}(AB)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(x\) as \(\log_{10}(10^x)\):<br/>\(\log_{10}(10^x) + \log_{10}(1 + 2^x) = \log_{10}(5^x) + \log_{10} 6\)<br/>Combine the logarithms on each side:<br/>\(\log_{10}\left(10^x(1 + 2^x)\right) = \log_{10}(6 \cdot 5^x)\)<br/>Since \(\log_{10}\) is one-to-one:<br/>\(10^x(1 + 2^x) = 6 \cdot 5^x\)<br/>Dividing both sides by \(5^x\):<br/>\(2^x(1 + 2^x) = 6\)<br/>Let \(u = 2^x > 0\):<br/>\(u^2 + u - 6 = 0 \implies (u + 3)(u - 2) = 0\)<br/>Since \(u = 2^x > 0\), \(u = -3\) is rejected, leaving \(2^x = 2 \implies x = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(x = 1\) into the original equation: LHS \(= 1 + \log_{10} 3 = \log_{10} 30\), and RHS \(= \log_{10} 5 + \log_{10} 6 = \log_{10} 30\). Thus, \(x = 1\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত সমীকরণটি হল \(x + \log_{10}(1 + 2^x) = x \log_{10} 5 + \log_{10} 6\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল \(x \in \mathbb{R}\)-এর জন্য \(1 + 2^x > 0\), \(5^x > 0\) এবং \(10^x > 0\) হওয়ায় প্রতিটি লগারিদম পদ সুসংজ্ঞাত।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>লগারিদমের ধর্ম অনুযায়ী: \(x = \log_{10}(10^x)\), \(a \log_{10} b = \log_{10}(b^a)\) এবং \(\log_{10} A + \log_{10} B = \log_{10}(AB)\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x\)-কে \(\log_{10}(10^x)\) আকারে লিখে পাই:<br/>\(\log_{10}(10^x) + \log_{10}(1 + 2^x) = \log_{10}(5^x) + \log_{10} 6\)<br/>উভয় পক্ষের লগারিদম একত্রিত করে পাই:<br/>\(\log_{10}\left(10^x(1 + 2^x)\right) = \log_{10}(6 \cdot 5^x)\)<br/>যেহেতু \(\log_{10}\) একটি এক-এক অপেক্ষক, তাই:<br/>\(10^x(1 + 2^x) = 6 \cdot 5^x\)<br/>উভয় পক্ষকে \(5^x\) দ্বারা ভাগ করে পাই:<br/>\(2^x(1 + 2^x) = 6\)<br/>ধরি \(u = 2^x > 0\):<br/>\(u^2 + u - 6 = 0 \implies (u + 3)(u - 2) = 0\)<br/>যেহেতু \(u = 2^x > 0\), তাই \(u = -3\) অগ্রাহ্য এবং \(2^x = 2 \implies x = 1\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>মূল সমীকরণে \(x = 1\) বসালে বামপক্ষ \(= 1 + \log_{10} 3 = \log_{10} 30\) এবং ডানপক্ষ \(= \log_{10} 5 + \log_{10} 6 = \log_{10} 30\) হয়। অতএব, \(x = 1\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:logarithmic-equations</text></tag>
+      <tag><text>chapter:logarithms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q47 - Sum involving eleventh roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(Z_r = \sin \frac{2\pi r}{11} - i \cos \frac{2\pi r}{11}\) then \(\sum_{r=0}^{10} Z_r =\)</p><hr/><p>\(Z_r = \sin \frac{2\pi r}{11} - i \cos \frac{2\pi r}{11}\) হলে \(\sum_{r=0}^{10} Z_r =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(Z_r = \sin \frac{2\pi r}{11} - i \cos \frac{2\pi r}{11}\) for \(r = 0, 1, \dots, 10\), and we need to evaluate \(\sum_{r=0}^{10} Z_r\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(i = \sqrt{-1}\) is the imaginary unit, so \(-i^2 = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Euler's formula, \(\cos\theta + i\sin\theta = e^{i\theta}\). Furthermore, the sum of all \(n^{\text{th}}\) roots of unity is zero: \(\sum_{r=0}^{n-1} e^{i\frac{2\pi r}{n}} = 0\) for \(n \geq 2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring out \(-i\) from \(Z_r\):<br/>\(Z_r = -i\left(\cos \frac{2\pi r}{11} + i \sin \frac{2\pi r}{11}\right) = -i e^{i\frac{2\pi r}{11}}\)<br/>Taking the sum from \(r = 0\) to \(10\):<br/>\(\sum_{r=0}^{10} Z_r = -i \sum_{r=0}^{10} e^{i\frac{2\pi r}{11}}\)<br/>Since \(e^{i\frac{2\pi r}{11}}\) for \(r = 0, 1, \dots, 10\) are all the \(11^{\text{th}}\) roots of unity, their sum is zero:<br/>\(\sum_{r=0}^{10} e^{i\frac{2\pi r}{11}} = \frac{1 - \left(e^{i\frac{2\pi}{11}}\right)^{11}}{1 - e^{i\frac{2\pi}{11}}} = \frac{1 - 1}{1 - e^{i\frac{2\pi}{11}}} = 0\)<br/>Therefore:<br/>\(\sum_{r=0}^{10} Z_r = -i \cdot 0 = 0\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, pairing \(Z_r\) and \(Z_{11-r}\) for \(r = 1, \dots, 5\) cancels all sine terms and leaves \(-i\sum_{r=0}^{10} \cos \frac{2\pi r}{11} = 0\). Hence, the sum is \(0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(r = 0, 1, \dots, 10\)-এর জন্য \(Z_r = \sin \frac{2\pi r}{11} - i \cos \frac{2\pi r}{11}\) প্রদত্ত, এবং আমাদের \(\sum_{r=0}^{10} Z_r\)-এর মান নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(i = \sqrt{-1}\) হল কাল্পনিক একক, অর্থাৎ \(-i^2 = 1\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অয়লারের সূত্র অনুযায়ী, \(\cos\theta + i\sin\theta = e^{i\theta}\)। এছাড়া এককের সকল \(n\)-তম মূলের সমষ্টি শূন্য হয়: \(n \geq 2\)-এর জন্য \(\sum_{r=0}^{n-1} e^{i\frac{2\pi r}{n}} = 0\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(Z_r\) থেকে \(-i\) কমন নিয়ে পাই:<br/>\(Z_r = -i\left(\cos \frac{2\pi r}{11} + i \sin \frac{2\pi r}{11}\right) = -i e^{i\frac{2\pi r}{11}}\)<br/>\(r = 0\) থেকে \(10\) পর্যন্ত সমষ্টি নিয়ে পাই:<br/>\(\sum_{r=0}^{10} Z_r = -i \sum_{r=0}^{10} e^{i\frac{2\pi r}{11}}\)<br/>যেহেতু \(r = 0, 1, \dots, 10\)-এর জন্য \(e^{i\frac{2\pi r}{11}}\) হল এককের সকল \(11\)-তম মূল, তাই এদের সমষ্টি শূন্য:<br/>\(\sum_{r=0}^{10} e^{i\frac{2\pi r}{11}} = \frac{1 - \left(e^{i\frac{2\pi}{11}}\right)^{11}}{1 - e^{i\frac{2\pi}{11}}} = \frac{1 - 1}{1 - e^{i\frac{2\pi}{11}}} = 0\)<br/>অতএব:<br/>\(\sum_{r=0}^{10} Z_r = -i \cdot 0 = 0\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>বিকল্পভাবে, \(r = 1, \dots, 5\)-এর জন্য \(Z_r\) এবং \(Z_{11-r}\) যোগ করলে সাইন পদগুলি পরস্পরকে বাতিল করে এবং \(-i\sum_{r=0}^{10} \cos \frac{2\pi r}{11} = 0\) থাকে। অতএব, নির্ণেয় সমষ্টি হল \(0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(i\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-i\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:roots-of-unity</text></tag>
+      <tag><text>chapter:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q48 - Triangle formed by origin and two complex numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(z_1\) and \(z_2\) be two non zero complex numbers such that \(\frac{z_1}{z_2} + \frac{z_2}{z_1} = 1\), then the origin and the points represented by \(z_1\) and \(z_2\)</p><hr/><p>\(z_1\) ও \(z_2\) দুটি অশূন্য জটিল রাশি এমন যে \(\frac{z_1}{z_2} + \frac{z_2}{z_1} = 1\)। সেক্ষেত্রে মূলবিন্দু এবং \(z_1\) ও \(z_2\) এর প্রতিনিধিত্বকারী বিন্দুদ্বয়</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z_1\) and \(z_2\) are two non-zero complex numbers satisfying \(\frac{z_1}{z_2} + \frac{z_2}{z_1} = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(w = \frac{z_1}{z_2} \neq 0\). In the Argand plane, the origin \(O(0)\), \(A(z_1)\), and \(B(z_2)\) form a triangle with side lengths \(OA = |z_1|\), \(OB = |z_2|\), and \(AB = |z_1 - z_2|\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A triangle with vertices \(0, z_1, z_2\) is equilateral if and only if \(z_1^2 + z_2^2 - z_1 z_2 = 0\), or equivalently, \(|z_1| = |z_2| = |z_1 - z_2|\). Also, the roots of \(w^2 - w + 1 = 0\) are \(-\omega\) and \(-\omega^2\), i.e., \(e^{\pm i\pi/3}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(w = \frac{z_1}{z_2}\) into the given equation:<br/>\(w + \frac{1}{w} = 1 \implies w^2 - w + 1 = 0\)<br/>Solving for \(w\):<br/>\(w = \frac{1 \pm \sqrt{1 - 4}}{2} = \frac{1 \pm i\sqrt{3}}{2} = e^{\pm i\pi/3}\)<br/>Thus, \(\frac{z_1}{z_2} = e^{\pm i\pi/3}\), which implies:<br/>1) \(\left|\frac{z_1}{z_2}\right| = 1 \implies |z_1| = |z_2|\)<br/>2) The angle between \(OA\) and \(OB\) at the origin is \(\frac{\pi}{3} = 60^\circ\).<br/>Furthermore, from \(z_1^2 - z_1 z_2 + z_2^2 = 0\), we have \((z_1 - z_2)^2 = -z_1 z_2\), so \(|z_1 - z_2|^2 = |z_1||z_2| = |z_1|^2\), giving \(|z_1 - z_2| = |z_1| = |z_2|\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since all three side lengths \(|z_1|\), \(|z_2|\), and \(|z_1 - z_2|\) are equal (and non-zero), the origin and the points represented by \(z_1\) and \(z_2\) form an equilateral triangle.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(z_1\) ও \(z_2\) দুটি অশূন্য জটিল সংখ্যা যারা \(\frac{z_1}{z_2} + \frac{z_2}{z_1} = 1\) সমীকরণটি সিদ্ধ করে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(w = \frac{z_1}{z_2} \neq 0\)। আরগ্যান্ড তলে মূলবিন্দু \(O(0)\), \(A(z_1)\) এবং \(B(z_2)\) দ্বারা গঠিত ত্রিভুজের বাহুগুলির দৈর্ঘ্য হল \(OA = |z_1|\), \(OB = |z_2|\) এবং \(AB = |z_1 - z_2|\)।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(0, z_1, z_2\) শীর্ষবিন্দুবিশিষ্ট কোনো ত্রিভুজ সমবাহু হবে যদি ও কেবল যদি \(z_1^2 + z_2^2 - z_1 z_2 = 0\) হয়, অথবা সমতুল্যভাবে \(|z_1| = |z_2| = |z_1 - z_2|\) হয়। এছাড়া \(w^2 - w + 1 = 0\) সমীকরণের বীজগুলি হল \(e^{\pm i\pi/3}\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণে \(w = \frac{z_1}{z_2}\) বসিয়ে পাই:<br/>\(w + \frac{1}{w} = 1 \implies w^2 - w + 1 = 0\)<br/>\(w\)-এর জন্য সমাধান করে পাই:<br/>\(w = \frac{1 \pm \sqrt{1 - 4}}{2} = \frac{1 \pm i\sqrt{3}}{2} = e^{\pm i\pi/3}\)<br/>সুতরাং \(\frac{z_1}{z_2} = e^{\pm i\pi/3}\), যা নির্দেশ করে:<br/>১) \(\left|\frac{z_1}{z_2}\right| = 1 \implies |z_1| = |z_2|\)<br/>২) মূলবিন্দুতে \(OA\) ও \(OB\) বাহুর মধ্যবর্তী কোণ \(\frac{\pi}{3} = 60^\circ\)।<br/>এছাড়া \(z_1^2 - z_1 z_2 + z_2^2 = 0\) থেকে পাই \((z_1 - z_2)^2 = -z_1 z_2\), অর্থাৎ \(|z_1 - z_2|^2 = |z_1||z_2| = |z_1|^2\), ফলে \(|z_1 - z_2| = |z_1| = |z_2|\)।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু তিনটি বাহুর দৈর্ঘ্য \(|z_1|\), \(|z_2|\) ও \(|z_1 - z_2|\) পরস্পর সমান (এবং অশূন্য), তাই মূলবিন্দু এবং \(z_1\) ও \(z_2\)-এর প্রতিনিধিত্বকারী বিন্দুদ্বয় একটি সমবাহু ত্রিভুজ গঠন করে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>lie on a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>form a right angled triangle</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>form an equilateral triangle</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>form an isosceles triangle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:geometry-of-complex-numbers</text></tag>
+      <tag><text>chapter:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q49 - Nature of roots of two quadratic equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(b_1b_2 = 2(c_1 + c_2)\) and \(b_1, b_2, c_1, c_2\) are all real numbers, then at least one of the equations \(x^2 + b_1x + c_1 = 0\) and \(x^2 + b_2x + c_2 = 0\) has</p><hr/><p>যদি \(b_1b_2 = 2(c_1 + c_2)\) হয়, \(b_1, b_2, c_1, c_2\) সকলেই বাস্তব রাশি, সেক্ষেত্রে সমীকরণদ্বয় \(x^2 + b_1x + c_1 = 0\) ও \(x^2 + b_2x + c_2 = 0\) এর অন্তত একটির</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two quadratic equations \(x^2 + b_1x + c_1 = 0\) and \(x^2 + b_2x + c_2 = 0\), where \(b_1, b_2, c_1, c_2 \in \mathbb{R}\) satisfy \(b_1 b_2 = 2(c_1 + c_2)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(D_1\) and \(D_2\) denote the discriminants of \(x^2 + b_1x + c_1 = 0\) and \(x^2 + b_2x + c_2 = 0\), respectively. A quadratic equation with real coefficients has real roots if and only if its discriminant is non-negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x^2 + bx + c = 0\), the discriminant is \(D = b^2 - 4c\). For any real numbers \(b_1, b_2\), \((b_1 - b_2)^2 \geq 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The discriminants of the two equations are:<br/>\(D_1 = b_1^2 - 4c_1\)<br/>\(D_2 = b_2^2 - 4c_2\)<br/>Adding \(D_1\) and \(D_2\):<br/>\(D_1 + D_2 = b_1^2 + b_2^2 - 4(c_1 + c_2)\)<br/>Using the given relation \(2(c_1 + c_2) = b_1 b_2\), we have \(4(c_1 + c_2) = 2b_1 b_2\). Substituting this in:<br/>\(D_1 + D_2 = b_1^2 + b_2^2 - 2b_1 b_2 = (b_1 - b_2)^2\)<br/>Since \(b_1, b_2 \in \mathbb{R}\), \((b_1 - b_2)^2 \geq 0\), which implies:<br/>\(D_1 + D_2 \geq 0\)<br/>Therefore, \(D_1\) and \(D_2\) cannot both be negative; at least one of \(D_1 \geq 0\) or \(D_2 \geq 0\) must hold.</p><p><strong>Step 5: Check and Final Answer</strong><br/>For example, if \(b_1 = b_2 = 0\) and \(c_1 = 1, c_2 = -1\), then \(b_1 b_2 = 0 = 2(c_1 + c_2)\); here the first equation has imaginary roots and the second has real roots. Thus, at least one of the equations has real roots.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>দুটি দ্বিঘাত সমীকরণ \(x^2 + b_1x + c_1 = 0\) এবং \(x^2 + b_2x + c_2 = 0\) প্রদত্ত, যেখানে \(b_1, b_2, c_1, c_2 \in \mathbb{R}\) এবং \(b_1 b_2 = 2(c_1 + c_2)\)।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি \(D_1\) ও \(D_2\) যথাক্রমে প্রথম ও দ্বিতীয় সমীকরণের নিরূপক। বাস্তব সহগবিশিষ্ট কোনো দ্বিঘাত সমীকরণের বাস্তব বীজ থাকে যদি ও কেবল যদি তার নিরূপক অঋণাত্মক হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x^2 + bx + c = 0\) সমীকরণের নিরূপক \(D = b^2 - 4c\)। যেকোনো বাস্তব সংখ্যা \(b_1, b_2\)-এর জন্য \((b_1 - b_2)^2 \geq 0\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সমীকরণ দুটির নিরূপক হল:<br/>\(D_1 = b_1^2 - 4c_1\)<br/>\(D_2 = b_2^2 - 4c_2\)<br/>\(D_1\) এবং \(D_2\) যোগ করে পাই:<br/>\(D_1 + D_2 = b_1^2 + b_2^2 - 4(c_1 + c_2)\)<br/>প্রদত্ত সম্পর্ক \(2(c_1 + c_2) = b_1 b_2\) থেকে \(4(c_1 + c_2) = 2b_1 b_2\) বসিয়ে পাই:<br/>\(D_1 + D_2 = b_1^2 + b_2^2 - 2b_1 b_2 = (b_1 - b_2)^2\)<br/>যেহেতু \(b_1, b_2 \in \mathbb{R}\), তাই \((b_1 - b_2)^2 \geq 0\), অর্থাৎ:<br/>\(D_1 + D_2 \geq 0\)<br/>অতএব, \(D_1\) ও \(D_2\) উভয়েই ঋণাত্মক হতে পারে না; অন্ততপক্ষে \(D_1 \geq 0\) অথবা \(D_2 \geq 0\) অবশ্যই সত্য হবে।</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উদাহরণস্বরূপ, \(b_1 = b_2 = 0\) এবং \(c_1 = 1, c_2 = -1\) হলে \(b_1 b_2 = 0 = 2(c_1 + c_2)\) হয়; এক্ষেত্রে প্রথম সমীকরণের বীজ কাল্পনিক হলেও দ্বিতীয় সমীকরণের বীজ বাস্তব। অতএব, সমীকরণদ্বয়ের অন্তত একটির বাস্তব বীজ থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>real roots</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>purely imaginary roots</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>roots of the form \(a + ib\) (\(a, b \in \mathbb{R}, ab \neq 0\))</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>rational roots</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:nature-of-roots</text></tag>
+      <tag><text>chapter:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2018_Q50 - Selecting n objects from identical and distinct objects</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of selection of \(n\) objects from \(2n\) objects of which \(n\) are identical and the rest are different is</p><hr/><p>\(2n\) সংখ্যক বস্তুর \(n\) সংখ্যক একই ধরণের এবং বাকী \(n\) সংখ্যক ভিন্ন ভিন্ন ধরণের। \(n\) সংখ্যক বস্তু নির্বাচনের উপায়ের সংখ্যা হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(2n\) objects in total, consisting of \(n\) identical objects and \(n\) distinct objects. We need to find the number of ways to select \(n\) objects.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n \in \mathbb{N}\). Any number \(r\) (\(0 \leq r \leq n\)) of identical objects can be chosen in exactly \(1\) way, while \(n - r\) distinct objects are chosen from the \(n\) distinct objects.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of ways to choose \(k\) objects from \(n\) distinct objects is \(\binom{n}{k}\). By the binomial theorem, the sum of all binomial coefficients is \(\sum_{k=0}^{n} \binom{n}{k} = 2^n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Suppose we select \(r\) objects from the \(n\) identical objects (which can be done in \(1\) way) and the remaining \(n - r\) objects from the \(n\) distinct objects (which can be done in \(\binom{n}{n-r} = \binom{n}{r}\) ways), where \(r\) can range from \(0\) to \(n\).<br/>Summing over all possible values of \(r\):<br/>\(\text{Total number of selections} = \sum_{r=0}^{n} 1 \cdot \binom{n}{n-r} = \sum_{r=0}^{n} \binom{n}{r}\)<br/>Using the binomial identity:<br/>\(\binom{n}{0} + \binom{n}{1} + \binom{n}{2} + \dots + \binom{n}{n} = 2^n\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), there is \(1\) identical object and \(1\) distinct object; choosing \(1\) object can be done in \(2 = 2^1\) ways. For \(n = 2\) (say \(A, A, B, C\)), the selections of \(2\) objects are \(AA, AB, AC, BC\), which is \(4 = 2^2\) ways. Hence, the number of selections is \(2^n\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>মোট \(2n\) সংখ্যক বস্তুর মধ্যে \(n\) সংখ্যক বস্তু একই ধরনের এবং বাকি \(n\) সংখ্যক বস্তু পরস্পর ভিন্ন। আমাদের \(n\) সংখ্যক বস্তু নির্বাচনের মোট উপায়ের সংখ্যা নির্ণয় করতে হবে।</p><p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এখানে \(n \in \mathbb{N}\)। একই ধরনের \(n\) সংখ্যক বস্তু থেকে যেকোনো \(r\) (\(0 \leq r \leq n\)) সংখ্যক বস্তু ঠিক \(1\) উপায়ে নির্বাচন করা যায়, এবং বাকি \(n - r\) সংখ্যক বস্তু \(n\) সংখ্যক ভিন্ন বস্তু থেকে নির্বাচন করা হয়।</p><p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\) সংখ্যক ভিন্ন বস্তু থেকে \(k\) সংখ্যক বস্তু নির্বাচনের উপায়ের সংখ্যা হল \(\binom{n}{k}\)। দ্বিপদ উপপাদ্য অনুযায়ী, সকল দ্বিপদ সহগের সমষ্টি \(\sum_{k=0}^{n} \binom{n}{k} = 2^n\)।</p><p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(n\) সংখ্যক একই ধরনের বস্তু থেকে \(r\) সংখ্যক বস্তু (\(1\) উপায়ে) এবং \(n\) সংখ্যক ভিন্ন বস্তু থেকে বাকি \(n - r\) সংখ্যক বস্তু (\(\binom{n}{n-r} = \binom{n}{r}\) উপায়ে) নির্বাচন করা হল, যেখানে \(r = 0, 1, \dots, n\)।<br/>\(r\)-এর সকল সম্ভাব্য মানের জন্য সমষ্টি নিয়ে পাই:<br/>\text{মোট নির্বাচনের সংখ্যা } = \sum_{r=0}^{n} 1 \cdot \binom{n}{n-r} = \sum_{r=0}^{n} \binom{n}{r}<br/>দ্বিপদ অভেদ ব্যবহার করে পাই:<br/>\(\binom{n}{0} + \binom{n}{1} + \binom{n}{2} + \dots + \binom{n}{n} = 2^n\)</p><p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\) হলে \(1\)টি অভিন্ন ও \(1\)টি ভিন্ন বস্তু থেকে \(1\)টি বস্তু \(2 = 2^1\) উপায়ে নেওয়া যায়। \(n = 2\) হলে (যেমন \(A, A, B, C\)) \(2\)টি বস্তু নির্বাচনের উপায়গুলি হল \(AA, AB, AC, BC\), অর্থাৎ \(4 = 2^2\) উপায়। অতএব, নির্ণেয় নির্বাচনের সংখ্যা হল \(2^n\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2^n\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^{n-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^{n-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2^{n-1} + 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>booklet:a</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:combinations</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

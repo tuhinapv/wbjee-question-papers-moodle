@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q01 - Number of solutions of a radical equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of solution(s) of the equation \(\sqrt{x+1} - \sqrt{x-1} = \sqrt{4x-1}\) is/are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the radical equation \(\sqrt{x+1} - \sqrt{x-1} = \sqrt{4x-1}\), where \(x\) is a real number.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the square roots to be defined in the set of real numbers, the expressions inside each radical must be non-negative: \(x + 1 \ge 0\), \(x - 1 \ge 0\), and \(4x - 1 \ge 0\). Taking the intersection of these conditions gives the domain \(x \ge 1\). Also, the principal square root \(\sqrt{4x-1}\) is always non-negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use algebraic squaring of both sides of an equation and check whether any resulting candidate solutions satisfy the sign and domain constraints of the original equation.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Squaring both sides of \(\sqrt{x+1} - \sqrt{x-1} = \sqrt{4x-1}\):<br/>\[(x+1) + (x-1) - 2\sqrt{(x+1)(x-1)} = 4x - 1\]<br/>\[2x - 2\sqrt{x^2-1} = 4x - 1\]<br/>Rearranging the terms to isolate the radical:<br/>\[1 - 2x = 2\sqrt{x^2-1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>From the domain condition \(x \ge 1\), we have \(2x \ge 2\), which implies \(1 - 2x \le -1 &lt; 0\). However, the right-hand side \(2\sqrt{x^2-1}\) is always greater than or equal to \(0\) for \(x \ge 1\). Since a strictly negative quantity cannot equal a non-negative quantity, there is no real value of \(x\) that satisfies the equation. Therefore, the number of solutions is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q02 - Minimum value of sum of squared moduli</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(|z|^2 + |z-3|^2 + |z-i|^2\) is minimum when \(z\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the complex number \(z\) that minimizes the expression \(E = |z|^2 + |z-3|^2 + |z-i|^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(z = x + iy\), where \(x, y \in \mathbb{R}\) are the real and imaginary parts of \(z\), respectively.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a complex number \(w = a + ib\), the squared modulus is \(|w|^2 = a^2 + b^2\). Completing the square for quadratic expressions in \(x\) and \(y\) gives the minimum value, as a squared real term is always non-negative.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(z = x + iy\) into the given expression:<br/>\[E = (x^2 + y^2) + ((x-3)^2 + y^2) + (x^2 + (y-1)^2)\]<br/>Expanding and grouping terms in \(x\) and \(y\):<br/>\[E = (3x^2 - 6x + 9) + (3y^2 - 2y + 1)\]<br/>Completing the square:<br/>\[E = 3\left(x^2 - 2x + 1\right) - 3 + 9 + 3\left(y^2 - \frac{2}{3}y + \frac{1}{9}\right) - \frac{1}{3} + 1\]<br/>\[E = 3(x-1)^2 + 3\left(y - \frac{1}{3}\right)^2 + \frac{20}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(3(x-1)^2 \ge 0\) and \(3\left(y-\frac{1}{3}\right)^2 \ge 0\), the expression \(E\) attains its minimum value when both squared terms vanish, i.e., \(x = 1\) and \(y = \frac{1}{3}\). (This also matches the centroid \(\frac{0 + 3 + i}{3} = 1 + \frac{i}{3}\) of the three points.) Thus, \(z = 1 + \frac{i}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2 - \frac{2}{3}i\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(45 + 3i\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 + \frac{i}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1 - \frac{i}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q03 - Definite integral of a piecewise function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = \begin{cases} 2x^2 + 1, &amp; x \leq 1 \\ 4x^3 - 1, &amp; x &gt; 1 \end{cases}\), then \(\int_0^2 f(x)\,dx\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a piecewise function \(f(x) = 2x^2 + 1\) for \(x \le 1\) and \(f(x) = 4x^3 - 1\) for \(x &gt; 1\). We need to evaluate \(\int_0^2 f(x)\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integration interval \([0, 2]\) contains the point \(x = 1\) where the definition of \(f(x)\) changes. Since \(f(x)\) is bounded and piecewise continuous on \([0, 2]\), it is integrable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the additivity property of definite integrals:<br/>\[\int_a^b f(x)\,dx = \int_a^c f(x)\,dx + \int_c^b f(x)\,dx\]<br/>And the power rule of integration: \(\int x^n\,dx = \frac{x^{n+1}}{n+1}\) for \(n \neq -1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Splitting the integral at \(x = 1\):<br/>\[\int_0^2 f(x)\,dx = \int_0^1 (2x^2 + 1)\,dx + \int_1^2 (4x^3 - 1)\,dx\]<br/>Evaluating the first integral:<br/>\[\int_0^1 (2x^2 + 1)\,dx = \left[\frac{2x^3}{3} + x\right]_0^1 = \left(\frac{2}{3} + 1\right) - 0 = \frac{5}{3}\]<br/>Evaluating the second integral:<br/>\[\int_1^2 (4x^3 - 1)\,dx = \left[x^4 - x\right]_1^2 = (2^4 - 2) - (1^4 - 1) = (16 - 2) - 0 = 14\]<br/>Adding the two parts:<br/>\[\int_0^2 f(x)\,dx = \frac{5}{3} + 14 = \frac{5 + 42}{3} = \frac{47}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both integrand pieces are positive on their respective intervals, so the integral must be positive. The value \(\frac{47}{3}\) is consistent. Therefore, \(\int_0^2 f(x)\,dx = \frac{47}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>47/3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>50/3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1/3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>47/2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q04 - Evaluating parameter from a trigonometric limit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\lim_{x \to 0} \frac{2a \sin x - \sin 2x}{\tan^3 x}\) exists and is equal to \(1\), then the value of \(a\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(\lim_{x \to 0} \frac{2a \sin x - \sin 2x}{\tan^3 x} = 1\), where \(a\) is a constant.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0\), both the numerator and the denominator approach \(0\), giving an indeterminate form \(\frac{0}{0}\). Since \(\tan x \sim x\) as \(x \to 0\), the denominator behaves like \(x^3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the standard Taylor (Maclaurin) series expansions around \(x = 0\):<br/>\[\sin x = x - \frac{x^3}{6} + O(x^5)\]<br/>\[\tan x = x + O(x^3)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(\sin x\) and \(\sin 2x\) up to \(x^3\):<br/>\[2a \sin x - \sin 2x = 2a\left(x - \frac{x^3}{6} + O(x^5)\right) - \left(2x - \frac{(2x)^3}{6} + O(x^5)\right)\]<br/>\[= (2a - 2)x + \left(\frac{4}{3} - \frac{a}{3}\right)x^3 + O(x^5)\]<br/>Dividing by \(\tan^3 x = x^3 + O(x^5)\):<br/>\[\lim_{x \to 0} \frac{(2a-2)x + \left(\frac{4-a}{3}\right)x^3 + O(x^5)}{x^3 + O(x^5)}\]<br/>For this limit to exist as a finite number, the coefficient of \(x\) in the numerator must be zero:<br/>\[2a - 2 = 0 \implies a = 1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(a = 1\) back into the limit gives \(\frac{4 - 1}{3} = 1\), which matches the given value of the limit. Therefore, \(a = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>-1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q05 - Solving a nested logarithmic equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The solution of the equation \(\log_{101} \log_7 (\sqrt{x+7} + \sqrt{x}) = 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the logarithmic equation \(\log_{101} \log_7 (\sqrt{x+7} + \sqrt{x}) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the square roots to be real, we require \(x \ge 0\). Also, the arguments of both logarithms must be strictly positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By definition of logarithms, \(\log_b y = c \iff y = b^c\) (for \(b &gt; 0, b \neq 1, y &gt; 0\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Removing the outer logarithm with base \(101\):<br/>\[\log_7 (\sqrt{x+7} + \sqrt{x}) = 101^0 = 1\]<br/>Removing the inner logarithm with base \(7\):<br/>\[\sqrt{x+7} + \sqrt{x} = 7^1 = 7 \quad \text{--- (1)}\]<br/>Using the identity \((\sqrt{x+7} + \sqrt{x})(\sqrt{x+7} - \sqrt{x}) = (x+7) - x = 7\):<br/>\[\sqrt{x+7} - \sqrt{x} = \frac{7}{7} = 1 \quad \text{--- (2)}\]<br/>Adding equations (1) and (2):<br/>\[2\sqrt{x+7} = 8 \implies \sqrt{x+7} = 4 \implies x + 7 = 16 \implies x = 9\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(x = 9\) into the original equation: \(\sqrt{9+7} + \sqrt{9} = 4 + 3 = 7\), \(\log_7(7) = 1\), and \(\log_{101}(1) = 0\). Both sides match. Therefore, the solution is \(9\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>9</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>49</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q06 - Integrating factor of linear differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The integrating factor of the differential equation \((1+x^2)\frac{dy}{dx} + y = e^{\tan^{-1}x}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the first-order differential equation \((1+x^2)\frac{dy}{dx} + y = e^{\tan^{-1}x}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(1 + x^2 &gt; 0\) for all real \(x\), we can divide the entire equation by \(1 + x^2\) to express it in standard linear form.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A first-order linear differential equation in standard form is \(\frac{dy}{dx} + P(x)y = Q(x)\), and its integrating factor is given by \(\text{I.F.} = e^{\int P(x)\,dx}\). Also, \(\int \frac{1}{1+x^2}\,dx = \tan^{-1}x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing both sides by \(1 + x^2\):<br/>\[\frac{dy}{dx} + \frac{1}{1+x^2}y = \frac{e^{\tan^{-1}x}}{1+x^2}\]<br/>Comparing with \(\frac{dy}{dx} + P(x)y = Q(x)\), we identify \(P(x) = \frac{1}{1+x^2}\).<br/>Computing the integrating factor:<br/>\[\text{I.F.} = e^{\int \frac{1}{1+x^2}\,dx} = e^{\tan^{-1}x}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Multiplying the standard form by \(e^{\tan^{-1}x}\) yields \(\frac{d}{dx}\left(y e^{\tan^{-1}x}\right) = \frac{e^{2\tan^{-1}x}}{1+x^2}\), confirming it is an exact derivative. Therefore, the integrating factor is \(e^{\tan^{-1}x}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tan^{-1}x\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1+x^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(e^{\tan^{-1}x}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\log_e(1+x^2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q07 - Second order differential equation from inverse cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\sqrt{y} = \cos^{-1}x\), then it satisfies the differential equation \((1-x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} = c\), where \(c\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\sqrt{y} = \cos^{-1}x\), which satisfies \((1-x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} = c\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We assume \(x \in (-1, 1)\) so that \(\cos^{-1}x\) is differentiable and \(1 - x^2 &gt; 0\). Squaring gives \(y = (\cos^{-1}x)^2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The derivative of \(\cos^{-1}x\) is \(\frac{d}{dx}(\cos^{-1}x) = -\frac{1}{\sqrt{1-x^2}}\). We also apply the chain rule and product rule of differentiation.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(y = (\cos^{-1}x)^2\) with respect to \(x\):<br/>\[\frac{dy}{dx} = 2\cos^{-1}x \cdot \left(-\frac{1}{\sqrt{1-x^2}}\right)\]<br/>Multiplying both sides by \(\sqrt{1-x^2}\) and squaring:<br/>\[(1-x^2)\left(\frac{dy}{dx}\right)^2 = 4(\cos^{-1}x)^2 = 4y\]<br/>Differentiating both sides with respect to \(x\):<br/>\[(1-x^2) \cdot 2\frac{dy}{dx}\frac{d^2y}{dx^2} - 2x\left(\frac{dy}{dx}\right)^2 = 4\frac{dy}{dx}\]<br/>Since \(\frac{dy}{dx} \neq 0\) on \((-1, 1)\), dividing by \(2\frac{dy}{dx}\):<br/>\[(1-x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \((1-x^2)\frac{d^2y}{dx^2} - x\frac{dy}{dx} = c\), we obtain \(c = 2\). Checking at \(x = 0\): \(y(0) = \frac{\pi^2}{4}\), \(y'(0) = -\pi\), and \(y''(0) = 2\), so \((1-0)(2) - 0 = 2\). Therefore, \(c = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q08 - Number of digits using common logarithm</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of digits in \(20^{301}\) (given \(\log_{10}2 = 0.3010\)) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of digits in the integer \(N = 20^{301}\), given \(\log_{10} 2 = 0.3010\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use base-10 (common) logarithms to determine the characteristic (integer part) of \(\log_{10} N\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any positive integer \(N\), the number of digits in base 10 is \(\lfloor \log_{10} N \rfloor + 1\). Also, \(\log_{10}(a^b) = b\log_{10}a\) and \(\log_{10}(10a) = 1 + \log_{10}a\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the base-10 logarithm of \(N = 20^{301}\):<br/>\[\log_{10}(20^{301}) = 301 \log_{10}(2 \times 10)\]<br/>\[= 301 (\log_{10} 2 + \log_{10} 10)\]<br/>\[= 301 (0.3010 + 1) = 301 \times 1.3010\]<br/>\[= 301 + 301 \times 0.301 = 301 + 90.601 = 391.601\]<br/>Thus, the integer part (characteristic) is \(\lfloor 391.601 \rfloor = 391\).<br/>The number of digits is:<br/>\[391 + 1 = 392\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(20^{301} = 2^{301} \times 10^{301}\). Since \(2^{10} = 1024 \approx 10^3\), \(2^{300} \approx 10^{90}\), so \(2^{301}\) has about \(91\) digits, and multiplying by \(10^{301}\) gives \(91 + 301 = 392\) digits. Therefore, the number of digits is \(392\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>602</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>301</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>392</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>391</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:logarithms</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q09 - Area bounded by two parabolas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region bounded by the curves \(y = x^2\) and \(x = y^2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two parabolas: \(y = x^2\) and \(x = y^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both curves lie in the first quadrant where they intersect. In this region, \(x \ge 0\) and \(y \ge 0\), so \(x = y^2\) gives the upper branch \(y = \sqrt{x}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area between two curves \(y = f(x)\) and \(y = g(x)\) with \(f(x) \ge g(x)\) on \([a, b]\) is:<br/>\[A = \int_a^b (f(x) - g(x))\,dx\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Finding the points of intersection by substituting \(y = x^2\) into \(x = y^2\):<br/>\[x = (x^2)^2 = x^4 \implies x(x^3 - 1) = 0 \implies x = 0 \text{ or } x = 1\]<br/>On the interval \([0, 1]\), \(\sqrt{x} \ge x^2\). Therefore, the enclosed area is:<br/>\[A = \int_0^1 (\sqrt{x} - x^2)\,dx = \left[\frac{2}{3}x^{3/2} - \frac{x^3}{3}\right]_0^1\]<br/>\[A = \left(\frac{2}{3} - \frac{1}{3}\right) - 0 = \frac{1}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The region is contained inside the unit square \([0,1] \times [0,1]\) of area \(1\), and \(\frac{1}{3} &lt; 1\) is physically plausible. Therefore, the area of the bounded region is \(1/3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1/3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1/2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1/4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q10 - Pre-image of a closed interval under quadratic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) be the set of all real numbers and \(f: \mathbb{R} \to \mathbb{R}\) be given by \(f(x) = 3x^2 + 1\). Then the set \(f^{-1}([1, 6])\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a function \(f: \mathbb{R} \to \mathbb{R}\) defined by \(f(x) = 3x^2 + 1\), and we need to find the pre-image \(f^{-1}([1, 6])\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(f^{-1}(S)\) denotes the pre-image set \(\{x \in \mathbb{R} : f(x) \in S\}\), not the inverse function.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a real number \(x\) and a non-negative number \(a\), \(x^2 \le a \iff -\sqrt{a} \le x \le \sqrt{a}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>By definition of pre-image:<br/>\[f^{-1}([1, 6]) = \{x \in \mathbb{R} : 1 \le 3x^2 + 1 \le 6\}\]<br/>Subtracting \(1\) from all parts of the inequality:<br/>\[0 \le 3x^2 \le 5\]<br/>Dividing by \(3\):<br/>\[0 \le x^2 \le \frac{5}{3}\]<br/>Since \(x^2 \ge 0\) holds for all \(x \in \mathbb{R}\), this reduces to:<br/>\[-\sqrt{\frac{5}{3}} \le x \le \sqrt{\frac{5}{3}}\]<br/>Thus, \(f^{-1}([1, 6]) = \left[-\sqrt{\frac{5}{3}}, \sqrt{\frac{5}{3}}\right]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At the endpoints \(x = \pm\sqrt{\frac{5}{3}}\), \(f(x) = 3\left(\frac{5}{3}\right) + 1 = 6\), and at \(x = 0\), \(f(0) = 1\). Therefore, the set \(f^{-1}([1, 6])\) is \(\left[-\sqrt{\frac{5}{3}}, \sqrt{\frac{5}{3}}\right]\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\left\{-\sqrt{\frac{5}{3}}, 0, \sqrt{\frac{5}{3}}\right\}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left[-\sqrt{\frac{5}{3}}, \sqrt{\frac{5}{3}}\right]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\left[-\sqrt{\frac{1}{3}}, \sqrt{\frac{1}{3}}\right]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\left(-\sqrt{\frac{5}{3}}, \sqrt{\frac{5}{3}}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q11 - Simplifying a trigonometric sum with double angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\tan \frac{\pi}{5} + 2 \tan \frac{2\pi}{5} + 4 \cot \frac{4\pi}{5}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the trigonometric expression \(S = \tan \frac{\pi}{5} + 2 \tan \frac{2\pi}{5} + 4 \cot \frac{4\pi}{5}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that the angles \(\frac{\pi}{5}\), \(\frac{2\pi}{5}\), and \(\frac{4\pi}{5}\) form a geometric progression with common ratio \(2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the double-angle identity:<br/>\[\cot\theta - \tan\theta = \frac{\cos^2\theta - \sin^2\theta}{\sin\theta\cos\theta} = \frac{2\cos 2\theta}{\sin 2\theta} = 2\cot 2\theta\]<br/>Rearranging gives \(\tan\theta = \cot\theta - 2\cot 2\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying \(\tan\theta = \cot\theta - 2\cot 2\theta\) to \(\theta = \frac{\pi}{5}\) and \(\theta = \frac{2\pi}{5}\):<br/>\[\tan\frac{\pi}{5} = \cot\frac{\pi}{5} - 2\cot\frac{2\pi}{5}\]<br/>\[2\tan\frac{2\pi}{5} = 2\left(\cot\frac{2\pi}{5} - 2\cot\frac{4\pi}{5}\right) = 2\cot\frac{2\pi}{5} - 4\cot\frac{4\pi}{5}\]<br/>Substituting these into \(S\):<br/>\[S = \left(\cot\frac{\pi}{5} - 2\cot\frac{2\pi}{5}\right) + \left(2\cot\frac{2\pi}{5} - 4\cot\frac{4\pi}{5}\right) + 4\cot\frac{4\pi}{5}\]<br/>All intermediate terms cancel in pairs, leaving:<br/>\[S = \cot\frac{\pi}{5}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking signs: \(\tan 36^\circ \approx 0.727\), \(2\tan 72^\circ \approx 6.155\), \(4\cot 144^\circ = -4\cot 36^\circ \approx -5.506\). Their sum is \(0.727 + 6.155 - 5.506 = 1.376 \approx \cot 36^\circ\). Therefore, the value is \(\cot \frac{\pi}{5}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\cot \frac{\pi}{5}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\cot \frac{2\pi}{5}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\cot \frac{4\pi}{5}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\cot \frac{3\pi}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q12 - Maximum value using Lagrange Mean Value Theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) be a differentiable function in \([2, 7]\). If \(f(2) = 3\) and \(f'(x) \leq 5\) for all \(x\) in \((2, 7)\), then the maximum possible value of \(f(x)\) at \(x = 7\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(f(x)\) is differentiable on \([2, 7]\), \(f(2) = 3\), and \(f'(x) \le 5\) for all \(x \in (2, 7)\). We need to find the maximum possible value of \(f(7)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)\) is differentiable on \([2, 7]\), it is also continuous on \([2, 7]\) and differentiable on \((2, 7)\), satisfying all hypotheses of the Mean Value Theorem.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Lagrange's Mean Value Theorem, there exists at least one \(c \in (a, b)\) such that:<br/>\[\frac{f(b) - f(a)}{b - a} = f'(c)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the Mean Value Theorem on \([2, 7]\):<br/>\[\frac{f(7) - f(2)}{7 - 2} = f'(c) \quad \text{for some } c \in (2, 7)\]<br/>Since \(f'(c) \le 5\) for all \(c \in (2, 7)\) and \(f(2) = 3\):<br/>\[\frac{f(7) - 3}{5} \le 5\]<br/>Multiplying both sides by \(5\):<br/>\[f(7) - 3 \le 25 \implies f(7) \le 28\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The upper bound \(28\) is achieved by the linear function \(f(x) = 5x - 7\), which satisfies \(f(2) = 3\) and \(f'(x) = 5 \le 5\). Therefore, the maximum possible value of \(f(x)\) at \(x = 7\) is \(28\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>15</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>28</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>14</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

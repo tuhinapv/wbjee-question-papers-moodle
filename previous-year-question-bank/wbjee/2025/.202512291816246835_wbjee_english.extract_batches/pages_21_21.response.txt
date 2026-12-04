@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q74 - Properties of cubic function on closed interval</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x^3\), \(x \in [-1, 1]\). Then which of the following are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A polynomial function is continuous everywhere on \(\mathbb{R}\). A function \(f\) is bounded on \([a, b]\) if there exists \(M \gt 0\) such that \(|f(x)| \le M\) for all \(x \in [a, b]\). A point \(c\) is a local or global minimum only if \(f(x) \ge f(c)\) in a neighborhood of \(c\).</p><p><strong>Step 2: Evaluation</strong><br/>For \(f(x) = x^3\) on \([-1, 1]\):<br/>1. Since \(f(x) = x^3\) is a polynomial, it is continuous on \([-1, 1]\).<br/>2. Since \(f'(x) = 3x^2 \ge 0\) for all \(x \in [-1, 1]\) (and \(3x^2 \gt 0\) for \(x \neq 0\)), \(f\) is strictly increasing on \([-1, 1]\).</p><p><strong>Step 3: Application</strong><br/>Because \(f\) is strictly increasing on \([-1, 1]\), for every \(x \in [-1, 1]\) we have \(-1 = f(-1) \le f(x) \le f(1) = 1\). Hence:<br/>- \(f\) attains its maximum value \(1\) at \(x = 1\).<br/>- \(|f(x)| \le 1\) for all \(x \in [-1, 1]\), so \(f\) is bounded on \([-1, 1]\).<br/>- At \(x = 0\), \(f(x) \lt 0 = f(0)\) for \(x \in [-1, 0)\) and \(f(x) \gt 0 = f(0)\) for \(x \in (0, 1]\), so \(x = 0\) is a point of inflection, not a minimum.</p><p><strong>Step 4: Final Conclusion</strong><br/>Thus, \(f\) has its maximum at \(x = 1\), \(f\) is continuous on \([-1, 1]\), and \(f\) is bounded on \([-1, 1]\), whereas \(f\) does not have a minimum at \(x = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>'\(f\)' has a minimum at \(x = 0\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>'\(f\)' has the maximum at \(x = 1\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>'\(f\)' is continuous on \([-1, 1]\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>'\(f\)' is bounded on \([-1, 1]\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2025_CAT3_Q75 - Continuity and differentiability of Dirichlet-type functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [0, 1] \to \mathbb{R}\) and \(g: [0, 1] \to \mathbb{R}\) be defined as follows:</p><p>\(f(x) = \begin{cases} 1, & \text{if } x \text{ is rational} \\ 0, & \text{if } x \text{ is irrational} \end{cases}\) and \(g(x) = \begin{cases} 0, & \text{if } x \text{ is rational} \\ 1, & \text{if } x \text{ is irrational} \end{cases}\)</p><p>then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>By the density of rational and irrational numbers in \(\mathbb{R}\), every open neighborhood of any point \(c \in [0, 1]\) contains both rational and irrational numbers. A function is continuous at \(c\) only if its limit as \(x \to c\) exists and equals the function value at \(c\).</p><p><strong>Step 2: Evaluation</strong><br/>1. For \(f\) and \(g\) individually, in any neighborhood of any point \(c \in [0, 1]\) (including \(c = \frac{1}{2}\) and \(c = \frac{2}{3}\)), \(f(x)\) and \(g(x)\) take both values \(0\) and \(1\). Therefore, neither \(\lim_{x \to c} f(x)\) nor \(\lim_{x \to c} g(x)\) exists, so both \(f\) and \(g\) are discontinuous everywhere on \([0, 1]\).<br/>2. For the sum \(f + g\): if \(x\) is rational, \((f + g)(x) = 1 + 0 = 1\); if \(x\) is irrational, \((f + g)(x) = 0 + 1 = 1\). Thus \((f + g)(x) = 1\) identically for all \(x \in [0, 1]\).<br/>3. For the product \(f \cdot g\): if \(x\) is rational, \(f(x)g(x) = 1 \cdot 0 = 0\); if \(x\) is irrational, \(f(x)g(x) = 0 \cdot 1 = 0\). Thus \(f(x)g(x) = 0\) for all \(x \in [0, 1]\).</p><p><strong>Step 3: Application</strong><br/>Since \((f + g)(x) = 1\) is a constant function on \([0, 1]\), it is continuous at \(x = \frac{2}{3}\) (while \(f\) and \(g\) are discontinuous there) and differentiable at \(x = \frac{3}{4}\) with derivative \(0\). Meanwhile, \(f(x)g(x) = 0\) everywhere, so it is never strictly positive.</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f + g\) is continuous at \(x = \frac{2}{3}\) while \(f\) and \(g\) are discontinuous at \(x = \frac{2}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f\) and \(g\) are continuous at the point \(x = \frac{1}{2}\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f + g\) is continuous at the point \(x = \frac{2}{3}\) but \(f\) and \(g\) are discontinuous at \(x = \frac{2}{3}\).</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(x) \cdot g(x) \gt 0\) for some points \(x \in (0, 1)\).</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f + g\) is not differentiable at the point \(x = \frac{3}{4}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

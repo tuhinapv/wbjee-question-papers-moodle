@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q42 - Number of persons liking only dancing and painting</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>There is a group of 265 persons who like either singing or dancing or painting. In this group 200 like singing, 110 like dancing and 55 like painting. If 60 persons like both singing and dancing, 30 like both singing and painting and 10 like all three activities, then the number of persons who like <em>only</em> dancing and painting is</p><hr/><p>265 জনের একটা দলে প্রত্যেকেই গান, নাচ বা আঁকা পছন্দ করে। এই দলে 200 জন গান পছন্দ করে, 110 জন নাচ পছন্দ করে, 55 জন আঁকা পছন্দ করে। যদি 60 জন গান এবং নাচ পছন্দ করে, 30 জন গান এবং আঁকা পছন্দ করে আর 10 জন তিনটি কলাই পছন্দ করে, তা হলে শুধুমাত্র নাচ এবং আঁকা পছন্দ করে এমন মানুষের সংখ্যা হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total number of persons liking at least one activity, \(n(S \cup D \cup P) = 265\). Number of persons liking singing, \(n(S) = 200\); dancing, \(n(D) = 110\); painting, \(n(P) = 55\). Also, \(n(S \cap D) = 60\), \(n(S \cap P) = 30\), and \(n(S \cap D \cap P) = 10\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(S\), \(D\), and \(P\) denote the sets of persons who like singing, dancing, and painting, respectively. All counts are non-negative integers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Principle of Inclusion-Exclusion for three sets:<br/>\(n(S \cup D \cup P) = n(S) + n(D) + n(P) - n(S \cap D) - n(S \cap P) - n(D \cap P) + n(S \cap D \cap P)\)<br/>The number of persons liking <em>only</em> dancing and painting is \(n(D \cap P) - n(S \cap D \cap P)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the given values into the inclusion-exclusion formula:<br/>\(265 = 200 + 110 + 55 - 60 - 30 - n(D \cap P) + 10\)<br/>\(265 = 365 - 90 + 10 - n(D \cap P)\)<br/>\(265 = 285 - n(D \cap P)\)<br/>\(n(D \cap P) = 285 - 265 = 20\)<br/>Therefore, the number of persons who like only dancing and painting is:<br/>\(n(D \cap P) - n(S \cap D \cap P) = 20 - 10 = 10\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the total: \(n(S \cup D \cup P) = 200 + 110 + 55 - 60 - 30 - 20 + 10 = 265\), which matches the given total. Thus, the number of persons who like only dancing and painting is 10.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>কমপক্ষে একটি কলা পছন্দ করে এমন মোট মানুষের সংখ্যা \(n(S \cup D \cup P) = 265\)। গান পছন্দ করে \(n(S) = 200\), নাচ পছন্দ করে \(n(D) = 110\), আঁকা পছন্দ করে \(n(P) = 55\)। এছাড়াও, \(n(S \cap D) = 60\), \(n(S \cap P) = 30\) এবং \(n(S \cap D \cap P) = 10\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(S\), \(D\) এবং \(P\) যথাক্রমে গান, নাচ এবং আঁকা পছন্দকারী মানুষদের সেট। সমস্ত সংখ্যা অ-ঋণাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>তিনটি সেটের জন্য অন্তর্ভুক্তি-বর্জন নীতি (Principle of Inclusion-Exclusion) অনুসারে:<br/>\(n(S \cup D \cup P) = n(S) + n(D) + n(P) - n(S \cap D) - n(S \cap P) - n(D \cap P) + n(S \cap D \cap P)\)<br/>শুধুমাত্র নাচ এবং আঁকা পছন্দ করে এমন মানুষের সংখ্যা হল \(n(D \cap P) - n(S \cap D \cap P)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত মানগুলি সূত্রে বসিয়ে পাই:<br/>\(265 = 200 + 110 + 55 - 60 - 30 - n(D \cap P) + 10\)<br/>\(265 = 365 - 90 + 10 - n(D \cap P)\)<br/>\(265 = 285 - n(D \cap P)\)<br/>\(n(D \cap P) = 285 - 265 = 20\)<br/>সুতরাং, শুধুমাত্র নাচ এবং আঁকা পছন্দ করে এমন মানুষের সংখ্যা হল:<br/>\(n(D \cap P) - n(S \cap D \cap P) = 20 - 10 = 10\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>মোট সংখ্যা যাচাই করে পাই: \(n(S \cup D \cup P) = 200 + 110 + 55 - 60 - 30 - 20 + 10 = 265\), যা প্রদত্ত তথ্যের সাথে মিলে যায়। অতএব, শুধুমাত্র নাচ এবং আঁকা পছন্দ করে এমন মানুষের সংখ্যা হল 10।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>10</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>20</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>30</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>40</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q43 - Range of a composite trigonometric function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The range of the function \(y = 3 \sin \left( \sqrt{\frac{\pi^2}{16} - x^2} \right)\) is</p><hr/><p>\(y = 3 \sin \left( \sqrt{\frac{\pi^2}{16} - x^2} \right)\) অপেক্ষকটির প্রসার (range) হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given function is \(y = 3 \sin \left( \sqrt{\frac{\pi^2}{16} - x^2} \right)\) for real values of \(x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the square root to be real, the expression inside the radical must be non-negative: \(\frac{\pi^2}{16} - x^2 \ge 0\). Also, the principal square root \(\sqrt{\frac{\pi^2}{16} - x^2}\) is always non-negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(0 \le x^2 \le a^2\), then \(0 \le \sqrt{a^2 - x^2} \le a\) for \(a > 0\). Moreover, \(\sin \theta\) is strictly increasing on the interval \(\left[0, \frac{\pi}{4}\right]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(\theta = \sqrt{\frac{\pi^2}{16} - x^2}\).<br/>Since \(x^2 \ge 0\) and \(\frac{\pi^2}{16} - x^2 \ge 0\), we have:<br/>\(0 \le \frac{\pi^2}{16} - x^2 \le \frac{\pi^2}{16}\)<br/>Taking the non-negative square root gives:<br/>\(0 \le \theta \le \frac{\pi}{4}\)<br/>Since \(\sin \theta\) increases monotonically on \(\left[0, \frac{\pi}{4}\right]\):<br/>\(\sin(0) \le \sin \theta \le \sin\left(\frac{\pi}{4}\right)\)<br/>\(0 \le \sin \theta \le \frac{1}{\sqrt{2}}\)<br/>Multiplying through by \(3\):<br/>\(0 \le 3 \sin \theta \le \frac{3}{\sqrt{2}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \pm \frac{\pi}{4}\), \(y = 3\sin(0) = 0\). At \(x = 0\), \(y = 3\sin\left(\frac{\pi}{4}\right) = \frac{3}{\sqrt{2}}\). Since the function is continuous on \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), it attains every value in \(\left[0, \frac{3}{\sqrt{2}}\right]\). Thus, the range is \(\left[0, \frac{3}{\sqrt{2}}\right]\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত অপেক্ষকটি হল বাস্তব \(x\)-এর জন্য \(y = 3 \sin \left( \sqrt{\frac{\pi^2}{16} - x^2} \right)\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>বর্গমূলটি বাস্তব হওয়ার জন্য রুটের ভেতরের রাশিটি অ-ঋণাত্মক হতে হবে: \(\frac{\pi^2}{16} - x^2 \ge 0\)। এছাড়াও, ধনাত্মক বর্গমূল \(\sqrt{\frac{\pi^2}{16} - x^2}\) সর্বদা অ-ঋণাত্মক।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>যদি \(0 \le x^2 \le a^2\) হয়, তবে \(a > 0\)-এর জন্য \(0 \le \sqrt{a^2 - x^2} \le a\) হবে। তাছাড়া, \(\left[0, \frac{\pi}{4}\right]\) অন্তরালে \(\sin \theta\) একটি ক্রমবর্ধমান অপেক্ষক।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ধরি \(\theta = \sqrt{\frac{\pi^2}{16} - x^2}\)।<br/>যেহেতু \(x^2 \ge 0\) এবং \(\frac{\pi^2}{16} - x^2 \ge 0\), তাই:<br/>\(0 \le \frac{\pi^2}{16} - x^2 \le \frac{\pi^2}{16}\)<br/>অ-ঋণাত্মক বর্গমূল নিয়ে পাই:<br/>\(0 \le \theta \le \frac{\pi}{4}\)<br/>যেহেতু \(\left[0, \frac{\pi}{4}\right]\) অন্তরালে \(\sin \theta\) ক্রমবর্ধমান:<br/>\(\sin(0) \le \sin \theta \le \sin\left(\frac{\pi}{4}\right)\)<br/>\(0 \le \sin \theta \le \frac{1}{\sqrt{2}}\)<br/>\(3\) দিয়ে গুণ করে পাই:<br/>\(0 \le 3 \sin \theta \le \frac{3}{\sqrt{2}}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(x = \pm \frac{\pi}{4}\) বিন্দুতে \(y = 3\sin(0) = 0\) এবং \(x = 0\) বিন্দুতে \(y = 3\sin\left(\frac{\pi}{4}\right) = \frac{3}{\sqrt{2}}\)। যেহেতু অপেক্ষকটি \(\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\) অন্তরালে সন্তত, তাই এটি \(\left[0, \frac{3}{\sqrt{2}}\right]\) অন্তরালের প্রতিটি মান গ্রহণ করে। অতএব, প্রসার (range) হল \(\left[0, \frac{3}{\sqrt{2}}\right]\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([0, \sqrt{3/2}]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([0, 1]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([0, 3/\sqrt{2}]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([0, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q44 - Limit of definite integral with variable upper limit</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The value of \(\lim_{x \rightarrow 0} \frac{\int_0^{x^2} \cos(t^2) \, dt}{x \sin x}\) is</p><hr/><p>\(\lim_{x \rightarrow 0} \frac{\int_0^{x^2} \cos(t^2) \, dt}{x \sin x}\) -এর মান</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the limit \(L = \lim_{x \rightarrow 0} \frac{\int_0^{x^2} \cos(t^2) \, dt}{x \sin x}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0\), \(x^2 \to 0\), so the numerator \(\int_0^{x^2} \cos(t^2) \, dt \to 0\), and the denominator \(x \sin x \to 0\). Thus, the limit is in the \(\frac{0}{0}\) indeterminate form.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. L'Hôpital's Rule for \(\frac{0}{0}\) indeterminate forms.<br/>2. Leibniz Rule (Fundamental Theorem of Calculus with chain rule): \(\frac{d}{dx} \int_0^{g(x)} f(t) \, dt = f(g(x)) g'(x)\).<br/>3. Standard trigonometric limit: \(\lim_{x \to 0} \frac{\sin x}{x} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying L'Hôpital's Rule by differentiating the numerator and denominator with respect to \(x\):<br/>\(\frac{d}{dx} \left( \int_0^{x^2} \cos(t^2) \, dt \right) = \cos\left((x^2)^2\right) \cdot \frac{d}{dx}(x^2) = 2x \cos(x^4)\)<br/>\(\frac{d}{dx} (x \sin x) = \sin x + x \cos x\)<br/>Therefore:<br/>\(L = \lim_{x \to 0} \frac{2x \cos(x^4)}{\sin x + x \cos x}\)<br/>Dividing numerator and denominator by \(x\) (for \(x \neq 0\)):<br/>\(L = \lim_{x \to 0} \frac{2 \cos(x^4)}{\frac{\sin x}{x} + \cos x} = \frac{2 \cdot \cos(0)}{1 + \cos(0)} = \frac{2}{1 + 1} = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For small \(x\), \(\int_0^{x^2} \cos(t^2) \, dt \approx \int_0^{x^2} 1 \, dt = x^2\) and \(x \sin x \approx x^2\), so their ratio approaches \(1\). Thus, the value of the limit is \(1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>আমাদের \(L = \lim_{x \rightarrow 0} \frac{\int_0^{x^2} \cos(t^2) \, dt}{x \sin x}\) সীমাটির মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যখন \(x \to 0\), তখন \(x^2 \to 0\), ফলে লব \(\int_0^{x^2} \cos(t^2) \, dt \to 0\) এবং হর \(x \sin x \to 0\)। সুতরাং, সীমাটি \(\frac{0}{0}\) অনির্ণেয় আকারে রয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>১. \(\frac{0}{0}\) আকারের জন্য এল-হসপিটাল (L'Hôpital) নিয়ম।<br/>২. লিবনিৎজ নিয়ম (Leibniz Rule): \(\frac{d}{dx} \int_0^{g(x)} f(t) \, dt = f(g(x)) g'(x)\)।<br/>৩. আদর্শ ত্রিকোণমিতিক সীমা: \(\lim_{x \to 0} \frac{\sin x}{x} = 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>লব ও হরকে \(x\)-এর সাপেক্ষে অন্তরকলন করে এল-হসপিটাল নিয়ম প্রয়োগ করে পাই:<br/>\(\frac{d}{dx} \left( \int_0^{x^2} \cos(t^2) \, dt \right) = \cos\left((x^2)^2\right) \cdot \frac{d}{dx}(x^2) = 2x \cos(x^4)\)<br/>\(\frac{d}{dx} (x \sin x) = \sin x + x \cos x\)<br/>অতএব:<br/>\(L = \lim_{x \to 0} \frac{2x \cos(x^4)}{\sin x + x \cos x}\)<br/>লব ও হরকে \(x\) (\(x \neq 0\)) দিয়ে ভাগ করে পাই:<br/>\(L = \lim_{x \to 0} \frac{2 \cos(x^4)}{\frac{\sin x}{x} + \cos x} = \frac{2 \cdot \cos(0)}{1 + \cos(0)} = \frac{2}{1 + 1} = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>ক্ষুদ্র \(x\)-এর জন্য, \(\int_0^{x^2} \cos(t^2) \, dt \approx \int_0^{x^2} 1 \, dt = x^2\) এবং \(x \sin x \approx x^2\), তাই অনুপাতটি \(1\)-এর নিকটবর্তী হয়। অতএব, সীমাটির মান হল \(1\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>-1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\log_e 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q45 - Limit involving derivative of a differentiable function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f(x)\) be a differentiable function and \(f'(4) = 5\). Then \(\lim_{x \rightarrow 2} \frac{f(4) - f(x^2)}{x - 2}\) equals</p><hr/><p>\(f(x)\) একটি অন্তরকলনযোগ্য অপেক্ষক এবং \(f'(4) = 5\)। তা হলে \(\lim_{x \rightarrow 2} \frac{f(4) - f(x^2)}{x - 2}\) -এর মান হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) is differentiable, and \(f'(4) = 5\). We need to evaluate \(\lim_{x \rightarrow 2} \frac{f(4) - f(x^2)}{x - 2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is differentiable at \(4\), it is continuous at \(4\), so \(\lim_{x \to 2} f(x^2) = f(4)\). Thus, the limit has the \(\frac{0}{0}\) indeterminate form.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Definition of the derivative at \(x = a\): \(f'(a) = \lim_{u \to a} \frac{f(u) - f(a)}{u - a}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the expression by factoring \(x^2 - 4 = (x - 2)(x + 2)\):<br/>\(\frac{f(4) - f(x^2)}{x - 2} = -\frac{f(x^2) - f(4)}{x^2 - 4} \cdot (x + 2)\)<br/>Taking the limit as \(x \to 2\) (so \(x^2 \to 4\)):<br/>\(\lim_{x \rightarrow 2} \frac{f(4) - f(x^2)}{x - 2} = -\left(\lim_{x^2 \to 4} \frac{f(x^2) - f(4)}{x^2 - 4}\right) \cdot \left(\lim_{x \to 2} (x + 2)\right)\)<br/>\(= -f'(4) \cdot (2 + 2) = -5 \cdot 4 = -20\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice the negative sign because the numerator is \(f(4) - f(x^2)\) rather than \(f(x^2) - f(4)\). Taking \(f(x) = 5x\) gives \(f'(4) = 5\) and \(\frac{20 - 5x^2}{x - 2} = -5(x + 2) \to -20\) as \(x \to 2\). Thus, the limit equals \(-20\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(f(x)\) একটি অন্তরকলনযোগ্য অপেক্ষক এবং \(f'(4) = 5\)। আমাদের \(\lim_{x \rightarrow 2} \frac{f(4) - f(x^2)}{x - 2}\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(f\) বিন্দু \(4\)-এ অন্তরকলনযোগ্য, তাই এটি \(4\)-এ সন্তত, অর্থাৎ \(\lim_{x \to 2} f(x^2) = f(4)\)। সুতরাং সীমাটি \(\frac{0}{0}\) অনির্ণেয় আকারে রয়েছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(x = a\) বিন্দুতে অন্তরকলজের সংজ্ঞা: \(f'(a) = \lim_{u \to a} \frac{f(u) - f(a)}{u - a}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x^2 - 4 = (x - 2)(x + 2)\) ব্যবহার করে রাশিটিকে সাজিয়ে পাই:<br/>\(\frac{f(4) - f(x^2)}{x - 2} = -\frac{f(x^2) - f(4)}{x^2 - 4} \cdot (x + 2)\)<br/>\(x \to 2\) (অর্থাৎ \(x^2 \to 4\)) সীমা নিয়ে পাই:<br/>\(\lim_{x \rightarrow 2} \frac{f(4) - f(x^2)}{x - 2} = -\left(\lim_{x^2 \to 4} \frac{f(x^2) - f(4)}{x^2 - 4}\right) \cdot \left(\lim_{x \to 2} (x + 2)\right)\)<br/>\(= -f'(4) \cdot (2 + 2) = -5 \cdot 4 = -20\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>লবে \(f(x^2) - f(4)\)-এর পরিবর্তে \(f(4) - f(x^2)\) থাকায় ঋণাত্মক চিহ্ন এসেছে। \(f(x) = 5x\) ধরলে \(f'(4) = 5\) হয় এবং \(\frac{20 - 5x^2}{x - 2} = -5(x + 2) \to -20\) যখন \(x \to 2\)। অতএব, নির্ণেয় মান হল \(-20\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>20</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>-20</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q46 - Sum of infinite sine factorial series</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The sum of the series \[\sum_{n=1}^{\infty} \sin\left(\frac{n!\pi}{720}\right)\] is</p><hr/><p>\[\sum_{n=1}^{\infty} \sin\left(\frac{n!\pi}{720}\right)\] এই অসীম শ্রেণীটির যোগফল হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the infinite series \(S = \sum_{n=1}^{\infty} \sin\left(\frac{n!\pi}{720}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n!\) denotes the factorial of positive integer \(n\), and angles are in radians.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(6! = 720\), for every integer \(n \ge 6\), \(n!\) is an integer multiple of \(720\). Also, \(\sin(k\pi) = 0\) for any integer \(k\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(n \ge 6\), let \(n! = 720k\) where \(k\) is a positive integer. Then:<br/>\(\sin\left(\frac{n!\pi}{720}\right) = \sin(k\pi) = 0\).<br/>Hence, all terms from \(n = 6\) onwards vanish, and the infinite sum reduces to the first five terms:<br/>For \(n = 1\): \(\sin\left(\frac{1!\pi}{720}\right) = \sin\left(\frac{\pi}{720}\right)\)<br/>For \(n = 2\): \(\sin\left(\frac{2!\pi}{720}\right) = \sin\left(\frac{2\pi}{720}\right) = \sin\left(\frac{\pi}{360}\right)\)<br/>For \(n = 3\): \(\sin\left(\frac{3!\pi}{720}\right) = \sin\left(\frac{6\pi}{720}\right) = \sin\left(\frac{\pi}{120}\right)\)<br/>For \(n = 4\): \(\sin\left(\frac{4!\pi}{720}\right) = \sin\left(\frac{24\pi}{720}\right) = \sin\left(\frac{\pi}{30}\right)\)<br/>For \(n = 5\): \(\sin\left(\frac{5!\pi}{720}\right) = \sin\left(\frac{120\pi}{720}\right) = \sin\left(\frac{\pi}{6}\right)\)<br/>Adding these five terms gives:<br/>\(S = \sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{720}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each fraction simplifies correctly since \(720/120 = 6\), \(720/24 = 30\), \(720/6 = 120\), \(720/2 = 360\), and \(720/1 = 720\). Thus, the sum of the series is \(\sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{720}\right)\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>প্রদত্ত অসীম শ্রেণীটি হল \(S = \sum_{n=1}^{\infty} \sin\left(\frac{n!\pi}{720}\right)\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>এখানে \(n!\) হল ধনাত্মক পূর্ণসংখ্যা \(n\)-এর ফ্যাক্টোরিয়াল এবং কোণগুলি রেডিয়ানে দেওয়া আছে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>যেহেতু \(6! = 720\), তাই প্রতিটি পূর্ণসংখ্যা \(n \ge 6\)-এর জন্য \(n!\) হল \(720\)-এর একটি পূর্ণসংখ্যা গুণিতক। এছাড়াও, যেকোনো পূর্ণসংখ্যা \(k\)-এর জন্য \(\sin(k\pi) = 0\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(n \ge 6\)-এর জন্য ধরি \(n! = 720k\), যেখানে \(k\) একটি ধনাত্মক পূর্ণসংখ্যা। তবে:<br/>\(\sin\left(\frac{n!\pi}{720}\right) = \sin(k\pi) = 0\)।<br/>অতএব, \(n = 6\) থেকে পরবর্তী সমস্ত পদ শূন্য হয়ে যায় এবং অসীম যোগফলটি প্রথম পাঁচটি পদে পরিণত হয়:<br/>\(n = 1\)-এর জন্য: \(\sin\left(\frac{1!\pi}{720}\right) = \sin\left(\frac{\pi}{720}\right)\)<br/>\(n = 2\)-এর জন্য: \(\sin\left(\frac{2!\pi}{720}\right) = \sin\left(\frac{2\pi}{720}\right) = \sin\left(\frac{\pi}{360}\right)\)<br/>\(n = 3\)-এর জন্য: \(\sin\left(\frac{3!\pi}{720}\right) = \sin\left(\frac{6\pi}{720}\right) = \sin\left(\frac{\pi}{120}\right)\)<br/>\(n = 4\)-এর জন্য: \(\sin\left(\frac{4!\pi}{720}\right) = \sin\left(\frac{24\pi}{720}\right) = \sin\left(\frac{\pi}{30}\right)\)<br/>\(n = 5\)-এর জন্য: \(\sin\left(\frac{5!\pi}{720}\right) = \sin\left(\frac{120\pi}{720}\right) = \sin\left(\frac{\pi}{6}\right)\)<br/>এই পাঁচটি পদ যোগ করে পাই:<br/>\(S = \sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{720}\right)\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>যেহেতু \(720/120 = 6\), \(720/24 = 30\), \(720/6 = 120\), \(720/2 = 360\) এবং \(720/1 = 720\), তাই প্রতিটি ভগ্নাংশ সঠিকভাবে সরলীকৃত হয়েছে। অতএব, শ্রেণীটির যোগফল হল \(\sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{720}\right)\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sin\left(\frac{\pi}{180}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{540}\right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sin\left(\frac{\pi}{6}\right) + \sin\left(\frac{\pi}{30}\right) + \sin\left(\frac{\pi}{120}\right) + \sin\left(\frac{\pi}{360}\right) + \sin\left(\frac{\pi}{720}\right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sin\left(\frac{\pi}{180}\right) + \sin\left(\frac{\pi}{360}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q47 - Permutation of columns of identity matrix</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(I\) denote the \(3 \times 3\) identity matrix and \(P\) be a matrix obtained by rearranging the columns of \(I\). Then</p><hr/><p>\(I\) যদি \(3 \times 3\) একসম ম্যাট্রিক্স (identity matrix) হয় এবং \(P\) ম্যাট্রিক্স যদি \(I\)-এর স্তম্ভগুলির (columns) কোন একটি বিন্যাস (rearrangement/permutation)-এর ফলে সৃষ্ট হয় তাহলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A \(3 \times 3\) identity matrix \(I\) has three distinct standard basis columns: \(e_1, e_2, e_3\). Rearranging these columns corresponds to forming a \(3 \times 3\) permutation matrix \(P\).</p>
+<p><strong>Step 2: Evaluation of Number of Choices</strong><br/>Since the three columns of \(I\) are distinct, the number of distinct ways to permute them is \(3! = 6\). Therefore, there are exactly six distinct choices for \(P\).</p>
+<p><strong>Step 3: Application of Determinant Properties</strong><br/>The determinant of \(I\) is \(\det(I) = 1\). Interchanging any two columns of a matrix multiplies its determinant by \(-1\). Since any permutation of columns is achieved by a sequence of column interchanges (transpositions), \(\det(P) = +1\) for an even number of interchanges and \(\det(P) = -1\) for an odd number of interchanges. Thus, \(\det(P) = \pm 1\) (and every such \(P\) is invertible).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>There are six distinct choices for \(P\) and \(\det(P) = \pm 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>একটি \(3 \times 3\) একসম ম্যাট্রিক্স \(I\)-এর তিনটি ভিন্ন স্তম্ভ রয়েছে: \(e_1, e_2, e_3\)। এই স্তম্ভগুলিকে পুনর্বিন্যাস করলে একটি \(3 \times 3\) পারমুটেশন ম্যাট্রিক্স \(P\) গঠিত হয়।</p>
+<p><strong>ধাপ ২: সম্ভাব্য রূপের সংখ্যা নির্ণয়</strong><br/>যেহেতু \(I\)-এর তিনটি স্তম্ভ ভিন্ন, তাই এদের পুনর্বিন্যাস করার মোট উপায়ের সংখ্যা হল \(3! = 6\)। সুতরাং, \(P\)-এর ঠিক \(6\) টি ভিন্নরূপ সম্ভব।</p>
+<p><strong>ধাপ ৩: নির্ণায়কের ধর্ম প্রয়োগ</strong><br/>\(I\)-এর নির্ণায়ক হল \(\det(I) = 1\)। একটি ম্যাট্রিক্সের যেকোনো দুটি স্তম্ভ স্থান পরিবর্তন করলে তার নির্ণায়কের মান \(-1\) দ্বারা গুণ হয়। যেহেতু স্তম্ভের যেকোনো বিন্যাস কতকগুলি স্তম্ভ-বিনিময়ের মাধ্যমে পাওয়া যায়, তাই জোড় সংখ্যক বিনিময়ের জন্য \(\det(P) = +1\) এবং বিজোড় সংখ্যক বিনিময়ের জন্য \(\det(P) = -1\) হয়। সুতরাং, \(\det(P) = \pm 1\) (এবং প্রতিটি \(P\) বিপরীতকরণযোগ্য)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(P\)-এর \(6\) টি ভিন্নরূপ সম্ভব এবং \(\det(P) = \pm 1\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>there are six distinct choices for \(P\) and \(\det(P) = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>there are six distinct choices for \(P\) and \(\det(P) = \pm 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>there are more than one choices for \(P\) and some of them are not invertible</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>there are more than one choices for \(P\) and \(P^{-1} = I\) in each choice</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q48 - Coefficient of x cubed in infinite series</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The coefficient of \(x^3\) in the infinite series expansion of \(\frac{2}{(1-x)(2-x)}\), for \(|x| < 1\), is</p><hr/><p>যদি \(|x| < 1\) হয়, তবে \(\frac{2}{(1-x)(2-x)}\) এর অসীম শ্রেণীর প্রকাশে \(x^3\)-এর সহগ হবে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the rational function \(f(x) = \frac{2}{(1-x)(2-x)}\) with \(|x| < 1\), and we need the coefficient of \(x^3\) in its infinite series expansion.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(|x| < 1\), we also have \(\left|\frac{x}{2}\right| < \frac{1}{2} < 1\), so both geometric series expansions converge.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Partial fraction decomposition.<br/>2. Infinite geometric series expansion: \((1 - u)^{-1} = 1 + u + u^2 + u^3 + \dots\) for \(|u| < 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Decompose \(\frac{2}{(1-x)(2-x)}\) into partial fractions:<br/>\(\frac{2}{(1-x)(2-x)} = \frac{2}{1-x} - \frac{2}{2-x} = 2(1-x)^{-1} - \left(1 - \frac{x}{2}\right)^{-1}\)<br/>Expanding each term:<br/>\(2(1-x)^{-1} = 2(1 + x + x^2 + x^3 + \dots)\)<br/>\(\left(1 - \frac{x}{2}\right)^{-1} = 1 + \frac{x}{2} + \frac{x^2}{4} + \frac{x^3}{8} + \dots\)<br/>Subtracting the second series from the first, the coefficient of \(x^3\) is:<br/>\(2(1) - \frac{1}{8} = 2 - \frac{1}{8} = \frac{15}{8}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(f(0) = 1\), matching \(2(1) - 1 = 1\). Checking the \(x^3\) term directly: \(2 - \frac{1}{8} = \frac{15}{8}\). Thus, the coefficient of \(x^3\) is \(\frac{15}{8}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(|x| < 1\) শর্তে \(f(x) = \frac{2}{(1-x)(2-x)}\) প্রদত্ত এবং এর অসীম শ্রেণীর বিস্তৃতিতে \(x^3\)-এর সহগ নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(|x| < 1\), তাই \(\left|\frac{x}{2}\right| < \frac{1}{2} < 1\), ফলে উভয় গুণোত্তর প্রগতিই অভিসারী (convergent)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>১. আংশিক ভগ্নাংশে বিশ্লেষণ।<br/>২. অসীম গুণোত্তর শ্রেণীর বিস্তৃতি: \(|u| < 1\)-এর জন্য \((1 - u)^{-1} = 1 + u + u^2 + u^3 + \dots\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\frac{2}{(1-x)(2-x)}\)-কে আংশিক ভগ্নাংশে ভেঙে পাই:<br/>\(\frac{2}{(1-x)(2-x)} = \frac{2}{1-x} - \frac{2}{2-x} = 2(1-x)^{-1} - \left(1 - \frac{x}{2}\right)^{-1}\)<br/>প্রতিটি পদ বিস্তৃত করে পাই:<br/>\(2(1-x)^{-1} = 2(1 + x + x^2 + x^3 + \dots)\)<br/>\(\left(1 - \frac{x}{2}\right)^{-1} = 1 + \frac{x}{2} + \frac{x^2}{4} + \frac{x^3}{8} + \dots\)<br/>প্রথম শ্রেণী থেকে দ্বিতীয় শ্রেণী বিয়োগ করে \(x^3\)-এর সহগ পাই:<br/>\(2(1) - \frac{1}{8} = 2 - \frac{1}{8} = \frac{15}{8}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(x = 0\) বসালে \(f(0) = 1\), যা \(2(1) - 1 = 1\)-এর সমান। সরাসরি \(x^3\)-এর সহগ হিসাব করে পাই \(2 - \frac{1}{8} = \frac{15}{8}\)। অতএব, \(x^3\)-এর সহগ হল \(\frac{15}{8}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-\frac{1}{16}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{15}{8}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-\frac{1}{8}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{15}{16}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q49 - Number of real solutions of exponential series</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For every real number \(x\), let \(f(x) = \frac{x}{1!} + \frac{3}{2!}x^2 + \frac{7}{3!}x^3 + \frac{15}{4!}x^4 + \dots\). Then the equation \(f(x) = 0\) has</p><hr/><p>প্রত্যেক বাস্তব সংখ্যা \(x\)-এর জন্য \(f(x) = \frac{x}{1!} + \frac{3}{2!}x^2 + \frac{7}{3!}x^3 + \frac{15}{4!}x^4 + \dots\) হলে \(f(x) = 0\) সমীকরণটির</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x}{1!} + \frac{3}{2!}x^2 + \frac{7}{3!}x^3 + \frac{15}{4!}x^4 + \dots\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Observe the pattern in the numerators: \(1 = 2^1 - 1\), \(3 = 2^2 - 1\), \(7 = 2^3 - 1\), \(15 = 2^4 - 1\). So the \(n\)-th term is \(\frac{2^n - 1}{n!} x^n\) for \(n \ge 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maclaurin series for the exponential function: \(e^u = 1 + \sum_{n=1}^{\infty} \frac{u^n}{n!}\) for all \(u \in \mathbb{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(f(x)\) as:<br/>\(f(x) = \sum_{n=1}^{\infty} \frac{2^n - 1}{n!} x^n = \sum_{n=1}^{\infty} \frac{(2x)^n}{n!} - \sum_{n=1}^{\infty} \frac{x^n}{n!}\)<br/>Using the exponential series:<br/>\(f(x) = (e^{2x} - 1) - (e^x - 1) = e^{2x} - e^x = e^x(e^x - 1)\)<br/>Setting \(f(x) = 0\):<br/>\(e^x(e^x - 1) = 0\)<br/>Since \(e^x > 0\) for all real \(x\), we must have \(e^x - 1 = 0 \implies e^x = 1 \implies x = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(x = 0\) into the original series gives \(f(0) = 0\). For \(x > 0\), every term is positive so \(f(x) > 0\); for \(x < 0\), \(e^x < 1\) so \(f(x) < 0\). Thus, \(f(x) = 0\) has exactly one real solution.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>সকল বাস্তব সংখ্যা \(x \in \mathbb{R}\)-এর জন্য \(f(x) = \frac{x}{1!} + \frac{3}{2!}x^2 + \frac{7}{3!}x^3 + \frac{15}{4!}x^4 + \dots\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>লবগুলির ধারা লক্ষ্য করি: \(1 = 2^1 - 1\), \(3 = 2^2 - 1\), \(7 = 2^3 - 1\), \(15 = 2^4 - 1\)। সুতরাং \(n \ge 1\)-এর জন্য \(n\)-তম পদটি হল \(\frac{2^n - 1}{n!} x^n\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>সূচকীয় অপেক্ষকের ম্যাকলরিন শ্রেণী: সকল \(u \in \mathbb{R}\)-এর জন্য \(e^u = 1 + \sum_{n=1}^{\infty} \frac{u^n}{n!}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(f(x)\)-কে লেখা যায়:<br/>\(f(x) = \sum_{n=1}^{\infty} \frac{2^n - 1}{n!} x^n = \sum_{n=1}^{\infty} \frac{(2x)^n}{n!} - \sum_{n=1}^{\infty} \frac{x^n}{n!}\)<br/>সূচকীয় শ্রেণী ব্যবহার করে পাই:<br/>\(f(x) = (e^{2x} - 1) - (e^x - 1) = e^{2x} - e^x = e^x(e^x - 1)\)<br/>\(f(x) = 0\) বসিয়ে পাই:<br/>\(e^x(e^x - 1) = 0\)<br/>যেহেতু সকল বাস্তব \(x\)-এর জন্য \(e^x > 0\), তাই \(e^x - 1 = 0 \implies e^x = 1 \implies x = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>প্রদত্ত শ্রেণীতে \(x = 0\) বসালে \(f(0) = 0\) হয়। \(x > 0\)-এর জন্য প্রতিটি পদ ধনাত্মক হওয়ায় \(f(x) > 0\), এবং \(x < 0\)-এর জন্য \(e^x < 1\) হওয়ায় \(f(x) < 0\)। অতএব, \(f(x) = 0\) সমীকরণটির একটি এবং কেবলমাত্র একটি বাস্তব সমাধান আছে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>no real solution</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>exactly one real solution</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>exactly two real solutions</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>infinite number of real solutions</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q50 - Bounds on sum of infinite factorial series</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S\) denote the sum of the infinite series \(1 + \frac{8}{2!} + \frac{21}{3!} + \frac{40}{4!} + \frac{65}{5!} + \dots\). Then</p><hr/><p>\(1 + \frac{8}{2!} + \frac{21}{3!} + \frac{40}{4!} + \frac{65}{5!} + \dots\) এই অসীম শ্রেণীটির যোগফল \(S\) হলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = 1 + \frac{8}{2!} + \frac{21}{3!} + \frac{40}{4!} + \frac{65}{5!} + \dots\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(a_n\) be the numerator of the \(n\)-th term for \(n \ge 1\): \(a_1 = 1, a_2 = 8, a_3 = 21, a_4 = 40, a_5 = 65\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Method of differences to find a polynomial formula for \(a_n\).<br/>2. Exponential series: \(e = \sum_{k=0}^{\infty} \frac{1}{k!}\), where \(2 < e < 3\) (specifically \(e \approx 2.718\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The first differences of \(a_n\) are \(7, 13, 19, 25\), and the second differences are constant and equal to \(6\). Hence \(a_n = 3n^2 + bn + c\).<br/>Using \(a_1 = 1\) and \(a_2 = 8\):<br/>\(3 + b + c = 1 \implies b + c = -2\)<br/>\(12 + 2b + c = 8 \implies 2b + c = -4\)<br/>Subtracting gives \(b = -2\) and \(c = 0\), so \(a_n = 3n^2 - 2n\).<br/>Rewrite \(a_n = 3n(n - 1) + n\). Then:<br/>\(S = \sum_{n=1}^{\infty} \frac{3n(n - 1) + n}{n!} = 3 \sum_{n=2}^{\infty} \frac{1}{(n - 2)!} + \sum_{n=1}^{\infty} \frac{1}{(n - 1)!}\)<br/>\(S = 3e + e = 4e\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(2.7 < e < 2.72\), we have \(4 \times 2.7 = 10.8 < 4e < 10.88\). Therefore, \(8 < S < 12\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(S = 1 + \frac{8}{2!} + \frac{21}{3!} + \frac{40}{4!} + \frac{65}{5!} + \dots\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>ধরি \(n \ge 1\)-এর জন্য \(n\)-তম পদের লব হল \(a_n\): \(a_1 = 1, a_2 = 8, a_3 = 21, a_4 = 40, a_5 = 65\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>১. অন্তর পদ্ধতি (Method of differences) ব্যবহার করে \(a_n\)-এর বহুপদী রাশি নির্ণয়।<br/>২. সূচকীয় শ্রেণী: \(e = \sum_{k=0}^{\infty} \frac{1}{k!}\), যেখানে \(2 < e < 3\) (প্রায় \(e \approx 2.718\))।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(a_n\)-এর প্রথম অন্তরগুলি হল \(7, 13, 19, 25\) এবং দ্বিতীয় অন্তরগুলি ধ্রুবক ও \(6\)-এর সমান। সুতরাং \(a_n = 3n^2 + bn + c\)।<br/>\(a_1 = 1\) এবং \(a_2 = 8\) ব্যবহার করে পাই:<br/>\(3 + b + c = 1 \implies b + c = -2\)<br/>\(12 + 2b + c = 8 \implies 2b + c = -4\)<br/>বিয়োগ করে পাই \(b = -2\) এবং \(c = 0\), অর্থাৎ \(a_n = 3n^2 - 2n\)।<br/>এখন \(a_n = 3n(n - 1) + n\) আকারে লিখে পাই:<br/>\(S = \sum_{n=1}^{\infty} \frac{3n(n - 1) + n}{n!} = 3 \sum_{n=2}^{\infty} \frac{1}{(n - 2)!} + \sum_{n=1}^{\infty} \frac{1}{(n - 1)!}\)<br/>\(S = 3e + e = 4e\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>যেহেতু \(2.7 < e < 2.72\), তাই \(4 \times 2.7 = 10.8 < 4e < 10.88\)। অতএব, \(8 < S < 12\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S < 8\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S > 12\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8 < S < 12\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(S = 8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q51 - Limit involving greatest integer function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \([x]\) denote the greatest integer less than or equal to \(x\) for any real number \(x\). Then \(\lim_{n \rightarrow \infty} \frac{[n\sqrt{2}]}{n}\) is equal to</p><hr/><p>\(x\) যদি বাস্তব সংখ্যা হয়, \([x]\) হল বৃহত্তম পূর্ণসংখ্যা (greatest integer) যা \(x\) অপেক্ষা ছোট বা তার সমান। \(\lim_{n \rightarrow \infty} \frac{[n\sqrt{2}]}{n}\) -এর মান হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\lim_{n \rightarrow \infty} \frac{[n\sqrt{2}]}{n}\), where \([x]\) is the greatest integer \(\le x\) and \(n \to \infty\) through positive integers.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(n \to \infty\), we take \(n > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Property of the greatest integer function: \(y - 1 < [y] \le y\) for all \(y \in \mathbb{R}\).<br/>2. Squeeze (Sandwich) Theorem for limits.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the inequality \(y - 1 < [y] \le y\) with \(y = n\sqrt{2}\):<br/>\(n\sqrt{2} - 1 < [n\sqrt{2}] \le n\sqrt{2}\)<br/>Dividing throughout by \(n > 0\):<br/>\(\sqrt{2} - \frac{1}{n} < \frac{[n\sqrt{2}]}{n} \le \sqrt{2}\)<br/>Taking the limit as \(n \to \infty\):<br/>\(\lim_{n \to \infty} \left(\sqrt{2} - \frac{1}{n}\right) = \sqrt{2}\) and \(\lim_{n \to \infty} \sqrt{2} = \sqrt{2}\).<br/>By the Squeeze Theorem:<br/>\(\lim_{n \rightarrow \infty} \frac{[n\sqrt{2}]}{n} = \sqrt{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The fractional part \(\{n\sqrt{2}\}\) lies in \([0, 1)\), so \(\frac{\{n\sqrt{2}\}}{n} \to 0\) as \(n \to \infty\), leaving \(\sqrt{2}\). Thus, the limit is \(\sqrt{2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>আমাদের \(\lim_{n \rightarrow \infty} \frac{[n\sqrt{2}]}{n}\)-এর মান নির্ণয় করতে হবে, যেখানে \([x]\) হল \(x\)-এর চেয়ে ছোট বা সমান বৃহত্তম পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(n \to \infty\), তাই \(n > 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>১. বৃহত্তম পূর্ণসংখ্যা অপেক্ষকের ধর্ম: সকল \(y \in \mathbb{R}\)-এর জন্য \(y - 1 < [y] \le y\)।<br/>২. সীমার স্যান্ডউইচ উপপাদ্য (Squeeze Theorem)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = n\sqrt{2}\) বসিয়ে \(y - 1 < [y] \le y\) অসমতাটি ব্যবহার করে পাই:<br/>\(n\sqrt{2} - 1 < [n\sqrt{2}] \le n\sqrt{2}\)<br/>উভয় পক্ষকে \(n > 0\) দ্বারা ভাগ করে পাই:<br/>\(\sqrt{2} - \frac{1}{n} < \frac{[n\sqrt{2}]}{n} \le \sqrt{2}\)<br/>\(n \to \infty\) সীমা নিয়ে পাই:<br/>\(\lim_{n \to \infty} \left(\sqrt{2} - \frac{1}{n}\right) = \sqrt{2}\) এবং \(\lim_{n \to \infty} \sqrt{2} = \sqrt{2}\)।<br/>স্যান্ডউইচ উপপাদ্য অনুসারে:<br/>\(\lim_{n \rightarrow \infty} \frac{[n\sqrt{2}]}{n} = \sqrt{2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>ভগ্নাংশ অংশ \(\{n\sqrt{2}\} \in [0, 1)\), তাই \(n \to \infty\) হলে \(\frac{\{n\sqrt{2}\}}{n} \to 0\) হয় এবং অবশিষ্ট থাকে \(\sqrt{2}\)। অতএব, নির্ণেয় সীমার মান হল \(\sqrt{2}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q52 - Differentiability of product at origin</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suppose that \(f(x)\) is a differentiable function such that \(f'(x)\) is continuous, \(f'(0) = 1\) and \(f''(0)\) does not exist. Let \(g(x) = xf'(x)\). Then</p><hr/><p>ধরা যাক \(f(x)\) এমন একটি অন্তরকলনযোগ্য (differentiable) অপেক্ষক (function) যে \(f'(x)\) অপেক্ষকটি সন্তত (continuous), \(f'(0) = 1\) এবং \(f''(0)\)-র অস্তিত্ব নেই। \(g(x) = xf'(x)\) হলে</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) is differentiable, \(f'(x)\) is continuous, \(f'(0) = 1\), and \(f''(0)\) does not exist. We are given \(g(x) = xf'(x)\) and need to find \(g'(0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f''(0)\) does not exist, we cannot apply the product rule \(g'(x) = f'(x) + xf''(x)\) at \(x = 0\); we must use the first-principles definition of the derivative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Definition of derivative at \(x = 0\): \(g'(0) = \lim_{h \to 0} \frac{g(h) - g(0)}{h}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, evaluate \(g(0) = 0 \cdot f'(0) = 0\).<br/>Now, compute \(g'(0)\) using the limit definition:<br/>\(g'(0) = \lim_{h \to 0} \frac{g(h) - g(0)}{h} = \lim_{h \to 0} \frac{h f'(h) - 0}{h} = \lim_{h \to 0} f'(h)\)<br/>Since \(f'(x)\) is continuous at \(x = 0\):<br/>\(\lim_{h \to 0} f'(h) = f'(0) = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For example, take \(f'(x) = 1 + |x|\), which is continuous with \(f'(0) = 1\) and \(f''(0)\) undefined. Then \(g(x) = x + x|x|\), whose derivative at \(0\) is \(1\). Thus, \(g'(0) = 1\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(f(x)\) একটি অন্তরকলনযোগ্য অপেক্ষক, \(f'(x)\) সন্তত, \(f'(0) = 1\) এবং \(f''(0)\)-র অস্তিত্ব নেই। \(g(x) = xf'(x)\) দেওয়া আছে এবং \(g'(0)\) নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেহেতু \(f''(0)\)-র অস্তিত্ব নেই, তাই \(x = 0\) বিন্দুতে গুণের সূত্র \(g'(x) = f'(x) + xf''(x)\) প্রয়োগ করা যাবে না; অন্তরকলজের মূল সংজ্ঞা ব্যবহার করতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>\(x = 0\) বিন্দুতে অন্তরকলজের সংজ্ঞা: \(g'(0) = \lim_{h \to 0} \frac{g(h) - g(0)}{h}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথমে, \(g(0) = 0 \cdot f'(0) = 0\)।<br/>এখন, সীমার সংজ্ঞা ব্যবহার করে \(g'(0)\) নির্ণয় করি:<br/>\(g'(0) = \lim_{h \to 0} \frac{g(h) - g(0)}{h} = \lim_{h \to 0} \frac{h f'(h) - 0}{h} = \lim_{h \to 0} f'(h)\)<br/>যেহেতু \(x = 0\) বিন্দুতে \(f'(x)\) সন্তত:<br/>\(\lim_{h \to 0} f'(h) = f'(0) = 1\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>উদাহরণস্বরূপ, \(f'(x) = 1 + |x|\) নিলে এটি সন্তত, \(f'(0) = 1\) এবং \(f''(0)\) অসংজ্ঞাত। সেক্ষেত্রে \(g(x) = x + x|x|\), যার \(0\) বিন্দুতে অন্তরকলজ হল \(1\)। অতএব, \(g'(0) = 1\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(g'(0)\) does not exist</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(g'(0) = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g'(0) = 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(g'(0) = 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q53 - Product of vertices of equilateral triangle on unit circle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(z_1\) be a fixed point on the circle of radius 1 centered at the origin in the Argand plane and \(z_1 \neq \pm 1\). Consider an equilateral triangle inscribed in the circle with \(z_1, z_2, z_3\) as the vertices taken in the counter clockwise direction. Then \(z_1z_2z_3\) is equal to</p><hr/><p>ধরা যাক \(z_1\) আরগ্যাণ্ড তলে (Argand plane) একটি একক ব্যাসার্ধের বৃত্তের উপর অবস্থিত একটি স্থির বিন্দু যে বৃত্তের কেন্দ্র মূলবিন্দুতে এবং \(z_1 \neq \pm 1\)। উপযুক্ত বৃত্তের উপর ঘড়ির কাঁটার বিপরীতক্রমে অবস্থিত তিনটি বিন্দু \(z_1, z_2, z_3\) একটি সমবাহু ত্রিভুজ গঠন করে। তা হলে \(z_1z_2z_3\)-র মান হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z_1, z_2, z_3\) are the vertices of an equilateral triangle inscribed in the unit circle \(|z| = 1\) centered at the origin, taken in the counterclockwise direction, with \(z_1 \neq \pm 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Counterclockwise rotation around the origin by an angle \(\theta\) corresponds to multiplication by \(e^{i\theta}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The vertices of an equilateral triangle inscribed in a circle centered at the origin are separated by central angles of \(\frac{2\pi}{3}\). Let \(\omega = e^{i2\pi/3}\), which satisfies \(\omega^3 = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(z_1, z_2, z_3\) are in counterclockwise order:<br/>\(z_2 = z_1 e^{i2\pi/3} = z_1 \omega\)<br/>\(z_3 = z_1 e^{i4\pi/3} = z_1 \omega^2\)<br/>Multiplying the three vertices together:<br/>\(z_1 z_2 z_3 = z_1 (z_1 \omega) (z_1 \omega^2) = z_1^3 \omega^3 = z_1^3 \cdot 1 = z_1^3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(z_1 = i\), then \(z_2 = i e^{i2\pi/3}\) and \(z_3 = i e^{i4\pi/3}\), so \(z_1 z_2 z_3 = i^3 e^{i2\pi} = i^3 = z_1^3\). Thus, \(z_1 z_2 z_3 = z_1^3\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>\(z_1, z_2, z_3\) মূলবিন্দুকে কেন্দ্র করে অঙ্কিত একক বৃত্ত \(|z| = 1\)-এর উপর ঘড়ির কাঁটার বিপরীতক্রমে অবস্থিত একটি সমবাহু ত্রিভুজের তিনটি শীর্ষবিন্দু, যেখানে \(z_1 \neq \pm 1\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>মূলবিন্দুর সাপেক্ষে ঘড়ির কাঁটার বিপরীত দিকে \(\theta\) কোণে আবর্তন বলতে \(e^{i\theta}\) দ্বারা গুণ করাকে বোঝায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>মূলবিন্দুকেন্দ্রিক বৃত্তে অন্তর্লিখিত সমবাহু ত্রিভুজের শীর্ষবিন্দুগুলি কেন্দ্রে \(\frac{2\pi}{3}\) কোণ উৎপন্ন করে। ধরি \(\omega = e^{i2\pi/3}\), যেখানে \(\omega^3 = 1\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(z_1, z_2, z_3\) ঘড়ির কাঁটার বিপরীতক্রমে অবস্থিত:<br/>\(z_2 = z_1 e^{i2\pi/3} = z_1 \omega\)<br/>\(z_3 = z_1 e^{i4\pi/3} = z_1 \omega^2\)<br/>তিনটি শীর্ষবিন্দু গুণ করে পাই:<br/>\(z_1 z_2 z_3 = z_1 (z_1 \omega) (z_1 \omega^2) = z_1^3 \omega^3 = z_1^3 \cdot 1 = z_1^3\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(z_1 = i\) ধরলে \(z_2 = i e^{i2\pi/3}\) এবং \(z_3 = i e^{i4\pi/3}\), ফলে \(z_1 z_2 z_3 = i^3 e^{i2\pi} = i^3 = z_1^3\)। অতএব, \(z_1 z_2 z_3 = z_1^3\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(z_1^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(z_1^3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(z_1^4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(z_1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q54 - Affine transformation of equilateral triangle in Argand plane</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suppose that \(z_1, z_2, z_3\) are three vertices of an equilateral triangle in the Argand plane. Let \(\alpha = \frac{1}{2}(\sqrt{3} + i)\) and \(\beta\) be a non-zero complex number. The points \(\alpha z_1 + \beta, \alpha z_2 + \beta, \alpha z_3 + \beta\) will be</p><hr/><p>ধরা যাক \(z_1, z_2, z_3\) আরগ্যাণ্ড তলে (Argand plane) একটি সমবাহু ত্রিভুজের (equilateral triangle) তিনটি শীর্ষবিন্দু। যদি \(\alpha = \frac{1}{2}(\sqrt{3} + i)\) এবং \(\beta \neq 0\) একটি জটিল সংখ্যা হয়; সে ক্ষেত্রে \(\alpha z_1 + \beta, \alpha z_2 + \beta, \alpha z_3 + \beta\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In the Argand plane, the distance between two complex numbers \(u\) and \(v\) is \(|u - v|\). A triangle is equilateral if and only if all three side lengths are equal and non-zero.</p>
+<p><strong>Step 2: Evaluation of the Transformation</strong><br/>Let \(w_k = \alpha z_k + \beta\) for \(k = 1, 2, 3\). The modulus of \(\alpha\) is:<br/>\(|\alpha| = \left|\frac{1}{2}(\sqrt{3} + i)\right| = \frac{1}{2}\sqrt{(\sqrt{3})^2 + 1^2} = \frac{1}{2}\sqrt{4} = 1\).<br/>Thus, \(\alpha = e^{i\pi/6}\) represents a rotation by \(\frac{\pi}{6}\), and adding \(\beta\) represents a translation.</p>
+<p><strong>Step 3: Application to Side Lengths</strong><br/>Computing the side lengths of the new triangle:<br/>\(|w_1 - w_2| = |(\alpha z_1 + \beta) - (\alpha z_2 + \beta)| = |\alpha||z_1 - z_2| = |z_1 - z_2|\)<br/>Similarly, \(|w_2 - w_3| = |z_2 - z_3|\) and \(|w_3 - w_1| = |z_3 - z_1|\).<br/>Since \(z_1, z_2, z_3\) form an equilateral triangle, \(|z_1 - z_2| = |z_2 - z_3| = |z_3 - z_1| > 0\), which implies \(|w_1 - w_2| = |w_2 - w_3| = |w_3 - w_1| > 0\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The points \(\alpha z_1 + \beta, \alpha z_2 + \beta, \alpha z_3 + \beta\) are the vertices of an equilateral triangle.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>আরগ্যাণ্ড তলে দুটি জটিল সংখ্যা \(u\) এবং \(v\)-এর মধ্যবর্তী দূরত্ব হল \(|u - v|\)। একটি ত্রিভুজ সমবাহু হবে যদি এবং কেবল যদি তার তিনটি বাহুর দৈর্ঘ্য সমান ও অশূন্য হয়।</p>
+<p><strong>ধাপ ২: রূপান্তরটির মূল্যায়ন</strong><br/>ধরি \(k = 1, 2, 3\)-এর জন্য \(w_k = \alpha z_k + \beta\)। \(\alpha\)-এর মডিউলাস হল:<br/>\(|\alpha| = \left|\frac{1}{2}(\sqrt{3} + i)\right| = \frac{1}{2}\sqrt{(\sqrt{3})^2 + 1^2} = \frac{1}{2}\sqrt{4} = 1\)।<br/>সুতরাং, \(\alpha = e^{i\pi/6}\) দ্বারা গুণ \(\frac{\pi}{6}\) কোণে আবর্তন এবং \(\beta\) যোগ করা স্থানান্তর (translation) নির্দেশ করে।</p>
+<p><strong>ধাপ ৩: বাহুর দৈর্ঘ্যে প্রয়োগ</strong><br/>নতুন ত্রিভুজটির বাহুগুলির দৈর্ঘ্য:<br/>\(|w_1 - w_2| = |(\alpha z_1 + \beta) - (\alpha z_2 + \beta)| = |\alpha||z_1 - z_2| = |z_1 - z_2|\)<br/>একইভাবে, \(|w_2 - w_3| = |z_2 - z_3|\) এবং \(|w_3 - w_1| = |z_3 - z_1|\)।<br/>যেহেতু \(z_1, z_2, z_3\) একটি সমবাহু ত্রিভুজ গঠন করে, তাই \(|z_1 - z_2| = |z_2 - z_3| = |z_3 - z_1| > 0\), ফলে \(|w_1 - w_2| = |w_2 - w_3| = |w_3 - w_1| > 0\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>\(\alpha z_1 + \beta, \alpha z_2 + \beta, \alpha z_3 + \beta\) বিন্দু তিনটি একটি সমবাহু ত্রিভুজের তিনটি শীর্ষবিন্দু।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>the vertices of an equilateral triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>the vertices of an isosceles triangle</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>collinear</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>the vertices of a scalene triangle</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2014_CAT1_Q55 - Second order differential equation of given curve</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The curve \(y = (\cos x + y)^{1/2}\) satisfies the differential equation</p><hr/><p>\(y = (\cos x + y)^{1/2}\) বক্ররেখাটি যে অন্তরকল সমীকরণটিকে সিদ্ধ করে সেটি হল</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given equation of the curve is \(y = (\cos x + y)^{1/2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(y \ge 0\) is twice differentiable with respect to \(x\) on the domain where \(\cos x + y > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Implicit differentiation with respect to \(x\): \(\frac{d}{dx}(y^2) = 2y\frac{dy}{dx}\).<br/>2. Product rule for the second derivative: \(\frac{d}{dx}\left((2y - 1)\frac{dy}{dx}\right) = (2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Squaring both sides of \(y = (\cos x + y)^{1/2}\):<br/>\(y^2 = \cos x + y \implies y^2 - y = \cos x\)<br/>Differentiating both sides with respect to \(x\):<br/>\(2y\frac{dy}{dx} - \frac{dy}{dx} = -\sin x\)<br/>\((2y - 1)\frac{dy}{dx} = -\sin x\)<br/>Differentiating again with respect to \(x\):<br/>\((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 = -\cos x\)<br/>Rearranging all terms to the left-hand side:<br/>\((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(y^2 - y = 1\), so \(y'(0) = 0\). Substituting into the differential equation gives \((2y - 1)y''(0) + 0 + 1 = 0\), which matches \(-\cos(0) = -1\). Thus, the curve satisfies \((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য এবং শর্তাবলী</strong><br/>বক্ররেখাটির প্রদত্ত সমীকরণ হল \(y = (\cos x + y)^{1/2}\)।</p>
+<p><strong>ধাপ ২: অনুমান এবং চিহ্ন প্রথা</strong><br/>যেখানে \(\cos x + y > 0\), সেখানে \(y \ge 0\) এবং \(x\)-এর সাপেক্ষে \(y\) দুইবার অন্তরকলনযোগ্য।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র এবং নীতি</strong><br/>১. \(x\)-এর সাপেক্ষে অব্যক্ত অন্তরকলন: \(\frac{d}{dx}(y^2) = 2y\frac{dy}{dx}\)।<br/>২. দ্বিতীয় অন্তরকলজের জন্য গুণের সূত্র: \(\frac{d}{dx}\left((2y - 1)\frac{dy}{dx}\right) = (2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(y = (\cos x + y)^{1/2}\)-এর উভয় পক্ষকে বর্গ করে পাই:<br/>\(y^2 = \cos x + y \implies y^2 - y = \cos x\)<br/>উভয় পক্ষকে \(x\)-এর সাপেক্ষে অন্তরকলন করে পাই:<br/>\(2y\frac{dy}{dx} - \frac{dy}{dx} = -\sin x\)<br/>\((2y - 1)\frac{dy}{dx} = -\sin x\)<br/>পুনরায় \(x\)-এর সাপেক্ষে অন্তরকলন করে পাই:<br/>\((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 = -\cos x\)<br/>সমস্ত পদকে বাম দিকে নিয়ে এসে পাই:<br/>\((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই এবং চূড়ান্ত উত্তর</strong><br/>\(x = 0\) বিন্দুতে \(y^2 - y = 1\), ফলে \(y'(0) = 0\)। অন্তরকল সমীকরণটিতে বসিয়ে পাই \((2y - 1)y''(0) + 0 + 1 = 0\), যা \(-\cos(0) = -1\)-এর সাথে সামঞ্জস্যপূর্ণ। অতএব, বক্ররেখাটি \((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\) সমীকরণটিকে সিদ্ধ করে।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2y - 1)\frac{d^2y}{dx^2} + 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dx^2} - 2y\left(\frac{dy}{dx}\right)^2 + \cos x = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((2y - 1)\frac{d^2y}{dx^2} - 2\left(\frac{dy}{dx}\right)^2 + \cos x = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((2y - 1)\frac{d^2y}{dx^2} - \left(\frac{dy}{dx}\right)^2 + \cos x = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

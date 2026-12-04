@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q37 - Counting five digit numbers with distinct digits</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of all numbers having 5 digits, with distinct digits is</p><hr/><p>ভিন্ন ভিন্ন অংকবিশিষ্ট 5 অংকের সংখ্যার সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to count all \(5\)-digit numbers whose digits are all distinct, using the \(10\) decimal digits \(\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A valid \(5\)-digit number cannot start with \(0\) in the ten-thousands place. No digit may be repeated.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of permutations of \(n\) distinct objects taken \(r\) at a time is \({}^nP_r = \frac{n!}{(n-r)!}\). By the multiplication principle, we multiply the number of choices for independent sequential stages.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the leftmost (ten-thousands) place, \(0\) cannot be used, so there are \(9\) choices (from \(1\) to \(9\)).<br/>
+Once the first digit is fixed, \(9\) digits remain (including \(0\)) for the remaining \(4\) places.<br/>
+The number of ways to fill the remaining \(4\) places with distinct digits from the \(9\) remaining digits is \({}^9P_4\).<br/>
+Therefore, the total number of such \(5\)-digit numbers is \(9 \times {}^9P_4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(9 \times {}^9P_4 = 9 \times 9 \times 8 \times 7 \times 6 = 27216\), which is less than \({}^{10}P_5 = 30240\) (which includes leading zeros). Thus, the required count is \(9 \times {}^9P_4\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>দশমিক পদ্ধতির \(10\)টি অংক \(\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}\) ব্যবহার করে ভিন্ন ভিন্ন অংকবিশিষ্ট সমস্ত \(5\) অংকের সংখ্যার সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>একটি বৈধ \(5\) অংকের সংখ্যার অযুত স্থানে \(0\) থাকতে পারে না এবং কোনো অংকের পুনরাবৃত্তি করা যাবে না।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\)টি ভিন্ন বস্তু থেকে \(r\)টি বস্তু নিয়ে বিন্যাস সংখ্যা \({}^nP_r = \frac{n!}{(n-r)!}\)। গণনার গুণন নীতি অনুযায়ী প্রতিটি স্থানের উপায় সংখ্যা গুণ করতে হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সবচেয়ে বাঁদিকের (অযুত) স্থানে \(0\) বসানো যায় না, তাই \(1\) থেকে \(9\)-এর মধ্যে \(9\)টি বিকল্প আছে।<br/>
+প্রথম অংকটি নির্দিষ্ট হওয়ার পর অবশিষ্ট \(4\)টি স্থানের জন্য (\(0\) সহ) \(9\)টি অংক অবশিষ্ট থাকে।<br/>
+এই \(9\)টি অংক থেকে \(4\)টি স্থান ভিন্ন ভিন্ন অংক দিয়ে পূরণ করার উপায় সংখ্যা হল \({}^9P_4\)।<br/>
+সুতরাং, মোট \(5\) অংকের সংখ্যার সংখ্যা হল \(9 \times {}^9P_4\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সংখ্যাগতভাবে, \(9 \times {}^9P_4 = 27216\), যা \({}^{10}P_5 = 30240\) (যেখানে প্রথম স্থানে \(0\) যুক্ত সংখ্যাও থাকে) অপেক্ষা কম। অতএব, নির্ণেয় সংখ্যাটি হল \(9 \times {}^9P_4\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(99999\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9 \times {}^9P_4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{10}P_5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^9P_4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q38 - Greatest divisor of product of consecutive integers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The greatest integer which divides \((p + 1)(p + 2)(p + 3) \dots (p + q)\) for all \(p \in \mathbb{N}\) and fixed \(q \in \mathbb{N}\) is</p><hr/><p>সমস্ত \(p \in \mathbb{N}\) এর জন্য ও নির্দিষ্ট \(q \in \mathbb{N}\) এর জন্য \((p + 1)(p + 2)(p + 3) \dots (p + q)\) কে ভাগ করবে এমন বৃহত্তম পূর্ণসংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The product of any \(q\) consecutive natural numbers is always divisible by \(q!\), because \(\frac{(p+1)(p+2)\dots(p+q)}{q!} = \binom{p+q}{q}\) is a binomial coefficient, which is always a positive integer.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Let \(P(p) = (p+1)(p+2)\dots(p+q)\). Since \(P(p) = q! \binom{p+q}{q}\), \(q!\) divides \(P(p)\) for every \(p \in \mathbb{N}\). To see that no integer strictly greater than \(q!\) divides \(P(p)\) for all \(p \in \mathbb{N}\), note that for any prime power \(r^k\) dividing \(\gcd_{p \in \mathbb{N}} \binom{p+q}{q}\), one can choose \(p\) so that \(r\) does not divide \(\binom{p+q}{q}\) (for instance, taking \(p\) such that \(p + q \equiv -1 \pmod{r^m}\) or choosing \(p\) as a large multiple of primes up to \(q\) minus \(q\)? More simply, \(\gcd\{\binom{p+q}{q} : p \in \mathbb{N}\} = 1\)).</p>
+<p><strong>Step 3: Application</strong><br/>Since \(q!\) divides \(P(p)\) for every \(p \in \mathbb{N}\) and \(\gcd_{p \in \mathbb{N}} \binom{p+q}{q} = 1\), the greatest common divisor of the set \(\{P(p) : p \in \mathbb{N}\}\) is exactly \(q!\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the greatest integer that divides \((p+1)(p+2)\dots(p+q)\) for all \(p \in \mathbb{N}\) and fixed \(q \in \mathbb{N}\) is \(q!\).</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>যেকোনো \(q\)টি ক্রমিক স্বাভাবিক সংখ্যার গুণফল সর্বদা \(q!\) দ্বারা বিভাজ্য, কারণ \(\frac{(p+1)(p+2)\dots(p+q)}{q!} = \binom{p+q}{q}\) একটি দ্বিপদ সহগ, যা সর্বদা একটি ধনাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>ধরি \(P(p) = (p+1)(p+2)\dots(p+q)\)। যেহেতু \(P(p) = q! \binom{p+q}{q}\), তাই সকল \(p \in \mathbb{N}\)-এর জন্য \(q!\) সর্বদা \(P(p)\)-কে ভাগ করে। আবার, \(\gcd_{p \in \mathbb{N}} \binom{p+q}{q} = 1\) হওয়ায় \(q!\)-এর চেয়ে বড় কোনো পূর্ণসংখ্যা সকল \(p \in \mathbb{N}\)-এর জন্য \(P(p)\)-কে ভাগ করতে পারে না।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>সুতরাং, \(\{P(p) : p \in \mathbb{N}\}\) সেটের গ.সা.গু. (বৃহত্তম সাধারণ ভাজক) হল ঠিক \(q!\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, সমস্ত \(p \in \mathbb{N}\) ও নির্দিষ্ট \(q \in \mathbb{N}\)-এর জন্য \((p+1)(p+2)\dots(p+q)\)-কে ভাগ করে এমন বৃহত্তম পূর্ণসংখ্যা হল \(q!\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p!\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(q!\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(q\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:number-theory</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q39 - Sum of even-indexed coefficients in trinomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \((1 + x + x^2)^9 = a_0 + a_1x + a_2x^2 + \dots + a_{18}x^{18}\). Then</p><hr/><p>মনে কর \((1 + x + x^2)^9 = a_0 + a_1x + a_2x^2 + \dots + a_{18}x^{18}\), তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial identity \((1 + x + x^2)^9 = a_0 + a_1 x + a_2 x^2 + \dots + a_{18} x^{18}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>This identity holds for all real \(x\), so we can substitute \(x = 1\) and \(x = -1\) to isolate the sum of even-indexed coefficients.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Setting \(x = 1\) gives the sum of all coefficients, and setting \(x = -1\) gives the alternating sum of coefficients. Averaging the two yields the sum of even-indexed coefficients.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = 1\):<br/>
+\((1 + 1 + 1)^9 = a_0 + a_1 + a_2 + \dots + a_{18} \implies 3^9 = a_0 + a_1 + a_2 + \dots + a_{18}\).<br/>
+Substituting \(x = -1\):<br/>
+\((1 - 1 + 1)^9 = a_0 - a_1 + a_2 - \dots + a_{18} \implies 1 = a_0 - a_1 + a_2 - \dots + a_{18}\).<br/>
+Adding the two equations:<br/>
+\(2(a_0 + a_2 + \dots + a_{18}) = 3^9 + 1 \implies a_0 + a_2 + \dots + a_{18} = \frac{3^9 + 1}{2}\).<br/>
+Checking parity modulo \(4\):<br/>
+Since \(3^2 = 9 \equiv 1 \pmod{4}\), we have \(3^9 = (3^2)^4 \cdot 3 \equiv 1^4 \cdot 3 = 3 \pmod{4}\).<br/>
+Therefore, \(3^9 + 1 \equiv 3 + 1 = 4 \equiv 0 \pmod{4}\), meaning \(3^9 + 1\) is divisible by \(4\).<br/>
+Hence \(\frac{3^9 + 1}{2}\) is divisible by \(2\), i.e., it is even.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(3^9 = 19683\), so \(\frac{19683 + 1}{2} = \frac{19684}{2} = 9842\), which is indeed even (and not divisible by \(3\) or \(9\)). Thus, \(a_0 + a_2 + \dots + a_{18}\) is even.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত অভেদটি হল \((1 + x + x^2)^9 = a_0 + a_1 x + a_2 x^2 + \dots + a_{18} x^{18}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এই অভেদটি সকল বাস্তব \(x\)-এর জন্য সত্য, তাই \(x = 1\) এবং \(x = -1\) বসিয়ে জোড় স্থানীয় সহগগুলির সমষ্টি নির্ণয় করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x = 1\) বসালে সমস্ত সহগের সমষ্টি এবং \(x = -1\) বসালে একান্তর চিহ্নযুক্ত সহগের সমষ্টি পাওয়া যায়। এই দুটির গড় হল জোড় স্থানীয় সহগগুলির সমষ্টি।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 1\) বসিয়ে পাই:<br/>
+\((1 + 1 + 1)^9 = a_0 + a_1 + a_2 + \dots + a_{18} \implies 3^9 = a_0 + a_1 + a_2 + \dots + a_{18}\)।<br/>
+\(x = -1\) বসিয়ে পাই:<br/>
+\((1 - 1 + 1)^9 = a_0 - a_1 + a_2 - \dots + a_{18} \implies 1 = a_0 - a_1 + a_2 - \dots + a_{18}\)।<br/>
+সমীকরণ দুটি যোগ করে পাই:<br/>
+\(2(a_0 + a_2 + \dots + a_{18}) = 3^9 + 1 \implies a_0 + a_2 + \dots + a_{18} = \frac{3^9 + 1}{2}\)।<br/>
+যেহেতু \(3^2 = 9 \equiv 1 \pmod{4}\), তাই \(3^9 = (3^2)^4 \cdot 3 \equiv 3 \pmod{4}\)।<br/>
+সুতরাং \(3^9 + 1 \equiv 4 \equiv 0 \pmod{4}\), অর্থাৎ \(3^9 + 1\) সংখ্যাটি \(4\) দ্বারা বিভাজ্য।<br/>
+অতএব \(\frac{3^9 + 1}{2}\) সংখ্যাটি \(2\) দ্বারা বিভাজ্য, অর্থাৎ যুগ্ম।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>হিসাব অনুযায়ী \(3^9 = 19683\), ফলে \(\frac{19683 + 1}{2} = 9842\), যা একটি যুগ্ম সংখ্যা (এবং \(3\) বা \(9\) দ্বারা বিভাজ্য নয়)। সুতরাং, \(a_0 + a_2 + \dots + a_{18}\) হবে যুগ্ম।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18} = a_1 + a_3 + \dots + a_{17}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is even</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is divisible by 9</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is divisible by 3 but not by 9</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q40 - Solutions of homogeneous linear system of equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The linear system of equations
+\[\begin{cases} 8x - 3y - 5z = 0 \\ 5x - 8y + 3z = 0 \\ 3x + 5y - 8z = 0 \end{cases}\] has</p><hr/><p>একঘাত সমীকরণগুচ্ছ
+\[\begin{cases} 8x - 3y - 5z = 0 \\ 5x - 8y + 3z = 0 \\ 3x +<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q37 - Counting five digit numbers with distinct digits</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of all numbers having 5 digits, with distinct digits is</p><hr/><p>ভিন্ন ভিন্ন অংকবিশিষ্ট 5 অংকের সংখ্যার সংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to count all \(5\)-digit numbers whose digits are all distinct, using the \(10\) decimal digits \(\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A valid \(5\)-digit number cannot have \(0\) in the leftmost (ten-thousands) place, and no digit may be repeated.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of permutations of \(n\) distinct objects taken \(r\) at a time is \({}^nP_r = \frac{n!}{(n-r)!}\). By the multiplication principle, we multiply the counts of independent sequential choices.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the leftmost place, \(0\) is excluded, leaving \(9\) choices (digits \(1\) through \(9\)).<br/>
+After choosing the first digit, \(9\) digits remain (including \(0\)) for the remaining \(4\) places.<br/>
+The number of ways to arrange \(4\) distinct digits from these \(9\) remaining digits is \({}^9P_4\).<br/>
+Thus, the total number of such \(5\)-digit numbers is \(9 \times {}^9P_4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(9 \times {}^9P_4 = 9 \times 3024 = 27216\), which is less than \({}^{10}P_5 = 30240\). Therefore, the required number is \(9 \times {}^9P_4\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>দশমিক পদ্ধতির \(10\)টি অংক \(\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}\) ব্যবহার করে ভিন্ন ভিন্ন অংকবিশিষ্ট সমস্ত \(5\) অংকের সংখ্যার সংখ্যা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>একটি বৈধ \(5\) অংকের সংখ্যার অযুত স্থানে \(0\) থাকতে পারে না এবং কোনো অংকের পুনরাবৃত্তি করা যাবে না।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\)টি ভিন্ন বস্তু থেকে \(r\)টি বস্তু নিয়ে বিন্যাস সংখ্যা \({}^nP_r = \frac{n!}{(n-r)!}\)। গণনার গুণন নীতি অনুযায়ী প্রতিটি স্থানের উপায় সংখ্যা গুণ করতে হবে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সবচেয়ে বাঁদিকের স্থানে \(0\) বসানো যায় না, তাই \(1\) থেকে \(9\)-এর মধ্যে \(9\)টি বিকল্প আছে।<br/>
+প্রথম অংকটি বসানোর পর অবশিষ্ট \(4\)টি স্থানের জন্য (\(0\) সহ) \(9\)টি অংক অবশিষ্ট থাকে।<br/>
+এই \(9\)টি অংক থেকে \(4\)টি স্থান ভিন্ন ভিন্ন অংক দিয়ে পূরণ করার উপায় সংখ্যা হল \({}^9P_4\)।<br/>
+সুতরাং, মোট \(5\) অংকের সংখ্যার সংখ্যা হল \(9 \times {}^9P_4\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সংখ্যাগতভাবে, \(9 \times {}^9P_4 = 27216\), যা \({}^{10}P_5 = 30240\) অপেক্ষা কম। অতএব, নির্ণেয় সংখ্যাটি হল \(9 \times {}^9P_4\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(99999\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9 \times {}^9P_4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^{10}P_5\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\({}^9P_4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q38 - Greatest divisor of product of consecutive integers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The greatest integer which divides \((p + 1)(p + 2)(p + 3) \dots (p + q)\) for all \(p \in \mathbb{N}\) and fixed \(q \in \mathbb{N}\) is</p><hr/><p>সমস্ত \(p \in \mathbb{N}\) এর জন্য ও নির্দিষ্ট \(q \in \mathbb{N}\) এর জন্য \((p + 1)(p + 2)(p + 3) \dots (p + q)\) কে ভাগ করবে এমন বৃহত্তম পূর্ণসংখ্যা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The product of any \(q\) consecutive natural numbers is always divisible by \(q!\), because \(\frac{(p+1)(p+2)\dots(p+q)}{q!} = \binom{p+q}{q}\) is a binomial coefficient, which is always a positive integer.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Let \(P(p) = (p+1)(p+2)\dots(p+q)\). Since \(P(p) = q! \binom{p+q}{q}\), \(q!\) divides \(P(p)\) for every \(p \in \mathbb{N}\). Furthermore, for any fixed \(q \in \mathbb{N}\), the greatest common divisor of \(\left\{\binom{p+q}{q} : p \in \mathbb{N}\right\}\) is \(1\) (for instance, no prime \(r\) can divide \(\binom{p+q}{q}\) for all \(p \in \mathbb{N}\), because choosing \(p = r^k - q\) or choosing \(p\) such that \(p+1, \dots, p+q\) have the same \(r\)-adic valuation as \(1, \dots, q\) leaves \(\binom{p+q}{q}\) coprime to \(r\)).</p>
+<p><strong>Step 3: Application</strong><br/>Since \(q!\) always divides \(P(p)\) and no integer greater than \(q!\) divides \(P(p)\) for all \(p \in \mathbb{N}\), the greatest common divisor across all \(p \in \mathbb{N}\) is \(q!\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the greatest integer that divides \((p+1)(p+2)(p+3)\dots(p+q)\) for all \(p \in \mathbb{N}\) and fixed \(q \in \mathbb{N}\) is \(q!\).</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>যেকোনো \(q\)টি ক্রমিক স্বাভাবিক সংখ্যার গুণফল সর্বদা \(q!\) দ্বারা বিভাজ্য, কারণ \(\frac{(p+1)(p+2)\dots(p+q)}{q!} = \binom{p+q}{q}\) একটি দ্বিপদ সহগ, যা সর্বদা একটি ধনাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>ধরি \(P(p) = (p+1)(p+2)\dots(p+q)\)। যেহেতু \(P(p) = q! \binom{p+q}{q}\), তাই সকল \(p \in \mathbb{N}\)-এর জন্য \(q!\) সর্বদা \(P(p)\)-কে ভাগ করে। এছাড়া, নির্দিষ্ট \(q \in \mathbb{N}\)-এর জন্য \(\left\{\binom{p+q}{q} : p \in \mathbb{N}\right\}\)-এর গ.সা.গু. হল \(1\), ফলে \(q!\)-এর চেয়ে বড় কোনো পূর্ণসংখ্যা সকল \(p \in \mathbb{N}\)-এর জন্য \(P(p)\)-কে ভাগ করতে পারে না।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>যেহেতু \(q!\) সর্বদা \(P(p)\)-কে ভাগ করে এবং সকল \(p \in \mathbb{N}\)-এর জন্য সাধারণ ভাজকগুলির মধ্যে বৃহত্তম হল \(q!\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, সমস্ত \(p \in \mathbb{N}\) ও নির্দিষ্ট \(q \in \mathbb{N}\)-এর জন্য \((p+1)(p+2)(p+3)\dots(p+q)\)-কে ভাগ করে এমন বৃহত্তম পূর্ণসংখ্যা হল \(q!\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p!\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(q!\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(p\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(q\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:number-theory</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q39 - Sum of even-indexed coefficients in trinomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \((1 + x + x^2)^9 = a_0 + a_1x + a_2x^2 + \dots + a_{18}x^{18}\). Then</p><hr/><p>মনে কর \((1 + x + x^2)^9 = a_0 + a_1x + a_2x^2 + \dots + a_{18}x^{18}\), তবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial identity \((1 + x + x^2)^9 = a_0 + a_1 x + a_2 x^2 + \dots + a_{18} x^{18}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the identity holds for all real \(x\), we can evaluate it at \(x = 1\) and \(x = -1\) to extract the sum of even-indexed coefficients.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Setting \(x = 1\) gives the sum of all coefficients, while \(x = -1\) gives the alternating sum of coefficients. Adding these two equations isolates twice the sum of the even-indexed coefficients.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = 1\):<br/>
+\((1 + 1 + 1)^9 = a_0 + a_1 + a_2 + \dots + a_{18} \implies 3^9 = a_0 + a_1 + a_2 + \dots + a_{18}\).<br/>
+Substituting \(x = -1\):<br/>
+\((1 - 1 + 1)^9 = a_0 - a_1 + a_2 - \dots + a_{18} \implies 1 = a_0 - a_1 + a_2 - \dots + a_{18}\).<br/>
+Adding both equations:<br/>
+\(2(a_0 + a_2 + \dots + a_{18}) = 3^9 + 1 \implies a_0 + a_2 + \dots + a_{18} = \frac{3^9 + 1}{2}\).<br/>
+Checking divisibility by \(2\):<br/>
+Since \(3^2 = 9 \equiv 1 \pmod{4}\), we have \(3^9 = (3^2)^4 \cdot 3 \equiv 1^4 \cdot 3 = 3 \pmod{4}\).<br/>
+Thus, \(3^9 + 1 \equiv 3 + 1 = 4 \equiv 0 \pmod{4}\), which means \(3^9 + 1\) is a multiple of \(4\).<br/>
+Dividing by \(2\), \(\frac{3^9 + 1}{2}\) is a multiple of \(2\), so it is even.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(3^9 = 19683\), so \(\frac{19683 + 1}{2} = 9842\), which is even and not divisible by \(3\) or \(9\). Therefore, \(a_0 + a_2 + \dots + a_{18}\) is even.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত অভেদটি হল \((1 + x + x^2)^9 = a_0 + a_1 x + a_2 x^2 + \dots + a_{18} x^{18}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>এই অভেদটি সকল বাস্তব \(x\)-এর জন্য সত্য, তাই \(x = 1\) এবং \(x = -1\) বসিয়ে জোড় স্থানীয় সহগগুলির সমষ্টি নির্ণয় করা যায়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(x = 1\) বসালে সমস্ত সহগের সমষ্টি এবং \(x = -1\) বসালে একান্তর চিহ্নযুক্ত সহগের সমষ্টি পাওয়া যায়। এই দুটি সমীকরণ যোগ করলে জোড় স্থানীয় সহগগুলির সমষ্টির দ্বিগুণ পাওয়া যায়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x = 1\) বসিয়ে পাই:<br/>
+\((1 + 1 + 1)^9 = a_0 + a_1 + a_2 + \dots + a_{18} \implies 3^9 = a_0 + a_1 + a_2 + \dots + a_{18}\)।<br/>
+\(x = -1\) বসিয়ে পাই:<br/>
+\((1 - 1 + 1)^9 = a_0 - a_1 + a_2 - \dots + a_{18} \implies 1 = a_0 - a_1 + a_2 - \dots + a_{18}\)।<br/>
+সমীকরণ দুটি যোগ করে পাই:<br/>
+\(2(a_0 + a_2 + \dots + a_{18}) = 3^9 + 1 \implies a_0 + a_2 + \dots + a_{18} = \frac{3^9 + 1}{2}\)।<br/>
+যেহেতু \(3^2 = 9 \equiv 1 \pmod{4}\), তাই \(3^9 = (3^2)^4 \cdot 3 \equiv 3 \pmod{4}\)।<br/>
+সুতরাং \(3^9 + 1 \equiv 4 \equiv 0 \pmod{4}\), অর্থাৎ \(3^9 + 1\) সংখ্যাটি \(4\) দ্বারা বিভাজ্য।<br/>
+অতএব \(\frac{3^9 + 1}{2}\) সংখ্যাটি \(2\) দ্বারা বিভাজ্য, অর্থাৎ যুগ্ম।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>হিসাব অনুযায়ী \(3^9 = 19683\), ফলে \(\frac{19683 + 1}{2} = 9842\), যা একটি যুগ্ম সংখ্যা (এবং \(3\) বা \(9\) দ্বারা বিভাজ্য নয়)। সুতরাং, \(a_0 + a_2 + \dots + a_{18}\) হবে যুগ্ম।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18} = a_1 + a_3 + \dots + a_{17}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is even</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is divisible by 9</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(a_0 + a_2 + \dots + a_{18}\) is divisible by 3 but not by 9</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q40 - Solutions of homogeneous linear system of equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The linear system of equations
+\[\begin{cases} 8x - 3y - 5z = 0 \\ 5x - 8y + 3z = 0 \\ 3x + 5y - 8z = 0 \end{cases}\] has</p><hr/><p>একঘাত সমীকরণগুচ্ছ
+\[\begin{cases} 8x - 3y - 5z = 0 \\ 5x - 8y + 3z = 0 \\ 3x + 5y - 8z = 0 \end{cases}\] এর</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the homogeneous system of three linear equations in \(x, y, z\):<br/>
+\(8x - 3y - 5z = 0\), \(5x - 8y + 3z = 0\), and \(3x + 5y - 8z = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A homogeneous system \(A\mathbf{x} = \mathbf{0}\) always has the trivial solution \((0, 0, 0)\). It has non-zero (non-trivial) solutions if and only if the coefficient matrix \(A\) is singular (\(\det(A) = 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Compute the determinant \(D = \det(A)\) of the coefficient matrix. If \(D = 0\), the system has infinitely many non-zero solutions.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The determinant of the coefficient matrix is:<br/>
+\(D = \begin{vmatrix} 8 &amp; -3 &amp; -5 \\ 5 &amp; -8 &amp; 3 \\ 3 &amp; 5 &amp; -8 \end{vmatrix}\).<br/>
+Applying the column operation \(C_1 \to C_1 + C_2 + C_3\):<br/>
+In each row, the sum of coefficients is \(8 - 3 - 5 = 0\), \(5 - 8 + 3 = 0\), and \(3 + 5 - 8 = 0\).<br/>
+Thus, the first column becomes all zeros:<br/>
+\(D = \begin{vmatrix} 0 &amp; -3 &amp; -5 \\ 0 &amp; -8 &amp; 3 \\ 0 &amp; 5 &amp; -8 \end{vmatrix} = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(D = 0\), setting \(x = y = z = t\) for any \(t \in \mathbb{R} \setminus \{0\}\) satisfies all three equations. Hence, the system has infinitely many non-zero solutions.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(x, y, z\) চলবিশিষ্ট তিনটি সমমাত্রিক একঘাত সমীকরণ প্রদত্ত আছে:<br/>
+\(8x - 3y - 5z = 0\), \(5x - 8y + 3z = 0\) এবং \(3x + 5y - 8z = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(A\mathbf{x} = \mathbf{0}\) সমমাত্রিক সমীকরণগুচ্ছের সর্বদাই শূন্য সমাধান \((0, 0, 0)\) থাকে। এর অ-শূন্য সমাধান থাকবে যদি এবং কেবল যদি সহগ ম্যাট্রিক্স \(A\)-এর নির্ণায়ক \(\det(A) = 0\) হয়।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সহগ ম্যাট্রিক্সের নির্ণায়ক \(D = \det(A)\) নির্ণয় করি। \(D = 0\) হলে সমীকরণগুচ্ছটির অসীম সংখ্যক অ-শূন্য সমাধান থাকে।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>সহগ ম্যাট্রিক্সের নির্ণায়কটি হল:<br/>
+\(D = \begin{vmatrix} 8 &amp; -3 &amp; -5 \\ 5 &amp; -8 &amp; 3 \\ 3 &amp; 5 &amp; -8 \end{vmatrix}\)।<br/>
+\(C_1 \to C_1 + C_2 + C_3\) স্তম্ভ প্রক্রিয়া প্রয়োগ করে পাই:<br/>
+প্রতিটি সারির সহগগুলির যোগফল \(8 - 3 - 5 = 0\), \(5 - 8 + 3 = 0\) এবং \(3 + 5 - 8 = 0\)।<br/>
+ফলে প্রথম স্তম্ভের সব পদ শূন্য হয়ে যায়:<br/>
+\(D = \begin{vmatrix} 0 &amp; -3 &amp; -5 \\ 0 &amp; -8 &amp; 3 \\ 0 &amp; 5 &amp; -8 \end{vmatrix} = 0\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(D = 0\), তাই যেকোনো \(t \in \mathbb{R} \setminus \{0\}\)-এর জন্য \(x = y = z = t\) তিনটি সমীকরণকেই সিদ্ধ করে। অতএব, সমীকরণগুচ্ছটির অসীম সংখ্যক অ-শূন্য সমাধান আছে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>only 'zero solution'</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>only finite number of non-zero solutions</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no non-zero solution</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>infinitely many non-zero solutions</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q41 - Subset relation between orthogonal and non-singular matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be the set of all non-singular matrices of order 3 over \(\mathbb{R}\) and \(Q\) be the set of all orthogonal matrices of order 3 over \(\mathbb{R}\). Then</p><hr/><p>মনে কর \(P\), \(\mathbb{R}\) এর উপর 3 ক্রমের অব্যতিক্রমী ম্যাট্রিক্সের সেট এবং \(Q\), \(\mathbb{R}\) এর উপর 3 ক্রমের লম্ব ম্যাট্রিক্সের সেট। সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A square matrix \(A\) is non-singular if \(\det(A) \neq 0\). A square matrix \(A\) over \(\mathbb{R}\) is orthogonal if \(A^T A = A A^T = I\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>If \(A \in Q\), then \(A^T A = I_3\). Taking determinants on both sides:<br/>
+\(\det(A^T A) = \det(I_3) \implies \det(A^T)\det(A) = 1 \implies (\det(A))^2 = 1 \implies \det(A) = \pm 1 \neq 0\).<br/>
+Hence every orthogonal matrix is non-singular, which means \(Q \subseteq P\).</p>
+<p><strong>Step 3: Application</strong><br/>To check whether \(Q\) is a proper subset of \(P\), consider the scalar matrix \(B = 2I_3\). Its determinant is \(\det(2I_3) = 2^3 = 8 \neq 0\), so \(B \in P\). However, \(B^T B = 4I_3 \neq I_3\), so \(B \notin Q\). Thus \(Q \neq P\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Since every element of \(Q\) belongs to \(P\) and there exist elements in \(P\) not in \(Q\), \(Q\) is a proper subset of \(P\).</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>একটি বর্গ ম্যাট্রিক্স \(A\) অব্যতিক্রমী হবে যদি \(\det(A) \neq 0\) হয়। \(\mathbb{R}\)-এর উপর একটি বর্গ ম্যাট্রিক্স \(A\) লম্ব ম্যাট্রিক্স হবে যদি \(A^T A = A A^T = I\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>যদি \(A \in Q\) হয়, তবে \(A^T A = I_3\)। উভয় পক্ষের নির্ণায়ক নিয়ে পাই:<br/>
+\(\det(A^T A) = \det(I_3) \implies \det(A^T)\det(A) = 1 \implies (\det(A))^2 = 1 \implies \det(A) = \pm 1 \neq 0\)।<br/>
+অর্থাৎ প্রতিটি লম্ব ম্যাট্রিক্সই অব্যতিক্রমী, যার অর্থ \(Q \subseteq P\)।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>\(Q\) প্রকৃত উপসেট কিনা তা যাচাই করতে \(B = 2I_3\) ম্যাট্রিক্সটি বিবেচনা করি। এখানে \(\det(2I_3) = 2^3 = 8 \neq 0\), তাই \(B \in P\)। কিন্তু \(B^T B = 4I_3 \neq I_3\), অর্থাৎ \(B \notin Q\)। সুতরাং \(Q \neq P\)।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>যেহেতু \(Q\)-এর প্রতিটি পদ \(P\)-তে আছে কিন্তু \(P\)-এর সব পদ \(Q\)-তে নেই, তাই \(Q\), \(P\)-এর প্রকৃত উপসেট।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P\) is proper subset of \(Q\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(Q\) is proper subset of \(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Neither \(P\) is proper subset of \(Q\) nor \(Q\) is proper subset of \(P\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P \cap Q = \phi\), the void set</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q42 - Roots of determinant of product of matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \begin{pmatrix} x+2 &amp; 3x \\ 3 &amp; x+2 \end{pmatrix}, B = \begin{pmatrix} x &amp; 0 \\ 5 &amp; x+2 \end{pmatrix}\). Then all solutions of the equation \(\det(AB) = 0\) is</p><hr/><p>মনে কর \(A = \begin{pmatrix} x+2 &amp; 3x \\ 3 &amp; x+2 \end{pmatrix}, B = \begin{pmatrix} x &amp; 0 \\ 5 &amp; x+2 \end{pmatrix}\) সেক্ষেত্রে সমীকরণ \(\det(AB) = 0\) এর সমাধানগুলি হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two \(2 \times 2\) matrices \(A = \begin{pmatrix} x+2 &amp; 3x \\ 3 &amp; x+2 \end{pmatrix}\) and \(B = \begin{pmatrix} x &amp; 0 \\ 5 &amp; x+2 \end{pmatrix}\), and the equation \(\det(AB) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(A\) and \(B\) are square matrices of the same order (\(2 \times 2\)), so \(\det(AB) = \det(A)\det(B)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a \(2 \times 2\) matrix \(\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\), the determinant is \(ad - bc\). Also, a product equals zero if and only if at least one factor equals zero.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Computing \(\det(A)\):<br/>
+\(\det(A) = (x + 2)^2 - 9x = x^2 + 4x + 4 - 9x = x^2 - 5x + 4 = (x - 1)(x - 4)\).<br/>
+Computing \(\det(B)\):<br/>
+\(\det(B) = x(x + 2) - 0 \cdot 5 = x(x + 2)\).<br/>
+Setting \(\det(AB) = \det(A)\det(B) = 0\):<br/>
+\(x(x + 2)(x - 1)(x - 4) = 0\).<br/>
+Thus, \(x = 1, 4, 0, -2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 1, 4\), \(\det(A) = 0\); at \(x = 0, -2\), \(\det(B) = 0\). Therefore, all solutions of \(\det(AB) = 0\) are \(1, 4, 0, -2\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত দুটি \(2 \times 2\) ম্যাট্রিক্স হল \(A = \begin{pmatrix} x+2 &amp; 3x \\ 3 &amp; x+2 \end{pmatrix}\) ও \(B = \begin{pmatrix} x &amp; 0 \\ 5 &amp; x+2 \end{pmatrix}\), এবং সমীকরণটি হল \(\det(AB) = 0\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>যেহেতু \(A\) ও \(B\) একই ক্রমের বর্গ ম্যাট্রিক্স, তাই \(\det(AB) = \det(A)\det(B)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(\begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}\) ম্যাট্রিক্সের নির্ণায়ক হল \(ad - bc\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\det(A)\) নির্ণয় করে পাই:<br/>
+\(\det(A) = (x + 2)^2 - 9x = x^2 + 4x + 4 - 9x = x^2 - 5x + 4 = (x - 1)(x - 4)\)।<br/>
+\(\det(B)\) নির্ণয় করে পাই:<br/>
+\(\det(B) = x(x + 2) - 0 \cdot 5 = x(x + 2)\)।<br/>
+\(\det(AB) = \det(A)\det(B) = 0\) বসিয়ে পাই:<br/>
+\(x(x + 2)(x - 1)(x - 4) = 0\)।<br/>
+সুতরাং, \(x = 1, 4, 0, -2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = 1, 4\)-এর জন্য \(\det(A) = 0\) এবং \(x = 0, -2\)-এর জন্য \(\det(B) = 0\) হয়। অতএব, নির্ণেয় সমাধানগুলি হল \(1, 4, 0, -2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1, -1, 0, 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1, 4, 0, -2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1, -1, 4, 3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-1, 4, 0, 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q43 - Range of determinant of trigonometric matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\det A\), where \(A = \begin{pmatrix} 1 &amp; \cos \theta &amp; 0 \\ -\cos \theta &amp; 1 &amp; \cos \theta \\ -1 &amp; -\cos \theta &amp; 1 \end{pmatrix}\) lies</p><hr/><p>\[A = \begin{pmatrix} 1 &amp; \cos \theta &amp; 0 \\ -\cos \theta &amp; 1 &amp; \cos \theta \\ -1 &amp; -\cos \theta &amp; 1 \end{pmatrix}\] হলে \(\det A\)-এর মান</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the \(3 \times 3\) matrix \(A = \begin{pmatrix} 1 &amp; \cos \theta &amp; 0 \\ -\cos \theta &amp; 1 &amp; \cos \theta \\ -1 &amp; -\cos \theta &amp; 1 \end{pmatrix}\), where \(\theta \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all real \(\theta\), \(-1 \le \cos\theta \le 1\), which implies \(0 \le \cos^2\theta \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Expand \(\det A\) along the first row using cofactor expansion.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(\det A\) along the first row:<br/>
+\(\det A = 1 \cdot \begin{vmatrix} 1 &amp; \cos\theta \\ -\cos\theta &amp; 1 \end{vmatrix} - \cos\theta \cdot \begin{vmatrix} -\cos\theta &amp; \cos\theta \\ -1 &amp; 1 \end{vmatrix} + 0\).<br/>
+Evaluating the \(2 \times 2\) determinants:<br/>
+\(\det A = 1(1 + \cos^2\theta) - \cos\theta(-\cos\theta + \cos\theta) = 1 + \cos^2\theta - 0 = 1 + \cos^2\theta\).<br/>
+Since \(0 \le \cos^2\theta \le 1\), adding \(1\) throughout gives:<br/>
+\(1 \le 1 + \cos^2\theta \le 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{2}\), \(\det A = 1\); at \(\theta = 0\), \(\det A = 2\). Both endpoints are attained, so \(\det A\) lies in the closed interval \([1, 2]\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত \(3 \times 3\) ম্যাট্রিক্সটি হল \(A = \begin{pmatrix} 1 &amp; \cos \theta &amp; 0 \\ -\cos \theta &amp; 1 &amp; \cos \theta \\ -1 &amp; -\cos \theta &amp; 1 \end{pmatrix}\), যেখানে \(\theta \in \mathbb{R}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>সকল বাস্তব \(\theta\)-এর জন্য \(-1 \le \cos\theta \le 1\), অর্থাৎ \(0 \le \cos^2\theta \le 1\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রথম সারির সাপেক্ষে সহগুণক বিস্তারের মাধ্যমে \(\det A\) নির্ণয় করি।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম সারির সাপেক্ষে \(\det A\) বিস্তার করে পাই:<br/>
+\(\det A = 1 \cdot \begin{vmatrix} 1 &amp; \cos\theta \\ -\cos\theta &amp; 1 \end{vmatrix} - \cos\theta \cdot \begin{vmatrix} -\cos\theta &amp; \cos\theta \\ -1 &amp; 1 \end{vmatrix} + 0\)।<br/>
+\(2 \times 2\) নির্ণায়কগুলির মান নির্ণয় করে পাই:<br/>
+\(\det A = 1(1 + \cos^2\theta) - \cos\theta(-\cos\theta + \cos\theta) = 1 + \cos^2\theta\)।<br/>
+যেহেতু \(0 \le \cos^2\theta \le 1\), তাই উভয় পাশে \(1\) যোগ করে পাই:<br/>
+\(1 \le 1 + \cos^2\theta \le 2\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\theta = \frac{\pi}{2}\) হলে \(\det A = 1\) এবং \(\theta = 0\) হলে \(\det A = 2\) পাওয়া যায়। অর্থাৎ প্রান্তীয় মান দুটিও গৃহীত হয়, তাই \(\det A\)-এর মান বন্ধ অন্তরাল \([1, 2]\)-তে থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>in the closed interval \([1, 2]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in the closed interval \([0, 1]\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in the open interval \((0, 1)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>in the open interval \((1, 2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q44 - Functional equation mapping arithmetic to geometric progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be such that \(f\) is injective and \(f(x) f(y) = f(x + y)\) for \(\forall x, y \in \mathbb{R}\). If \(f(x), f(y), f(z)\) are in G.P, then \(x, y, z\) are in</p><hr/><p>মনে কর \(f : \mathbb{R} \rightarrow \mathbb{R}\) এরূপ যে \(f\) একেক এবং সকল \(x, y \in \mathbb{R}\)-এর জন্য \(f(x) f(y) = f(x + y)\) । যদি \(f(x), f(y), f(z)\) গুণোত্তর প্রগতিতে থাকে, তবে \(x, y, z\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given an injective function \(f : \mathbb{R} \to \mathbb{R}\) satisfying \(f(x)f(y) = f(x+y)\) for all \(x, y \in \mathbb{R}\), and \(f(x), f(y), f(z)\) are in geometric progression (G.P.).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Three numbers \(a, b, c\) are in G.P. if \(b^2 = ac\), and three numbers \(x, y, z\) are in A.P. if \(2y = x + z\). An injective function satisfies \(f(u) = f(v) \implies u = v\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Apply the G.P. condition to \(f(x), f(y), f(z)\), simplify both sides using \(f(u)f(v) = f(u+v)\), and then apply injectivity of \(f\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(f(x), f(y), f(z)\) are in G.P.:<br/>
+\((f(y))^2 = f(x) f(z) \implies f(y) f(y) = f(x) f(z)\).<br/>
+Using the functional equation \(f(u)f(v) = f(u+v)\) on both sides:<br/>
+\(f(y + y) = f(x + z) \implies f(2y) = f(x + z)\).<br/>
+Since \(f\) is injective:<br/>
+\(2y = x + z\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The relation \(2y = x + z\) holds unconditionally for all \(x, y, z \in \mathbb{R}\) whenever \(f(x), f(y), f(z)\) are in G.P., which means \(x, y, z\) are always in A.P.</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত আছে \(f : \mathbb{R} \to \mathbb{R}\) একটি একেক অপেক্ষক যা সকল \(x, y \in \mathbb{R}\)-এর জন্য \(f(x)f(y) = f(x+y)\) শর্তটি মেনে চলে, এবং \(f(x), f(y), f(z)\) গুণোত্তর প্রগতিতে (G.P.) আছে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>তিনটি সংখ্যা \(a, b, c\) গুণোত্তর প্রগতিতে থাকলে \(b^2 = ac\) হয় এবং \(x, y, z\) সমান্তর প্রগতিতে থাকলে \(2y = x + z\) হয়। একেক অপেক্ষকের ক্ষেত্রে \(f(u) = f(v) \implies u = v\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(f(x), f(y), f(z)\)-এর উপর গুণোত্তর প্রগতির শর্ত প্রয়োগ করে \(f(u)f(v) = f(u+v)\) সূত্র ও \(f\)-এর একেক ধর্ম ব্যবহার করি।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(f(x), f(y), f(z)\) গুণোত্তর প্রগতিতে আছে:<br/>
+\((f(y))^2 = f(x) f(z) \implies f(y) f(y) = f(x) f(z)\)।<br/>
+উভয় পক্ষে \(f(u)f(v) = f(u+v)\) প্রয়োগ করে পাই:<br/>
+\(f(y + y) = f(x + z) \implies f(2y) = f(x + z)\)।<br/>
+যেহেতু \(f\) একটি একেক অপেক্ষক:<br/>
+\(2y = x + z\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(2y = x + z\) সম্পর্কটি \(x, y, z\)-এর মানের উপর নির্ভর না করেই সর্বদা সত্য, অর্থাৎ \(x, y, z\) সর্বদাই সমান্তর প্রগতিতে (A.P.) থাকবে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>A.P always</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>G.P always</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>A.P depending on the value of \(x, y, z\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>G.P depending on the value of \(x, y, z\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q45 - Properties of non-negative product relation on reals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On the set \(\mathbb{R}\) of real numbers we define \(xPy\) if and only if \(xy \geq 0\). Then the relation \(P\) is</p><hr/><p>বাস্তব সংখ্যার সেট \(\mathbb{R}\)-এ \(xPy\) হবে যদি এবং কেবলমাত্র যদি \(xy \geq 0\) হয় । তবে সম্বন্ধ \(P\) হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(P\) on \(\mathbb{R}\) is reflexive if \(xPx\) for all \(x \in \mathbb{R}\); symmetric if \(xPy \implies yPx\); and transitive if \((xPy \text{ and } yPz) \implies xPz\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. <strong>Reflexivity:</strong> For any \(x \in \mathbb{R}\), \(x \cdot x = x^2 \ge 0\), so \(xPx\) holds. Thus \(P\) is reflexive.<br/>
+2. <strong>Symmetry:</strong> If \(xPy\), then \(xy \ge 0\). Since multiplication of real numbers is commutative, \(yx = xy \ge 0\), so \(yPx\). Thus \(P\) is symmetric.</p>
+<p><strong>Step 3: Application</strong><br/>3. <strong>Transitivity:</strong> Consider \(x = -1\), \(y = 0\), and \(z = 2\). We have \((-1)(0) = 0 \ge 0\) (so \((-1)P0\)) and \((0)(2) = 0 \ge 0\) (so \(0P2\)). However, \((-1)(2) = -2 &lt; 0\), so \((-1)P2\) does not hold. Thus \(P\) is not transitive.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the relation \(P\) is reflexive and symmetric, but not transitive.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\(\mathbb{R}\)-এর উপর একটি সম্বন্ধ \(P\) স্বসম হবে যদি সকল \(x \in \mathbb{R}\)-এর জন্য \(xPx\) হয়; প্রতিসম হবে যদি \(xPy \implies yPx\) হয়; এবং সংক্রমণশীল হবে যদি \((xPy \text{ ও } yPz) \implies xPz\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>১. <strong>স্বসমতা:</strong> যেকোনো \(x \in \mathbb{R}\)-এর জন্য \(x \cdot x = x^2 \ge 0\), তাই \(xPx\) সত্য। অর্থাৎ \(P\) স্বসম।<br/>
+২. <strong>প্রতিসমতা:</strong> যদি \(xPy\) হয়, তবে \(xy \ge 0\)। বাস্তব সংখ্যার গুণ বিনিময়যোগ্য হওয়ায় \(yx = xy \ge 0\), অর্থাৎ \(yPx\) সত্য। সুতরাং \(P\) প্রতিসম।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>৩. <strong>সংক্রমণশীলতা:</strong> ধরি \(x = -1\), \(y = 0\) এবং \(z = 2\)। এখানে \((-1)(0) = 0 \ge 0\) (অর্থাৎ \((-1)P0\)) এবং \((0)(2) = 0 \ge 0\) (অর্থাৎ \(0P2\))। কিন্তু \((-1)(2) = -2 &lt; 0\), তাই \((-1)P2\) সত্য নয়। সুতরাং \(P\) সংক্রমণশীল নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, সম্বন্ধ \(P\) স্বসম ও প্রতিসম, কিন্তু সংক্রমণশীল নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>reflexive but not symmetric</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>symmetric but not reflexive</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>transitive but not reflexive</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>reflexive and symmetric but not transitive</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q46 - Properties of zero or irrational difference relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On \(\mathbb{R}\), the relation \(\rho\) be defined by '\(x\rho y\) holds if and only if \(x - y\) is zero or irrational'. Then</p><hr/><p>\(\mathbb{R}\) - এ সম্বন্ধ \(\rho\) এরূপে সংজ্ঞাত যে '\(x\rho y\)' হবে যদি এবং কেবলমাত্র যদি \(x - y\) শূন্য বা অমূলদ হয়, সেক্ষেত্রে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A relation \(\rho\) on \(\mathbb{R}\) is reflexive if \(x\rho x\) for all \(x \in \mathbb{R}\), symmetric if \(x\rho y \implies y\rho x\), and transitive if \((x\rho y \text{ and } y\rho z) \implies x\rho z\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. <strong>Reflexivity:</strong> For every \(x \in \mathbb{R}\), \(x - x = 0\), which satisfies the condition that \(x - x\) is zero or irrational. Hence \(\rho\) is reflexive.<br/>
+2. <strong>Symmetry:</strong> If \(x\rho y\), then \(x - y\) is either \(0\) or irrational. Consequently, \(y - x = -(x - y)\) is also either \(0\) or irrational, so \(y\rho x\). Hence \(\rho\) is symmetric.</p>
+<p><strong>Step 3: Application</strong><br/>3. <strong>Transitivity:</strong> Let \(x = 1\), \(y = \sqrt{2}\), and \(z = 2\). Then \(x - y = 1 - \sqrt{2}\) is irrational (so \(1 \rho \sqrt{2}\)) and \(y - z = \sqrt{2} - 2\) is irrational (so \(\sqrt{2} \rho 2\)). However, \(x - z = 1 - 2 = -1\), which is neither zero nor irrational, so \(1 \rho 2\) is false. Hence \(\rho\) is not transitive.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(\rho\) is reflexive and symmetric, but not transitive.</p>
+<hr/>
+<p><strong>ধাপ ১: ধারণাগত নীতি</strong><br/>\(\mathbb{R}\)-এর উপর একটি সম্বন্ধ \(\rho\) স্বসম হবে যদি সকল \(x \in \mathbb{R}\)-এর জন্য \(x\rho x\) হয়; প্রতিসম হবে যদি \(x\rho y \implies y\rho x\) হয়; এবং সংক্রমণশীল হবে যদি \((x\rho y \text{ ও } y\rho z) \implies x\rho z\) হয়।</p>
+<p><strong>ধাপ ২: মূল্যায়ন</strong><br/>১. <strong>স্বসমতা:</strong> প্রতিটি \(x \in \mathbb{R}\)-এর জন্য \(x - x = 0\), যা প্রদত্ত শর্ত সিদ্ধ করে। সুতরাং \(\rho\) স্বসম।<br/>
+২. <strong>প্রতিসমতা:</strong> যদি \(x\rho y\) হয়, তবে \(x - y\) শূন্য অথবা অমূলদ। ফলে \(y - x = -(x - y)\)-ও শূন্য অথবা অমূলদ হবে, অর্থাৎ \(y\rho x\) সত্য। সুতরাং \(\rho\) প্রতিসম।</p>
+<p><strong>ধাপ ৩: প্রয়োগ</strong><br/>৩. <strong>সংক্রমণশীলতা:</strong> ধরি \(x = 1\), \(y = \sqrt{2}\) এবং \(z = 2\)। এখানে \(x - y = 1 - \sqrt{2}\) অমূলদ (তাই \(1 \rho \sqrt{2}\)) এবং \(y - z = \sqrt{2} - 2\) অমূলদ (তাই \(\sqrt{2} \rho 2\))। কিন্তু \(x - z = 1 - 2 = -1\), যা শূন্য বা অমূলদ কোনোটিই নয়; অর্থাৎ \(1 \rho 2\) সত্য নয়। সুতরাং \(\rho\) সংক্রমণশীল নয়।</p>
+<p><strong>ধাপ ৪: চূড়ান্ত সিদ্ধান্ত</strong><br/>অতএব, \(\rho\) স্বসম ও প্রতিসম সম্বন্ধ, কিন্তু সংক্রমণশীল নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and transitive but not symmetric.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\rho\) is reflexive and symmetric but not transitive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is symmetric and transitive but not reflexive.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\rho\) is equivalence relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q47 - New arithmetic mean after replacing one observation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Mean of \(n\) observations \(x_1, x_2, \dots, x_n\) is \(\bar{x}\). If an observation \(x_q\) is replaced by \(x'_q\) then the new mean is</p><hr/><p>\(n\) সংখ্যক পর্যবেক্ষণ \(x_1, x_2, \dots, x_n\) এর গড় হল \(\bar{x}\) । যদি \(x_q, x'_q\) দ্বারা প্রতিস্থাপিত হয় তবে নতুন গড় হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(n\) observations \(x_1, x_2, \dots, x_n\) with arithmetic mean \(\bar{x}\). One observation \(x_q\) is replaced by \(x'_q\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The total number of observations remains \(n\) after the replacement.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The arithmetic mean of \(n\) observations is \(\bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i\), so the original sum of observations is \(\sum_{i=1}^{n} x_i = n\bar{x}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>When \(x_q\) is removed and replaced by \(x'_q\), the new sum of the \(n\) observations is:<br/>
+\(S_{\text{new}} = \left(\sum_{i=1}^{n} x_i\right) - x_q + x'_q = n\bar{x} - x_q + x'_q\).<br/>
+Dividing the new sum by \(n\) gives the new mean:<br/>
+\(\bar{x}_{\text{new}} = \frac{n\bar{x} - x_q + x'_q}{n}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(x'_q = x_q\), the formula reduces to \(\frac{n\bar{x}}{n} = \bar{x}\), as expected. Thus, the new mean is \(\frac{n\bar{x} - x_q + x'_q}{n}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(n\) সংখ্যক পর্যবেক্ষণ \(x_1, x_2, \dots, x_n\)-এর গড় হল \(\bar{x}\)। একটি পর্যবেক্ষণ \(x_q\)-কে \(x'_q\) দ্বারা প্রতিস্থাপিত করা হল।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>প্রতিস্থাপনের পরেও মোট পর্যবেক্ষণের সংখ্যা \(n\) অপরিবর্তিত থাকে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(n\)টি পর্যবেক্ষণের গড় \(\bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i\), সুতরাং পর্যবেক্ষণগুলির পূর্বের সমষ্টি হল \(\sum_{i=1}^{n} x_i = n\bar{x}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(x_q\)-এর পরিবর্তে \(x'_q\) বসানো হলে নতুন সমষ্টি হয়:<br/>
+\(S_{\text{new}} = \left(\sum_{i=1}^{n} x_i\right) - x_q + x'_q = n\bar{x} - x_q + x'_q\)।<br/>
+নতুন সমষ্টিকে \(n\) দিয়ে ভাগ করে নতুন গড় পাই:<br/>
+\(\bar{x}_{\text{new}} = \frac{n\bar{x} - x_q + x'_q}{n}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যদি \(x'_q = x_q\) হয়, তবে গড় \(\bar{x}\) পাওয়া যায় যা সঠিক। অতএব, নতুন গড় হবে \(\frac{n\bar{x} - x_q + x'_q}{n}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\bar{x} - x_q + x'_q\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{(n-1)\bar{x} + x'_q}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{(n-1)\bar{x} - x'_q}{n}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{n\bar{x} - x_q + x'_q}{n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:statistics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q48 - Probability of 53 Sundays in non-leap year</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The probability that a non leap year selected at random will have 53 Sundays is</p><hr/><p>যদৃচ্ছভাবে বেছে নেওয়া ও লীপ ইয়ার নয় এমন একটি বছরে 53 টি রবিবার থাকার সম্ভাবনা</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A non-leap year is selected at random, and we want the probability that it contains \(53\) Sundays.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A non-leap year has \(365\) days, and all \(7\) days of the week are equally likely to be the first day of the year.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Classical probability \(P(E) = \frac{\text{number of favourable outcomes}}{\text{total number of equally likely outcomes}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(365 = 52 \times 7 + 1\), every non-leap year has \(52\) complete weeks (which guarantee \(52\) Sundays) plus \(1\) extra day.<br/>
+This \(1\) extra day can be any of the \(7\) days of the week: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, or Saturday.<br/>
+For the year to have \(53\) Sundays, this extra day must be a Sunday, which is \(1\) favourable outcome out of \(7\) equally likely outcomes.<br/>
+Thus, the required probability is \(\frac{1}{7}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The probability \(\frac{1}{7}\) lies in \([0, 1]\). Therefore, the probability that a randomly selected non-leap year has \(53\) Sundays is \(\frac{1}{7}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>যদৃচ্ছভাবে বেছে নেওয়া একটি অধিবর্ষ নয় এমন বছরে \(53\)টি রবিবার থাকার সম্ভাবনা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>লিপ ইয়ার নয় এমন একটি বছরে \(365\) দিন থাকে এবং বছরের প্রথম দিন সপ্তাহের \(7\)টি দিনের মধ্যে যেকোনো একটি হওয়ার সম্ভাবনা সমান।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সম্ভাবনার সনাতনী সংজ্ঞানুসারে, \(P(E) = \frac{\text{অনুকূল ফলাফল সংখ্যা}}{\text{মোট সম্ভাব্য ফলাফল সংখ্যা}}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(365 = 52 \times 7 + 1\), তাই প্রতিটি সাধারণ বছরে \(52\)টি পূর্ণ সপ্তাহ (অর্থাৎ নিশ্চিতভাবে \(52\)টি রবিবার) এবং অতিরিক্ত \(1\)টি দিন থাকে।<br/>
+এই অতিরিক্ত \(1\)টি দিন সপ্তাহের \(7\)টি দিনের (রবি, সোম, মঙ্গল, বুধ, বৃহস্পতি, শুক্র, শনি) যেকোনো একটি হতে পারে।<br/>
+বছরটিতে \(53\)টি রবিবার থাকতে হলে অতিরিক্ত দিনটিকে অবশ্যই রবিবার হতে হবে, যা \(7\)টি সমসম্ভাব্য ফলাফলের মধ্যে \(1\)টি।<br/>
+সুতরাং, নির্ণেয় সম্ভাবনা হল \(\frac{1}{7}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সম্ভাবনার মান \(\frac{1}{7}\), যা \([0, 1]\) সীমার মধ্যে রয়েছে। অতএব, নির্ণেয় সম্ভাবনা হল \(\frac{1}{7}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1/7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2/7\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3/7\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q49 - Range of k for real trigonometric solutions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(\sin x(\sin x + \cos x) = k\) has real solutions, where \(k\) is a real number. Then</p><hr/><p>\(k\) বাস্তব সংখ্যার জন্য \(\sin x(\sin x + \cos x) = k\) -এর বাস্তব সমাধান থাকলে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the trigonometric equation \(\sin x(\sin x + \cos x) = k\), where \(k \in \mathbb{R}\), and it is known to have real solutions \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(a \sin \theta + b \cos \theta = c\) to have real solutions, the value of \(c\) must lie in the range \([-\sqrt{a^2 + b^2}, \sqrt{a^2 + b^2}]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use the double-angle identities \(\sin^2 x = \frac{1 - \cos 2x}{2}\) and \(2\sin x \cos x = \sin 2x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding the left-hand side:<br/>
+\(\sin^2 x + \sin x \cos x = k\).<br/>
+Applying the double-angle identities:<br/>
+\(\frac{1 - \cos 2x}{2} + \frac{\sin 2x}{2} = k \implies \sin 2x - \cos 2x = 2k - 1\).<br/>
+Since \(-\sqrt{1^2 + (-1)^2} \le \sin 2x - \cos 2x \le \sqrt{1^2 + (-1)^2}\), we must have:<br/>
+\(-\sqrt{2} \le 2k - 1 \le \sqrt{2}\).<br/>
+Adding \(1\) and dividing by \(2\):<br/>
+\(1 - \sqrt{2} \le 2k \le 1 + \sqrt{2} \implies \frac{1 - \sqrt{2}}{2} \le k \le \frac{1 + \sqrt{2}}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(\frac{1 - \sqrt{2}}{2} &lt; 0\) (for instance, at \(x = -\frac{\pi}{8}\), \(\sin x(\sin x + \cos x) &lt; 0\)), and every value in \(\left[\frac{1-\sqrt{2}}{2}, \frac{1+\sqrt{2}}{2}\right]\) is attained by the continuous function \(\frac{1 + \sin 2x - \cos 2x}{2}\). Thus, \(\frac{1-\sqrt{2}}{2} \leq k \leq \frac{1+\sqrt{2}}{2}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত ত্রিকোণমিতিক সমীকরণটি হল \(\sin x(\sin x + \cos x) = k\), যেখানে \(k \in \mathbb{R}\), এবং সমীকরণটির বাস্তব সমাধান \(x \in \mathbb{R}\) বিদ্যমান।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(a \sin \theta + b \cos \theta = c\) সমীকরণের বাস্তব সমাধান থাকার জন্য \(c\)-এর মান \([-\sqrt{a^2 + b^2}, \sqrt{a^2 + b^2}]\) অন্তরালের মধ্যে থাকতে হবে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>গুণিতক কোণের সূত্র \(\sin^2 x = \frac{1 - \cos 2x}{2}\) এবং \(2\sin x \cos x = \sin 2x\) ব্যবহার করি।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বামপক্ষ বিস্তৃত করে পাই:<br/>
+\(\sin^2 x + \sin x \cos x = k\)।<br/>
+গুণিতক কোণের সূত্র প্রয়োগ করে পাই:<br/>
+\(\frac{1 - \cos 2x}{2} + \frac{\sin 2x}{2} = k \implies \sin 2x - \cos 2x = 2k - 1\)।<br/>
+যেহেতু \(-\sqrt{1^2 + (-1)^2} \le \sin 2x - \cos 2x \le \sqrt{1^2 + (-1)^2}\), তাই:<br/>
+\(-\sqrt{2} \le 2k - 1 \le \sqrt{2}\)।<br/>
+উভয় পক্ষে \(1\) যোগ করে ও \(2\) দিয়ে ভাগ করে পাই:<br/>
+\(1 - \sqrt{2} \le 2k \le 1 + \sqrt{2} \implies \frac{1 - \sqrt{2}}{2} \le k \le \frac{1 + \sqrt{2}}{2}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\frac{1 + \sin 2x - \cos 2x}{2}\) একটি সন্তত অপেক্ষক হওয়ায় এটি এই অন্তরালের সকল মান গ্রহণ করে। অতএব, \(\frac{1-\sqrt{2}}{2} \leq k \leq \frac{1+\sqrt{2}}{2}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0 \leq k \leq \frac{1+\sqrt{2}}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2-\sqrt{3} \leq k \leq 2+\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(0 \leq k \leq 2-\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1-\sqrt{2}}{2} \leq k \leq \frac{1+\sqrt{2}}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2017_Q50 - Solving inverse tangent trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The possible values of \(x\), which satisfy the trigonometric equation
+\[\tan^{-1}\left(\frac{x-1}{x-2}\right) + \tan^{-1}\left(\frac{x+1}{x+2}\right) = \frac{\pi}{4}\] are</p><hr/><p>ত্রিকোণমিতিক সমীকরণ \[\tan^{-1}\left(\frac{x-1}{x-2}\right) + \tan^{-1}\left(\frac{x+1}{x+2}\right) = \frac{\pi}{4}\] এর সম্ভাব্য সমাধান হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the inverse trigonometric equation \(\tan^{-1}\left(\frac{x-1}{x-2}\right) + \tan^{-1}\left(\frac{x+1}{x+2}\right) = \frac{\pi}{4}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We must have \(x \neq 2\) and \(x \neq -2\) for the fractions to be defined. Also, the principal value formula \(\tan^{-1} A + \tan^{-1} B = \tan^{-1}\left(\frac{A + B}{1 - AB}\right)\) is valid when \(AB &lt; 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(\tan^{-1} A + \tan^{-1} B = \tan^{-1}\left(\frac{A+B}{1-AB}\right)\) for \(AB &lt; 1\), and \(\tan\left(\frac{\pi}{4}\right) = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the tangent of both sides:<br/>
+\(\frac{\frac{x-1}{x-2} + \frac{x+1}{x+2}}{1 - \left(\frac{x-1}{x-2}\right)\left(\frac{x+1}{x+2}\right)} = \tan\left(\frac{\pi}{4}\right) = 1\).<br/>
+Multiplying numerator and denominator by \((x-2)(x+2) = x^2 - 4\):<br/>
+\(\frac{(x-1)(x+2) + (x+1)(x-2)}{(x^2 - 4) - (x^2 - 1)} = 1\).<br/>
+Expanding the numerator and denominator:<br/>
+\((x^2 + x - 2) + (x^2 - x - 2) = x^2 - 4 - x^2 + 1 \implies 2x^2 - 4 = -3 \implies 2x^2 = 1 \implies x^2 = \frac{1}{2} \implies x = \pm \frac{1}{\sqrt{2}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(x = \pm \frac{1}{\sqrt{2}}\), \(AB = \frac{x^2 - 1}{x^2 - 4} = \frac{1/2 - 1}{1/2 - 4} = \frac{-1/2}{-7/2} = \frac{1}{7} &lt; 1\), so the principal-value addition formula holds validly without a \(\pi\) shift. Thus, the possible values of \(x\) are \(\pm \frac{1}{\sqrt{2}}\).</p>
+<hr/>
+<p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত বিপরীত ত্রিকোণমিতিক সমীকরণটি হল \(\tan^{-1}\left(\frac{x-1}{x-2}\right) + \tan^{-1}\left(\frac{x+1}{x+2}\right) = \frac{\pi}{4}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ভগ্নাংশ দুটি সংজ্ঞায়িত হওয়ার জন্য \(x \neq 2\) এবং \(x \neq -2\) হতে হবে। এছাড়া, \(AB &lt; 1\) হলে \(\tan^{-1} A + \tan^{-1} B = \tan^{-1}\left(\frac{A + B}{1 - AB}\right)\) সূত্রটি বৈধ।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\(AB &lt; 1\)-এর জন্য \(\tan^{-1} A + \tan^{-1} B = \tan^{-1}\left(\frac{A+B}{1-AB}\right)\) সূত্র এবং \(\tan\left(\frac{\pi}{4}\right) = 1\) ব্যবহার করি।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>উভয় পক্ষে \(\tan\) নিয়ে পাই:<br/>
+\(\frac{\frac{x-1}{x-2} + \frac{x+1}{x+2}}{1 - \left(\frac{x-1}{x-2}\right)\left(\frac{x+1}{x+2}\right)} = \tan\left(\frac{\pi}{4}\right) = 1\)।<br/>
+লব ও হরকে \((x-2)(x+2) = x^2 - 4\) দিয়ে গুণ করে পাই:<br/>
+\(\frac{(x-1)(x+2) + (x+1)(x-2)}{(x^2 - 4) - (x^2 - 1)} = 1\)।<br/>
+সরলীকরণ করে পাই:<br/>
+\((x^2 + x - 2) + (x^2 - x - 2) = x^2 - 4 - x^2 + 1 \implies 2x^2 - 4 = -3 \implies 2x^2 = 1 \implies x^2 = \frac{1}{2} \implies x = \pm \frac{1}{\sqrt{2}}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x = \pm \frac{1}{\sqrt{2}}\)-এর জন্য \(AB = \frac{x^2 - 1}{x^2 - 4} = \frac{1/2 - 1}{1/2 - 4} = \frac{1}{7} &lt; 1\), তাই মুখ্য মানের সূত্রটি বৈধ। অতএব, নির্ণেয় সমাধান হল \(\pm \frac{1}{\sqrt{2}}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pm \frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\pm 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>booklet:b</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>category:category-1</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,874 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q11 - Conditional probability without replacement</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two integers \(r\) and \(s\) are drawn one at a time without replacement from the set \(\{1, 2, \dots, n\}\). Then \(P(r \le k \mid s \le k) =\) (where \(k\) is an integer \(&lt; n\))</p><hr/><p>\(\{1, 2, \dots, n\}\) সেট থেকে প্রথমে একটি সংখ্যা \(r\) নেওয়া হল, অবশিষ্ট সংখ্যাগুলি থেকে \(s\) আর একটি সংখ্যা নেওয়া হল, তবে \(P(r \le k \mid s \le k)\) হবে (যেখানে \(k\) একটি পূর্ণসংখ্যা \(&lt; n\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a set \(S = \{1, 2, \dots, n\}\) containing \(n\) distinct integers, and an integer \(k\) such that \(1 \le k &lt; n\). Two integers \(r\) and \(s\) are drawn sequentially without replacement.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each draw from the remaining elements is equally likely. By symmetry of sampling without replacement, the marginal probability of any specific condition on the second draw \(s\) is the same as on the first draw \(r\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The conditional probability formula is:
+\[P(A \mid B) = \frac{P(A \cap B)}{P(B)}\]
+where \(A\) is the event \(r \le k\) and \(B\) is the event \(s \le k\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>There are \(k\) integers in the set \(\{1, 2, \dots, n\}\) that are less than or equal to \(k\).
+For the event \(A \cap B\) (both \(r \le k\) and \(s \le k\)):
+\[P(r \le k \text{ and } s \le k) = \frac{k}{n} \cdot \frac{k - 1}{n - 1}\]
+For the event \(B\) (\(s \le k\)):
+\[P(s \le k) = \frac{k}{n}\]
+Substituting into the conditional probability formula:
+\[P(r \le k \mid s \le k) = \frac{\frac{k}{n} \cdot \frac{k - 1}{n - 1}}{\frac{k}{n}} = \frac{k - 1}{n - 1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(k = 1\), if \(s = 1\), \(r\) cannot be \(\le 1\) since \(r \neq s\), so the probability is \(0\), matching \(\frac{1 - 1}{n - 1} = 0\). Thus, the required conditional probability is \(\frac{k - 1}{n - 1}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(n\) সংখ্যক স্বতন্ত্র পূর্ণসংখ্যা বিশিষ্ট একটি সেট \(S = \{1, 2, \dots, n\}\) এবং একটি পূর্ণসংখ্যা \(k\) দেওয়া আছে যেখানে \(1 \le k &lt; n\)। প্রতিস্থাপন ছাড়াই পর পর দুটি পূর্ণসংখ্যা \(r\) এবং \(s\) নেওয়া হল।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>অবশিষ্ট সংখ্যাগুলি থেকে প্রতিটি নির্বাচন সমসম্ভব। প্রতিস্থাপন ছাড়া নির্বাচনের প্রতিসাম্য অনুসারে, দ্বিতীয় নির্বাচন \(s\)-এর ওপর যেকোনো শর্তের প্রান্তিক সম্ভাবনা প্রথম নির্বাচন \(r\)-এর সমান।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>শর্তাধীন সম্ভাবনার সূত্র হল:
+\[P(A \mid B) = \frac{P(A \cap B)}{P(B)}\]
+যেখানে \(A\) হল \(r \le k\) ঘটনা এবং \(B\) হল \(s \le k\) ঘটনা।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\{1, 2, \dots, n\}\) সেটে \(k\)-এর চেয়ে ছোট বা সমান পূর্ণসংখ্যার সংখ্যা হল \(k\)।
+\(A \cap B\) ঘটনার জন্য (অর্থাৎ \(r \le k\) এবং \(s \le k\) উভয়ই):
+\[P(r \le k \text{ এবং } s \le k) = \frac{k}{n} \cdot \frac{k - 1}{n - 1}\]
+\(B\) ঘটনার জন্য (\(s \le k\)):
+\[P(s \le k) = \frac{k}{n}\]
+শর্তাধীন সম্ভাবনার সূত্রে মান বসিয়ে পাই:
+\[P(r \le k \mid s \le k) = \frac{\frac{k}{n} \cdot \frac{k - 1}{n - 1}}{\frac{k}{n}} = \frac{k - 1}{n - 1}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(k = 1\) হলে, \(s = 1\) হলে \(r \le 1\) হতে পারে না কারণ \(r \neq s\), তাই সম্ভাবনা \(0\), যা \(\frac{1 - 1}{n - 1} = 0\)-এর সাথে মিলে যায়। সুতরাং নির্ণেয় সম্ভাবনা হল \(\frac{k - 1}{n - 1}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{k}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{k}{n - 1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{k - 1}{n}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{k - 1}{n - 1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:conditional-probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q12 - Biased coin tossed until first head</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A biased coin with probability \(p\) (\(0 &lt; p &lt; 1\)) of getting head is tossed until a head appears for the first time. If the probability that the number of tosses required is even is \(\frac{2}{5}\), then \(p =\)</p><hr/><p>একটি টালযুক্ত মুদ্রার হেড পড়ার সম্ভাবনা \(p\) (\(0 &lt; p &lt; 1\)) এবং প্রথমবার হেড না পড়া পর্যন্ত ছোড়া হল। যদি জোড় সংখ্যকবার ছোড়ার পর হেড পড়ার সম্ভাবনা \(\frac{2}{5}\) হয় তবে \(p =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Probability of getting a head in a single toss is \(p\) (\(0 &lt; p &lt; 1\)). The coin is tossed repeatedly until the first head appears. The probability that the total number of tosses is even is \(\frac{2}{5}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Tosses are independent Bernoulli trials. Let \(q = 1 - p\) be the probability of getting a tail in a single toss.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of an infinite geometric series with first term \(a\) and common ratio \(r\) (\(|r| &lt; 1\)) is:
+\[S_\infty = \frac{a}{1 - r}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The first head appears on an even-numbered toss (\(2, 4, 6, \dots\)) if all preceding tosses are tails followed by a head:
+\[P(\text{even tosses}) = qp + q^3p + q^5p + \dots\]
+This is an infinite geometric series with first term \(a = qp\) and common ratio \(r = q^2\):
+\[P(\text{even tosses}) = \frac{qp}{1 - q^2} = \frac{qp}{(1 - q)(1 + q)}\]
+Since \(1 - q = p\):
+\[P(\text{even tosses}) = \frac{q}{1 + q} = \frac{1 - p}{2 - p}\]
+Setting this equal to \(\frac{2}{5}\):
+\[\frac{1 - p}{2 - p} = \frac{2}{5}\]
+\[5(1 - p) = 2(2 - p)\]
+\[5 - 5p = 4 - 2p \implies 3p = 1 \implies p = \frac{1}{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; \frac{1}{3} &lt; 1\), the value is valid. Checking: \(\frac{1 - 1/3}{2 - 1/3} = \frac{2/3}{5/3} = \frac{2}{5}\). Thus, \(p = \frac{1}{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একবার মুদ্রা ছুড়লে হেড পড়ার সম্ভাবনা \(p\) (\(0 &lt; p &lt; 1\))। প্রথমবার হেড না পড়া পর্যন্ত মুদ্রাটি ছোড়া হল। জোড় সংখ্যকবার ছোড়ার পর হেড পড়ার সম্ভাবনা \(\frac{2}{5}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>মুদ্রা ছোড়ার প্রতিটি পরীক্ষা স্বাধীন বার্নোলি পরীক্ষা। ধরি, একবার ছোড়ায় টেল পড়ার সম্ভাবনা \(q = 1 - p\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>প্রথম পদ \(a\) এবং সাধারণ অনুপাত \(r\) (\(|r| &lt; 1\)) বিশিষ্ট অসীম গুণোত্তর শ্রেণির সমষ্টি:
+\[S_\infty = \frac{a}{1 - r}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>জোড় সংখ্যক (\(2, 4, 6, \dots\)) বারে প্রথম হেড পড়বে যদি পূর্ববর্তী সবকটি বারে টেল এবং শেষ বারে হেড পড়ে:
+\[P(\text{জোড় সংখ্যক বার}) = qp + q^3p + q^5p + \dots\]
+এটি একটি অসীম গুণোত্তর শ্রেণি যার প্রথম পদ \(a = qp\) এবং সাধারণ অনুপাত \(r = q^2\):
+\[P(\text{জোড় সংখ্যক বার}) = \frac{qp}{1 - q^2} = \frac{qp}{(1 - q)(1 + q)}\]
+যেহেতু \(1 - q = p\):
+\[P(\text{জোড় সংখ্যক বার}) = \frac{q}{1 + q} = \frac{1 - p}{2 - p}\]
+শর্তানুসারে এর মান \(\frac{2}{5}\):
+\[\frac{1 - p}{2 - p} = \frac{2}{5}\]
+\[5(1 - p) = 2(2 - p)\]
+\[5 - 5p = 4 - 2p \implies 3p = 1 \implies p = \frac{1}{3}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(0 &lt; \frac{1}{3} &lt; 1\), মানটি গ্রহণযোগ্য। যাচাই: \(\frac{1 - 1/3}{2 - 1/3} = \frac{2/3}{5/3} = \frac{2}{5}\)। সুতরাং, \(p = \frac{1}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{3}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:geometric-probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q13 - Independence of trigonometric expression from angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The expression \(\cos^2 \phi + \cos^2 (\theta + \phi) - 2 \cos \theta \cos \phi \cos(\theta + \phi)\) is</p><hr/><p>\(\cos^2 \phi + \cos^2 (\theta + \phi) - 2 \cos \theta \cos \phi \cos(\theta + \phi)\) রাশিটি</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to simplify the trigonometric expression \(E = \cos^2 \phi + \cos^2 (\theta + \phi) - 2 \cos \theta \cos \phi \cos(\theta + \phi)\) and determine its dependence on \(\theta\) and \(\phi\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\theta\) and \(\phi\) are arbitrary real angles.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos(\theta + \phi) = \cos\theta \cos\phi - \sin\theta \sin\phi\)<br/>2. \(\cos(\theta - \phi) = \cos\theta \cos\phi + \sin\theta \sin\phi\)<br/>3. \(\cos(\theta + \phi)\cos(\theta - \phi) = \cos^2\theta - \sin^2\phi\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factor \(\cos(\theta + \phi)\) from the last two terms:
+\[E = \cos^2\phi + \cos(\theta + \phi)\left[\cos(\theta + \phi) - 2\cos\theta\cos\phi\right]\]
+Using the expansion of \(\cos(\theta + \phi)\):
+\[\cos(\theta + \phi) - 2\cos\theta\cos\phi = (\cos\theta\cos\phi - \sin\theta\sin\phi) - 2\cos\theta\cos\phi = -(\cos\theta\cos\phi + \sin\theta\sin\phi) = -\cos(\theta - \phi)\]
+Substituting this back into \(E\):
+\[E = \cos^2\phi - \cos(\theta + \phi)\cos(\theta - \phi)\]
+Using \(\cos(\theta + \phi)\cos(\theta - \phi) = \cos^2\theta - \sin^2\phi\):
+\[E = \cos^2\phi - (\cos^2\theta - \sin^2\phi) = (\cos^2\phi + \sin^2\phi) - \cos^2\theta = 1 - \cos^2\theta = \sin^2\theta\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the expression simplifies to \(\sin^2\theta\), it contains \(\theta\) and does not contain \(\phi\). Therefore, the expression is independent of \(\phi\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(E = \cos^2 \phi + \cos^2 (\theta + \phi) - 2 \cos \theta \cos \phi \cos(\theta + \phi)\) ত্রিকোণমিতিক রাশিটি সরল করে \(\theta\) এবং \(\phi\)-এর ওপর এর নির্ভরশীলতা নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\theta\) এবং \(\phi\) যেকোনো বাস্তব কোণ।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(\cos(\theta + \phi) = \cos\theta \cos\phi - \sin\theta \sin\phi\)<br/>২. \(\cos(\theta - \phi) = \cos\theta \cos\phi + \sin\theta \sin\phi\)<br/>৩. \(\cos(\theta + \phi)\cos(\theta - \phi) = \cos^2\theta - \sin^2\phi\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>শেষ দুটি পদ থেকে \(\cos(\theta + \phi)\) কমন নিয়ে পাই:
+\[E = \cos^2\phi + \cos(\theta + \phi)\left[\cos(\theta + \phi) - 2\cos\theta\cos\phi\right]\]
+\(\cos(\theta + \phi)\)-এর সূত্র ব্যবহার করে:
+\[\cos(\theta + \phi) - 2\cos\theta\cos\phi = (\cos\theta\cos\phi - \sin\theta\sin\phi) - 2\cos\theta\cos\phi = -(\cos\theta\cos\phi + \sin\theta\sin\phi) = -\cos(\theta - \phi)\]
+এটি \(E\)-তে বসিয়ে পাই:
+\[E = \cos^2\phi - \cos(\theta + \phi)\cos(\theta - \phi)\]
+\(\cos(\theta + \phi)\cos(\theta - \phi) = \cos^2\theta - \sin^2\phi\) ব্যবহার করে:
+\[E = \cos^2\phi - (\cos^2\theta - \sin^2\phi) = (\cos^2\phi + \sin^2\phi) - \cos^2\theta = 1 - \cos^2\theta = \sin^2\theta\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু রাশিটি সরলীকৃত হয়ে \(\sin^2\theta\) হয়, এতে কেবল \(\theta\) আছে এবং কোনো \(\phi\) নেই। সুতরাং, রাশিটি \(\phi\)-এর উপর নির্ভরশীল নয়।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>independent of \(\theta\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>independent of \(\phi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>independent of \(\theta\) and \(\phi\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>dependent on \(\theta\) and \(\phi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometric-identities</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q14 - Probability two chessboard squares share a side</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two smallest squares are chosen one by one on a chess board. The probability that they have a side in common is</p><hr/><p>একটি দাবার বোর্ড থেকে দুটি ক্ষুদ্রতম আকারের বর্গক্ষেত্র পর পর বেছে নেওয়া হল। ঐ দুটির একটি অভিন্ন বাহু থাকবে তার সম্ভাবনা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A standard chessboard consists of an \(8 \times 8\) grid of \(64\) unit (smallest) squares. Two smallest squares are chosen one by one without replacement.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All ordered pairs of distinct squares are equally likely.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[P(E) = \frac{\text{Number of favourable ordered pairs}}{\text{Total number of ordered pairs}}\]
+Total ordered pairs of distinct squares from \(64\) squares is \(64 \times 63\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Two squares share a side if they are horizontally adjacent or vertically adjacent.<br/>In each row of \(8\) squares, there are \(7\) horizontally adjacent pairs. Across \(8\) rows, there are \(8 \times 7 = 56\) unordered horizontal pairs.<br/>Similarly, in each column of \(8\) squares, there are \(7\) vertically adjacent pairs. Across \(8\) columns, there are \(8 \times 7 = 56\) unordered vertical pairs.<br/>Total unordered pairs sharing a side \(= 56 + 56 = 112\).<br/>Since the squares are chosen one by one, each unordered pair corresponds to \(2\) ordered pairs, giving \(2 \times 112 = 224\) favourable ordered pairs.<br/>Therefore, the required probability is:
+\[P(E) = \frac{224}{64 \times 63} = \frac{112}{32 \times 63} = \frac{16}{32 \times 9} = \frac{1}{18}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using unordered combinations gives the identical result: \(\frac{112}{\binom{64}{2}} = \frac{112}{2016} = \frac{1}{18}\). Thus, the probability is \(\frac{1}{18}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>একটি সাধারণ দাবার বোর্ডে \(8 \times 8 = 64\) টি ক্ষুদ্রতম বর্গক্ষেত্র থাকে। পর পর দুটি ক্ষুদ্রতম বর্গক্ষেত্র (প্রতিস্থাপন ছাড়া) বেছে নেওয়া হল।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>দুটি স্বতন্ত্র বর্গক্ষেত্রের প্রতিটি ক্রমিক জোড় সমসম্ভব।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\[P(E) = \frac{\text{অনুকূল ক্রমিক জোড়ের সংখ্যা}}{\text{মোট ক্রমিক জোড়ের সংখ্যা}}\]
+\(64\) টি বর্গক্ষেত্র থেকে দুটি ভিন্ন বর্গক্ষেত্র পর পর নেওয়ার মোট উপায় \(64 \times 63\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>দুটি বর্গক্ষেত্রের একটি অভিন্ন বাহু থাকবে যদি তারা অনুভূমিকভাবে বা উল্লম্বভাবে পাশাপাশি থাকে।<br/>\(8\) টি বর্গক্ষেত্রের প্রতিটি সারিতে \(7\) টি অনুভূমিক পাশাপাশি জোড় আছে। \(8\) টি সারিতে মোট অনুভূমিক জোড় \(= 8 \times 7 = 56\)।<br/>একইভাবে, \(8\) টি স্তম্ভে মোট উল্লম্ব পাশাপাশি জোড় \(= 8 \times 7 = 56\)।<br/>মোট অভিন্ন বাহুযুক্ত জোড় \(= 56 + 56 = 112\)।<br/>যেহেতু বর্গক্ষেত্র দুটি পর পর নেওয়া হচ্ছে, প্রতিটি জোড়কে \(2\) ভাবে নেওয়া যায়। তাই অনুকূল উপায় \(= 2 \times 112 = 224\)।<br/>অতএব, নির্ণেয় সম্ভাবনা:
+\[P(E) = \frac{224}{64 \times 63} = \frac{112}{32 \times 63} = \frac{16}{32 \times 9} = \frac{1}{18}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমবায়ের সাহায্যেও একই মান পাওয়া যায়: \(\frac{112}{\binom{64}{2}} = \frac{112}{2016} = \frac{1}{18}\)। সুতরাং নির্ণেয় সম্ভাবনা হল \(\frac{1}{18}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{9}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{2}{7}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{18}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{5}{18}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:classical-probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q15 - Polar equation to Cartesian curve equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The equation \(r \cos \theta = 2a \sin^2 \theta\) represents the curve</p><hr/><p>\(r \cos \theta = 2a \sin^2 \theta\) যে বক্ররেখা সূচিত করে তা হল</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given polar equation is \(r \cos \theta = 2a \sin^2 \theta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard conversion between polar coordinates \((r, \theta)\) and Cartesian coordinates \((x, y)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[x = r \cos \theta, \quad y = r \sin \theta, \quad r^2 = x^2 + y^2\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply both sides of the given equation by \(r^2\):
+\[r^2 (r \cos \theta) = 2a (r \sin \theta)^2\]
+Substitute \(r^2 = x^2 + y^2\), \(r \cos \theta = x\), and \(r \sin \theta = y\):
+\[(x^2 + y^2) x = 2a y^2\]
+\[x^3 + x y^2 = 2a y^2\]
+Rearranging terms to isolate \(x^3\):
+\[x^3 = y^2 (2a - x)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = 0\), \(r = 0\) corresponds to \((0, 0)\), which satisfies \(x^3 = y^2(2a - x)\). As \(\theta \to \frac{\pi}{2}\), \(x \to 2a\)? Wait: \(r = \frac{2a\sin^2\theta}{\cos\theta} \to \infty\) and \(x = r\cos\theta = 2a\sin^2\theta \to 2a\), which is the vertical asymptote \(x = 2a\) of \(y^2 = \frac{x^3}{2a - x}\). Thus, the curve is \(x^3 = y^2(2a - x)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>প্রদত্ত পোলার সমীকরণটি হল \(r \cos \theta = 2a \sin^2 \theta\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পোলার স্থানাঙ্ক \((r, \theta)\) এবং কার্তেসীয় স্থানাঙ্ক \((x, y)\)-এর মধ্যে প্রচলিত সম্পর্ক ব্যবহার করা হল।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\[x = r \cos \theta, \quad y = r \sin \theta, \quad r^2 = x^2 + y^2\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত সমীকরণের উভয় পক্ষকে \(r^2\) দ্বারা গুণ করে পাই:
+\[r^2 (r \cos \theta) = 2a (r \sin \theta)^2\]
+\(r^2 = x^2 + y^2\), \(r \cos \theta = x\) এবং \(r \sin \theta = y\) বসিয়ে পাই:
+\[(x^2 + y^2) x = 2a y^2\]
+\[x^3 + x y^2 = 2a y^2\]
+পদগুলি সাজিয়ে পাই:
+\[x^3 = y^2 (2a - x)\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>সমীকরণটি মূলবিন্দু \((0, 0)\)-কে সিদ্ধ করে এবং এর অসীমতট \(x = 2a\)। সুতরাং, বক্ররেখাটির সমীকরণ হল \(x^3 = y^2(2a - x)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^3 = y^2(2a + x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^2 = y^2(2a + x)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x^3 = y^2(2a - x)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(x^3 = y^2(a + x)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:polar-coordinates</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q16 - Line equation given midpoint between two lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \((1, 5)\) be the midpoint of the segment of a line between the line \(5x - y - 4 = 0\) and \(3x + 4y - 4 = 0\), then the equation of the line will be</p><hr/><p>\(5x - y - 4 = 0\) ও \(3x + 4y - 4 = 0\) মধ্যে ছেদিতাংশ একটি সরলরেখার মধ্যবিন্দু \((1, 5)\) হলে ঐ ছেদিতাংশ রেখার সমীকরণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The midpoint of the line segment intercepted between the two lines \(L_1: 5x - y - 4 = 0\) and \(L_2: 3x + 4y - 4 = 0\) is \(M(1, 5)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the line intersect \(L_1\) at \(A(x_1, y_1)\) and \(L_2\) at \(B(x_2, y_2)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Midpoint formula: \(\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right) = (1, 5)\)<br/>2. Two-point form of a line: \(y - y_0 = \frac{y_1 - y_0}{x_1 - x_0}(x - x_0)\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(A(x_1, y_1)\) lies on \(L_1\), we have:
+\[y_1 = 5x_1 - 4\]
+Since \(M(1, 5)\) is the midpoint of \(AB\):
+\[x_2 = 2(1) - x_1 = 2 - x_1\]
+\[y_2 = 2(5) - y_1 = 10 - (5x_1 - 4) = 14 - 5x_1\]
+Since \(B(x_2, y_2)\) lies on \(L_2\):
+\[3(2 - x_1) + 4(14 - 5x_1) - 4 = 0\]
+\[6 - 3x_1 + 56 - 20x_1 - 4 = 0\]
+\[58 - 23x_1 = 0 \implies x_1 = \frac{58}{23}\]
+Then:
+\[y_1 = 5\left(\frac{58}{23}\right) - 4 = \frac{290 - 92}{23} = \frac{198}{23}\]
+The slope of the line passing through \(M(1, 5)\) and \(A\left(\frac{58}{23}, \frac{198}{23}\right)\) is:
+\[m = \frac{\frac{198}{23} - 5}{\frac{58}{23} - 1} = \frac{198 - 115}{58 - 23} = \frac{83}{35}\]
+Using point-slope form at \((1, 5)\):
+\[y - 5 = \frac{83}{35}(x - 1)\]
+\[35y - 175 = 83x - 83\]
+\[83x - 35y + 92 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \((1, 5)\) into \(83x - 35y + 92 = 0\) gives \(83(1) - 35(5) + 92 = 83 - 175 + 92 = 0\). Thus, the equation of the line is \(83x - 35y + 92 = 0\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(L_1: 5x - y - 4 = 0\) এবং \(L_2: 3x + 4y - 4 = 0\) সরলরেখা দুটির মধ্যবর্তী ছেদিতাংশের মধ্যবিন্দু হল \(M(1, 5)\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি, নির্ণেয় সরলরেখাটি \(L_1\)-কে \(A(x_1, y_1)\) বিন্দুতে এবং \(L_2\)-কে \(B(x_2, y_2)\) বিন্দুতে ছেদ করে।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. মধ্যবিন্দুর সূত্র: \(\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right) = (1, 5)\)<br/>২. দুটি বিন্দুগামী সরলরেখার সমীকরণ: \(y - y_0 = \frac{y_1 - y_0}{x_1 - x_0}(x - x_0)\)</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(A(x_1, y_1)\) বিন্দুটি \(L_1\)-এর ওপর অবস্থিত:
+\[y_1 = 5x_1 - 4\]
+যেহেতু \(M(1, 5)\) হল \(AB\)-এর মধ্যবিন্দু:
+\[x_2 = 2(1) - x_1 = 2 - x_1\]
+\[y_2 = 2(5) - y_1 = 10 - (5x_1 - 4) = 14 - 5x_1\]
+যেহেতু \(B(x_2, y_2)\) বিন্দুটি \(L_2\)-এর ওপর অবস্থিত:
+\[3(2 - x_1) + 4(14 - 5x_1) - 4 = 0\]
+\[6 - 3x_1 + 56 - 20x_1 - 4 = 0\]
+\[58 - 23x_1 = 0 \implies x_1 = \frac{58}{23}\]
+সুতরাং:
+\[y_1 = 5\left(\frac{58}{23}\right) - 4 = \frac{290 - 92}{23} = \frac{198}{23}\]
+\(M(1, 5)\) এবং \(A\left(\frac{58}{23}, \frac{198}{23}\right)\) বিন্দুগামী সরলরেখার নতি:
+\[m = \frac{\frac{198}{23} - 5}{\frac{58}{23} - 1} = \frac{198 - 115}{58 - 23} = \frac{83}{35}\]
+\((1, 5)\) বিন্দুতে বিন্দু-নতি আকার ব্যবহার করে:
+\[y - 5 = \frac{83}{35}(x - 1)\]
+\[35y - 175 = 83x - 83\]
+\[83x - 35y + 92 = 0\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(83x - 35y + 92 = 0\)-এ \((1, 5)\) বসিয়ে পাই \(83(1) - 35(5) + 92 = 0\)। সুতরাং নির্ণেয় সরলরেখার সমীকরণ \(83x - 35y + 92 = 0\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(83x + 35y - 92 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(83x - 35y + 92 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(83x - 35y - 92 = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(83x + 35y + 92 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:equation-of-straight-line</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q17 - Midpoint of side BC using medians</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In \(\triangle ABC\), co-ordinates of \(A\) are \((1, 2)\) and the equation of the medians through \(B\) and \(C\) are \(x + y = 5\) and \(x = 4\) respectively. Then the midpoint of \(BC\) is</p><hr/><p>ত্রিভুজ \(ABC\)-তে \(A\) বিন্দুর স্থানাংক \((1, 2)\), \(B\) ও \(C\) গামী মধ্যমা দুটির সমীকরণ যথাক্রমে \(x + y = 5\) ও \(x = 4\) দেওয়া আছে। \(BC\)-এর মধ্যবিন্দু হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), vertex \(A\) is \((1, 2)\). The medians through \(B\) and \(C\) have equations \(x + y = 5\) and \(x = 4\), respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(G(x_G, y_G)\) be the centroid of \(\triangle ABC\), and let \(D(x_D, y_D)\) be the midpoint of side \(BC\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. All three medians of a triangle intersect at the centroid \(G\).<br/>2. The centroid \(G\) divides the median \(AD\) internally in the ratio \(2 : 1\), so:
+\[x_G = \frac{2x_D + x_A}{3}, \quad y_G = \frac{2y_D + y_A}{3}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the centroid \(G\) by solving the equations of the two given medians:
+\[x = 4 \quad \text{and} \quad x + y = 5\]
+Substituting \(x = 4\) into \(x + y = 5\) gives \(y = 1\). Hence, \(G = (4, 1)\).<br/>Using the section formula for \(G(4, 1)\) dividing \(AD\) in the ratio \(2 : 1\) with \(A(1, 2)\):
+\[4 = \frac{2x_D + 1}{3} \implies 2x_D + 1 = 12 \implies x_D = \frac{11}{2}\]
+\[1 = \frac{2y_D + 2}{3} \implies 2y_D + 2 = 3 \implies y_D = \frac{1}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the centroid with \(A(1, 2)\) and \(D\left(\frac{11}{2}, \frac{1}{2}\right)\): \(\left(\frac{2(11/2)+1}{3}, \frac{2(1/2)+2}{3}\right) = (4, 1)\), which lies on both \(x = 4\) and \(x + y = 5\). Thus, the midpoint of \(BC\) is \(\left(\frac{11}{2}, \frac{1}{2}\right)\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(\triangle ABC\)-তে \(A\) শীর্ষবিন্দুর স্থানাঙ্ক \((1, 2)\)। \(B\) ও \(C\) বিন্দুগামী মধ্যমা দুটির সমীকরণ যথাক্রমে \(x + y = 5\) এবং \(x = 4\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি, \(\triangle ABC\)-এর ভরকেন্দ্র \(G(x_G, y_G)\) এবং \(BC\) বাহুর মধ্যবিন্দু \(D(x_D, y_D)\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. ত্রিভুজের তিনটি মধ্যমাই ভরকেন্দ্র \(G\)-তে ছেদ করে।<br/>২. ভরকেন্দ্র \(G\), \(AD\) মধ্যমাকে \(2 : 1\) অনুপাতে অন্তর্বিভক্ত করে:
+\[x_G = \frac{2x_D + x_A}{3}, \quad y_G = \frac{2y_D + y_A}{3}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রদত্ত মধ্যমা দুটির সমীকরণ সমাধান করে ভরকেন্দ্র \(G\) নির্ণয় করি:
+\[x = 4 \quad \text{এবং} \quad x + y = 5\]
+\(x + y = 5\)-এ \(x = 4\) বসিয়ে পাই \(y = 1\)। অতএব, \(G = (4, 1)\)।<br/>\(A(1, 2)\) এবং \(D(x_D, y_D)\)-এর সংযোগকারী রেখাংশকে \(G(4, 1)\) বিন্দু \(2 : 1\) অনুপাতে বিভক্ত করলে:
+\[4 = \frac{2x_D + 1}{3} \implies 2x_D + 1 = 12 \implies x_D = \frac{11}{2}\]
+\[1 = \frac{2y_D + 2}{3} \implies 2y_D + 2 = 3 \implies y_D = \frac{1}{2}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(A(1, 2)\) ও \(D\left(\frac{11}{2}, \frac{1}{2}\right)\) থেকে ভরকেন্দ্র \((4, 1)\) পাওয়া যায়, যা প্রদত্ত মধ্যমা দুটিকে সিদ্ধ করে। সুতরাং \(BC\)-এর মধ্যবিন্দু হল \(\left(\frac{11}{2}, \frac{1}{2}\right)\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(5, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(\frac{11}{2}, 1\right)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\left(11, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{11}{2}, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:centroid-and-medians</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q18 - Tangent sum identity for multiple angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(0 &lt; \theta &lt; \frac{\pi}{2}\) and \(\tan 3\theta \neq 0\), then \(\tan \theta + \tan 2\theta + \tan 3\theta = 0\) if \(\tan \theta \cdot \tan 2\theta = k\) where \(k =\)</p><hr/><p>যদি \(0 &lt; \theta &lt; \frac{\pi}{2}\) এবং \(\tan 3\theta \neq 0\) হয়, তবে \(\tan \theta + \tan 2\theta + \tan 3\theta = 0\) হবে, যদি \(\tan \theta \cdot \tan 2\theta = k\) হয়, যেখানে \(k =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 &lt; \theta &lt; \frac{\pi}{2}\), \(\tan 3\theta \neq 0\), and the equation \(\tan \theta + \tan 2\theta + \tan 3\theta = 0\). We need to find \(k = \tan \theta \cdot \tan 2\theta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\tan \theta\), \(\tan 2\theta\), and \(\tan 3\theta\) are finite and well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[\tan(A + B) = \frac{\tan A + \tan B}{1 - \tan A \tan B}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using \(A = \theta\) and \(B = 2\theta\):
+\[\tan 3\theta = \tan(\theta + 2\theta) = \frac{\tan\theta + \tan 2\theta}{1 - \tan\theta \tan 2\theta}\]
+Rearranging gives:
+\[\tan\theta + \tan 2\theta = \tan 3\theta (1 - \tan\theta \tan 2\theta)\]
+Substitute this into the given equation \(\tan\theta + \tan 2\theta + \tan 3\theta = 0\):
+\[\tan 3\theta (1 - \tan\theta \tan 2\theta) + \tan 3\theta = 0\]
+\[\tan 3\theta (2 - \tan\theta \tan 2\theta) = 0\]
+Since \(\tan 3\theta \neq 0\), we must have:
+\[2 - \tan\theta \tan 2\theta = 0 \implies \tan\theta \cdot \tan 2\theta = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(\tan\theta \tan 2\theta = 2\), \(\frac{2\tan^2\theta}{1 - \tan^2\theta} = 2 \implies \tan^2\theta = \frac{1}{2}\), which has a valid solution \(\theta \in \left(0, \frac{\pi}{2}\right)\) with \(\tan 3\theta \neq 0\). Thus, \(k = 2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>দেওয়া আছে \(0 &lt; \theta &lt; \frac{\pi}{2}\), \(\tan 3\theta \neq 0\) এবং \(\tan \theta + \tan 2\theta + \tan 3\theta = 0\)। আমাদের \(k = \tan \theta \cdot \tan 2\theta\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\tan \theta\), \(\tan 2\theta\) এবং \(\tan 3\theta\) সসীম ও সংজ্ঞাত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\[\tan(A + B) = \frac{\tan A + \tan B}{1 - \tan A \tan B}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(A = \theta\) এবং \(B = 2\theta\) বসিয়ে পাই:
+\[\tan 3\theta = \tan(\theta + 2\theta) = \frac{\tan\theta + \tan 2\theta}{1 - \tan\theta \tan 2\theta}\]
+অতএব:
+\[\tan\theta + \tan 2\theta = \tan 3\theta (1 - \tan\theta \tan 2\theta)\]
+প্রদত্ত সমীকরণ \(\tan\theta + \tan 2\theta + \tan 3\theta = 0\)-এ এটি বসিয়ে পাই:
+\[\tan 3\theta (1 - \tan\theta \tan 2\theta) + \tan 3\theta = 0\]
+\[\tan 3\theta (2 - \tan\theta \tan 2\theta) = 0\]
+যেহেতু \(\tan 3\theta \neq 0\), তাই:
+\[2 - \tan\theta \tan 2\theta = 0 \implies \tan\theta \cdot \tan 2\theta = 2\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(\tan\theta \tan 2\theta = 2\) হলে \(\tan^2\theta = \frac{1}{2}\) হয়, যার জন্য \(\left(0, \frac{\pi}{2}\right)\) ব্যবধিতে একটি বৈধ সমাধান আছে যেখানে \(\tan 3\theta \neq 0\)। সুতরাং, \(k = 2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:trigonometric-identities</text></tag>
+      <tag><text>chapter:trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q19 - Locus of point dividing sliding segment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A line of fixed length \(a + b\), \(a \neq b\) moves so that its ends are always on two fixed perpendicular straight lines. The locus of a point which divides the line into two parts of length \(a\) and \(b\) is</p><hr/><p>অ-পরিবর্তনীয় দৈর্ঘ্য \(a + b\) বিশিষ্ট একটি সরলরেখা (\(a \neq b\)) এভাবে সঞ্চরণশীল যে তাদের প্রান্তবিন্দুদ্বয় দুটি স্থির ও পরস্পরের উপর লম্ব রেখায় আছে। যে বিন্দুটি ঐ রেখাকে \(a\) ও \(b\) দৈর্ঘ্যবিশিষ্ট দুটি ছেদিতাংশে বিভক্ত করে তার সঞ্চরণপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A line segment \(AB\) of fixed length \(a + b\) (\(a \neq b\)) slides with its endpoints \(A\) and \(B\) on two fixed perpendicular straight lines. A point \(P(x, y)\) divides \(AB\) into segments of lengths \(a\) and \(b\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Choose the two fixed perpendicular straight lines as the \(x\)-axis and \(y\)-axis, so \(A = (\alpha, 0)\) and \(B = (0, \beta)\). Let \(AP = a\) and \(PB = b\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Distance formula: \(\alpha^2 + \beta^2 = (a + b)^2\)<br/>2. Section formula for internal division in the ratio \(a : b\):
+\[x = \frac{b\alpha + a(0)}{a + b}, \quad y = \frac{b(0) + a\beta}{a + b}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the section formula:
+\[x = \frac{b\alpha}{a + b} \implies \alpha = \frac{a + b}{b} x\]
+\[y = \frac{a\beta}{a + b} \implies \beta = \frac{a + b}{a} y\]
+Substitute \(\alpha\) and \(\beta\) into \(\alpha^2 + \beta^2 = (a + b)^2\):
+\[\left(\frac{a + b}{b} x\right)^2 + \left(\frac{a + b}{a} y\right)^2 = (a + b)^2\]
+Divide both sides by \((a + b)^2\):
+\[\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(a \neq b\) and \(a, b &gt; 0\), the equation \(\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1\) represents an ellipse. (If \(a = b\), it would be a circle.)</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(a + b\) (\(a \neq b\)) নির্দিষ্ট দৈর্ঘ্যের একটি রেখাংশ \(AB\)-এর প্রান্তবিন্দু দুটি দুটি স্থির ও পরস্পর লম্ব সরলরেখার ওপর অবস্থিত। একটি বিন্দু \(P(x, y)\) রেখাংশটিকে \(a\) ও \(b\) দৈর্ঘ্যের দুটি অংশে বিভক্ত করে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>পরস্পর লম্ব সরলরেখা দুটিকে \(x\)-অক্ষ ও \(y\)-অক্ষ হিসাবে ধরা হল, যাতে \(A = (\alpha, 0)\) এবং \(B = (0, \beta)\) হয়। ধরি, \(AP = a\) এবং \(PB = b\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. দূরত্বের সূত্র: \(\alpha^2 + \beta^2 = (a + b)^2\)<br/>২. \(a : b\) অনুপাতে অন্তর্বিভক্তকারী বিন্দুর স্থানাঙ্কের সূত্র:
+\[x = \frac{b\alpha + a(0)}{a + b}, \quad y = \frac{b(0) + a\beta}{a + b}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>অন্তর্বিভক্তের সূত্র থেকে পাই:
+\[x = \frac{b\alpha}{a + b} \implies \alpha = \frac{a + b}{b} x\]
+\[y = \frac{a\beta}{a + b} \implies \beta = \frac{a + b}{a} y\]
+\(\alpha^2 + \beta^2 = (a + b)^2\) সমীকরণে \(\alpha\) এবং \(\beta\)-এর মান বসিয়ে পাই:
+\[\left(\frac{a + b}{b} x\right)^2 + \left(\frac{a + b}{a} y\right)^2 = (a + b)^2\]
+উভয় পক্ষকে \((a + b)^2\) দিয়ে ভাগ করে পাই:
+\[\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>যেহেতু \(a \neq b\) এবং \(a, b &gt; 0\), তাই \(\frac{x^2}{b^2} + \frac{y^2}{a^2} = 1\) সমীকরণটি একটি উপবৃত্ত নির্দেশ করে।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>an ellipse</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:locus-problems</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q20 - Locus of end of minor axis of ellipse family</text></name>
+    <questiontext format="html"><text><![CDATA[<p>With origin as a focus and \(x = 4\) as corresponding directrix, a family of ellipse are drawn. Then the locus of an end of minor axis is</p><hr/><p>মূলবিন্দুকে একটি নাভি এবং তার অনুসঙ্গী নিয়ামক \(x = 4\) ধরে উপবৃত্ত পরিবার রচিত হল। সেক্ষেত্রে উপাক্ষের প্রান্তবিন্দুর সঞ্চরণপথ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Every ellipse in the family has a focus at \(S(0, 0)\) and the corresponding directrix \(x = 4\). We need the locus of an endpoint \(B(x, y)\) of the minor axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the semi-major axis be \(a\), semi-minor axis be \(b\), and eccentricity be \(e\) (\(0 &lt; e &lt; 1\)). Since the directrix \(x = 4\) is vertical, the major axis is along the \(x\)-axis, and the centre \(C(h, 0)\) lies to the left of the focus \((0, 0)\), so \(h &lt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The distance from the centre to the focus is \(ae\), so \(h = -ae\).<br/>2. The distance from the centre to the corresponding directrix is \(\frac{a}{e}\), so \(4 - h = \frac{a}{e}\).<br/>3. The distance from an endpoint of the minor axis \(B(x, y)\) to the focus \(S(0, 0)\) equals \(a\), i.e., \(\sqrt{x^2 + y^2} = a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(B(x, y)\) lies on the minor axis, its \(x\)-coordinate is the same as the centre's \(x\)-coordinate:
+\[x = h = -ae \implies e = -\frac{x}{a}\]
+Also, the distance from \(B\) (or \(C\)) to the directrix \(x = 4\) is \(4 - x = \frac{a}{e}\), so:
+\[a = e(4 - x)\]
+Substitute \(e = -\frac{x}{a}\):
+\[a = -\frac{x}{a}(4 - x) \implies a^2 = x^2 - 4x\]
+Using \(a^2 = x^2 + y^2\):
+\[x^2 + y^2 = x^2 - 4x \implies y^2 = -4x\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The equation \(y^2 = -4x\) (with \(x &lt; 0\)) represents a parabola. Thus, the locus of an end of the minor axis is a parabola.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>উপবৃত্ত পরিবারের প্রতিটি উপবৃত্তের একটি নাভি \(S(0, 0)\) এবং তার অনুষঙ্গী নিয়ামক \(x = 4\)। উপাক্ষের একটি প্রান্তবিন্দু \(B(x, y)\)-এর সঞ্চারপথ নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>ধরি, অর্ধ-পরাক্ষ \(a\), অর্ধ-উপাক্ষ \(b\) এবং উৎকেন্দ্রতা \(e\) (\(0 &lt; e &lt; 1\))। যেহেতু নিয়ামক \(x = 4\) উল্লম্ব, পরাক্ষ \(x\)-অক্ষ বরাবর অবস্থিত এবং কেন্দ্র \(C(h, 0)\) নাভি \((0, 0)\)-এর বামদিকে অবস্থিত, অর্থাৎ \(h &lt; 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. কেন্দ্র থেকে নাভির দূরত্ব \(ae\), তাই \(h = -ae\)।<br/>২. কেন্দ্র থেকে অনুষঙ্গী নিয়ামকের দূরত্ব \(\frac{a}{e}\), তাই \(4 - h = \frac{a}{e}\)।<br/>৩. উপাক্ষের প্রান্তবিন্দু \(B(x, y)\) থেকে নাভি \(S(0, 0)\)-এর দূরত্ব \(a\)-এর সমান, অর্থাৎ \(\sqrt{x^2 + y^2} = a\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>যেহেতু \(B(x, y)\) উপাক্ষের ওপর অবস্থিত, এর \(x\)-স্থানাঙ্ক কেন্দ্রের \(x\)-স্থানাঙ্কের সমান:
+\[x = h = -ae \implies e = -\frac{x}{a}\]
+আবার, কেন্দ্র থেকে নিয়ামক \(x = 4\)-এর দূরত্ব \(4 - x = \frac{a}{e}\), অর্থাৎ:
+\[a = e(4 - x)\]
+\(e = -\frac{x}{a}\) বসিয়ে পাই:
+\[a = -\frac{x}{a}(4 - x) \implies a^2 = x^2 - 4x\]
+\(a^2 = x^2 + y^2\) ব্যবহার করে পাই:
+\[x^2 + y^2 = x^2 - 4x \implies y^2 = -4x\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(y^2 = -4x\) (\(x &lt; 0\)) সমীকরণটি একটি অধিবৃত্ত (parabola) নির্দেশ করে। সুতরাং, উপাক্ষের প্রান্তবিন্দুর সঞ্চারপথ একটি অধিবৃত্ত (parabola)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a circle</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a parabola</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a straight line</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>a hyperbola</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:ellipse</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q21 - Radius of circle with perpendicular chords</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Chords \(AB\) &amp; \(CD\) of a circle intersect at right angle at the point \(P\). If the length of \(AP, PB, CP, PD\) are \(2, 6, 3, 4\) units respectively, then the radius of the circle is</p><hr/><p>একটি বৃত্তের জ্যা-দ্বয় \(AB\) ও \(CD\) একটি বিন্দু \(P\)-তে সমকোণে ছেদ করে। \(AP, PB, CP\) ও \(PD\)-এর দৈর্ঘ্যগুলি যথাক্রমে \(2, 6, 3, 4\) একক হলে, বৃত্তের ব্যাসার্ধ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Chords \(AB\) and \(CD\) intersect perpendicularly at \(P\), with \(AP = 2\), \(PB = 6\), \(CP = 3\), and \(PD = 4\) units.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Place \(P\) at the origin \((0, 0)\), chord \(AB\) along the \(x\)-axis with \(A(-2, 0)\) and \(B(6, 0)\), and chord \(CD\) along the \(y\)-axis with \(C(0, -3)\) and \(D(0, 4)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The perpendicular bisector of any chord passes through the centre \(O\) of the circle.<br/>2. The radius \(R\) is the distance from \(O\) to any point on the circle, e.g. \(A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The midpoint of \(AB\) is:
+\[M = \left(\frac{-2 + 6}{2}, 0\right) = (2, 0)\]
+Since \(OM \perp AB\), the \(x\)-coordinate of the centre \(O\) is \(2\).<br/>The midpoint of \(CD\) is:
+\[N = \left(0, \frac{-3 + 4}{2}\right) = \left(0, \frac{1}{2}\right)\]
+Since \(ON \perp CD\), the \(y\)-coordinate of the centre \(O\) is \(\frac{1}{2}\).<br/>Thus, the centre is \(O\left(2, \frac{1}{2}\right)\).<br/>The radius \(R\) is:
+\[R = OA = \sqrt{(2 - (-2))^2 + \left(\frac{1}{2} - 0\right)^2} = \sqrt{4^2 + \frac{1}{4}} = \sqrt{16 + \frac{1}{4}} = \sqrt{\frac{65}{4}} = \frac{\sqrt{65}}{2}\text{ units}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using the standard formula \(R = \frac{1}{2}\sqrt{AP^2 + PB^2 + CP^2 + PD^2} = \frac{1}{2}\sqrt{4 + 36 + 9 + 16} = \frac{\sqrt{65}}{2}\) confirms the result. Thus, the radius is \(\frac{\sqrt{65}}{2}\) units.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(AB\) ও \(CD\) জ্যা দুটি \(P\) বিন্দুতে সমকোণে ছেদ করে, যেখানে \(AP = 2\), \(PB = 6\), \(CP = 3\) এবং \(PD = 4\) একক।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(P\)-কে মূলবিন্দু \((0, 0)\), \(AB\) জ্যা-কে \(x\)-অক্ষ বরাবর \(A(-2, 0)\) ও \(B(6, 0)\) এবং \(CD\) জ্যা-কে \(y\)-অক্ষ বরাবর \(C(0, -3)\) ও \(D(0, 4)\) ধরা হল।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. যেকোনো জ্যা-এর লম্ব সমদ্বিখণ্ডক বৃত্তের কেন্দ্র \(O\) দিয়ে যায়।<br/>২. ব্যাসার্ধ \(R\) হল কেন্দ্র \(O\) থেকে বৃত্তের ওপর অবস্থিত যেকোনো বিন্দু (যেমন \(A\))-এর দূরত্ব।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(AB\)-এর মধ্যবিন্দু:
+\[M = \left(\frac{-2 + 6}{2}, 0\right) = (2, 0)\]
+যেহেতু \(OM \perp AB\), কেন্দ্র \(O\)-এর ভুজ হল \(2\)।<br/>\(CD\)-এর মধ্যবিন্দু:
+\[N = \left(0, \frac{-3 + 4}{2}\right) = \left(0, \frac{1}{2}\right)\]
+যেহেতু \(ON \perp CD\), কেন্দ্র \(O\)-এর কোটি হল \(\frac{1}{2}\)।<br/>অতএব, বৃত্তের কেন্দ্র হল \(O\left(2, \frac{1}{2}\right)\)।<br/>ব্যাসার্ধ \(R\):
+\[R = OA = \sqrt{(2 - (-2))^2 + \left(\frac{1}{2} - 0\right)^2} = \sqrt{4^2 + \frac{1}{4}} = \sqrt{16 + \frac{1}{4}} = \sqrt{\frac{65}{4}} = \frac{\sqrt{65}}{2}\text{ একক}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(R = \frac{1}{2}\sqrt{AP^2 + PB^2 + CP^2 + PD^2} = \frac{1}{2}\sqrt{4 + 36 + 9 + 16} = \frac{\sqrt{65}}{2}\) সূত্রটিও একই মান দেয়। সুতরাং, বৃত্তের ব্যাসার্ধ \(\frac{\sqrt{65}}{2}\) একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\) units</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{65}}{2}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{67}}{2}\) units</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sqrt{66}}{2}\) units</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:chords-of-circle</text></tag>
+      <tag><text>chapter:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q22 - Plane rotated 90 degrees about line of intersection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The plane \(2x - y + 3z + 5 = 0\) is rotated through \(90^\circ\) about its line of intersection with the plane \(x + y + z = 1\). The equation of the plane in new position is</p><hr/><p>\(2x - y + 3z + 5 = 0\) তলটি \(x + y + z = 1\) তলের সঙ্গে ছেদিতরেখার সাপেক্ষে \(90^\circ\) কোণে ঘোরানো হল। নতুন এই অবস্থানে তলটির সমীকরণ হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The plane \(P_1: 2x - y + 3z + 5 = 0\) is rotated by \(90^\circ\) about its line of intersection with \(P_2: x + y + z - 1 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The new plane \(P'\) belongs to the family of planes passing through the line of intersection of \(P_1\) and \(P_2\), and is perpendicular to \(P_1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Family of planes through the intersection of \(P_1 = 0\) and \(P_2 = 0\): \(P_1 + \lambda P_2 = 0\).<br/>2. Two planes \(a_1x + b_1y + c_1z + d_1 = 0\) and \(a_2x + b_2y + c_2z + d_2 = 0\) are perpendicular if \(a_1a_2 + b_1b_2 + c_1c_2 = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The equation of the rotated plane \(P'\) is:
+\[(2x - y + 3z + 5) + \lambda(x + y + z - 1) = 0\]
+\[(2 + \lambda)x + (\lambda - 1)y + (3 + \lambda)z + (5 - \lambda) = 0\]
+Since \(P' \perp P_1\), the dot product of their normal vectors is zero:
+\[2(2 + \lambda) + (-1)(\lambda - 1) + 3(3 + \lambda) = 0\]
+\[4 + 2\lambda - \lambda + 1 + 9 + 3\lambda = 0\]
+\[14 + 4\lambda = 0 \implies \lambda = -\frac{7}{2}\]
+Substituting \(\lambda = -\frac{7}{2}\) into the equation of \(P'\):
+\[\left(2 - \frac{7}{2}\right)x + \left(-\frac{7}{2} - 1\right)y + \left(3 - \frac{7}{2}\right)z + \left(5 + \frac{7}{2}\right) = 0\]
+\[-\frac{3}{2}x - \frac{9}{2}y - \frac{1}{2}z + \frac{17}{2} = 0\]
+Multiplying by \(-2\):
+\[3x + 9y + z - 17 = 0 \implies 3x + 9y + z = 17\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking perpendicularity with \(P_1\): \(2(3) + (-1)(9) + 3(1) = 6 - 9 + 3 = 0\). Thus, the equation of the plane in its new position is \(3x + 9y + z = 17\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(P_1: 2x - y + 3z + 5 = 0\) তলটিকে \(P_2: x + y + z - 1 = 0\) তলের সাথে এর ছেদরেখার সাপেক্ষে \(90^\circ\) কোণে ঘোরানো হল।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>নতুন তল \(P'\), \(P_1\) ও \(P_2\)-এর ছেদরেখাগামী তল পরিবারের অন্তর্ভুক্ত এবং এটি \(P_1\)-এর সাথে লম্বভাবে অবস্থিত।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>১. \(P_1 = 0\) এবং \(P_2 = 0\)-এর ছেদরেখাগামী তল পরিবারের সমীকরণ: \(P_1 + \lambda P_2 = 0\)।<br/>২. দুটি তল \(a_1x + b_1y + c_1z + d_1 = 0\) এবং \(a_2x + b_2y + c_2z + d_2 = 0\) পরস্পর লম্ব হবে যদি \(a_1a_2 + b_1b_2 + c_1c_2 = 0\) হয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>ঘূর্ণায়মান তল \(P'\)-এর সমীকরণ:
+\[(2x - y + 3z + 5) + \lambda(x + y + z - 1) = 0\]
+\[(2 + \lambda)x + (\lambda - 1)y + (3 + \lambda)z + (5 - \lambda) = 0\]
+যেহেতু \(P' \perp P_1\), তাদের অভিলম্ব ভেক্টরদ্বয়ের ডট গুণফল শূন্য হবে:
+\[2(2 + \lambda) + (-1)(\lambda - 1) + 3(3 + \lambda) = 0\]
+\[4 + 2\lambda - \lambda + 1 + 9 + 3\lambda = 0\]
+\[14 + 4\lambda = 0 \implies \lambda = -\frac{7}{2}\]
+\(P'\)-এর সমীকরণে \(\lambda = -\frac{7}{2}\) বসিয়ে পাই:
+\[\left(2 - \frac{7}{2}\right)x + \left(-\frac{7}{2} - 1\right)y + \left(3 - \frac{7}{2}\right)z + \left(5 + \frac{7}{2}\right) = 0\]
+\[-\frac{3}{2}x - \frac{9}{2}y - \frac{1}{2}z + \frac{17}{2} = 0\]
+\(-2\) দিয়ে গুণ করে পাই:
+\[3x + 9y + z - 17 = 0 \implies 3x + 9y + z = 17\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(P_1\)-এর সাথে লম্ব হওয়ার শর্ত যাচাই করে পাই: \(2(3) + (-1)(9) + 3(1) = 6 - 9 + 3 = 0\)। সুতরাং নতুন অবস্থানে তলটির সমীকরণ \(3x + 9y + z = 17\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 9y + z + 17 = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3x + 9y + z = 17\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x - 9y - z = 17\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(3x + 9y - z = 17\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:family-of-planes</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q23 - Angle between two lines from direction ratios</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the relation between the direction ratios of two lines in \(\mathbb{R}^3\) are given by
+\[l + m + n = 0, \quad 2lm + 2mn - ln = 0\]
+then the angle between the lines is (\(l, m, n\) have their usual meaning)</p><hr/><p>\(\mathbb{R}^3\)-তে দুটি সরলরেখার দিকঅনুপাত নিম্ন সম্পর্কের দ্বারা নির্ণীত হয়
+\[l + m + n = 0, \quad 2lm + 2mn - ln = 0\]
+সেক্ষেত্রে ঐ সরলরেখাদ্বয়ের মধ্যকোণ হবে (\(l, m, n\) প্রচলিত অর্থবহ)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The direction ratios \((l, m, n)\) of two lines in \(\mathbb{R}^3\) satisfy:
+\[l + m + n = 0 \quad \text{and} \quad 2lm + 2mn - ln = 0\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The angle \(\theta\) between two lines with direction vectors \(\vec{d}_1 = (l_1, m_1, n_1)\) and \(\vec{d}_2 = (l_2, m_2, n_2)\) is given by \(\cos\theta = \frac{\vec{d}_1 \cdot \vec{d}_2}{|\vec{d}_1||\vec{d}_2|}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[\cos\theta = \frac{l_1l_2 + m_1m_2 + n_1n_2}{\sqrt{l_1^2 + m_1^2 + n_1^2}\sqrt{l_2^2 + m_2^2 + n_2^2}}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(l + m + n = 0\), we get \(m = -(l + n)\). Substitute into the second equation:
+\[2m(l + n) - ln = 0\]
+\[-2(l + n)^2 - ln = 0\]
+\[2l^2 + 5ln + 2n^2 = 0\]
+\[(2l + n)(l + 2n) = 0\]
+Case 1: \(n = -2l\), which gives \(m = -(l - 2l) = l\). So \((l_1, m_1, n_1) = (1, 1, -2)\).<br/>Case 2: \(l = -2n\), which gives \(m = -(-2n + n) = n\). So \((l_2, m_2, n_2) = (-2, 1, 1)\).<br/>Now calculate \(\cos\theta\):
+\[\cos\theta = \frac{1(-2) + 1(1) + (-2)(1)}{\sqrt{1^2 + 1^2 + (-2)^2}\sqrt{(-2)^2 + 1^2 + 1^2}} = \frac{-2 + 1 - 2}{\sqrt{6}\sqrt{6}} = -\frac{3}{6} = -\frac{1}{2}\]
+Hence, \(\theta = \frac{2\pi}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both direction vectors satisfy \(l + m + n = 0\) and \(2lm + 2mn - ln = 0\). The angle between them is \(\frac{2\pi}{3}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(\mathbb{R}^3\)-তে দুটি সরলরেখার দিক-অনুপাত \((l, m, n)\) নিম্নলিখিত সমীকরণ দুটিকে সিদ্ধ করে:
+\[l + m + n = 0 \quad \text{এবং} \quad 2lm + 2mn - ln = 0\]</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(\vec{d}_1 = (l_1, m_1, n_1)\) এবং \(\vec{d}_2 = (l_2, m_2, n_2)\) দিক-ভেক্টর বিশিষ্ট দুটি সরলরেখার মধ্যবর্তী কোণ \(\theta\) হলে, \(\cos\theta = \frac{\vec{d}_1 \cdot \vec{d}_2}{|\vec{d}_1||\vec{d}_2|}\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>\[\cos\theta = \frac{l_1l_2 + m_1m_2 + n_1n_2}{\sqrt{l_1^2 + m_1^2 + n_1^2}\sqrt{l_2^2 + m_2^2 + n_2^2}}\]</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(l + m + n = 0\) থেকে পাই \(m = -(l + n)\)। দ্বিতীয় সমীকরণে বসিয়ে পাই:
+\[2m(l + n) - ln = 0\]
+\[-2(l + n)^2 - ln = 0\]
+\[2l^2 + 5ln + 2n^2 = 0\]
+\[(2l + n)(l + 2n) = 0\]
+প্রথম ক্ষেত্র: \(n = -2l\), অতএব \(m = -(l - 2l) = l\)। অর্থাৎ \((l_1, m_1, n_1) = (1, 1, -2)\)।<br/>দ্বিতীয় ক্ষেত্র: \(l = -2n\), অতএব \(m = -(-2n + n) = n\)। অর্থাৎ \((l_2, m_2, n_2) = (-2, 1, 1)\)।<br/>এখন \(\cos\theta\) নির্ণয় করি:
+\[\cos\theta = \frac{1(-2) + 1(1) + (-2)(1)}{\sqrt{1^2 + 1^2 + (-2)^2}\sqrt{(-2)^2 + 1^2 + 1^2}} = \frac{-2 + 1 - 2}{\sqrt{6}\sqrt{6}} = -\frac{3}{6} = -\frac{1}{2}\]
+অতএব, \(\theta = \frac{2\pi}{3}\)।</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>উভয় দিক-ভেক্টরই প্রদত্ত সমীকরণ দুটিকে সিদ্ধ করে। সুতরাং, সরলরেখাদ্বয়ের মধ্যবর্তী কোণ \(\frac{2\pi}{3}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:angle-between-lines</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q24 - Side of equilateral triangle inscribed in parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(\triangle OAB\) is an equilateral triangle inscribed in the parabola \(y^2 = 4ax\), \(a &gt; 0\) with \(O\) as the vertex, then the length of the side of \(\triangle OAB\) is</p><hr/><p>\(y^2 = 4ax\), \(a &gt; 0\) অধিবৃত্তটি দেওয়া আছে। অধিবৃত্তে অন্তর্লিখিত সমবাহু ত্রিভুজ হল \(\triangle OAB\), যেখানে \(O\) অধিবৃত্তের শীর্ষবিন্দু। \(\triangle OAB\)-এর বাহুর দৈর্ঘ্য হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An equilateral triangle \(\triangle OAB\) is inscribed in the parabola \(y^2 = 4ax\) (\(a &gt; 0\)), where \(O(0, 0)\) is the vertex of the parabola.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the symmetry of \(y^2 = 4ax\) about the \(x\)-axis, \(A\) and \(B\) are symmetric with respect to the \(x\)-axis: let \(A = (x_0, y_0)\) and \(B = (x_0, -y_0)\) with \(x_0 &gt; 0, y_0 &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In an equilateral triangle, each interior angle is \(60^\circ\). Since the \(x\)-axis bisects \(\angle AOB\), the side \(OA\) makes an angle of \(30^\circ\) with the positive \(x\)-axis, so \(\frac{y_0}{x_0} = \tan 30^\circ = \frac{1}{\sqrt{3}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\frac{y_0}{x_0} = \frac{1}{\sqrt{3}}\), we have \(x_0 = \sqrt{3} y_0\).<br/>Since \(A(x_0, y_0)\) lies on the parabola \(y^2 = 4ax\):
+\[y_0^2 = 4a(\sqrt{3} y_0)\]
+Since \(y_0 &gt; 0\), dividing by \(y_0\) gives:
+\[y_0 = 4a\sqrt{3}\]
+The length of side \(AB\) of \(\triangle OAB\) is:
+\[AB = 2y_0 = 2(4a\sqrt{3}) = 8a\sqrt{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(OA\): \(x_0 = \sqrt{3}(4a\sqrt{3}) = 12a\), so \(OA = \sqrt{(12a)^2 + (4a\sqrt{3})^2} = \sqrt{144a^2 + 48a^2} = \sqrt{192a^2} = 8a\sqrt{3} = AB\). Thus, the side length is \(8a\sqrt{3}\) units.</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(y^2 = 4ax\) (\(a &gt; 0\)) অধিবৃত্তে \(\triangle OAB\) একটি অন্তর্লিখিত সমবাহু ত্রিভুজ, যেখানে \(O(0, 0)\) অধিবৃত্তের শীর্ষবিন্দু।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x\)-অক্ষের সাপেক্ষে \(y^2 = 4ax\) অধিবৃত্তের প্রতিসাম্য অনুসারে, \(A\) এবং \(B\) বিন্দু দুটি \(x\)-অক্ষের সাপেক্ষে প্রতিসম হবে: ধরি, \(A = (x_0, y_0)\) এবং \(B = (x_0, -y_0)\), যেখানে \(x_0 &gt; 0, y_0 &gt; 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>সমবাহু ত্রিভুজের প্রতিটি অন্তঃকোণ \(60^\circ\)। যেহেতু \(x\)-অক্ষ \(\angle AOB\)-কে সমদ্বিখণ্ডিত করে, তাই \(OA\) বাহু ধনাত্মক \(x\)-অক্ষের সাথে \(30^\circ\) কোণ উৎপন্ন করে, অর্থাৎ \(\frac{y_0}{x_0} = \tan 30^\circ = \frac{1}{\sqrt{3}}\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>\(\frac{y_0}{x_0} = \frac{1}{\sqrt{3}}\) থেকে পাই \(x_0 = \sqrt{3} y_0\)।<br/>যেহেতু \(A(x_0, y_0)\) বিন্দুটি \(y^2 = 4ax\) অধিবৃত্তের ওপর অবস্থিত:
+\[y_0^2 = 4a(\sqrt{3} y_0)\]
+যেহেতু \(y_0 &gt; 0\), উভয় পক্ষকে \(y_0\) দিয়ে ভাগ করে পাই:
+\[y_0 = 4a\sqrt{3}\]
+\(\triangle OAB\)-এর \(AB\) বাহুর দৈর্ঘ্য হল:
+\[AB = 2y_0 = 2(4a\sqrt{3}) = 8a\sqrt{3}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(x_0 = 12a\), তাই \(OA = \sqrt{(12a)^2 + (4a\sqrt{3})^2} = \sqrt{192a^2} = 8a\sqrt{3} = AB\)। সুতরাং, \(\triangle OAB\)-এর বাহুর দৈর্ঘ্য \(8a\sqrt{3}\) একক।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(8a\sqrt{3}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8a\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4a\sqrt{3}\) unit</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4a\) unit</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:parabola</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q25 - Second-order differential relation for rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(U_n\) (\(n = 1, 2\)) denotes the \(n^{\text{th}}\) derivative (\(n = 1, 2\)) of \(U(x) = \frac{Lx + M}{x^2 - 2Bx + C}\) (\(L, M, B, C\) are constants), then \(PU_2 + QU_1 + RU = 0\), holds for</p><hr/><p>যদি \(U(x) = \frac{Lx + M}{x^2 - 2Bx + C}\) (\(L, M, B, C\) ধ্রুবক)-এর \(n\)-ক্রমের অবকল সহগ \(U_n\) (\(n = 1, 2\)) দ্বারা সূচিত হয় তবে \(PU_2 + QU_1 + RU = 0\), হবে যেখানে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(U(x) = \frac{Lx + M}{x^2 - 2Bx + C}\) where \(L, M, B, C\) are constants, and \(U_1 = \frac{dU}{dx}\), \(U_2 = \frac{d^2U}{dx^2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x^2 - 2Bx + C \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Product rule of differentiation: \(\frac{d}{dx}[f(x)g(x)] = f'(x)g(x) + f(x)g'(x)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Cross-multiplying the given equation:
+\[(x^2 - 2Bx + C) U = Lx + M\]
+Differentiate both sides with respect to \(x\):
+\[(x^2 - 2Bx + C) U_1 + (2x - 2B) U = L\]
+Differentiate both sides a second time with respect to \(x\):
+\[(x^2 - 2Bx + C) U_2 + (2x - 2B) U_1 + (2x - 2B) U_1 + 2U = 0\]
+Combine like terms:
+\[(x^2 - 2Bx + C) U_2 + 4(x - B) U_1 + 2U = 0\]
+Comparing with \(PU_2 + QU_1 + RU = 0\):
+\[P = x^2 - 2Bx + C, \quad Q = 4(x - B), \quad R = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(Q = 2 \cdot \frac{d}{dx}(x^2 - 2Bx + C) = 4(x - B)\) and \(R = \frac{d^2}{dx^2}(x^2 - 2Bx + C) = 2\), which matches the Leibniz rule for \((x^2 - 2Bx + C)U = Lx + M\). Thus, \(P = x^2 - 2Bx + C\), \(Q = 4(x - B)\), \(R = 2\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(U(x) = \frac{Lx + M}{x^2 - 2Bx + C}\) যেখানে \(L, M, B, C\) ধ্রুবক, এবং \(U_1 = \frac{dU}{dx}\), \(U_2 = \frac{d^2U}{dx^2}\)।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(x^2 - 2Bx + C \neq 0\)।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>অবকলনের গুণের সূত্র: \(\frac{d}{dx}[f(x)g(x)] = f'(x)g(x) + f(x)g'(x)\)।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>বজ্রগুণন করে পাই:
+\[(x^2 - 2Bx + C) U = Lx + M\]
+উভয় পক্ষকে \(x\)-এর সাপেক্ষে অবকলন করে পাই:
+\[(x^2 - 2Bx + C) U_1 + (2x - 2B) U = L\]
+পুনরায় \(x\)-এর সাপেক্ষে অবকলন করে পাই:
+\[(x^2 - 2Bx + C) U_2 + (2x - 2B) U_1 + (2x - 2B) U_1 + 2U = 0\]
+সদৃশ পদগুলি যোগ করে পাই:
+\[(x^2 - 2Bx + C) U_2 + 4(x - B) U_1 + 2U = 0\]
+\(PU_2 + QU_1 + RU = 0\)-এর সাথে তুলনা করে পাই:
+\[P = x^2 - 2Bx + C, \quad Q = 4(x - B), \quad R = 2\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>লক্ষ্য করলে দেখা যায় \(Q = 2 \cdot \frac{d}{dx}(x^2 - 2Bx + C) = 4(x - B)\) এবং \(R = \frac{d^2}{dx^2}(x^2 - 2Bx + C) = 2\)। সুতরাং, \(P = x^2 - 2Bx + C\), \(Q = 4(x - B)\), \(R = 2\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P = x^2 - 2B,\; Q = 2x,\; R = 3x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P = x^2 - 2Bx + C,\; Q = 4(x - B),\; R = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P = 2x,\; Q = 2B,\; R = 2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(P = x^2,\; Q = x,\; R = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:higher-order-derivatives</text></tag>
+      <tag><text>chapter:continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2024_Q26 - Product of iterated rational function values</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For every real number \(x \neq -1\), let \(f(x) = \frac{x}{x + 1}\). Write \(f_1(x) = f(x)\) &amp; for \(n \ge 2\), \(f_n(x) = f(f_{n-1}(x))\). Then \(f_1(-2) \cdot f_2(-2) \cdots f_n(-2)\) must be</p><hr/><p>\(x \neq -1\) এমন প্রতিটি বাস্তব সংখ্যার জন্য \(f(x) = \frac{x}{x + 1}\) দেওয়া আছে। ধরিয়া লও \(f_1(x) = f(x)\) এবং \(n \ge 2\)-এর জন্য \(f_n(x) = f(f_{n-1}(x))\)। সেক্ষেত্রে \(f_1(-2) \cdot f_2(-2) \cdots f_n(-2)\)-এর মান অবশ্যই হবে</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x}{x + 1}\) for \(x \neq -1\), \(f_1(x) = f(x)\), and \(f_n(x) = f(f_{n-1}(x))\) for \(n \ge 2\). We need the product \(f_1(-2) \cdot f_2(-2) \cdots f_n(-2)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n\) is a positive integer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Find the general formula for \(f_k(x)\) using mathematical induction.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the first few iterates:
+\[f_1(x) = \frac{x}{x + 1}\]
+\[f_2(x) = f(f_1(x)) = \frac{\frac{x}{x + 1}}{\frac{x}{x + 1} + 1} = \frac{x}{2x + 1}\]
+Assuming \(f_k(x) = \frac{x}{kx + 1}\), we get:
+\[f_{k+1}(x) = f(f_k(x)) = \frac{\frac{x}{kx + 1}}{\frac{x}{kx + 1} + 1} = \frac{x}{(k + 1)x + 1}\]
+By induction, \(f_k(x) = \frac{x}{kx + 1}\) for all \(k \ge 1\).<br/>Substitute \(x = -2\):
+\[f_k(-2) = \frac{-2}{-2k + 1} = \frac{2}{2k - 1}\]
+Therefore, the product is:
+\[f_1(-2) \cdot f_2(-2) \cdots f_n(-2) = \frac{2}{1} \cdot \frac{2}{3} \cdot \frac{2}{5} \cdots \frac{2}{2n - 1} = \frac{2^n}{1 \cdot 3 \cdot 5 \cdots (2n - 1)}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), the formula gives \(\frac{2^1}{1} = 2 = f_1(-2)\). For \(n = 2\), \(f_2(-2) = f(2) = \frac{2}{3}\), and the product is \(2 \cdot \frac{2}{3} = \frac{4}{3} = \frac{2^2}{1 \cdot 3}\). Thus, the required product is \(\frac{2^n}{1 \cdot 3 \cdot 5 \cdots (2n - 1)}\).</p><hr/><p><strong>ধাপ ১: প্রদত্ত তথ্য ও শর্তাবলি</strong><br/>\(x \neq -1\)-এর জন্য \(f(x) = \frac{x}{x + 1}\), \(f_1(x) = f(x)\) এবং \(n \ge 2\)-এর জন্য \(f_n(x) = f(f_{n-1}(x))\)। আমাদের \(f_1(-2) \cdot f_2(-2) \cdots f_n(-2)\)-এর মান নির্ণয় করতে হবে।</p>
+<p><strong>ধাপ ২: অনুমান ও চিহ্ন প্রথা</strong><br/>\(n\) একটি ধনাত্মক পূর্ণসংখ্যা।</p>
+<p><strong>ধাপ ৩: প্রাসঙ্গিক সূত্র ও নীতি</strong><br/>গাণিতিক আরোহ পদ্ধতির সাহায্যে \(f_k(x)\)-এর সাধারণ রূপ নির্ণয়।</p>
+<p><strong>ধাপ ৪: ধাপে ধাপে সমাধান</strong><br/>প্রথম কয়েকটি পদ নির্ণয় করে পাই:
+\[f_1(x) = \frac{x}{x + 1}\]
+\[f_2(x) = f(f_1(x)) = \frac{\frac{x}{x + 1}}{\frac{x}{x + 1} + 1} = \frac{x}{2x + 1}\]
+ধরি \(f_k(x) = \frac{x}{kx + 1}\), তবে:
+\[f_{k+1}(x) = f(f_k(x)) = \frac{\frac{x}{kx + 1}}{\frac{x}{kx + 1} + 1} = \frac{x}{(k + 1)x + 1}\]
+সুতরাং, সকল \(k \ge 1\)-এর জন্য \(f_k(x) = \frac{x}{kx + 1}\)।<br/>\(x = -2\) বসিয়ে পাই:
+\[f_k(-2) = \frac{-2}{-2k + 1} = \frac{2}{2k - 1}\]
+অতএব, নির্ণেয় গুণফল:
+\[f_1(-2) \cdot f_2(-2) \cdots f_n(-2) = \frac{2}{1} \cdot \frac{2}{3} \cdot \frac{2}{5} \cdots \frac{2}{2n - 1} = \frac{2^n}{1 \cdot 3 \cdot 5 \cdots (2n - 1)}\]</p>
+<p><strong>ধাপ ৫: যাচাই ও চূড়ান্ত উত্তর</strong><br/>\(n = 1\)-এর জন্য \(\frac{2^1}{1} = 2 = f_1(-2)\) এবং \(n = 2\)-এর জন্য \(2 \cdot \frac{2}{3} = \frac{4}{3} = \frac{2^2}{1 \cdot 3}\)। সুতরাং, নির্ণেয় মান \(\frac{2^n}{1 \cdot 3 \cdot 5 \cdots (2n - 1)}\)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2^n}{1 \cdot 3 \cdot 5 \cdots (2n - 1)}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{2}\binom{2n}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\binom{2n}{n}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:bn</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>topic:composition-of-functions</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

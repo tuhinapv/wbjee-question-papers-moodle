@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q06 - Resonance frequency of a series LCR circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An alternating current is flowing through a series LCR-circuit. It is found that the current reaches a value of \(1\text{ mA}\) at both \(200\text{ Hz}\) and \(800\text{ Hz}\) frequency. What is the resonance frequency of the circuit?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The alternating current in a series LCR circuit has the same magnitude \(I = 1\text{ mA}\) at two frequencies: \(f_1 = 200\text{ Hz}\) and \(f_2 = 800\text{ Hz}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The applied AC voltage amplitude \(V\) and circuit resistance \(R\), inductance \(L\), and capacitance \(C\) remain constant across the frequencies.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The current in a series LCR circuit is \(I = \frac{V}{\sqrt{R^2 + \left(\omega L - \frac{1}{\omega C}\right)^2}}\), where \(\omega = 2\pi f\). For two distinct frequencies \(f_1\) and \(f_2\) yielding the same current, the net reactances have equal magnitude and opposite signs, which gives the resonance frequency \(f_r = \sqrt{f_1 f_2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Equating the magnitudes of reactance at \(\omega_1 = 2\pi f_1\) and \(\omega_2 = 2\pi f_2\):&lt;br/&gt;\[\omega_1 L - \frac{1}{\omega_1 C} = -\left(\omega_2 L - \frac{1}{\omega_2 C}\right)\]&lt;br/&gt;\[(\omega_1 + \omega_2)L = \frac{\omega_1 + \omega_2}{\omega_1 \omega_2 C}\]&lt;br/&gt;Since \(\omega_1 + \omega_2 \neq 0\), we get \(\omega_1 \omega_2 = \frac{1}{LC} = \omega_r^2\), so:&lt;br/&gt;\[f_r = \sqrt{f_1 f_2} = \sqrt{200 \times 800} = \sqrt{160000} = 400\text{ Hz}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The value \(400\text{ Hz}\) lies geometrically between \(200\text{ Hz}\) and \(800\text{ Hz}\), as required for a resonance curve. Therefore, the resonance frequency of the circuit is \(400\text{ Hz}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;600 Hz&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;300 Hz&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;500 Hz&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;400 Hz&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q07 - Intensity variation of bulb in RC circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An electric bulb, a capacitor, a battery and a switch are all in series in a circuit. How does the intensity of light vary when the switch is turned on?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In a series RC circuit connected to a DC battery, the electric bulb behaves as a resistive load whose light intensity increases with the current flowing through it. An initially uncharged capacitor acts as a short circuit at the instant the switch is closed and as an open circuit once fully charged.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;At \(t = 0\), the voltage across the uncharged capacitor is zero, so the full battery emf \(V\) drops across the bulb of resistance \(R\), producing the maximum initial current \(I_0 = \frac{V}{R}\). As charge accumulates on the capacitor plates, the potential difference across the capacitor opposes the battery, reducing the current exponentially according to \(I(t) = \frac{V}{R}e^{-t/(RC)}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Because the current jumps immediately from zero to its maximum value when the switch is turned on and then decays asymptotically to zero as the capacitor charges, the brightness of the bulb rises sharply at the start and then gradually diminishes until the bulb goes off.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The intensity of light sharply rises initially and then gradually decreases.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;Continues to increase gradually.&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;Gradually increases for some time and then becomes steady.&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;Sharply rises initially and then gradually decreases.&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;Gradually increases for some time and then gradually decreases.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q08 - Maximum equivalent resistance across square diagonal</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Four resistors, \(100\text{ }\Omega\), \(200\text{ }\Omega\), \(300\text{ }\Omega\) and \(400\text{ }\Omega\) are connected to form four sides of a square. The resistors can be connected in any order. What is the maximum possible equivalent resistance across the diagonal of the square?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Four resistors of values \(100\text{ }\Omega\), \(200\text{ }\Omega\), \(300\text{ }\Omega\), and \(400\text{ }\Omega\) form the four sides of a square, and the equivalent resistance is measured across one diagonal.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Across a diagonal of the square, two adjacent resistors are in series along one path, and the remaining two resistors are in series along the other path. These two series paths are connected in parallel across the diagonal terminals.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Let the total resistance of the two parallel branches be \(R_1\) and \(R_2\). The equivalent resistance is:&lt;br/&gt;\[R_{\text{eq}} = \frac{R_1 R_2}{R_1 + R_2}\]&lt;br/&gt;Since \(R_1 + R_2 = 100 + 200 + 300 + 400 = 1000\text{ }\Omega\) is fixed, \(R_{\text{eq}}\) is maximized when the product \(R_1 R_2\) is maximum, which occurs when \(R_1\) and \(R_2\) are as close to each other as possible.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Checking the three distinct ways to partition the four resistors into two pairs:&lt;br/&gt;1. \(R_1 = 100 + 200 = 300\text{ }\Omega\), \(R_2 = 300 + 400 = 700\text{ }\Omega \implies R_{\text{eq}} = \frac{300 \times 700}{1000} = 210\text{ }\Omega\).&lt;br/&gt;2. \(R_1 = 100 + 300 = 400\text{ }\Omega\), \(R_2 = 200 + 400 = 600\text{ }\Omega \implies R_{\text{eq}} = \frac{400 \times 600}{1000} = 240\text{ }\Omega\).&lt;br/&gt;3. \(R_1 = 100 + 400 = 500\text{ }\Omega\), \(R_2 = 200 + 300 = 500\text{ }\Omega \implies R_{\text{eq}} = \frac{500 \times 500}{1000} = 250\text{ }\Omega\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;By the AM-GM inequality, \(\frac{R_1 R_2}{R_1 + R_2} \le \frac{R_1 + R_2}{4} = \frac{1000}{4} = 250\text{ }\Omega\), which is achieved when \(R_1 = R_2 = 500\text{ }\Omega\). Thus, the maximum possible equivalent resistance across the diagonal is \(250\text{ }\Omega\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(210\text{ }\Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(240\text{ }\Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(300\text{ }\Omega\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(250\text{ }\Omega\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q09 - Steady state current through 200 ohm resistor</text></name>
+    <questiontext format="html"><text>&lt;p&gt;What will be current through the \(200\text{ }\Omega\) resistor in the given circuit a long time after the switch 'K' is made on?&lt;/p&gt;&lt;p&gt;&lt;img src="@@PLUGINFILE@@/img-11.jpeg" /&gt;&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A \(6\text{ V}\) DC battery and switch \(K\) are connected across a network containing a top-left branch with \(100\text{ }\Omega\) and \(1\text{ }\mu\text{F}\) in series, a bottom-left branch with \(200\text{ }\Omega\), a top-right branch with \(400\text{ }\Omega\), and a bottom-right branch with \(300\text{ }\Omega\) and \(2\text{ }\mu\text{F}\) in series, with a vertical wire connecting the midpoints of the upper and lower rails.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A long time after the switch \(K\) is closed, the circuit reaches steady state, meaning all capacitors are fully charged and no steady-state current flows through any branch containing a capacitor.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In DC steady state, a capacitor acts as an open circuit. For resistors in series, \(R_{\text{eq}} = R_1 + R_2\), and by Ohm's law, \(I = \frac{V}{R_{\text{eq}}}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Because the \(1\text{ }\mu\text{F}\) and \(2\text{ }\mu\text{F}\) capacitor branches behave as open circuits in steady state, the current from the \(6\text{ V}\) source flows only through the \(200\text{ }\Omega\) resistor, up through the central connecting wire, and through the \(400\text{ }\Omega\) resistor.&lt;br/&gt;Total resistance in the conducting path:&lt;br/&gt;\[R_{\text{eq}} = 200\text{ }\Omega + 400\text{ }\Omega = 600\text{ }\Omega\]&lt;br/&gt;Current through the \(200\text{ }\Omega\) resistor:&lt;br/&gt;\[I = \frac{6\text{ V}}{600\text{ }\Omega} = 0.01\text{ A} = 10\text{ mA}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The units convert properly (\(1\text{ A} = 1000\text{ mA}\)), and the current is positive and physically consistent. Therefore, the steady-state current through the \(200\text{ }\Omega\) resistor is \(10\text{ mA}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;Zero&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;100 mA&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;10 mA&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;1 mA&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q10 - Path length of reflected ray from mirror</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A point source is placed at co-ordinates \((0, 1)\) in X-Y plane. A ray of light from the source is reflected on a plane mirror placed along the X-axis and perpendicular to the X-Y plane. The reflected ray passes through the point \((3, 3)\). What is the path length of the ray from \((0, 1)\) to \((3, 3)\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A point source is located at \(S(0, 1)\) in the X-Y plane. A plane mirror lies along the X-axis (\(y = 0\)) perpendicular to the X-Y plane. After reflection, a ray from \(S\) passes through \(P(3, 3)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Reflection from a plane mirror obeys the law of reflection, so the virtual image \(S'\) of the source \(S(0, 1)\) in the line \(y = 0\) is located symmetrically at \(S'(0, -1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By symmetry of reflection in a plane mirror, the distance from the source to any point on the mirror equals the distance from the image to that point. Since the reflected ray lies along the straight line joining \(S'\) to \(P\), the total path length of the ray from \(S\) to the mirror and then to \(P\) equals the Euclidean distance \(S'P\):&lt;br/&gt;\[d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(S'(0, -1)\) and \(P(3, 3)\):&lt;br/&gt;\[d = \sqrt{(3 - 0)^2 + (3 - (-1))^2} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The path length \(5\) is greater than the direct distance \(\sqrt{(3-0)^2 + (3-1)^2} = \sqrt{13}\), as expected for a reflected path. Hence, the path length of the ray is \(5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;5&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(2\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(1 + 2\sqrt{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q11 - Combined focal length of lenses with water</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Two identical equiconvex lenses, each of focal length '\(f\)' are placed side by side in contact with each other with a layer of water in between them as shown in the figure. If refractive index of the material of the lenses is greater than that of water, how the combined focal length '\(F\)' is related to '\(f\)'?&lt;/p&gt;&lt;p&gt;&lt;img src="@@PLUGINFILE@@/img-13.jpeg" /&gt;&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Two identical equiconvex lenses, each of focal length \(f\) and refractive index \(\mu_g\), are placed in contact with a layer of water of refractive index \(\mu_w\) filling the space between them, where \(\mu_g &amp;gt; \mu_w &amp;gt; 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The lenses are thin and in air. Let \(R\) be the magnitude of the radius of curvature of each convex surface. The water trapped between the two convex surfaces forms a thin equiconcave lens with radii of curvature \(-R\) and \(+R\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the lensmaker's formula, \(\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\). For thin lenses in contact, the equivalent focal length \(F\) satisfies:&lt;br/&gt;\[\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_w} + \frac{1}{f_2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For each equiconvex glass lens:&lt;br/&gt;\[\frac{1}{f} = (\mu_g - 1)\left(\frac{1}{R} - \frac{1}{-R}\right) = \frac{2(\mu_g - 1)}{R}\]&lt;br/&gt;For the equiconcave water lens:&lt;br/&gt;\[\frac{1}{f_w} = (\mu_w - 1)\left(\frac{1}{-R} - \frac{1}{R}\right) = -\frac{2(\mu_w - 1)}{R}\]&lt;br/&gt;Since \(1 &amp;lt; \mu_w &amp;lt; \mu_g\), we have \(0 &amp;lt; \mu_w - 1 &amp;lt; \mu_g - 1\), which implies:&lt;br/&gt;\[-\frac{1}{f} &amp;lt; \frac{1}{f_w} &amp;lt; 0\]&lt;br/&gt;Combining the three lenses in contact:&lt;br/&gt;\[\frac{1}{F} = \frac{2}{f} + \frac{1}{f_w}\]&lt;br/&gt;Adding \(\frac{2}{f}\) to the inequality for \(\frac{1}{f_w\):&lt;br/&gt;\[-\frac{1}{f} + \frac{2}{f} &amp;lt; \frac{2}{f} + \frac{1}{f_w} &amp;lt; \frac{2}{f}\]&lt;br/&gt;\[\frac{1}{f} &amp;lt; \frac{1}{F} &amp;lt; \frac{2}{f}\]&lt;br/&gt;Since all terms are positive, taking reciprocals reverses the inequalities:&lt;br/&gt;\[\frac{f}{2} &amp;lt; F &amp;lt; f\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;If there were no water (\(\mu_w = 1\)), then \(1/f_w = 0\) and \(F = f/2\); if the water had the same refractive index as glass (\(\mu_w = \mu_g\)), the combination would behave as a parallel-sided slab of glass with \(F \to \infty\), wait—actually the two outer convex surfaces remain, so it would behave as a single glass lens of focal length \(f\). Thus, for \(1 &amp;lt; \mu_w &amp;lt; \mu_g\), the combined focal length satisfies \(\frac{f}{2} &amp;lt; F &amp;lt; f\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(F &amp;gt; f\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(\frac{f}{2} &amp;lt; F &amp;lt; f\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(F &amp;lt; \frac{f}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(F = f\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q12 - Apparent distance of air bubble in sphere</text></name>
+    <questiontext format="html"><text>&lt;p&gt;There is a small air bubble at the centre of a solid glass sphere of radius '\(r\)' and refractive index '\(\mu\)'. What will be the apparent distance of the bubble from the centre of the sphere, when viewed from outside?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A small air bubble is located at the centre \(C\) of a solid glass sphere of radius \(r\) and refractive index \(\mu\), and is viewed from outside in air.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using the spherical refraction sign convention, light travels from glass (\(\mu_1 = \mu\)) to air (\(\mu_2 = 1\)), with the object distance \(u = -r\) and radius of curvature \(R = -r\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For refraction at a single spherical surface:&lt;br/&gt;\[\frac{\mu_2}{v} - \frac{\mu_1}{u} = \frac{\mu_2 - \mu_1}{R}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(\mu_1 = \mu\), \(\mu_2 = 1\), \(u = -r\), and \(R = -r\):&lt;br/&gt;\[\frac{1}{v} - \frac{\mu}{-r} = \frac{1 - \mu}{-r}\]&lt;br/&gt;\[\frac{1}{v} + \frac{\mu}{r} = \frac{\mu - 1}{r}\]&lt;br/&gt;\[\frac{1}{v} = \frac{\mu - 1}{r} - \frac{\mu}{r} = -\frac{1}{r} \implies v = -r\]&lt;br/&gt;Thus, the image is formed at a distance \(r\) from the surface inside the sphere, which is at the centre \(C\) itself. The apparent distance from the centre of the sphere is \(|v| - r = r - r = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Physically, every ray originating from the centre of a sphere strikes the spherical boundary along the normal (angle of incidence \(i = 0^\circ\)) and therefore emerges undeviated into air. Consequently, the apparent position coincides with the centre, so the apparent distance from the centre is zero.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(r\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{r}{\mu}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(r\left(1-\frac{1}{\mu}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;zero&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q13 - Young's double slit experiment with white light</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If Young's double slit experiment is done with white light, which of the following statements will be true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In Young's double slit experiment, the fringe width \(\beta = \frac{\lambda D}{d}\) depends on the wavelength \(\lambda\) of the light, while the path difference at the central point on the screen is \(\Delta x = 0\) for all wavelengths.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Because \(\Delta x = 0\) at the centre of the screen, every wavelength present in white light satisfies the condition for constructive interference (\(\Delta x = n\lambda\) with \(n = 0\)) simultaneously at that point. Away from the centre, the positions of maxima and minima for different colours do not coincide because their wavelengths differ.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;At the centre, all constituent colours overlap constructively, producing a bright white central fringe. Flanking the centre, different wavelengths peak at slightly different locations, creating a few coloured fringes before overlapping into uniform white illumination.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;When Young's double slit experiment is performed with white light, the central fringe will be white.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;All the bright fringes will be coloured.&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;All the bright fringes will be white.&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;The central fringe will be white.&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;No stable interference pattern will be visible.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q14 - Linear velocity of electron in Bohr orbit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;How the linear velocity '\(v\)' of an electron in the Bohr orbit is related to its quantum number '\(n\)'?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;An electron revolves in the \(n\)-th stationary Bohr orbit of a hydrogen-like atom with linear speed \(v\) and principal quantum number \(n\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The electron moves in a circular orbit under the electrostatic attraction of a stationary nucleus of atomic number \(Z\), and its angular momentum is quantized according to Bohr's postulate.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Quantization of angular momentum: \(mvr = \frac{nh}{2\pi}\).&lt;br/&gt;2. Electrostatic centripetal force: \(\frac{mv^2}{r} = \frac{1}{4\pi\varepsilon_0}\frac{Ze^2}{r^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Multiplying the force equation by \(r^2\) gives \(mv^2 r = \frac{Ze^2}{4\pi\varepsilon_0}\). Dividing this by \(mvr = \frac{nh}{2\pi}\):&lt;br/&gt;\[v = \frac{Ze^2}{2\varepsilon_0 h} \cdot \frac{1}{n}\]&lt;br/&gt;Since \(Z, e, \varepsilon_0,\) and \(h\) are constants for a given atom:&lt;br/&gt;\[v \propto \frac{1}{n}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As \(n\) increases, the orbit radius increases (\(r \propto n^2\)) and the electron moves more slowly, consistent with \(v \propto \frac{1}{n}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text>&lt;p&gt;\(v \propto \frac{1}{n}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(v \propto \frac{1}{n^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(v \propto \frac{1}{\sqrt{n}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(v \propto n\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q15 - Fraction of radioactive nuclei decaying on 3rd day</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If the half life of a radioactive nucleus is \(3\text{ days}\), nearly what fraction of the initial number of nuclei will decay on the 3rd day? (Given that \(\sqrt[3]{0.25} \approx 0.63\))&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Half-life of the radioactive nucleus is \(T_{1/2} = 3\text{ days}\), and \(\sqrt[3]{0.25} \approx 0.63\). We need the fraction of the initial nuclei \(N_0\) that decays during the 3rd day, i.e., between \(t = 2\text{ days}\) and \(t = 3\text{ days}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Radioactive decay follows the exponential decay law, with \(t = 0\) marking the start of the 1st day.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of undecayed nuclei at time \(t\) is:&lt;br/&gt;\[N(t) = N_0 \left(\frac{1}{2}\right)^{t / T_{1/2}}\]&lt;br/&gt;The fraction of initial nuclei decaying between \(t_1 = 2\text{ days}\) and \(t_2 = 3\text{ days}\) is \(\frac{N(2) - N(3)}{N_0}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;At \(t = 2\text{ days}\):&lt;br/&gt;\[\frac{N(2)}{N_0} = \left(\frac{1}{2}\right)^{2/3} = \left(\frac{1}{4}\right)^{1/3} = \sqrt[3]{0.25} \approx 0.63\]&lt;br/&gt;At \(t = 3\text{ days}\) (one half-life):&lt;br/&gt;\[\frac{N(3)}{N_0} = \left(\frac{1}{2}\right)^{3/3} = 0.50\]&lt;br/&gt;Subtracting to find the fraction that decays on the 3rd day:&lt;br/&gt;\[\frac{N(2) - N(3)}{N_0} \approx 0.63 - 0.50 = 0.13\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0.50\) of the nuclei decay over the entire 3-day period and the decay rate decreases with time, the fraction decaying on the 3rd day must be less than \(0.50 / 3 \approx 0.167\), which matches \(0.13\). Therefore, nearly \(0.13\) of the initial nuclei will decay on the 3rd day.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;0.63&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;0.5&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;0.37&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;0.13&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q16 - Accelerating potential to double de-Broglie wavelength</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An electron accelerated through a potential of \(10,000\text{ V}\) from rest has a de-Broglie wave length '\(\lambda\)'. What should be the accelerating potential so that the wave length is doubled?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;An electron accelerated from rest through an initial potential \(V_1 = 10,000\text{ V}\) has de-Broglie wavelength \(\lambda_1 = \lambda\). The target wavelength is \(\lambda_2 = 2\lambda\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;At \(10,000\text{ V}\), the kinetic energy \(eV_1 = 10\text{ keV}\) is much smaller than the electron rest energy \(m_e c^2 \approx 511\text{ keV}\), so non-relativistic mechanics applies.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a particle of mass \(m\) and charge \(e\) accelerated from rest through a potential \(V\), the de-Broglie wavelength is:&lt;br/&gt;\[\lambda = \frac{h}{\sqrt{2meV}} \implies \lambda \propto \frac{1}{\sqrt{V}}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the ratio for the two potentials:&lt;br/&gt;\[\frac{\lambda_2}{\lambda_1} = \sqrt{\frac{V_1}{V_2}}\]&lt;br/&gt;Substituting \(\lambda_2 = 2\lambda_1\) and \(V_1 = 10,000\text{ V}\):&lt;br/&gt;\[2 = \sqrt{\frac{10,000\text{ V}}{V_2}}\]&lt;br/&gt;Squaring both sides:&lt;br/&gt;\[4 = \frac{10,000\text{ V}}{V_2} \implies V_2 = \frac{10,000\text{ V}}{4} = 2,500\text{ V}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;A longer wavelength corresponds to smaller momentum and hence a lower accelerating potential, reduced by a factor of \(2^2 = 4\). Thus, the required accelerating potential is \(2,500\text{ V}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;20,000 V&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;40,000 V&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;5,000 V&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;2,500 V&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q17 - Stable output state of NAND latch</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the circuit shown, inputs \(A\) and \(B\) are in states '1' and '0' respectively. What is the only possible stable state of the outputs '\(X\)' and '\(Y\)'?&lt;/p&gt;&lt;p&gt;&lt;img src="@@PLUGINFILE@@/img-15.jpeg" /&gt;&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The circuit consists of two cross-coupled 2-input NAND gates (an active-low SR latch). The upper NAND gate receives inputs \(A\) and \(Y\) and produces output \(X\); the lower NAND gate receives inputs \(X\) and \(B\) and produces output \(Y\). The external inputs are \(A = 1\) and \(B = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard positive logic is used, where '1' represents HIGH and '0' represents LOW.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a 2-input NAND gate with inputs \(P\) and \(Q\), the output is \(\overline{P \cdot Q}\). In particular, if either input is '0', the output is unconditionally '1'.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For the lower NAND gate, one of its inputs is \(B = 0\). Since \(X \cdot 0 = 0\) regardless of \(X\), its output must be:&lt;br/&gt;\[Y = \overline{X \cdot 0} = 1\]&lt;br/&gt;Feeding \(Y = 1\) and \(A = 1\) into the upper NAND gate gives:&lt;br/&gt;\[X = \overline{A \cdot Y} = \overline{1 \cdot 1} = 0\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying self-consistency: with \(X = 0\) and \(B = 0\), the lower NAND gate outputs \(Y = \overline{0 \cdot 0} = 1\), which matches \(Y = 1\). Therefore, the only possible stable state is \(X = \text{'0'}\), \(Y = \text{'1'}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;X = '1', Y = '1'&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;X = '1', Y = '0'&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;X = '0', Y = '1'&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;X = '0', Y = '0'&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>WBJEE_PHYSICS_2018_Q18 - Current through 6 kilo-ohm resistor in Zener circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;What will be the current flowing through the \(6\text{ K}\Omega\) resistor in the circuit shown, where the breakdown voltage of the zener is \(6\text{ V}\)?&lt;/p&gt;&lt;p&gt;&lt;img src="@@PLUGINFILE@@/img-17.jpeg" /&gt;&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A \(10\text{ V}\) DC source is connected in series with a \(6\text{ k}\Omega\) resistor, followed by a parallel combination of a reverse-biased Zener diode (breakdown voltage \(V_Z = 6\text{ V}\)) and a \(4\text{ k}\Omega\) load resistor.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The Zener diode is ideal: it conducts in reverse breakdown only if the open-circuit voltage across its terminals reaches or exceeds \(V_Z = 6\text{ V}\); otherwise, it behaves as an open circuit.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the voltage divider rule (with the Zener diode assumed off), the voltage across the \(4\text{ k}\Omega\) load resistor is:&lt;br/&gt;\[V_L = V_{\text{in}} \frac{R_L}{R_S + R_L}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Checking whether the Zener diode enters breakdown:&lt;br/&gt;\[V_L = 10\text{ V} \times \frac{4\text{ k}\Omega}{6\text{ k}\Omega + 4\text{ k}\Omega} = 10\text{ V} \times \frac{4}{10} = 4\text{ V}\]&lt;br/&gt;Since \(V_L = 4\text{ V} &amp;lt; V_Z = 6\text{ V}\), the Zener diode does not break down and carries zero current. Therefore, the \(6\text{ k}\Omega\) and \(4\text{ k}\Omega\) resistors carry the same series current:&lt;br/&gt;\[I = \frac{10\text{ V}}{6\text{ k}\Omega + 4\text{ k}\Omega} = \frac{10\text{ V}}{10\text{ k}\Omega} = 1\text{ mA}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(I = 1\text{ mA}\), the potential drop across the \(6\text{ k}\Omega\) resistor is \(6\text{ V}\) and across the \(4\text{ k}\Omega\) resistor is \(4\text{ V}\), which sums to \(10\text{ V}\) and confirms the Zener diode remains off. Hence, the current through the \(6\text{ K}\Omega\) resistor is \(1\text{ mA}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{2}{3}\text{ mA}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100" format="html"><text>&lt;p&gt;1 mA&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;10 mA&lt;/p&gt;</text></answer>
+    <answer fraction="-25" format="html"><text>&lt;p&gt;\(\frac{3}{2}\text{ mA}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>section:category-1</text></tag></tags>
+  </question>
+</quiz>

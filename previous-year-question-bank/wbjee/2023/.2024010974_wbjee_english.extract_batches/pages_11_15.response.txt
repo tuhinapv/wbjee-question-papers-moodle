@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q24 - Limit of ratio of function increments</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(f(x)\) is a differentiable function and given \(f'(2) = 6\) and \(f'(1) = 4\), then</p><p>\[L = \lim_{h \rightarrow 0} \frac{f(2 + 2h + h^2) - f(2)}{f(1 + h - h^2) - f(1)}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) is differentiable, with \(f'(2) = 6\) and \(f'(1) = 4\). We need to evaluate \(L = \lim_{h \to 0} \frac{f(2 + 2h + h^2) - f(2)}{f(1 + h - h^2) - f(1)}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(h \to 0\), both \(2h + h^2 \to 0\) and \(h - h^2 \to 0\), and for small \(h \neq 0\), both expressions are non-zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By definition of the derivative at \(x = a\), \(\lim_{u \to 0} \frac{f(a + u) - f(a)}{u} = f'(a)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the numerator and denominator by multiplying and dividing by their respective increments:<br/>\(\frac{f(2 + 2h + h^2) - f(2)}{f(1 + h - h^2) - f(1)} = \frac{\frac{f(2 + 2h + h^2) - f(2)}{2h + h^2} \cdot (2h + h^2)}{\frac{f(1 + h - h^2) - f(1)}{h - h^2} \cdot (h - h^2)}\).<br/>Cancel \(h\) from \(\frac{2h + h^2}{h - h^2} = \frac{2 + h}{1 - h}\) for \(h \neq 0\). Taking the limit as \(h \to 0\):<br/>\(L = \frac{f'(2) \cdot (2 + 0)}{f'(1) \cdot (1 - 0)} = \frac{6 \cdot 2}{4 \cdot 1} = \frac{12}{4} = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Applying L'Hôpital's rule directly gives \(\lim_{h \to 0} \frac{f'(2 + 2h + h^2)(2 + 2h)}{f'(1 + h - h^2)(1 - 2h)} = \frac{2f'(2)}{f'(1)} = \frac{12}{4} = 3\), confirming the result. Thus, \(L\) is equal to \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>does not exist</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>equal to \(-3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>equal to \(3\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>equal to \(3/2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q25 - Second order differential relation from inverse cosine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\cos^{-1}\left(\frac{y}{b}\right) = \log_e\left(\frac{x}{n}\right)^n\), then \(Ay_2 + By_1 + Cy = 0\) is possible for</p><p>where \(y_2 = \frac{d^2y}{dx^2},\ y_1 = \frac{dy}{dx}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\cos^{-1}\left(\frac{y}{b}\right) = \log_e\left(\frac{x}{n}\right)^n\), and a linear second-order relation \(Ay_2 + By_1 + Cy = 0\), where \(y_1 = \frac{dy}{dx}\) and \(y_2 = \frac{d^2y}{dx^2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x &gt; 0\), \(n &gt; 0\), \(b \neq 0\), and \(|y| &lt; |b|\) so that both \(\log_e\left(\frac{x}{n}\right)^n\) and the derivative of \(\cos^{-1}\left(\frac{y}{b}\right)\) are defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\log_e\left(\frac{x}{n}\right)^n = n\log_e\left(\frac{x}{n}\right) = n(\log_e x - \log_e n)\).<br/>2. \(\frac{d}{du}(\cos^{-1} u) = -\frac{1}{\sqrt{1 - u^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate both sides of \(\cos^{-1}\left(\frac{y}{b}\right) = n(\log_e x - \log_e n)\) with respect to \(x\):<br/>\(-\frac{1}{\sqrt{1 - y^2/b^2}} \cdot \frac{y_1}{b} = \frac{n}{x}\)<br/>\(-\frac{y_1}{\sqrt{b^2 - y^2}} = \frac{n}{x}\)<br/>\(x y_1 = -n\sqrt{b^2 - y^2}\).<br/>Squaring both sides:<br/>\(x^2 y_1^2 = n^2(b^2 - y^2)\).<br/>Differentiate again with respect to \(x\):<br/>\(2x y_1^2 + x^2 (2 y_1 y_2) = -2n^2 y y_1\).<br/>Dividing both sides by \(2 y_1\) (for \(y_1 \neq 0\)):<br/>\(x^2 y_2 + x y_1 + n^2 y = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(x^2 y_2 + x y_1 + n^2 y = 0\) with \(A y_2 + B y_1 + C y = 0\) gives \(A = x^2\), \(B = x\), and \(C = n^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = 2, B = x^2, C = n\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(A = x^2, B = x, C = n^2\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = x, B = 2x, C = 3n + 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(A = x^2, B = 3x, C = 2n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q26 - Mean value theorem bound on function increment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [1, 3] \rightarrow \mathbb{R}\) be continuous and be derivable in \((1, 3)\) and \(f'(x) = [f(x)]^2 + 4 \ \forall x \in (1, 3)\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f: [1, 3] \to \mathbb{R}\) is continuous on \([1, 3]\) and differentiable on \((1, 3)\), with \(f'(x) = [f(x)]^2 + 4\) for all \(x \in (1, 3)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)\) is real-valued, \([f(x)]^2 \ge 0\) for all \(x \in (1, 3)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lagrange's Mean Value Theorem (LMVT): If \(f\) is continuous on \([a, b]\) and differentiable on \((a, b)\), there exists \(c \in (a, b)\) such that \(\frac{f(b) - f(a)}{b - a} = f'(c)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying LMVT on \([1, 3]\), there exists \(c \in (1, 3)\) such that:<br/>\(\frac{f(3) - f(1)}{3 - 1} = f'(c) = [f(c)]^2 + 4\).<br/>Since \([f(c)]^2 \ge 0\), we have:<br/>\(\frac{f(3) - f(1)}{2} \ge 4 \implies f(3) - f(1) \ge 8\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because \(f(3) - f(1)\) must be at least \(8\), it cannot equal \(3\), \(4\), or \(5\). Therefore, \(f(3) - f(1) = 5\) does not hold.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(3) - f(1) = 5\) holds</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(3) - f(1) = 5\) does not hold</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(3) - f(1) = 3\) holds</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(3) - f(1) = 4\) holds</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q27 - Indefinite integral using partial fractions decomposition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{k} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\), then the value of \(k\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{k} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x \notin \{-1, 2, 3\}\) so the integrand and logarithms are defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Partial fraction decomposition for distinct linear factors.<br/>2. \(\int \frac{dx}{x - a} = \log_e |x - a| + c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Decompose the integrand into partial fractions:<br/>\(\frac{1}{(x+1)(x-2)(x-3)} = \frac{A}{x+1} + \frac{B}{x-2} + \frac{C}{x-3}\).<br/>Using the cover-up method:<br/>\(A = \frac{1}{(-1-2)(-1-3)} = \frac{1}{(-3)(-4)} = \frac{1}{12}\),<br/>\(B = \frac{1}{(2+1)(2-3)} = \frac{1}{(3)(-1)} = -\frac{1}{3} = -\frac{4}{12}\),<br/>\(C = \frac{1}{(3+1)(3-2)} = \frac{1}{(4)(1)} = \frac{1}{4} = \frac{3}{12}\).<br/>Integrating term by term:<br/>\(\int \frac{dx}{(x+1)(x-2)(x-3)} = \frac{1}{12} \left( \log_e |x+1| - 4\log_e |x-2| + 3\log_e |x-3| \right) + c\)<br/>\(= \frac{1}{12} \log_e \left\{ \frac{|x-3|^3 |x+1|}{(x-2)^4} \right\} + c\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{1}{12}\log_e\left\{\frac{|x-3|^3|x+1|}{(x-2)^4}\right\}\) gives \(\frac{1}{12}\left(\frac{3}{x-3} + \frac{1}{x+1} - \frac{4}{x-2}\right) = \frac{1}{(x+1)(x-2)(x-3)}\). Comparing with the given expression, \(k = 12\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(8\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q28 - Ratio of definite integrals of floor and fractional part</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The expression \(\frac{\int_0^n [x]\,dx}{\int_0^n \{x\}\,dx}\), where \([x]\) and \(\{x\}\) are respectively integral and fractional part of \(x\) and \(n \in \mathbb{N}\), is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are asked to evaluate \(\frac{\int_0^n [x]\,dx}{\int_0^n \{x\}\,dx}\), where \([x]\) is the greatest integer (integral part) function, \(\{x\} = x - [x]\) is the fractional part function, and \(n \in \mathbb{N}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in [k, k+1)\) where \(k\) is a non-negative integer, \([x] = k\) and \(\{x\} = x - k\). Since \(\{x\}\) is periodic with period \(1\), \(\int_0^n \{x\}\,dx = n \int_0^1 \{x\}\,dx\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of the first \(n-1\) non-negative integers: \(\sum_{k=0}^{n-1} k = \frac{(n-1)n}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the numerator:<br/>\(\int_0^n [x]\,dx = \sum_{k=0}^{n-1} \int_k^{k+1} k\,dx = \sum_{k=0}^{n-1} k = \frac{n(n-1)}{2}\).<br/>Evaluate the denominator:<br/>\(\int_0^n \{x\}\,dx = n \int_0^1 x\,dx = n \left[\frac{x^2}{2}\right]_0^1 = \frac{n}{2}\).<br/>Take the ratio:<br/>\(\frac{\int_0^n [x]\,dx}{\int_0^n \{x\}\,dx} = \frac{\frac{n(n-1)}{2}}{\frac{n}{2}} = n - 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(\int_0^1 [x]\,dx = 0\) and \(\int_0^1 \{x\}\,dx = \frac{1}{2}\), giving ratio \(0 = 1 - 1\). For \(n = 2\), \(\int_0^2 [x]\,dx = 1\) and \(\int_0^2 \{x\}\,dx = 1\), giving ratio \(1 = 2 - 1\). Thus, the expression equals \(n - 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{n-1}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{n}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(n\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(n-1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q29 - Integration by parts of trigonometric rational expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(I = \int \frac{x^2\,dx}{(x \sin x + \cos x)^2} = f(x) + \tan x + c\), then \(f(x)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(I = \int \frac{x^2\,dx}{(x\sin x + \cos x)^2} = f(x) + \tan x + c\), where \(c\) is an arbitrary constant of integration.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\cos x \neq 0\) and \(x\sin x + \cos x \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Derivative of denominator: \(\frac{d}{dx}(x\sin x + \cos x) = \sin x + x\cos x - \sin x = x\cos x\).<br/>2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the integrand to expose \(x\cos x\):<br/>\(I = \int \left(\frac{x}{\cos x}\right) \cdot \frac{x\cos x}{(x\sin x + \cos x)^2}\,dx\).<br/>Let \(u = \frac{x}{\cos x}\) and \(dv = \frac{x\cos x}{(x\sin x + \cos x)^2}\,dx\).<br/>Then \(du = \frac{\cos x + x\sin x}{\cos^2 x}\,dx\) and \(v = -\frac{1}{x\sin x + \cos x}\).<br/>Applying integration by parts:<br/>\(I = -\frac{x}{\cos x(x\sin x + \cos x)} + \int \frac{x\sin x + \cos x}{\cos^2 x} \cdot \frac{1}{x\sin x + \cos x}\,dx\)<br/>\(= \frac{-x}{\cos x(x\sin x + \cos x)} + \int \sec^2 x\,dx\)<br/>\(= \frac{-x}{\cos x(x\sin x + \cos x)} + \tan x + c\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(f(x) + \tan x + c\), we obtain \(f(x) = \frac{-x}{\cos x(x\sin x + \cos x)}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{\sin x}{x \sin x + \cos x}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{(x \sin x + \cos x)^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{-x}{\cos x (x \sin x + \cos x)}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{1}{\sin x (x \cos x + \sin x)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q30 - Progression of definite integrals of cosine powers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(I_n = \int_0^{\frac{\pi}{2}} \cos^n x \cos nx \, dx\), then \(I_1, I_2, I_3 \dots\) are in</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I_n = \int_0^{\pi/2} \cos^n x \cos nx\,dx\) for \(n = 1, 2, 3, \dots\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(n \ge 1\), the integrand is continuous on \([0, \pi/2]\), so integration by parts is valid.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Integration by parts: \(\int u\,dv = uv - \int v\,du\).<br/>2. Cosine subtraction formula: \(\cos((n-1)x) = \cos nx\cos x + \sin nx\sin x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(n \ge 2\), integrate \(I_n\) by parts with \(u = \cos^n x\) and \(dv = \cos nx\,dx\):<br/>\(du = -n\cos^{n-1}x\sin x\,dx\) and \(v = \frac{\sin nx}{n}\).<br/>Then:<br/>\(I_n = \left[\frac{\cos^n x\sin nx}{n}\right]_0^{\pi/2} + \int_0^{\pi/2} \cos^{n-1}x\sin x\sin nx\,dx\).<br/>At \(x = \pi/2\), \(\cos(\pi/2) = 0\), and at \(x = 0\), \(\sin 0 = 0\), so the boundary term vanishes.<br/>Using \(\sin x\sin nx = \cos((n-1)x) - \cos x\cos nx\):<br/>\(I_n = \int_0^{\pi/2} \cos^{n-1}x\cos((n-1)x)\,dx - \int_0^{\pi/2} \cos^n x\cos nx\,dx = I_{n-1} - I_n\).<br/>Rearranging gives \(2I_n = I_{n-1}\), so \(\frac{I_n}{I_{n-1}} = \frac{1}{2}\) for all \(n \ge 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Compute \(I_1 = \int_0^{\pi/2} \cos^2 x\,dx = \frac{\pi}{4}\). Then \(I_2 = \frac{\pi}{8}\), \(I_3 = \frac{\pi}{16}\), and so on, with constant ratio \(\frac{1}{2}\). Thus, \(I_1, I_2, I_3, \dots\) are in G.P.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>A.P.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>G.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>H.P.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>no such relation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q31 - Homogeneous differential equation from logarithmic solution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y = \frac{x}{\log_e |cx|}\) is the solution of the differential equation \(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\), then \(\phi\left(\frac{x}{y}\right)\) is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(y = \frac{x}{\log_e |cx|}\) satisfies the differential equation \(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x \neq 0\), \(y \neq 0\), and \(|cx| \neq 1\) so that \(\log_e |cx| \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Quotient rule: \(\frac{d}{dx}\left(\frac{u}{v}\right) = \frac{v u' - u v'}{v^2}\).<br/>2. \(\frac{d}{dx}(\log_e |cx|) = \frac{1}{x}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the given solution, \(\log_e |cx| = \frac{x}{y}\).<br/>Differentiate \(y = \frac{x}{\log_e |cx|}\) with respect to \(x\):<br/>\(\frac{dy}{dx} = \frac{\log_e |cx| \cdot 1 - x \cdot \frac{1}{x}}{(\log_e |cx|)^2} = \frac{\log_e |cx| - 1}{(\log_e |cx|)^2} = \frac{1}{\log_e |cx|} - \frac{1}{(\log_e |cx|)^2}\).<br/>Substitute \(\log_e |cx| = \frac{x}{y}\):<br/>\(\frac{dy}{dx} = \frac{y}{x} - \frac{y^2}{x^2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(\frac{dy}{dx} = \frac{y}{x} + \phi\left(\frac{x}{y}\right)\), we identify \(\phi\left(\frac{x}{y}\right) = -\frac{y^2}{x^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{y^2}{x^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{y^2}{x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{x^2}{y^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(-\frac{x^2}{y^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q32 - Upper bound for definite integral of radical</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\int_0^{1/2} \frac{dx}{\sqrt{1-x^{2n}}}\) is \((n \in \mathbb{N})\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We want to bound the definite integral \(I = \int_0^{1/2} \frac{dx}{\sqrt{1 - x^{2n}}}\), where \(n \in \mathbb{N}\) (\(n \ge 1\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \(x \in [0, 1/2]\), we have \(0 \le x &lt; 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Monotonicity of definite integrals: if \(f(x) \le g(x)\) on \([a, b]\), then \(\int_a^b f(x)\,dx \le \int_a^b g(x)\,dx\).<br/>2. \(\int \frac{dx}{\sqrt{1 - x^2}} = \sin^{-1} x + c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(0 \le x \le \frac{1}{2} &lt; 1\) and \(n \ge 1\), we have \(2n \ge 2\), so:<br/>\(x^{2n} \le x^2 \implies 1 - x^{2n} \ge 1 - x^2 \implies \sqrt{1 - x^{2n}} \ge \sqrt{1 - x^2} &gt; 0\).<br/>Taking reciprocals reverses the inequality:<br/>\(\frac{1}{\sqrt{1 - x^{2n}}} \le \frac{1}{\sqrt{1 - x^2}}\).<br/>Integrating both sides from \(0\) to \(1/2\):<br/>\(\int_0^{1/2} \frac{dx}{\sqrt{1 - x^{2n}}} \le \int_0^{1/2} \frac{dx}{\sqrt{1 - x^2}} = \left[\sin^{-1} x\right]_0^{1/2} = \sin^{-1}\left(\frac{1}{2}\right) - \sin^{-1}(0) = \frac{\pi}{6}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(n = 1\), the integral equals \(\frac{\pi}{6}\) exactly; for \(n &gt; 1\), it is strictly less than \(\frac{\pi}{6}\). Hence, the value is less than or equal to \(\frac{\pi}{6}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>less than or equal to \(\frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>greater than or equal to \(1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>less than \(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>greater than \(\frac{\pi}{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q33 - Number of parameter values satisfying nonlinear ODE</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(y = e^{kx}\) satisfies \(\left(\frac{d^2y}{dx^2} + \frac{dy}{dx}\right)\left(\frac{dy}{dx} - y\right) = y\frac{dy}{dx}\). It is valid for</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(y = e^{kx}\) satisfies \(\left(\frac{d^2y}{dx^2} + \frac{dy}{dx}\right)\left(\frac{dy}{dx} - y\right) = y\frac{dy}{dx}\) for all \(x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y = e^{kx} &gt; 0\) for all real \(x\) and \(k\), we can divide both sides of the resulting equation by \(e^{2kx}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(y = e^{kx}\), \(\frac{dy}{dx} = k e^{kx}\) and \(\frac{d^2y}{dx^2} = k^2 e^{kx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(y, \frac{dy}{dx}, \frac{d^2y}{dx^2}\) into the differential equation:<br/>\((k^2 e^{kx} + k e^{kx})(k e^{kx} - e^{kx}) = e^{kx}(k e^{kx})\)<br/>\(e^{2kx}(k^2 + k)(k - 1) = k e^{2kx}\).<br/>Dividing by \(e^{2kx} \neq 0\):<br/>\(k(k + 1)(k - 1) = k\)<br/>\(k(k^2 - 1) - k = 0\)<br/>\(k(k^2 - 2) = 0\).<br/>Solving for \(k\) gives \(k = 0\), \(k = \sqrt{2}\), and \(k = -\sqrt{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All three values \(0, \sqrt{2}, -\sqrt{2}\) are real and distinct, and each satisfies the original equation identically. Thus, it is valid for three distinct values of \(k\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>exactly one value of \(k\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>two distinct values of \(k\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>three distinct values of \(k\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>infinitely many values of \(k\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q34 - Transformation of second order differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Given \(\frac{d^2y}{dx^2} + \cot x\frac{dy}{dx} + 4y\csc^2 x = 0\). Changing the independent variable \(x\) to \(z\) by the substitution \(z = \log \tan \frac{x}{2}\), the equation is changed to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(\frac{d^2y}{dx^2} + \cot x\frac{dy}{dx} + 4y\csc^2 x = 0\), and the independent variable is changed via \(z = \log \tan \frac{x}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(x \in (0, \pi)\) so that \(\tan\frac{x}{2} &gt; 0\) and \(\sin x \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Chain rule: \(\frac{dy}{dx} = \frac{dy}{dz}\frac{dz}{dx}\), and \(\frac{d^2y}{dx^2} = \frac{d^2y}{dz^2}\left(\frac{dz}{dx}\right)^2 + \frac{dy}{dz}\frac{d^2z}{dx^2}\).<br/>2. Half-angle identity: \(\sin x = 2\sin\frac{x}{2}\cos\frac{x}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(z = \log\tan\frac{x}{2}\) with respect to \(x\):<br/>\(\frac{dz}{dx} = \frac{1}{\tan(x/2)} \cdot \sec^2\left(\frac{x}{2}\right) \cdot \frac{1}{2} = \frac{1}{2\sin(x/2)\cos(x/2)} = \frac{1}{\sin x} = \csc x\).<br/>Differentiate again:<br/>\(\frac{d^2z}{dx^2} = -\csc x\cot x\).<br/>Thus:<br/>\(\frac{dy}{dx} = \csc x\frac{dy}{dz}\),<br/>\(\frac{d^2y}{dx^2} = \csc^2 x\frac{d^2y}{dz^2} - \csc x\cot x\frac{dy}{dz}\).<br/>Substitute into the original differential equation:<br/>\(\left(\csc^2 x\frac{d^2y}{dz^2} - \csc x\cot x\frac{dy}{dz}\right) + \cot x\left(\csc x\frac{dy}{dz}\right) + 4y\csc^2 x = 0\).<br/>The \(\frac{dy}{dz}\) terms cancel out, leaving:<br/>\(\csc^2 x\left(\frac{d^2y}{dz^2} + 4y\right) = 0\).<br/>Since \(\csc^2 x \neq 0\), we obtain \(\frac{d^2y}{dz^2} + 4y = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The transformed equation has constant coefficients and matches \(\frac{d^2y}{dz^2} + 4y = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dz^2} + \frac{3}{y} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(2\frac{d^2y}{dz^2} + e^y = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dz^2} - 4y = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{d^2y}{dz^2} + 4y = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q35 - Maximum vertical height reached by missile</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A missile is fired from the ground level rises \(x\) meters vertically upwards in \(t\) sec, where \(x = 100t - \frac{25}{2} t^2\). The maximum height reached is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The vertical height \(x\) (in meters) at time \(t\) (in seconds) is \(x(t) = 100t - \frac{25}{2}t^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Upward displacement \(x\) is positive, and \(t \ge 0\). Maximum height occurs at the critical point where vertical velocity \(\frac{dx}{dt} = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First and second derivative tests for local extrema: \(\frac{dx}{dt} = 0\) and \(\frac{d^2x}{dt^2} &lt; 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(x(t)\) with respect to \(t\):<br/>\(\frac{dx}{dt} = 100 - 25t\).<br/>Set \(\frac{dx}{dt} = 0\):<br/>\(100 - 25t = 0 \implies t = 4\text{ s}\).<br/>Check the second derivative: \(\frac{d^2x}{dt^2} = -25 &lt; 0\), confirming a maximum at \(t = 4\).<br/>Substitute \(t = 4\) into \(x(t)\):<br/>\(x_{\max} = 100(4) - \frac{25}{2}(4)^2 = 400 - \frac{25}{2}(16) = 400 - 200 = 200\text{ m}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Completing the square gives \(x = 200 - \frac{25}{2}(t - 4)^2 \le 200\text{ m}\). Thus, the maximum height reached is \(200\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(100\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(300\text{ m}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(200\text{ m}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(125\text{ m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q36 - Tangent to a hyperbola given foci and point</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If a hyperbola passes through the point \(P(\sqrt{2}, \sqrt{3})\) and has foci at \((\pm 2, 0)\), then the tangent to this hyperbola at \(P\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A hyperbola has foci at \((\pm 2, 0)\) and passes through \(P(\sqrt{2}, \sqrt{3})\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the foci lie on the \(x\)-axis symmetrically about the origin, the hyperbola is in standard form \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) with \(a &gt; 0, b &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Focal distance relation for a hyperbola: \(c^2 = a^2 + b^2\), where foci are \((\pm c, 0)\).<br/>2. Equation of the tangent to \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(\frac{xx_1}{a^2} - \frac{yy_1}{b^2} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(c = 2\), so \(a^2 + b^2 = 4 \implies b^2 = 4 - a^2\) (with \(0 &lt; a^2 &lt; 4\)).<br/>Since \(P(\sqrt{2}, \sqrt{3})\) lies on the hyperbola:<br/>\(\frac{2}{a^2} - \frac{3}{4 - a^2} = 1\)<br/>\(2(4 - a^2) - 3a^2 = a^2(4 - a^2)\)<br/>\(8 - 5a^2 = 4a^2 - a^4\)<br/>\(a^4 - 9a^2 + 8 = 0 \implies (a^2 - 1)(a^2 - 8) = 0\).<br/>Since \(a^2 &lt; 4\), we must have \(a^2 = 1\), and hence \(b^2 = 4 - 1 = 3\).<br/>The hyperbola is \(x^2 - \frac{y^2}{3} = 1\).<br/>The tangent at \(P(\sqrt{2}, \sqrt{3})\) is:<br/>\(x\sqrt{2} - \frac{y\sqrt{3}}{3} = 1 \implies x\sqrt{2} - \frac{y}{\sqrt{3}} = 1 \implies y = x\sqrt{6} - \sqrt{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(x = \sqrt{2}\) into \(y = x\sqrt{6} - \sqrt{3}\) gives \(y = \sqrt{12} - \sqrt{3} = 2\sqrt{3} - \sqrt{3} = \sqrt{3}\), confirming \(P\) lies on the line. Thus, the tangent is \(y = x\sqrt{6} - \sqrt{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y = x\sqrt{6} - \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = x\sqrt{3} - \sqrt{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = x\sqrt{6} + \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = x\sqrt{3} + \sqrt{6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>WBJEE_MATHEMATICS_2023_CATEGORY1_Q37 - Continuity and extrema of piecewise linear function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \begin{cases} x+1, & -1 \leq x \leq 0 \\ -x, & 0 &lt; x \leq 1 \end{cases}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f\) on \([a, b]\) is continuous at \(c \in (a, b)\) if \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\). Even if a function is discontinuous on a closed interval, it may still attain its global maximum and minimum values.</p>
+<p><strong>Step 2: Evaluation</strong><br/>Check continuity at \(x = 0\):<br/>\(\lim_{x \to 0^-} f(x) = \lim_{x \to 0^-} (x + 1) = 1 = f(0)\),<br/>\(\lim_{x \to 0^+} f(x) = \lim_{x \to 0^+} (-x) = 0\).<br/>Since \(1 \neq 0\), \(f(x)\) is discontinuous at \(x = 0\) in \([-1, 1]\).</p>
+<p><strong>Step 3: Application</strong><br/>Analyze the range of \(f(x)\) on \([-1, 1]\):<br/>- For \(-1 \le x \le 0\), \(f(x) = x + 1\) takes all values in \([0, 1]\), attaining \(1\) at \(x = 0\).<br/>- For \(0 &lt; x \le 1\), \(f(x) = -x\) takes all values in \([-1, 0)\), attaining \(-1\) at \(x = 1\).<br/>Thus, the global maximum is \(1\) (attained at \(x = 0\)) and the global minimum is \(-1\) (attained at \(x = 1\)).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, \(f(x)\) is discontinuous in \([-1, 1]\) but still has the maximum and minimum value.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is discontinuous in \([-1, 1]\) and so has no maximum value or minimum value in \([-1, 1]\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is continuous in \([-1, 1]\) and so has maximum value and minimum value.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x)\) is discontinuous in \([-1, 1]\) but still has the maximum and minimum value.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f(x)\) is bounded in \([-1, 1]\) and does not attain maximum or minimum value.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:wbjee</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:category-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>
